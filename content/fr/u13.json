@@ -1,0 +1,845 @@
+{
+  "id": "u13",
+  "number": 13,
+  "title": "Big numbers",
+  "summary": "Count from seventy to ninety-nine, then say hundreds, thousands and years. Finish with first, second and third, for floors of a building.",
+  "canDo": [
+    "Count from seventy to ninety-nine, using the French way: sixty-ten and four-twenties.",
+    "Say and understand prices and ages above one hundred, such as deux cents euros and quatre-vingts ans.",
+    "Say a year, such as deux mille vingt-six, and wish someone a happy New Year.",
+    "Say first, second and third, and name the floor of a building, such as au premier étage."
+  ],
+  "lessons": [
+    {
+      "id": "u13-l1",
+      "title": "70–79",
+      "goal": "Count from seventy to seventy-nine, and say ages and prices in the seventies.",
+      "notes": [
+        {
+          "id": "u13-l1-n1",
+          "title": "Seventy to seventy-nine: sixty and ten",
+          "body": "French counts the seventies as **sixty plus a teen**. Seventy is **soixante-dix** (sixty-ten). From 72 on, say **soixante-** and then the number from twelve to nineteen: *soixante-douze*, *soixante-quinze*, *soixante-dix-neuf*. Use a hyphen between each part.",
+          "examples": [
+            {
+              "fr": "J'ai soixante-dix ans.",
+              "en": "I am seventy."
+            },
+            {
+              "fr": "Soixante-douze ans, madame ?",
+              "en": "Seventy-two years old, madam?"
+            },
+            {
+              "fr": "Ça coûte soixante-dix-neuf euros.",
+              "en": "It costs seventy-nine euros."
+            }
+          ]
+        },
+        {
+          "id": "u13-l1-n2",
+          "title": "Seventy-one has et",
+          "body": "**71** is the only number in the seventies with **et** (and): *soixante et onze*. It is like *vingt et un* (21). From 72 on, the *et* disappears and the units follow with a hyphen: *soixante-douze*.",
+          "examples": [
+            {
+              "fr": "Soixante et onze chaises, madame.",
+              "en": "Seventy-one chairs, madam."
+            },
+            {
+              "fr": "Soixante, soixante et onze, soixante-douze.",
+              "en": "Sixty, seventy-one, seventy-two."
+            },
+            {
+              "fr": "Soixante-dix, soixante et onze.",
+              "en": "Seventy, seventy-one."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u13-l1-w1",
+          "fr": "soixante-dix",
+          "en": "seventy (70)",
+          "tip": "Literally 'sixty-ten'."
+        },
+        {
+          "id": "u13-l1-w2",
+          "fr": "soixante et onze",
+          "en": "seventy-one (71)",
+          "tip": "The only one in the seventies with et."
+        },
+        {
+          "id": "u13-l1-w3",
+          "fr": "soixante-douze",
+          "en": "seventy-two (72)",
+          "tip": "No et from 72 on."
+        },
+        {
+          "id": "u13-l1-w4",
+          "fr": "soixante-quinze",
+          "en": "seventy-five (75)"
+        },
+        {
+          "id": "u13-l1-w5",
+          "fr": "soixante-dix-huit",
+          "en": "seventy-eight (78)",
+          "tip": "Ten and eight. The h is silent."
+        },
+        {
+          "id": "u13-l1-w6",
+          "fr": "soixante-dix-neuf",
+          "en": "seventy-nine (79)",
+          "tip": "Ten and nine."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u13-l1-s1",
+          "fr": "Soixante-dix, soixante et onze.",
+          "en": "Seventy, seventy-one.",
+          "note": "u13-l1-n2"
+        },
+        {
+          "id": "u13-l1-s2",
+          "fr": "Soixante-douze ans, madame ?",
+          "en": "Seventy-two years old, madam?",
+          "note": "u13-l1-n1"
+        },
+        {
+          "id": "u13-l1-s3",
+          "fr": "Quel âge ? J'ai soixante-dix ans.",
+          "en": "How old? I'm seventy.",
+          "note": "u13-l1-n1"
+        },
+        {
+          "id": "u13-l1-s4",
+          "fr": "Il a soixante-quinze ans.",
+          "en": "He is seventy-five.",
+          "note": "u13-l1-n1"
+        },
+        {
+          "id": "u13-l1-s5",
+          "fr": "Soixante-dix-huit euros, monsieur.",
+          "en": "Seventy-eight euros, sir.",
+          "note": "u13-l1-n1"
+        },
+        {
+          "id": "u13-l1-s6",
+          "fr": "Ça coûte soixante-dix-neuf euros.",
+          "en": "It costs seventy-nine euros.",
+          "note": "u13-l1-n1"
+        },
+        {
+          "id": "u13-l1-s7",
+          "fr": "Soixante et onze chaises, madame.",
+          "en": "Seventy-one chairs, madam.",
+          "note": "u13-l1-n2"
+        },
+        {
+          "id": "u13-l1-s8",
+          "fr": "Soixante-quinze stylos, s'il te plaît.",
+          "en": "Seventy-five pens, please.",
+          "note": "u13-l1-n1"
+        },
+        {
+          "id": "u13-l1-s9",
+          "fr": "Ma mère a soixante-douze ans.",
+          "en": "My mother is seventy-two.",
+          "note": "u13-l1-n1"
+        },
+        {
+          "id": "u13-l1-s10",
+          "fr": "Soixante-dix-neuf chaises, monsieur.",
+          "en": "Seventy-nine chairs, sir.",
+          "note": "u13-l1-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u13-l1-g1",
+          "prompt": "J'ai soixante-___ ans.",
+          "en": "I'm seventy-two.",
+          "answer": "douze",
+          "options": [
+            "douze",
+            "deux"
+          ],
+          "why": "u13-l1-n1"
+        },
+        {
+          "id": "u13-l1-g2",
+          "prompt": "Soixante ___ onze, monsieur.",
+          "en": "Seventy-one, sir.",
+          "answer": "et",
+          "options": [
+            "et",
+            "dix"
+          ],
+          "why": "u13-l1-n2"
+        },
+        {
+          "id": "u13-l1-g3",
+          "prompt": "Il a soixante-dix-___ ans.",
+          "en": "He is seventy-nine.",
+          "answer": "neuf",
+          "options": [
+            "neuf",
+            "sept"
+          ],
+          "why": "u13-l1-n1"
+        },
+        {
+          "id": "u13-l1-g4",
+          "prompt": "___ chaises, madame.",
+          "en": "Seventy-one chairs, madam.",
+          "answer": "Soixante et onze",
+          "options": [
+            "Soixante et onze",
+            "Soixante-onze"
+          ],
+          "why": "u13-l1-n2"
+        },
+        {
+          "id": "u13-l1-g5",
+          "prompt": "Ça coûte soixante-dix-___ euros.",
+          "en": "It costs seventy-eight euros.",
+          "answer": "huit",
+          "options": [
+            "huit",
+            "neuf"
+          ],
+          "why": "u13-l1-n1"
+        }
+      ]
+    },
+    {
+      "id": "u13-l2",
+      "title": "80–99",
+      "goal": "Count from eighty to ninety-nine, including quatre-vingts and quatre-vingt-dix.",
+      "notes": [
+        {
+          "id": "u13-l2-n1",
+          "title": "Eighty to ninety-nine: four twenties",
+          "body": "**80** is **quatre-vingts**, which means *four twenties*. Count on from it: 81 is *quatre-vingt-un*, 90 is *quatre-vingt-dix* (four-twenty-ten), 99 is *quatre-vingt-dix-neuf*. Put a hyphen before each unit and never use *et*: *quatre-vingt-un*, not *quatre-vingt et un*.",
+          "examples": [
+            {
+              "fr": "Quatre-vingt-cinq chaises, monsieur.",
+              "en": "Eighty-five chairs, sir."
+            },
+            {
+              "fr": "Ça coûte quatre-vingt-dix-neuf euros.",
+              "en": "It costs ninety-nine euros."
+            },
+            {
+              "fr": "Quatre-vingt-douze, quatre-vingt-dix-neuf.",
+              "en": "Ninety-two, ninety-nine."
+            }
+          ]
+        },
+        {
+          "id": "u13-l2-n2",
+          "title": "The s on quatre-vingts",
+          "body": "**quatre-vingts** takes an **s** only when it stands alone, as the number 80. Before another number, drop the **s**: *quatre-vingt-un*. This is one of the most common mistakes learners make.",
+          "examples": [
+            {
+              "fr": "Mon père a quatre-vingts ans.",
+              "en": "My father is eighty."
+            },
+            {
+              "fr": "Quatre-vingt-un ans, madame ?",
+              "en": "Eighty-one years old, madam?"
+            },
+            {
+              "fr": "Quatre-vingts euros, s'il vous plaît.",
+              "en": "Eighty euros, please."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u13-l2-w1",
+          "fr": "quatre-vingts",
+          "en": "eighty (80)",
+          "tip": "Literally 'four twenties'. The s is only kept when it stands alone."
+        },
+        {
+          "id": "u13-l2-w2",
+          "fr": "quatre-vingt-un",
+          "en": "eighty-one (81)",
+          "tip": "No s and no et."
+        },
+        {
+          "id": "u13-l2-w3",
+          "fr": "quatre-vingt-cinq",
+          "en": "eighty-five (85)"
+        },
+        {
+          "id": "u13-l2-w4",
+          "fr": "quatre-vingt-dix",
+          "en": "ninety (90)",
+          "tip": "Four twenties and ten."
+        },
+        {
+          "id": "u13-l2-w5",
+          "fr": "quatre-vingt-douze",
+          "en": "ninety-two (92)"
+        },
+        {
+          "id": "u13-l2-w6",
+          "fr": "quatre-vingt-dix-neuf",
+          "en": "ninety-nine (99)",
+          "tip": "The highest two-digit number."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u13-l2-s1",
+          "fr": "Quatre-vingts, quatre-vingt-un.",
+          "en": "Eighty, eighty-one.",
+          "note": "u13-l2-n2"
+        },
+        {
+          "id": "u13-l2-s2",
+          "fr": "Quatre-vingt-dix, quatre-vingt-dix-neuf.",
+          "en": "Ninety, ninety-nine.",
+          "note": "u13-l2-n1"
+        },
+        {
+          "id": "u13-l2-s3",
+          "fr": "Quatre-vingt-cinq chaises, monsieur.",
+          "en": "Eighty-five chairs, sir.",
+          "note": "u13-l2-n1"
+        },
+        {
+          "id": "u13-l2-s4",
+          "fr": "Ça coûte quatre-vingts euros.",
+          "en": "It costs eighty euros.",
+          "note": "u13-l2-n2"
+        },
+        {
+          "id": "u13-l2-s5",
+          "fr": "Quatre-vingt-douze stylos, s'il te plaît.",
+          "en": "Ninety-two pens, please.",
+          "note": "u13-l2-n1"
+        },
+        {
+          "id": "u13-l2-s6",
+          "fr": "Quatre-vingt-un, quatre-vingt-cinq.",
+          "en": "Eighty-one, eighty-five.",
+          "note": "u13-l2-n1"
+        },
+        {
+          "id": "u13-l2-s7",
+          "fr": "Quatre-vingt-dix-neuf euros, monsieur ?",
+          "en": "Ninety-nine euros, sir?",
+          "note": "u13-l2-n1"
+        },
+        {
+          "id": "u13-l2-s8",
+          "fr": "Mon père a quatre-vingts ans.",
+          "en": "My father is eighty.",
+          "note": "u13-l2-n2"
+        },
+        {
+          "id": "u13-l2-s9",
+          "fr": "Quatre-vingt-dix ans, c'est très vieux !",
+          "en": "Ninety years old, that's very old!",
+          "note": "u13-l2-n1"
+        },
+        {
+          "id": "u13-l2-s10",
+          "fr": "Quatre-vingt-un ans, madame ?",
+          "en": "Eighty-one years old, madam?",
+          "note": "u13-l2-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u13-l2-g1",
+          "prompt": "Mon père a quatre-___ ans.",
+          "en": "My father is eighty.",
+          "answer": "vingts",
+          "options": [
+            "vingts",
+            "vingt"
+          ],
+          "why": "u13-l2-n2"
+        },
+        {
+          "id": "u13-l2-g2",
+          "prompt": "Quatre-vingt-___ euros, s'il vous plaît.",
+          "en": "Ninety-nine euros, please.",
+          "answer": "dix-neuf",
+          "options": [
+            "dix-neuf",
+            "dix-huit"
+          ],
+          "why": "u13-l2-n1"
+        },
+        {
+          "id": "u13-l2-g3",
+          "prompt": "___, quatre-vingt-un.",
+          "en": "Eighty, eighty-one.",
+          "answer": "Quatre-vingts",
+          "options": [
+            "Quatre-vingts",
+            "Quatre-vingt"
+          ],
+          "why": "u13-l2-n2"
+        },
+        {
+          "id": "u13-l2-g4",
+          "prompt": "Quatre-vingt-___ chaises, monsieur.",
+          "en": "Eighty-five chairs, sir.",
+          "answer": "cinq",
+          "options": [
+            "cinq",
+            "cinquante"
+          ],
+          "why": "u13-l2-n1"
+        },
+        {
+          "id": "u13-l2-g5",
+          "prompt": "Ça coûte quatre-vingt-___ euros.",
+          "en": "It costs ninety-two euros.",
+          "answer": "douze",
+          "options": [
+            "douze",
+            "deux"
+          ],
+          "why": "u13-l2-n1"
+        }
+      ]
+    },
+    {
+      "id": "u13-l3",
+      "title": "100+ and years",
+      "goal": "Say hundreds and thousands, and say a year such as deux mille vingt-six.",
+      "notes": [
+        {
+          "id": "u13-l3-n1",
+          "title": "Hundreds and thousands",
+          "body": "**cent** (100) has no *un* in front: say *cent*, not *un cent*. Add an **s** to **cents** only when it is the exact number: *deux cents*, but *deux cent un* (201) has no s. **mille** (1,000) never takes an s: *deux mille*. After any number above one, the noun is plural: *deux cents chaises*, *mille euros*.",
+          "examples": [
+            {
+              "fr": "Cent euros, s'il vous plaît.",
+              "en": "A hundred euros, please."
+            },
+            {
+              "fr": "Deux cents chaises, monsieur.",
+              "en": "Two hundred chairs, sir."
+            },
+            {
+              "fr": "Ça coûte mille euros, madame.",
+              "en": "It costs a thousand euros, madam."
+            }
+          ]
+        },
+        {
+          "id": "u13-l3-n2",
+          "title": "Years, and un an or une année",
+          "body": "A year is said as a big number with no *et*: **deux mille vingt-six** is 2026. For how old a thing or an animal is, use **un an** (one year): *mon chat a un an*. **Une année** is a whole year, as a period of time. To wish someone a happy New Year, say **bonne année**.",
+          "examples": [
+            {
+              "fr": "Deux mille vingt-six.",
+              "en": "Two thousand and twenty-six."
+            },
+            {
+              "fr": "Mon chat a un an.",
+              "en": "My cat is one year old."
+            },
+            {
+              "fr": "Bonne année, madame !",
+              "en": "Happy New Year, madam!"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u13-l3-w1",
+          "fr": "cent",
+          "en": "a hundred (100)",
+          "tip": "No un in front: cent, not un cent."
+        },
+        {
+          "id": "u13-l3-w2",
+          "fr": "deux cents",
+          "en": "two hundred (200)",
+          "tip": "Keep the s: deux cents, but deux cent un."
+        },
+        {
+          "id": "u13-l3-w3",
+          "fr": "mille",
+          "en": "a thousand (1,000)",
+          "tip": "Never takes an s: deux mille."
+        },
+        {
+          "id": "u13-l3-w4",
+          "fr": "deux mille vingt-six",
+          "en": "two thousand and twenty-six (2026)",
+          "tip": "Years are said as big numbers. No et."
+        },
+        {
+          "id": "u13-l3-w5",
+          "fr": "un an",
+          "en": "one year (of age or time)",
+          "tip": "Mon chat a un an = my cat is one year old."
+        },
+        {
+          "id": "u13-l3-w6",
+          "fr": "une année",
+          "en": "a year (a whole year)",
+          "tip": "For someone's age, use ans."
+        },
+        {
+          "id": "u13-l3-w7",
+          "fr": "bonne année",
+          "en": "happy New Year",
+          "tip": "Said at New Year."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u13-l3-s1",
+          "fr": "Cent euros, s'il vous plaît.",
+          "en": "A hundred euros, please.",
+          "note": "u13-l3-n1"
+        },
+        {
+          "id": "u13-l3-s2",
+          "fr": "Deux cents chaises, monsieur.",
+          "en": "Two hundred chairs, sir.",
+          "note": "u13-l3-n1"
+        },
+        {
+          "id": "u13-l3-s3",
+          "fr": "Ça coûte mille euros, madame.",
+          "en": "It costs a thousand euros, madam.",
+          "note": "u13-l3-n1"
+        },
+        {
+          "id": "u13-l3-s4",
+          "fr": "Deux mille vingt-six.",
+          "en": "Two thousand and twenty-six.",
+          "note": "u13-l3-n2"
+        },
+        {
+          "id": "u13-l3-s5",
+          "fr": "Bonne année, madame !",
+          "en": "Happy New Year, madam!",
+          "note": "u13-l3-n2"
+        },
+        {
+          "id": "u13-l3-s6",
+          "fr": "Mon chat a un an.",
+          "en": "My cat is one year old.",
+          "note": "u13-l3-n2"
+        },
+        {
+          "id": "u13-l3-s7",
+          "fr": "Il a cent ans, monsieur ?",
+          "en": "He is a hundred years old, sir?",
+          "note": "u13-l3-n1"
+        },
+        {
+          "id": "u13-l3-s8",
+          "fr": "Il y a deux cents stylos.",
+          "en": "There are two hundred pens.",
+          "note": "u13-l3-n1"
+        },
+        {
+          "id": "u13-l3-s9",
+          "fr": "Cent, mille, deux mille.",
+          "en": "A hundred, a thousand, two thousand.",
+          "note": "u13-l3-n1"
+        },
+        {
+          "id": "u13-l3-s10",
+          "fr": "Aujourd'hui, c'est le dix-neuf décembre.",
+          "en": "Today is the nineteenth of December."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u13-l3-g1",
+          "prompt": "Ça coûte ___ euros.",
+          "en": "It costs a hundred euros.",
+          "answer": "cent",
+          "options": [
+            "cent",
+            "cents"
+          ],
+          "why": "u13-l3-n1"
+        },
+        {
+          "id": "u13-l3-g2",
+          "prompt": "___ chaises, monsieur.",
+          "en": "Two hundred chairs, sir.",
+          "answer": "Deux cents",
+          "options": [
+            "Deux cents",
+            "Deux cent"
+          ],
+          "why": "u13-l3-n1"
+        },
+        {
+          "id": "u13-l3-g3",
+          "prompt": "Ça coûte mille ___, madame.",
+          "en": "It costs a thousand euros, madam.",
+          "answer": "euros",
+          "options": [
+            "euros",
+            "euro"
+          ],
+          "why": "u13-l3-n1"
+        },
+        {
+          "id": "u13-l3-g4",
+          "prompt": "Deux ___ vingt-six.",
+          "en": "Two thousand and twenty-six.",
+          "answer": "mille",
+          "options": [
+            "mille",
+            "milles"
+          ],
+          "why": "u13-l3-n2"
+        },
+        {
+          "id": "u13-l3-g5",
+          "prompt": "Mon chat a ___ an.",
+          "en": "My cat is one year old.",
+          "answer": "un",
+          "options": [
+            "un",
+            "une"
+          ],
+          "why": "u13-l3-n2"
+        },
+        {
+          "id": "u13-l3-g6",
+          "prompt": "Bonne ___, madame !",
+          "en": "Happy New Year, madam!",
+          "answer": "année",
+          "options": [
+            "année",
+            "an"
+          ],
+          "why": "u13-l3-n2"
+        }
+      ]
+    },
+    {
+      "id": "u13-l4",
+      "title": "First, second",
+      "goal": "Say first, second and third, and name a floor of a building.",
+      "notes": [
+        {
+          "id": "u13-l4-n1",
+          "title": "Ordinals: first, second, third",
+          "body": "Add **-ième** to a number to make *second, third*: *deux* becomes **deuxième**, *trois* becomes **troisième**. Both stay the same for a woman. The exceptions are **premier** (first) and **dernier** (last), which change for a woman: *premier, première*; *dernier, dernière*.",
+          "examples": [
+            {
+              "fr": "Le premier livre, s'il te plaît.",
+              "en": "The first book, please."
+            },
+            {
+              "fr": "La première chaise, madame.",
+              "en": "The first chair, madam."
+            },
+            {
+              "fr": "La troisième fenêtre, monsieur.",
+              "en": "The third window, sir."
+            }
+          ]
+        },
+        {
+          "id": "u13-l4-n2",
+          "title": "Floors: au premier étage",
+          "body": "A floor of a building is **un étage**. The first floor is the one above the ground floor, and the ground floor is not counted. Say **au** (which is à + le) and then the ordinal: *au deuxième étage*. Use **habiter** for living on a floor.",
+          "examples": [
+            {
+              "fr": "J'habite au premier étage.",
+              "en": "I live on the first floor."
+            },
+            {
+              "fr": "Elle habite au deuxième étage.",
+              "en": "She lives on the second floor."
+            },
+            {
+              "fr": "Il est au dernier étage, monsieur.",
+              "en": "He is on the top floor, sir."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u13-l4-w1",
+          "fr": "premier / première",
+          "en": "first",
+          "tip": "Also the first of the month: le premier mai."
+        },
+        {
+          "id": "u13-l4-w2",
+          "fr": "deuxième",
+          "en": "second",
+          "tip": "Same for a man or a woman."
+        },
+        {
+          "id": "u13-l4-w3",
+          "fr": "troisième",
+          "en": "third",
+          "tip": "Same for a man or a woman."
+        },
+        {
+          "id": "u13-l4-w4",
+          "fr": "dernier / dernière",
+          "en": "last",
+          "tip": "Le dernier étage = the top floor."
+        },
+        {
+          "id": "u13-l4-w5",
+          "fr": "un étage",
+          "en": "a floor (of a building)"
+        },
+        {
+          "id": "u13-l4-w6",
+          "fr": "au premier étage",
+          "en": "on the first floor",
+          "tip": "À + le = au."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u13-l4-s1",
+          "fr": "Premier, deuxième, troisième.",
+          "en": "First, second, third.",
+          "note": "u13-l4-n1"
+        },
+        {
+          "id": "u13-l4-s2",
+          "fr": "Le premier livre, s'il te plaît.",
+          "en": "The first book, please.",
+          "note": "u13-l4-n1"
+        },
+        {
+          "id": "u13-l4-s3",
+          "fr": "La première chaise, madame.",
+          "en": "The first chair, madam.",
+          "note": "u13-l4-n1"
+        },
+        {
+          "id": "u13-l4-s4",
+          "fr": "Le deuxième stylo, monsieur.",
+          "en": "The second pen, sir.",
+          "note": "u13-l4-n1"
+        },
+        {
+          "id": "u13-l4-s5",
+          "fr": "La troisième fenêtre, s'il vous plaît.",
+          "en": "The third window, please.",
+          "note": "u13-l4-n1"
+        },
+        {
+          "id": "u13-l4-s6",
+          "fr": "J'habite au premier étage.",
+          "en": "I live on the first floor.",
+          "note": "u13-l4-n2"
+        },
+        {
+          "id": "u13-l4-s7",
+          "fr": "Elle habite au deuxième étage.",
+          "en": "She lives on the second floor.",
+          "note": "u13-l4-n2"
+        },
+        {
+          "id": "u13-l4-s8",
+          "fr": "Il est au dernier étage, monsieur.",
+          "en": "He is on the top floor, sir.",
+          "note": "u13-l4-n2"
+        },
+        {
+          "id": "u13-l4-s9",
+          "fr": "Vous habitez au troisième étage, madame ?",
+          "en": "Do you live on the third floor, madam?",
+          "note": "u13-l4-n2"
+        },
+        {
+          "id": "u13-l4-s10",
+          "fr": "La dernière fenêtre, madame ?",
+          "en": "The last window, madam?",
+          "note": "u13-l4-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u13-l4-g1",
+          "prompt": "Le ___ livre, s'il te plaît.",
+          "en": "The first book, please.",
+          "answer": "premier",
+          "options": [
+            "premier",
+            "première"
+          ],
+          "why": "u13-l4-n1"
+        },
+        {
+          "id": "u13-l4-g2",
+          "prompt": "La ___ chaise, madame.",
+          "en": "The first chair, madam.",
+          "answer": "première",
+          "options": [
+            "première",
+            "premier"
+          ],
+          "why": "u13-l4-n1"
+        },
+        {
+          "id": "u13-l4-g3",
+          "prompt": "La ___ fenêtre, monsieur.",
+          "en": "The third window, sir.",
+          "answer": "troisième",
+          "options": [
+            "troisième",
+            "trois"
+          ],
+          "why": "u13-l4-n1"
+        },
+        {
+          "id": "u13-l4-g4",
+          "prompt": "J'habite au ___ étage.",
+          "en": "I live on the first floor.",
+          "answer": "premier",
+          "options": [
+            "premier",
+            "première"
+          ],
+          "why": "u13-l4-n2"
+        },
+        {
+          "id": "u13-l4-g5",
+          "prompt": "Elle habite au ___ étage.",
+          "en": "She lives on the second floor.",
+          "answer": "deuxième",
+          "options": [
+            "deuxième",
+            "deux"
+          ],
+          "why": "u13-l4-n2"
+        },
+        {
+          "id": "u13-l4-g6",
+          "prompt": "Il est au ___ étage, monsieur.",
+          "en": "He is on the top floor, sir.",
+          "answer": "dernier",
+          "options": [
+            "dernier",
+            "dernière"
+          ],
+          "why": "u13-l4-n1"
+        }
+      ]
+    }
+  ]
+}

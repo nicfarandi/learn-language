@@ -12,6 +12,9 @@ summary. One line per card.
 
 ## In progress
 
+- [ ] Phonetic symbols (IPA) for every word and sentence: on listening questions, word cards, feedback and the Words tab
+- [ ] Complete the course: units 13–35 (Stages 2–4) written by Haiku, one per unit in order, each checked; places, icons and audio for them
+
 ## Done
 
 - [x] Word pictures: hand-picked Tabler / Lucide icons for 311 of 343 words (numerals, colour swatches, calendar days), on word cards and the Words tab

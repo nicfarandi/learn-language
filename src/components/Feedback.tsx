@@ -9,6 +9,7 @@ import { Button } from './Button';
 import { Character } from './characters/Character';
 import { CheckIcon, CloseIcon } from './Icons';
 import { RichText } from './RichText';
+import { phonetic } from '../content/phonetics';
 import { SpeakButton } from './SpeakButton';
 
 const PRAISE = ['Bravo !', 'Super !', 'Parfait !', 'Très bien !', 'Excellent !', 'C’est ça !'];
@@ -50,6 +51,7 @@ export function Feedback({ verdict, explain, note, onContinue, bottomInset }: {
             <SpeakButton text={explain.fr} autoPlay={verdict !== 'right'} />
             <View style={s.flex}>
               <Text style={[s.fr, { color: tone.ink }]}>{keepPunctuation(explain.fr)}</Text>
+              {phonetic(explain.fr) && <Text style={[s.ipa, { color: tone.ink }]}>{phonetic(explain.fr)}</Text>}
               <Text style={[s.en, { color: tone.ink }]}>{explain.en}</Text>
             </View>
           </View>
@@ -84,6 +86,7 @@ const makeStyles = (p: Palette) =>
     flex: { flex: 1 },
     fr: { fontSize: typography.large, fontFamily: fonts.bold },
     en: { fontSize: typography.body, fontFamily: fonts.regular },
+    ipa: { fontSize: typography.body - 1, fontFamily: fonts.ipa, opacity: 0.8 },
     tip: { fontSize: typography.body, fontFamily: fonts.regular },
     note: { gap: spacing.xs, paddingTop: spacing.xs },
     noteTitle: { fontSize: typography.body, fontFamily: fonts.bold },

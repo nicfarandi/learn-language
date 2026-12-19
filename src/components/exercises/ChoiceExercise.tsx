@@ -3,6 +3,7 @@ import { StyleSheet, Text, View } from 'react-native';
 import type { Exercise } from '../../utils/exercises';
 import { keepPunctuation, type Verdict } from '../../utils/text';
 import { sayIfListening } from '../../services/audio';
+import { phonetic } from '../../content/phonetics';
 import { fonts, radius, spacing, typography, useStyles, type Palette } from '../../theme';
 import { OptionButton, type OptionState } from '../OptionButton';
 import { SlowButton, SpeakButton } from '../SpeakButton';
@@ -45,7 +46,10 @@ export function ChoiceExercise({ exercise, locked, onChange }: {
           <SpeechBubble who={who}>
             <View style={s.row}>
               <SpeakButton text={exercise.prompt} autoPlay />
-              <Text style={t.fr}>{exercise.prompt}</Text>
+              <View style={s.flex}>
+                <Text style={t.fr}>{exercise.prompt}</Text>
+                {phonetic(exercise.prompt) && <Text style={t.ipa}>{phonetic(exercise.prompt)}</Text>}
+              </View>
             </View>
           </SpeechBubble>
         </>
@@ -80,7 +84,8 @@ export function ChoiceExercise({ exercise, locked, onChange }: {
       <View style={exercise.kind === 'listen' || exercise.kind === 'gap' ? s.grid : s.options}>
         {exercise.options.map((o) => (
           <View key={o} style={exercise.kind === 'listen' || exercise.kind === 'gap' ? s.cell : undefined}>
-            <OptionButton label={o} state={stateOf(o)} disabled={locked} onPress={() => choose(o)} center={exercise.kind !== 'pick'} />
+            <OptionButton label={o} state={stateOf(o)} disabled={locked} onPress={() => choose(o)} center={exercise.kind !== 'pick'}
+              sub={exercise.kind === 'listen' ? phonetic(o) : undefined} />
           </View>
         ))}
       </View>
@@ -107,6 +112,7 @@ const makeStyles = (p: Palette) =>
   StyleSheet.create({
     wrap: { gap: spacing.xl },
     row: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
+    flex: { flex: 1 },
     listen: { flexDirection: 'row', justifyContent: 'center', alignItems: 'flex-end', gap: spacing.lg, paddingVertical: spacing.md },
     centerText: { textAlign: 'center', marginTop: -spacing.md },
     options: { gap: spacing.md },

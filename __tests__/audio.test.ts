@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { UNITS } from '../content/fr';
+import PHONETICS from '../content/fr/phonetics.json';
 
 const root = path.join(__dirname, '..');
 const manifest = fs.readFileSync(path.join(root, 'src', 'audio', 'clips.ts'), 'utf8');
@@ -34,4 +35,13 @@ it('every clip in the manifest is a real file', () => {
   const missing = [...clips.values()].filter((f) => !fs.existsSync(path.join(dir, f)));
   expect(clips.size).toBeGreaterThan(0);
   expect(missing).toEqual([]);
+});
+
+it('has a phonetic spelling for every French word and sentence (run scripts/make_phonetics.py after adding content)', () => {
+  const phonetics = PHONETICS as Record<string, string>;
+  const missing = clipTexts().filter((t) => !phonetics[t]);
+  expect(missing).toEqual([]);
+  // Only IPA: no leftover espeak language switches or stress marks.
+  const odd = Object.entries(phonetics).filter(([, p]) => /[()ˈˌ]/.test(p));
+  expect(odd).toEqual([]);
 });

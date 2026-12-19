@@ -125,3 +125,78 @@ export function Plume({ size, mood, blink }: Props) {
     </Svg>
   );
 }
+
+/** Capucine, the rabbit who runs the clothes shop. */
+export function Capucine({ size, mood, blink }: Props) {
+  const ink = '#7A4E5A';
+  return (
+    <Svg width={size} height={size} viewBox="0 0 200 200">
+      <Defs>
+        <IrisGradient />
+        <RadialGradient id="rfur" cx="45%" cy="35%" r="70%">
+          <Stop offset="0" stopColor="#FFFFFF" />
+          <Stop offset="1" stopColor="#EDE6F0" />
+        </RadialGradient>
+      </Defs>
+      <Shadow rx={48} />
+      <Path d="M70 70 C58 30 62 4 74 4 C86 4 90 34 88 62Z" fill="url(#rfur)" stroke="#D9CCE0" strokeWidth={2.5} />
+      <Path d="M74 60 C68 34 70 16 75 16 C80 16 82 36 81 58Z" fill="#FFC2D1" />
+      <Path d="M130 70 C142 30 138 4 126 4 C114 4 110 34 112 62Z" fill="url(#rfur)" stroke="#D9CCE0" strokeWidth={2.5} />
+      <Path d="M126 60 C132 34 130 16 125 16 C120 16 118 36 119 58Z" fill="#FFC2D1" />
+      <Path d="M60 180 C56 142 74 124 100 124 C126 124 144 142 140 180Z" fill="#F7A8B8" />
+      <Path d="M84 128 L100 146 L116 128" fill="#FFFFFF" />
+      <Path d="M100 56 C138 56 156 78 156 104 C156 130 132 144 100 144 C68 144 44 130 44 104 C44 78 62 56 100 56Z" fill="url(#rfur)" stroke="#D9CCE0" strokeWidth={2.5} />
+      <Path d="M118 60 l14 -10 l4 14 Z M118 60 l-2 -16 l14 6Z" fill="#E8546E" />
+      <Circle cx={121} cy={58} r={4} fill="#C23E59" />
+      <Blush x1={64} x2={136} y={116} />
+      <Path d="M95 110 Q100 106 105 110 Q102 115 100 115 Q98 115 95 110Z" fill="#FF8FA6" />
+      <Eyes x1={78} x2={122} y={98} mood={mood} blink={blink} r={11} />
+      {mood === 'happy' || mood === 'cheer' ? (
+        <Path d="M92 119 Q96 124 100 119 Q104 124 108 119" stroke={ink} strokeWidth={3} fill="none" strokeLinecap="round" />
+      ) : mood === 'sad' ? (
+        <Path d="M92 124 Q100 117 108 124" stroke={ink} strokeWidth={3} fill="none" strokeLinecap="round" />
+      ) : (
+        <Path d="M94 121 h12" stroke={ink} strokeWidth={3} strokeLinecap="round" />
+      )}
+      {/* shopping bag */}
+      <Path d="M120 150 h26 l-4 24 h-18Z" fill="#FFFFFF" stroke="#D9CCE0" strokeWidth={2} />
+      <Path d="M126 150 q7 -10 14 0" stroke="#D9CCE0" strokeWidth={2.5} fill="none" />
+      <Ellipse cx={118} cy={162} rx={8} ry={8} fill="#FFFFFF" stroke="#D9CCE0" strokeWidth={2} />
+    </Svg>
+  );
+}
+
+/** Olive, the owl in round glasses who works at the bank and the doctor's. */
+export function Olive({ size, mood, blink }: Props) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 200 200">
+      <Defs>
+        <IrisGradient />
+        <RadialGradient id="ofur" cx="45%" cy="35%" r="70%">
+          <Stop offset="0" stopColor="#9BD3B5" />
+          <Stop offset="1" stopColor="#5FA884" />
+        </RadialGradient>
+      </Defs>
+      <Shadow rx={50} />
+      <Path d="M86 178 v8 M114 178 v8" stroke="#F2A31B" strokeWidth={5} strokeLinecap="round" />
+      <Path d="M48 54 L62 30 L76 50Z M152 54 L138 30 L124 50Z" fill="#5FA884" />
+      <Path d="M100 40 C146 40 164 74 162 112 C160 154 134 180 100 180 C66 180 40 154 38 112 C36 74 54 40 100 40Z" fill="url(#ofur)" stroke="#4E8F6F" strokeWidth={2} />
+      <Ellipse cx={100} cy={146} rx={34} ry={30} fill="#E9F6EE" />
+      <Path d="M84 138 q4 4 8 0 M96 148 q4 4 8 0 M108 138 q4 4 8 0 M90 158 q4 4 8 0 M102 158 q4 4 8 0" stroke="#9BD3B5" strokeWidth={2.5} fill="none" strokeLinecap="round" />
+      <Circle cx={76} cy={90} r={22} fill="#FFFFFF" />
+      <Circle cx={124} cy={90} r={22} fill="#FFFFFF" />
+      <Path d="M40 112 C24 124 26 150 44 160 C52 144 52 128 40 112Z M160 112 C176 124 174 150 156 160 C148 144 148 128 160 112Z" fill="#4E8F6F" />
+      <Eyes x1={76} x2={124} y={90} mood={mood} blink={blink} r={12} />
+      {mood !== 'cheer' && (
+        <G stroke="#2A2F3A" strokeWidth={3} fill="none">
+          <Circle cx={76} cy={90} r={23} />
+          <Circle cx={124} cy={90} r={23} />
+          <Path d="M99 90 h2" />
+        </G>
+      )}
+      <Path d="M93 108 L100 120 L107 108 Q100 103 93 108Z" fill="#F7B044" />
+      <Ellipse cx={58} cy={116} rx={8} ry={5} fill="#FF9FB3" opacity={0.5} />
+      <Ellipse cx={142} cy={116} rx={8} ry={5} fill="#FF9FB3" opacity={0.5} />
+    </Svg>
+  );
+}

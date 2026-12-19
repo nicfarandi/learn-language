@@ -21,7 +21,7 @@ export function WordIcon({ wordId, size, ink, backdrop }: { wordId: string; size
   if (key.startsWith('num:')) {
     const n = key.slice(4);
     art = (
-      <SvgText x={50} y={66} fontSize={n.length > 1 ? 44 : 52} fontFamily={fonts.title} fontWeight="600" fill={ink} textAnchor="middle">{n}</SvgText>
+      <SvgText x={50} y={66} fontSize={n.length > 3 ? 30 : n.length > 2 ? 37 : n.length > 1 ? 46 : 52} fontFamily={fonts.title} fontWeight="600" fill={ink} textAnchor="middle">{n}</SvgText>
     );
   } else if (key.startsWith('sw:')) {
     art = <Circle cx={50} cy={50} r={26} fill={key.slice(3)} stroke={ink} strokeWidth={2.5} />;

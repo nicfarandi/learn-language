@@ -1,0 +1,853 @@
+{
+  "id": "u14",
+  "number": 14,
+  "title": "Want, can, must",
+  "summary": "Say what you want, what you can do and what you must do. Put a second verb after vouloir, pouvoir or devoir, such as je veux manger.",
+  "canDo": [
+    "Say what you want, offer something politely and ask someone what they want, such as Tu veux un café ?",
+    "Ask if you may do something and ask for help, such as Je peux entrer ? or Vous pouvez aider Léa ?",
+    "Say what you must do, and that one must or one needs something: Il faut partir, Il faut une clé.",
+    "Say what you know how to do, such as Je sais nager, and add a second verb after vouloir or pouvoir, such as Je veux manger."
+  ],
+  "lessons": [
+    {
+      "id": "u14-l1",
+      "title": "To want",
+      "goal": "Say what you want, ask what someone wants, and say you want nothing.",
+      "notes": [
+        {
+          "id": "u14-l1-n1",
+          "title": "Vouloir: to want",
+          "body": "**Vouloir** (to want) is irregular. Its stem is *veu-* for *je, tu, il* and *ils*, but *voul-* for *nous* and *vous*: *je veux*, *nous voulons*. For a polite request in a shop, say *je voudrais* (I would like), which is softer than *je veux*.",
+          "examples": [
+            {
+              "fr": "Tu veux du pain ?",
+              "en": "Do you want some bread?"
+            },
+            {
+              "fr": "Nous voulons une table, monsieur.",
+              "en": "We want a table, sir."
+            },
+            {
+              "fr": "Ils veulent des chaises, madame.",
+              "en": "They want some chairs, madam."
+            }
+          ]
+        },
+        {
+          "id": "u14-l1-n2",
+          "title": "Quelque chose and rien",
+          "body": "**Quelque chose** means *something*. **Rien** means *nothing*. To say you want nothing, wrap the verb like *ne … pas*: *je ne veux rien*. Never add *pas* with *rien*.",
+          "examples": [
+            {
+              "fr": "Tu veux quelque chose, Paul ?",
+              "en": "Do you want something, Paul?"
+            },
+            {
+              "fr": "Non, je ne veux rien, merci.",
+              "en": "No, I want nothing, thanks."
+            },
+            {
+              "fr": "Vous voulez quelque chose, madame ?",
+              "en": "Would you like something, madam?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u14-l1-w1",
+          "fr": "vouloir",
+          "en": "to want",
+          "tip": "Irregular. The stem changes: je veux, nous voulons."
+        },
+        {
+          "id": "u14-l1-w2",
+          "fr": "je veux",
+          "en": "I want",
+          "tip": "Tu veux = you want (one friend)."
+        },
+        {
+          "id": "u14-l1-w3",
+          "fr": "ils veulent",
+          "en": "they want",
+          "tip": "Spelled veulent, with an e after the u."
+        },
+        {
+          "id": "u14-l1-w4",
+          "fr": "quelque chose",
+          "en": "something"
+        },
+        {
+          "id": "u14-l1-w5",
+          "fr": "rien",
+          "en": "nothing",
+          "tip": "Use with ne: je ne veux rien."
+        },
+        {
+          "id": "u14-l1-w6",
+          "fr": "qu'est-ce que tu veux ?",
+          "en": "what do you want?"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u14-l1-s1",
+          "fr": "Je veux un café, s'il vous plaît.",
+          "en": "I want a coffee, please.",
+          "note": "u14-l1-n1"
+        },
+        {
+          "id": "u14-l1-s2",
+          "fr": "Tu veux du pain ?",
+          "en": "Do you want some bread?",
+          "note": "u14-l1-n1"
+        },
+        {
+          "id": "u14-l1-s3",
+          "fr": "Il veut un thé, madame.",
+          "en": "He wants a tea, madam.",
+          "note": "u14-l1-n1"
+        },
+        {
+          "id": "u14-l1-s4",
+          "fr": "Nous voulons une table, monsieur.",
+          "en": "We want a table, sir.",
+          "note": "u14-l1-n1"
+        },
+        {
+          "id": "u14-l1-s5",
+          "fr": "Vous voulez quelque chose, madame ?",
+          "en": "Would you like something, madam?",
+          "note": "u14-l1-n2"
+        },
+        {
+          "id": "u14-l1-s6",
+          "fr": "Non, je ne veux rien, merci.",
+          "en": "No, I want nothing, thanks.",
+          "note": "u14-l1-n2"
+        },
+        {
+          "id": "u14-l1-s7",
+          "fr": "Ils veulent des chaises, monsieur.",
+          "en": "They want some chairs, sir.",
+          "note": "u14-l1-n1"
+        },
+        {
+          "id": "u14-l1-s8",
+          "fr": "Je voudrais un croissant, s'il vous plaît.",
+          "en": "I would like a croissant, please.",
+          "note": "u14-l1-n1"
+        },
+        {
+          "id": "u14-l1-s9",
+          "fr": "Tu veux quelque chose, Paul ?",
+          "en": "Do you want something, Paul?",
+          "note": "u14-l1-n2"
+        },
+        {
+          "id": "u14-l1-s10",
+          "fr": "Qu'est-ce que tu veux, Paul ?",
+          "en": "What do you want, Paul?",
+          "note": "u14-l1-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u14-l1-g1",
+          "prompt": "Tu ___ du pain ?",
+          "en": "Do you want some bread?",
+          "answer": "veux",
+          "options": [
+            "veux",
+            "voulez"
+          ],
+          "why": "u14-l1-n1"
+        },
+        {
+          "id": "u14-l1-g2",
+          "prompt": "Nous ___ une table, monsieur.",
+          "en": "We want a table, sir.",
+          "answer": "voulons",
+          "options": [
+            "voulons",
+            "voulez"
+          ],
+          "why": "u14-l1-n1"
+        },
+        {
+          "id": "u14-l1-g3",
+          "prompt": "Ils ___ des chaises, madame.",
+          "en": "They want some chairs, madam.",
+          "answer": "veulent",
+          "options": [
+            "veulent",
+            "voulent"
+          ],
+          "why": "u14-l1-n1"
+        },
+        {
+          "id": "u14-l1-g4",
+          "prompt": "Je ne veux ___, merci.",
+          "en": "I want nothing, thanks.",
+          "answer": "rien",
+          "options": [
+            "rien",
+            "quelque chose"
+          ],
+          "why": "u14-l1-n2"
+        },
+        {
+          "id": "u14-l1-g5",
+          "prompt": "Vous voulez ___, madame ?",
+          "en": "Would you like something, madam?",
+          "answer": "quelque chose",
+          "options": [
+            "quelque chose",
+            "rien"
+          ],
+          "why": "u14-l1-n2"
+        },
+        {
+          "id": "u14-l1-g6",
+          "prompt": "Je ___ un thé, s'il vous plaît.",
+          "en": "I would like a tea, please.",
+          "answer": "voudrais",
+          "options": [
+            "voudrais",
+            "veux"
+          ],
+          "why": "u14-l1-n1"
+        }
+      ]
+    },
+    {
+      "id": "u14-l2",
+      "title": "Can",
+      "goal": "Ask if you can do something, offer help and ask for help.",
+      "notes": [
+        {
+          "id": "u14-l2-n1",
+          "title": "Pouvoir: can, be able to",
+          "body": "**Pouvoir** means *can* or *to be able to*. The stem is *peu-* for *je, tu* and *ils*, *peut* for *il*, and *pouv-* for *nous* and *vous*: *je peux*, *il peut*, *nous pouvons*. The verb after it stays in its basic form: *je peux entrer* (I can come in).",
+          "examples": [
+            {
+              "fr": "Tu peux aider Léa ?",
+              "en": "Can you help Léa?"
+            },
+            {
+              "fr": "Vous pouvez ouvrir la fenêtre ?",
+              "en": "Can you open the window?"
+            },
+            {
+              "fr": "Ils peuvent ouvrir la porte.",
+              "en": "They can open the door."
+            }
+          ]
+        },
+        {
+          "id": "u14-l2-n2",
+          "title": "Can I? Can you? Can we?",
+          "body": "Ask for permission with **Je peux … ?** (Can I…?). Ask for help with **Tu peux … ?** or **vous pouvez … ?** (Can you…?). For *can we*, say **on peut** (we can). Raise your voice at the end of the question.",
+          "examples": [
+            {
+              "fr": "Je peux entrer, madame ?",
+              "en": "Can I come in, madam?"
+            },
+            {
+              "fr": "Vous pouvez entrer, monsieur.",
+              "en": "You can come in, sir."
+            },
+            {
+              "fr": "On peut entrer ?",
+              "en": "Can we come in?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u14-l2-w1",
+          "fr": "pouvoir",
+          "en": "to be able to / can",
+          "tip": "Irregular. The stem changes: je peux, nous pouvons."
+        },
+        {
+          "id": "u14-l2-w2",
+          "fr": "je peux",
+          "en": "I can",
+          "tip": "Je peux … ? = Can I…?"
+        },
+        {
+          "id": "u14-l2-w3",
+          "fr": "ils peuvent",
+          "en": "they can"
+        },
+        {
+          "id": "u14-l2-w4",
+          "fr": "aider",
+          "en": "to help",
+          "tip": "Je peux aider = I can help."
+        },
+        {
+          "id": "u14-l2-w5",
+          "fr": "entrer",
+          "en": "to come in / to go in",
+          "tip": "Used for a room, a house or a building."
+        },
+        {
+          "id": "u14-l2-w6",
+          "fr": "ouvrir",
+          "en": "to open"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u14-l2-s1",
+          "fr": "Je peux entrer, madame ?",
+          "en": "Can I come in, madam?",
+          "note": "u14-l2-n2"
+        },
+        {
+          "id": "u14-l2-s2",
+          "fr": "Tu peux aider Léa ?",
+          "en": "Can you help Léa?",
+          "note": "u14-l2-n1"
+        },
+        {
+          "id": "u14-l2-s3",
+          "fr": "Vous pouvez ouvrir la fenêtre ?",
+          "en": "Can you open the window?",
+          "note": "u14-l2-n1"
+        },
+        {
+          "id": "u14-l2-s4",
+          "fr": "Nous pouvons aider Marc.",
+          "en": "We can help Marc.",
+          "note": "u14-l2-n1"
+        },
+        {
+          "id": "u14-l2-s5",
+          "fr": "Ils peuvent ouvrir la porte.",
+          "en": "They can open the door.",
+          "note": "u14-l2-n1"
+        },
+        {
+          "id": "u14-l2-s6",
+          "fr": "Je ne peux pas ouvrir la porte.",
+          "en": "I can't open the door.",
+          "note": "u14-l2-n1"
+        },
+        {
+          "id": "u14-l2-s7",
+          "fr": "Vous pouvez entrer, monsieur.",
+          "en": "You can come in, sir.",
+          "note": "u14-l2-n2"
+        },
+        {
+          "id": "u14-l2-s8",
+          "fr": "Tu peux parler français ?",
+          "en": "Can you speak French?",
+          "note": "u14-l2-n1"
+        },
+        {
+          "id": "u14-l2-s9",
+          "fr": "Je peux aider, monsieur ?",
+          "en": "Can I help, sir?",
+          "note": "u14-l2-n2"
+        },
+        {
+          "id": "u14-l2-s10",
+          "fr": "On peut entrer ?",
+          "en": "Can we come in?",
+          "note": "u14-l2-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u14-l2-g1",
+          "prompt": "Je ___ entrer, madame ?",
+          "en": "Can I come in, madam?",
+          "answer": "peux",
+          "options": [
+            "peux",
+            "veux"
+          ],
+          "why": "u14-l2-n2"
+        },
+        {
+          "id": "u14-l2-g2",
+          "prompt": "Il ___ ouvrir la porte.",
+          "en": "He can open the door.",
+          "answer": "peut",
+          "options": [
+            "peut",
+            "peuvent"
+          ],
+          "why": "u14-l2-n1"
+        },
+        {
+          "id": "u14-l2-g3",
+          "prompt": "Nous ___ aider Marc.",
+          "en": "We can help Marc.",
+          "answer": "pouvons",
+          "options": [
+            "pouvons",
+            "pouvez"
+          ],
+          "why": "u14-l2-n1"
+        },
+        {
+          "id": "u14-l2-g4",
+          "prompt": "Vous ___ ouvrir la fenêtre ?",
+          "en": "Can you open the window?",
+          "answer": "pouvez",
+          "options": [
+            "pouvez",
+            "pouvons"
+          ],
+          "why": "u14-l2-n1"
+        },
+        {
+          "id": "u14-l2-g5",
+          "prompt": "Ils ___ entrer.",
+          "en": "They can come in.",
+          "answer": "peuvent",
+          "options": [
+            "peuvent",
+            "peut"
+          ],
+          "why": "u14-l2-n1"
+        },
+        {
+          "id": "u14-l2-g6",
+          "prompt": "Je ne ___ pas aider.",
+          "en": "I can't help.",
+          "answer": "peux",
+          "options": [
+            "peux",
+            "veux"
+          ],
+          "why": "u14-l2-n1"
+        }
+      ]
+    },
+    {
+      "id": "u14-l3",
+      "title": "Must",
+      "goal": "Say what you must do, and say that one must do or needs something.",
+      "notes": [
+        {
+          "id": "u14-l3-n1",
+          "title": "Devoir: must, have to",
+          "body": "**Devoir** means *must* or *to have to*. It is irregular: *je dois*, *tu dois*, *il doit*, *nous devons*, *vous devez*, *ils doivent*. The verb after it stays in its basic form: *je dois partir* (I must leave).",
+          "examples": [
+            {
+              "fr": "Je dois partir, madame.",
+              "en": "I must leave, madam."
+            },
+            {
+              "fr": "Nous devons rester ici.",
+              "en": "We have to stay here."
+            },
+            {
+              "fr": "Ils doivent partir à huit heures.",
+              "en": "They have to leave at eight o'clock."
+            }
+          ]
+        },
+        {
+          "id": "u14-l3-n2",
+          "title": "Il faut: one must, you need",
+          "body": "**Il faut** never changes and has no subject, like *il y a*. Before a verb it means *one must* or *it is necessary*: *il faut partir*. Before a noun it means *you need*: *il faut un stylo*.",
+          "examples": [
+            {
+              "fr": "Il faut partir, Paul.",
+              "en": "We have to leave, Paul."
+            },
+            {
+              "fr": "Il faut une clé, monsieur.",
+              "en": "You need a key, sir."
+            },
+            {
+              "fr": "Il faut manger, madame.",
+              "en": "One must eat, madam."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u14-l3-w1",
+          "fr": "devoir",
+          "en": "to have to / must",
+          "tip": "Irregular. The stem changes: je dois, nous devons."
+        },
+        {
+          "id": "u14-l3-w2",
+          "fr": "je dois",
+          "en": "I must",
+          "tip": "Vous devez = you must (polite)."
+        },
+        {
+          "id": "u14-l3-w3",
+          "fr": "ils doivent",
+          "en": "they must",
+          "tip": "Spelled doivent."
+        },
+        {
+          "id": "u14-l3-w4",
+          "fr": "il faut",
+          "en": "one must / you need",
+          "tip": "Never changes. Il faut partir, il faut un stylo."
+        },
+        {
+          "id": "u14-l3-w5",
+          "fr": "partir",
+          "en": "to leave",
+          "tip": "Je pars, il part, nous partons."
+        },
+        {
+          "id": "u14-l3-w6",
+          "fr": "rester",
+          "en": "to stay",
+          "tip": "Je reste, tu restes, nous restons."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u14-l3-s1",
+          "fr": "Je dois partir, madame.",
+          "en": "I must leave, madam.",
+          "note": "u14-l3-n1"
+        },
+        {
+          "id": "u14-l3-s2",
+          "fr": "Tu dois rester ici ?",
+          "en": "Do you have to stay here?",
+          "note": "u14-l3-n1"
+        },
+        {
+          "id": "u14-l3-s3",
+          "fr": "Il doit partir demain.",
+          "en": "He has to leave tomorrow.",
+          "note": "u14-l3-n1"
+        },
+        {
+          "id": "u14-l3-s4",
+          "fr": "Nous devons rester ici.",
+          "en": "We have to stay here.",
+          "note": "u14-l3-n1"
+        },
+        {
+          "id": "u14-l3-s5",
+          "fr": "Il faut partir, Paul.",
+          "en": "We have to leave, Paul.",
+          "note": "u14-l3-n2"
+        },
+        {
+          "id": "u14-l3-s6",
+          "fr": "Il faut une clé, monsieur.",
+          "en": "You need a key, sir.",
+          "note": "u14-l3-n2"
+        },
+        {
+          "id": "u14-l3-s7",
+          "fr": "Vous devez manger, madame.",
+          "en": "You must eat, madam.",
+          "note": "u14-l3-n1"
+        },
+        {
+          "id": "u14-l3-s8",
+          "fr": "Ils doivent partir à huit heures.",
+          "en": "They have to leave at eight o'clock.",
+          "note": "u14-l3-n1"
+        },
+        {
+          "id": "u14-l3-s9",
+          "fr": "Je reste ici ce soir.",
+          "en": "I am staying here tonight."
+        },
+        {
+          "id": "u14-l3-s10",
+          "fr": "Tu dois partir ce soir ?",
+          "en": "Do you have to leave tonight?"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u14-l3-g1",
+          "prompt": "Je ___ partir, madame.",
+          "en": "I must leave, madam.",
+          "answer": "dois",
+          "options": [
+            "dois",
+            "veux"
+          ],
+          "why": "u14-l3-n1"
+        },
+        {
+          "id": "u14-l3-g2",
+          "prompt": "Il ___ rester ici.",
+          "en": "He has to stay here.",
+          "answer": "doit",
+          "options": [
+            "doit",
+            "doivent"
+          ],
+          "why": "u14-l3-n1"
+        },
+        {
+          "id": "u14-l3-g3",
+          "prompt": "Nous ___ partir ce soir.",
+          "en": "We have to leave tonight.",
+          "answer": "devons",
+          "options": [
+            "devons",
+            "devez"
+          ],
+          "why": "u14-l3-n1"
+        },
+        {
+          "id": "u14-l3-g4",
+          "prompt": "___ un stylo, monsieur.",
+          "en": "You need a pen, sir.",
+          "answer": "Il faut",
+          "options": [
+            "Il faut",
+            "Il doit"
+          ],
+          "why": "u14-l3-n2"
+        },
+        {
+          "id": "u14-l3-g5",
+          "prompt": "Ils ___ partir demain.",
+          "en": "They must leave tomorrow.",
+          "answer": "doivent",
+          "options": [
+            "doivent",
+            "doit"
+          ],
+          "why": "u14-l3-n1"
+        },
+        {
+          "id": "u14-l3-g6",
+          "prompt": "Vous ___ manger, madame.",
+          "en": "You must eat, madam.",
+          "answer": "devez",
+          "options": [
+            "devez",
+            "dois"
+          ],
+          "why": "u14-l3-n1"
+        }
+      ]
+    },
+    {
+      "id": "u14-l4",
+      "title": "Verb + verb",
+      "goal": "Put a second verb after another verb, and say what you know how to do.",
+      "notes": [
+        {
+          "id": "u14-l4-n1",
+          "title": "Two verbs together",
+          "body": "When two verbs come together, the first one changes and the second stays in its basic form (the infinitive). This works after *vouloir*, *pouvoir*, *devoir* and *savoir*: *je veux manger*, *je peux entrer*, *je dois partir*, *je sais nager*.",
+          "examples": [
+            {
+              "fr": "Je veux manger ici.",
+              "en": "I want to eat here."
+            },
+            {
+              "fr": "Tu veux rester avec moi ?",
+              "en": "Do you want to stay with me?"
+            },
+            {
+              "fr": "Il veut conduire la voiture.",
+              "en": "He wants to drive the car."
+            }
+          ]
+        },
+        {
+          "id": "u14-l4-n2",
+          "title": "Savoir: to know how to",
+          "body": "**Savoir** means *to know a fact*, or *to know how to do something you learned*: *je sais nager* (I know how to swim). Forms: *je sais, tu sais, il sait, nous savons, vous savez, ils savent*. Use **je ne sais pas** for *I don't know*. For *is it possible*, use *pouvoir* instead.",
+          "examples": [
+            {
+              "fr": "Tu sais nager, Paul ?",
+              "en": "Do you know how to swim, Paul?"
+            },
+            {
+              "fr": "Elle sait conduire.",
+              "en": "She knows how to drive."
+            },
+            {
+              "fr": "Je ne sais pas, madame.",
+              "en": "I don't know, madam."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u14-l4-w1",
+          "fr": "savoir",
+          "en": "to know / to know how to",
+          "tip": "Irregular. Je sais, nous savons."
+        },
+        {
+          "id": "u14-l4-w2",
+          "fr": "je sais",
+          "en": "I know / I know how to"
+        },
+        {
+          "id": "u14-l4-w3",
+          "fr": "je ne sais pas",
+          "en": "I don't know",
+          "tip": "Very common. Say it to start a reply."
+        },
+        {
+          "id": "u14-l4-w4",
+          "fr": "nager",
+          "en": "to swim",
+          "tip": "Nous nageons, with an e after the g."
+        },
+        {
+          "id": "u14-l4-w5",
+          "fr": "conduire",
+          "en": "to drive",
+          "tip": "Je conduis, il conduit."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u14-l4-s1",
+          "fr": "Je veux manger ici.",
+          "en": "I want to eat here.",
+          "note": "u14-l4-n1"
+        },
+        {
+          "id": "u14-l4-s2",
+          "fr": "Tu sais nager, Paul ?",
+          "en": "Do you know how to swim, Paul?",
+          "note": "u14-l4-n2"
+        },
+        {
+          "id": "u14-l4-s3",
+          "fr": "Je sais nager, madame.",
+          "en": "I know how to swim, madam.",
+          "note": "u14-l4-n2"
+        },
+        {
+          "id": "u14-l4-s4",
+          "fr": "Elle sait conduire.",
+          "en": "She knows how to drive.",
+          "note": "u14-l4-n2"
+        },
+        {
+          "id": "u14-l4-s5",
+          "fr": "Vous savez conduire, monsieur ?",
+          "en": "Do you know how to drive, sir?",
+          "note": "u14-l4-n2"
+        },
+        {
+          "id": "u14-l4-s6",
+          "fr": "Je ne sais pas, madame.",
+          "en": "I don't know, madam.",
+          "note": "u14-l4-n2"
+        },
+        {
+          "id": "u14-l4-s7",
+          "fr": "Il veut conduire la voiture.",
+          "en": "He wants to drive the car.",
+          "note": "u14-l4-n1"
+        },
+        {
+          "id": "u14-l4-s8",
+          "fr": "Nous voulons aller au parc.",
+          "en": "We want to go to the park.",
+          "note": "u14-l4-n1"
+        },
+        {
+          "id": "u14-l4-s9",
+          "fr": "Ils peuvent nager ici ?",
+          "en": "Can they swim here?",
+          "note": "u14-l4-n1"
+        },
+        {
+          "id": "u14-l4-s10",
+          "fr": "Tu veux rester avec moi ?",
+          "en": "Do you want to stay with me?",
+          "note": "u14-l4-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u14-l4-g1",
+          "prompt": "Il ___ conduire la voiture.",
+          "en": "He knows how to drive the car.",
+          "answer": "sait",
+          "options": [
+            "sait",
+            "veut"
+          ],
+          "why": "u14-l4-n2"
+        },
+        {
+          "id": "u14-l4-g2",
+          "prompt": "Tu ___ nager ?",
+          "en": "Do you know how to swim?",
+          "answer": "sais",
+          "options": [
+            "sais",
+            "savez"
+          ],
+          "why": "u14-l4-n2"
+        },
+        {
+          "id": "u14-l4-g3",
+          "prompt": "Je veux ___ ici.",
+          "en": "I want to eat here.",
+          "answer": "manger",
+          "options": [
+            "manger",
+            "mange"
+          ],
+          "why": "u14-l4-n1"
+        },
+        {
+          "id": "u14-l4-g4",
+          "prompt": "Vous ___ conduire, madame ?",
+          "en": "Do you know how to drive, madam?",
+          "answer": "savez",
+          "options": [
+            "savez",
+            "sais"
+          ],
+          "why": "u14-l4-n2"
+        },
+        {
+          "id": "u14-l4-g5",
+          "prompt": "Ils veulent ___ au parc.",
+          "en": "They want to go to the park.",
+          "answer": "aller",
+          "options": [
+            "aller",
+            "vont"
+          ],
+          "why": "u14-l4-n1"
+        },
+        {
+          "id": "u14-l4-g6",
+          "prompt": "Je ne ___ pas, madame.",
+          "en": "I don't know, madam.",
+          "answer": "sais",
+          "options": [
+            "sais",
+            "suis"
+          ],
+          "why": "u14-l4-n2"
+        }
+      ]
+    }
+  ]
+}

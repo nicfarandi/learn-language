@@ -114,6 +114,8 @@ export const fonts = {
   bold: 'Nunito_800ExtraBold',
   title: 'Fredoka_600SemiBold',
   titleMedium: 'Fredoka_500Medium',
+  /** IPA needs the system font: the app fonts lack symbols like ɑ̃ and ɥ. */
+  ipa: undefined as string | undefined,
 };
 export const touchTarget = Math.max(48, sz(48));
 

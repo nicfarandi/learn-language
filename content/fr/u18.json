@@ -1,0 +1,843 @@
+{
+  "id": "u18",
+  "number": 18,
+  "title": "My daily routine",
+  "summary": "Talk about your day, from getting up and getting dressed to going to bed, with reflexive verbs such as je me lève. Say when you do things with à huit heures, and finish with a test on Units 13 to 18.",
+  "canDo": [
+    "Say what you do to yourself in the morning, such as Je me lève tôt, Je me lave and Elle s'habille.",
+    "Give the times of your day, such as Je prends le petit-déjeuner à huit heures and Je me couche à minuit.",
+    "Say what you do not do, such as Je ne me dépêche pas and Il ne se repose jamais.",
+    "Talk about your weekend and your day in short sentences, such as Le week-end, je me promène and Quelle belle journée !"
+  ],
+  "lessons": [
+    {
+      "id": "u18-l1",
+      "title": "Getting ready",
+      "goal": "Say the morning actions that use a small word for myself, such as je me lève and je me lave.",
+      "notes": [
+        {
+          "id": "u18-l1-n1",
+          "title": "Verbs with a small 'myself' word",
+          "body": "Some verbs take a small word meaning *myself* in front of the verb: **me**, **te**, **se**, **nous** or **vous**. For *je*, *tu* and *il* or *elle*, the word is **me**, **te** or **se**. Before a vowel, **me** and **te** become **m'** and **t'**, and **se** becomes **s'**. You already know this pattern from *je m'appelle*.",
+          "examples": [
+            {
+              "fr": "Je me lève tôt, madame.",
+              "en": "I get up early, madam."
+            },
+            {
+              "fr": "Elle s'habille le matin.",
+              "en": "She gets dressed in the morning."
+            },
+            {
+              "fr": "Tu te lèves tard, Paul ?",
+              "en": "Do you get up late, Paul?"
+            }
+          ]
+        },
+        {
+          "id": "u18-l1-n2",
+          "title": "The small word changes with the person",
+          "body": "Keep the normal ending of the verb and change the small word: **je me**, **tu te**, **il / elle se**, **nous nous**, **vous vous**, **ils / elles se**. Some verbs also change their spelling, such as *se lever* (to get up), which has an accent in *je me lève* and *ils se lèvent*. Learn each verb with **se** first, like *se laver* (to wash oneself).",
+          "examples": [
+            {
+              "fr": "Nous nous lavons les mains.",
+              "en": "We wash our hands."
+            },
+            {
+              "fr": "Ils se lèvent tard.",
+              "en": "They get up late."
+            },
+            {
+              "fr": "Vous vous réveillez tôt, madame.",
+              "en": "You wake up early, madam."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u18-l1-w1",
+          "fr": "se lever",
+          "en": "to get up",
+          "tip": "Je me lève = I get up. Accent: lève, lèves, lèvent."
+        },
+        {
+          "id": "u18-l1-w2",
+          "fr": "se réveiller",
+          "en": "to wake up",
+          "tip": "Je me réveille = I wake up."
+        },
+        {
+          "id": "u18-l1-w3",
+          "fr": "se laver",
+          "en": "to wash (oneself)",
+          "tip": "Se laver les mains = to wash your hands."
+        },
+        {
+          "id": "u18-l1-w4",
+          "fr": "s'habiller",
+          "en": "to get dressed",
+          "tip": "Il s'habille = he gets dressed."
+        },
+        {
+          "id": "u18-l1-w5",
+          "fr": "se doucher",
+          "en": "to have a shower",
+          "tip": "Je me douche = I have a shower."
+        },
+        {
+          "id": "u18-l1-w6",
+          "fr": "se brosser les dents",
+          "en": "to brush your teeth",
+          "tip": "Je me brosse les dents = I brush my teeth."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u18-l1-s1",
+          "fr": "Je me lève tôt, madame.",
+          "en": "I get up early, madam.",
+          "note": "u18-l1-n1"
+        },
+        {
+          "id": "u18-l1-s2",
+          "fr": "Tu te réveilles tôt, Paul ?",
+          "en": "Do you wake up early, Paul?",
+          "note": "u18-l1-n1"
+        },
+        {
+          "id": "u18-l1-s3",
+          "fr": "Il se lave les mains.",
+          "en": "He washes his hands.",
+          "note": "u18-l1-n2"
+        },
+        {
+          "id": "u18-l1-s4",
+          "fr": "Elle s'habille le matin.",
+          "en": "She gets dressed in the morning.",
+          "note": "u18-l1-n1"
+        },
+        {
+          "id": "u18-l1-s5",
+          "fr": "Je me douche le matin.",
+          "en": "I have a shower in the morning.",
+          "note": "u18-l1-n1"
+        },
+        {
+          "id": "u18-l1-s6",
+          "fr": "Nous nous brossons les dents le soir.",
+          "en": "We brush our teeth in the evening.",
+          "note": "u18-l1-n2"
+        },
+        {
+          "id": "u18-l1-s7",
+          "fr": "Vous vous réveillez tôt, madame.",
+          "en": "You wake up early, madam.",
+          "note": "u18-l1-n2"
+        },
+        {
+          "id": "u18-l1-s8",
+          "fr": "Ils se lèvent tard.",
+          "en": "They get up late.",
+          "note": "u18-l1-n2"
+        },
+        {
+          "id": "u18-l1-s9",
+          "fr": "Je me lave et je m'habille.",
+          "en": "I wash and I get dressed.",
+          "note": "u18-l1-n1"
+        },
+        {
+          "id": "u18-l1-s10",
+          "fr": "Léa se douche le matin.",
+          "en": "Léa has a shower in the morning.",
+          "note": "u18-l1-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u18-l1-g1",
+          "prompt": "Je ___ lève tôt, madame.",
+          "en": "I get up early, madam.",
+          "answer": "me",
+          "options": [
+            "me",
+            "te"
+          ],
+          "why": "u18-l1-n1"
+        },
+        {
+          "id": "u18-l1-g2",
+          "prompt": "Tu ___ lèves tard, Paul ?",
+          "en": "Do you get up late, Paul?",
+          "answer": "te",
+          "options": [
+            "te",
+            "me"
+          ],
+          "why": "u18-l1-n1"
+        },
+        {
+          "id": "u18-l1-g3",
+          "prompt": "Il ___ lave le matin.",
+          "en": "He washes in the morning.",
+          "answer": "se",
+          "options": [
+            "se",
+            "me"
+          ],
+          "why": "u18-l1-n2"
+        },
+        {
+          "id": "u18-l1-g4",
+          "prompt": "Nous ___ lavons les mains.",
+          "en": "We wash our hands.",
+          "answer": "nous",
+          "options": [
+            "nous",
+            "vous"
+          ],
+          "why": "u18-l1-n2"
+        },
+        {
+          "id": "u18-l1-g5",
+          "prompt": "Ils ___ lèvent tard.",
+          "en": "They get up late.",
+          "answer": "se",
+          "options": [
+            "se",
+            "s'"
+          ],
+          "why": "u18-l1-n2"
+        },
+        {
+          "id": "u18-l1-g6",
+          "prompt": "Vous ___ réveillez tôt, madame.",
+          "en": "You wake up early, madam.",
+          "answer": "vous",
+          "options": [
+            "vous",
+            "nous"
+          ],
+          "why": "u18-l1-n2"
+        }
+      ]
+    },
+    {
+      "id": "u18-l2",
+      "title": "Morning to night",
+      "goal": "Give the times of your day, such as breakfast at eight o'clock and going to bed at midnight.",
+      "notes": [
+        {
+          "id": "u18-l2-n1",
+          "title": "Telling the time of your day",
+          "body": "Put **à** before a clock time to say *at* what time something happens: *à huit heures* (at eight o'clock), *à minuit* (at midnight). Use **tôt** (early) and **tard** (late) to say how early or late you do something.",
+          "examples": [
+            {
+              "fr": "Je me couche à minuit, madame.",
+              "en": "I go to bed at midnight, madam."
+            },
+            {
+              "fr": "Nous dînons à sept heures, Paul.",
+              "en": "We have dinner at seven, Paul."
+            },
+            {
+              "fr": "Je me couche tard, madame.",
+              "en": "I go to bed late, madam."
+            }
+          ]
+        },
+        {
+          "id": "u18-l2-n2",
+          "title": "Verbs for the day",
+          "body": "**Se coucher** (to go to bed) is reflexive: *je me couche*, *tu te couches*, *il se couche*, *nous nous couchons*. **Prendre** is irregular: *je prends*, *nous prenons*. **Déjeuner** (to have lunch) and **dîner** (to have dinner) are regular *-er* verbs: *je déjeune*, *nous dînons*.",
+          "examples": [
+            {
+              "fr": "Je prends le petit-déjeuner à huit heures.",
+              "en": "I have breakfast at eight o'clock."
+            },
+            {
+              "fr": "Nous déjeunons à midi, Paul.",
+              "en": "We have lunch at noon, Paul."
+            },
+            {
+              "fr": "Ils dînent à sept heures.",
+              "en": "They have dinner at seven."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u18-l2-w1",
+          "fr": "se coucher",
+          "en": "to go to bed",
+          "tip": "Je me couche = I go to bed."
+        },
+        {
+          "id": "u18-l2-w2",
+          "fr": "prendre le petit-déjeuner",
+          "en": "to have breakfast",
+          "tip": "Literally: to take breakfast."
+        },
+        {
+          "id": "u18-l2-w3",
+          "fr": "déjeuner",
+          "en": "to have lunch",
+          "tip": "Je déjeune à midi."
+        },
+        {
+          "id": "u18-l2-w4",
+          "fr": "dîner",
+          "en": "to have dinner",
+          "tip": "Sounds like \"dee-nay\"."
+        },
+        {
+          "id": "u18-l2-w5",
+          "fr": "à huit heures",
+          "en": "at eight o'clock",
+          "tip": "À + the hour + heure(s) for a time."
+        },
+        {
+          "id": "u18-l2-w6",
+          "fr": "à minuit",
+          "en": "at midnight",
+          "tip": "Minuit = midnight."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u18-l2-s1",
+          "fr": "Je me couche à minuit, madame.",
+          "en": "I go to bed at midnight, madam.",
+          "note": "u18-l2-n1"
+        },
+        {
+          "id": "u18-l2-s2",
+          "fr": "Je prends le petit-déjeuner à huit heures.",
+          "en": "I have breakfast at eight o'clock.",
+          "note": "u18-l2-n2"
+        },
+        {
+          "id": "u18-l2-s3",
+          "fr": "Nous déjeunons à midi, Paul.",
+          "en": "We have lunch at noon, Paul.",
+          "note": "u18-l2-n2"
+        },
+        {
+          "id": "u18-l2-s4",
+          "fr": "Je dîne à sept heures.",
+          "en": "I have dinner at seven.",
+          "note": "u18-l2-n2"
+        },
+        {
+          "id": "u18-l2-s5",
+          "fr": "Tu te couches tard, Léa ?",
+          "en": "Do you go to bed late, Léa?",
+          "note": "u18-l2-n1"
+        },
+        {
+          "id": "u18-l2-s6",
+          "fr": "Vous prenez le petit-déjeuner à huit heures, madame ?",
+          "en": "Do you have breakfast at eight o'clock, madam?",
+          "note": "u18-l2-n2"
+        },
+        {
+          "id": "u18-l2-s7",
+          "fr": "Ils dînent à sept heures.",
+          "en": "They have dinner at seven.",
+          "note": "u18-l2-n2"
+        },
+        {
+          "id": "u18-l2-s8",
+          "fr": "Il se couche à onze heures.",
+          "en": "He goes to bed at eleven o'clock.",
+          "note": "u18-l2-n1"
+        },
+        {
+          "id": "u18-l2-s9",
+          "fr": "Je dîne tard, Paul.",
+          "en": "I have dinner late, Paul.",
+          "note": "u18-l2-n1"
+        },
+        {
+          "id": "u18-l2-s10",
+          "fr": "Elles déjeunent à midi.",
+          "en": "They have lunch at noon.",
+          "note": "u18-l2-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u18-l2-g1",
+          "prompt": "Je me ___ à minuit, madame.",
+          "en": "I go to bed at midnight, madam.",
+          "answer": "couche",
+          "options": [
+            "couche",
+            "couches"
+          ],
+          "why": "u18-l2-n2"
+        },
+        {
+          "id": "u18-l2-g2",
+          "prompt": "Nous ___ à midi, Paul.",
+          "en": "We have lunch at noon, Paul.",
+          "answer": "déjeunons",
+          "options": [
+            "déjeunons",
+            "déjeunez"
+          ],
+          "why": "u18-l2-n2"
+        },
+        {
+          "id": "u18-l2-g3",
+          "prompt": "Je ___ le petit-déjeuner à huit heures.",
+          "en": "I have breakfast at eight o'clock.",
+          "answer": "prends",
+          "options": [
+            "prends",
+            "prend"
+          ],
+          "why": "u18-l2-n2"
+        },
+        {
+          "id": "u18-l2-g4",
+          "prompt": "Il se couche ___ onze heures.",
+          "en": "He goes to bed at eleven o'clock.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de"
+          ],
+          "why": "u18-l2-n1"
+        },
+        {
+          "id": "u18-l2-g5",
+          "prompt": "Ils ___ à sept heures, monsieur.",
+          "en": "They have dinner at seven, sir.",
+          "answer": "dînent",
+          "options": [
+            "dînent",
+            "dînons"
+          ],
+          "why": "u18-l2-n2"
+        },
+        {
+          "id": "u18-l2-g6",
+          "prompt": "Tu te couches ___, Léa ?",
+          "en": "Do you go to bed early, Léa?",
+          "answer": "tôt",
+          "options": [
+            "tôt",
+            "tard"
+          ],
+          "why": "u18-l2-n1"
+        }
+      ]
+    },
+    {
+      "id": "u18-l3",
+      "title": "Not with reflexives",
+      "goal": "Say what you do not do, and talk about your weekend.",
+      "notes": [
+        {
+          "id": "u18-l3-n1",
+          "title": "Ne … pas around a reflexive verb",
+          "body": "Put **ne** before the small word and **pas** after the verb: *je **ne** me lève **pas***. The small word stays with the verb, so *ne … pas* goes around both. *Ne* stays *ne* before **m'** or **s'** too.",
+          "examples": [
+            {
+              "fr": "Je ne me lève pas tôt, madame.",
+              "en": "I don't get up early, madam."
+            },
+            {
+              "fr": "Tu ne te reposes pas, Paul ?",
+              "en": "Aren't you resting, Paul?"
+            },
+            {
+              "fr": "Nous ne nous dépêchons pas.",
+              "en": "We are not hurrying."
+            }
+          ]
+        },
+        {
+          "id": "u18-l3-n2",
+          "title": "Le week-end and la journée",
+          "body": "**Le week-end** (no *à*) means *at the weekend* when you talk about what you often do: *le week-end, je me repose*. For this coming weekend, say *ce week-end*. **La journée** means *the day*: *quelle belle journée !* (what a lovely day!)",
+          "examples": [
+            {
+              "fr": "Le week-end, je me repose.",
+              "en": "At weekends, I rest."
+            },
+            {
+              "fr": "Ce week-end, je travaille, madame.",
+              "en": "This weekend, I'm working, madam."
+            },
+            {
+              "fr": "Quelle belle journée, Paul !",
+              "en": "What a lovely day, Paul!"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u18-l3-w1",
+          "fr": "se dépêcher",
+          "en": "to hurry",
+          "tip": "Je me dépêche = I'm hurrying."
+        },
+        {
+          "id": "u18-l3-w2",
+          "fr": "se reposer",
+          "en": "to rest",
+          "tip": "Je me repose = I rest."
+        },
+        {
+          "id": "u18-l3-w3",
+          "fr": "se promener",
+          "en": "to go for a walk",
+          "tip": "Je me promène au parc = I go for a walk in the park."
+        },
+        {
+          "id": "u18-l3-w4",
+          "fr": "le week-end",
+          "en": "weekend",
+          "tip": "Pronounced like \"wee-kend\"."
+        },
+        {
+          "id": "u18-l3-w5",
+          "fr": "la journée",
+          "en": "the day",
+          "tip": "A whole day, from morning to night."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u18-l3-s1",
+          "fr": "Je ne me lève pas tôt, madame.",
+          "en": "I don't get up early, madam.",
+          "note": "u18-l3-n1"
+        },
+        {
+          "id": "u18-l3-s2",
+          "fr": "Tu ne te reposes pas, Paul ?",
+          "en": "Aren't you resting, Paul?",
+          "note": "u18-l3-n1"
+        },
+        {
+          "id": "u18-l3-s3",
+          "fr": "Nous ne nous dépêchons pas.",
+          "en": "We are not hurrying.",
+          "note": "u18-l3-n1"
+        },
+        {
+          "id": "u18-l3-s4",
+          "fr": "Le week-end, je me promène.",
+          "en": "At weekends, I go for a walk.",
+          "note": "u18-l3-n2"
+        },
+        {
+          "id": "u18-l3-s5",
+          "fr": "Je me promène au parc, madame.",
+          "en": "I go for a walk in the park, madam."
+        },
+        {
+          "id": "u18-l3-s6",
+          "fr": "Ce week-end, je travaille, madame.",
+          "en": "This weekend, I'm working, madam.",
+          "note": "u18-l3-n2"
+        },
+        {
+          "id": "u18-l3-s7",
+          "fr": "Quelle belle journée, Paul !",
+          "en": "What a lovely day, Paul!",
+          "note": "u18-l3-n2"
+        },
+        {
+          "id": "u18-l3-s8",
+          "fr": "Je me dépêche, madame !",
+          "en": "I'm hurrying, madam!"
+        },
+        {
+          "id": "u18-l3-s9",
+          "fr": "Il ne se repose jamais.",
+          "en": "He never rests.",
+          "note": "u18-l3-n1"
+        },
+        {
+          "id": "u18-l3-s10",
+          "fr": "Vous vous promenez le week-end, madame ?",
+          "en": "Do you go for walks at the weekend, madam?",
+          "note": "u18-l3-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u18-l3-g1",
+          "prompt": "Tu ___ te reposes pas, Léa ?",
+          "en": "Aren't you resting, Léa?",
+          "answer": "ne",
+          "options": [
+            "ne",
+            "n'"
+          ],
+          "why": "u18-l3-n1"
+        },
+        {
+          "id": "u18-l3-g2",
+          "prompt": "Nous ne ___ dépêchons pas.",
+          "en": "We are not hurrying.",
+          "answer": "nous",
+          "options": [
+            "nous",
+            "vous"
+          ],
+          "why": "u18-l3-n1"
+        },
+        {
+          "id": "u18-l3-g3",
+          "prompt": "Le ___, je me repose.",
+          "en": "At weekends, I rest.",
+          "answer": "week-end",
+          "options": [
+            "week-end",
+            "matin"
+          ],
+          "why": "u18-l3-n2"
+        },
+        {
+          "id": "u18-l3-g4",
+          "prompt": "Quelle belle ___, Paul !",
+          "en": "What a lovely day, Paul!",
+          "answer": "journée",
+          "options": [
+            "journée",
+            "matin"
+          ],
+          "why": "u18-l3-n2"
+        },
+        {
+          "id": "u18-l3-g5",
+          "prompt": "Il ne se repose ___.",
+          "en": "He never rests.",
+          "answer": "jamais",
+          "options": [
+            "jamais",
+            "pas"
+          ],
+          "why": "u18-l3-n1"
+        }
+      ]
+    },
+    {
+      "id": "u18-l4",
+      "title": "Stage 2 test",
+      "goal": "Use the words of Units 13 to 18 to understand and write short everyday texts.",
+      "notes": [
+        {
+          "id": "u18-l4-n1",
+          "title": "Avoir or être?",
+          "body": "Feelings, age and pain use **avoir**: *j'ai faim*, *j'ai mal à la tête*. Being ill or tired uses **être**: *je suis malade*, *tu es fatigué*. Check which verb you need before you write.",
+          "examples": [
+            {
+              "fr": "J'ai faim, monsieur.",
+              "en": "I'm hungry, sir."
+            },
+            {
+              "fr": "Tu es malade, Paul ?",
+              "en": "Are you ill, Paul?"
+            },
+            {
+              "fr": "J'ai mal à la tête, madame.",
+              "en": "My head hurts, madam."
+            }
+          ]
+        },
+        {
+          "id": "u18-l4-n2",
+          "title": "Vouloir, pouvoir, devoir",
+          "body": "**Vouloir** (to want), **pouvoir** (can) and **devoir** (must) are followed by a noun, or by a second verb in its basic form: *je veux un billet*, *je peux prendre le train*, *je dois aller à la pharmacie*.",
+          "examples": [
+            {
+              "fr": "Vous voulez un café, madame ?",
+              "en": "Do you want a coffee, madam?"
+            },
+            {
+              "fr": "Ils peuvent entrer, monsieur.",
+              "en": "They can come in, sir."
+            },
+            {
+              "fr": "Nous devons partir, Paul.",
+              "en": "We must leave, Paul."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u18-l4-w1",
+          "fr": "un train",
+          "en": "train",
+          "tip": "Un train = a train. Le train = the train."
+        },
+        {
+          "id": "u18-l4-w2",
+          "fr": "un billet",
+          "en": "ticket",
+          "tip": "Un billet, s'il vous plaît = a ticket, please."
+        },
+        {
+          "id": "u18-l4-w3",
+          "fr": "à quelle heure",
+          "en": "at what time",
+          "tip": "Question: À quelle heure… ?"
+        },
+        {
+          "id": "u18-l4-w4",
+          "fr": "malade",
+          "en": "ill",
+          "tip": "The same for a man and a woman."
+        },
+        {
+          "id": "u18-l4-w5",
+          "fr": "la pharmacie",
+          "en": "pharmacy",
+          "tip": "Where you buy medicine."
+        },
+        {
+          "id": "u18-l4-w6",
+          "fr": "vouloir",
+          "en": "to want",
+          "tip": "Je veux = I want."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u18-l4-s1",
+          "fr": "Un billet, s'il vous plaît, madame.",
+          "en": "A ticket, please, madam."
+        },
+        {
+          "id": "u18-l4-s2",
+          "fr": "À quelle heure part le train ?",
+          "en": "At what time does the train leave?"
+        },
+        {
+          "id": "u18-l4-s3",
+          "fr": "Je veux un billet, madame.",
+          "en": "I want a ticket, madam.",
+          "note": "u18-l4-n2"
+        },
+        {
+          "id": "u18-l4-s4",
+          "fr": "Je peux prendre le train, Paul.",
+          "en": "I can take the train, Paul.",
+          "note": "u18-l4-n2"
+        },
+        {
+          "id": "u18-l4-s5",
+          "fr": "Je suis malade, monsieur.",
+          "en": "I'm ill, sir.",
+          "note": "u18-l4-n1"
+        },
+        {
+          "id": "u18-l4-s6",
+          "fr": "J'ai mal à la tête, madame.",
+          "en": "My head hurts, madam.",
+          "note": "u18-l4-n1"
+        },
+        {
+          "id": "u18-l4-s7",
+          "fr": "Je dois aller à la pharmacie.",
+          "en": "I have to go to the pharmacy.",
+          "note": "u18-l4-n2"
+        },
+        {
+          "id": "u18-l4-s8",
+          "fr": "La pharmacie est là, Léa.",
+          "en": "The pharmacy is there, Léa."
+        },
+        {
+          "id": "u18-l4-s9",
+          "fr": "Je me réveille à sept heures.",
+          "en": "I wake up at seven o'clock."
+        },
+        {
+          "id": "u18-l4-s10",
+          "fr": "Tu veux un café, Léa ?",
+          "en": "Do you want a coffee, Léa?",
+          "note": "u18-l4-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u18-l4-g1",
+          "prompt": "Je ___ prendre le train, Paul.",
+          "en": "I can take the train, Paul.",
+          "answer": "peux",
+          "options": [
+            "peux",
+            "veux"
+          ],
+          "why": "u18-l4-n2"
+        },
+        {
+          "id": "u18-l4-g2",
+          "prompt": "Je ___ un billet, madame.",
+          "en": "I want a ticket, madam.",
+          "answer": "veux",
+          "options": [
+            "veux",
+            "peux"
+          ],
+          "why": "u18-l4-n2"
+        },
+        {
+          "id": "u18-l4-g3",
+          "prompt": "Je ___ aller à la pharmacie.",
+          "en": "I have to go to the pharmacy.",
+          "answer": "dois",
+          "options": [
+            "dois",
+            "veux"
+          ],
+          "why": "u18-l4-n2"
+        },
+        {
+          "id": "u18-l4-g4",
+          "prompt": "J'ai ___ à la tête.",
+          "en": "My head hurts.",
+          "answer": "mal",
+          "options": [
+            "mal",
+            "malade"
+          ],
+          "why": "u18-l4-n1"
+        },
+        {
+          "id": "u18-l4-g5",
+          "prompt": "Je ___ malade, Léa.",
+          "en": "I am ill, Léa.",
+          "answer": "suis",
+          "options": [
+            "suis",
+            "ai"
+          ],
+          "why": "u18-l4-n1"
+        },
+        {
+          "id": "u18-l4-g6",
+          "prompt": "Tu ___ fatigué, Paul ?",
+          "en": "Are you tired, Paul?",
+          "answer": "es",
+          "options": [
+            "es",
+            "as"
+          ],
+          "why": "u18-l4-n1"
+        }
+      ]
+    }
+  ]
+}

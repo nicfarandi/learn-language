@@ -4,12 +4,12 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 import { Minou } from './Minou';
-import { Basile, Noisette, Plume } from './Neighbours';
+import { Basile, Capucine, Noisette, Olive, Plume } from './Neighbours';
 import type { Mood } from './moods';
 
 export type { Mood } from './moods';
-export type Who = 'minou' | 'noisette' | 'basile' | 'plume';
-const DRAWINGS = { minou: Minou, noisette: Noisette, basile: Basile, plume: Plume };
+export type Who = 'minou' | 'noisette' | 'basile' | 'plume' | 'capucine' | 'olive';
+const DRAWINGS = { minou: Minou, noisette: Noisette, basile: Basile, plume: Plume, capucine: Capucine, olive: Olive };
 
 /**
  * A character that is alive: breathes gently, blinks, jumps for joy on `cheer`, droops and shakes on `sad`,

@@ -1,0 +1,85 @@
+"""
+Writes content/fr/phonetics.json: the IPA pronunciation of every French text the app shows (words,
+examples, sentences, filled-in gaps), made with espeak-ng (apt-get install espeak-ng) and tidied for
+learners: no stress marks, liaison shown with ‿, "ɥ" in huit / nuit / suis. Entries in OVERRIDES win;
+add one whenever a transcription is wrong. Texts that espeak reads as English are listed so they get one.
+
+    python3 scripts/make_phonetics.py
+"""
+import json, os, re, subprocess, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from make_audio import spoken, texts  # noqa: E402  (same text list and word-list expansion as the audio)
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, 'content', 'fr', 'phonetics.json')
+
+# Checked by hand: whole texts espeak gets wrong.
+OVERRIDES = {}
+
+# English loanwords espeak reads in English: respelled so it reads them the French way.
+RESPELL = {'dos': 'dô', 'week-end': 'ouikènde', 'foot': 'foute', 'pull': 'pule', 'sport': 'spore', 'tennis': 'ténisse', 'sandwich': 'sandouitch'}
+
+
+# Words after which the "z" liaison is required. espeak also links after verbs and plural nouns
+# ("je voudrais‿un", "des sacs‿et"), which French speakers don't do, so those are dropped.
+Z_LIAISON = {'les', 'des', 'mes', 'tes', 'ses', 'ces', 'nous', 'vous', 'ils', 'elles', 'aux', 'deux', 'trois',
+             'six', 'dix', 'chez', 'quels', 'quelles', 'leurs', 'vos', 'nos'}
+VOWEL = 'aeiouyɛɔœøɑəɥ'
+
+
+def ipa(text):
+    out = subprocess.run(['espeak-ng', '-v', 'fr', '-q', '--ipa', text], capture_output=True, text=True, check=True).stdout
+    out = ' '.join(out.split())
+    out = out.replace('ˈ', '').replace('ˌ', '').replace('ː', '').replace('-z ', 'z ')
+    words = re.findall(r"[\w'’-]+", text.lower())
+    sounds = out.split(' ')
+    if len(words) == len(sounds):
+        for i in range(len(sounds) - 1):
+            src = re.sub(r"^.*['’]", '', words[i]).strip('-')
+            if sounds[i].endswith('z') and sounds[i + 1][:1] in VOWEL:
+                if src in Z_LIAISON:
+                    sounds[i] += '‿'
+                elif src.endswith(('s', 'x', 'z')):
+                    sounds[i] = sounds[i][:-1]
+        out = ' '.join(sounds).replace('‿ ', '‿')
+    else:
+        out = re.sub(r'z (?=[aeiouyɛɔœøɑə])', 'z‿', out)
+    out = out.replace('- ', ' ').replace('-', '')
+    out = re.sub(r'y(?=[iɛeaoɔ])', 'ɥ', out)          # yit → ɥit, syi → sɥi
+    return out.strip()
+
+
+def transcribe(text):
+    if text in OVERRIDES:
+        return OVERRIDES[text]
+    if '(' in text:
+        # "français(e)" → both forms, each transcribed: "fʁɑ̃sɛ, fʁɑ̃sɛz".
+        masc = re.sub(r'\((\w+)\)', '', text)
+        fem = re.sub(r'(\w+)\((\w+)\)', lambda m: m[1] + m[2], text)
+        return f'{transcribe(masc)}, {transcribe(fem)}'
+    say = spoken(text)
+    for word, respelt in RESPELL.items():
+        say = re.sub(rf'\b{word}\b', respelt, say, flags=re.IGNORECASE)
+    # Keep word-list commas: "grand, grande" → "ɡʁɑ̃, ɡʁɑ̃d".
+    return ', '.join(ipa(part) for part in say.split(', ') if part.strip())
+
+
+def main():
+    result, english = {}, []
+    for t in texts():
+        p = transcribe(t)
+        if '(' in p:
+            english.append(t)
+            p = re.sub(r'\([a-z]+\)', '', p)
+        result[t] = p
+    with open(OUT, 'w', encoding='utf-8') as f:
+        json.dump(result, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+    print(len(result), 'texts')
+    if english:
+        print('Read as English, add to OVERRIDES:', english)
+
+
+if __name__ == '__main__':
+    main()

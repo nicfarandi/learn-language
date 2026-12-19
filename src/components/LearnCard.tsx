@@ -4,6 +4,7 @@ import type { Note, Word } from '../content/types';
 import type { Place } from '../content/places';
 import { sayFrench } from '../services/audio';
 import { genderOf } from '../utils/gender';
+import { phonetic } from '../content/phonetics';
 import { cardShadow, fonts, radius, spacing, sz, typography, usePalette, useStyles, type Palette } from '../theme';
 import { Character } from './characters/Character';
 import { BookIcon, SpeakerIcon } from './Icons';
@@ -50,6 +51,7 @@ function WordCard({ word, place }: { word: Word; place: Place }) {
           </View>
         )}
         <Text style={s.word} accessibilityRole="header">{word.fr}</Text>
+        {phonetic(word.fr) && <Text style={s.ipa} accessibilityLabel={`Pronounced ${phonetic(word.fr)}`}>{phonetic(word.fr)}</Text>}
         <Text style={s.meaning}>{word.en}</Text>
         <View style={s.speakers}>
           <SpeakButton text={word.fr} big autoPlay />
@@ -107,6 +109,7 @@ function FrenchRow({ fr, en }: { fr: string; en: string }) {
       <View style={s.speaker}><SpeakerIcon size={sz(22)} color={p.primary} /></View>
       <View style={s.flex}>
         <Text style={s.fr}>{fr}</Text>
+        {phonetic(fr) && <Text style={s.ipaSmall}>{phonetic(fr)}</Text>}
         <Text style={s.en}>{en}</Text>
       </View>
     </Pressable3D>
@@ -122,6 +125,8 @@ const makeStyles = (p: Palette) =>
     chip: { borderRadius: 999, paddingHorizontal: spacing.md, paddingVertical: 3 },
     chipText: { fontSize: typography.small, fontFamily: fonts.bold },
     word: { fontSize: typography.hero + 2, fontFamily: fonts.title, color: p.text, textAlign: 'center', marginTop: spacing.xs },
+    ipa: { fontSize: typography.large, fontFamily: fonts.ipa, color: p.primary, textAlign: 'center' },
+    ipaSmall: { fontSize: typography.small + 1, fontFamily: fonts.ipa, color: p.primary },
     meaning: { fontSize: typography.large, fontFamily: fonts.regular, color: p.textMuted, textAlign: 'center' },
     speakers: { flexDirection: 'row', alignItems: 'flex-end', gap: spacing.lg, marginTop: spacing.md },
     tip: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, backgroundColor: p.card, borderRadius: radius.lg, padding: spacing.sm, paddingRight: spacing.lg, ...cardShadow(p) },

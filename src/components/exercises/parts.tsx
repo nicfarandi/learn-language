@@ -55,4 +55,5 @@ export const exerciseText = (p: Palette) =>
     fr: { fontSize: typography.large, fontFamily: fonts.bold, color: p.text, flexShrink: 1 },
     en: { fontSize: typography.large, fontFamily: fonts.regular, color: p.text, flexShrink: 1 },
     hint: { fontSize: typography.body, fontFamily: fonts.regular, color: p.textMuted },
+    ipa: { fontSize: typography.body, fontFamily: fonts.ipa, color: p.textMuted },
   });

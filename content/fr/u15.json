@@ -1,0 +1,839 @@
+{
+  "id": "u15",
+  "number": 15,
+  "title": "Shopping & clothes",
+  "summary": "Name clothes and colours, point at things with ce, cet, cette and ces, then buy something: ask the size and the price, try it on and pay.",
+  "canDo": [
+    "Name clothes and their colours, such as une chemise blanche or un pull bleu.",
+    "Point at things and say this or these, such as Ce pantalon est noir and Ces chaussures sont là-bas.",
+    "Ask for a size and say what you want to buy, such as Quelle taille, madame ? and Je veux acheter ce pull.",
+    "Ask to try something on, say that it is too expensive and say how you will pay, such as Je peux essayer ? and Je peux payer avec la carte ?"
+  ],
+  "lessons": [
+    {
+      "id": "u15-l1",
+      "title": "Clothes",
+      "goal": "Name common clothes and their colours, and say what you have or want to buy.",
+      "notes": [
+        {
+          "id": "u15-l1-n1",
+          "title": "Articles with clothes",
+          "body": "Clothes take an article like any other noun: **un** for masculine, **une** for feminine. In French *un pantalon* (trousers) is one item, even though English says \"trousers\". *Chaussures* (shoes) is always plural, so it takes **des** or **les**.",
+          "examples": [
+            {
+              "fr": "Elle a une robe rouge.",
+              "en": "She has a red dress."
+            },
+            {
+              "fr": "Voici des chaussures, madame.",
+              "en": "Here are some shoes, madam."
+            },
+            {
+              "fr": "Voici un pull, monsieur.",
+              "en": "Here is a jumper, sir."
+            }
+          ]
+        },
+        {
+          "id": "u15-l1-n2",
+          "title": "Colours after the clothes",
+          "body": "Colours come **after** the item, as you learned in Unit 10. They agree with a feminine word: *blanc* becomes *blanche*, *noir* becomes *noire*, *bleu* becomes *bleue*, *vert* becomes *verte*. *Rouge* never changes: *une robe rouge*.",
+          "examples": [
+            {
+              "fr": "Un pantalon noir, s'il vous plaît.",
+              "en": "Black trousers, please."
+            },
+            {
+              "fr": "J'ai un pull bleu.",
+              "en": "I have a blue jumper."
+            },
+            {
+              "fr": "Elle a une chemise blanche.",
+              "en": "She has a white shirt."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u15-l1-w1",
+          "fr": "un pantalon",
+          "en": "trousers",
+          "tip": "Always singular in French, even for one pair."
+        },
+        {
+          "id": "u15-l1-w2",
+          "fr": "une robe",
+          "en": "dress"
+        },
+        {
+          "id": "u15-l1-w3",
+          "fr": "une chemise",
+          "en": "shirt"
+        },
+        {
+          "id": "u15-l1-w4",
+          "fr": "des chaussures",
+          "en": "shoes",
+          "tip": "Always plural. One shoe is une chaussure."
+        },
+        {
+          "id": "u15-l1-w5",
+          "fr": "un manteau",
+          "en": "coat"
+        },
+        {
+          "id": "u15-l1-w6",
+          "fr": "un pull",
+          "en": "jumper",
+          "tip": "Short for pull-over. Sounds like \"pul\"."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u15-l1-s1",
+          "fr": "Un pantalon noir, s'il vous plaît.",
+          "en": "Black trousers, please.",
+          "note": "u15-l1-n2"
+        },
+        {
+          "id": "u15-l1-s2",
+          "fr": "Une robe rouge, madame ?",
+          "en": "A red dress, madam?",
+          "note": "u15-l1-n2"
+        },
+        {
+          "id": "u15-l1-s3",
+          "fr": "Voici les chaussures, monsieur.",
+          "en": "Here are the shoes, sir.",
+          "note": "u15-l1-n1"
+        },
+        {
+          "id": "u15-l1-s4",
+          "fr": "J'ai un pull bleu.",
+          "en": "I have a blue jumper.",
+          "note": "u15-l1-n2"
+        },
+        {
+          "id": "u15-l1-s5",
+          "fr": "Il a un manteau vert.",
+          "en": "He has a green coat.",
+          "note": "u15-l1-n2"
+        },
+        {
+          "id": "u15-l1-s6",
+          "fr": "Elle a une chemise blanche.",
+          "en": "She has a white shirt.",
+          "note": "u15-l1-n2"
+        },
+        {
+          "id": "u15-l1-s7",
+          "fr": "Tu as un pantalon noir ?",
+          "en": "Do you have black trousers?",
+          "note": "u15-l1-n2"
+        },
+        {
+          "id": "u15-l1-s8",
+          "fr": "Vous avez une robe, madame ?",
+          "en": "Do you have a dress, madam?",
+          "note": "u15-l1-n1"
+        },
+        {
+          "id": "u15-l1-s9",
+          "fr": "Voici un pull, madame.",
+          "en": "Here is a jumper, madam.",
+          "note": "u15-l1-n1"
+        },
+        {
+          "id": "u15-l1-s10",
+          "fr": "Mon manteau est noir.",
+          "en": "My coat is black.",
+          "note": "u15-l1-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u15-l1-g1",
+          "prompt": "J'ai un ___ bleu.",
+          "en": "I have a blue jumper.",
+          "answer": "pull",
+          "options": [
+            "pull",
+            "pantalon"
+          ],
+          "why": "u15-l1-n1"
+        },
+        {
+          "id": "u15-l1-g2",
+          "prompt": "Elle a ___ robe rouge.",
+          "en": "She has a red dress.",
+          "answer": "une",
+          "options": [
+            "une",
+            "un"
+          ],
+          "why": "u15-l1-n1"
+        },
+        {
+          "id": "u15-l1-g3",
+          "prompt": "Voici ___ chaussures, madame.",
+          "en": "Here are some shoes, madam.",
+          "answer": "des",
+          "options": [
+            "des",
+            "une"
+          ],
+          "why": "u15-l1-n1"
+        },
+        {
+          "id": "u15-l1-g4",
+          "prompt": "Il a un ___ noir.",
+          "en": "He has a black coat.",
+          "answer": "manteau",
+          "options": [
+            "manteau",
+            "pantalon"
+          ],
+          "why": "u15-l1-n2"
+        },
+        {
+          "id": "u15-l1-g5",
+          "prompt": "Elle a une chemise ___.",
+          "en": "She has a white shirt.",
+          "answer": "blanche",
+          "options": [
+            "blanche",
+            "blanc"
+          ],
+          "why": "u15-l1-n2"
+        },
+        {
+          "id": "u15-l1-g6",
+          "prompt": "Tu as un pull ___ ?",
+          "en": "Do you have a blue jumper?",
+          "answer": "bleu",
+          "options": [
+            "bleu",
+            "bleue"
+          ],
+          "why": "u15-l1-n2"
+        }
+      ]
+    },
+    {
+      "id": "u15-l2",
+      "title": "This, these",
+      "goal": "Point at a thing or several things with ce, cet, cette or ces, and tell apart c'est from ce.",
+      "notes": [
+        {
+          "id": "u15-l2-n1",
+          "title": "Ce, cet, cette, ces: this and these",
+          "body": "Before a noun, **this** or **these** takes one of four forms. Choose it by the noun's gender and number: **ce** for a masculine word, **cet** for a masculine word that starts with a vowel, **cette** for a feminine word, and **ces** for more than one. *Cet* and *cette* sound the same.",
+          "examples": [
+            {
+              "fr": "Cette robe est rouge, madame.",
+              "en": "This dress is red, madam."
+            },
+            {
+              "fr": "Cet ami est anglais.",
+              "en": "This friend is English."
+            },
+            {
+              "fr": "Ces chaussures sont là-bas.",
+              "en": "These shoes are over there."
+            }
+          ]
+        },
+        {
+          "id": "u15-l2-n2",
+          "title": "C'est or ce?",
+          "body": "**C'est** means *it is* or *it's*, and it is followed by *un* or *une*: *c'est un pull*. **Ce** means *this* and comes before a noun: *ce pull*. A simple check: if you can say *this* + noun, use **ce**. If you are naming something, use **c'est**.",
+          "examples": [
+            {
+              "fr": "C'est une chemise, madame.",
+              "en": "It's a shirt, madam."
+            },
+            {
+              "fr": "Ce pull est bleu.",
+              "en": "This jumper is blue."
+            },
+            {
+              "fr": "C'est un pull, monsieur.",
+              "en": "It's a jumper, sir."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u15-l2-w1",
+          "fr": "ce",
+          "en": "this / that (masculine)",
+          "tip": "Before a masculine word that starts with a consonant: ce pantalon."
+        },
+        {
+          "id": "u15-l2-w2",
+          "fr": "cet",
+          "en": "this / that (masculine, before a vowel)",
+          "tip": "Before a masculine word that starts with a vowel: cet ami."
+        },
+        {
+          "id": "u15-l2-w3",
+          "fr": "cette",
+          "en": "this / that (feminine)",
+          "tip": "Cette robe. Sounds like \"set\", same as cet."
+        },
+        {
+          "id": "u15-l2-w4",
+          "fr": "ces",
+          "en": "these / those",
+          "tip": "Ces chaussures. Sounds like \"say\"."
+        },
+        {
+          "id": "u15-l2-w5",
+          "fr": "là-bas",
+          "en": "over there",
+          "tip": "Use it when you point: Ces chaussures sont là-bas."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u15-l2-s1",
+          "fr": "Ce pantalon est noir.",
+          "en": "This pair of trousers is black.",
+          "note": "u15-l2-n1"
+        },
+        {
+          "id": "u15-l2-s2",
+          "fr": "Cette robe est rouge, madame.",
+          "en": "This dress is red, madam.",
+          "note": "u15-l2-n1"
+        },
+        {
+          "id": "u15-l2-s3",
+          "fr": "Cet ami est anglais.",
+          "en": "This friend is English.",
+          "note": "u15-l2-n1"
+        },
+        {
+          "id": "u15-l2-s4",
+          "fr": "Ces chaussures sont là-bas.",
+          "en": "These shoes are over there.",
+          "note": "u15-l2-n1"
+        },
+        {
+          "id": "u15-l2-s5",
+          "fr": "C'est un pull, monsieur.",
+          "en": "It's a jumper, sir.",
+          "note": "u15-l2-n2"
+        },
+        {
+          "id": "u15-l2-s6",
+          "fr": "Ce pull est bleu.",
+          "en": "This jumper is blue.",
+          "note": "u15-l2-n2"
+        },
+        {
+          "id": "u15-l2-s7",
+          "fr": "Cette robe est belle.",
+          "en": "This dress is beautiful.",
+          "note": "u15-l2-n1"
+        },
+        {
+          "id": "u15-l2-s8",
+          "fr": "Tu veux ce manteau ?",
+          "en": "Do you want this coat?",
+          "note": "u15-l2-n1"
+        },
+        {
+          "id": "u15-l2-s9",
+          "fr": "C'est une chemise, madame.",
+          "en": "It's a shirt, madam.",
+          "note": "u15-l2-n2"
+        },
+        {
+          "id": "u15-l2-s10",
+          "fr": "Vous voulez ces chaussures, monsieur ?",
+          "en": "Do you want these shoes, sir?",
+          "note": "u15-l2-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u15-l2-g1",
+          "prompt": "___ pantalon est noir.",
+          "en": "This pair of trousers is black.",
+          "answer": "Ce",
+          "options": [
+            "Ce",
+            "Cette"
+          ],
+          "why": "u15-l2-n1"
+        },
+        {
+          "id": "u15-l2-g2",
+          "prompt": "___ robe est belle.",
+          "en": "This dress is beautiful.",
+          "answer": "Cette",
+          "options": [
+            "Cette",
+            "Ce"
+          ],
+          "why": "u15-l2-n1"
+        },
+        {
+          "id": "u15-l2-g3",
+          "prompt": "___ ami est anglais.",
+          "en": "This friend is English.",
+          "answer": "Cet",
+          "options": [
+            "Cet",
+            "Ce"
+          ],
+          "why": "u15-l2-n1"
+        },
+        {
+          "id": "u15-l2-g4",
+          "prompt": "___ chaussures sont là-bas.",
+          "en": "These shoes are over there.",
+          "answer": "Ces",
+          "options": [
+            "Ces",
+            "Cette"
+          ],
+          "why": "u15-l2-n1"
+        },
+        {
+          "id": "u15-l2-g5",
+          "prompt": "___ un pull, madame.",
+          "en": "It's a jumper, madam.",
+          "answer": "C'est",
+          "options": [
+            "C'est",
+            "Ces"
+          ],
+          "why": "u15-l2-n2"
+        },
+        {
+          "id": "u15-l2-g6",
+          "prompt": "___ pull est bleu.",
+          "en": "This jumper is blue.",
+          "answer": "Ce",
+          "options": [
+            "Ce",
+            "Cette"
+          ],
+          "why": "u15-l2-n1"
+        }
+      ]
+    },
+    {
+      "id": "u15-l3",
+      "title": "Buying",
+      "goal": "Ask for a size and say what you are buying, and ask which item someone means.",
+      "notes": [
+        {
+          "id": "u15-l3-n1",
+          "title": "Acheter: to buy",
+          "body": "**Acheter** (to buy) is regular, but it has a spelling change. When the ending is silent, the **e** before the last consonant becomes **è**: *j'achète*, *tu achètes*, *il achète*, *ils achètent*. For *nous* and *vous*, the ending is spoken, so the spelling stays: *nous achetons*, *vous achetez*.",
+          "examples": [
+            {
+              "fr": "J'achète une chemise, madame.",
+              "en": "I'm buying a shirt, madam."
+            },
+            {
+              "fr": "Tu achètes un manteau ?",
+              "en": "Are you buying a coat?"
+            },
+            {
+              "fr": "Ils achètent des chaussures.",
+              "en": "They are buying some shoes."
+            }
+          ]
+        },
+        {
+          "id": "u15-l3-n2",
+          "title": "Quel and quelle: which, what",
+          "body": "**Quel** (masculine) and **quelle** (feminine) mean *which* or *what*. They agree with the noun that follows, and you use them to ask questions in a shop: *quel pantalon*, *quelle taille*. Put the noun straight after them.",
+          "examples": [
+            {
+              "fr": "Quelle taille, madame ?",
+              "en": "What size, madam?"
+            },
+            {
+              "fr": "Quel pantalon, monsieur ?",
+              "en": "Which trousers, sir?"
+            },
+            {
+              "fr": "Quelle robe est belle ?",
+              "en": "Which dress is nice?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u15-l3-w1",
+          "fr": "acheter",
+          "en": "to buy",
+          "tip": "Je veux acheter = I want to buy."
+        },
+        {
+          "id": "u15-l3-w2",
+          "fr": "j'achète",
+          "en": "I buy / I'm buying",
+          "tip": "The accent is è because the ending is silent."
+        },
+        {
+          "id": "u15-l3-w3",
+          "fr": "payer",
+          "en": "to pay",
+          "tip": "Je peux payer ? = Can I pay?"
+        },
+        {
+          "id": "u15-l3-w4",
+          "fr": "la taille",
+          "en": "size (of clothes)",
+          "tip": "Quelle taille ? = What size?"
+        },
+        {
+          "id": "u15-l3-w5",
+          "fr": "quel",
+          "en": "which / what (masculine)"
+        },
+        {
+          "id": "u15-l3-w6",
+          "fr": "quelle",
+          "en": "which / what (feminine)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u15-l3-s1",
+          "fr": "Je veux acheter ce pull.",
+          "en": "I want to buy this jumper.",
+          "note": "u15-l3-n1"
+        },
+        {
+          "id": "u15-l3-s2",
+          "fr": "J'achète une chemise, madame.",
+          "en": "I'm buying a shirt, madam.",
+          "note": "u15-l3-n1"
+        },
+        {
+          "id": "u15-l3-s3",
+          "fr": "Tu achètes un manteau ?",
+          "en": "Are you buying a coat?",
+          "note": "u15-l3-n1"
+        },
+        {
+          "id": "u15-l3-s4",
+          "fr": "Ils achètent des chaussures.",
+          "en": "They are buying some shoes.",
+          "note": "u15-l3-n1"
+        },
+        {
+          "id": "u15-l3-s5",
+          "fr": "Nous achetons ce pantalon.",
+          "en": "We are buying these trousers.",
+          "note": "u15-l3-n1"
+        },
+        {
+          "id": "u15-l3-s6",
+          "fr": "Quelle taille, madame ?",
+          "en": "What size, madam?",
+          "note": "u15-l3-n2"
+        },
+        {
+          "id": "u15-l3-s7",
+          "fr": "Quel pantalon, monsieur ?",
+          "en": "Which trousers, sir?",
+          "note": "u15-l3-n2"
+        },
+        {
+          "id": "u15-l3-s8",
+          "fr": "Quelle robe est belle ?",
+          "en": "Which dress is nice?",
+          "note": "u15-l3-n2"
+        },
+        {
+          "id": "u15-l3-s9",
+          "fr": "Je peux payer, s'il vous plaît ?",
+          "en": "Can I pay, please?"
+        },
+        {
+          "id": "u15-l3-s10",
+          "fr": "Vous achetez quelle taille ?",
+          "en": "What size are you buying?",
+          "note": "u15-l3-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u15-l3-g1",
+          "prompt": "Je ___ une robe, madame.",
+          "en": "I'm buying a dress, madam.",
+          "answer": "achète",
+          "options": [
+            "achète",
+            "achetez"
+          ],
+          "why": "u15-l3-n1"
+        },
+        {
+          "id": "u15-l3-g2",
+          "prompt": "Ils ___ des chaussures.",
+          "en": "They are buying some shoes.",
+          "answer": "achètent",
+          "options": [
+            "achètent",
+            "achetent"
+          ],
+          "why": "u15-l3-n1"
+        },
+        {
+          "id": "u15-l3-g3",
+          "prompt": "Nous ___ ce pull.",
+          "en": "We are buying this jumper.",
+          "answer": "achetons",
+          "options": [
+            "achetons",
+            "achète"
+          ],
+          "why": "u15-l3-n1"
+        },
+        {
+          "id": "u15-l3-g4",
+          "prompt": "___ taille, madame ?",
+          "en": "What size, madam?",
+          "answer": "Quelle",
+          "options": [
+            "Quelle",
+            "Quel"
+          ],
+          "why": "u15-l3-n2"
+        },
+        {
+          "id": "u15-l3-g5",
+          "prompt": "___ pantalon, monsieur ?",
+          "en": "Which trousers, sir?",
+          "answer": "Quel",
+          "options": [
+            "Quel",
+            "Quelle"
+          ],
+          "why": "u15-l3-n2"
+        }
+      ]
+    },
+    {
+      "id": "u15-l4",
+      "title": "In a shop",
+      "goal": "Ask to try something on, say that something is too expensive or cheaper, and say how you will pay.",
+      "notes": [
+        {
+          "id": "u15-l4-n1",
+          "title": "Trying on, too much, less",
+          "body": "Ask before you buy with **Je peux essayer ?** (Can I try it on?). **Trop** means *too* and goes before an adjective: *trop cher* is *too expensive*. **Moins** means *less*: *moins cher* is *cheaper*. Both go before *cher*, never after it.",
+          "examples": [
+            {
+              "fr": "Ce pantalon est trop cher.",
+              "en": "This pair of trousers is too expensive."
+            },
+            {
+              "fr": "Vous avez un pull moins cher ?",
+              "en": "Do you have a cheaper jumper?"
+            },
+            {
+              "fr": "Oui, madame, vous pouvez essayer.",
+              "en": "Yes, madam, you can try it on."
+            }
+          ]
+        },
+        {
+          "id": "u15-l4-n2",
+          "title": "Paying: card or cash",
+          "body": "Say **avec la carte** to pay by card, and **en espèces** to pay in cash. To say you have none, use **pas de** after *avoir*: *je n'ai pas de carte*. *La carte* means the bank card.",
+          "examples": [
+            {
+              "fr": "Je peux payer avec la carte ?",
+              "en": "Can I pay by card?"
+            },
+            {
+              "fr": "Je veux payer en espèces.",
+              "en": "I want to pay in cash."
+            },
+            {
+              "fr": "Je n'ai pas de carte, madame.",
+              "en": "I don't have a card, madam."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u15-l4-w1",
+          "fr": "essayer",
+          "en": "to try (on)"
+        },
+        {
+          "id": "u15-l4-w2",
+          "fr": "je peux essayer ?",
+          "en": "can I try it on?"
+        },
+        {
+          "id": "u15-l4-w3",
+          "fr": "trop cher",
+          "en": "too expensive"
+        },
+        {
+          "id": "u15-l4-w4",
+          "fr": "moins cher",
+          "en": "cheaper",
+          "tip": "Moins = less, so moins cher is less expensive."
+        },
+        {
+          "id": "u15-l4-w5",
+          "fr": "la carte",
+          "en": "card (bank card)"
+        },
+        {
+          "id": "u15-l4-w6",
+          "fr": "en espèces",
+          "en": "in cash",
+          "tip": "Espèces is spelled with an accent on the first è."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u15-l4-s1",
+          "fr": "Je peux essayer, madame ?",
+          "en": "Can I try it on, madam?",
+          "note": "u15-l4-n1"
+        },
+        {
+          "id": "u15-l4-s2",
+          "fr": "Ce pantalon est trop cher.",
+          "en": "This pair of trousers is too expensive.",
+          "note": "u15-l4-n1"
+        },
+        {
+          "id": "u15-l4-s3",
+          "fr": "Vous avez un pull moins cher ?",
+          "en": "Do you have a cheaper jumper?",
+          "note": "u15-l4-n1"
+        },
+        {
+          "id": "u15-l4-s4",
+          "fr": "C'est trop cher, monsieur.",
+          "en": "It's too expensive, sir.",
+          "note": "u15-l4-n1"
+        },
+        {
+          "id": "u15-l4-s5",
+          "fr": "Je peux payer avec la carte ?",
+          "en": "Can I pay by card?",
+          "note": "u15-l4-n2"
+        },
+        {
+          "id": "u15-l4-s6",
+          "fr": "Je veux payer en espèces.",
+          "en": "I want to pay in cash.",
+          "note": "u15-l4-n2"
+        },
+        {
+          "id": "u15-l4-s7",
+          "fr": "Oui, madame, vous pouvez essayer.",
+          "en": "Yes, madam, you can try it on.",
+          "note": "u15-l4-n1"
+        },
+        {
+          "id": "u15-l4-s8",
+          "fr": "Tu peux essayer la robe ?",
+          "en": "Can you try on the dress?",
+          "note": "u15-l4-n1"
+        },
+        {
+          "id": "u15-l4-s9",
+          "fr": "Merci, c'est moins cher.",
+          "en": "Thanks, it's cheaper.",
+          "note": "u15-l4-n1"
+        },
+        {
+          "id": "u15-l4-s10",
+          "fr": "Je n'ai pas de carte, madame.",
+          "en": "I don't have a card, madam.",
+          "note": "u15-l4-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u15-l4-g1",
+          "prompt": "Je peux ___, madame ?",
+          "en": "Can I try it on, madam?",
+          "answer": "essayer",
+          "options": [
+            "essayer",
+            "payer"
+          ],
+          "why": "u15-l4-n1"
+        },
+        {
+          "id": "u15-l4-g2",
+          "prompt": "Ce pull est ___ cher.",
+          "en": "This jumper is too expensive.",
+          "answer": "trop",
+          "options": [
+            "trop",
+            "moins"
+          ],
+          "why": "u15-l4-n1"
+        },
+        {
+          "id": "u15-l4-g3",
+          "prompt": "Vous avez un pull ___ cher ?",
+          "en": "Do you have a cheaper jumper?",
+          "answer": "moins",
+          "options": [
+            "moins",
+            "trop"
+          ],
+          "why": "u15-l4-n1"
+        },
+        {
+          "id": "u15-l4-g4",
+          "prompt": "Je veux payer ___ espèces.",
+          "en": "I want to pay in cash.",
+          "answer": "en",
+          "options": [
+            "en",
+            "de"
+          ],
+          "why": "u15-l4-n2"
+        },
+        {
+          "id": "u15-l4-g5",
+          "prompt": "Je peux payer avec ___ ?",
+          "en": "Can I pay by card?",
+          "answer": "la carte",
+          "options": [
+            "la carte",
+            "en espèces"
+          ],
+          "why": "u15-l4-n2"
+        },
+        {
+          "id": "u15-l4-g6",
+          "prompt": "Je n'ai pas ___ carte, madame.",
+          "en": "I don't have a card, madam.",
+          "answer": "de",
+          "options": [
+            "de",
+            "une"
+          ],
+          "why": "u15-l4-n2"
+        }
+      ]
+    }
+  ]
+}

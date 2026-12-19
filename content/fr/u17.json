@@ -1,0 +1,845 @@
+{
+  "id": "u17",
+  "number": 17,
+  "title": "Body & health",
+  "summary": "Name the parts of the body, say where it hurts with à la, au and aux, and say how you feel with avoir, such as j'ai faim. Finish at the pharmacy with J'ai besoin de…",
+  "canDo": [
+    "Name the parts of the body with the right article, such as la tête, le bras and les mains.",
+    "Say where it hurts and that you are ill or tired, such as J'ai mal à la tête, Tu as mal au dos ? and Je suis malade.",
+    "Say how you feel with avoir, such as J'ai faim, J'ai froid and J'ai peur du chien.",
+    "Say what you need at the pharmacy, such as J'ai besoin d'un médecin and J'ai de la fièvre."
+  ],
+  "lessons": [
+    {
+      "id": "u17-l1",
+      "title": "The body",
+      "goal": "Name the main parts of the body, each with its article, and say whose body part it is.",
+      "notes": [
+        {
+          "id": "u17-l1-n1",
+          "title": "Body parts take an article",
+          "body": "Body parts are nouns, so they take **le**, **la** or **les** like any other word: *la tête*, *le bras*. When you talk about your own body, use **mon**, **ma** or **ton** instead, and pick the form that matches the body part: *mon pied*, *ma main*, *ton bras*.",
+          "examples": [
+            {
+              "fr": "Mon pied est petit.",
+              "en": "My foot is small."
+            },
+            {
+              "fr": "Ma main est petite, madame.",
+              "en": "My hand is small, madam."
+            },
+            {
+              "fr": "Ton bras est là, Léa.",
+              "en": "Your arm is there, Léa."
+            }
+          ]
+        },
+        {
+          "id": "u17-l1-n2",
+          "title": "Masculine, feminine, plural",
+          "body": "*La tête*, *la jambe* and *la main* are feminine, and *le bras*, *le pied*, *le dos* and *le ventre* are masculine. Do not rely on the ending: *la main* is feminine but does not end in *-e*. For more than one, use **les**: *les mains*, *les pieds*. Learn each word with its article.",
+          "examples": [
+            {
+              "fr": "Les mains sont froides, madame.",
+              "en": "The hands are cold, madam."
+            },
+            {
+              "fr": "Le dos est grand, Paul.",
+              "en": "The back is big, Paul."
+            },
+            {
+              "fr": "Les pieds sont grands, Paul.",
+              "en": "The feet are big, Paul."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u17-l1-w1",
+          "fr": "la tête",
+          "en": "head"
+        },
+        {
+          "id": "u17-l1-w2",
+          "fr": "le bras",
+          "en": "arm",
+          "tip": "Masculine. Plural: les bras."
+        },
+        {
+          "id": "u17-l1-w3",
+          "fr": "la main",
+          "en": "hand",
+          "tip": "Feminine, even without an -e at the end."
+        },
+        {
+          "id": "u17-l1-w4",
+          "fr": "la jambe",
+          "en": "leg"
+        },
+        {
+          "id": "u17-l1-w5",
+          "fr": "le pied",
+          "en": "foot",
+          "tip": "Plural: les pieds."
+        },
+        {
+          "id": "u17-l1-w6",
+          "fr": "le dos",
+          "en": "back",
+          "tip": "Pronounced like \"doh\". The s is silent."
+        },
+        {
+          "id": "u17-l1-w7",
+          "fr": "le ventre",
+          "en": "stomach",
+          "tip": "Sounds like \"vahn-truh\"."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u17-l1-s1",
+          "fr": "La tête, le bras, la main.",
+          "en": "The head, the arm, the hand.",
+          "note": "u17-l1-n1"
+        },
+        {
+          "id": "u17-l1-s2",
+          "fr": "Mon pied est petit.",
+          "en": "My foot is small.",
+          "note": "u17-l1-n1"
+        },
+        {
+          "id": "u17-l1-s3",
+          "fr": "Ma main est petite, madame.",
+          "en": "My hand is small, madam.",
+          "note": "u17-l1-n1"
+        },
+        {
+          "id": "u17-l1-s4",
+          "fr": "Le dos est grand, Paul.",
+          "en": "The back is big, Paul.",
+          "note": "u17-l1-n2"
+        },
+        {
+          "id": "u17-l1-s5",
+          "fr": "Tu as les mains froides ?",
+          "en": "Are your hands cold?",
+          "note": "u17-l1-n2"
+        },
+        {
+          "id": "u17-l1-s6",
+          "fr": "Le ventre, c'est ici.",
+          "en": "The stomach is here.",
+          "note": "u17-l1-n2"
+        },
+        {
+          "id": "u17-l1-s7",
+          "fr": "Ton bras est là, Léa.",
+          "en": "Your arm is there, Léa.",
+          "note": "u17-l1-n1"
+        },
+        {
+          "id": "u17-l1-s8",
+          "fr": "Le pied est là, monsieur.",
+          "en": "The foot is there, sir.",
+          "note": "u17-l1-n2"
+        },
+        {
+          "id": "u17-l1-s9",
+          "fr": "Voici ma main, madame.",
+          "en": "Here is my hand, madam.",
+          "note": "u17-l1-n1"
+        },
+        {
+          "id": "u17-l1-s10",
+          "fr": "Les pieds sont grands, Paul.",
+          "en": "The feet are big, Paul.",
+          "note": "u17-l1-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u17-l1-g1",
+          "prompt": "___ tête est grande, madame.",
+          "en": "My head is big, madam.",
+          "answer": "Ma",
+          "options": [
+            "Ma",
+            "Mon"
+          ],
+          "why": "u17-l1-n1"
+        },
+        {
+          "id": "u17-l1-g2",
+          "prompt": "Mon ___ est petit, Paul.",
+          "en": "My foot is small, Paul.",
+          "answer": "pied",
+          "options": [
+            "pied",
+            "pieds"
+          ],
+          "why": "u17-l1-n2"
+        },
+        {
+          "id": "u17-l1-g3",
+          "prompt": "___ mains sont froides, madame.",
+          "en": "The hands are cold, madam.",
+          "answer": "Les",
+          "options": [
+            "Les",
+            "Le"
+          ],
+          "why": "u17-l1-n2"
+        },
+        {
+          "id": "u17-l1-g4",
+          "prompt": "Ton ___ est là, Léa.",
+          "en": "Your arm is there, Léa.",
+          "answer": "bras",
+          "options": [
+            "bras",
+            "jambe"
+          ],
+          "why": "u17-l1-n1"
+        },
+        {
+          "id": "u17-l1-g5",
+          "prompt": "Le ___ est grand, Paul.",
+          "en": "The back is big, Paul.",
+          "answer": "dos",
+          "options": [
+            "dos",
+            "bras"
+          ],
+          "why": "u17-l1-n2"
+        }
+      ]
+    },
+    {
+      "id": "u17-l2",
+      "title": "It hurts",
+      "goal": "Say where it hurts, and say that you are ill or tired.",
+      "notes": [
+        {
+          "id": "u17-l2-n1",
+          "title": "Avoir mal à: to hurt",
+          "body": "**Avoir mal à** means *to have a pain in* or *to hurt*. Put **à** before the body part with its article: **à la** before a feminine word, **au** before a masculine one and **aux** before a plural. *À + le* becomes *au*, as you learned with places.",
+          "examples": [
+            {
+              "fr": "J'ai mal à la tête, madame.",
+              "en": "My head hurts, madam."
+            },
+            {
+              "fr": "Tu as mal au dos, Paul ?",
+              "en": "Does your back hurt, Paul?"
+            },
+            {
+              "fr": "J'ai mal aux dents.",
+              "en": "I have a toothache."
+            }
+          ]
+        },
+        {
+          "id": "u17-l2-n2",
+          "title": "Ill and tired use être",
+          "body": "**Malade** (ill) and **fatigué** (tired) describe how you are, so use **être**. *Malade* is the same for a man and a woman. *Fatigué* adds an **-e** for a woman: *fatiguée*.",
+          "examples": [
+            {
+              "fr": "Je suis malade, monsieur.",
+              "en": "I'm ill, sir."
+            },
+            {
+              "fr": "Tu es fatigué, Paul ?",
+              "en": "Are you tired, Paul?"
+            },
+            {
+              "fr": "Vous êtes fatiguée, madame ?",
+              "en": "Are you tired, madam?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u17-l2-w1",
+          "fr": "avoir mal à",
+          "en": "to have a pain in / to hurt",
+          "tip": "J'ai mal à la tête = my head hurts."
+        },
+        {
+          "id": "u17-l2-w2",
+          "fr": "malade",
+          "en": "ill / sick",
+          "tip": "The same for a man and a woman."
+        },
+        {
+          "id": "u17-l2-w3",
+          "fr": "fatigué(e)",
+          "en": "tired",
+          "tip": "Fatiguée for a woman."
+        },
+        {
+          "id": "u17-l2-w4",
+          "fr": "les dents",
+          "en": "teeth",
+          "tip": "Plural. Mal aux dents = toothache."
+        },
+        {
+          "id": "u17-l2-w5",
+          "fr": "la gorge",
+          "en": "throat"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u17-l2-s1",
+          "fr": "J'ai mal à la tête, madame.",
+          "en": "My head hurts, madam.",
+          "note": "u17-l2-n1"
+        },
+        {
+          "id": "u17-l2-s2",
+          "fr": "Tu as mal au dos, Paul ?",
+          "en": "Does your back hurt, Paul?",
+          "note": "u17-l2-n1"
+        },
+        {
+          "id": "u17-l2-s3",
+          "fr": "J'ai mal aux dents.",
+          "en": "I have a toothache.",
+          "note": "u17-l2-n1"
+        },
+        {
+          "id": "u17-l2-s4",
+          "fr": "Vous avez mal à la gorge ?",
+          "en": "Does your throat hurt?",
+          "note": "u17-l2-n1"
+        },
+        {
+          "id": "u17-l2-s5",
+          "fr": "Je suis malade, monsieur.",
+          "en": "I'm ill, sir.",
+          "note": "u17-l2-n2"
+        },
+        {
+          "id": "u17-l2-s6",
+          "fr": "Tu es fatigué, Paul ?",
+          "en": "Are you tired, Paul?",
+          "note": "u17-l2-n2"
+        },
+        {
+          "id": "u17-l2-s7",
+          "fr": "Vous êtes fatiguée, madame ?",
+          "en": "Are you tired, madam?",
+          "note": "u17-l2-n2"
+        },
+        {
+          "id": "u17-l2-s8",
+          "fr": "Il a mal au ventre.",
+          "en": "He has a stomach ache.",
+          "note": "u17-l2-n1"
+        },
+        {
+          "id": "u17-l2-s9",
+          "fr": "Léa est malade.",
+          "en": "Léa is ill.",
+          "note": "u17-l2-n2"
+        },
+        {
+          "id": "u17-l2-s10",
+          "fr": "Il a mal au pied, monsieur.",
+          "en": "He has a sore foot, sir.",
+          "note": "u17-l2-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u17-l2-g1",
+          "prompt": "J'ai mal ___ tête, madame.",
+          "en": "My head hurts, madam.",
+          "answer": "à la",
+          "options": [
+            "à la",
+            "au"
+          ],
+          "why": "u17-l2-n1"
+        },
+        {
+          "id": "u17-l2-g2",
+          "prompt": "Tu as mal ___ dos, Paul ?",
+          "en": "Does your back hurt, Paul?",
+          "answer": "au",
+          "options": [
+            "au",
+            "à la"
+          ],
+          "why": "u17-l2-n1"
+        },
+        {
+          "id": "u17-l2-g3",
+          "prompt": "J'ai mal ___ dents.",
+          "en": "I have a toothache.",
+          "answer": "aux",
+          "options": [
+            "aux",
+            "au"
+          ],
+          "why": "u17-l2-n1"
+        },
+        {
+          "id": "u17-l2-g4",
+          "prompt": "Je suis ___, monsieur.",
+          "en": "I'm ill, sir.",
+          "answer": "malade",
+          "options": [
+            "malade",
+            "mal"
+          ],
+          "why": "u17-l2-n2"
+        },
+        {
+          "id": "u17-l2-g5",
+          "prompt": "Tu es ___, Paul ?",
+          "en": "Are you tired, Paul?",
+          "answer": "fatigué",
+          "options": [
+            "fatigué",
+            "fatiguée"
+          ],
+          "why": "u17-l2-n2"
+        },
+        {
+          "id": "u17-l2-g6",
+          "prompt": "J'ai mal à la ___.",
+          "en": "My throat hurts.",
+          "answer": "gorge",
+          "options": [
+            "gorge",
+            "jambe"
+          ],
+          "why": "u17-l2-n1"
+        }
+      ]
+    },
+    {
+      "id": "u17-l3",
+      "title": "Hungry, cold",
+      "goal": "Say how you feel with avoir: hungry, thirsty, hot, cold, scared and sleepy.",
+      "notes": [
+        {
+          "id": "u17-l3-n1",
+          "title": "Feelings use avoir",
+          "body": "In French you *have* hunger, thirst, heat, cold, fear and sleepiness, so these feelings use **avoir**, not *être*. Say **j'ai** + the feeling: *j'ai faim*. Never say *je suis faim*. *Chaud* and *froid* are the words you know from *il fait chaud*, but here they describe you.",
+          "examples": [
+            {
+              "fr": "J'ai faim, Paul.",
+              "en": "I'm hungry, Paul."
+            },
+            {
+              "fr": "Vous avez froid, madame ?",
+              "en": "Are you cold, madam?"
+            },
+            {
+              "fr": "Nous avons chaud, monsieur.",
+              "en": "We are hot, sir."
+            }
+          ]
+        },
+        {
+          "id": "u17-l3-n2",
+          "title": "Very, and afraid of",
+          "body": "Use **très** (very) before the feeling: *j'ai très soif*. To say what you are scared of, use **avoir peur de** and the noun, joined to its article: *peur du chien* (of the dog), *peur de la nuit* (of the night).",
+          "examples": [
+            {
+              "fr": "J'ai très soif, monsieur.",
+              "en": "I'm very thirsty, sir."
+            },
+            {
+              "fr": "J'ai peur du chien.",
+              "en": "I'm scared of the dog."
+            },
+            {
+              "fr": "Il a peur de la nuit, Paul.",
+              "en": "He is scared of the night, Paul."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u17-l3-w1",
+          "fr": "j'ai faim",
+          "en": "I'm hungry",
+          "tip": "Literally I have hunger. Faim has no article here."
+        },
+        {
+          "id": "u17-l3-w2",
+          "fr": "j'ai soif",
+          "en": "I'm thirsty",
+          "tip": "Tu as soif, il a soif."
+        },
+        {
+          "id": "u17-l3-w3",
+          "fr": "j'ai chaud",
+          "en": "I'm hot",
+          "tip": "Literally I have heat."
+        },
+        {
+          "id": "u17-l3-w4",
+          "fr": "j'ai froid",
+          "en": "I'm cold",
+          "tip": "Literally I have cold."
+        },
+        {
+          "id": "u17-l3-w5",
+          "fr": "j'ai peur",
+          "en": "I'm scared",
+          "tip": "Literally I have fear."
+        },
+        {
+          "id": "u17-l3-w6",
+          "fr": "j'ai sommeil",
+          "en": "I'm sleepy",
+          "tip": "Literally I have sleepiness."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u17-l3-s1",
+          "fr": "J'ai faim, Paul.",
+          "en": "I'm hungry, Paul.",
+          "note": "u17-l3-n1"
+        },
+        {
+          "id": "u17-l3-s2",
+          "fr": "Vous avez soif, madame ?",
+          "en": "Are you thirsty, madam?",
+          "note": "u17-l3-n1"
+        },
+        {
+          "id": "u17-l3-s3",
+          "fr": "Nous avons chaud, monsieur.",
+          "en": "We are hot, sir.",
+          "note": "u17-l3-n1"
+        },
+        {
+          "id": "u17-l3-s4",
+          "fr": "J'ai froid. Je prends un pull.",
+          "en": "I'm cold. I'm taking a jumper.",
+          "note": "u17-l3-n1"
+        },
+        {
+          "id": "u17-l3-s5",
+          "fr": "Tu as peur, Léa ?",
+          "en": "Are you scared, Léa?",
+          "note": "u17-l3-n1"
+        },
+        {
+          "id": "u17-l3-s6",
+          "fr": "J'ai très faim.",
+          "en": "I'm very hungry.",
+          "note": "u17-l3-n2"
+        },
+        {
+          "id": "u17-l3-s7",
+          "fr": "Il a sommeil, monsieur.",
+          "en": "He's sleepy, sir.",
+          "note": "u17-l3-n1"
+        },
+        {
+          "id": "u17-l3-s8",
+          "fr": "J'ai peur du chien.",
+          "en": "I'm scared of the dog.",
+          "note": "u17-l3-n2"
+        },
+        {
+          "id": "u17-l3-s9",
+          "fr": "Elles ont froid.",
+          "en": "They are cold.",
+          "note": "u17-l3-n1"
+        },
+        {
+          "id": "u17-l3-s10",
+          "fr": "Ils ont soif, monsieur.",
+          "en": "They are thirsty, sir.",
+          "note": "u17-l3-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u17-l3-g1",
+          "prompt": "Je ___ faim, Paul.",
+          "en": "I'm hungry, Paul.",
+          "answer": "ai",
+          "options": [
+            "ai",
+            "suis"
+          ],
+          "why": "u17-l3-n1"
+        },
+        {
+          "id": "u17-l3-g2",
+          "prompt": "Vous ___ froid, madame ?",
+          "en": "Are you cold, madam?",
+          "answer": "avez",
+          "options": [
+            "avez",
+            "êtes"
+          ],
+          "why": "u17-l3-n1"
+        },
+        {
+          "id": "u17-l3-g3",
+          "prompt": "Nous avons ___, monsieur.",
+          "en": "We are hot, sir.",
+          "answer": "chaud",
+          "options": [
+            "chaud",
+            "chaude"
+          ],
+          "why": "u17-l3-n1"
+        },
+        {
+          "id": "u17-l3-g4",
+          "prompt": "Elles ont ___.",
+          "en": "They are scared.",
+          "answer": "peur",
+          "options": [
+            "peur",
+            "peurs"
+          ],
+          "why": "u17-l3-n1"
+        },
+        {
+          "id": "u17-l3-g5",
+          "prompt": "Il a ___, monsieur.",
+          "en": "He's sleepy, sir.",
+          "answer": "sommeil",
+          "options": [
+            "sommeil",
+            "soif"
+          ],
+          "why": "u17-l3-n1"
+        },
+        {
+          "id": "u17-l3-g6",
+          "prompt": "J'ai très ___.",
+          "en": "I'm very thirsty.",
+          "answer": "soif",
+          "options": [
+            "soif",
+            "faim"
+          ],
+          "why": "u17-l3-n2"
+        }
+      ]
+    },
+    {
+      "id": "u17-l4",
+      "title": "At the pharmacy",
+      "goal": "Say what you need, ask where the pharmacy is, and say that you have a fever.",
+      "notes": [
+        {
+          "id": "u17-l4-n1",
+          "title": "J'ai besoin de: I need",
+          "body": "**Avoir besoin de** means *to need*. Put **de** before the thing you need, and join it to the article: **d'un** before *un*, **d'une** before *une*, and **du** before *le*. For a doctor, say *j'ai besoin d'un médecin*.",
+          "examples": [
+            {
+              "fr": "J'ai besoin d'un médecin, madame.",
+              "en": "I need a doctor, madam."
+            },
+            {
+              "fr": "Il a besoin d'une chaise, monsieur.",
+              "en": "He needs a chair, sir."
+            },
+            {
+              "fr": "J'ai besoin du médicament.",
+              "en": "I need the medicine."
+            }
+          ]
+        },
+        {
+          "id": "u17-l4-n2",
+          "title": "The pharmacy and a fever",
+          "body": "**La pharmacie** is the pharmacy, where you buy medicine. **Le médecin** is the doctor. For a temperature, say **de la fièvre** (a fever): *j'ai de la fièvre*. *Je voudrais* also works to ask for something at the pharmacy.",
+          "examples": [
+            {
+              "fr": "Où est la pharmacie, monsieur ?",
+              "en": "Where is the pharmacy, sir?"
+            },
+            {
+              "fr": "J'ai de la fièvre, madame.",
+              "en": "I have a fever, madam."
+            },
+            {
+              "fr": "La pharmacie est à côté de la gare.",
+              "en": "The pharmacy is next to the station."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u17-l4-w1",
+          "fr": "avoir besoin de",
+          "en": "to need",
+          "tip": "J'ai besoin de… = I need…"
+        },
+        {
+          "id": "u17-l4-w2",
+          "fr": "le médicament",
+          "en": "medicine",
+          "tip": "A tablet or medicine."
+        },
+        {
+          "id": "u17-l4-w3",
+          "fr": "le médecin",
+          "en": "doctor",
+          "tip": "Masculine, for a man or a woman."
+        },
+        {
+          "id": "u17-l4-w4",
+          "fr": "la pharmacie",
+          "en": "pharmacy",
+          "tip": "Where you buy medicine."
+        },
+        {
+          "id": "u17-l4-w5",
+          "fr": "la fièvre",
+          "en": "fever",
+          "tip": "Avoir de la fièvre = to have a fever."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u17-l4-s1",
+          "fr": "J'ai besoin d'un médecin, madame.",
+          "en": "I need a doctor, madam.",
+          "note": "u17-l4-n1"
+        },
+        {
+          "id": "u17-l4-s2",
+          "fr": "Où est la pharmacie, monsieur ?",
+          "en": "Where is the pharmacy, sir?",
+          "note": "u17-l4-n2"
+        },
+        {
+          "id": "u17-l4-s3",
+          "fr": "J'ai de la fièvre.",
+          "en": "I have a fever.",
+          "note": "u17-l4-n2"
+        },
+        {
+          "id": "u17-l4-s4",
+          "fr": "Vous avez besoin d'un médicament ?",
+          "en": "Do you need some medicine?",
+          "note": "u17-l4-n1"
+        },
+        {
+          "id": "u17-l4-s5",
+          "fr": "Il a besoin d'une chaise, monsieur.",
+          "en": "He needs a chair, sir.",
+          "note": "u17-l4-n1"
+        },
+        {
+          "id": "u17-l4-s6",
+          "fr": "La pharmacie est à côté de la gare.",
+          "en": "The pharmacy is next to the station.",
+          "note": "u17-l4-n2"
+        },
+        {
+          "id": "u17-l4-s7",
+          "fr": "Tu as de la fièvre, Léa ?",
+          "en": "Do you have a fever, Léa?",
+          "note": "u17-l4-n2"
+        },
+        {
+          "id": "u17-l4-s8",
+          "fr": "Je voudrais un médicament, s'il vous plaît.",
+          "en": "I would like some medicine, please.",
+          "note": "u17-l4-n2"
+        },
+        {
+          "id": "u17-l4-s9",
+          "fr": "Il faut un médecin, madame.",
+          "en": "You need a doctor, madam."
+        },
+        {
+          "id": "u17-l4-s10",
+          "fr": "Je suis malade, j'ai besoin d'un médecin.",
+          "en": "I'm ill, I need a doctor.",
+          "note": "u17-l4-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u17-l4-g1",
+          "prompt": "J'ai ___ d'un médecin, madame.",
+          "en": "I need a doctor, madam.",
+          "answer": "besoin",
+          "options": [
+            "besoin",
+            "peur"
+          ],
+          "why": "u17-l4-n1"
+        },
+        {
+          "id": "u17-l4-g2",
+          "prompt": "Où est la ___, monsieur ?",
+          "en": "Where is the pharmacy, sir?",
+          "answer": "pharmacie",
+          "options": [
+            "pharmacie",
+            "médicament"
+          ],
+          "why": "u17-l4-n2"
+        },
+        {
+          "id": "u17-l4-g3",
+          "prompt": "J'ai de la ___.",
+          "en": "I have a fever.",
+          "answer": "fièvre",
+          "options": [
+            "fièvre",
+            "pharmacie"
+          ],
+          "why": "u17-l4-n2"
+        },
+        {
+          "id": "u17-l4-g4",
+          "prompt": "Vous avez besoin ___ un médicament ?",
+          "en": "Do you need some medicine?",
+          "answer": "d'",
+          "options": [
+            "d'",
+            "de"
+          ],
+          "why": "u17-l4-n1"
+        },
+        {
+          "id": "u17-l4-g5",
+          "prompt": "Il faut un ___, madame.",
+          "en": "You need a doctor, madam.",
+          "answer": "médecin",
+          "options": [
+            "médecin",
+            "médicament"
+          ],
+          "why": "u17-l4-n1"
+        },
+        {
+          "id": "u17-l4-g6",
+          "prompt": "Je ___ besoin d'un médicament.",
+          "en": "I need some medicine.",
+          "answer": "ai",
+          "options": [
+            "ai",
+            "suis"
+          ],
+          "why": "u17-l4-n1"
+        }
+      ]
+    }
+  ]
+}

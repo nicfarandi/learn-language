@@ -7,8 +7,10 @@ import { Pressable3D } from './ui/Pressable3D';
 export type OptionState = 'idle' | 'selected' | 'right' | 'wrong' | 'faded';
 
 /** An answer card. Selected = blue; then right pops green, wrong shakes red. */
-export function OptionButton({ label, state, onPress, disabled, big, center }: {
+export function OptionButton({ label, state, onPress, disabled, big, center, sub }: {
   label: string; state: OptionState; onPress: () => void; disabled?: boolean; big?: boolean; center?: boolean;
+  /** A second, smaller line, e.g. the phonetic spelling. */
+  sub?: string;
 }) {
   const p = usePalette();
   const reduce = useReducedMotion();
@@ -46,6 +48,7 @@ export function OptionButton({ label, state, onPress, disabled, big, center }: {
         faceStyle={[s.face, big && s.big, center && s.center]}
       >
         <Text style={[s.label, big && s.bigLabel, { color: look.text }]}>{label}</Text>
+        {sub && <Text style={[s.sub, { color: look.text }]}>{sub}</Text>}
       </Pressable3D>
     </Animated.View>
   );
@@ -58,4 +61,5 @@ const s = StyleSheet.create({
   faded: { opacity: 0.5 },
   label: { fontSize: typography.large, fontFamily: fonts.regular },
   bigLabel: { fontFamily: fonts.title },
+  sub: { fontSize: typography.body - 1, fontFamily: fonts.ipa, opacity: 0.7, marginTop: 2 },
 });

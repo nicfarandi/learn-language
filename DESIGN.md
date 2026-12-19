@@ -22,7 +22,8 @@ no hearts, no scores to stress over, no punishment for a missed day.
 
 ## Cast (`src/components/characters/`, drawn for this app in SVG)
 - **Minou** (calico kitten, blue scarf): companion and host; happy, cheer, sad, think, sleepy.
-- **Noisette** (hedgehog barista), **Basile** (bear baker), **Plume** (pigeon station guard): each
+- **Noisette** (hedgehog barista), **Basile** (bear baker), **Plume** (pigeon station guard), **Capucine**
+  (rabbit, clothes shop), **Olive** (owl in glasses, bank and doctor's): each
   place has one (`src/content/places.ts`); they say the lesson's lines.
 - They breathe, blink and react; still with the phone's "remove animations" setting.
 
@@ -33,6 +34,9 @@ no hearts, no scores to stress over, no punishment for a missed day.
 - **Shape:** pill buttons with a soft 3 px band, 16–28 px card radii, soft shadows instead of borders.
 
 ## Speech
+- Phonetics: IPA for every French line (`content/fr/phonetics.json`, made by `scripts/make_phonetics.py`
+  with espeak-ng, liaisons shown with ‿, wrong ones fixed by rule or override). Shown under word cards,
+  listening options, French prompts, feedback and the Words tab, in the system font (it has every IPA symbol).
 - Listening: recorded clips for every line (`scripts/make_audio.py`, Kokoro, offline). Google Chirp 3 HD
   voices (one per character) are ready to use once a key is added; see `docs/concept/README.md`.
 - No speaking exercises (removed in v0.5 at your request).

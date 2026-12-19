@@ -1,0 +1,854 @@
+{
+  "id": "u19",
+  "number": 19,
+  "title": "More present verbs",
+  "summary": "Use the -ir and -re verbs you have not met yet, such as je finis and j'attends. Learn when to say savoir or connaître for to know, and follow a short story about a day at the market.",
+  "canDo": [
+    "Use -ir verbs in short sentences, such as Je finis à six heures and Nous choisissons un fromage.",
+    "Use -re verbs to say what I wait for, sell and hear, such as J'attends le bus and Tu vends ta voiture.",
+    "Choose between savoir and connaître, such as Je sais nager and Je connais Paris.",
+    "Follow a short story told in the present tense about a day at the market."
+  ],
+  "lessons": [
+    {
+      "id": "u19-l1",
+      "title": "-ir verbs",
+      "goal": "Say what I finish, choose and succeed at, using verbs such as finir and choisir.",
+      "notes": [
+        {
+          "id": "u19-l1-n1",
+          "title": "-ir verbs: the singular",
+          "body": "Many verbs ending in **-ir** follow one pattern. Take off **-ir** to get the stem, then add the endings. For *finir* (to finish), the stem is *fin-*, so the forms are *je finis*, *tu finis* and *il finit*. The three singular forms are said the same way, because the final letters are silent.",
+          "examples": [
+            {
+              "fr": "Je finis à six heures, madame.",
+              "en": "I finish at six, madam."
+            },
+            {
+              "fr": "Tu choisis le pain, Paul ?",
+              "en": "Do you choose the bread, Paul?"
+            },
+            {
+              "fr": "Il réussit toujours.",
+              "en": "He always succeeds."
+            }
+          ]
+        },
+        {
+          "id": "u19-l1-n2",
+          "title": "The plural adds -iss-",
+          "body": "With *nous*, *vous* and *ils* or *elles*, the stem gets **-iss-** and the endings are **-ons**, **-ez** and **-ent**: *nous finissons*, *vous finissez*, *ils finissent*. Say the double **ss** clearly. *Grandir* (to grow up) and *réussir* (to succeed) follow the same pattern. Learn each verb in two forms: the *je* form and the *nous* form.",
+          "examples": [
+            {
+              "fr": "Nous choisissons un fromage, monsieur.",
+              "en": "We choose a cheese, sir."
+            },
+            {
+              "fr": "Ils finissent tard, les étudiants.",
+              "en": "They finish late, the students."
+            },
+            {
+              "fr": "Vous réussissez, madame !",
+              "en": "You are doing well, madam!"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u19-l1-w1",
+          "fr": "finir",
+          "en": "to finish",
+          "tip": "Je finis = I finish. Nous finissons = we finish."
+        },
+        {
+          "id": "u19-l1-w2",
+          "fr": "choisir",
+          "en": "to choose",
+          "tip": "Il choisit = he chooses."
+        },
+        {
+          "id": "u19-l1-w3",
+          "fr": "réussir",
+          "en": "to succeed",
+          "tip": "Vous réussissez = you are succeeding."
+        },
+        {
+          "id": "u19-l1-w4",
+          "fr": "grandir",
+          "en": "to grow up",
+          "tip": "Ma petite sœur grandit = my little sister is growing up."
+        },
+        {
+          "id": "u19-l1-w5",
+          "fr": "le choix",
+          "en": "choice",
+          "tip": "C'est un bon choix = it's a good choice."
+        },
+        {
+          "id": "u19-l1-w6",
+          "fr": "à la fin",
+          "en": "at the end",
+          "tip": "À la fin = in the end, at the end of something."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u19-l1-s1",
+          "fr": "Je finis à six heures, madame.",
+          "en": "I finish at six, madam.",
+          "note": "u19-l1-n1"
+        },
+        {
+          "id": "u19-l1-s2",
+          "fr": "Tu choisis le pain, Paul ?",
+          "en": "Do you choose the bread, Paul?",
+          "note": "u19-l1-n1"
+        },
+        {
+          "id": "u19-l1-s3",
+          "fr": "Il réussit toujours.",
+          "en": "He always succeeds.",
+          "note": "u19-l1-n1"
+        },
+        {
+          "id": "u19-l1-s4",
+          "fr": "Ma petite sœur grandit.",
+          "en": "My little sister is growing up.",
+          "note": "u19-l1-n1"
+        },
+        {
+          "id": "u19-l1-s5",
+          "fr": "Nous finissons le café, Léa.",
+          "en": "We are finishing the coffee, Léa.",
+          "note": "u19-l1-n2"
+        },
+        {
+          "id": "u19-l1-s6",
+          "fr": "Vous choisissez un thé, monsieur ?",
+          "en": "Are you choosing a tea, sir?",
+          "note": "u19-l1-n2"
+        },
+        {
+          "id": "u19-l1-s7",
+          "fr": "Ils finissent tard, les étudiants.",
+          "en": "They finish late, the students.",
+          "note": "u19-l1-n2"
+        },
+        {
+          "id": "u19-l1-s8",
+          "fr": "Vous réussissez toujours, madame !",
+          "en": "You always succeed, madam!",
+          "note": "u19-l1-n2"
+        },
+        {
+          "id": "u19-l1-s9",
+          "fr": "C'est un bon choix, monsieur.",
+          "en": "It's a good choice, sir."
+        },
+        {
+          "id": "u19-l1-s10",
+          "fr": "À la fin, je mange une pomme.",
+          "en": "In the end, I eat an apple."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u19-l1-g1",
+          "prompt": "Je ___ à six heures, madame.",
+          "en": "I finish at six, madam.",
+          "answer": "finis",
+          "options": [
+            "finis",
+            "fini"
+          ],
+          "why": "u19-l1-n1"
+        },
+        {
+          "id": "u19-l1-g2",
+          "prompt": "Tu ___ le pain, Paul ?",
+          "en": "Do you choose the bread, Paul?",
+          "answer": "choisis",
+          "options": [
+            "choisis",
+            "choisit"
+          ],
+          "why": "u19-l1-n1"
+        },
+        {
+          "id": "u19-l1-g3",
+          "prompt": "Nous ___ un fromage, monsieur.",
+          "en": "We choose a cheese, sir.",
+          "answer": "choisissons",
+          "options": [
+            "choisissons",
+            "choisons"
+          ],
+          "why": "u19-l1-n2"
+        },
+        {
+          "id": "u19-l1-g4",
+          "prompt": "Ils ___ tard, les étudiants.",
+          "en": "They finish late, the students.",
+          "answer": "finissent",
+          "options": [
+            "finissent",
+            "finent"
+          ],
+          "why": "u19-l1-n2"
+        },
+        {
+          "id": "u19-l1-g5",
+          "prompt": "Ma petite sœur ___.",
+          "en": "My little sister is growing up.",
+          "answer": "grandit",
+          "options": [
+            "grandit",
+            "grand"
+          ],
+          "why": "u19-l1-n1"
+        },
+        {
+          "id": "u19-l1-g6",
+          "prompt": "Il ___ toujours.",
+          "en": "He always succeeds.",
+          "answer": "réussit",
+          "options": [
+            "réussit",
+            "réussi"
+          ],
+          "why": "u19-l1-n1"
+        }
+      ]
+    },
+    {
+      "id": "u19-l2",
+      "title": "-re verbs",
+      "goal": "Say what I wait for, sell, answer and hear, using verbs such as attendre and vendre.",
+      "notes": [
+        {
+          "id": "u19-l2-n1",
+          "title": "-re verbs: drop the -re",
+          "body": "Verbs ending in **-re** drop the **-re** to get the stem: *attend-*, *vend-*, *entend-*. For *je*, *tu* and *il*, add **-s**, **-s** and nothing: *j'attends*, *tu attends*, *il attend*. For the plural, add **-ons**, **-ez** and **-ent**: *nous attendons*, *ils attendent*. The **d** of the stem is silent in the singular but said in the plural.",
+          "examples": [
+            {
+              "fr": "J'attends le bus, madame.",
+              "en": "I'm waiting for the bus, madam."
+            },
+            {
+              "fr": "Tu vends ta voiture, Paul ?",
+              "en": "Are you selling your car, Paul?"
+            },
+            {
+              "fr": "Nous attendons Léa.",
+              "en": "We are waiting for Léa."
+            }
+          ]
+        },
+        {
+          "id": "u19-l2-n2",
+          "title": "Répondre and entendre",
+          "body": "**Répondre** (to answer) and **entendre** (to hear) follow the same pattern: *je réponds*, *il répond*, *nous répondons*; *j'entends*, *il entend*, *ils entendent*. Before a person, *répondre* takes **à**: *répondre à Léa* (to answer Léa). The **-ds** of *je réponds* is silent.",
+          "examples": [
+            {
+              "fr": "Je réponds à Léa.",
+              "en": "I answer Léa."
+            },
+            {
+              "fr": "Tu entends la musique, Paul ?",
+              "en": "Can you hear the music, Paul?"
+            },
+            {
+              "fr": "Ils entendent le bruit.",
+              "en": "They hear the noise."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u19-l2-w1",
+          "fr": "attendre",
+          "en": "to wait for",
+          "tip": "In French you wait for something without a word for 'for': j'attends le bus."
+        },
+        {
+          "id": "u19-l2-w2",
+          "fr": "vendre",
+          "en": "to sell",
+          "tip": "Je vends ma voiture = I'm selling my car."
+        },
+        {
+          "id": "u19-l2-w3",
+          "fr": "répondre",
+          "en": "to answer",
+          "tip": "Je réponds à Léa = I answer Léa. Before a person, use à."
+        },
+        {
+          "id": "u19-l2-w4",
+          "fr": "entendre",
+          "en": "to hear",
+          "tip": "J'entends = I hear."
+        },
+        {
+          "id": "u19-l2-w5",
+          "fr": "la réponse",
+          "en": "reply",
+          "tip": "Une réponse = a reply or an answer."
+        },
+        {
+          "id": "u19-l2-w6",
+          "fr": "le bruit",
+          "en": "noise",
+          "tip": "Quel bruit ! = What a noise!"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u19-l2-s1",
+          "fr": "J'attends le bus, madame.",
+          "en": "I'm waiting for the bus, madam.",
+          "note": "u19-l2-n1"
+        },
+        {
+          "id": "u19-l2-s2",
+          "fr": "Tu vends ta voiture, Paul ?",
+          "en": "Are you selling your car, Paul?",
+          "note": "u19-l2-n1"
+        },
+        {
+          "id": "u19-l2-s3",
+          "fr": "Nous attendons Léa.",
+          "en": "We are waiting for Léa.",
+          "note": "u19-l2-n1"
+        },
+        {
+          "id": "u19-l2-s4",
+          "fr": "Il vend des livres.",
+          "en": "He sells books.",
+          "note": "u19-l2-n1"
+        },
+        {
+          "id": "u19-l2-s5",
+          "fr": "Vous répondez, madame ?",
+          "en": "Are you answering, madam?",
+          "note": "u19-l2-n2"
+        },
+        {
+          "id": "u19-l2-s6",
+          "fr": "Je réponds à Léa.",
+          "en": "I answer Léa.",
+          "note": "u19-l2-n2"
+        },
+        {
+          "id": "u19-l2-s7",
+          "fr": "Tu entends la musique, Paul ?",
+          "en": "Can you hear the music, Paul?",
+          "note": "u19-l2-n2"
+        },
+        {
+          "id": "u19-l2-s8",
+          "fr": "Ils entendent le bruit.",
+          "en": "They hear the noise.",
+          "note": "u19-l2-n2"
+        },
+        {
+          "id": "u19-l2-s9",
+          "fr": "Ils vendent des chaises.",
+          "en": "They sell chairs.",
+          "note": "u19-l2-n1"
+        },
+        {
+          "id": "u19-l2-s10",
+          "fr": "Quel bruit ! Vous entendez, madame ?",
+          "en": "What a noise! Can you hear it, madam?",
+          "note": "u19-l2-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u19-l2-g1",
+          "prompt": "Je ___ le bus, madame.",
+          "en": "I'm waiting for the bus, madam.",
+          "answer": "attends",
+          "options": [
+            "attends",
+            "attend"
+          ],
+          "why": "u19-l2-n1"
+        },
+        {
+          "id": "u19-l2-g2",
+          "prompt": "Tu ___ ta voiture, Paul ?",
+          "en": "Are you selling your car, Paul?",
+          "answer": "vends",
+          "options": [
+            "vends",
+            "vend"
+          ],
+          "why": "u19-l2-n1"
+        },
+        {
+          "id": "u19-l2-g3",
+          "prompt": "Nous ___ Léa.",
+          "en": "We are waiting for Léa.",
+          "answer": "attendons",
+          "options": [
+            "attendons",
+            "attendez"
+          ],
+          "why": "u19-l2-n1"
+        },
+        {
+          "id": "u19-l2-g4",
+          "prompt": "Je ___ à Léa.",
+          "en": "I answer Léa.",
+          "answer": "réponds",
+          "options": [
+            "réponds",
+            "répond"
+          ],
+          "why": "u19-l2-n2"
+        },
+        {
+          "id": "u19-l2-g5",
+          "prompt": "Ils ___ le bruit.",
+          "en": "They hear the noise.",
+          "answer": "entendent",
+          "options": [
+            "entendent",
+            "entendons"
+          ],
+          "why": "u19-l2-n2"
+        },
+        {
+          "id": "u19-l2-g6",
+          "prompt": "Il ___ des chaises.",
+          "en": "He sells chairs.",
+          "answer": "vend",
+          "options": [
+            "vend",
+            "vends"
+          ],
+          "why": "u19-l2-n1"
+        }
+      ]
+    },
+    {
+      "id": "u19-l3",
+      "title": "Know, say, put",
+      "goal": "Choose between savoir and connaître, and use the irregular verbs dire and mettre.",
+      "notes": [
+        {
+          "id": "u19-l3-n1",
+          "title": "Savoir or connaître?",
+          "body": "Both mean *to know*. Use **savoir** for a fact, or for knowing how to do something, and follow it with a basic verb: *je sais nager* (I know how to swim). Use **connaître** for knowing a person or a place, and follow it with a noun: *je connais Paris*.",
+          "examples": [
+            {
+              "fr": "Tu sais nager, Paul ?",
+              "en": "Can you swim, Paul?"
+            },
+            {
+              "fr": "Je connais Paris, madame.",
+              "en": "I know Paris, madam."
+            },
+            {
+              "fr": "Nous savons la réponse.",
+              "en": "We know the answer."
+            }
+          ]
+        },
+        {
+          "id": "u19-l3-n2",
+          "title": "Dire and mettre are irregular",
+          "body": "**Dire** (to say) and **mettre** (to put) do not follow the usual pattern, so learn them in full. *Dire*: *je dis*, *tu dis*, *il dit*, *nous disons*, *vous dites*, *ils disent*. *Mettre*: *je mets*, *tu mets*, *il met*, *nous mettons*, *vous mettez*, *ils mettent*. The **t** of *mettre* is silent in the singular, and said in *mettons*.",
+          "examples": [
+            {
+              "fr": "Vous dites bonjour, madame.",
+              "en": "You say hello, madam."
+            },
+            {
+              "fr": "Je mets le lait dans le café.",
+              "en": "I put the milk in the coffee."
+            },
+            {
+              "fr": "Je dis merci, madame.",
+              "en": "I say thank you, madam."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u19-l3-w1",
+          "fr": "savoir",
+          "en": "to know a fact or how to",
+          "tip": "Je sais = I know. Elle sait = she knows."
+        },
+        {
+          "id": "u19-l3-w2",
+          "fr": "connaître",
+          "en": "to know a person or place",
+          "tip": "Je connais = I know. Tu connais Paris ?"
+        },
+        {
+          "id": "u19-l3-w3",
+          "fr": "dire",
+          "en": "to say",
+          "tip": "Je dis = I say. Vous dites = you say."
+        },
+        {
+          "id": "u19-l3-w4",
+          "fr": "mettre",
+          "en": "to put",
+          "tip": "Je mets = I put. Ils mettent = they put."
+        },
+        {
+          "id": "u19-l3-w5",
+          "fr": "un secret",
+          "en": "secret",
+          "tip": "C'est un secret = it's a secret."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u19-l3-s1",
+          "fr": "Tu sais nager, Paul ?",
+          "en": "Can you swim, Paul?",
+          "note": "u19-l3-n1"
+        },
+        {
+          "id": "u19-l3-s2",
+          "fr": "Je connais Paris, madame.",
+          "en": "I know Paris, madam.",
+          "note": "u19-l3-n1"
+        },
+        {
+          "id": "u19-l3-s3",
+          "fr": "Nous savons la réponse.",
+          "en": "We know the answer.",
+          "note": "u19-l3-n1"
+        },
+        {
+          "id": "u19-l3-s4",
+          "fr": "Vous connaissez Léa, monsieur ?",
+          "en": "Do you know Léa, sir?",
+          "note": "u19-l3-n1"
+        },
+        {
+          "id": "u19-l3-s5",
+          "fr": "Elle ne sait pas nager.",
+          "en": "She can't swim.",
+          "note": "u19-l3-n1"
+        },
+        {
+          "id": "u19-l3-s6",
+          "fr": "Je dis merci, madame.",
+          "en": "I say thank you, madam.",
+          "note": "u19-l3-n2"
+        },
+        {
+          "id": "u19-l3-s7",
+          "fr": "Vous dites bonjour, madame.",
+          "en": "You say hello, madam.",
+          "note": "u19-l3-n2"
+        },
+        {
+          "id": "u19-l3-s8",
+          "fr": "Je mets le lait dans le café.",
+          "en": "I put the milk in the coffee.",
+          "note": "u19-l3-n2"
+        },
+        {
+          "id": "u19-l3-s9",
+          "fr": "Ils mettent les livres sur la table.",
+          "en": "They put the books on the table.",
+          "note": "u19-l3-n2"
+        },
+        {
+          "id": "u19-l3-s10",
+          "fr": "C'est un secret, Paul !",
+          "en": "It's a secret, Paul!"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u19-l3-g1",
+          "prompt": "Tu ___ nager, Paul ?",
+          "en": "Can you swim, Paul?",
+          "answer": "sais",
+          "options": [
+            "sais",
+            "connais"
+          ],
+          "why": "u19-l3-n1"
+        },
+        {
+          "id": "u19-l3-g2",
+          "prompt": "Je ___ Paris, madame.",
+          "en": "I know Paris, madam.",
+          "answer": "connais",
+          "options": [
+            "connais",
+            "sais"
+          ],
+          "why": "u19-l3-n1"
+        },
+        {
+          "id": "u19-l3-g3",
+          "prompt": "Nous ___ la réponse.",
+          "en": "We know the answer.",
+          "answer": "savons",
+          "options": [
+            "savons",
+            "connaissons"
+          ],
+          "why": "u19-l3-n1"
+        },
+        {
+          "id": "u19-l3-g4",
+          "prompt": "Vous ___ bonjour, madame.",
+          "en": "You say hello, madam.",
+          "answer": "dites",
+          "options": [
+            "dites",
+            "dis"
+          ],
+          "why": "u19-l3-n2"
+        },
+        {
+          "id": "u19-l3-g5",
+          "prompt": "Je ___ le lait dans le café.",
+          "en": "I put the milk in the coffee.",
+          "answer": "mets",
+          "options": [
+            "mets",
+            "mettons"
+          ],
+          "why": "u19-l3-n2"
+        },
+        {
+          "id": "u19-l3-g6",
+          "prompt": "Ils ___ merci, monsieur.",
+          "en": "They say thank you, sir.",
+          "answer": "disent",
+          "options": [
+            "disent",
+            "dit"
+          ],
+          "why": "u19-l3-n2"
+        }
+      ]
+    },
+    {
+      "id": "u19-l4",
+      "title": "Story: a day at the market",
+      "goal": "Follow a short story told in the present tense, line by line, and answer on its verbs and words.",
+      "notes": [
+        {
+          "id": "u19-l4-n1",
+          "title": "A story in the present tense",
+          "body": "This story is told in the present tense, the same tense as every verb in this unit: *je finis*, *il attend*, *nous mettons*. Plural nouns take **des** (some) or **les** (the): *des fruits*, *les légumes*. Read each line, check the verb ending, then tap the words.",
+          "examples": [
+            {
+              "fr": "Il y a des fruits et des légumes.",
+              "en": "There is fruit and vegetables."
+            },
+            {
+              "fr": "Je choisis une pomme et une tomate.",
+              "en": "I choose an apple and a tomato."
+            },
+            {
+              "fr": "Il arrive à onze heures.",
+              "en": "He arrives at eleven o'clock."
+            }
+          ]
+        },
+        {
+          "id": "u19-l4-n2",
+          "title": "Ce matin and au",
+          "body": "**Ce matin** means *this morning*. It comes at the start of the line, before the verb. **À** plus **le** becomes **au**, so *au marché* means *at the market* and *au café* means *at the café*. Use **à** before a time, as in *à onze heures*.",
+          "examples": [
+            {
+              "fr": "Ce matin, je vais au marché.",
+              "en": "This morning, I am going to the market."
+            },
+            {
+              "fr": "Je dis bonjour au marchand.",
+              "en": "I say hello to the stallholder."
+            },
+            {
+              "fr": "J'attends mon ami au café.",
+              "en": "I'm waiting for my friend at the café."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u19-l4-w1",
+          "fr": "le marché",
+          "en": "market",
+          "tip": "Au marché = at the market."
+        },
+        {
+          "id": "u19-l4-w2",
+          "fr": "les fruits",
+          "en": "fruit",
+          "tip": "Un fruit = one piece of fruit. Les fruits = the fruit, in general."
+        },
+        {
+          "id": "u19-l4-w3",
+          "fr": "une tomate",
+          "en": "tomato",
+          "tip": "Une tomate = a tomato."
+        },
+        {
+          "id": "u19-l4-w4",
+          "fr": "le marchand",
+          "en": "stallholder",
+          "tip": "The person who sells things at a market or shop."
+        },
+        {
+          "id": "u19-l4-w5",
+          "fr": "une baguette",
+          "en": "baguette",
+          "tip": "Une baguette, s'il vous plaît = a baguette, please."
+        },
+        {
+          "id": "u19-l4-w6",
+          "fr": "ce matin",
+          "en": "this morning",
+          "tip": "Ce matin = this morning. Ce soir = this evening."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u19-l4-s1",
+          "fr": "Ce matin, je vais au marché.",
+          "en": "This morning, I am going to the market.",
+          "note": "u19-l4-n2"
+        },
+        {
+          "id": "u19-l4-s2",
+          "fr": "Il y a des fruits et des légumes.",
+          "en": "There is fruit and vegetables.",
+          "note": "u19-l4-n1"
+        },
+        {
+          "id": "u19-l4-s3",
+          "fr": "Je choisis une pomme et une tomate.",
+          "en": "I choose an apple and a tomato.",
+          "note": "u19-l4-n1"
+        },
+        {
+          "id": "u19-l4-s4",
+          "fr": "Le marchand est gentil.",
+          "en": "The stallholder is kind."
+        },
+        {
+          "id": "u19-l4-s5",
+          "fr": "Je dis bonjour au marchand.",
+          "en": "I say hello to the stallholder.",
+          "note": "u19-l4-n2"
+        },
+        {
+          "id": "u19-l4-s6",
+          "fr": "J'achète une baguette.",
+          "en": "I buy a baguette."
+        },
+        {
+          "id": "u19-l4-s7",
+          "fr": "J'attends mon ami au café.",
+          "en": "I'm waiting for my friend at the café.",
+          "note": "u19-l4-n2"
+        },
+        {
+          "id": "u19-l4-s8",
+          "fr": "Il arrive à onze heures.",
+          "en": "He arrives at eleven o'clock.",
+          "note": "u19-l4-n1"
+        },
+        {
+          "id": "u19-l4-s9",
+          "fr": "Nous mettons les fruits dans le sac.",
+          "en": "We put the fruit in the bag.",
+          "note": "u19-l4-n1"
+        },
+        {
+          "id": "u19-l4-s10",
+          "fr": "Nous sommes contents.",
+          "en": "We are happy."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u19-l4-g1",
+          "prompt": "Ce matin, je vais au ___.",
+          "en": "This morning, I am going to the market.",
+          "answer": "marché",
+          "options": [
+            "marché",
+            "matin"
+          ],
+          "why": "u19-l4-n2"
+        },
+        {
+          "id": "u19-l4-g2",
+          "prompt": "Il y a des ___ et des légumes.",
+          "en": "There is fruit and vegetables.",
+          "answer": "fruits",
+          "options": [
+            "fruits",
+            "fruit"
+          ],
+          "why": "u19-l4-n1"
+        },
+        {
+          "id": "u19-l4-g3",
+          "prompt": "Je choisis une pomme et une ___.",
+          "en": "I choose an apple and a tomato.",
+          "answer": "tomate",
+          "options": [
+            "tomate",
+            "tomates"
+          ],
+          "why": "u19-l4-n1"
+        },
+        {
+          "id": "u19-l4-g4",
+          "prompt": "Je dis bonjour ___ marchand.",
+          "en": "I say hello to the stallholder.",
+          "answer": "au",
+          "options": [
+            "au",
+            "à"
+          ],
+          "why": "u19-l4-n2"
+        },
+        {
+          "id": "u19-l4-g5",
+          "prompt": "J'___ mon ami au café.",
+          "en": "I'm waiting for my friend at the café.",
+          "answer": "attends",
+          "options": [
+            "attends",
+            "attend"
+          ],
+          "why": "u19-l4-n1"
+        },
+        {
+          "id": "u19-l4-g6",
+          "prompt": "Il ___ à onze heures.",
+          "en": "He arrives at eleven o'clock.",
+          "answer": "arrive",
+          "options": [
+            "arrive",
+            "arrivent"
+          ],
+          "why": "u19-l4-n1"
+        }
+      ]
+    }
+  ]
+}

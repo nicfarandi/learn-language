@@ -11,6 +11,7 @@ import { useFocusQuery } from '../../src/hooks/useFocusQuery';
 import { sayFrench } from '../../src/services/audio';
 import { getAllProgress, type LessonProgress } from '../../src/services/progress';
 import { genderOf } from '../../src/utils/gender';
+import { phonetic } from '../../src/content/phonetics';
 import { hasWordIcon, WordIcon } from '../../src/components/WordIcon';
 import { fonts, radius, spacing, sz, typography, usePalette, useStyles, type Palette } from '../../src/theme';
 
@@ -86,6 +87,7 @@ function WordRow({ word, place }: { word: Word; place: Place }) {
           <Text style={s.fr}>{word.fr}</Text>
           {g && <View style={[s.dot, { backgroundColor: dot }]} accessibilityLabel={g === 'm' ? 'masculine' : g === 'f' ? 'feminine' : 'plural'} />}
         </View>
+        {phonetic(word.fr) && <Text style={s.ipa}>{phonetic(word.fr)}</Text>}
         <Text style={s.en}>{word.en}</Text>
       </View>
       <SpeakerIcon size={sz(22)} color={p.primary} />
@@ -110,4 +112,5 @@ const makeStyles = (p: Palette) =>
     flex: { flex: 1 },
     fr: { fontSize: typography.large, fontFamily: fonts.bold, color: p.text },
     en: { fontSize: typography.body, fontFamily: fonts.regular, color: p.textMuted },
+    ipa: { fontSize: typography.small + 1, fontFamily: fonts.ipa, color: p.primary },
   });
