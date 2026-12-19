@@ -5,7 +5,9 @@ summary. One line per card.
 
 ## To do
 
-- [ ] Male second voice for Hugo — *waiting on you if wanted: the free voice has one French speaker; a paid service (Google, ElevenLabs) needs a key*
+- [ ] Build the "Promenade" concept (v0.4): Today screen, picture word cards, postcards, new cast — *waiting on you: approve `docs/concept/README.md`*
+- [ ] Speaking exercise with the phone's speech recogniser — *waiting on you: pick a speech-recognition option*
+- [ ] Re-record audio with Google Chirp 3 HD, one voice per character — *waiting on you: OK + a Google Cloud API key*
 - [ ] Checkpoint at the end of each unit (15 mixed exercises, 90 % to unlock the next unit)
 - [ ] Library screen: words, grammar, phrases, I can… (v0.3)
 - [ ] Review deck: spaced repetition of words and rules (v0.4)
@@ -13,8 +15,10 @@ summary. One line per card.
 ## In progress
 
 
+
 ## Done
 
+- [x] Research round 2 and the "Promenade" concept: references, options and mock-up in `docs/concept/`
 - [x] Research: playful learning-app references gathered in `docs/design-references.md`
 - [x] Playful redesign (v0.3): Coco, Léa and Hugo; winding lesson path; chunky 3D buttons; animations; confetti result screen; XP and streak; Settings
 - [x] UI/UX golden rules (Shneiderman's 8 + accessibility) applied; checklist in `DESIGN.md`
