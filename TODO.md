@@ -18,8 +18,9 @@ summary. One line per card.
 
 ## Done
 
+- [x] `docs/` folder: every reference in `docs/references.md`, index, v0.3 overview and the concept
 - [x] Research round 2 and the "Promenade" concept: references, options and mock-up in `docs/concept/`
-- [x] Research: playful learning-app references gathered in `docs/design-references.md`
+- [x] Research: playful learning-app references gathered in `docs/references.md`
 - [x] Playful redesign (v0.3): Coco, Léa and Hugo; winding lesson path; chunky 3D buttons; animations; confetti result screen; XP and streak; Settings
 - [x] UI/UX golden rules (Shneiderman's 8 + accessibility) applied; checklist in `DESIGN.md`
 - [x] Proper audio: 912 clips in a neural French voice (Kokoro), bundled; chimes for right/wrong/done; phone voice only as fallback

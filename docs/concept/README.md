@@ -2,6 +2,8 @@
 
 ![Concept](promenade-v0.4.png)
 
+All sources: [../references.md](../references.md).
+
 Learn French by strolling through a little French town with **Minou**, a calico cat in a blue scarf. Each
 unit is a **place** (bakery, café, station, market), with a neighbour who lives there. Fewer screens, a
 softer look, speaking practice, and postcards to collect instead of scores.

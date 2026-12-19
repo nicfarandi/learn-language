@@ -1,7 +1,7 @@
 # Design direction: Learn Language
 
 > **Status:** playful redesign shipped in v0.3.0, at your request ("like Duolingo, with characters and
-> animations"). This replaces the earlier calm "exercise book" proposal. References: `docs/design-references.md`.
+> animations"). This replaces the earlier calm "exercise book" proposal. References: `docs/references.md`.
 
 ## Feel
 Bright, friendly and tactile: rounded shapes, chunky buttons that sink when pressed, characters that react.
