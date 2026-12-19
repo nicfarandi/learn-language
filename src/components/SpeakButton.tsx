@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
-import { sayFrench, subscribePlaying } from '../services/audio';
+import { sayFrench, sayIfListening, subscribePlaying } from '../services/audio';
 import { sz, touchTarget, usePalette } from '../theme';
 import { SpeakerIcon, TurtleIcon } from './Icons';
 import { Pressable3D } from './ui/Pressable3D';
@@ -22,7 +22,7 @@ export function SpeakButton({ text, big, autoPlay }: { text: string; big?: boole
     return () => clearInterval(id);
   }, [on]);
   const wave = (on ? tick % 3 : 2) as 0 | 1 | 2;
-  useEffect(() => { if (autoPlay) sayFrench(text); }, [autoPlay, text]);
+  useEffect(() => { if (autoPlay) sayIfListening(text); }, [autoPlay, text]);
 
   const size = big ? sz(96) : touchTarget;
   return (

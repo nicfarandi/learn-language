@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import type { Exercise } from '../../utils/exercises';
 import { keepPunctuation, type Verdict } from '../../utils/text';
-import { sayFrench } from '../../services/audio';
+import { sayIfListening } from '../../services/audio';
 import { fonts, radius, spacing, typography, useStyles, type Palette } from '../../theme';
 import { OptionButton, type OptionState } from '../OptionButton';
 import { SlowButton, SpeakButton } from '../SpeakButton';
@@ -34,7 +34,7 @@ export function ChoiceExercise({ exercise, locked, onChange }: {
   const choose = (o: string) => {
     setChosen(o);
     onChange(o === exercise.answer ? 'right' : 'wrong');
-    if (frenchOptions && exercise.kind !== 'gap') sayFrench(o);
+    if (frenchOptions && exercise.kind !== 'gap') sayIfListening(o);
   };
 
   return (

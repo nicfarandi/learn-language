@@ -18,13 +18,11 @@ import { BuildExercise } from '../../src/components/exercises/BuildExercise';
 import { ChoiceExercise } from '../../src/components/exercises/ChoiceExercise';
 import { MatchExercise } from '../../src/components/exercises/MatchExercise';
 import { NeighbourContext } from '../../src/components/exercises/parts';
-import { SpeakExercise } from '../../src/components/exercises/SpeakExercise';
 import { TypeExercise } from '../../src/components/exercises/TypeExercise';
-import { currentPrefs } from '../../src/services/settings';
+import { currentPrefs, setPref } from '../../src/services/settings';
 import { addActivity } from '../../src/services/activity';
 import { playEffect, stopAudio } from '../../src/services/audio';
 import { getAllProgress, saveLessonResult } from '../../src/services/progress';
-import { speechAvailable } from '../../src/services/speech';
 import { buildExercises, buildReview, type Exercise } from '../../src/utils/exercises';
 import { clearReviewed, getReviewIds } from '../../src/services/review';
 import { reviewItems } from '../../src/utils/review';
@@ -65,7 +63,7 @@ function ReviewLoader() {
       .then((ids) => {
         const { words, gaps } = reviewItems(LESSONS.map((l) => l.lesson), ids);
         const earlier = LESSONS.flatMap((l) => l.lesson.words);
-        if (live) setReview(buildReview(words, gaps, earlier, ids.length * 7919 + words.length));
+        if (live) setReview(buildReview(words, gaps, earlier, ids.length * 7919 + words.length, { listen: currentPrefs().listening }));
       })
       .catch(() => { if (live) setReview([]); });
     return () => { live = false; };
@@ -107,7 +105,7 @@ function Lesson({ lessonId, review }: { lessonId: string; review?: Exercise[] })
   const [queue, setQueue] = useState<Exercise[]>(() => {
     if (review) return review;
     const earlier = LESSONS.slice(0, index).flatMap((l) => l.lesson.words);
-    return buildExercises(lesson, earlier, Date.now() % 2147483647, { speak: currentPrefs().speaking && speechAvailable() });
+    return buildExercises(lesson, earlier, Date.now() % 2147483647, { listen: currentPrefs().listening });
   });
   const [retrying, setRetrying] = useState(false);
   const [step, setStep] = useState(0);
@@ -194,8 +192,18 @@ function Lesson({ lessonId, review }: { lessonId: string; review?: Exercise[] })
     else finish(all);
   };
   const next = () => advance(answers);
-  // "Can't speak now": the speaking line is dropped from this run, not counted as wrong.
-  const skip = () => advance(answers);
+  // "Can't listen now": turns listening off and drops this run's listening questions (not counted as wrong).
+  const [listeningOff, setListeningOff] = useState(false);
+  const cantListen = () => {
+    stopAudio();
+    void setPref('listening', false);
+    setListeningOff(true);
+    const rest = queue.slice(step).filter((x) => x.kind !== 'listen');
+    answered.current = false;
+    setCandidate(null);
+    if (rest.length === 0) { setQueue(queue.slice(0, step)); finish(answers); return; }
+    setQueue([...queue.slice(0, step), ...rest]);
+  };
 
   const retryMistakes = () => {
     setQueue(mistakes.map((m) => m.exercise));
@@ -295,7 +303,7 @@ function Lesson({ lessonId, review }: { lessonId: string; review?: Exercise[] })
           )}
         </ScrollView>
 
-        <View style={[s.footer, phase === 'learn' && s.footerRow]}>
+        <View style={[s.footer, s.footerGap, phase === 'learn' && s.footerRow]}>
           {phase === 'learn' && (
             <>
               {card > 0 && (
@@ -312,12 +320,16 @@ function Lesson({ lessonId, review }: { lessonId: string; review?: Exercise[] })
               </View>
             </>
           )}
-          {phase === 'practice' && current?.kind === 'speak' && !verdict && (
-            <Button label="Can’t speak now" kind="ghost" onPress={skip} accessibilityHint="Skips this line without counting it" />
+          {listeningOff && phase === 'practice' && (
+            <Text style={s.notice} accessibilityLiveRegion="polite">Listening is off. Turn it back on from Today or Settings.</Text>
           )}
-          {phase === 'practice' && current && current.kind !== 'match' && current.kind !== 'speak' && (
+          {phase === 'practice' && current && current.kind !== 'match' && (
             <Button label="Check" kind="success" disabled={!candidate} onPress={check}
               accessibilityHint={candidate ? undefined : 'Choose an answer first'} />
+          )}
+          {phase === 'practice' && current?.kind === 'listen' && !verdict && (
+            <Button label="Can’t listen now" kind="ghost" onPress={cantListen}
+              accessibilityHint="Turns listening off and skips listening questions" />
           )}
           {phase === 'practice' && current?.kind === 'match' && (
             <Text style={s.mutedCenter}>Find every pair to carry on.</Text>
@@ -373,8 +385,6 @@ function ExerciseView({ exercise, locked, onChange, onAnswer, onSubmit }: {
       return <BuildExercise exercise={exercise} locked={locked} onChange={onChange} />;
     case 'type':
       return <TypeExercise exercise={exercise} locked={locked} onChange={onChange} onSubmit={onSubmit} />;
-    case 'speak':
-      return <SpeakExercise exercise={exercise} locked={locked} onAnswer={onAnswer} />;
   }
 }
 
@@ -401,8 +411,10 @@ const makeStyles = (p: Palette) =>
     mistakes: { gap: spacing.sm },
     mistake: { backgroundColor: p.card, borderRadius: radius.md, padding: spacing.md, gap: 2, ...cardShadow(p) },
     fr: { fontSize: typography.large, fontFamily: fonts.bold, color: p.text },
+    notice: { fontSize: typography.small, fontFamily: fonts.bold, color: p.textMuted, textAlign: 'center' },
     footer: { paddingHorizontal: spacing.lg, paddingTop: spacing.md, paddingBottom: spacing.lg, borderTopWidth: 1, borderColor: p.border },
     footerRow: { flexDirection: 'row', gap: spacing.md },
+    footerGap: { gap: spacing.sm },
     footerStack: { gap: spacing.sm },
     backButton: { width: sz(120) },
   });

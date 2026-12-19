@@ -3,7 +3,7 @@ import { SectionList, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { UNITS } from '../../content/fr';
 import type { Word } from '../../src/content/types';
-import { placeOf } from '../../src/content/places';
+import { placeOf, type Place } from '../../src/content/places';
 import { Character } from '../../src/components/characters/Character';
 import { SpeakerIcon } from '../../src/components/Icons';
 import { Pressable3D } from '../../src/components/ui/Pressable3D';
@@ -11,6 +11,7 @@ import { useFocusQuery } from '../../src/hooks/useFocusQuery';
 import { sayFrench } from '../../src/services/audio';
 import { getAllProgress, type LessonProgress } from '../../src/services/progress';
 import { genderOf } from '../../src/utils/gender';
+import { hasWordIcon, WordIcon } from '../../src/components/WordIcon';
 import { fonts, radius, spacing, sz, typography, usePalette, useStyles, type Palette } from '../../src/theme';
 
 /** Every word from finished lessons, by place. Tap to hear it; the colour dot shows le / la / les. */
@@ -23,6 +24,7 @@ export default function Words() {
       key: u.id,
       title: placeOf(u.id).name,
       ink: placeOf(u.id).ink,
+      place: placeOf(u.id),
       data: u.lessons.filter((l) => progress[l.id]).flatMap((l) => l.words),
     })).filter((sec) => sec.data.length > 0),
     [progress],
@@ -50,13 +52,13 @@ export default function Words() {
         }
         // Place ink is made for the pastel postcard, not the page: in dark mode it would barely show.
         renderSectionHeader={({ section }) => <Text style={s.section}>{section.title}</Text>}
-        renderItem={({ item }) => <WordRow word={item} />}
+        renderItem={({ item, section }) => <WordRow word={item} place={section.place} />}
       />
     </SafeAreaView>
   );
 }
 
-function WordRow({ word }: { word: Word }) {
+function WordRow({ word, place }: { word: Word; place: Place }) {
   const s = useStyles(makeStyles);
   const p = usePalette();
   const g = genderOf(word.fr);
@@ -74,9 +76,16 @@ function WordRow({ word }: { word: Word }) {
       style={s.rowWrap}
       faceStyle={s.row}
     >
-      <View style={[s.dot, { backgroundColor: dot }]} />
+      <View style={[s.tile, { backgroundColor: place.bg }]}>
+        {hasWordIcon(word.id)
+          ? <WordIcon wordId={word.id} size={sz(40)} ink={place.ink} backdrop={p.onPastel} />
+          : <Character who={place.who} size={sz(40)} />}
+      </View>
       <View style={s.flex}>
-        <Text style={s.fr}>{word.fr}</Text>
+        <View style={s.frRow}>
+          <Text style={s.fr}>{word.fr}</Text>
+          {g && <View style={[s.dot, { backgroundColor: dot }]} accessibilityLabel={g === 'm' ? 'masculine' : g === 'f' ? 'feminine' : 'plural'} />}
+        </View>
         <Text style={s.en}>{word.en}</Text>
       </View>
       <SpeakerIcon size={sz(22)} color={p.primary} />
@@ -95,7 +104,9 @@ const makeStyles = (p: Palette) =>
     section: { fontSize: typography.large, fontFamily: fonts.title, color: p.text, marginTop: spacing.lg, marginBottom: spacing.sm },
     rowWrap: { marginBottom: spacing.sm },
     row: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, paddingHorizontal: spacing.md, paddingVertical: spacing.sm, minHeight: sz(56) },
-    dot: { width: sz(10), height: sz(10), borderRadius: 999 },
+    dot: { width: sz(9), height: sz(9), borderRadius: 999 },
+    tile: { width: sz(44), height: sz(44), borderRadius: radius.sm, alignItems: 'center', justifyContent: 'center' },
+    frRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
     flex: { flex: 1 },
     fr: { fontSize: typography.large, fontFamily: fonts.bold, color: p.text },
     en: { fontSize: typography.body, fontFamily: fonts.regular, color: p.textMuted },

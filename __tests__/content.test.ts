@@ -1,6 +1,8 @@
 import fs from 'fs';
 import path from 'path';
 import { UNITS } from '../content/fr';
+import wordIcons from '../content/fr/word-icons.json';
+import { ICON_SHAPES } from '../src/content/iconShapes';
 import type { Unit } from '../src/content/types';
 
 const dir = path.join(__dirname, '..', 'content', 'fr');
@@ -69,4 +71,15 @@ describe.each(UNITS.map((u) => [u.id, u] as [string, Unit]))('%s', (_, unit) => 
       expect(noteIds).toContain(g.why);
     }
   });
+});
+
+it('every word icon points at a real word and a real icon', () => {
+  const icons = wordIcons as Record<string, string>;
+  const wordIds = new Set(UNITS.flatMap((u) => u.lessons.flatMap((l) => l.words.map((w) => w.id))));
+  for (const [id, key] of Object.entries(icons)) {
+    expect(wordIds.has(id)).toBe(true);
+    if (/^(num|cal):/.test(key)) continue;
+    if (key.startsWith('sw:')) { expect(key).toMatch(/^sw:#[0-9A-F]{6}$/); continue; }
+    expect(ICON_SHAPES[key]).toBeDefined();
+  }
 });

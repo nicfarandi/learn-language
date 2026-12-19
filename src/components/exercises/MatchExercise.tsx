@@ -3,7 +3,7 @@ import { StyleSheet, Text, View } from 'react-native';
 import type { Exercise } from '../../utils/exercises';
 import type { Verdict } from '../../utils/text';
 import { shuffle } from '../../utils/random';
-import { sayFrench } from '../../services/audio';
+import { sayIfListening } from '../../services/audio';
 import { spacing, useStyles, type Palette } from '../../theme';
 import { exerciseText, Title } from './parts';
 import { OptionButton, type OptionState } from '../OptionButton';
@@ -61,7 +61,7 @@ export function MatchExercise({ exercise, locked, onAnswer }: { exercise: Match;
               disabled={locked || done.has(p.itemId)}
               onPress={() => {
                 setPicked(p.itemId);
-                sayFrench(p.fr);
+                sayIfListening(p.fr);
               }}
             />
           ))}

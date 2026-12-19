@@ -3,6 +3,18 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.5.0',
+    released: '2026-12-20 01:00',
+    title: 'Pictures for words, listening switch',
+    notes: [
+      'Every word card now shows a picture of the word, drawn in the colours of its place. Numbers show the numeral, colours a swatch, days and months a little calendar.',
+      'The Words tab shows each word’s picture too.',
+      'Listening switch: tap the headphones on Today (or use Settings) when you can’t use sound. No listening questions and nothing plays by itself; you can still tap any speaker.',
+      'On a listening question, “Can’t listen now” turns listening off and skips the rest.',
+      'Speaking practice is gone, and the app no longer asks for the microphone.',
+    ],
+  },
+  {
     version: '0.4.0',
     released: '2026-12-19 23:00',
     title: 'Promenade',

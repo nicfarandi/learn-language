@@ -80,6 +80,11 @@ export function sayFrench(text: string, options: { slow?: boolean } = {}): void 
   });
 }
 
+/** Plays French that the learner didn't ask for (a new card, a chosen option) only while listening is on. */
+export function sayIfListening(text: string): void {
+  if (currentPrefs().listening) sayFrench(text);
+}
+
 export function stopAudio(): void {
   generation++;
   voice?.pause();

@@ -44,6 +44,8 @@ const light = {
   lockedEdge: '#E2D6C6',
   lockedIcon: '#B3A898',
   overlay: 'rgba(30, 42, 74, 0.45)',
+  /** Soft white disc behind a word's icon on a pastel postcard colour. */
+  onPastel: 'rgba(255, 255, 255, 0.78)',
 };
 
 export type Palette = typeof light;
@@ -85,6 +87,7 @@ const dark: Palette = {
   lockedEdge: '#232A3A',
   lockedIcon: '#5E6780',
   overlay: 'rgba(0, 0, 0, 0.6)',
+  onPastel: 'rgba(255, 255, 255, 0.78)',
 };
 
 /** Scales a size by the screen's shorter side, so the layout looks the same on every phone. */

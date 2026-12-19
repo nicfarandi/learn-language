@@ -146,3 +146,15 @@ export function ChevronIcon({ size, color }: P) {
     </Svg>
   );
 }
+
+/** Headphones; `off` adds a slash, for "listening is off". */
+export function HeadphonesIcon({ size, color, off }: P & { off?: boolean }) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24">
+      <Path d="M4 15v-3a8 8 0 0 1 16 0v3" stroke={color} strokeWidth={2.2} strokeLinecap="round" fill="none" />
+      <Rect x={3} y={13} width={5} height={8} rx={2} fill={color} />
+      <Rect x={16} y={13} width={5} height={8} rx={2} fill={color} />
+      {off && <Path d="M3 3l18 18" stroke={color} strokeWidth={2.4} strokeLinecap="round" />}
+    </Svg>
+  );
+}

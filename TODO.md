@@ -6,7 +6,6 @@ summary. One line per card.
 ## To do
 
 - [ ] Re-record audio with Google Chirp 3 HD, one voice per character — *waiting on you: add a Google Cloud key (the in-chat form couldn't open; see the session reply for where)*
-- [ ] A picture for every word on the word cards (now the place's neighbour) — *waiting on you: drawn icons vs emoji*
 - [ ] Checkpoint at the end of each unit (15 mixed exercises, 90 % to unlock the next unit)
 - [ ] Library: grammar rules and phrases next to the Words tab
 - [ ] Review deck: spaced repetition of words and rules (v0.4)
@@ -15,8 +14,10 @@ summary. One line per card.
 
 ## Done
 
+- [x] Word pictures: hand-picked Tabler / Lucide icons for 311 of 343 words (numerals, colour swatches, calendar days), on word cards and the Words tab
+- [x] Speaking practice removed, with the microphone permission
+- [x] Listening switch: headphones pill on Today, Settings, "Can't listen now"; no listening questions or auto-play while off
 - [x] Promenade v0.4: Minou and neighbours, places and postcards, Today / Words / Minou tabs, one-word cards with gender colours, quick review, stamp ending
-- [x] Speaking practice with the phone's speech recogniser (skippable, Settings switch)
 - [x] `docs/` folder: every reference in `docs/references.md`, index, v0.3 overview and the concept
 - [x] Research round 2 and the "Promenade" concept: references, options and mock-up in `docs/concept/`
 - [x] Research: playful learning-app references gathered in `docs/references.md`

@@ -1,5 +1,5 @@
 import { useCallback, useMemo } from 'react';
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 import Svg, { Circle } from 'react-native-svg';
@@ -8,7 +8,9 @@ import { LESSONS, UNITS } from '../../content/fr';
 import { placeOf } from '../../src/content/places';
 import { Button } from '../../src/components/Button';
 import { Character } from '../../src/components/characters/Character';
-import { CheckIcon, ChevronIcon, LockIcon } from '../../src/components/Icons';
+import { CheckIcon, ChevronIcon, HeadphonesIcon, LockIcon } from '../../src/components/Icons';
+import { usePrefs } from '../../src/hooks/usePrefs';
+import { setPref } from '../../src/services/settings';
 import { Pressable3D } from '../../src/components/ui/Pressable3D';
 import { useFocusQuery } from '../../src/hooks/useFocusQuery';
 import { DAILY_GOAL_MINUTES, getActivity, type Activity } from '../../src/services/activity';
@@ -45,6 +47,7 @@ export default function Today() {
   const next = nextLesson(ORDER, finished);
   const nextRef = LESSONS.find((l) => l.lesson.id === next);
   const greeting = data.hour >= 18 ? 'Bonsoir !' : 'Bonjour !';
+  const { listening } = usePrefs();
 
   return (
     <SafeAreaView style={s.screen} edges={['top']}>
@@ -54,6 +57,17 @@ export default function Today() {
             <Text style={s.day}>{DAYS[data.day]}</Text>
             <Text style={s.hello} accessibilityRole="header">{greeting}</Text>
           </View>
+          <Pressable
+            onPress={() => { void setPref('listening', !listening); }}
+            accessibilityRole="switch"
+            accessibilityState={{ checked: listening }}
+            accessibilityLabel="Listening"
+            accessibilityHint={listening ? 'Turns listening questions and auto-play off' : 'Turns listening back on'}
+            style={[s.listen, !listening && s.listenOff]}
+          >
+            <HeadphonesIcon size={sz(22)} color={listening ? p.primary : p.textMuted} off={!listening} />
+            <Text style={[s.listenText, { color: listening ? p.primary : p.textMuted }]}>{listening ? 'On' : 'Off'}</Text>
+          </Pressable>
           <GoalRing minutes={activity.todayMinutes} goal={DAILY_GOAL_MINUTES} />
         </View>
         {error && <Text style={s.error}>Could not load your progress: {error}</Text>}
@@ -213,6 +227,12 @@ const makeStyles = (p: Palette) =>
     stamp: { width: sz(36), height: sz(36), borderRadius: 999, borderWidth: 2, borderStyle: 'dashed', alignItems: 'center', justifyContent: 'center', transform: [{ rotate: '-12deg' }] },
     stampText: { fontSize: typography.small - 1, fontFamily: fonts.title },
     postArt: { position: 'absolute', right: -sz(6), bottom: -sz(14) },
+    listen: {
+      flexDirection: 'row', alignItems: 'center', gap: spacing.xs, minHeight: 48, paddingHorizontal: spacing.md,
+      borderRadius: 999, backgroundColor: p.primaryMuted, marginRight: spacing.sm,
+    },
+    listenOff: { backgroundColor: p.sunken },
+    listenText: { fontSize: typography.small, fontFamily: fonts.title },
     ring: { width: sz(58), height: sz(58), alignItems: 'center', justifyContent: 'center' },
     ringLabel: { position: 'absolute', alignItems: 'center', justifyContent: 'center' },
     ringText: { fontSize: typography.small, fontFamily: fonts.title, color: p.text },

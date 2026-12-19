@@ -9,6 +9,7 @@ import { Character } from './characters/Character';
 import { BookIcon, SpeakerIcon } from './Icons';
 import { RichText } from './RichText';
 import { SlowButton, SpeakButton } from './SpeakButton';
+import { hasWordIcon, WordIcon } from './WordIcon';
 import { Pressable3D } from './ui/Pressable3D';
 
 export type Card = { kind: 'word'; word: Word } | { kind: 'note'; note: Note };
@@ -35,8 +36,13 @@ function WordCard({ word, place }: { word: Word; place: Place }) {
       <View style={s.card}>
         <View style={[s.picture, { backgroundColor: place.bg }]}>
           <Animated.View entering={ZoomIn.springify().damping(12)}>
-            <Character who={place.who} size={sz(150)} />
+            {hasWordIcon(word.id)
+              ? <WordIcon wordId={word.id} size={sz(150)} ink={place.ink} backdrop={p.onPastel} />
+              : <Character who={place.who} size={sz(150)} />}
           </Animated.View>
+          {hasWordIcon(word.id) && (
+            <View style={s.peek}><Character who={place.who} size={sz(64)} /></View>
+          )}
         </View>
         {chip && (
           <View style={[s.chip, { backgroundColor: p[`${chip.key}Muted`] }]}>
@@ -112,6 +118,7 @@ const makeStyles = (p: Palette) =>
     wrap: { gap: spacing.md },
     card: { backgroundColor: p.card, borderRadius: radius.xl, padding: spacing.lg, alignItems: 'center', gap: spacing.xs, ...cardShadow(p) },
     picture: { alignSelf: 'stretch', borderRadius: radius.lg, alignItems: 'center', paddingVertical: spacing.md, marginBottom: spacing.md },
+    peek: { position: 'absolute', left: spacing.sm, bottom: -spacing.xs },
     chip: { borderRadius: 999, paddingHorizontal: spacing.md, paddingVertical: 3 },
     chipText: { fontSize: typography.small, fontFamily: fonts.bold },
     word: { fontSize: typography.hero + 2, fontFamily: fonts.title, color: p.text, textAlign: 'center', marginTop: spacing.xs },

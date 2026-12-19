@@ -11,7 +11,7 @@ import { fonts, radius, spacing, sz, touchTarget, typography, usePalette, useSty
 const ROWS: { key: keyof Prefs; title: string; detail: string }[] = [
   { key: 'soundEffects', title: 'Sound effects', detail: 'A chime for right and wrong answers.' },
   { key: 'haptics', title: 'Vibration', detail: 'A light tick when you press a button.' },
-  { key: 'speaking', title: 'Speaking practice', detail: 'One line to say out loud in each lesson. Uses the phone’s speech recognition.' },
+  { key: 'listening', title: 'Listening', detail: 'Listening questions, and French that plays by itself. Off when you can’t use sound; you can still tap any speaker.' },
 ];
 
 export default function Settings() {
