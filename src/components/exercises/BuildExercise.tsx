@@ -5,7 +5,7 @@ import type { Exercise } from '../../utils/exercises';
 import { normalize, type Verdict } from '../../utils/text';
 import { fonts, radius, spacing, touchTarget, typography, usePalette, useStyles, type Palette } from '../../theme';
 import { Pressable3D } from '../ui/Pressable3D';
-import { exerciseText, SpeechBubble, speakerFor, Title } from './parts';
+import { exerciseText, SpeechBubble, Title, useNeighbour } from './parts';
 
 type Build = Extract<Exercise, { kind: 'build' }>;
 
@@ -16,6 +16,7 @@ type Build = Extract<Exercise, { kind: 'build' }>;
 export function BuildExercise({ exercise, locked, onChange }: { exercise: Build; locked: boolean; onChange: (v: Verdict | null) => void }) {
   const s = useStyles(makeStyles);
   const t = useStyles(exerciseText);
+  const who = useNeighbour();
   // Tiles are tracked by position, because a sentence can use the same word twice.
   const [chosen, setChosen] = useState<number[]>([]);
 
@@ -29,7 +30,7 @@ export function BuildExercise({ exercise, locked, onChange }: { exercise: Build;
   return (
     <View style={s.wrap}>
       <Title>Write this in French</Title>
-      <SpeechBubble who={speakerFor(exercise.id)}>
+      <SpeechBubble who={who}>
         <Text style={t.en}>{exercise.en}</Text>
       </SpeechBubble>
       <View style={s.lines}>

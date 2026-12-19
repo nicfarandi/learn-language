@@ -20,7 +20,7 @@ export function ProgressBar({ value, color }: { value: number; color?: string })
 
 const makeStyles = (p: Palette) =>
   StyleSheet.create({
-    track: { height: sz(16), borderRadius: radius.pill, backgroundColor: p.border, overflow: 'hidden' },
+    track: { height: sz(12), borderRadius: radius.pill, backgroundColor: p.border, overflow: 'hidden' },
     fill: { height: '100%', borderRadius: radius.pill, backgroundColor: p.success, justifyContent: 'flex-start' },
     shine: { height: sz(4), marginTop: sz(3), marginHorizontal: sz(8), borderRadius: radius.pill, backgroundColor: 'rgba(255,255,255,0.35)' },
   });

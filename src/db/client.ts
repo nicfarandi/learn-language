@@ -10,7 +10,9 @@ const CORE_SCHEMA = `
 `;
 
 /** Columns added after a table first shipped: [table, column, definition]. Added once if missing. */
-const ADDED_COLUMNS: [string, string, string][] = [];
+const ADDED_COLUMNS: [string, string, string][] = [
+  ['activity_days', 'minutes', 'INTEGER NOT NULL DEFAULT 0'],
+];
 
 let initPromise: Promise<void> | null = null;
 

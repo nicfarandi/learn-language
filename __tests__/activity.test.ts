@@ -27,10 +27,10 @@ it('gives a bonus for a perfect lesson', () => {
 it('adds up XP per day', async () => {
   const day1 = new Date(2026, 11, 18, 20);
   const day2 = new Date(2026, 11, 19, 8);
-  await addActivity(15, day1);
-  await addActivity(20, day2);
-  await addActivity(12, day2);
-  expect(await getActivity(day2)).toEqual({ streak: 2, totalXp: 47, todayXp: 32, practisedToday: true });
+  await addActivity(15, 3, day1);
+  await addActivity(20, 4, day2);
+  await addActivity(12, 2, day2);
+  expect(await getActivity(day2)).toEqual({ streak: 2, totalXp: 47, todayXp: 32, practisedToday: true, todayMinutes: 6, totalMinutes: 9 });
 });
 
 it('remembers settings', async () => {

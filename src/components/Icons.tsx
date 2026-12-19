@@ -109,3 +109,40 @@ export function DumbbellIcon({ size, color }: P) {
     </Svg>
   );
 }
+
+export function MicIcon({ size, color }: P) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24">
+      <Rect x={9} y={3} width={6} height={11} rx={3} fill={color} />
+      <Path d="M6 11a6 6 0 0 0 12 0M12 17v3.5M9 20.5h6" stroke={color} strokeWidth={2} strokeLinecap="round" fill="none" />
+    </Svg>
+  );
+}
+
+export function HomeIcon({ size, color }: P) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24">
+      <Path d="M3.5 11 12 4l8.5 7v8a1.5 1.5 0 0 1-1.5 1.5h-4v-6h-6v6H5A1.5 1.5 0 0 1 3.5 19v-8Z" fill={color} />
+    </Svg>
+  );
+}
+
+export function PawIcon({ size, color }: P) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24">
+      <Path d="M12 12c3 0 5.5 3 5.5 5.2 0 1.8-1.6 2.6-3 2.2-1-.3-1.6-.6-2.5-.6s-1.5.3-2.5.6c-1.4.4-3-.4-3-2.2C6.5 15 9 12 12 12Z" fill={color} />
+      <Circle cx={6} cy={10} r={2.2} fill={color} />
+      <Circle cx={9.5} cy={6} r={2.3} fill={color} />
+      <Circle cx={14.5} cy={6} r={2.3} fill={color} />
+      <Circle cx={18} cy={10} r={2.2} fill={color} />
+    </Svg>
+  );
+}
+
+export function ChevronIcon({ size, color }: P) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24">
+      <Path d="M9 5l7 7-7 7" stroke={color} strokeWidth={2.8} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+    </Svg>
+  );
+}

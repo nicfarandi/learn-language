@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { sayFrench, subscribePlaying } from '../services/audio';
-import { radius, sz, touchTarget, usePalette } from '../theme';
+import { sz, touchTarget, usePalette } from '../theme';
 import { SpeakerIcon, TurtleIcon } from './Icons';
 import { Pressable3D } from './ui/Pressable3D';
 
@@ -31,7 +31,7 @@ export function SpeakButton({ text, big, autoPlay }: { text: string; big?: boole
       onLongPress={() => sayFrench(text, { slow: true })}
       face={p.primary}
       edgeColor={p.primaryEdge}
-      radius={big ? radius.xl : radius.md}
+      radius={999}
       accessibilityLabel={`Listen: ${text}`}
       accessibilityHint="Hold to hear it slowly"
       faceStyle={[s.face, { width: size, height: size }]}
@@ -47,13 +47,13 @@ export function SlowButton({ text }: { text: string }) {
   return (
     <Pressable3D
       onPress={() => sayFrench(text, { slow: true })}
-      face={p.primary}
-      edgeColor={p.primaryEdge}
-      radius={radius.lg}
+      face={p.primaryMuted}
+      edgeColor={p.border}
+      radius={999}
       accessibilityLabel="Listen slowly"
       faceStyle={[s.face, { width: sz(64), height: sz(64) }]}
     >
-      <View><TurtleIcon size={sz(34)} color={p.primaryText} /></View>
+      <View><TurtleIcon size={sz(34)} color={p.primary} /></View>
     </Pressable3D>
   );
 }

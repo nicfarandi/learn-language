@@ -103,6 +103,11 @@ export function sentenceTiles(sentence: string): string[] {
     .filter((w) => /[\p{L}\d]/u.test(w));
 }
 
+/** French puts a space before ? ! : ; — make it non-breaking so the mark never wraps onto a line alone. */
+export function keepPunctuation(text: string): string {
+  return text.replace(/ ([?!:;»])/g, '\u00A0$1').replace(/(«) /g, '$1\u00A0');
+}
+
 /** Word-list notation read as speech: "il / elle parle" → "il, elle parle"; "j'ai … ans" → "j'ai ans". */
 export function speakable(text: string): string {
   return text.replace(/\s*\/\s*/g, ', ').replace(/\s*…\s*/g, ' ').replace(/\s+/g, ' ').trim();

@@ -1,4 +1,4 @@
-import { acceptedForms, checkTyped, normalize, sentenceTiles, speakable } from '../src/utils/text';
+import { acceptedForms, checkTyped, keepPunctuation, normalize, sentenceTiles, speakable } from '../src/utils/text';
 
 it('normalizes case, accents and punctuation', () => {
   expect(normalize('  Ça va bien, merci ! ')).toBe('ca va bien merci');
@@ -36,4 +36,9 @@ it('splits a sentence into word tiles without punctuation', () => {
 it('reads word-list notation sensibly aloud', () => {
   expect(speakable('il / elle parle')).toBe('il, elle parle');
   expect(speakable("j'ai … ans")).toBe("j'ai ans");
+});
+
+it('keeps French punctuation with its word', () => {
+  expect(keepPunctuation('Ça coûte combien ?')).toBe('Ça coûte combien\u00A0?');
+  expect(keepPunctuation('« Oui »')).toBe('«\u00A0Oui\u00A0»');
 });

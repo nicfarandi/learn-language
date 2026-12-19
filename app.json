@@ -3,7 +3,7 @@
     "name": "Learn Language",
     "slug": "learn-language",
     "scheme": "learnlanguage",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -48,6 +48,17 @@
               "arm64-v8a"
             ]
           }
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Learn Language listens when you practise speaking French.",
+          "speechRecognitionPermission": "Learn Language checks the French you say.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox",
+            "com.google.android.as"
+          ]
         }
       ]
     ],

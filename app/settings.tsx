@@ -11,6 +11,7 @@ import { fonts, radius, spacing, sz, touchTarget, typography, usePalette, useSty
 const ROWS: { key: keyof Prefs; title: string; detail: string }[] = [
   { key: 'soundEffects', title: 'Sound effects', detail: 'A chime for right and wrong answers.' },
   { key: 'haptics', title: 'Vibration', detail: 'A light tick when you press a button.' },
+  { key: 'speaking', title: 'Speaking practice', detail: 'One line to say out loud in each lesson. Uses the phone’s speech recognition.' },
 ];
 
 export default function Settings() {
@@ -40,7 +41,7 @@ export default function Settings() {
         </View>
         <View style={s.card}>
           <View style={s.row}>
-            <Character who="coco" size={sz(64)} />
+            <Character who="minou" size={sz(64)} />
             <View style={s.flex}>
               <Text style={s.rowTitle}>Test the French voice</Text>
               <Text style={s.rowDetail}>Every word and sentence is recorded. Hold any speaker to hear it slowly.</Text>
@@ -59,7 +60,7 @@ const makeStyles = (p: Palette) =>
   StyleSheet.create({
     screen: { flex: 1, backgroundColor: p.background },
     body: { padding: spacing.lg, gap: spacing.lg },
-    title: { fontSize: typography.hero, fontFamily: fonts.black, color: p.text },
+    title: { fontSize: typography.hero, fontFamily: fonts.title, color: p.text },
     card: { borderWidth: 2, borderColor: p.border, borderRadius: radius.lg, padding: spacing.md, gap: spacing.md },
     row: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, minHeight: touchTarget },
     rowBorder: { borderTopWidth: 2, borderColor: p.border, paddingTop: spacing.md },

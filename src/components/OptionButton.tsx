@@ -25,11 +25,11 @@ export function OptionButton({ label, state, onPress, disabled, big, center }: {
   const anim = useAnimatedStyle(() => ({ transform: [{ translateX: x.value }, { scale: scale.value }] }));
 
   const look = {
-    idle: { face: p.card, edge: p.border, border: p.border, text: p.text },
+    idle: { face: p.card, edge: p.borderEdge, border: p.border, text: p.text },
     selected: { face: p.primaryMuted, edge: p.primary, border: p.primary, text: p.primary },
     right: { face: p.successMuted, edge: p.success, border: p.success, text: p.successText },
     wrong: { face: p.dangerMuted, edge: p.danger, border: p.danger, text: p.dangerText },
-    faded: { face: p.card, edge: p.border, border: p.border, text: p.textMuted },
+    faded: { face: p.card, edge: p.borderEdge, border: p.border, text: p.textMuted },
   }[state];
 
   return (
@@ -57,5 +57,5 @@ const s = StyleSheet.create({
   center: { alignItems: 'center' },
   faded: { opacity: 0.5 },
   label: { fontSize: typography.large, fontFamily: fonts.regular },
-  bigLabel: { fontFamily: fonts.bold },
+  bigLabel: { fontFamily: fonts.title },
 });

@@ -3,6 +3,20 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.4.0',
+    released: '2026-12-19 23:00',
+    title: 'Promenade',
+    notes: [
+      'A new look: learn French on a stroll through a little town with Minou the kitten. Softer colours, rounder letters.',
+      'Each unit is now a place, with a neighbour: Noisette at the café, Basile at the bakery, Plume at the station.',
+      'Today shows one Continue card, a 5-minute goal ring and a quick review of words you missed.',
+      'New words come one at a time on their own card, with le / la / les colour-coded.',
+      'Say it out loud: one line per lesson to say to a neighbour. Words turn green as the phone hears them. Skip any time, or turn it off in Settings.',
+      'Finish a lesson to stamp the place’s postcard; collect all four stamps to complete it.',
+      'New tabs: Words (everything you’ve learnt, tap to hear) and Minou (your days, minutes and postcards).',
+    ],
+  },
+  {
     version: '0.3.0',
     released: '2026-12-19 20:00',
     title: 'A brighter look, real voices',

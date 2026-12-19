@@ -1,7 +1,7 @@
 import { db } from '../db/client';
 
-export type Prefs = { soundEffects: boolean; haptics: boolean };
-const DEFAULTS: Prefs = { soundEffects: true, haptics: true };
+export type Prefs = { soundEffects: boolean; haptics: boolean; speaking: boolean };
+const DEFAULTS: Prefs = { soundEffects: true, haptics: true, speaking: true };
 
 /** Kept in memory once loaded, so taps and answers can check it without waiting on the database. */
 let prefs: Prefs = { ...DEFAULTS };

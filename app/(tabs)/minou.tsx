@@ -1,0 +1,94 @@
+import { useCallback } from 'react';
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { router } from 'expo-router';
+import Constants from 'expo-constants';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { LESSONS, UNITS } from '../../content/fr';
+import { placeOf } from '../../src/content/places';
+import { Button } from '../../src/components/Button';
+import { Character } from '../../src/components/characters/Character';
+import { useFocusQuery } from '../../src/hooks/useFocusQuery';
+import { getActivity, type Activity } from '../../src/services/activity';
+import { getAllProgress, type LessonProgress } from '../../src/services/progress';
+import { cardShadow, fonts, radius, spacing, sz, typography, useStyles, type Palette } from '../../src/theme';
+
+type Data = { progress: Record<string, LessonProgress>; activity: Activity };
+const EMPTY: Data = { progress: {}, activity: { streak: 0, totalXp: 0, todayXp: 0, practisedToday: false, todayMinutes: 0, totalMinutes: 0 } };
+
+/** Minou's corner: how the walk is going (gently), the postcard collection, settings. */
+export default function MinouTab() {
+  const s = useStyles(makeStyles);
+  const load = useCallback(async () => ({ progress: await getAllProgress(), activity: await getActivity() }), []);
+  const { data } = useFocusQuery<Data>(load, EMPTY);
+  const { progress, activity } = data;
+  const words = LESSONS.filter((l) => progress[l.lesson.id]).reduce((n, l) => n + l.lesson.words.length, 0);
+  const complete = UNITS.filter((u) => u.lessons.every((l) => progress[l.id]));
+  const line = activity.practisedToday
+    ? 'Merci ! That was a lovely walk today.'
+    : activity.streak > 0 ? 'A little walk today? Five minutes is plenty.' : 'Shall we go for a walk? Five minutes is plenty.';
+
+  return (
+    <SafeAreaView style={s.screen} edges={['top']}>
+      <ScrollView contentContainerStyle={s.body}>
+        <View style={s.hero}>
+          <Character who="minou" mood={activity.practisedToday ? 'happy' : 'sleepy'} size={sz(170)} />
+          <Text style={s.title} accessibilityRole="header">Minou</Text>
+          <Text style={s.line}>{line}</Text>
+        </View>
+        <View style={s.stats}>
+          <Stat value={activity.streak} label={activity.streak === 1 ? 'day in a row' : 'days in a row'} />
+          <Stat value={activity.totalMinutes} label="minutes" />
+          <Stat value={words} label="words" />
+        </View>
+        <Text style={s.section} accessibilityRole="header">Postcards</Text>
+        <Text style={s.muted}>{complete.length} of {UNITS.length} collected. Finish every lesson in a place to complete its postcard.</Text>
+        <View style={s.cards}>
+          {UNITS.map((u) => {
+            const place = placeOf(u.id);
+            const got = complete.includes(u);
+            return (
+              <View key={u.id} style={[s.mini, { backgroundColor: got ? place.bg : 'transparent', borderColor: got ? place.bg : place.ink }]}
+                accessible accessibilityLabel={`${place.name}: ${got ? 'collected' : 'not yet'}`}>
+                <Text style={[s.miniText, { color: got ? place.ink : s.section.color }, !got && s.faded]} numberOfLines={2}>{place.name}</Text>
+              </View>
+            );
+          })}
+        </View>
+        <View style={s.buttons}>
+          <Button label="Settings" kind="secondary" onPress={() => router.push('/settings')} />
+          <Button label={`What’s new · v${Constants.expoConfig?.version}`} kind="ghost" onPress={() => router.push('/releases')} />
+        </View>
+      </ScrollView>
+    </SafeAreaView>
+  );
+}
+
+function Stat({ value, label }: { value: number; label: string }) {
+  const s = useStyles(makeStyles);
+  return (
+    <View style={s.stat} accessible accessibilityLabel={`${value} ${label}`}>
+      <Text style={s.statValue}>{value}</Text>
+      <Text style={s.small}>{label}</Text>
+    </View>
+  );
+}
+
+const makeStyles = (p: Palette) =>
+  StyleSheet.create({
+    screen: { flex: 1, backgroundColor: p.background },
+    body: { padding: spacing.lg, gap: spacing.md, paddingBottom: spacing.xxl },
+    hero: { alignItems: 'center', gap: spacing.xs, paddingTop: spacing.md },
+    title: { fontSize: typography.hero, fontFamily: fonts.title, color: p.text },
+    line: { fontSize: typography.body, fontFamily: fonts.regular, color: p.textMuted, textAlign: 'center' },
+    stats: { flexDirection: 'row', gap: spacing.sm, marginTop: spacing.sm },
+    stat: { flex: 1, backgroundColor: p.card, borderRadius: radius.lg, padding: spacing.md, ...cardShadow(p) },
+    statValue: { fontSize: typography.title, fontFamily: fonts.title, color: p.text },
+    small: { fontSize: typography.small, fontFamily: fonts.regular, color: p.textMuted },
+    section: { fontSize: typography.large + 1, fontFamily: fonts.title, color: p.text, marginTop: spacing.md },
+    muted: { fontSize: typography.body, fontFamily: fonts.regular, color: p.textMuted },
+    cards: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
+    mini: { width: '31%', flexGrow: 1, minHeight: sz(56), borderRadius: radius.md, borderWidth: 2, borderStyle: 'dashed', padding: spacing.sm, justifyContent: 'center' },
+    miniText: { fontSize: typography.small, fontFamily: fonts.title, textAlign: 'center' },
+    faded: { opacity: 0.6 },
+    buttons: { gap: spacing.sm, marginTop: spacing.lg },
+  });

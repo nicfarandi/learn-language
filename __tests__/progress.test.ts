@@ -17,3 +17,17 @@ it('keeps the best score and the latest mistakes', async () => {
   const mistakes = await mockDb.getAllAsync<{ item_id: string }>('SELECT item_id FROM mistakes');
   expect(mistakes.map((m) => m.item_id)).toEqual(['w3']);
 });
+
+it('lists items to review once, and clears the ones put right', async () => {
+  const { getReviewIds, clearReviewed } = jest.requireActual('../src/services/review') as typeof import('../src/services/review');
+  const { reviewItems } = jest.requireActual('../src/utils/review') as typeof import('../src/utils/review');
+  const { LESSONS } = jest.requireActual('../content/fr') as typeof import('../content/fr');
+  const lesson = LESSONS[5].lesson;
+  await saveLessonResult('x-1', 1, 2, [{ itemId: lesson.words[0].id, kind: 'pick' }, { itemId: lesson.gaps[0]?.id ?? 'none', kind: 'gap' }]);
+  const ids = await getReviewIds();
+  expect(ids).toContain(lesson.words[0].id);
+  const items = reviewItems([lesson], ids);
+  expect(items.words.map((w) => w.id)).toEqual([lesson.words[0].id]);
+  await clearReviewed([lesson.words[0].id]);
+  expect(await getReviewIds()).not.toContain(lesson.words[0].id);
+});

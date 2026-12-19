@@ -12,7 +12,7 @@ export function ConfirmSheet({ visible, title, body, stay, leave, onStay, onLeav
     <Modal visible={visible} transparent animationType="fade" onRequestClose={onStay} statusBarTranslucent>
       <Pressable style={s.overlay} onPress={onStay} accessibilityLabel={stay} />
       <View style={s.sheet}>
-        <Character who="coco" mood={mood} size={sz(96)} />
+        <Character who="minou" mood={mood} size={sz(110)} />
         <Text style={s.title} accessibilityRole="header">{title}</Text>
         <Text style={s.body}>{body}</Text>
         <View style={s.buttons}>
@@ -31,7 +31,7 @@ const makeStyles = (p: Palette) =>
       backgroundColor: p.card, padding: spacing.xl, gap: spacing.md, alignItems: 'center',
       borderTopLeftRadius: sz(24), borderTopRightRadius: sz(24),
     },
-    title: { fontSize: typography.title, fontFamily: fonts.black, color: p.text, textAlign: 'center' },
+    title: { fontSize: typography.title, fontFamily: fonts.title, color: p.text, textAlign: 'center' },
     body: { fontSize: typography.body, fontFamily: fonts.regular, color: p.textMuted, textAlign: 'center' },
     buttons: { alignSelf: 'stretch', gap: spacing.sm, marginTop: spacing.sm },
   });

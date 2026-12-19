@@ -3,7 +3,7 @@ import { StyleSheet, Text, TextInput, View } from 'react-native';
 import type { Exercise } from '../../utils/exercises';
 import { checkTyped, type Verdict } from '../../utils/text';
 import { fonts, radius, spacing, sz, typography, useStyles, usePalette, type Palette } from '../../theme';
-import { exerciseText, SpeechBubble, speakerFor, Title } from './parts';
+import { exerciseText, SpeechBubble, Title, useNeighbour } from './parts';
 
 type TypeIt = Extract<Exercise, { kind: 'type' }>;
 
@@ -13,13 +13,14 @@ export function TypeExercise({ exercise, locked, onChange, onSubmit }: {
 }) {
   const s = useStyles(makeStyles);
   const t = useStyles(exerciseText);
+  const who = useNeighbour();
   const palette = usePalette();
   const [text, setText] = useState('');
 
   return (
     <View style={s.wrap}>
       <Title>Type this in French</Title>
-      <SpeechBubble who={speakerFor(exercise.id)}>
+      <SpeechBubble who={who}>
         <Text style={t.en}>{exercise.en}</Text>
       </SpeechBubble>
       <TextInput

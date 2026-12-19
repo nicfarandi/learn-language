@@ -5,19 +5,18 @@ summary. One line per card.
 
 ## To do
 
-- [ ] Build the "Promenade" concept (v0.4): Today screen, picture word cards, postcards, new cast — *waiting on you: approve `docs/concept/README.md`*
-- [ ] Speaking exercise with the phone's speech recogniser — *waiting on you: pick a speech-recognition option*
-- [ ] Re-record audio with Google Chirp 3 HD, one voice per character — *waiting on you: OK + a Google Cloud API key*
+- [ ] Re-record audio with Google Chirp 3 HD, one voice per character — *waiting on you: add a Google Cloud key (the in-chat form couldn't open; see the session reply for where)*
+- [ ] A picture for every word on the word cards (now the place's neighbour) — *waiting on you: drawn icons vs emoji*
 - [ ] Checkpoint at the end of each unit (15 mixed exercises, 90 % to unlock the next unit)
-- [ ] Library screen: words, grammar, phrases, I can… (v0.3)
+- [ ] Library: grammar rules and phrases next to the Words tab
 - [ ] Review deck: spaced repetition of words and rules (v0.4)
 
 ## In progress
 
-
-
 ## Done
 
+- [x] Promenade v0.4: Minou and neighbours, places and postcards, Today / Words / Minou tabs, one-word cards with gender colours, quick review, stamp ending
+- [x] Speaking practice with the phone's speech recogniser (skippable, Settings switch)
 - [x] `docs/` folder: every reference in `docs/references.md`, index, v0.3 overview and the concept
 - [x] Research round 2 and the "Promenade" concept: references, options and mock-up in `docs/concept/`
 - [x] Research: playful learning-app references gathered in `docs/references.md`

@@ -1,12 +1,12 @@
 import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import type { Exercise } from '../../utils/exercises';
-import type { Verdict } from '../../utils/text';
+import { keepPunctuation, type Verdict } from '../../utils/text';
 import { sayFrench } from '../../services/audio';
 import { fonts, radius, spacing, typography, useStyles, type Palette } from '../../theme';
 import { OptionButton, type OptionState } from '../OptionButton';
 import { SlowButton, SpeakButton } from '../SpeakButton';
-import { exerciseText, SpeechBubble, speakerFor, Title } from './parts';
+import { exerciseText, SpeechBubble, Title, useNeighbour } from './parts';
 
 type Choice = Extract<Exercise, { kind: 'pick' | 'listen' | 'gap' }>;
 
@@ -19,6 +19,7 @@ export function ChoiceExercise({ exercise, locked, onChange }: {
 }) {
   const s = useStyles(makeStyles);
   const t = useStyles(exerciseText);
+  const who = useNeighbour();
   const [chosen, setChosen] = useState<string | null>(null);
   // Options are French when the learner hears or builds French: selecting one says it.
   const frenchOptions = exercise.kind === 'listen' || exercise.kind === 'gap' || (exercise.kind === 'pick' && exercise.direction === 'en-fr');
@@ -41,7 +42,7 @@ export function ChoiceExercise({ exercise, locked, onChange }: {
       {exercise.kind === 'pick' && exercise.direction === 'fr-en' && (
         <>
           <Title>What does this mean?</Title>
-          <SpeechBubble who={speakerFor(exercise.id)}>
+          <SpeechBubble who={who}>
             <View style={s.row}>
               <SpeakButton text={exercise.prompt} autoPlay />
               <Text style={t.fr}>{exercise.prompt}</Text>
@@ -52,7 +53,7 @@ export function ChoiceExercise({ exercise, locked, onChange }: {
       {exercise.kind === 'pick' && exercise.direction === 'en-fr' && (
         <>
           <Title>How do you say this in French?</Title>
-          <SpeechBubble who={speakerFor(exercise.id)}>
+          <SpeechBubble who={who}>
             <Text style={t.en}>{exercise.prompt}</Text>
           </SpeechBubble>
         </>
@@ -70,7 +71,7 @@ export function ChoiceExercise({ exercise, locked, onChange }: {
       {exercise.kind === 'gap' && (
         <>
           <Title>Fill in the blank</Title>
-          <SpeechBubble who={speakerFor(exercise.id)}>
+          <SpeechBubble who={who}>
             <GapSentence prompt={exercise.prompt} filled={chosen} state={locked ? (chosen === exercise.answer ? 'right' : 'wrong') : 'idle'} />
           </SpeechBubble>
           <Text style={t.hint}>{exercise.hint}</Text>
@@ -90,7 +91,7 @@ export function ChoiceExercise({ exercise, locked, onChange }: {
 /** "Je ___ français." with the chosen word dropped into the blank. */
 function GapSentence({ prompt, filled, state }: { prompt: string; filled: string | null; state: 'idle' | 'right' | 'wrong' }) {
   const s = useStyles(makeStyles);
-  const [before, after] = prompt.split('___');
+  const [before, after] = keepPunctuation(prompt).split('___');
   return (
     <Text style={s.gapText}>
       {before}

@@ -3,17 +3,17 @@ import Animated, {
   cancelAnimation, Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withRepeat, withSequence, withSpring,
   withTiming,
 } from 'react-native-reanimated';
-import { Coco } from './Coco';
-import { Hugo, Lea } from './People';
+import { Minou } from './Minou';
+import { Basile, Noisette, Plume } from './Neighbours';
 import type { Mood } from './moods';
 
 export type { Mood } from './moods';
-export type Who = 'coco' | 'lea' | 'hugo';
-const DRAWINGS = { coco: Coco, lea: Lea, hugo: Hugo };
+export type Who = 'minou' | 'noisette' | 'basile' | 'plume';
+const DRAWINGS = { minou: Minou, noisette: Noisette, basile: Basile, plume: Plume };
 
 /**
  * A character that is alive: breathes gently, blinks, jumps for joy on `cheer`, droops and shakes on `sad`,
- * tilts on `think`. With the phone's "remove animations" setting on, it stays still.
+ * tilts on `think`, nods off on `sleepy`. With the phone's "remove animations" setting on, it stays still.
  */
 export function Character({ who, mood = 'happy', size }: { who: Who; mood?: Mood; size: number }) {
   const reduce = useReducedMotion();
@@ -57,6 +57,8 @@ export function Character({ who, mood = 'happy', size }: { who: Who; mood?: Mood
       tilt.value = withSpring(-4);
     } else if (mood === 'think') {
       tilt.value = withSpring(8);
+    } else if (mood === 'sleepy') {
+      tilt.value = withSpring(-6);
     } else {
       tilt.value = withSpring(0);
     }

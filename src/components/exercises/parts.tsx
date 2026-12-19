@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { createContext, useContext, type ReactNode } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { Character, type Who } from '../characters/Character';
 import { fonts, radius, spacing, sz, typography, useStyles, type Palette } from '../../theme';
@@ -9,12 +9,9 @@ export function Title({ children }: { children: string }) {
   return <Text style={s.title} accessibilityRole="header">{children}</Text>;
 }
 
-/** Picks Léa or Hugo for an exercise, steadily (the same exercise always gets the same friend). */
-export function speakerFor(id: string): Who {
-  let h = 0;
-  for (const c of id) h = (h * 31 + c.charCodeAt(0)) | 0;
-  return Math.abs(h) % 2 ? 'lea' : 'hugo';
-}
+/** The neighbour of the place the current lesson happens in: they say the lesson's lines. */
+export const NeighbourContext = createContext<Who>('minou');
+export const useNeighbour = () => useContext(NeighbourContext);
 
 /** A character saying something, in a speech bubble. */
 export function SpeechBubble({ who, children }: { who: Who; children: ReactNode }) {
@@ -34,11 +31,11 @@ export function SpeechBubble({ who, children }: { who: Who; children: ReactNode 
 const TAIL = sz(10);
 const makeStyles = (p: Palette) =>
   StyleSheet.create({
-    title: { fontSize: typography.title, fontFamily: fonts.black, color: p.text },
+    title: { fontSize: typography.title, fontFamily: fonts.title, color: p.text },
     row: { flexDirection: 'row', alignItems: 'flex-end', gap: spacing.xs },
     bubbleWrap: { flex: 1, justifyContent: 'center', marginBottom: sz(36) },
     bubble: {
-      borderWidth: 2, borderColor: p.border, borderRadius: radius.lg, backgroundColor: p.card,
+      borderWidth: 2, borderColor: p.border, borderRadius: radius.lg, borderBottomLeftRadius: sz(6), backgroundColor: p.card,
       paddingHorizontal: spacing.md, paddingVertical: spacing.md, gap: spacing.sm,
     },
     tailOuter: {

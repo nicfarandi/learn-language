@@ -1,4 +1,4 @@
-# Fresh concept: "Promenade" (proposed for v0.4, waiting on approval)
+# Fresh concept: "Promenade" (approved, built in v0.4.0)
 
 ![Concept](promenade-v0.4.png)
 

@@ -1,47 +1,56 @@
 # Design direction: Learn Language
 
-> **Status:** playful redesign shipped in v0.3.0, at your request ("like Duolingo, with characters and
-> animations"). This replaces the earlier calm "exercise book" proposal. References: `docs/references.md`.
+> **Status:** "Promenade", shipped in v0.4.0 (approved). Concept and options: `docs/concept/`. Every source:
+> `docs/references.md`. Real screens: `docs/v0.4-screens.png`. The earlier Duolingo-style look (v0.3) is in
+> `docs/v0.3-overview.png`.
 
 ## Feel
-Bright, friendly and tactile: rounded shapes, chunky buttons that sink when pressed, characters that react.
-Gentle gamification: XP and a day streak, but no hearts, no lives, no guilt.
+A calm, warm stroll through a little French town with Minou. Few screens, one clear next step, soft
+cards on cream paper, characters with feelings. Gentle motivation (a 5-minute ring, stamps, postcards);
+no hearts, no scores to stress over, no punishment for a missed day.
 
-## Cast (original, drawn in code with SVG, `src/components/characters/`)
-- **Coco**: a round little French rooster with a tricolour tail. The mascot: hosts the Learn cards, reacts to
-  every answer (jumps on right, droops on wrong), cheers at the end of a lesson.
-- **Léa** (red beret, striped top) and **Hugo** (curls, round glasses): say the sentences in exercises,
-  in speech bubbles, and stand beside the path on Home.
-- Every character breathes, blinks and has four moods: happy, cheer, sad, think.
+## Structure
+- **Today** tab: greeting, 5-minute goal ring, one **Continue** card, a **Quick review** of missed words,
+  and **Your town**: one postcard per unit (place), with stamps.
+- **Place** screen: the neighbour, "You'll be able to…", the four lessons with stamps.
+- **Lesson**: one **word card** at a time (gender chip: le blue, la coral, les violet; Minou's tip), rule
+  cards, then practice. Choose → Check → feedback sheet. One **say it out loud** line, always skippable.
+  Ends with a **postcard stamp**, minutes, new words and % right.
+- **Words** tab: everything learnt, by place, tap to hear. **Minou** tab: days in a row, minutes,
+  words, postcard collection, settings.
 
-## System
-- **Font:** Nunito (SemiBold body, ExtraBold/Black headings), bundled.
-- **Palette** (`src/theme.ts`): white or deep navy background, blue primary, green right, red wrong,
-  orange streak, gold XP; one colour per unit for banners and path nodes. Each solid colour has an `Edge`
-  twin for the 3D band. White text on colour is ≥ 3:1 (bold, large) and body text ≥ 4.5:1.
-- **Pressable3D** is the one press behaviour for buttons, answer cards, word tiles, path nodes and speakers.
-- **Motion** (Reanimated): springy progress bar, sheet slides up, right answers pop, wrong ones shake, tiles
-  hop onto the answer line, confetti and count-up stats at the end. All of it stops with the phone's
-  "remove animations" setting.
-- **Sound:** recorded French for every line (see `scripts/make_audio.py`), short chimes for right, wrong and
-  lesson complete (switchable in Settings), light haptic tick on press (switchable).
+## Cast (`src/components/characters/`, drawn for this app in SVG)
+- **Minou** (calico kitten, blue scarf): companion and host; happy, cheer, sad, think, sleepy.
+- **Noisette** (hedgehog barista), **Basile** (bear baker), **Plume** (pigeon station guard): each
+  place has one (`src/content/places.ts`); they say the lesson's lines.
+- They breathe, blink and react; still with the phone's "remove animations" setting.
+
+## System (`src/theme.ts`)
+- **Fonts:** Fredoka (titles, buttons), Nunito (reading).
+- **Colours:** cream `#FFF8F0`, navy ink `#1E2A4A`, blue `#4060F0` for the next action, mint for right,
+  coral for wrong, orange for the goal; pastel postcard colours per place. Dark palette with the same keys.
+- **Shape:** pill buttons with a soft 3 px band, 16–28 px card radii, soft shadows instead of borders.
+
+## Speech
+- Listening: recorded clips for every line (`scripts/make_audio.py`, Kokoro, offline). Google Chirp 3 HD
+  voices (one per character) are ready to use once a key is added; see `docs/concept/README.md`.
+- Speaking: the phone's own recogniser (`expo-speech-recognition`), words turn green as heard; 80 % of
+  words = right. Off switch in Settings.
 
 ## The golden rules, and where they show
-1. **Consistency:** one button component, one press feel, one title style per exercise ("Tap what you hear",
-   "Fill in the blank"…), the same footer Check button in every exercise.
-2. **Universal usability:** light and dark palettes, sizes scale with the screen, touch targets ≥ 48,
-   checked contrast, French and English never depend on colour alone.
-3. **Informative feedback:** every answer gets a colour sheet, a heading, the right French spoken, the
-   English, and the rule behind a mistake; plus chime, haptic and Coco's reaction.
-4. **Dialogs that yield closure:** each lesson ends on a result screen (XP, accuracy, minutes) and a list
-   of what to look at again.
-5. **Prevent errors:** Check stays disabled until there is an answer; locked lessons explain why they are
-   locked instead of doing nothing.
-6. **Easy reversal:** a choice can be changed until Check; a placed word tile goes back with one tap;
-   Learn cards have Back; leaving a lesson halfway asks first ("Keep learning / End lesson").
-7. **User in control:** tap a path node to see the lesson before starting; replay any audio, slowly with
-   the turtle or by holding; Settings for sound and vibration.
-8. **Reduce short-term memory load:** the hint and English stay on screen; the blank fills in place;
-   unit banners open to show what you'll be able to do; mistakes are listed at the end.
-9. **Accessibility:** every control has a spoken label and hint, characters are hidden from screen readers,
-   feedback is announced (live region), motion respects the system setting.
+1. **Consistency:** one button, one press feel, one exercise anatomy (title, neighbour's bubble, answers,
+   footer button).
+2. **Universal usability:** light and dark, sizes scale, touch targets ≥ 48, checked contrast, gender is
+   shown by word and colour, never colour alone.
+3. **Informative feedback:** colour sheet, heading, the right French spoken, the rule for a mistake, chime,
+   haptic, Minou's reaction; words turn green while speaking.
+4. **Closure:** every lesson ends on its postcard stamp and a list of what to look at again.
+5. **Prevent errors:** Check stays disabled until there's an answer; locked lessons say why.
+6. **Easy reversal:** change a choice until Check; tiles go back with a tap; Back on learn cards; leaving a
+   lesson asks first.
+7. **User in control:** skip speaking any time, slow audio, replay, Settings for sound, vibration and
+   speaking.
+8. **Reduce memory load:** one word per card; hints and English stay visible; "You'll be able to" per place;
+   missed words come back in Quick review.
+9. **Accessibility:** spoken labels and hints on every control, characters hidden from screen readers,
+   feedback announced, motion respects the system setting.
