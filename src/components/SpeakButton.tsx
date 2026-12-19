@@ -1,26 +1,63 @@
-import { Pressable, StyleSheet, Text } from 'react-native';
-import { sayFrench } from '../services/audio';
-import { radius, sz, touchTarget, useStyles, type Palette } from '../theme';
+import { useEffect, useState } from 'react';
+import { StyleSheet, View } from 'react-native';
+import { sayFrench, subscribePlaying } from '../services/audio';
+import { radius, sz, touchTarget, usePalette } from '../theme';
+import { SpeakerIcon, TurtleIcon } from './Icons';
+import { Pressable3D } from './ui/Pressable3D';
 
-/** A round 🔊 button that says the French text; long-press says it slowly. */
-export function SpeakButton({ text, big }: { text: string; big?: boolean }) {
-  const s = useStyles(makeStyles);
-  const size = big ? sz(72) : touchTarget;
+function usePlaying(text: string): boolean {
+  const [on, setOn] = useState(false);
+  useEffect(() => subscribePlaying((t) => setOn(t === text)), [text]);
+  return on;
+}
+
+/** A chunky blue speaker that says the French; its waves pulse while it plays. Long-press plays it slowly. */
+export function SpeakButton({ text, big, autoPlay }: { text: string; big?: boolean; autoPlay?: boolean }) {
+  const p = usePalette();
+  const on = usePlaying(text);
+  const [tick, setTick] = useState(0);
+  useEffect(() => {
+    if (!on) return;
+    const id = setInterval(() => setTick((t) => t + 1), 220);
+    return () => clearInterval(id);
+  }, [on]);
+  const wave = (on ? tick % 3 : 2) as 0 | 1 | 2;
+  useEffect(() => { if (autoPlay) sayFrench(text); }, [autoPlay, text]);
+
+  const size = big ? sz(96) : touchTarget;
   return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel="Listen"
+    <Pressable3D
       onPress={() => sayFrench(text)}
       onLongPress={() => sayFrench(text, { slow: true })}
-      style={({ pressed }) => [s.button, { width: size, height: size }, pressed && s.pressed]}
+      face={p.primary}
+      edgeColor={p.primaryEdge}
+      radius={big ? radius.xl : radius.md}
+      accessibilityLabel={`Listen: ${text}`}
+      accessibilityHint="Hold to hear it slowly"
+      faceStyle={[s.face, { width: size, height: size }]}
     >
-      <Text style={{ fontSize: big ? sz(30) : sz(20) }}>🔊</Text>
-    </Pressable>
+      <SpeakerIcon size={big ? sz(52) : sz(26)} color={p.primaryText} waves={wave} />
+    </Pressable3D>
   );
 }
 
-const makeStyles = (p: Palette) =>
-  StyleSheet.create({
-    button: { borderRadius: radius.pill, backgroundColor: p.primaryMuted, alignItems: 'center', justifyContent: 'center' },
-    pressed: { opacity: 0.7 },
-  });
+/** The small "slow" speaker next to the big one in listening questions. */
+export function SlowButton({ text }: { text: string }) {
+  const p = usePalette();
+  return (
+    <Pressable3D
+      onPress={() => sayFrench(text, { slow: true })}
+      face={p.primary}
+      edgeColor={p.primaryEdge}
+      radius={radius.lg}
+      accessibilityLabel="Listen slowly"
+      faceStyle={[s.face, { width: sz(64), height: sz(64) }]}
+    >
+      <View><TurtleIcon size={sz(34)} color={p.primaryText} /></View>
+    </Pressable3D>
+  );
+}
+
+const s = StyleSheet.create({
+  face: { alignItems: 'center', justifyContent: 'center' },
+});

@@ -1,4 +1,4 @@
-import { acceptedForms, checkTyped, normalize, sentenceTiles } from '../src/utils/text';
+import { acceptedForms, checkTyped, normalize, sentenceTiles, speakable } from '../src/utils/text';
 
 it('normalizes case, accents and punctuation', () => {
   expect(normalize('  Ça va bien, merci ! ')).toBe('ca va bien merci');
@@ -34,8 +34,6 @@ it('splits a sentence into word tiles without punctuation', () => {
 });
 
 it('reads word-list notation sensibly aloud', () => {
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
-  const { speakable } = require('../src/services/audio') as typeof import('../src/services/audio');
   expect(speakable('il / elle parle')).toBe('il, elle parle');
   expect(speakable("j'ai … ans")).toBe("j'ai ans");
 });

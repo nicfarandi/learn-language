@@ -3,6 +3,20 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.3.0',
+    released: '2026-12-19 20:00',
+    title: 'A brighter look, real voices',
+    notes: [
+      'Meet Coco, a little French rooster who cheers you on, and friends Léa and Hugo, who say the sentences.',
+      'Home is now a winding path: tap a lesson to see what it teaches, then start. Unit banners show what you’ll be able to do.',
+      'Every French word and sentence now has a natural recorded voice, the same on every phone. Hold a speaker, or tap the turtle, to hear it slowly.',
+      'Choose an answer, then press Check: you can change your mind first. Right and wrong answers slide up with the spoken answer and the rule.',
+      'Chunky buttons, animations, chimes and a light vibration (both can be turned off in Settings).',
+      'Earn XP for each lesson and keep a day streak. Lessons end with your XP, accuracy and time.',
+      'Leaving a lesson halfway now asks first.',
+    ],
+  },
+  {
     version: '0.2.0',
     released: '2026-11-27 19:00',
     title: 'All of Stage 1',

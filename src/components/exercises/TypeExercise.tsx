@@ -2,46 +2,53 @@ import { useState } from 'react';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
 import type { Exercise } from '../../utils/exercises';
 import { checkTyped, type Verdict } from '../../utils/text';
-import { radius, spacing, touchTarget, typography, useStyles, usePalette, type Palette } from '../../theme';
-import { Button } from '../Button';
+import { fonts, radius, spacing, sz, typography, useStyles, usePalette, type Palette } from '../../theme';
+import { exerciseText, SpeechBubble, speakerFor, Title } from './parts';
 
 type TypeIt = Extract<Exercise, { kind: 'type' }>;
 
 /** Type the French. Accents and small typos count as "almost right". */
-export function TypeExercise({ exercise, locked, onAnswer }: { exercise: TypeIt; locked: boolean; onAnswer: (v: Verdict) => void }) {
+export function TypeExercise({ exercise, locked, onChange, onSubmit }: {
+  exercise: TypeIt; locked: boolean; onChange: (v: Verdict | null) => void; onSubmit: () => void;
+}) {
   const s = useStyles(makeStyles);
+  const t = useStyles(exerciseText);
   const palette = usePalette();
   const [text, setText] = useState('');
-  const check = () => onAnswer(checkTyped(text, exercise.accepted));
 
   return (
     <View style={s.wrap}>
-      <Text style={s.instruction}>Type it in French</Text>
-      <Text style={s.prompt}>{exercise.en}</Text>
+      <Title>Type this in French</Title>
+      <SpeechBubble who={speakerFor(exercise.id)}>
+        <Text style={t.en}>{exercise.en}</Text>
+      </SpeechBubble>
       <TextInput
         style={s.input}
         value={text}
-        onChangeText={setText}
+        onChangeText={(v) => {
+          setText(v);
+          onChange(v.trim() ? checkTyped(v, exercise.accepted) : null);
+        }}
         editable={!locked}
         autoCapitalize="none"
         autoCorrect={false}
-        placeholder="Type here"
+        multiline
+        submitBehavior="submit"
+        placeholder="Type in French"
         placeholderTextColor={palette.textMuted}
-        onSubmitEditing={() => text.trim() && !locked && check()}
+        onSubmitEditing={() => { if (text.trim() && !locked) onSubmit(); }}
         returnKeyType="done"
+        accessibilityLabel="Your answer in French"
       />
-      {!locked && <Button label="Check" onPress={check} disabled={!text.trim()} />}
     </View>
   );
 }
 
 const makeStyles = (p: Palette) =>
   StyleSheet.create({
-    wrap: { gap: spacing.lg },
-    instruction: { fontSize: typography.small, color: p.textMuted, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 0.5 },
-    prompt: { fontSize: typography.title, color: p.text, fontWeight: '700' },
+    wrap: { gap: spacing.xl },
     input: {
-      minHeight: touchTarget, borderRadius: radius.md, borderWidth: 2, borderColor: p.border, backgroundColor: p.card,
-      paddingHorizontal: spacing.md, fontSize: typography.large, color: p.text,
+      minHeight: sz(120), borderRadius: radius.md, borderWidth: 2, borderColor: p.border, backgroundColor: p.sunken,
+      padding: spacing.md, fontSize: typography.large, fontFamily: fonts.regular, color: p.text, textAlignVertical: 'top',
     },
   });

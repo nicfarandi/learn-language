@@ -1,0 +1,69 @@
+import { ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
+import { router } from 'expo-router';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { Button } from '../src/components/Button';
+import { Character } from '../src/components/characters/Character';
+import { usePrefs } from '../src/hooks/usePrefs';
+import { sayFrench } from '../src/services/audio';
+import { setPref, type Prefs } from '../src/services/settings';
+import { fonts, radius, spacing, sz, touchTarget, typography, usePalette, useStyles, type Palette } from '../src/theme';
+
+const ROWS: { key: keyof Prefs; title: string; detail: string }[] = [
+  { key: 'soundEffects', title: 'Sound effects', detail: 'A chime for right and wrong answers.' },
+  { key: 'haptics', title: 'Vibration', detail: 'A light tick when you press a button.' },
+];
+
+export default function Settings() {
+  const s = useStyles(makeStyles);
+  const p = usePalette();
+  const prefs = usePrefs();
+  return (
+    <SafeAreaView style={s.screen} edges={['top', 'bottom']}>
+      <ScrollView contentContainerStyle={s.body}>
+        <Text style={s.title} accessibilityRole="header">Settings</Text>
+        <View style={s.card}>
+          {ROWS.map((r, i) => (
+            <View key={r.key} style={[s.row, i > 0 && s.rowBorder]}>
+              <View style={s.flex}>
+                <Text style={s.rowTitle}>{r.title}</Text>
+                <Text style={s.rowDetail}>{r.detail}</Text>
+              </View>
+              <Switch
+                value={prefs[r.key]}
+                onValueChange={(v) => { void setPref(r.key, v); }}
+                accessibilityLabel={r.title}
+                trackColor={{ true: p.success, false: p.border }}
+                thumbColor={p.card}
+              />
+            </View>
+          ))}
+        </View>
+        <View style={s.card}>
+          <View style={s.row}>
+            <Character who="coco" size={sz(64)} />
+            <View style={s.flex}>
+              <Text style={s.rowTitle}>Test the French voice</Text>
+              <Text style={s.rowDetail}>Every word and sentence is recorded. Hold any speaker to hear it slowly.</Text>
+            </View>
+          </View>
+          <Button label="Play a sample" kind="secondary" onPress={() => sayFrench("Je m'appelle Paul.")} />
+        </View>
+        <Button label="What’s new" kind="secondary" onPress={() => router.push('/releases')} />
+        <Button label="Done" onPress={() => router.back()} />
+      </ScrollView>
+    </SafeAreaView>
+  );
+}
+
+const makeStyles = (p: Palette) =>
+  StyleSheet.create({
+    screen: { flex: 1, backgroundColor: p.background },
+    body: { padding: spacing.lg, gap: spacing.lg },
+    title: { fontSize: typography.hero, fontFamily: fonts.black, color: p.text },
+    card: { borderWidth: 2, borderColor: p.border, borderRadius: radius.lg, padding: spacing.md, gap: spacing.md },
+    row: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, minHeight: touchTarget },
+    rowBorder: { borderTopWidth: 2, borderColor: p.border, paddingTop: spacing.md },
+    flex: { flex: 1 },
+    rowTitle: { fontSize: typography.large, fontFamily: fonts.bold, color: p.text },
+    rowDetail: { fontSize: typography.body, fontFamily: fonts.regular, color: p.textMuted },
+  });

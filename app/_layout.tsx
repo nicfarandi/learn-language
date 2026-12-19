@@ -5,7 +5,13 @@ import { StatusBar } from 'expo-status-bar';
 import { NavigationBar } from 'expo-navigation-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
+import { useFonts } from 'expo-font';
+// One file per weight, so only the three weights the app uses are bundled.
+import { Nunito_600SemiBold } from '@expo-google-fonts/nunito/600SemiBold';
+import { Nunito_800ExtraBold } from '@expo-google-fonts/nunito/800ExtraBold';
+import { Nunito_900Black } from '@expo-google-fonts/nunito/900Black';
 import { initDb } from '../src/db/client';
+import { loadPrefs } from '../src/services/settings';
 import { Button } from '../src/components/Button';
 import { spacing, typography, usePalette } from '../src/theme';
 
@@ -23,9 +29,12 @@ export default function RootLayout() {
   const [ready, setReady] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
+  // Bundled with the app, so this only waits for the files to load; if it fails the system font is used.
+  const [fontsLoaded, fontError] = useFonts({ Nunito_600SemiBold, Nunito_800ExtraBold, Nunito_900Black });
 
   useEffect(() => {
     initDb()
+      .then(() => loadPrefs())
       .then(() => setReady(true))
       .catch((e: unknown) => setError(e instanceof Error ? e.message : String(e)));
   }, [attempt]);
@@ -38,10 +47,12 @@ export default function RootLayout() {
         <Button label="Try again" onPress={() => { setError(null); setAttempt((a) => a + 1); }} />
       </View>
     );
-  } else if (!ready) {
+  } else if (!ready || (!fontsLoaded && !fontError)) {
     body = <ActivityIndicator style={[styles.fill, { backgroundColor: palette.background }]} color={palette.primary} />;
   } else {
-    body = <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: palette.background } }} />;
+    body = (
+      <Stack screenOptions={{ headerShown: false, animation: 'slide_from_right', contentStyle: { backgroundColor: palette.background } }} />
+    );
   }
 
   return (

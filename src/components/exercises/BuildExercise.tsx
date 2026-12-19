@@ -1,66 +1,87 @@
 import { useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
+import Animated, { FadeIn, LinearTransition, ZoomIn } from 'react-native-reanimated';
 import type { Exercise } from '../../utils/exercises';
 import { normalize, type Verdict } from '../../utils/text';
-import { radius, spacing, touchTarget, typography, useStyles, type Palette } from '../../theme';
-import { Button } from '../Button';
+import { fonts, radius, spacing, touchTarget, typography, usePalette, useStyles, type Palette } from '../../theme';
+import { Pressable3D } from '../ui/Pressable3D';
+import { exerciseText, SpeechBubble, speakerFor, Title } from './parts';
 
 type Build = Extract<Exercise, { kind: 'build' }>;
 
-/** Tap the word tiles in order to make the French sentence. */
-export function BuildExercise({ exercise, locked, onAnswer }: { exercise: Build; locked: boolean; onAnswer: (v: Verdict) => void }) {
+/**
+ * Tap the word tiles in order to make the French sentence. A tile hops up onto the answer lines and leaves
+ * its outline in the word bank; tap it again to send it back.
+ */
+export function BuildExercise({ exercise, locked, onChange }: { exercise: Build; locked: boolean; onChange: (v: Verdict | null) => void }) {
   const s = useStyles(makeStyles);
+  const t = useStyles(exerciseText);
   // Tiles are tracked by position, because a sentence can use the same word twice.
   const [chosen, setChosen] = useState<number[]>([]);
-  const remaining = exercise.tiles.map((t, i) => ({ t, i })).filter(({ i }) => !chosen.includes(i));
 
-  const check = () => {
-    const built = chosen.map((i) => exercise.tiles[i]).join(' ');
-    onAnswer(normalize(built) === normalize(exercise.answer) ? 'right' : 'wrong');
+  const update = (next: number[]) => {
+    setChosen(next);
+    if (next.length === 0) return onChange(null);
+    const built = next.map((i) => exercise.tiles[i]).join(' ');
+    onChange(normalize(built) === normalize(exercise.answer) ? 'right' : 'wrong');
   };
 
   return (
     <View style={s.wrap}>
-      <Text style={s.instruction}>Build the sentence</Text>
-      <Text style={s.prompt}>{exercise.en}</Text>
-      <View style={[s.answerRow]}>
-        {chosen.map((i) => (
-          <Tile key={i} label={exercise.tiles[i]} disabled={locked} onPress={() => setChosen(chosen.filter((c) => c !== i))} />
-        ))}
+      <Title>Write this in French</Title>
+      <SpeechBubble who={speakerFor(exercise.id)}>
+        <Text style={t.en}>{exercise.en}</Text>
+      </SpeechBubble>
+      <View style={s.lines}>
+        <View style={s.rule} />
+        <View style={[s.rule, { top: touchTarget + spacing.md * 2 }]} />
+        <View style={s.answerRow}>
+          {chosen.map((i) => (
+            <Animated.View key={i} entering={ZoomIn.duration(160)} layout={LinearTransition.springify().damping(18)}>
+              <Tile label={exercise.tiles[i]} disabled={locked} onPress={() => update(chosen.filter((c) => c !== i))} />
+            </Animated.View>
+          ))}
+        </View>
       </View>
       <View style={s.pool}>
-        {remaining.map(({ t, i }) => (
-          <Tile key={i} label={t} disabled={locked} onPress={() => setChosen([...chosen, i])} />
-        ))}
+        {exercise.tiles.map((tile, i) =>
+          chosen.includes(i) ? (
+            <Animated.View key={i} entering={FadeIn} style={s.slot}>
+              <Text style={[s.tileLabel, s.hidden]}>{tile}</Text>
+            </Animated.View>
+          ) : (
+            <Animated.View key={i} entering={FadeIn}>
+              <Tile label={tile} disabled={locked} onPress={() => update([...chosen, i])} />
+            </Animated.View>
+          ),
+        )}
       </View>
-      {!locked && <Button label="Check" onPress={check} disabled={chosen.length === 0} />}
     </View>
   );
 }
 
 function Tile({ label, onPress, disabled }: { label: string; onPress: () => void; disabled: boolean }) {
   const s = useStyles(makeStyles);
+  const p = usePalette();
   return (
-    <Pressable accessibilityRole="button" onPress={onPress} disabled={disabled} style={({ pressed }) => [s.tile, pressed && s.pressed]}>
+    <Pressable3D onPress={onPress} disabled={disabled} face={p.card} edgeColor={p.border} borderColor={p.border} radius={radius.sm} faceStyle={s.tile} accessibilityLabel={label}>
       <Text style={s.tileLabel}>{label}</Text>
-    </Pressable>
+    </Pressable3D>
   );
 }
 
 const makeStyles = (p: Palette) =>
   StyleSheet.create({
-    wrap: { gap: spacing.lg },
-    instruction: { fontSize: typography.small, color: p.textMuted, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 0.5 },
-    prompt: { fontSize: typography.large, color: p.text, fontWeight: '700' },
-    answerRow: {
-      flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm, minHeight: touchTarget + spacing.md,
-      borderBottomWidth: 2, borderColor: p.border, paddingBottom: spacing.sm,
-    },
+    wrap: { gap: spacing.xl },
+    lines: { minHeight: (touchTarget + spacing.md) * 2 },
+    rule: { position: 'absolute', left: 0, right: 0, top: touchTarget + spacing.sm, height: 2, backgroundColor: p.border },
+    answerRow: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm, rowGap: spacing.md },
     pool: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm, justifyContent: 'center' },
-    tile: {
-      minHeight: touchTarget, paddingHorizontal: spacing.md, justifyContent: 'center',
-      borderRadius: radius.sm, borderWidth: 2, borderColor: p.border, backgroundColor: p.card,
+    tile: { minHeight: touchTarget, paddingHorizontal: spacing.md, justifyContent: 'center' },
+    slot: {
+      minHeight: touchTarget, paddingHorizontal: spacing.md + 2, justifyContent: 'center', borderRadius: radius.sm,
+      backgroundColor: p.border, marginBottom: 4,
     },
-    pressed: { opacity: 0.7 },
-    tileLabel: { fontSize: typography.body, color: p.text },
+    hidden: { opacity: 0 },
+    tileLabel: { fontSize: typography.large, fontFamily: fonts.regular, color: p.text },
   });

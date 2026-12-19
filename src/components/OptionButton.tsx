@@ -1,41 +1,61 @@
-import { Pressable, StyleSheet, Text } from 'react-native';
-import { radius, spacing, touchTarget, typography, useStyles, type Palette } from '../theme';
+import { useEffect } from 'react';
+import { StyleSheet, Text } from 'react-native';
+import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withSequence, withSpring, withTiming } from 'react-native-reanimated';
+import { fonts, radius, spacing, touchTarget, typography, usePalette } from '../theme';
+import { Pressable3D } from './ui/Pressable3D';
 
 export type OptionState = 'idle' | 'selected' | 'right' | 'wrong' | 'faded';
 
-export function OptionButton({ label, state, onPress, disabled }: { label: string; state: OptionState; onPress: () => void; disabled?: boolean }) {
-  const s = useStyles(makeStyles);
+/** An answer card. Selected = blue; then right pops green, wrong shakes red. */
+export function OptionButton({ label, state, onPress, disabled, big, center }: {
+  label: string; state: OptionState; onPress: () => void; disabled?: boolean; big?: boolean; center?: boolean;
+}) {
+  const p = usePalette();
+  const reduce = useReducedMotion();
+  const x = useSharedValue(0);
+  const scale = useSharedValue(1);
+  useEffect(() => {
+    if (reduce) return;
+    if (state === 'wrong') {
+      x.value = withSequence(withTiming(-8, { duration: 50 }), withTiming(8, { duration: 70 }), withTiming(-5, { duration: 60 }), withTiming(0, { duration: 50 }));
+    } else if (state === 'right') {
+      scale.value = withSequence(withTiming(1.05, { duration: 110 }), withSpring(1, { damping: 8 }));
+    }
+  }, [state, reduce, x, scale]);
+  const anim = useAnimatedStyle(() => ({ transform: [{ translateX: x.value }, { scale: scale.value }] }));
+
+  const look = {
+    idle: { face: p.card, edge: p.border, border: p.border, text: p.text },
+    selected: { face: p.primaryMuted, edge: p.primary, border: p.primary, text: p.primary },
+    right: { face: p.successMuted, edge: p.success, border: p.success, text: p.successText },
+    wrong: { face: p.dangerMuted, edge: p.danger, border: p.danger, text: p.dangerText },
+    faded: { face: p.card, edge: p.border, border: p.border, text: p.textMuted },
+  }[state];
+
   return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityState={{ selected: state === 'selected', disabled }}
-      onPress={onPress}
-      disabled={disabled}
-      style={({ pressed }) => [s.base, s[state], pressed && !disabled && s.pressed]}
-    >
-      <Text style={[s.label, state === 'faded' && s.fadedLabel]}>{label}</Text>
-    </Pressable>
+    <Animated.View style={[anim, state === 'faded' && s.faded]}>
+      <Pressable3D
+        onPress={onPress}
+        disabled={disabled}
+        face={look.face}
+        edgeColor={look.edge}
+        borderColor={look.border}
+        radius={radius.md}
+        accessibilityLabel={label}
+        accessibilityState={{ selected: state === 'selected' }}
+        faceStyle={[s.face, big && s.big, center && s.center]}
+      >
+        <Text style={[s.label, big && s.bigLabel, { color: look.text }]}>{label}</Text>
+      </Pressable3D>
+    </Animated.View>
   );
 }
 
-const makeStyles = (p: Palette) =>
-  StyleSheet.create({
-    base: {
-      minHeight: touchTarget,
-      borderRadius: radius.md,
-      borderWidth: 2,
-      paddingHorizontal: spacing.md,
-      paddingVertical: spacing.sm,
-      justifyContent: 'center',
-      backgroundColor: p.card,
-      borderColor: p.border,
-    },
-    idle: {},
-    selected: { borderColor: p.primary, backgroundColor: p.primaryMuted },
-    right: { borderColor: p.success, backgroundColor: p.successMuted },
-    wrong: { borderColor: p.danger, backgroundColor: p.dangerMuted },
-    faded: { opacity: 0.35 },
-    pressed: { opacity: 0.8 },
-    label: { fontSize: typography.body, color: p.text },
-    fadedLabel: {},
-  });
+const s = StyleSheet.create({
+  face: { minHeight: touchTarget + 4, paddingHorizontal: spacing.lg, paddingVertical: spacing.md, justifyContent: 'center' },
+  big: { minHeight: touchTarget * 1.5 },
+  center: { alignItems: 'center' },
+  faded: { opacity: 0.5 },
+  label: { fontSize: typography.large, fontFamily: fonts.regular },
+  bigLabel: { fontFamily: fonts.bold },
+});

@@ -1,59 +1,91 @@
-import { StyleSheet, Text, View } from 'react-native';
+import { useState } from 'react';
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import Animated, { SlideInDown } from 'react-native-reanimated';
 import type { Note } from '../content/types';
 import type { Explain } from '../utils/exercises';
 import type { Verdict } from '../utils/text';
-import { radius, spacing, typography, useStyles, type Palette } from '../theme';
+import { fonts, spacing, sz, typography, usePalette, useStyles, type Palette } from '../theme';
 import { Button } from './Button';
+import { Character } from './characters/Character';
+import { CheckIcon, CloseIcon } from './Icons';
 import { RichText } from './RichText';
 import { SpeakButton } from './SpeakButton';
 
-const HEADINGS: Record<Verdict, string> = {
-  right: 'Correct!',
-  almost: 'Almost — check the spelling',
-  wrong: 'Not quite',
-};
+const PRAISE = ['Bravo !', 'Super !', 'Parfait !', 'Excellent!', 'Nicely done!', 'Très bien !'];
 
-/** After every answer: the right French, the English, and the why. */
-export function Feedback({ verdict, explain, note, onContinue }: { verdict: Verdict; explain?: Explain; note?: Note; onContinue: () => void }) {
+/**
+ * After every answer, a sheet slides up from the bottom: green for right, amber for almost, red for wrong.
+ * Coco reacts, the right French is shown and can be heard, and a wrong answer gets the rule that explains it.
+ */
+export function Feedback({ verdict, explain, note, onContinue, bottomInset }: {
+  verdict: Verdict; explain?: Explain; note?: Note; onContinue: () => void; bottomInset: number;
+}) {
   const s = useStyles(makeStyles);
-  const tone = verdict === 'right' ? s.right : verdict === 'almost' ? s.almost : s.wrong;
+  const p = usePalette();
+  const [praise] = useState(() => PRAISE[Math.floor(Math.random() * PRAISE.length)]);
+  const tone = {
+    right: { bg: p.successMuted, ink: p.successText, solid: p.success, heading: praise, button: 'success' as const },
+    almost: { bg: p.warningMuted, ink: p.warningText, solid: p.warning, heading: 'Almost! Mind the spelling:', button: 'primary' as const },
+    wrong: { bg: p.dangerMuted, ink: p.dangerText, solid: p.danger, heading: 'Correct answer:', button: 'danger' as const },
+  }[verdict];
+
   return (
-    <View style={[s.panel, tone]}>
-      <Text style={s.heading}>{HEADINGS[verdict]}</Text>
-      {explain && (
-        <View style={s.row}>
-          <View style={s.flex}>
-            <Text style={s.fr}>{explain.fr}</Text>
-            <Text style={s.en}>{explain.en}</Text>
+    <Animated.View
+      entering={SlideInDown.springify().damping(20).stiffness(180)}
+      style={[s.sheet, { backgroundColor: tone.bg, paddingBottom: spacing.lg + bottomInset }]}
+      accessibilityLiveRegion="polite"
+    >
+      <View style={s.top}>
+        <View style={[s.badge, { backgroundColor: tone.solid }]}>
+          {verdict === 'wrong' ? <CloseIcon size={sz(22)} color={p.onSolid} /> : <CheckIcon size={sz(22)} color={p.onSolid} />}
+        </View>
+        <Text style={[s.heading, { color: tone.ink }]} accessibilityRole="header">{tone.heading}</Text>
+        <View style={s.mascot}>
+          <Character who="coco" mood={verdict === 'wrong' ? 'sad' : 'cheer'} size={sz(64)} />
+        </View>
+      </View>
+      <ScrollView style={s.scroll} contentContainerStyle={s.scrollBody}>
+        {explain && (
+          <View style={s.row}>
+            <SpeakButton text={explain.fr} autoPlay={verdict !== 'right'} />
+            <View style={s.flex}>
+              <Text style={[s.fr, { color: tone.ink }]}>{explain.fr}</Text>
+              <Text style={[s.en, { color: tone.ink }]}>{explain.en}</Text>
+            </View>
           </View>
-          <SpeakButton text={explain.fr} />
-        </View>
-      )}
-      {explain?.tip && <Text style={s.tip}>{explain.tip}</Text>}
-      {note && verdict !== 'right' && (
-        <View style={s.note}>
-          <Text style={s.noteTitle}>Why: {note.title}</Text>
-          <RichText text={note.body} style={s.noteBody} />
-        </View>
-      )}
-      <Button label="Continue" onPress={onContinue} />
-    </View>
+        )}
+        {explain?.tip && <Text style={[s.tip, { color: tone.ink }]}>{explain.tip}</Text>}
+        {note && verdict !== 'right' && (
+          <View style={s.note}>
+            <Text style={[s.noteTitle, { color: tone.ink }]}>Why: {note.title}</Text>
+            <RichText text={note.body} style={[s.noteBody, { color: tone.ink }]} />
+          </View>
+        )}
+      </ScrollView>
+      <Button label={verdict === 'wrong' ? 'Got it' : 'Continue'} kind={tone.button} onPress={onContinue} />
+    </Animated.View>
   );
 }
 
 const makeStyles = (p: Palette) =>
   StyleSheet.create({
-    panel: { borderRadius: radius.lg, padding: spacing.lg, gap: spacing.md, borderWidth: 2 },
-    right: { backgroundColor: p.successMuted, borderColor: p.success },
-    almost: { backgroundColor: p.warningMuted, borderColor: p.warning },
-    wrong: { backgroundColor: p.dangerMuted, borderColor: p.danger },
-    heading: { fontSize: typography.large, fontWeight: '800', color: p.text },
+    sheet: {
+      position: 'absolute', left: 0, right: 0, bottom: 0, paddingHorizontal: spacing.lg, paddingTop: spacing.lg,
+      gap: spacing.md, maxHeight: '70%', borderTopLeftRadius: sz(20), borderTopRightRadius: sz(20),
+      shadowColor: p.shadow, shadowOpacity: 0.12, shadowRadius: 12, elevation: 12,
+    },
+    top: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
+    badge: { width: sz(36), height: sz(36), borderRadius: 999, alignItems: 'center', justifyContent: 'center' },
+    heading: { flex: 1, fontSize: typography.title, fontFamily: fonts.black },
+    mascot: { marginTop: -sz(40) },
+    scroll: { flexGrow: 0 },
+    scrollBody: { gap: spacing.sm },
     row: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
     flex: { flex: 1 },
-    fr: { fontSize: typography.large, fontWeight: '700', color: p.text },
-    en: { fontSize: typography.body, color: p.textMuted },
-    tip: { fontSize: typography.body, color: p.text },
-    note: { gap: spacing.xs },
-    noteTitle: { fontSize: typography.body, fontWeight: '700', color: p.text },
-    noteBody: { fontSize: typography.body, color: p.text, lineHeight: typography.body * 1.4 },
+    fr: { fontSize: typography.large, fontFamily: fonts.bold },
+    en: { fontSize: typography.body, fontFamily: fonts.regular },
+    tip: { fontSize: typography.body, fontFamily: fonts.regular },
+    note: { gap: spacing.xs, paddingTop: spacing.xs },
+    noteTitle: { fontSize: typography.body, fontFamily: fonts.bold },
+    noteBody: { fontSize: typography.body, fontFamily: fonts.regular, lineHeight: typography.body * 1.4, color: p.text },
   });

@@ -4,7 +4,8 @@ import type { Exercise } from '../../utils/exercises';
 import type { Verdict } from '../../utils/text';
 import { shuffle } from '../../utils/random';
 import { sayFrench } from '../../services/audio';
-import { spacing, typography, useStyles, type Palette } from '../../theme';
+import { spacing, useStyles, type Palette } from '../../theme';
+import { exerciseText, Title } from './parts';
 import { OptionButton, type OptionState } from '../OptionButton';
 
 type Match = Extract<Exercise, { kind: 'match' }>;
@@ -15,6 +16,7 @@ type Match = Extract<Exercise, { kind: 'match' }>;
  */
 export function MatchExercise({ exercise, locked, onAnswer }: { exercise: Match; locked: boolean; onAnswer: (v: Verdict, missed?: string[]) => void }) {
   const s = useStyles(makeStyles);
+  const t = useStyles(exerciseText);
   const [left] = useState(() => shuffle(exercise.pairs, Math.random));
   const [right] = useState(() => shuffle(exercise.pairs, Math.random));
   const [picked, setPicked] = useState<string | null>(null);
@@ -46,14 +48,15 @@ export function MatchExercise({ exercise, locked, onAnswer }: { exercise: Match;
 
   return (
     <View style={s.wrap}>
-      <Text style={s.instruction}>Match the pairs</Text>
-      <Text style={s.hint}>Tap a French word, then its meaning.</Text>
+      <Title>Tap the matching pairs</Title>
+      <Text style={t.hint}>Tap a French word, then its meaning.</Text>
       <View style={s.columns}>
         <View style={s.column}>
           {left.map((p) => (
             <OptionButton
               key={p.itemId}
               label={p.fr}
+              center
               state={leftState(p.itemId)}
               disabled={locked || done.has(p.itemId)}
               onPress={() => {
@@ -68,6 +71,7 @@ export function MatchExercise({ exercise, locked, onAnswer }: { exercise: Match;
             <OptionButton
               key={p.itemId}
               label={p.en}
+              center
               state={rightState(p.itemId)}
               disabled={locked || done.has(p.itemId) || !picked}
               onPress={() => tapRight(p.itemId)}
@@ -75,16 +79,14 @@ export function MatchExercise({ exercise, locked, onAnswer }: { exercise: Match;
           ))}
         </View>
       </View>
-      {mistakes > 0 && <Text style={s.hint}>Wrong taps: {mistakes}</Text>}
+      {mistakes > 0 && <Text style={t.hint}>Wrong taps: {mistakes}</Text>}
     </View>
   );
 }
 
-const makeStyles = (p: Palette) =>
+const makeStyles = (_p: Palette) =>
   StyleSheet.create({
-    wrap: { gap: spacing.md },
-    instruction: { fontSize: typography.small, color: p.textMuted, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 0.5 },
-    hint: { fontSize: typography.body, color: p.textMuted },
+    wrap: { gap: spacing.lg },
     columns: { flexDirection: 'row', gap: spacing.sm },
-    column: { flex: 1, gap: spacing.sm },
+    column: { flex: 1, gap: spacing.md },
   });

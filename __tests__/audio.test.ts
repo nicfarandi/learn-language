@@ -1,0 +1,37 @@
+import fs from 'fs';
+import path from 'path';
+import { UNITS } from '../content/fr';
+
+const root = path.join(__dirname, '..');
+const manifest = fs.readFileSync(path.join(root, 'src', 'audio', 'clips.ts'), 'utf8');
+/** text -> clip file, read from the generated manifest (requiring it would load the audio files). */
+const clips = new Map(
+  [...manifest.matchAll(/^ {2}("(?:[^"\\]|\\.)*"): require\('\.\.\/\.\.\/assets\/audio\/([0-9a-f]+\.m4a)'\),$/gm)]
+    .map((m) => [JSON.parse(m[1]) as string, m[2]]),
+);
+
+/** Every French text the app can play: the same list scripts/make_audio.py records. */
+function clipTexts(): string[] {
+  const out = new Set<string>();
+  for (const u of UNITS) {
+    for (const l of u.lessons) {
+      l.words.forEach((w) => out.add(w.fr.trim()));
+      l.notes.forEach((n) => n.examples.forEach((e) => out.add(e.fr.trim())));
+      l.sentences.forEach((s) => out.add(s.fr.trim()));
+      l.gaps.forEach((g) => out.add(g.prompt.replace('___', g.answer).trim()));
+    }
+  }
+  return [...out];
+}
+
+it('has a recorded clip for every French word and sentence (run scripts/make_audio.py after adding content)', () => {
+  const missing = clipTexts().filter((t) => !clips.has(t));
+  expect(missing).toEqual([]);
+});
+
+it('every clip in the manifest is a real file', () => {
+  const dir = path.join(root, 'assets', 'audio');
+  const missing = [...clips.values()].filter((f) => !fs.existsSync(path.join(dir, f)));
+  expect(clips.size).toBeGreaterThan(0);
+  expect(missing).toEqual([]);
+});

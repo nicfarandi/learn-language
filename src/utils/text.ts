@@ -102,3 +102,8 @@ export function sentenceTiles(sentence: string): string[] {
     .map((w) => w.replace(/^[«"(—–-]+|[.,!?;:»")]+$/g, ''))
     .filter((w) => /[\p{L}\d]/u.test(w));
 }
+
+/** Word-list notation read as speech: "il / elle parle" → "il, elle parle"; "j'ai … ans" → "j'ai ans". */
+export function speakable(text: string): string {
+  return text.replace(/\s*\/\s*/g, ', ').replace(/\s*…\s*/g, ' ').replace(/\s+/g, ' ').trim();
+}

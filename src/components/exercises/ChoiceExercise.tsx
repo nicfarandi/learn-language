@@ -2,74 +2,118 @@ import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import type { Exercise } from '../../utils/exercises';
 import type { Verdict } from '../../utils/text';
-import { spacing, typography, useStyles, type Palette } from '../../theme';
+import { sayFrench } from '../../services/audio';
+import { fonts, radius, spacing, typography, useStyles, type Palette } from '../../theme';
 import { OptionButton, type OptionState } from '../OptionButton';
-import { SpeakButton } from '../SpeakButton';
+import { SlowButton, SpeakButton } from '../SpeakButton';
+import { exerciseText, SpeechBubble, speakerFor, Title } from './parts';
 
 type Choice = Extract<Exercise, { kind: 'pick' | 'listen' | 'gap' }>;
 
-/** Pick the meaning, listen and pick, and fill the gap: one right option among a few. */
-export function ChoiceExercise({ exercise, locked, onAnswer }: { exercise: Choice; locked: boolean; onAnswer: (v: Verdict) => void }) {
+/**
+ * Pick the meaning, listen and pick, and fill the gap: one right option among a few. Choosing only selects
+ * (and can be changed); the Check button in the lesson footer commits the answer.
+ */
+export function ChoiceExercise({ exercise, locked, onChange }: {
+  exercise: Choice; locked: boolean; onChange: (v: Verdict | null) => void;
+}) {
   const s = useStyles(makeStyles);
+  const t = useStyles(exerciseText);
   const [chosen, setChosen] = useState<string | null>(null);
+  // Options are French when the learner hears or builds French: selecting one says it.
+  const frenchOptions = exercise.kind === 'listen' || exercise.kind === 'gap' || (exercise.kind === 'pick' && exercise.direction === 'en-fr');
 
   const stateOf = (option: string): OptionState => {
-    if (!locked) return 'idle';
+    if (!locked) return option === chosen ? 'selected' : 'idle';
     if (option === exercise.answer) return 'right';
     if (option === chosen) return 'wrong';
     return 'faded';
   };
 
+  const choose = (o: string) => {
+    setChosen(o);
+    onChange(o === exercise.answer ? 'right' : 'wrong');
+    if (frenchOptions && exercise.kind !== 'gap') sayFrench(o);
+  };
+
   return (
     <View style={s.wrap}>
-      {exercise.kind === 'pick' && (
+      {exercise.kind === 'pick' && exercise.direction === 'fr-en' && (
         <>
-          <Text style={s.instruction}>{exercise.direction === 'fr-en' ? 'What does this mean?' : 'How do you say this in French?'}</Text>
-          <View style={s.promptRow}>
-            <Text style={s.prompt}>{exercise.prompt}</Text>
-            {exercise.direction === 'fr-en' && <SpeakButton text={exercise.prompt} />}
-          </View>
+          <Title>What does this mean?</Title>
+          <SpeechBubble who={speakerFor(exercise.id)}>
+            <View style={s.row}>
+              <SpeakButton text={exercise.prompt} autoPlay />
+              <Text style={t.fr}>{exercise.prompt}</Text>
+            </View>
+          </SpeechBubble>
+        </>
+      )}
+      {exercise.kind === 'pick' && exercise.direction === 'en-fr' && (
+        <>
+          <Title>How do you say this in French?</Title>
+          <SpeechBubble who={speakerFor(exercise.id)}>
+            <Text style={t.en}>{exercise.prompt}</Text>
+          </SpeechBubble>
         </>
       )}
       {exercise.kind === 'listen' && (
         <>
-          <Text style={s.instruction}>What do you hear?</Text>
-          <View style={s.center}><SpeakButton text={exercise.audio} big /></View>
-          <Text style={s.hint}>Tap to play again. Hold to hear it slowly.</Text>
+          <Title>Tap what you hear</Title>
+          <View style={s.listen}>
+            <SpeakButton text={exercise.audio} big autoPlay />
+            <SlowButton text={exercise.audio} />
+          </View>
+          <Text style={[t.hint, s.centerText]}>The turtle plays it slowly.</Text>
         </>
       )}
       {exercise.kind === 'gap' && (
         <>
-          <Text style={s.instruction}>Fill the gap</Text>
-          <Text style={s.prompt}>{exercise.prompt}</Text>
-          <Text style={s.hint}>{exercise.hint}</Text>
+          <Title>Fill in the blank</Title>
+          <SpeechBubble who={speakerFor(exercise.id)}>
+            <GapSentence prompt={exercise.prompt} filled={chosen} state={locked ? (chosen === exercise.answer ? 'right' : 'wrong') : 'idle'} />
+          </SpeechBubble>
+          <Text style={t.hint}>{exercise.hint}</Text>
         </>
       )}
-      <View style={s.options}>
+      <View style={exercise.kind === 'listen' || exercise.kind === 'gap' ? s.grid : s.options}>
         {exercise.options.map((o) => (
-          <OptionButton
-            key={o}
-            label={o}
-            state={stateOf(o)}
-            disabled={locked}
-            onPress={() => {
-              setChosen(o);
-              onAnswer(o === exercise.answer ? 'right' : 'wrong');
-            }}
-          />
+          <View key={o} style={exercise.kind === 'listen' || exercise.kind === 'gap' ? s.cell : undefined}>
+            <OptionButton label={o} state={stateOf(o)} disabled={locked} onPress={() => choose(o)} center={exercise.kind !== 'pick'} />
+          </View>
         ))}
       </View>
     </View>
   );
 }
 
+/** "Je ___ français." with the chosen word dropped into the blank. */
+function GapSentence({ prompt, filled, state }: { prompt: string; filled: string | null; state: 'idle' | 'right' | 'wrong' }) {
+  const s = useStyles(makeStyles);
+  const [before, after] = prompt.split('___');
+  return (
+    <Text style={s.gapText}>
+      {before}
+      <Text style={[s.blank, filled ? (state === 'right' ? s.blankRight : state === 'wrong' ? s.blankWrong : s.blankFilled) : null]}>
+        {filled ? ` ${filled} ` : '\u2003\u2003\u2003'}
+      </Text>
+      {after}
+    </Text>
+  );
+}
+
 const makeStyles = (p: Palette) =>
   StyleSheet.create({
-    wrap: { gap: spacing.lg },
-    instruction: { fontSize: typography.small, color: p.textMuted, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 0.5 },
-    promptRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
-    prompt: { fontSize: typography.title, color: p.text, fontWeight: '700', flexShrink: 1 },
-    hint: { fontSize: typography.body, color: p.textMuted },
-    center: { alignItems: 'center', paddingVertical: spacing.md },
-    options: { gap: spacing.sm },
+    wrap: { gap: spacing.xl },
+    row: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
+    listen: { flexDirection: 'row', justifyContent: 'center', alignItems: 'flex-end', gap: spacing.lg, paddingVertical: spacing.md },
+    centerText: { textAlign: 'center', marginTop: -spacing.md },
+    options: { gap: spacing.md },
+    grid: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.md },
+    cell: { flexGrow: 1, flexBasis: '45%' },
+    gapText: { fontSize: typography.large, fontFamily: fonts.bold, color: p.text, lineHeight: typography.large * 1.6 },
+    blank: { textDecorationLine: 'underline', color: p.textMuted, borderRadius: radius.sm },
+    blankFilled: { color: p.primary, backgroundColor: p.primaryMuted },
+    blankRight: { color: p.successText, backgroundColor: p.successMuted },
+    blankWrong: { color: p.dangerText, backgroundColor: p.dangerMuted },
   });

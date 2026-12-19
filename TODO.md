@@ -5,16 +5,20 @@ summary. One line per card.
 
 ## To do
 
-- [ ] UI clean-up (antislop): audit done in `anti-slop/audit-001-2026-11-27.md`, direction proposed in `DESIGN.md` — *waiting on you: approve the direction and pick which findings to fix*
+- [ ] Male second voice for Hugo — *waiting on you if wanted: the free voice has one French speaker; a paid service (Google, ElevenLabs) needs a key*
 - [ ] Checkpoint at the end of each unit (15 mixed exercises, 90 % to unlock the next unit)
 - [ ] Library screen: words, grammar, phrases, I can… (v0.3)
 - [ ] Review deck: spaced repetition of words and rules (v0.4)
-- [ ] Recorded audio: choose a voice service, generate files per unit — *waiting on you: pick the service and add its key*
 
 ## In progress
 
+
 ## Done
 
+- [x] Research: playful learning-app references gathered in `docs/design-references.md`
+- [x] Playful redesign (v0.3): Coco, Léa and Hugo; winding lesson path; chunky 3D buttons; animations; confetti result screen; XP and streak; Settings
+- [x] UI/UX golden rules (Shneiderman's 8 + accessibility) applied; checklist in `DESIGN.md`
+- [x] Proper audio: 912 clips in a neural French voice (Kokoro), bundled; chimes for right/wrong/done; phone voice only as fallback
 - [x] Units 4–12 written by Haiku and reviewed (tense, phrasing and tip fixes): Stage 1 complete, 52 lessons
 - [x] Phone status and navigation bars hidden by default
 - [x] APK built fully on GitHub with Gradle (no Expo account or secrets), published as a Release
