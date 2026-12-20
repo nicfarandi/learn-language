@@ -1863,6 +1863,394 @@
           ]
         }
       ]
+    },
+    {
+      "id": "u34-l7",
+      "title": "Little words",
+      "goal": "Use the small, frequent words of A2: chaque, plusieurs, quelques, trop, même, là, si, sans, seul and car.",
+      "notes": [
+        {
+          "id": "u34-l7-n1",
+          "title": "How many, how much",
+          "body": "**Chaque** (each, every) is always followed by a singular noun: *chaque jour*. **Plusieurs** (several) and **quelques** (a few) take a plural noun, the same for masculine and feminine: *plusieurs fois, quelques amis*. **Trop** means *too* or *too much*, **assez** *quite* or *enough*: *c'est trop cher*. **Parmi** means *among*.",
+          "examples": [
+            {
+              "fr": "Chaque jour, je lis le journal.",
+              "en": "Every day, I read the paper."
+            },
+            {
+              "fr": "J'ai plusieurs amis à Paris.",
+              "en": "I have several friends in Paris."
+            },
+            {
+              "fr": "Ce manteau est trop cher pour moi.",
+              "en": "This coat is too expensive for me."
+            }
+          ],
+          "more": "Assez de and trop de go before a noun: assez de temps (enough time), trop de bruit (too much noise)."
+        },
+        {
+          "id": "u34-l7-n2",
+          "title": "Même, là, si, sans, seul, car",
+          "body": "**Même** means *same* after *le, la, les* (*la même rue*) and *even* before a word (*même Minou*). **Là** means *there*, and in speech often *here*: *Je suis là !* **Si** is *if* (unit 27), but also *so* (*si beau*) and *yes* after a negative question (*Tu n'as pas faim ? — Si !*). **Sans** means *without*, **seul(e)** *alone* or *only*, and **car** *because*, mostly in writing.",
+          "examples": [
+            {
+              "fr": "Nous habitons dans la même rue.",
+              "en": "We live in the same street."
+            },
+            {
+              "fr": "Tu n'as pas faim ? Si !",
+              "en": "Aren't you hungry? Yes, I am!"
+            },
+            {
+              "fr": "Je bois mon café sans sucre.",
+              "en": "I drink my coffee without sugar."
+            }
+          ],
+          "more": "Car is a little formal: in speech, people say parce que. Seul agrees: il est seul, elle est seule. You will meet sans and seul again in unit 39, and car in unit 47."
+        }
+      ],
+      "words": [
+        {
+          "id": "u34-l7-w1",
+          "fr": "chaque",
+          "en": "each, every",
+          "tip": "Always singular: chaque jour, chaque semaine."
+        },
+        {
+          "id": "u34-l7-w2",
+          "fr": "plusieurs",
+          "en": "several",
+          "tip": "Plusieurs fois = several times."
+        },
+        {
+          "id": "u34-l7-w3",
+          "fr": "quelques",
+          "en": "a few",
+          "tip": "Quelques amis = a few friends."
+        },
+        {
+          "id": "u34-l7-w4",
+          "fr": "trop",
+          "en": "too, too much",
+          "tip": "C'est trop cher = It's too expensive."
+        },
+        {
+          "id": "u34-l7-w5",
+          "fr": "assez",
+          "en": "quite, enough",
+          "tip": "Il est assez grand = He's quite tall / tall enough."
+        },
+        {
+          "id": "u34-l7-w6",
+          "fr": "parmi",
+          "en": "among"
+        },
+        {
+          "id": "u34-l7-w7",
+          "fr": "même",
+          "en": "same; even",
+          "tip": "La même rue = the same street; même Minou = even Minou."
+        },
+        {
+          "id": "u34-l7-w8",
+          "fr": "là",
+          "en": "there (in speech, also here)",
+          "tip": "With an accent: là = there; la = the."
+        },
+        {
+          "id": "u34-l7-w9",
+          "fr": "au bord de",
+          "en": "at the edge of, by",
+          "tip": "Au bord du lac = by the lake; au bord de la mer = by the sea."
+        },
+        {
+          "id": "u34-l7-w10",
+          "fr": "plein(e)",
+          "en": "full",
+          "tip": "L'hôtel est plein = The hotel is full."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u34-l7-s1",
+          "fr": "Chaque jour, je lis le journal.",
+          "en": "Every day, I read the paper.",
+          "note": "u34-l7-n1"
+        },
+        {
+          "id": "u34-l7-s2",
+          "fr": "J'ai plusieurs amis à Paris.",
+          "en": "I have several friends in Paris.",
+          "note": "u34-l7-n1"
+        },
+        {
+          "id": "u34-l7-s3",
+          "fr": "J'ai acheté quelques fleurs.",
+          "en": "I bought a few flowers.",
+          "note": "u34-l7-n1"
+        },
+        {
+          "id": "u34-l7-s4",
+          "fr": "Ce manteau est trop cher pour moi.",
+          "en": "This coat is too expensive for me.",
+          "note": "u34-l7-n1"
+        },
+        {
+          "id": "u34-l7-s5",
+          "fr": "Parmi mes amis, Hugo est le plus drôle.",
+          "en": "Among my friends, Hugo is the funniest.",
+          "note": "u34-l7-n1"
+        },
+        {
+          "id": "u34-l7-s6",
+          "fr": "Nous habitons dans la même rue.",
+          "en": "We live in the same street.",
+          "note": "u34-l7-n2"
+        },
+        {
+          "id": "u34-l7-s7",
+          "fr": "Même Minou aime ce film !",
+          "en": "Even Minou likes this film!",
+          "note": "u34-l7-n2"
+        },
+        {
+          "id": "u34-l7-s8",
+          "fr": "Léa n'est pas là.",
+          "en": "Léa isn't here.",
+          "note": "u34-l7-n2"
+        },
+        {
+          "id": "u34-l7-s9",
+          "fr": "Tu n'as pas faim ? Si !",
+          "en": "Aren't you hungry? Yes, I am!",
+          "note": "u34-l7-n2"
+        },
+        {
+          "id": "u34-l7-s10",
+          "fr": "Je bois mon café sans sucre.",
+          "en": "I drink my coffee without sugar.",
+          "note": "u34-l7-n2"
+        },
+        {
+          "id": "u34-l7-s11",
+          "fr": "Je reste à la maison, car je suis malade.",
+          "en": "I'm staying at home, because I'm ill.",
+          "note": "u34-l7-n2"
+        },
+        {
+          "id": "u34-l7-s12",
+          "fr": "Elle n'aime pas être seule.",
+          "en": "She doesn't like being alone.",
+          "note": "u34-l7-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u34-l7-g1",
+          "prompt": "___ jour, je lis le journal.",
+          "en": "Every day, I read the paper.",
+          "answer": "Chaque",
+          "options": [
+            "Chaque",
+            "Chaques",
+            "Plusieurs"
+          ],
+          "why": "u34-l7-n1"
+        },
+        {
+          "id": "u34-l7-g2",
+          "prompt": "J'ai ___ amis à Paris.",
+          "en": "I have several friends in Paris.",
+          "answer": "plusieurs",
+          "options": [
+            "plusieurs",
+            "chaque",
+            "plusieur"
+          ],
+          "why": "u34-l7-n1"
+        },
+        {
+          "id": "u34-l7-g3",
+          "prompt": "Ce manteau est ___ cher pour moi.",
+          "en": "This coat is too expensive for me.",
+          "answer": "trop",
+          "options": [
+            "trop",
+            "plusieurs",
+            "chaque"
+          ],
+          "why": "u34-l7-n1"
+        },
+        {
+          "id": "u34-l7-g4",
+          "prompt": "Nous habitons dans la ___ rue.",
+          "en": "We live in the same street.",
+          "answer": "même",
+          "options": [
+            "même",
+            "mêmes",
+            "chaque"
+          ],
+          "why": "u34-l7-n2"
+        },
+        {
+          "id": "u34-l7-g5",
+          "prompt": "Tu n'as pas faim ? ___ ! J'ai très faim.",
+          "en": "Aren't you hungry? Yes! I'm very hungry.",
+          "answer": "Si",
+          "options": [
+            "Si",
+            "Oui",
+            "Non"
+          ],
+          "why": "u34-l7-n2"
+        },
+        {
+          "id": "u34-l7-g6",
+          "prompt": "Je bois mon café ___ sucre.",
+          "en": "I drink my coffee without sugar.",
+          "answer": "sans",
+          "options": [
+            "sans",
+            "car",
+            "même"
+          ],
+          "why": "u34-l7-n2"
+        },
+        {
+          "id": "u34-l7-g7",
+          "prompt": "Je reste à la maison, ___ je suis malade.",
+          "en": "I'm staying at home, because I'm ill.",
+          "answer": "car",
+          "options": [
+            "car",
+            "sans",
+            "même"
+          ],
+          "why": "u34-l7-n2"
+        },
+        {
+          "id": "u34-l7-g8",
+          "prompt": "Elle n'aime pas être ___.",
+          "en": "She doesn't like being alone.",
+          "answer": "seule",
+          "options": [
+            "seule",
+            "seul",
+            "même"
+          ],
+          "why": "u34-l7-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u34-l7-v1",
+          "kind": "scale",
+          "title": "From none to all",
+          "caption": "How many cakes are left?",
+          "from": "none",
+          "to": "all",
+          "items": [
+            {
+              "fr": "pas de gâteaux",
+              "en": "no cakes"
+            },
+            {
+              "fr": "quelques gâteaux",
+              "en": "a few cakes"
+            },
+            {
+              "fr": "plusieurs gâteaux",
+              "en": "several cakes"
+            },
+            {
+              "fr": "beaucoup de gâteaux",
+              "en": "lots of cakes"
+            },
+            {
+              "fr": "tous les gâteaux",
+              "en": "all the cakes"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u34-l7-r1",
+          "kind": "letter",
+          "title": "A postcard from Annecy",
+          "source": "Written for the course",
+          "intro": "Capucine is on holiday in the Alps. She writes to Léa.",
+          "lines": [
+            {
+              "fr": "Chère Léa,",
+              "en": "Dear Léa,"
+            },
+            {
+              "fr": "Je suis à Annecy depuis quelques jours. Chaque matin, je me promène au bord du lac. Il fait si beau !",
+              "en": "I've been in Annecy for a few days. Every morning, I go for a walk by the lake. The weather is so nice!"
+            },
+            {
+              "fr": "Je ne suis pas seule : Olive est là aussi. Nous avons la même chambre, car l'hôtel est plein.",
+              "en": "I'm not alone: Olive is here too. We share the same room, because the hotel is full."
+            },
+            {
+              "fr": "Hier, nous avons fait plusieurs promenades à vélo, sans voiture.",
+              "en": "Yesterday, we went on several bike rides, without a car."
+            },
+            {
+              "fr": "Même Olive, qui n'aime pas la montagne, est contente !",
+              "en": "Even Olive, who doesn't like the mountains, is happy!"
+            },
+            {
+              "fr": "Le seul problème : les restaurants sont un peu trop chers.",
+              "en": "The only problem: the restaurants are a bit too expensive."
+            },
+            {
+              "fr": "Tu ne veux pas venir ce week-end ? Si ? Alors écris-moi vite !",
+              "en": "Don't you want to come this weekend? You do? Then write to me quickly!"
+            },
+            {
+              "fr": "À bientôt,",
+              "en": "See you soon,"
+            },
+            {
+              "fr": "Capucine",
+              "en": "Capucine"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does Capucine do every morning?",
+              "options": [
+                "Walks by the lake",
+                "Rides a bike to work",
+                "Eats at a restaurant"
+              ],
+              "answer": "Walks by the lake"
+            },
+            {
+              "q": "Why do Capucine and Olive share a room?",
+              "options": [
+                "The hotel is full",
+                "It's cheaper",
+                "Olive is scared"
+              ],
+              "answer": "The hotel is full"
+            },
+            {
+              "q": "What is the only problem?",
+              "options": [
+                "The restaurants are a bit too expensive",
+                "The weather is bad",
+                "There's no lake"
+              ],
+              "answer": "The restaurants are a bit too expensive"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

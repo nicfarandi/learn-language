@@ -7,7 +7,8 @@
     "I can understand a doctor's advice and how the French health system works.",
     "I can warn someone about a risk and say what will happen otherwise.",
     "I can talk about a balanced diet and persuade a friend to change a habit.",
-    "I can talk about stress and wellbeing, and say how strong a piece of advice is."
+    "I can talk about stress and wellbeing, and say how strong a piece of advice is.",
+    "I can say what I get done by someone else, at the doctor's, the dentist's or the garage."
   ],
   "lessons": [
     {
@@ -323,31 +324,31 @@
           ],
           "questions": [
             {
-              "q": "Who do you usually see before a specialist?",
+              "q": "Qui consulte-t-on en général avant un spécialiste ?",
               "options": [
-                "Your regular GP",
-                "The pharmacist",
-                "Nobody"
+                "Son médecin traitant",
+                "Le pharmacien",
+                "Personne"
               ],
-              "answer": "Your regular GP"
+              "answer": "Son médecin traitant"
             },
             {
-              "q": "What happens if you skip the care pathway?",
+              "q": "Que se passe-t-il si l'on ne respecte pas le parcours de soins ?",
               "options": [
-                "You get less money back",
-                "You pay nothing",
-                "You can't see a doctor"
+                "On est moins bien remboursé",
+                "On ne paie rien",
+                "On ne peut pas voir de médecin"
               ],
-              "answer": "You get less money back"
+              "answer": "On est moins bien remboursé"
             },
             {
-              "q": "Who often pays what national insurance doesn't?",
+              "q": "Qui paie souvent ce que la Sécurité sociale ne rembourse pas ?",
               "options": [
-                "A top-up insurance (mutuelle)",
-                "The town hall",
-                "The pharmacy"
+                "Une complémentaire santé (mutuelle)",
+                "La mairie",
+                "La pharmacie"
               ],
-              "answer": "A top-up insurance (mutuelle)"
+              "answer": "Une complémentaire santé (mutuelle)"
             }
           ]
         }
@@ -1336,7 +1337,7 @@
           ],
           "questions": [
             {
-              "q": "Since when has French law recognised the right to disconnect?",
+              "q": "Depuis quand la loi française reconnaît-elle le droit à la déconnexion ?",
               "options": [
                 "2017",
                 "1998",
@@ -1345,22 +1346,22 @@
               "answer": "2017"
             },
             {
-              "q": "Which companies must organise this right?",
+              "q": "Quelles entreprises doivent organiser ce droit ?",
               "options": [
-                "Those with at least fifty employees",
-                "Only public services",
-                "Only companies in Paris"
+                "Celles d'au moins cinquante salariés",
+                "Seulement les services publics",
+                "Seulement les entreprises parisiennes"
               ],
-              "answer": "Those with at least fifty employees"
+              "answer": "Celles d'au moins cinquante salariés"
             },
             {
-              "q": "What do many people still do in the evening?",
+              "q": "Que font encore beaucoup de gens le soir ?",
               "options": [
-                "Check their messages out of habit",
-                "Go to the gym",
-                "Work at the office"
+                "Ils consultent leurs messages par habitude",
+                "Ils vont à la salle de sport",
+                "Ils travaillent au bureau"
               ],
-              "answer": "Check their messages out of habit"
+              "answer": "Ils consultent leurs messages par habitude"
             }
           ]
         }
@@ -1756,41 +1757,389 @@
           ],
           "questions": [
             {
-              "q": "What is the good news?",
+              "q": "Quelle est la bonne nouvelle ?",
               "options": [
-                "Basile's heart is fine",
-                "Basile has no cholesterol",
-                "Basile can stop working"
+                "Le cœur de Basile va bien",
+                "Basile n'a pas de cholestérol",
+                "Basile peut arrêter de travailler"
               ],
-              "answer": "Basile's heart is fine"
+              "answer": "Le cœur de Basile va bien"
             },
             {
-              "q": "How many pastries does Basile eat a day?",
+              "q": "Combien de viennoiseries Basile mange-t-il par jour ?",
               "options": [
-                "Three or four",
-                "One",
-                "None"
+                "Trois ou quatre",
+                "Une",
+                "Aucune"
               ],
-              "answer": "Three or four"
+              "answer": "Trois ou quatre"
             },
             {
-              "q": "What exercise does the doctor suggest?",
+              "q": "Quel exercice le médecin conseille-t-il ?",
               "options": [
-                "Thirty minutes of brisk walking a day",
-                "Running a marathon",
-                "Weight training at the gym"
+                "Trente minutes de marche rapide par jour",
+                "Courir un marathon",
+                "De la musculation en salle"
               ],
-              "answer": "Thirty minutes of brisk walking a day"
+              "answer": "Trente minutes de marche rapide par jour"
             },
             {
-              "q": "What won't Basile give up?",
+              "q": "À quoi Basile ne renoncera-t-il pas ?",
               "options": [
-                "His Sunday pain au chocolat",
-                "His morning coffee",
-                "His car"
+                "À son pain au chocolat du dimanche",
+                "À son café du matin",
+                "À sa voiture"
               ],
-              "answer": "His Sunday pain au chocolat"
+              "answer": "À son pain au chocolat du dimanche"
             }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u78-l6",
+      "title": "Getting things done",
+      "goal": "I can say what I have done for me, what is done to me and what I let happen: faire réparer, se faire vacciner, laisser tomber.",
+      "notes": [
+        {
+          "id": "u78-l6-n1",
+          "title": "Having something done: faire + infinitive",
+          "body": "When someone else does the job for you, use **faire** + infinitive: *je fais réparer ma voiture* (I'm having my car repaired). The thing comes after the infinitive, and the person who does the work after **par**. Object pronouns go before **faire**: *je la fais réparer*. In the passé composé, **fait** never changes before an infinitive: *je l'ai fait réparer*, even for *ma voiture*.",
+          "examples": [
+            {
+              "fr": "Basile fait réparer son four par un technicien.",
+              "en": "Basile is having his oven repaired by a technician."
+            },
+            {
+              "fr": "Hugo avait de la fièvre, alors on a fait venir le médecin à la maison.",
+              "en": "Hugo had a temperature, so we called the doctor out to the house."
+            },
+            {
+              "fr": "Ma voiture ? Je l'ai fait réparer au garage la semaine dernière.",
+              "en": "My car? I had it repaired at the garage last week."
+            }
+          ],
+          "more": "**Faire** + infinitive can also mean *to make someone do something*: *le médecin fait respirer Basile profondément* (the doctor makes Basile breathe deeply). With a pronoun: *il le fait respirer*. **Faire faire** means *to have something made or done*: *je fais faire mes lunettes chez l'opticien*. In the imperative, the pronoun goes after: *Fais-la réparer !*"
+        },
+        {
+          "id": "u78-l6-n2",
+          "title": "Getting something done to you: se faire + infinitive",
+          "body": "**Se faire** + infinitive is like English *to get something done* when it is done to you, or for you: *se faire vacciner* (to get vaccinated), *se faire couper les cheveux* (to get a haircut), *se faire opérer* (to have an operation). In the passé composé it takes **être**, and **fait** still doesn't change: *Léa s'est fait vacciner*.",
+          "examples": [
+            {
+              "fr": "Léa s'est fait vacciner contre la grippe en novembre.",
+              "en": "Léa got her flu jab in November."
+            },
+            {
+              "fr": "Basile se fait couper les cheveux tous les mois chez le coiffeur du village.",
+              "en": "Basile gets his hair cut every month at the village hairdresser's."
+            },
+            {
+              "fr": "Noisette s'est fait arracher une dent de sagesse sous anesthésie locale.",
+              "en": "Noisette had a wisdom tooth out under local anaesthetic."
+            }
+          ],
+          "more": "Compare: *Basile se coupe les cheveux* (he cuts his own hair) and *Basile se fait couper les cheveux* (someone cuts it for him). **Se faire** + infinitive can also describe something unpleasant that happens to you: *Hugo s'est fait voler son vélo* (Hugo had his bike stolen)."
+        },
+        {
+          "id": "u78-l6-n3",
+          "title": "Letting it happen: laisser + infinitive",
+          "body": "**Laisser** + infinitive means *to let* (something happen, someone do something): *le médecin laisse les enfants jouer*. Some uses are everyday expressions: **laisser tomber** (to drop; to give up on), **laisser faire** (to let things take their course), **se laisser aller** (to let yourself go).",
+          "examples": [
+            {
+              "fr": "Ne laisse pas tomber ton traitement au bout de trois jours.",
+              "en": "Don't give up on your treatment after three days."
+            },
+            {
+              "fr": "Après sa blessure, Hugo s'est un peu laissé aller.",
+              "en": "After his injury, Hugo let himself go a bit."
+            },
+            {
+              "fr": "Ce n'est qu'une petite cicatrice : laisse faire le temps.",
+              "en": "It's only a small scar: let time do its work."
+            }
+          ],
+          "more": "In the passé composé, the 1990 spelling reform recommends leaving **laissé** unchanged before an infinitive, like *fait*: *elle s'est laissé convaincre*. Older usage makes it agree when the subject does the action (*elle s'est laissée tomber sur le canapé*), so you will see both spellings."
+        }
+      ],
+      "words": [
+        {
+          "id": "u78-l6-w1",
+          "fr": "faire réparer",
+          "en": "to have (something) repaired",
+          "tip": "Je fais réparer mon vélo: someone else repairs it for me."
+        },
+        {
+          "id": "u78-l6-w2",
+          "fr": "faire venir",
+          "en": "to call out, to send for",
+          "tip": "Faire venir le médecin, le plombier."
+        },
+        {
+          "id": "u78-l6-w3",
+          "fr": "faire patienter",
+          "en": "to keep (someone) waiting",
+          "tip": "At reception: « Je vous fais patienter quelques minutes. »"
+        },
+        {
+          "id": "u78-l6-w4",
+          "fr": "se faire soigner",
+          "en": "to get treatment, to get yourself seen to",
+          "tip": "Il faut te faire soigner !"
+        },
+        {
+          "id": "u78-l6-w5",
+          "fr": "se faire opérer",
+          "en": "to have an operation",
+          "tip": "Elle s'est fait opérer du genou."
+        },
+        {
+          "id": "u78-l6-w6",
+          "fr": "se faire couper les cheveux",
+          "en": "to get a haircut",
+          "tip": "At the hairdresser's, not by yourself."
+        },
+        {
+          "id": "u78-l6-w7",
+          "fr": "se faire arracher une dent",
+          "en": "to have a tooth out"
+        },
+        {
+          "id": "u78-l6-w8",
+          "fr": "la dent de sagesse",
+          "en": "wisdom tooth"
+        },
+        {
+          "id": "u78-l6-w9",
+          "fr": "la carie",
+          "en": "cavity, tooth decay",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u78-l6-w10",
+          "fr": "le chirurgien / la chirurgienne",
+          "en": "surgeon"
+        },
+        {
+          "id": "u78-l6-w11",
+          "fr": "l'anesthésie",
+          "en": "anaesthetic, anaesthesia",
+          "tip": "Feminine. Sous anesthésie locale, générale."
+        },
+        {
+          "id": "u78-l6-w12",
+          "fr": "la convalescence",
+          "en": "recovery period, convalescence"
+        },
+        {
+          "id": "u78-l6-w13",
+          "fr": "laisser tomber",
+          "en": "to drop; to give up on",
+          "tip": "Laisse tomber ! = Forget it!"
+        },
+        {
+          "id": "u78-l6-w14",
+          "fr": "laisser faire",
+          "en": "to let things take their course, not to interfere",
+          "tip": "Laisser faire le temps = to let time do its work."
+        },
+        {
+          "id": "u78-l6-w15",
+          "fr": "se laisser aller",
+          "en": "to let yourself go"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u78-l6-s1",
+          "fr": "Basile fait réparer son four par un technicien.",
+          "en": "Basile is having his oven repaired by a technician.",
+          "note": "u78-l6-n1"
+        },
+        {
+          "id": "u78-l6-s2",
+          "fr": "Hugo avait de la fièvre, alors on a fait venir le médecin à la maison.",
+          "en": "Hugo had a temperature, so we called the doctor out to the house.",
+          "note": "u78-l6-n1"
+        },
+        {
+          "id": "u78-l6-s3",
+          "fr": "Ma voiture ? Je l'ai fait réparer au garage la semaine dernière.",
+          "en": "My car? I had it repaired at the garage last week.",
+          "note": "u78-l6-n1"
+        },
+        {
+          "id": "u78-l6-s4",
+          "fr": "La secrétaire nous a fait patienter une heure avant la consultation.",
+          "en": "The receptionist kept us waiting for an hour before the appointment.",
+          "note": "u78-l6-n1"
+        },
+        {
+          "id": "u78-l6-s5",
+          "fr": "Va faire soigner cette carie chez le dentiste avant qu'elle s'aggrave.",
+          "en": "Go and get that cavity treated at the dentist's before it gets worse.",
+          "note": "u78-l6-n1"
+        },
+        {
+          "id": "u78-l6-s6",
+          "fr": "Léa s'est fait vacciner contre la grippe en novembre.",
+          "en": "Léa got her flu jab in November.",
+          "note": "u78-l6-n2"
+        },
+        {
+          "id": "u78-l6-s7",
+          "fr": "Basile se fait couper les cheveux tous les mois chez le coiffeur du village.",
+          "en": "Basile gets his hair cut every month at the village hairdresser's.",
+          "note": "u78-l6-n2"
+        },
+        {
+          "id": "u78-l6-s8",
+          "fr": "Mon père doit se faire opérer du genou au printemps.",
+          "en": "My father has to have a knee operation in the spring.",
+          "note": "u78-l6-n2"
+        },
+        {
+          "id": "u78-l6-s9",
+          "fr": "Noisette s'est fait arracher une dent de sagesse sous anesthésie locale.",
+          "en": "Noisette had a wisdom tooth out under local anaesthetic.",
+          "note": "u78-l6-n2"
+        },
+        {
+          "id": "u78-l6-s10",
+          "fr": "La chirurgienne conseille trois semaines de convalescence après l'opération.",
+          "en": "The surgeon recommends three weeks' recovery after the operation."
+        },
+        {
+          "id": "u78-l6-s11",
+          "fr": "Ne laisse pas tomber ton traitement au bout de trois jours.",
+          "en": "Don't give up on your treatment after three days.",
+          "note": "u78-l6-n3"
+        },
+        {
+          "id": "u78-l6-s12",
+          "fr": "Après sa blessure, Hugo s'est un peu laissé aller.",
+          "en": "After his injury, Hugo let himself go a bit.",
+          "note": "u78-l6-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u78-l6-g1",
+          "prompt": "Basile fait ___ son four par un technicien.",
+          "en": "Basile is having his oven repaired by a technician.",
+          "answer": "réparer",
+          "options": [
+            "réparer",
+            "réparé",
+            "répare"
+          ],
+          "why": "u78-l6-n1"
+        },
+        {
+          "id": "u78-l6-g2",
+          "prompt": "Ma voiture ? Je l'ai ___ réparer au garage.",
+          "en": "My car? I had it repaired at the garage.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "faite",
+            "faire"
+          ],
+          "why": "u78-l6-n1"
+        },
+        {
+          "id": "u78-l6-g3",
+          "prompt": "Hugo avait de la fièvre, alors on a fait ___ le médecin.",
+          "en": "Hugo had a temperature, so we called the doctor out.",
+          "answer": "venir",
+          "options": [
+            "venir",
+            "venu",
+            "vient"
+          ],
+          "why": "u78-l6-n1"
+        },
+        {
+          "id": "u78-l6-g4",
+          "prompt": "Léa s'est ___ vacciner contre la grippe.",
+          "en": "Léa got her flu jab.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "faite",
+            "faire"
+          ],
+          "why": "u78-l6-n2"
+        },
+        {
+          "id": "u78-l6-g5",
+          "prompt": "Hier, Basile ___ fait couper les cheveux.",
+          "en": "Yesterday Basile got his hair cut.",
+          "answer": "s'est",
+          "options": [
+            "s'est",
+            "s'a",
+            "se a"
+          ],
+          "why": "u78-l6-n2"
+        },
+        {
+          "id": "u78-l6-g6",
+          "prompt": "Ne laisse pas ___ ton traitement au bout de trois jours.",
+          "en": "Don't give up on your treatment after three days.",
+          "answer": "tomber",
+          "options": [
+            "tomber",
+            "tombé",
+            "tombe"
+          ],
+          "why": "u78-l6-n3"
+        },
+        {
+          "id": "u78-l6-g7",
+          "prompt": "Après sa blessure, Hugo s'est un peu laissé ___.",
+          "en": "After his injury, Hugo let himself go a bit.",
+          "answer": "aller",
+          "options": [
+            "aller",
+            "allé",
+            "va"
+          ],
+          "why": "u78-l6-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u78-l6-v1",
+          "kind": "table",
+          "title": "Faire, se faire, laisser + infinitive",
+          "caption": "Faire: someone does it for me. Se faire: it is done to me. Laisser: I let it happen. Fait never agrees before an infinitive.",
+          "head": [
+            "Structure",
+            "Au présent",
+            "Au passé composé"
+          ],
+          "rows": [
+            [
+              "faire + infinitif",
+              "Je fais réparer mon vélo.",
+              "J'ai fait réparer mon vélo."
+            ],
+            [
+              "se faire + infinitif",
+              "Elle se fait vacciner.",
+              "Elle s'est fait vacciner."
+            ],
+            [
+              "laisser + infinitif",
+              "Il laisse tomber le sport.",
+              "Il a laissé tomber le sport."
+            ],
+            [
+              "se laisser + infinitif",
+              "On se laisse aller.",
+              "On s'est laissé aller."
+            ]
           ]
         }
       ]

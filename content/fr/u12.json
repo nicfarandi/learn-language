@@ -1421,6 +1421,715 @@
           ]
         }
       ]
+    },
+    {
+      "id": "u12-l6",
+      "title": "Little words",
+      "goal": "Use the small words French needs in every sentence: à, de, pour, chez, entre, par, un autre and beaucoup.",
+      "notes": [
+        {
+          "id": "u12-l6-n1",
+          "title": "À and de",
+          "body": "**À** means *to*, *at* or *in* (a town): *Je vais à Paris*, *à midi*. **De** means *of* or *from*: *la mère de Léa* is *Léa's mother*, *Je suis de Paris* is *I'm from Paris*. Before **le** they join up: **à + le = au**, **de + le = du**.",
+          "examples": [
+            {
+              "fr": "Je vais à la gare à midi.",
+              "en": "I'm going to the station at noon."
+            },
+            {
+              "fr": "C'est la mère de Léa.",
+              "en": "It's Léa's mother."
+            },
+            {
+              "fr": "Je vais au parc.",
+              "en": "I'm going to the park."
+            }
+          ],
+          "more": "Before **les**: **à + les = aux**, **de + les = des**. Before a vowel, **de** becomes **d'**: *la sœur d'Hugo*."
+        },
+        {
+          "id": "u12-l6-n2",
+          "title": "Pour, chez, entre, par",
+          "body": "**Pour** means *for*: *un café pour moi*. **Chez** means *at* or *to* someone's home or shop: *chez Léa*, *chez le fleuriste*. **Entre** means *between*: *entre la gare et le parc*. **Par** means *per* or *through*: *deux fois par semaine*, *par la fenêtre*.",
+          "examples": [
+            {
+              "fr": "Un café pour moi, s'il vous plaît.",
+              "en": "A coffee for me, please."
+            },
+            {
+              "fr": "Ce soir, je vais chez Léa.",
+              "en": "Tonight I'm going to Léa's."
+            },
+            {
+              "fr": "Il y a un parc entre la gare et l'école.",
+              "en": "There's a park between the station and the school."
+            }
+          ]
+        },
+        {
+          "id": "u12-l6-n3",
+          "title": "Un autre, beaucoup",
+          "body": "**Un autre** / **une autre** means *another*: *un autre café*, *une autre tasse*. **Beaucoup** means *a lot* or *very much*, and it goes after the verb: *J'aime beaucoup Paris*. To say *thank you very much*, say **Merci beaucoup**.",
+          "examples": [
+            {
+              "fr": "Je voudrais un autre café.",
+              "en": "I'd like another coffee."
+            },
+            {
+              "fr": "J'aime beaucoup le fromage.",
+              "en": "I like cheese a lot."
+            },
+            {
+              "fr": "Merci beaucoup, madame !",
+              "en": "Thank you very much, madam!"
+            }
+          ],
+          "more": "**L'autre** means *the other*: *l'autre chaise*. Before a noun, *a lot of* is **beaucoup de**, which comes later in the course."
+        }
+      ],
+      "words": [
+        {
+          "id": "u12-l6-w1",
+          "fr": "à",
+          "en": "to, at, in (a town)",
+          "tip": "With le it becomes au: au parc."
+        },
+        {
+          "id": "u12-l6-w2",
+          "fr": "de",
+          "en": "of, from",
+          "tip": "With le it becomes du: le café du marché."
+        },
+        {
+          "id": "u12-l6-w3",
+          "fr": "pour",
+          "en": "for",
+          "tip": "Un thé pour moi."
+        },
+        {
+          "id": "u12-l6-w4",
+          "fr": "chez",
+          "en": "at / to someone's home or shop",
+          "tip": "Chez Léa = at Léa's (house)."
+        },
+        {
+          "id": "u12-l6-w5",
+          "fr": "entre",
+          "en": "between"
+        },
+        {
+          "id": "u12-l6-w6",
+          "fr": "par",
+          "en": "per, through",
+          "tip": "Deux fois par semaine = twice a week."
+        },
+        {
+          "id": "u12-l6-w7",
+          "fr": "un autre / une autre",
+          "en": "another",
+          "tip": "Un autre café, une autre tasse."
+        },
+        {
+          "id": "u12-l6-w8",
+          "fr": "beaucoup",
+          "en": "a lot, very much",
+          "tip": "Merci beaucoup!"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u12-l6-s1",
+          "fr": "Je vais à la gare à midi.",
+          "en": "I'm going to the station at noon.",
+          "note": "u12-l6-n1"
+        },
+        {
+          "id": "u12-l6-s2",
+          "fr": "C'est la mère de Léa.",
+          "en": "It's Léa's mother.",
+          "note": "u12-l6-n1"
+        },
+        {
+          "id": "u12-l6-s3",
+          "fr": "Je suis de Paris.",
+          "en": "I'm from Paris.",
+          "note": "u12-l6-n1"
+        },
+        {
+          "id": "u12-l6-s4",
+          "fr": "Un café pour moi, s'il vous plaît.",
+          "en": "A coffee for me, please.",
+          "note": "u12-l6-n2"
+        },
+        {
+          "id": "u12-l6-s5",
+          "fr": "Ce soir, je vais chez Léa.",
+          "en": "Tonight I'm going to Léa's.",
+          "note": "u12-l6-n2"
+        },
+        {
+          "id": "u12-l6-s6",
+          "fr": "Le parc est entre la gare et l'école.",
+          "en": "The park is between the station and the school.",
+          "note": "u12-l6-n2"
+        },
+        {
+          "id": "u12-l6-s7",
+          "fr": "Je fais du sport deux fois par semaine.",
+          "en": "I do sport twice a week.",
+          "note": "u12-l6-n2"
+        },
+        {
+          "id": "u12-l6-s8",
+          "fr": "Le chat regarde par la fenêtre.",
+          "en": "The cat is looking out of the window.",
+          "note": "u12-l6-n2"
+        },
+        {
+          "id": "u12-l6-s9",
+          "fr": "Je voudrais un autre café.",
+          "en": "I'd like another coffee.",
+          "note": "u12-l6-n3"
+        },
+        {
+          "id": "u12-l6-s10",
+          "fr": "Une autre tasse de thé ?",
+          "en": "Another cup of tea?",
+          "note": "u12-l6-n3"
+        },
+        {
+          "id": "u12-l6-s11",
+          "fr": "J'aime beaucoup le fromage.",
+          "en": "I like cheese a lot.",
+          "note": "u12-l6-n3"
+        },
+        {
+          "id": "u12-l6-s12",
+          "fr": "Merci beaucoup, madame !",
+          "en": "Thank you very much, madam!",
+          "note": "u12-l6-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u12-l6-g1",
+          "prompt": "Je vais ___ Paris demain.",
+          "en": "I'm going to Paris tomorrow.",
+          "answer": "à",
+          "options": [
+            "à",
+            "en",
+            "de"
+          ],
+          "why": "u12-l6-n1"
+        },
+        {
+          "id": "u12-l6-g2",
+          "prompt": "C'est le frère ___ Hugo.",
+          "en": "It's Hugo's brother.",
+          "answer": "de",
+          "options": [
+            "de",
+            "pour",
+            "entre"
+          ],
+          "why": "u12-l6-n1"
+        },
+        {
+          "id": "u12-l6-g3",
+          "prompt": "Un thé ___ moi, s'il vous plaît.",
+          "en": "A tea for me, please.",
+          "answer": "pour",
+          "options": [
+            "pour",
+            "par",
+            "de"
+          ],
+          "why": "u12-l6-n2"
+        },
+        {
+          "id": "u12-l6-g4",
+          "prompt": "Ce soir, je vais ___ Léa.",
+          "en": "Tonight I'm going to Léa's.",
+          "answer": "chez",
+          "options": [
+            "chez",
+            "à",
+            "pour"
+          ],
+          "why": "u12-l6-n2"
+        },
+        {
+          "id": "u12-l6-g5",
+          "prompt": "La mairie est ___ la gare et le parc.",
+          "en": "The town hall is between the station and the park.",
+          "answer": "entre",
+          "options": [
+            "entre",
+            "chez",
+            "par"
+          ],
+          "why": "u12-l6-n2"
+        },
+        {
+          "id": "u12-l6-g6",
+          "prompt": "Je joue au tennis deux fois ___ semaine.",
+          "en": "I play tennis twice a week.",
+          "answer": "par",
+          "options": [
+            "par",
+            "pour",
+            "de"
+          ],
+          "why": "u12-l6-n2"
+        },
+        {
+          "id": "u12-l6-g7",
+          "prompt": "Je voudrais une ___ tasse.",
+          "en": "I'd like another cup.",
+          "answer": "autre",
+          "options": [
+            "autre",
+            "autres",
+            "beaucoup"
+          ],
+          "why": "u12-l6-n3"
+        },
+        {
+          "id": "u12-l6-g8",
+          "prompt": "J'aime ___ la musique.",
+          "en": "I like music a lot.",
+          "answer": "beaucoup",
+          "options": [
+            "beaucoup",
+            "beaucoup de",
+            "autre"
+          ],
+          "why": "u12-l6-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u12-l6-v1",
+          "kind": "table",
+          "title": "Little words at a glance",
+          "caption": "Eight small words you will use in almost every conversation.",
+          "head": [
+            "Word",
+            "English",
+            "Example"
+          ],
+          "rows": [
+            [
+              "à",
+              "to, at, in",
+              "à Paris, à midi"
+            ],
+            [
+              "de",
+              "of, from",
+              "la mère de Léa"
+            ],
+            [
+              "pour",
+              "for",
+              "un café pour moi"
+            ],
+            [
+              "chez",
+              "at someone's home or shop",
+              "chez Léa"
+            ],
+            [
+              "entre",
+              "between",
+              "entre la gare et le parc"
+            ],
+            [
+              "par",
+              "per, through",
+              "deux fois par semaine"
+            ],
+            [
+              "un autre / une autre",
+              "another",
+              "un autre café"
+            ],
+            [
+              "beaucoup",
+              "a lot, very much",
+              "merci beaucoup"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u12-l7",
+      "title": "Pronunciation review",
+      "goal": "Tell apart u and ou, é and è, the three nasal vowels and the French r, and ask a question with your voice alone.",
+      "notes": [
+        {
+          "id": "u12-l7-n1",
+          "title": "U or OU, É or È",
+          "body": "**U** (*tu, du, sur*) has no English twin: say *ee*, then round your lips without moving your tongue. **OU** (*vous, doux, sous*) is like the *oo* in *food*. Mixing them changes the word: **du** / **doux**, **sur** / **sous**. **É** (*café, thé, et*) is short and closed; **È** and **Ê** (*mère, fête, est*) are open, like the *e* in *bed*.",
+          "examples": [
+            {
+              "fr": "Il est sur la table.",
+              "en": "It's on the table."
+            },
+            {
+              "fr": "Il est sous la table.",
+              "en": "It's under the table."
+            },
+            {
+              "fr": "Léa et Hugo.",
+              "en": "Léa and Hugo."
+            }
+          ],
+          "more": "**Et** (*and*) has the closed sound, **est** (*is*) the open one, though many speakers say them almost the same. The spelling **ai** usually sounds like **è**: *le lait*."
+        },
+        {
+          "id": "u12-l7-n2",
+          "title": "Nasal vowels and the French r",
+          "body": "In a nasal vowel you don't say the **n** or **m**: the air goes out through your nose. French has three main ones: **an / en** (*grand, enfant*), **on** (*bon, le pont, le thon*) and **in / ain** (*vin, pain, le bain*). The **r** is made at the back of the throat, like a soft gargle: *rouge, frère, Paris*.",
+          "examples": [
+            {
+              "fr": "Le thon et le pain sont bons.",
+              "en": "The tuna and the bread are good."
+            },
+            {
+              "fr": "Le bain est très grand.",
+              "en": "The bath is very big."
+            },
+            {
+              "fr": "Mon frère est russe.",
+              "en": "My brother is Russian."
+            }
+          ],
+          "more": "Many people in France also say **un** (*lundi, un*) with the same sound as **in**."
+        },
+        {
+          "id": "u12-l7-n3",
+          "title": "Questions with your voice",
+          "body": "In everyday French you can turn a sentence into a question just by making your voice go up at the end. *Ça va.* goes down: it's a statement. *Ça va ?* goes up: it's a question. The words stay the same; only the tune changes.",
+          "examples": [
+            {
+              "fr": "Ça va ? Ça va bien.",
+              "en": "How are you? I'm fine."
+            },
+            {
+              "fr": "Tu es fatigué ?",
+              "en": "Are you tired?"
+            },
+            {
+              "fr": "Il fait beau ?",
+              "en": "Is the weather nice?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u12-l7-w1",
+          "fr": "le son",
+          "en": "sound",
+          "tip": "Nasal on, the s as in sun."
+        },
+        {
+          "id": "u12-l7-w2",
+          "fr": "le thon",
+          "en": "tuna",
+          "tip": "The h is silent: same sound as son, with t."
+        },
+        {
+          "id": "u12-l7-w3",
+          "fr": "le bain",
+          "en": "bath",
+          "tip": "Nasal ain, like pain."
+        },
+        {
+          "id": "u12-l7-w4",
+          "fr": "la tortue",
+          "en": "tortoise, turtle",
+          "tip": "French r at the start, French u at the end."
+        },
+        {
+          "id": "u12-l7-w5",
+          "fr": "la grenouille",
+          "en": "frog",
+          "tip": "Gre-nou-ye: ou, and the ll sounds like y."
+        },
+        {
+          "id": "u12-l7-w6",
+          "fr": "le hibou",
+          "en": "owl",
+          "tip": "The h is silent; it ends in ou."
+        },
+        {
+          "id": "u12-l7-w7",
+          "fr": "russe",
+          "en": "Russian",
+          "tip": "French r, then French u. Same for a man or a woman."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u12-l7-s1",
+          "fr": "Il est sur la table.",
+          "en": "It's on the table.",
+          "note": "u12-l7-n1"
+        },
+        {
+          "id": "u12-l7-s2",
+          "fr": "Il est sous la table.",
+          "en": "It's under the table.",
+          "note": "u12-l7-n1"
+        },
+        {
+          "id": "u12-l7-s3",
+          "fr": "Tu habites où ?",
+          "en": "Where do you live?",
+          "note": "u12-l7-n1"
+        },
+        {
+          "id": "u12-l7-s4",
+          "fr": "La tortue est sous la table.",
+          "en": "The tortoise is under the table.",
+          "note": "u12-l7-n1"
+        },
+        {
+          "id": "u12-l7-s5",
+          "fr": "Mon père aime la fête.",
+          "en": "My father loves parties.",
+          "note": "u12-l7-n1"
+        },
+        {
+          "id": "u12-l7-s6",
+          "fr": "Le thon et le pain sont bons.",
+          "en": "The tuna and the bread are good.",
+          "note": "u12-l7-n2"
+        },
+        {
+          "id": "u12-l7-s7",
+          "fr": "Le bain est très grand.",
+          "en": "The bath is very big.",
+          "note": "u12-l7-n2"
+        },
+        {
+          "id": "u12-l7-s8",
+          "fr": "Mon frère est russe.",
+          "en": "My brother is Russian.",
+          "note": "u12-l7-n2"
+        },
+        {
+          "id": "u12-l7-s9",
+          "fr": "La grenouille est verte.",
+          "en": "The frog is green.",
+          "note": "u12-l7-n2"
+        },
+        {
+          "id": "u12-l7-s10",
+          "fr": "Le hibou regarde la lune.",
+          "en": "The owl is looking at the moon.",
+          "note": "u12-l7-n1"
+        },
+        {
+          "id": "u12-l7-s11",
+          "fr": "Ça va ? Ça va bien.",
+          "en": "How are you? I'm fine.",
+          "note": "u12-l7-n3"
+        },
+        {
+          "id": "u12-l7-s12",
+          "fr": "Tu es fatigué ?",
+          "en": "Are you tired?",
+          "note": "u12-l7-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u12-l7-g1",
+          "prompt": "Il y a ___ lait ?",
+          "en": "Is there any milk?",
+          "answer": "du",
+          "options": [
+            "du",
+            "doux"
+          ],
+          "why": "u12-l7-n1"
+        },
+        {
+          "id": "u12-l7-g2",
+          "prompt": "Il ___ russe.",
+          "en": "He's Russian.",
+          "answer": "est",
+          "options": [
+            "est",
+            "et"
+          ],
+          "why": "u12-l7-n1"
+        },
+        {
+          "id": "u12-l7-g3",
+          "prompt": "___ toi ?",
+          "en": "And you?",
+          "answer": "Et",
+          "options": [
+            "Et",
+            "Est"
+          ],
+          "why": "u12-l7-n1"
+        },
+        {
+          "id": "u12-l7-g4",
+          "prompt": "___ es fatigué ?",
+          "en": "Are you tired?",
+          "answer": "Tu",
+          "options": [
+            "Tu",
+            "Vous",
+            "Tout"
+          ],
+          "why": "u12-l7-n1"
+        },
+        {
+          "id": "u12-l7-g5",
+          "prompt": "Le café est très ___.",
+          "en": "The coffee is very good.",
+          "answer": "bon",
+          "options": [
+            "bon",
+            "bain",
+            "banc"
+          ],
+          "why": "u12-l7-n2"
+        },
+        {
+          "id": "u12-l7-g6",
+          "prompt": "Mon ___ est grand.",
+          "en": "My brother is tall.",
+          "answer": "frère",
+          "options": [
+            "frère",
+            "faire"
+          ],
+          "why": "u12-l7-n2"
+        },
+        {
+          "id": "u12-l7-g7",
+          "prompt": "Je bois du ___ rouge.",
+          "en": "I drink red wine.",
+          "answer": "vin",
+          "options": [
+            "vin",
+            "vont"
+          ],
+          "why": "u12-l7-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u12-l7-v1",
+          "kind": "table",
+          "title": "Sounds to tell apart",
+          "caption": "Say each row out loud. The words in a row share one sound.",
+          "head": [
+            "Sound",
+            "Usual spelling",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "u",
+              "u",
+              "tu, du, sur, la tortue"
+            ],
+            [
+              "ou",
+              "ou",
+              "vous, doux, sous, le hibou"
+            ],
+            [
+              "é (closed)",
+              "é, et, -er",
+              "café, thé, et, parler"
+            ],
+            [
+              "è (open)",
+              "è, ê, ai, est",
+              "mère, fête, lait, est"
+            ],
+            [
+              "an",
+              "an, en",
+              "grand, enfant"
+            ],
+            [
+              "on",
+              "on",
+              "bon, le pont, le thon, le son"
+            ],
+            [
+              "in",
+              "in, ain",
+              "vin, pain, le bain"
+            ],
+            [
+              "r",
+              "r",
+              "rouge, frère, Paris, russe"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u12-l7-r1",
+          "kind": "culture",
+          "title": "Tongue twisters",
+          "source": "Traditional French tongue twisters",
+          "intro": "French children practise their sounds with virelangues, tongue twisters. Say each one slowly, then faster. The words are hard; just enjoy the sounds.",
+          "lines": [
+            {
+              "fr": "Les chaussettes de l'archiduchesse sont-elles sèches ? Archi-sèches !",
+              "en": "Are the archduchess's socks dry? Extra-dry!"
+            },
+            {
+              "fr": "Un chasseur sachant chasser doit savoir chasser sans son chien.",
+              "en": "A hunter who knows how to hunt must know how to hunt without his dog."
+            },
+            {
+              "fr": "Ton thé t'a-t-il ôté ta toux ?",
+              "en": "Did your tea take away your cough?"
+            },
+            {
+              "fr": "Tu t'entêtes à tout tenter, tu t'uses et tu te tues à tant t'entêter.",
+              "en": "You insist on trying everything; you wear yourself out and kill yourself by being so stubborn."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Which sound does almost every word in the third twister start with?",
+              "options": [
+                "t",
+                "r",
+                "s"
+              ],
+              "answer": "t"
+            },
+            {
+              "q": "In the last twister, which two sounds do tu and tout let you compare?",
+              "options": [
+                "u and ou",
+                "an and on",
+                "é and è"
+              ],
+              "answer": "u and ou"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

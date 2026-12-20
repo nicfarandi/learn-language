@@ -1411,6 +1411,297 @@
           ]
         }
       ]
+    },
+    {
+      "id": "u06-l6",
+      "title": "Me, you, him: stress pronouns",
+      "goal": "Say moi, toi, lui, eux and the others on their own, after c'est and after chez or avec.",
+      "notes": [
+        {
+          "id": "u06-l6-n1",
+          "title": "Moi, toi, lui, elle…",
+          "body": "French has a second set of words for *me, you, him*: **moi, toi, lui, elle, nous, vous, eux, elles**. Use them when the pronoun stands alone (**Pas moi !**), after **c'est** (**C'est moi**), with **aussi** (**Toi aussi ?**) and to stress who you mean: **Moi, j'ai un chat.** *Je* and *tu* can never stand alone.",
+          "examples": [
+            {
+              "fr": "Moi, j'ai un chat.",
+              "en": "Me, I've got a cat."
+            },
+            {
+              "fr": "C'est lui, mon frère.",
+              "en": "That's him, my brother."
+            },
+            {
+              "fr": "J'ai un chien. Et toi ?",
+              "en": "I've got a dog. And you?"
+            }
+          ],
+          "more": "**Elle, nous, vous** and **elles** look the same as the subject words; only **moi, toi, lui** and **eux** are new. *Eux* is for men or a mixed group, *elles* for women only."
+        },
+        {
+          "id": "u06-l6-n2",
+          "title": "Chez moi, avec eux",
+          "body": "After a little word like **avec** (*with*) or **chez**, use the same pronouns: **avec moi**, **avec eux**. **Chez** means *at the home of*: **chez moi** is *at my place* or *at home*, **chez toi** *at your place*, **chez elle** *at her place*.",
+          "examples": [
+            {
+              "fr": "Le chat est chez moi.",
+              "en": "The cat is at my place."
+            },
+            {
+              "fr": "Je suis avec eux.",
+              "en": "I'm with them."
+            },
+            {
+              "fr": "Elle est chez lui.",
+              "en": "She's at his place."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u06-l6-w1",
+          "fr": "toi",
+          "en": "you (on its own, after et, avec…)",
+          "tip": "Je becomes moi, tu becomes toi."
+        },
+        {
+          "id": "u06-l6-w2",
+          "fr": "eux",
+          "en": "them (men, or a mixed group)",
+          "tip": "Sounds like deux without the d."
+        },
+        {
+          "id": "u06-l6-w3",
+          "fr": "c'est moi",
+          "en": "it's me",
+          "tip": "Say it at the door or on the phone."
+        },
+        {
+          "id": "u06-l6-w4",
+          "fr": "c'est lui",
+          "en": "it's him"
+        },
+        {
+          "id": "u06-l6-w5",
+          "fr": "chez moi",
+          "en": "at my place, at home",
+          "tip": "Also chez toi, chez lui, chez nous…"
+        },
+        {
+          "id": "u06-l6-w6",
+          "fr": "toi aussi",
+          "en": "you too",
+          "tip": "Moi aussi means me too."
+        },
+        {
+          "id": "u06-l6-w7",
+          "fr": "pas moi",
+          "en": "not me"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u06-l6-s1",
+          "fr": "Moi, j'ai un chat.",
+          "en": "Me, I've got a cat.",
+          "note": "u06-l6-n1"
+        },
+        {
+          "id": "u06-l6-s2",
+          "fr": "J'ai un chien. Et toi ?",
+          "en": "I've got a dog. And you?",
+          "note": "u06-l6-n1"
+        },
+        {
+          "id": "u06-l6-s3",
+          "fr": "Toi aussi, tu es fatigué ?",
+          "en": "Are you tired too?",
+          "note": "u06-l6-n1"
+        },
+        {
+          "id": "u06-l6-s4",
+          "fr": "C'est moi, ta sœur !",
+          "en": "It's me, your sister!",
+          "note": "u06-l6-n1"
+        },
+        {
+          "id": "u06-l6-s5",
+          "fr": "C'est lui, mon frère.",
+          "en": "That's him, my brother.",
+          "note": "u06-l6-n1"
+        },
+        {
+          "id": "u06-l6-s6",
+          "fr": "Lui, il est grand. Pas moi !",
+          "en": "He's tall. Not me!",
+          "note": "u06-l6-n1"
+        },
+        {
+          "id": "u06-l6-s7",
+          "fr": "Le chat est chez moi.",
+          "en": "The cat is at my place.",
+          "note": "u06-l6-n2"
+        },
+        {
+          "id": "u06-l6-s8",
+          "fr": "Mes parents ? Je suis avec eux.",
+          "en": "My parents? I'm with them.",
+          "note": "u06-l6-n2"
+        },
+        {
+          "id": "u06-l6-s9",
+          "fr": "Ma tante ? Le chien est chez elle.",
+          "en": "My aunt? The dog is at her place.",
+          "note": "u06-l6-n2"
+        },
+        {
+          "id": "u06-l6-s10",
+          "fr": "Mes sœurs ? Elles sont avec moi.",
+          "en": "My sisters? They're with me.",
+          "note": "u06-l6-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u06-l6-g1",
+          "prompt": "Et ___ ? Tu as un chat ?",
+          "en": "And you? Have you got a cat?",
+          "answer": "toi",
+          "options": [
+            "toi",
+            "tu",
+            "te"
+          ],
+          "why": "u06-l6-n1"
+        },
+        {
+          "id": "u06-l6-g2",
+          "prompt": "C'est ___, mon père.",
+          "en": "That's him, my father.",
+          "answer": "lui",
+          "options": [
+            "lui",
+            "il",
+            "le"
+          ],
+          "why": "u06-l6-n1"
+        },
+        {
+          "id": "u06-l6-g3",
+          "prompt": "___, j'ai un lapin.",
+          "en": "Me, I've got a rabbit.",
+          "answer": "Moi",
+          "options": [
+            "Moi",
+            "Je",
+            "Me"
+          ],
+          "why": "u06-l6-n1"
+        },
+        {
+          "id": "u06-l6-g4",
+          "prompt": "Toi ___, tu es fatigué ?",
+          "en": "Are you tired too?",
+          "answer": "aussi",
+          "options": [
+            "aussi",
+            "et",
+            "pas"
+          ],
+          "why": "u06-l6-n1"
+        },
+        {
+          "id": "u06-l6-g5",
+          "prompt": "Le chat est chez ___.",
+          "en": "The cat is at my place.",
+          "answer": "moi",
+          "options": [
+            "moi",
+            "je",
+            "me"
+          ],
+          "why": "u06-l6-n2"
+        },
+        {
+          "id": "u06-l6-g6",
+          "prompt": "Mes cousins ? Je suis avec ___.",
+          "en": "My cousins? I'm with them.",
+          "answer": "eux",
+          "options": [
+            "eux",
+            "ils",
+            "les"
+          ],
+          "why": "u06-l6-n2"
+        },
+        {
+          "id": "u06-l6-g7",
+          "prompt": "Ma sœur ? Le chien est chez ___.",
+          "en": "My sister? The dog is at her place.",
+          "answer": "elle",
+          "options": [
+            "elle",
+            "la",
+            "sa"
+          ],
+          "why": "u06-l6-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u06-l6-v1",
+          "kind": "table",
+          "title": "Je or moi?",
+          "caption": "Left: the subject, before a verb. Right: the word that can stand alone.",
+          "head": [
+            "Before a verb",
+            "On its own",
+            "Example"
+          ],
+          "rows": [
+            [
+              "je",
+              "moi",
+              "C'est moi."
+            ],
+            [
+              "tu",
+              "toi",
+              "Et toi ?"
+            ],
+            [
+              "il",
+              "lui",
+              "Avec lui."
+            ],
+            [
+              "elle",
+              "elle",
+              "Chez elle."
+            ],
+            [
+              "nous",
+              "nous",
+              "Chez nous."
+            ],
+            [
+              "vous",
+              "vous",
+              "Et vous ?"
+            ],
+            [
+              "ils",
+              "eux",
+              "Avec eux."
+            ],
+            [
+              "elles",
+              "elles",
+              "C'est elles."
+            ]
+          ]
+        }
+      ]
     }
   ]
 }

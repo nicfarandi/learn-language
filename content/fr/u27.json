@@ -1806,6 +1806,377 @@
           ]
         }
       ]
+    },
+    {
+      "id": "u27-l7",
+      "title": "If it rains…",
+      "goal": "Talk about plans that depend on something, with si + present and the future, the present or a command.",
+      "notes": [
+        {
+          "id": "u27-l7-n1",
+          "title": "Si + present, then the future",
+          "body": "To say what **will** happen **if** something happens, put **si** + the **present**, then the **futur simple**. Never put the future right after si: *s'il pleut*, not *s'il pleuvra*. **Si** becomes **s'** before *il* and *ils* only: *s'il*, but *si elle*, *si on*.",
+          "examples": [
+            {
+              "fr": "S'il pleut, on restera à la maison.",
+              "en": "If it rains, we'll stay at home."
+            },
+            {
+              "fr": "Si tu as le temps, nous jouerons aux cartes.",
+              "en": "If you have time, we'll play cards."
+            },
+            {
+              "fr": "Si elle est malade, elle restera au lit.",
+              "en": "If she's ill, she'll stay in bed."
+            }
+          ],
+          "more": "You can also use aller + infinitive after the si part: S'il fait froid, je vais rester à la maison."
+        },
+        {
+          "id": "u27-l7-n2",
+          "title": "Si + present, then the present or a command",
+          "body": "For things that are **always** true, or habits, use the present in both parts: *Si je bois du café, je ne dors pas.* For advice, put a **command** in the second part: *Si tu sors, prends ton imperméable.* The si part can also come second, with no comma: *Mets tes bottes s'il neige.*",
+          "examples": [
+            {
+              "fr": "Si je bois du café, je ne dors pas.",
+              "en": "If I drink coffee, I don't sleep."
+            },
+            {
+              "fr": "Si tu sors, prends ton imperméable.",
+              "en": "If you go out, take your raincoat."
+            },
+            {
+              "fr": "Mets tes bottes s'il neige.",
+              "en": "Put your boots on if it snows."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u27-l7-w1",
+          "fr": "si",
+          "en": "if",
+          "tip": "Si + il = s'il; si + elle stays si elle."
+        },
+        {
+          "id": "u27-l7-w2",
+          "fr": "rester à la maison",
+          "en": "to stay at home"
+        },
+        {
+          "id": "u27-l7-w3",
+          "fr": "la neige",
+          "en": "snow",
+          "tip": "Il neige = it's snowing; la neige = the snow."
+        },
+        {
+          "id": "u27-l7-w4",
+          "fr": "le bonhomme de neige",
+          "en": "snowman",
+          "tip": "Faire un bonhomme de neige = to build a snowman."
+        },
+        {
+          "id": "u27-l7-w5",
+          "fr": "le chocolat chaud",
+          "en": "hot chocolate"
+        },
+        {
+          "id": "u27-l7-w6",
+          "fr": "jouer aux cartes",
+          "en": "to play cards"
+        },
+        {
+          "id": "u27-l7-w7",
+          "fr": "avoir le temps",
+          "en": "to have time",
+          "tip": "Tu as le temps ? = Do you have time?"
+        },
+        {
+          "id": "u27-l7-w8",
+          "fr": "rester au lit",
+          "en": "to stay in bed"
+        },
+        {
+          "id": "u27-l7-w9",
+          "fr": "l'imperméable",
+          "en": "raincoat",
+          "tip": "Masculine: un imperméable."
+        },
+        {
+          "id": "u27-l7-w10",
+          "fr": "les bottes",
+          "en": "boots",
+          "tip": "Feminine: une botte, des bottes."
+        },
+        {
+          "id": "u27-l7-w11",
+          "fr": "à l'heure",
+          "en": "on time",
+          "tip": "Le train est à l'heure = The train is on time."
+        },
+        {
+          "id": "u27-l7-w12",
+          "fr": "si possible",
+          "en": "if possible"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u27-l7-s1",
+          "fr": "S'il pleut, on restera à la maison.",
+          "en": "If it rains, we'll stay at home.",
+          "note": "u27-l7-n1"
+        },
+        {
+          "id": "u27-l7-s2",
+          "fr": "Si tu as le temps, nous jouerons aux cartes.",
+          "en": "If you have time, we'll play cards.",
+          "note": "u27-l7-n1"
+        },
+        {
+          "id": "u27-l7-s3",
+          "fr": "S'il neige, nous ferons un bonhomme de neige.",
+          "en": "If it snows, we'll build a snowman.",
+          "note": "u27-l7-n1"
+        },
+        {
+          "id": "u27-l7-s4",
+          "fr": "Si elle est malade, elle restera au lit.",
+          "en": "If she's ill, she'll stay in bed.",
+          "note": "u27-l7-n1"
+        },
+        {
+          "id": "u27-l7-s5",
+          "fr": "Si le train est à l'heure, j'arriverai à midi.",
+          "en": "If the train is on time, I'll arrive at noon.",
+          "note": "u27-l7-n1"
+        },
+        {
+          "id": "u27-l7-s6",
+          "fr": "Je t'appellerai si je suis en retard.",
+          "en": "I'll call you if I'm late.",
+          "note": "u27-l7-n1"
+        },
+        {
+          "id": "u27-l7-s7",
+          "fr": "Si tu sors, prends ton imperméable.",
+          "en": "If you go out, take your raincoat.",
+          "note": "u27-l7-n2"
+        },
+        {
+          "id": "u27-l7-s8",
+          "fr": "Mets tes bottes s'il neige.",
+          "en": "Put your boots on if it snows.",
+          "note": "u27-l7-n2"
+        },
+        {
+          "id": "u27-l7-s9",
+          "fr": "Si je bois du café, je ne dors pas.",
+          "en": "If I drink coffee, I don't sleep.",
+          "note": "u27-l7-n2"
+        },
+        {
+          "id": "u27-l7-s10",
+          "fr": "S'il fait froid, je bois un chocolat chaud.",
+          "en": "If it's cold, I drink a hot chocolate.",
+          "note": "u27-l7-n2"
+        },
+        {
+          "id": "u27-l7-s11",
+          "fr": "Si possible, arrive à l'heure.",
+          "en": "If possible, arrive on time.",
+          "note": "u27-l7-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u27-l7-g1",
+          "prompt": "S'il ___, on restera à la maison.",
+          "en": "If it rains, we'll stay at home.",
+          "answer": "pleut",
+          "options": [
+            "pleut",
+            "pleuvra",
+            "pleuvoir"
+          ],
+          "why": "u27-l7-n1"
+        },
+        {
+          "id": "u27-l7-g2",
+          "prompt": "___ neige, nous ferons un bonhomme de neige.",
+          "en": "If it snows, we'll build a snowman.",
+          "answer": "S'il",
+          "options": [
+            "S'il",
+            "Si il",
+            "Si"
+          ],
+          "why": "u27-l7-n1"
+        },
+        {
+          "id": "u27-l7-g3",
+          "prompt": "Si tu as le temps, nous ___ aux cartes.",
+          "en": "If you have time, we'll play cards.",
+          "answer": "jouerons",
+          "options": [
+            "jouerons",
+            "avons joué",
+            "jouer"
+          ],
+          "why": "u27-l7-n1"
+        },
+        {
+          "id": "u27-l7-g4",
+          "prompt": "Si elle est malade, elle ___ au lit.",
+          "en": "If she's ill, she'll stay in bed.",
+          "answer": "restera",
+          "options": [
+            "restera",
+            "restait",
+            "rester"
+          ],
+          "why": "u27-l7-n1"
+        },
+        {
+          "id": "u27-l7-g5",
+          "prompt": "Si tu sors, ___ ton imperméable.",
+          "en": "If you go out, take your raincoat.",
+          "answer": "prends",
+          "options": [
+            "prends",
+            "prendre",
+            "pris"
+          ],
+          "why": "u27-l7-n2"
+        },
+        {
+          "id": "u27-l7-g6",
+          "prompt": "Si je ___ du café, je ne dors pas.",
+          "en": "If I drink coffee, I don't sleep.",
+          "answer": "bois",
+          "options": [
+            "bois",
+            "boirai",
+            "boire"
+          ],
+          "why": "u27-l7-n2"
+        },
+        {
+          "id": "u27-l7-g7",
+          "prompt": "Si le train est ___ l'heure, j'arriverai à midi.",
+          "en": "If the train is on time, I'll arrive at noon.",
+          "answer": "à",
+          "options": [
+            "à",
+            "en",
+            "de"
+          ],
+          "why": "u27-l7-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u27-l7-v1",
+          "kind": "table",
+          "title": "What comes after the si part?",
+          "caption": "The si part is always in the present. The other part changes with what you mean.",
+          "head": [
+            "Si + present",
+            "Then",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "S'il neige,",
+              "on fera un bonhomme de neige.",
+              "Future: a plan"
+            ],
+            [
+              "Si je bois du café,",
+              "je ne dors pas.",
+              "Present: always true"
+            ],
+            [
+              "Si tu sors,",
+              "prends ton imperméable.",
+              "Command: advice"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u27-l7-r1",
+          "kind": "story",
+          "title": "Three plans for Saturday",
+          "source": "Written for the course",
+          "intro": "Léa and Hugo don't know what the weather will be like on Saturday, so they make three plans. Minou has his own.",
+          "lines": [
+            {
+              "fr": "Samedi, Léa et Hugo ont trois projets.",
+              "en": "On Saturday, Léa and Hugo have three plans."
+            },
+            {
+              "fr": "S'il fait beau, ils iront au lac à vélo.",
+              "en": "If the weather is nice, they'll cycle to the lake."
+            },
+            {
+              "fr": "S'il pleut, ils resteront à la maison : ils joueront aux cartes et Hugo fera un chocolat chaud.",
+              "en": "If it rains, they'll stay at home: they'll play cards and Hugo will make a hot chocolate."
+            },
+            {
+              "fr": "Et s'il neige ? S'il neige, ils feront un bonhomme de neige dans le jardin !",
+              "en": "And if it snows? If it snows, they'll build a snowman in the garden!"
+            },
+            {
+              "fr": "Minou, lui, sait déjà : s'il fait beau, s'il pleut ou s'il neige, il restera au lit.",
+              "en": "Minou already knows: if it's sunny, if it rains or if it snows, he'll stay in bed."
+            },
+            {
+              "fr": "Samedi matin, Léa ouvre la fenêtre. Il neige !",
+              "en": "On Saturday morning, Léa opens the window. It's snowing!"
+            },
+            {
+              "fr": "Elle met ses bottes et son imperméable.",
+              "en": "She puts on her boots and her raincoat."
+            },
+            {
+              "fr": "« Hugo, si tu as le temps, viens vite ! »",
+              "en": "\"Hugo, if you have time, come quickly!\""
+            }
+          ],
+          "questions": [
+            {
+              "q": "What will Léa and Hugo do if it rains?",
+              "options": [
+                "Play cards at home",
+                "Cycle to the lake",
+                "Build a snowman"
+              ],
+              "answer": "Play cards at home"
+            },
+            {
+              "q": "What is Minou's plan?",
+              "options": [
+                "Stay in bed whatever the weather",
+                "Go to the lake",
+                "Play in the snow"
+              ],
+              "answer": "Stay in bed whatever the weather"
+            },
+            {
+              "q": "What is the weather like on Saturday morning?",
+              "options": [
+                "It's snowing",
+                "It's raining",
+                "It's sunny"
+              ],
+              "answer": "It's snowing"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

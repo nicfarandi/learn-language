@@ -1844,6 +1844,461 @@
           ]
         }
       ]
+    },
+    {
+      "id": "u30-l7",
+      "title": "On the phone",
+      "goal": "Make a simple phone call, ask for someone, leave a message and understand a voicemail.",
+      "notes": [
+        {
+          "id": "u30-l7-n1",
+          "title": "Asking for someone",
+          "body": "Say **Allô ?** when you answer the phone or start a call (only on the phone). To ask for someone: *Je voudrais parler à…, s'il vous plaît.* The person who answers may say **C'est de la part de qui ?** (Who's calling?), then **Ne quittez pas** (Hold on, from *quitter*) and **Je vous le passe** (I'll put you through to him; *je vous la passe* for a woman).",
+          "examples": [
+            {
+              "fr": "Allô, bonjour ! Je voudrais parler à Basile, s'il vous plaît.",
+              "en": "Hello! I'd like to speak to Basile, please."
+            },
+            {
+              "fr": "C'est de la part de qui ?",
+              "en": "Who's calling?"
+            },
+            {
+              "fr": "Ne quittez pas, je vous le passe.",
+              "en": "Hold on, I'll put you through to him."
+            }
+          ]
+        },
+        {
+          "id": "u30-l7-n2",
+          "title": "When the person isn't there",
+          "body": "If the person is out, you'll hear *il est absent* or *elle est absente*. You can **laisser un message**, or say **je rappelle** (I'll call back). **Rappeler** works like *appeler*: *je rappelle* with two l's, but *nous rappelons*. On an answering machine (*un répondeur*), speak **après le bip**: your name, your number and when to call you back.",
+          "examples": [
+            {
+              "fr": "Il est absent. Vous voulez laisser un message ?",
+              "en": "He's out. Would you like to leave a message?"
+            },
+            {
+              "fr": "Pas de problème, je rappelle demain.",
+              "en": "No problem, I'll call back tomorrow."
+            },
+            {
+              "fr": "Laissez votre message après le bip.",
+              "en": "Leave your message after the beep."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u30-l7-w1",
+          "fr": "allô",
+          "en": "hello (on the phone only)"
+        },
+        {
+          "id": "u30-l7-w2",
+          "fr": "c'est de la part de qui ?",
+          "en": "who's calling?"
+        },
+        {
+          "id": "u30-l7-w3",
+          "fr": "je vous le passe",
+          "en": "I'll put you through (to him)",
+          "tip": "For a woman: je vous la passe."
+        },
+        {
+          "id": "u30-l7-w4",
+          "fr": "rappeler",
+          "en": "to call back",
+          "tip": "Je rappelle, tu rappelles, nous rappelons."
+        },
+        {
+          "id": "u30-l7-w5",
+          "fr": "laisser un message",
+          "en": "to leave a message"
+        },
+        {
+          "id": "u30-l7-w6",
+          "fr": "absent(e)",
+          "en": "away, out, absent"
+        },
+        {
+          "id": "u30-l7-w7",
+          "fr": "le bip",
+          "en": "beep, tone",
+          "tip": "Après le bip = after the tone."
+        },
+        {
+          "id": "u30-l7-w8",
+          "fr": "se tromper de numéro",
+          "en": "to dial the wrong number",
+          "tip": "Vous vous êtes trompé de numéro = You've got the wrong number."
+        },
+        {
+          "id": "u30-l7-w9",
+          "fr": "ça coupe",
+          "en": "you're breaking up (the line keeps cutting out)"
+        },
+        {
+          "id": "u30-l7-w10",
+          "fr": "parler plus fort",
+          "en": "to speak louder",
+          "tip": "Vous pouvez parler plus fort ? = Can you speak up?"
+        },
+        {
+          "id": "u30-l7-w11",
+          "fr": "le cabinet",
+          "en": "surgery, practice (doctor's, dentist's)",
+          "tip": "Le cabinet du médecin = the doctor's surgery."
+        },
+        {
+          "id": "u30-l7-w12",
+          "fr": "prendre rendez-vous",
+          "en": "to make an appointment"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u30-l7-s1",
+          "fr": "Allô, c'est Léa !",
+          "en": "Hello, it's Léa!",
+          "note": "u30-l7-n1"
+        },
+        {
+          "id": "u30-l7-s2",
+          "fr": "C'est de la part de qui ?",
+          "en": "Who's calling?",
+          "note": "u30-l7-n1"
+        },
+        {
+          "id": "u30-l7-s3",
+          "fr": "Ne quittez pas, je vous le passe.",
+          "en": "Hold on, I'll put you through to him.",
+          "note": "u30-l7-n1"
+        },
+        {
+          "id": "u30-l7-s4",
+          "fr": "Je voudrais parler à Madame Durand.",
+          "en": "I'd like to speak to Mrs Durand.",
+          "note": "u30-l7-n1"
+        },
+        {
+          "id": "u30-l7-s5",
+          "fr": "Pardon, vous vous êtes trompé de numéro.",
+          "en": "Sorry, you've got the wrong number."
+        },
+        {
+          "id": "u30-l7-s6",
+          "fr": "Elle est absente aujourd'hui.",
+          "en": "She's out today.",
+          "note": "u30-l7-n2"
+        },
+        {
+          "id": "u30-l7-s7",
+          "fr": "Vous voulez laisser un message ?",
+          "en": "Would you like to leave a message?",
+          "note": "u30-l7-n2"
+        },
+        {
+          "id": "u30-l7-s8",
+          "fr": "Je rappelle dans une heure.",
+          "en": "I'll call back in an hour.",
+          "note": "u30-l7-n2"
+        },
+        {
+          "id": "u30-l7-s9",
+          "fr": "Laissez votre message après le bip.",
+          "en": "Leave your message after the beep.",
+          "note": "u30-l7-n2"
+        },
+        {
+          "id": "u30-l7-s10",
+          "fr": "Ça coupe ! Vous pouvez parler plus fort ?",
+          "en": "You're breaking up! Can you speak up?"
+        },
+        {
+          "id": "u30-l7-s11",
+          "fr": "Je voudrais prendre rendez-vous avec le médecin.",
+          "en": "I'd like to make an appointment with the doctor."
+        },
+        {
+          "id": "u30-l7-s12",
+          "fr": "Le cabinet ouvre à huit heures.",
+          "en": "The surgery opens at eight."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u30-l7-g1",
+          "prompt": "C'est de la part ___ qui ?",
+          "en": "Who's calling?",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "why": "u30-l7-n1"
+        },
+        {
+          "id": "u30-l7-g2",
+          "prompt": "Ne ___ pas, je vous le passe.",
+          "en": "Hold on, I'll put you through to him.",
+          "answer": "quittez",
+          "options": [
+            "quittez",
+            "quitter",
+            "quitté"
+          ],
+          "why": "u30-l7-n1"
+        },
+        {
+          "id": "u30-l7-g3",
+          "prompt": "Basile ? Ne quittez pas, je vous ___ passe.",
+          "en": "Basile? Hold on, I'll put you through to him.",
+          "answer": "le",
+          "options": [
+            "le",
+            "lui",
+            "leur"
+          ],
+          "why": "u30-l7-n1"
+        },
+        {
+          "id": "u30-l7-g4",
+          "prompt": "Il est absent. Vous voulez laisser ___ message ?",
+          "en": "He's out. Would you like to leave a message?",
+          "answer": "un",
+          "options": [
+            "un",
+            "une",
+            "de"
+          ],
+          "why": "u30-l7-n2"
+        },
+        {
+          "id": "u30-l7-g5",
+          "prompt": "Je ___ demain matin.",
+          "en": "I'll call back tomorrow morning.",
+          "answer": "rappelle",
+          "options": [
+            "rappelle",
+            "rappele",
+            "rappelles"
+          ],
+          "why": "u30-l7-n2"
+        },
+        {
+          "id": "u30-l7-g6",
+          "prompt": "Laissez votre message après ___ bip.",
+          "en": "Leave your message after the beep.",
+          "answer": "le",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "why": "u30-l7-n2"
+        },
+        {
+          "id": "u30-l7-g7",
+          "prompt": "Elle est ___ ce matin.",
+          "en": "She's out this morning.",
+          "answer": "absente",
+          "options": [
+            "absente",
+            "absent",
+            "absents"
+          ],
+          "why": "u30-l7-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u30-l7-v1",
+          "kind": "table",
+          "title": "Phone phrases",
+          "caption": "The phrases you hear most in a phone call, from start to end.",
+          "head": [
+            "You want to…",
+            "Say…"
+          ],
+          "rows": [
+            [
+              "Start the call",
+              "Allô, bonjour !"
+            ],
+            [
+              "Ask for someone",
+              "Je voudrais parler à Basile, s'il vous plaît."
+            ],
+            [
+              "Ask who is calling",
+              "C'est de la part de qui ?"
+            ],
+            [
+              "Ask the caller to wait",
+              "Ne quittez pas."
+            ],
+            [
+              "Offer to take a message",
+              "Vous voulez laisser un message ?"
+            ],
+            [
+              "Say you'll call back",
+              "Je rappelle plus tard."
+            ],
+            [
+              "Say it's the wrong number",
+              "Vous vous êtes trompé de numéro."
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u30-l7-r1",
+          "kind": "dialogue",
+          "title": "A call to the doctor's",
+          "source": "Written for the course",
+          "intro": "Hugo has had a cough for three days. He phones the doctor's surgery.",
+          "lines": [
+            {
+              "who": "Secrétaire",
+              "fr": "Cabinet du docteur Martin, bonjour !",
+              "en": "Doctor Martin's surgery, good morning!"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Allô, bonjour ! Je voudrais parler au docteur Martin, s'il vous plaît.",
+              "en": "Hello! I'd like to speak to Doctor Martin, please."
+            },
+            {
+              "who": "Secrétaire",
+              "fr": "C'est de la part de qui ?",
+              "en": "Who's calling?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "C'est Hugo Petit.",
+              "en": "It's Hugo Petit."
+            },
+            {
+              "who": "Secrétaire",
+              "fr": "Ne quittez pas… Le docteur est absent ce matin. Vous voulez laisser un message ?",
+              "en": "Hold on… The doctor is out this morning. Would you like to leave a message?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je voudrais prendre rendez-vous. J'ai une toux depuis trois jours.",
+              "en": "I'd like to make an appointment. I've had a cough for three days."
+            },
+            {
+              "who": "Secrétaire",
+              "fr": "Pardon ? Ça coupe… Vous pouvez parler plus fort ?",
+              "en": "Sorry? You're breaking up… Can you speak up?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je voudrais prendre rendez-vous !",
+              "en": "I'd like to make an appointment!"
+            },
+            {
+              "who": "Secrétaire",
+              "fr": "Ah, bien sûr ! Demain à dix heures, ça va ?",
+              "en": "Oh, of course! Tomorrow at ten, is that all right?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Très bien, merci.",
+              "en": "Very good, thank you."
+            },
+            {
+              "who": "Secrétaire",
+              "fr": "Si le docteur a un problème, je vous rappelle. Au revoir !",
+              "en": "If the doctor has a problem, I'll call you back. Goodbye!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why does Hugo call?",
+              "options": [
+                "To make an appointment",
+                "To speak to Léa",
+                "To cancel an appointment"
+              ],
+              "answer": "To make an appointment"
+            },
+            {
+              "q": "Why must Hugo say it again?",
+              "options": [
+                "The line keeps cutting out",
+                "The doctor is out",
+                "He has the wrong number"
+              ],
+              "answer": "The line keeps cutting out"
+            },
+            {
+              "q": "When is the appointment?",
+              "options": [
+                "Tomorrow at ten",
+                "This morning",
+                "In three days"
+              ],
+              "answer": "Tomorrow at ten"
+            }
+          ]
+        },
+        {
+          "id": "u30-l7-r2",
+          "kind": "dialogue",
+          "title": "A voicemail",
+          "source": "Written for the course",
+          "intro": "Léa calls Hugo, but he doesn't answer. First you hear his answering machine, then Léa's message.",
+          "lines": [
+            {
+              "who": "Répondeur",
+              "fr": "Bonjour, vous êtes bien chez Hugo. Je suis absent. Laissez un message après le bip !",
+              "en": "Hello, this is Hugo's phone. I'm out. Leave a message after the beep!"
+            },
+            {
+              "who": "Léa",
+              "fr": "Salut Hugo, c'est Léa. Il est six heures.",
+              "en": "Hi Hugo, it's Léa. It's six o'clock."
+            },
+            {
+              "who": "Léa",
+              "fr": "Je t'appelle pour samedi. Le film est à huit heures.",
+              "en": "I'm calling about Saturday. The film is at eight."
+            },
+            {
+              "who": "Léa",
+              "fr": "Rappelle-moi ce soir, s'il te plaît. Si tu ne réponds pas, je rappelle demain. À demain !",
+              "en": "Call me back this evening, please. If you don't answer, I'll call back tomorrow. See you tomorrow!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What time is the film on Saturday?",
+              "options": [
+                "At eight",
+                "At six",
+                "At ten"
+              ],
+              "answer": "At eight"
+            },
+            {
+              "q": "What will Léa do if Hugo doesn't answer?",
+              "options": [
+                "Call back tomorrow",
+                "Go to the film alone",
+                "Send a letter"
+              ],
+              "answer": "Call back tomorrow"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1225,6 +1225,386 @@
           ]
         }
       ]
+    },
+    {
+      "id": "u01-l6",
+      "title": "Spelling your name and filling in a form",
+      "goal": "Say the French alphabet, spell your name and fill in the main boxes of a simple form.",
+      "notes": [
+        {
+          "id": "u01-l6-n1",
+          "title": "Spelling in French",
+          "body": "To ask how a name is spelt, say **Comment ça s'écrit ?** The answer starts **Ça s'écrit…** and then the letters. Some letters sound very different from English: **E** sounds like *uh*, **I** like *ee*, **G** like *zhay* and **J** like *zhee* (the opposite of English), **R** is *air*, **W** is *double vé* and **Y** is *i grec*. For a double letter, say **deux**: *avec deux L*.",
+          "examples": [
+            {
+              "fr": "Comment ça s'écrit ?",
+              "en": "How do you spell it?"
+            },
+            {
+              "fr": "Ça s'écrit P-E-T-I-T.",
+              "en": "It's spelt P-E-T-I-T."
+            },
+            {
+              "fr": "Mallet, avec deux L.",
+              "en": "Mallet, with two Ls."
+            }
+          ],
+          "more": "Accents are part of the spelling: say the letter, then its accent. **é** is *e accent aigu*, **è** is *e accent grave*, **ê** is *e accent circonflexe*, **ç** is *c cédille* and **ë** is *e tréma* (as in *Noël*). So *Léa* is spelt *L, E accent aigu, A*."
+        },
+        {
+          "id": "u01-l6-n2",
+          "title": "Filling in a form",
+          "body": "French forms use the same few boxes. **Nom** is your *surname*, often written in capitals, and **Prénom** is your *first name*. Then come **Adresse** (*address*), **Date de naissance** (*date of birth*, day first: 05/03/2001 is 5 March 2001) and **Nationalité** (*nationality*). Tick **Madame** or **Monsieur**. In an e-mail address, **@** is **arobase** and **.** is **point**.",
+          "examples": [
+            {
+              "fr": "Le nom, s'il vous plaît ?",
+              "en": "Your surname, please?"
+            },
+            {
+              "fr": "Nom : MALLET. Prénom : Paul.",
+              "en": "Surname: MALLET. First name: Paul."
+            },
+            {
+              "fr": "paul@mail.fr : paul arobase mail point fr",
+              "en": "paul@mail.fr, said out loud"
+            }
+          ],
+          "more": "You will learn **le prénom**, **l'adresse** and **la nationalité** as words later in the course; for now, just recognise them on a form. The nationality is usually written in the feminine, to agree with *la nationalité*: *Nationalité : française*, even for a man."
+        }
+      ],
+      "words": [
+        {
+          "id": "u01-l6-w1",
+          "fr": "l'alphabet",
+          "en": "the alphabet",
+          "tip": "The final t is silent: al-fa-bè."
+        },
+        {
+          "id": "u01-l6-w2",
+          "fr": "le nom",
+          "en": "surname, name",
+          "tip": "On a form, Nom means your surname."
+        },
+        {
+          "id": "u01-l6-w3",
+          "fr": "comment ça s'écrit ?",
+          "en": "how do you spell it?",
+          "tip": "Ask this when you hear a name you can't write."
+        },
+        {
+          "id": "u01-l6-w4",
+          "fr": "ça s'écrit…",
+          "en": "it's spelt…",
+          "tip": "Then give the letters one by one."
+        },
+        {
+          "id": "u01-l6-w5",
+          "fr": "la cédille",
+          "en": "cedilla (ç)",
+          "tip": "ç sounds like s, as in garçon or François."
+        },
+        {
+          "id": "u01-l6-w6",
+          "fr": "l'accent circonflexe",
+          "en": "circumflex accent (ê, î, ô…)",
+          "tip": "The little hat, as in Benoît or fête."
+        },
+        {
+          "id": "u01-l6-w7",
+          "fr": "l'arobase",
+          "en": "at sign (@)",
+          "tip": "Usually feminine: une arobase."
+        },
+        {
+          "id": "u01-l6-w8",
+          "fr": "le point",
+          "en": "dot, full stop",
+          "tip": "In an e-mail address, . is point."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u01-l6-s1",
+          "fr": "Le nom, s'il vous plaît ?",
+          "en": "Your surname, please?",
+          "note": "u01-l6-n2"
+        },
+        {
+          "id": "u01-l6-s2",
+          "fr": "Petit, comment ça s'écrit ?",
+          "en": "Petit: how do you spell it?",
+          "note": "u01-l6-n1"
+        },
+        {
+          "id": "u01-l6-s3",
+          "fr": "Ça s'écrit P-E-T-I-T.",
+          "en": "It's spelt P-E-T-I-T.",
+          "note": "u01-l6-n1"
+        },
+        {
+          "id": "u01-l6-s4",
+          "fr": "Excusez-moi, comment ça s'écrit ?",
+          "en": "Excuse me, how do you spell it?",
+          "note": "u01-l6-n1"
+        },
+        {
+          "id": "u01-l6-s5",
+          "fr": "Mallet, ça s'écrit avec deux L.",
+          "en": "Mallet is spelt with two Ls.",
+          "note": "u01-l6-n1"
+        },
+        {
+          "id": "u01-l6-s6",
+          "fr": "François, avec un c cédille.",
+          "en": "François, with a c cedilla.",
+          "note": "u01-l6-n1"
+        },
+        {
+          "id": "u01-l6-s7",
+          "fr": "Benoît, avec un accent circonflexe.",
+          "en": "Benoît, with a circumflex accent.",
+          "note": "u01-l6-n1"
+        },
+        {
+          "id": "u01-l6-s8",
+          "fr": "Ça s'écrit avec un point.",
+          "en": "It's spelt with a dot.",
+          "note": "u01-l6-n2"
+        },
+        {
+          "id": "u01-l6-s9",
+          "fr": "Bonjour, je m'appelle Paul Mallet.",
+          "en": "Hello, my name is Paul Mallet.",
+          "note": "u01-l6-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u01-l6-g1",
+          "prompt": "Comment ça ___ ?",
+          "en": "How do you spell it?",
+          "answer": "s'écrit",
+          "options": [
+            "s'écrit",
+            "écrit",
+            "écris"
+          ],
+          "why": "u01-l6-n1"
+        },
+        {
+          "id": "u01-l6-g2",
+          "prompt": "Mallet, ça s'écrit avec ___ L.",
+          "en": "Mallet is spelt with two Ls.",
+          "answer": "deux",
+          "options": [
+            "deux",
+            "de",
+            "du"
+          ],
+          "why": "u01-l6-n1"
+        },
+        {
+          "id": "u01-l6-g3",
+          "prompt": "François, avec un c ___.",
+          "en": "François, with a c cedilla.",
+          "answer": "cédille",
+          "options": [
+            "cédille",
+            "circonflexe",
+            "point"
+          ],
+          "why": "u01-l6-n1"
+        },
+        {
+          "id": "u01-l6-g4",
+          "prompt": "Benoît, avec un accent ___.",
+          "en": "Benoît, with a circumflex accent.",
+          "answer": "circonflexe",
+          "options": [
+            "circonflexe",
+            "cédille",
+            "arobase"
+          ],
+          "why": "u01-l6-n1"
+        },
+        {
+          "id": "u01-l6-g5",
+          "prompt": "Le ___, s'il vous plaît ?",
+          "en": "Your surname, please?",
+          "answer": "nom",
+          "options": [
+            "nom",
+            "s'écrit"
+          ],
+          "why": "u01-l6-n2"
+        },
+        {
+          "id": "u01-l6-g6",
+          "prompt": "léa@mail.fr : léa ___ mail point fr",
+          "en": "Reading out an e-mail address.",
+          "answer": "arobase",
+          "options": [
+            "arobase",
+            "cédille",
+            "alphabet"
+          ],
+          "why": "u01-l6-n2"
+        },
+        {
+          "id": "u01-l6-g7",
+          "prompt": "paul.mallet : paul ___ mallet",
+          "en": "Reading out paul.mallet.",
+          "answer": "point",
+          "options": [
+            "point",
+            "arobase",
+            "accent"
+          ],
+          "why": "u01-l6-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u01-l6-v1",
+          "kind": "table",
+          "title": "The French alphabet",
+          "caption": "How each letter sounds, spelt the English way. Watch E, G, I, J and R.",
+          "head": [
+            "Letter",
+            "Sounds like",
+            "Letter",
+            "Sounds like"
+          ],
+          "rows": [
+            [
+              "A",
+              "ah",
+              "N",
+              "en"
+            ],
+            [
+              "B",
+              "bay",
+              "O",
+              "oh"
+            ],
+            [
+              "C",
+              "say",
+              "P",
+              "pay"
+            ],
+            [
+              "D",
+              "day",
+              "Q",
+              "kü (like U)"
+            ],
+            [
+              "E",
+              "uh",
+              "R",
+              "air (French r)"
+            ],
+            [
+              "F",
+              "eff",
+              "S",
+              "ess"
+            ],
+            [
+              "G",
+              "zhay",
+              "T",
+              "tay"
+            ],
+            [
+              "H",
+              "ash",
+              "U",
+              "ü (say ee, round your lips)"
+            ],
+            [
+              "I",
+              "ee",
+              "V",
+              "vay"
+            ],
+            [
+              "J",
+              "zhee",
+              "W",
+              "doo-bluh-vay"
+            ],
+            [
+              "K",
+              "kah",
+              "X",
+              "eeks"
+            ],
+            [
+              "L",
+              "ell",
+              "Y",
+              "ee-grek"
+            ],
+            [
+              "M",
+              "em",
+              "Z",
+              "zed"
+            ]
+          ]
+        },
+        {
+          "id": "u01-l6-v2",
+          "kind": "table",
+          "title": "A simple form",
+          "caption": "Paul fills in a form. Day first in the date: 21/06/1998 is 21 June 1998.",
+          "head": [
+            "On the form",
+            "In English",
+            "Paul writes"
+          ],
+          "rows": [
+            [
+              "Madame / Monsieur",
+              "Mrs / Mr",
+              "Monsieur"
+            ],
+            [
+              "Nom",
+              "Surname",
+              "MALLET"
+            ],
+            [
+              "Prénom",
+              "First name",
+              "Paul"
+            ],
+            [
+              "Date de naissance",
+              "Date of birth",
+              "21/06/1998"
+            ],
+            [
+              "Adresse",
+              "Address",
+              "3, place de la Fontaine"
+            ],
+            [
+              "Nationalité",
+              "Nationality",
+              "française"
+            ],
+            [
+              "E-mail",
+              "E-mail",
+              "paul.mallet@mail.fr"
+            ]
+          ]
+        }
+      ]
     }
   ]
 }

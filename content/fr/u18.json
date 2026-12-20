@@ -1448,6 +1448,506 @@
           ]
         }
       ]
+    },
+    {
+      "id": "u18-l6",
+      "title": "DELF A1 practice",
+      "goal": "Know the four papers of the DELF A1 exam, understand its instructions and try short exam-style tasks.",
+      "notes": [
+        {
+          "id": "u18-l6-n1",
+          "title": "The DELF A1 exam",
+          "body": "The **DELF A1** is the first official French diploma. It has four papers, each marked out of 25: listening (**compréhension de l'oral**, about 20 minutes), reading (**compréhension des écrits**, 30 minutes), writing (**production écrite**, 30 minutes) and speaking (**production orale**, 5 to 7 minutes, after 10 minutes to prepare). You pass with **50 out of 100**, and you need at least **5 out of 25** in each paper.",
+          "examples": [
+            {
+              "fr": "Il faut cinquante sur cent.",
+              "en": "You need fifty out of a hundred."
+            },
+            {
+              "fr": "Écoutez deux fois.",
+              "en": "Listen twice."
+            },
+            {
+              "fr": "L'oral, c'est samedi à dix heures.",
+              "en": "The speaking test is on Saturday at ten."
+            }
+          ],
+          "more": "In listening you hear short recordings (announcements, messages), each one twice. In reading you answer questions on short texts such as notices and messages. In writing you fill in a form, then write a few simple sentences, for example a postcard or a message. The speaking test has three parts: questions about you, asking questions with word cards, and a short role-play such as buying something."
+        },
+        {
+          "id": "u18-l6-n2",
+          "title": "Exam instructions",
+          "body": "Exam instructions talk to you with **vous**: **Lisez** (*read*), **Écoutez** (*listen*), **Écrivez** (*write*), **Répondez** (*answer*), **Complétez** (*fill in*). Learn them now so you don't lose time on the day. On a postcard, **Amitiés** is a friendly way to sign off, like *best wishes*.",
+          "examples": [
+            {
+              "fr": "Lisez et répondez.",
+              "en": "Read and answer."
+            },
+            {
+              "fr": "Écrivez trente mots.",
+              "en": "Write thirty words."
+            },
+            {
+              "fr": "À bientôt ! Amitiés, Hugo",
+              "en": "See you soon! Best wishes, Hugo"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u18-l6-w1",
+          "fr": "lisez",
+          "en": "read (an instruction)",
+          "tip": "From lire: tu lis, vous lisez."
+        },
+        {
+          "id": "u18-l6-w2",
+          "fr": "écoutez",
+          "en": "listen (an instruction)"
+        },
+        {
+          "id": "u18-l6-w3",
+          "fr": "écrivez",
+          "en": "write (an instruction)"
+        },
+        {
+          "id": "u18-l6-w4",
+          "fr": "répondez",
+          "en": "answer (an instruction)"
+        },
+        {
+          "id": "u18-l6-w5",
+          "fr": "complétez",
+          "en": "fill in, complete (an instruction)"
+        },
+        {
+          "id": "u18-l6-w6",
+          "fr": "le mot",
+          "en": "word",
+          "tip": "The t is silent: mo."
+        },
+        {
+          "id": "u18-l6-w7",
+          "fr": "l'oral",
+          "en": "the speaking test, the oral",
+          "tip": "Masculine: l'oral, un oral."
+        },
+        {
+          "id": "u18-l6-w8",
+          "fr": "amitiés",
+          "en": "best wishes (to end a card)",
+          "tip": "Always plural when you sign off."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u18-l6-s1",
+          "fr": "Lisez et répondez.",
+          "en": "Read and answer.",
+          "note": "u18-l6-n2"
+        },
+        {
+          "id": "u18-l6-s2",
+          "fr": "Écoutez deux fois.",
+          "en": "Listen twice.",
+          "note": "u18-l6-n1"
+        },
+        {
+          "id": "u18-l6-s3",
+          "fr": "Écrivez trente mots.",
+          "en": "Write thirty words.",
+          "note": "u18-l6-n2"
+        },
+        {
+          "id": "u18-l6-s4",
+          "fr": "Complétez avec un mot.",
+          "en": "Fill in with one word.",
+          "note": "u18-l6-n2"
+        },
+        {
+          "id": "u18-l6-s5",
+          "fr": "Répondez en français.",
+          "en": "Answer in French.",
+          "note": "u18-l6-n2"
+        },
+        {
+          "id": "u18-l6-s6",
+          "fr": "L'oral, c'est samedi à dix heures.",
+          "en": "The speaking test is on Saturday at ten.",
+          "note": "u18-l6-n1"
+        },
+        {
+          "id": "u18-l6-s7",
+          "fr": "Il faut cinquante sur cent.",
+          "en": "You need fifty out of a hundred.",
+          "note": "u18-l6-n1"
+        },
+        {
+          "id": "u18-l6-s8",
+          "fr": "Je m'appelle Léa, j'ai vingt ans.",
+          "en": "My name is Léa, I'm twenty.",
+          "note": "u18-l6-n1"
+        },
+        {
+          "id": "u18-l6-s9",
+          "fr": "Il fait beau et très chaud ici.",
+          "en": "The weather is fine and very hot here.",
+          "note": "u18-l6-n2"
+        },
+        {
+          "id": "u18-l6-s10",
+          "fr": "À bientôt ! Amitiés, Hugo",
+          "en": "See you soon! Best wishes, Hugo",
+          "note": "u18-l6-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u18-l6-g1",
+          "prompt": "___ et répondez.",
+          "en": "Read and answer.",
+          "answer": "Lisez",
+          "options": [
+            "Lisez",
+            "Lis",
+            "Lire"
+          ],
+          "why": "u18-l6-n2"
+        },
+        {
+          "id": "u18-l6-g2",
+          "prompt": "Écoutez et ___.",
+          "en": "Listen and answer.",
+          "answer": "répondez",
+          "options": [
+            "répondez",
+            "réponds",
+            "répondre"
+          ],
+          "why": "u18-l6-n2"
+        },
+        {
+          "id": "u18-l6-g3",
+          "prompt": "Écrivez trente ___.",
+          "en": "Write thirty words.",
+          "answer": "mots",
+          "options": [
+            "mots",
+            "mot"
+          ],
+          "why": "u18-l6-n2"
+        },
+        {
+          "id": "u18-l6-g4",
+          "prompt": "___ avec un mot.",
+          "en": "Fill in with one word.",
+          "answer": "Complétez",
+          "options": [
+            "Complétez",
+            "Complètes"
+          ],
+          "why": "u18-l6-n2"
+        },
+        {
+          "id": "u18-l6-g5",
+          "prompt": "Il faut cinquante ___ cent.",
+          "en": "You need fifty out of a hundred.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "sous",
+            "de"
+          ],
+          "why": "u18-l6-n1"
+        },
+        {
+          "id": "u18-l6-g6",
+          "prompt": "L'___, c'est samedi à dix heures.",
+          "en": "The speaking test is on Saturday at ten.",
+          "answer": "oral",
+          "options": [
+            "oral",
+            "orale",
+            "oraux"
+          ],
+          "why": "u18-l6-n1"
+        },
+        {
+          "id": "u18-l6-g7",
+          "prompt": "À bientôt ! ___, Hugo",
+          "en": "See you soon! Best wishes, Hugo",
+          "answer": "Amitiés",
+          "options": [
+            "Amitiés",
+            "Amitier"
+          ],
+          "why": "u18-l6-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u18-l6-v1",
+          "kind": "table",
+          "title": "The four DELF A1 papers",
+          "caption": "The three written papers take 1 h 20 together; the speaking test is on its own. Pass mark: 50 out of 100, with at least 5 out of 25 in each paper.",
+          "head": [
+            "Paper",
+            "Time",
+            "What you do",
+            "Marks"
+          ],
+          "rows": [
+            [
+              "Compréhension de l'oral",
+              "about 20 min",
+              "Answer questions on short recordings, each heard twice",
+              "/25"
+            ],
+            [
+              "Compréhension des écrits",
+              "30 min",
+              "Answer questions on short texts: notices, messages, ads",
+              "/25"
+            ],
+            [
+              "Production écrite",
+              "30 min",
+              "Fill in a form, then write a short postcard or message",
+              "/25"
+            ],
+            [
+              "Production orale",
+              "5–7 min, plus 10 min to prepare",
+              "Talk about yourself, ask questions, act out a short scene",
+              "/25"
+            ]
+          ]
+        },
+        {
+          "id": "u18-l6-v2",
+          "kind": "table",
+          "title": "Mock task: fill in the form",
+          "caption": "Writing, part 1. Paul signs up for a tennis class. Cover the right column and fill in the form for yourself.",
+          "head": [
+            "Inscription : club de tennis",
+            "Paul writes"
+          ],
+          "rows": [
+            [
+              "Nom",
+              "MALLET"
+            ],
+            [
+              "Prénom",
+              "Paul"
+            ],
+            [
+              "Âge",
+              "28 ans"
+            ],
+            [
+              "Nationalité",
+              "française"
+            ],
+            [
+              "Adresse",
+              "3, place de la Fontaine"
+            ],
+            [
+              "Téléphone",
+              "06 12 34 56 78"
+            ],
+            [
+              "Jour du cours",
+              "samedi"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u18-l6-r1",
+          "kind": "culture",
+          "title": "Mock task: a notice",
+          "source": "Written for the course",
+          "intro": "Reading, part 1. A notice on the door of a chemist's. Read it and answer the questions.",
+          "lines": [
+            {
+              "fr": "Pharmacie du Marché",
+              "en": "Market Pharmacy"
+            },
+            {
+              "fr": "Ouvert du lundi au samedi, de neuf heures à dix-neuf heures.",
+              "en": "Open Monday to Saturday, from 9 am to 7 pm."
+            },
+            {
+              "fr": "Le dimanche, la pharmacie est fermée.",
+              "en": "On Sundays the pharmacy is closed."
+            },
+            {
+              "fr": "Le dimanche, allez à la pharmacie de la gare.",
+              "en": "On Sundays, go to the pharmacy at the station."
+            }
+          ],
+          "questions": [
+            {
+              "q": "When is the Pharmacie du Marché closed?",
+              "options": [
+                "On Sundays",
+                "On Mondays",
+                "On Saturdays"
+              ],
+              "answer": "On Sundays"
+            },
+            {
+              "q": "What time does it close in the evening?",
+              "options": [
+                "7 pm",
+                "9 pm",
+                "10 pm"
+              ],
+              "answer": "7 pm"
+            },
+            {
+              "q": "Where can you go on a Sunday?",
+              "options": [
+                "To the pharmacy at the station",
+                "To the market",
+                "Nowhere"
+              ],
+              "answer": "To the pharmacy at the station"
+            }
+          ]
+        },
+        {
+          "id": "u18-l6-r2",
+          "kind": "letter",
+          "title": "Mock task: a postcard",
+          "source": "Written for the course",
+          "intro": "Reading, part 2. Hugo writes a postcard to Léa from his holiday. In the writing paper you may have to write one like it.",
+          "lines": [
+            {
+              "fr": "Nice, le 14 juillet",
+              "en": "Nice, 14 July"
+            },
+            {
+              "fr": "Chère Léa,",
+              "en": "Dear Léa,"
+            },
+            {
+              "fr": "Je suis à Nice avec mes parents.",
+              "en": "I'm in Nice with my parents."
+            },
+            {
+              "fr": "Il fait beau et très chaud.",
+              "en": "The weather is fine and very hot."
+            },
+            {
+              "fr": "Le matin, je nage, et l'après-midi, je lis.",
+              "en": "In the morning I swim, and in the afternoon I read."
+            },
+            {
+              "fr": "Le soir, on mange du poisson.",
+              "en": "In the evening we eat fish."
+            },
+            {
+              "fr": "Je pars vendredi.",
+              "en": "I'm leaving on Friday."
+            },
+            {
+              "fr": "À bientôt !",
+              "en": "See you soon!"
+            },
+            {
+              "fr": "Amitiés, Hugo",
+              "en": "Best wishes, Hugo"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Who is Hugo with?",
+              "options": [
+                "His parents",
+                "Léa",
+                "His cousins"
+              ],
+              "answer": "His parents"
+            },
+            {
+              "q": "What does Hugo do in the morning?",
+              "options": [
+                "He swims",
+                "He reads",
+                "He sleeps"
+              ],
+              "answer": "He swims"
+            },
+            {
+              "q": "When is Hugo leaving Nice?",
+              "options": [
+                "On Friday",
+                "On Saturday",
+                "On Sunday"
+              ],
+              "answer": "On Friday"
+            }
+          ]
+        },
+        {
+          "id": "u18-l6-r3",
+          "kind": "letter",
+          "title": "Mock task: a short message",
+          "source": "Written for the course",
+          "intro": "Writing, part 2, often asks you to answer a message like this one. Read Léa's message, then try writing Hugo's answer in about thirty words.",
+          "lines": [
+            {
+              "fr": "Salut Hugo !",
+              "en": "Hi Hugo!"
+            },
+            {
+              "fr": "Samedi soir, on fait la fête chez moi.",
+              "en": "On Saturday evening we're having a party at my place."
+            },
+            {
+              "fr": "Tu peux venir à vingt heures ?",
+              "en": "Can you come at 8 pm?"
+            },
+            {
+              "fr": "Tu peux faire un gâteau, s'il te plaît ?",
+              "en": "Can you make a cake, please?"
+            },
+            {
+              "fr": "J'habite au 5, avenue de la Gare.",
+              "en": "I live at 5 avenue de la Gare."
+            },
+            {
+              "fr": "À samedi ! Léa",
+              "en": "See you on Saturday! Léa"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is happening on Saturday evening?",
+              "options": [
+                "A party at Léa's",
+                "A football match",
+                "A trip to Nice"
+              ],
+              "answer": "A party at Léa's"
+            },
+            {
+              "q": "What does Léa ask Hugo to do?",
+              "options": [
+                "Make a cake",
+                "Buy some wine",
+                "Bring his cat"
+              ],
+              "answer": "Make a cake"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

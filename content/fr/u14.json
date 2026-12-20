@@ -1468,6 +1468,304 @@
           ]
         }
       ]
+    },
+    {
+      "id": "u14-l6",
+      "title": "Pour + verb, chez + person",
+      "goal": "Say why you do something with pour + a verb, and where you go with chez + a person.",
+      "notes": [
+        {
+          "id": "u14-l6-n1",
+          "title": "Pour + verb: in order to",
+          "body": "To say *why* you do something, use **pour** + a verb in its dictionary form (the infinitive): **Je travaille pour économiser.** (*I work to save money.*) English often just says *to*; French needs **pour**. To ask *what for?*, say **Pour quoi faire ?**",
+          "examples": [
+            {
+              "fr": "Je vais au lac pour nager.",
+              "en": "I'm going to the lake to swim."
+            },
+            {
+              "fr": "Il faut une clé pour entrer.",
+              "en": "You need a key to get in."
+            },
+            {
+              "fr": "Tu sors ? Pour quoi faire ?",
+              "en": "You're going out? What for?"
+            }
+          ],
+          "more": "After verbs like **vouloir**, **pouvoir** and **devoir** the second verb comes straight after, with no **pour**: *Je veux nager.* Use **pour** when you give a reason: *Je vais au lac pour nager.*"
+        },
+        {
+          "id": "u14-l6-n2",
+          "title": "Chez + a person",
+          "body": "**Chez** + a person means *at* or *to* that person's home: **chez Léa**, **chez mes parents**, **chez nous**. With a job, it means *at that person's shop*: **chez le coiffeur** (*at the hairdresser's*), **chez le boucher** (*at the butcher's*). Use **chez** for people and **à** for places: *à la boucherie*, but *chez le boucher*.",
+          "examples": [
+            {
+              "fr": "Samedi, je vais chez le coiffeur.",
+              "en": "On Saturday I'm going to the hairdresser's."
+            },
+            {
+              "fr": "Ce soir, on reste chez nous.",
+              "en": "Tonight we're staying at home."
+            },
+            {
+              "fr": "Je vais à la boucherie.",
+              "en": "I'm going to the butcher's shop."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u14-l6-w1",
+          "fr": "pour quoi faire ?",
+          "en": "what for?",
+          "tip": "Three words: pour, quoi, faire."
+        },
+        {
+          "id": "u14-l6-w2",
+          "fr": "chez le coiffeur",
+          "en": "at / to the hairdresser's"
+        },
+        {
+          "id": "u14-l6-w3",
+          "fr": "chez le boucher",
+          "en": "at / to the butcher's",
+          "tip": "Le boucher works in la boucherie."
+        },
+        {
+          "id": "u14-l6-w4",
+          "fr": "chez nous",
+          "en": "at our place, at home"
+        },
+        {
+          "id": "u14-l6-w5",
+          "fr": "faire la fête",
+          "en": "to party, to celebrate"
+        },
+        {
+          "id": "u14-l6-w6",
+          "fr": "en ville",
+          "en": "in town, into town",
+          "tip": "Je vais en ville = I'm going into town."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u14-l6-s1",
+          "fr": "Je travaille pour économiser.",
+          "en": "I work to save money.",
+          "note": "u14-l6-n1"
+        },
+        {
+          "id": "u14-l6-s2",
+          "fr": "Je vais au lac pour nager.",
+          "en": "I'm going to the lake to swim.",
+          "note": "u14-l6-n1"
+        },
+        {
+          "id": "u14-l6-s3",
+          "fr": "Il faut une clé pour entrer.",
+          "en": "You need a key to get in.",
+          "note": "u14-l6-n1"
+        },
+        {
+          "id": "u14-l6-s4",
+          "fr": "Je reste ici pour aider Léa.",
+          "en": "I'm staying here to help Léa.",
+          "note": "u14-l6-n1"
+        },
+        {
+          "id": "u14-l6-s5",
+          "fr": "Tu sors ? Pour quoi faire ?",
+          "en": "You're going out? What for?",
+          "note": "u14-l6-n1"
+        },
+        {
+          "id": "u14-l6-s6",
+          "fr": "On va en ville pour faire la fête.",
+          "en": "We're going into town to party.",
+          "note": "u14-l6-n1"
+        },
+        {
+          "id": "u14-l6-s7",
+          "fr": "Samedi, je vais chez le coiffeur.",
+          "en": "On Saturday I'm going to the hairdresser's.",
+          "note": "u14-l6-n2"
+        },
+        {
+          "id": "u14-l6-s8",
+          "fr": "Je dois aller chez le boucher.",
+          "en": "I have to go to the butcher's.",
+          "note": "u14-l6-n2"
+        },
+        {
+          "id": "u14-l6-s9",
+          "fr": "Ce soir, on reste chez nous.",
+          "en": "Tonight we're staying at home.",
+          "note": "u14-l6-n2"
+        },
+        {
+          "id": "u14-l6-s10",
+          "fr": "Un match chez moi, ça te dit ?",
+          "en": "How about a match at my place?",
+          "note": "u14-l6-n2"
+        },
+        {
+          "id": "u14-l6-s11",
+          "fr": "Je vais chez mes grands-parents pour aider.",
+          "en": "I'm going to my grandparents' to help.",
+          "note": "u14-l6-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u14-l6-g1",
+          "prompt": "Je travaille ___ économiser.",
+          "en": "I work to save money.",
+          "answer": "pour",
+          "options": [
+            "pour",
+            "chez",
+            "de"
+          ],
+          "why": "u14-l6-n1"
+        },
+        {
+          "id": "u14-l6-g2",
+          "prompt": "Je vais au lac ___ nager.",
+          "en": "I'm going to the lake to swim.",
+          "answer": "pour",
+          "options": [
+            "pour",
+            "par",
+            "entre"
+          ],
+          "why": "u14-l6-n1"
+        },
+        {
+          "id": "u14-l6-g3",
+          "prompt": "Il faut une clé pour ___.",
+          "en": "You need a key to get in.",
+          "answer": "entrer",
+          "options": [
+            "entrer",
+            "entre",
+            "entré"
+          ],
+          "why": "u14-l6-n1"
+        },
+        {
+          "id": "u14-l6-g4",
+          "prompt": "Tu sors ? Pour quoi ___ ?",
+          "en": "You're going out? What for?",
+          "answer": "faire",
+          "options": [
+            "faire",
+            "fais",
+            "fait"
+          ],
+          "why": "u14-l6-n1"
+        },
+        {
+          "id": "u14-l6-g5",
+          "prompt": "Samedi, je vais ___ le coiffeur.",
+          "en": "On Saturday I'm going to the hairdresser's.",
+          "answer": "chez",
+          "options": [
+            "chez",
+            "à",
+            "au"
+          ],
+          "why": "u14-l6-n2"
+        },
+        {
+          "id": "u14-l6-g6",
+          "prompt": "Je vais ___ la boucherie.",
+          "en": "I'm going to the butcher's shop.",
+          "answer": "à",
+          "options": [
+            "à",
+            "chez"
+          ],
+          "why": "u14-l6-n2"
+        },
+        {
+          "id": "u14-l6-g7",
+          "prompt": "Ce soir, on reste ___ nous.",
+          "en": "Tonight we're staying at home.",
+          "answer": "chez",
+          "options": [
+            "chez",
+            "à",
+            "de"
+          ],
+          "why": "u14-l6-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u14-l6-v1",
+          "kind": "table",
+          "title": "Where, and why?",
+          "caption": "Pour + verb gives the reason.",
+          "head": [
+            "Where?",
+            "Why? (pour + verb)",
+            "In English"
+          ],
+          "rows": [
+            [
+              "au lac",
+              "pour nager",
+              "to swim"
+            ],
+            [
+              "en ville",
+              "pour faire la fête",
+              "to party"
+            ],
+            [
+              "au supermarché",
+              "pour faire les courses",
+              "to do the shopping"
+            ],
+            [
+              "chez Léa",
+              "pour aider",
+              "to help"
+            ],
+            [
+              "à la maison",
+              "pour rester au chaud",
+              "to stay warm"
+            ]
+          ]
+        },
+        {
+          "id": "u14-l6-v2",
+          "kind": "table",
+          "title": "À or chez?",
+          "caption": "À before a place, chez before a person.",
+          "head": [
+            "A place: à",
+            "A person: chez"
+          ],
+          "rows": [
+            [
+              "à la boucherie",
+              "chez le boucher"
+            ],
+            [
+              "à la maison",
+              "chez moi, chez nous"
+            ],
+            [
+              "à Paris",
+              "chez Léa"
+            ]
+          ]
+        }
+      ]
     }
   ]
 }

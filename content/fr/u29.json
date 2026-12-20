@@ -1836,6 +1836,402 @@
           ]
         }
       ]
+    },
+    {
+      "id": "u29-l7",
+      "title": "C'est or il est?",
+      "goal": "Choose between c'est and il/elle est with jobs, nationalities, names and adjectives.",
+      "notes": [
+        {
+          "id": "u29-l7-n1",
+          "title": "Jobs and nationalities",
+          "body": "There are two ways to say someone's job or nationality. **Il / Elle est** + the word **with no article**: *Elle est ingénieure. Il est suisse.* **C'est** + **un / une** (or *mon, ma, ce…*) + the word: *C'est une ingénieure. C'est mon voisin.* Never say *il est un ingénieur*. In the plural: *ils / elles sont…* and *ce sont des…*",
+          "examples": [
+            {
+              "fr": "Elle est vétérinaire.",
+              "en": "She's a vet."
+            },
+            {
+              "fr": "C'est une vétérinaire.",
+              "en": "She's a vet."
+            },
+            {
+              "fr": "Ils sont canadiens.",
+              "en": "They're Canadian."
+            }
+          ],
+          "more": "A nationality has a small letter after il est (il est suisse) and a capital letter when it is a noun after c'est un (c'est un Suisse)."
+        },
+        {
+          "id": "u29-l7-n2",
+          "title": "Names, people and ideas",
+          "body": "Use **c'est** before a **name** or a word like *moi*: *C'est Hugo. C'est moi.* With an adjective, **il / elle est** describes a person or thing you have just named: *Ma sœur ? Elle est intelligente.* **C'est** + adjective comments on a whole idea; the adjective stays masculine: *Apprendre le chinois, c'est difficile.*",
+          "examples": [
+            {
+              "fr": "Qui est-ce ? C'est Léa.",
+              "en": "Who is it? It's Léa."
+            },
+            {
+              "fr": "Ma sœur ? Elle est très intelligente.",
+              "en": "My sister? She's very clever."
+            },
+            {
+              "fr": "Apprendre le chinois, c'est difficile.",
+              "en": "Learning Chinese is hard."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u29-l7-w1",
+          "fr": "allemand(e)",
+          "en": "German"
+        },
+        {
+          "id": "u29-l7-w2",
+          "fr": "suisse",
+          "en": "Swiss",
+          "tip": "Same for a man and a woman: il est suisse, elle est suisse."
+        },
+        {
+          "id": "u29-l7-w3",
+          "fr": "canadien(ne)",
+          "en": "Canadian"
+        },
+        {
+          "id": "u29-l7-w4",
+          "fr": "japonais(e)",
+          "en": "Japanese"
+        },
+        {
+          "id": "u29-l7-w5",
+          "fr": "chinois(e)",
+          "en": "Chinese",
+          "tip": "Le chinois = the Chinese language."
+        },
+        {
+          "id": "u29-l7-w6",
+          "fr": "portugais(e)",
+          "en": "Portuguese"
+        },
+        {
+          "id": "u29-l7-w7",
+          "fr": "un ingénieur / une ingénieure",
+          "en": "engineer"
+        },
+        {
+          "id": "u29-l7-w8",
+          "fr": "un vétérinaire / une vétérinaire",
+          "en": "vet",
+          "tip": "People often say le véto, la véto."
+        },
+        {
+          "id": "u29-l7-w9",
+          "fr": "un agriculteur / une agricultrice",
+          "en": "farmer"
+        },
+        {
+          "id": "u29-l7-w10",
+          "fr": "un secrétaire / une secrétaire",
+          "en": "secretary"
+        },
+        {
+          "id": "u29-l7-w11",
+          "fr": "intelligent(e)",
+          "en": "clever, intelligent"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u29-l7-s1",
+          "fr": "Elle est ingénieure.",
+          "en": "She's an engineer.",
+          "note": "u29-l7-n1"
+        },
+        {
+          "id": "u29-l7-s2",
+          "fr": "C'est une ingénieure.",
+          "en": "She's an engineer.",
+          "note": "u29-l7-n1"
+        },
+        {
+          "id": "u29-l7-s3",
+          "fr": "Mon oncle est agriculteur.",
+          "en": "My uncle is a farmer.",
+          "note": "u29-l7-n1"
+        },
+        {
+          "id": "u29-l7-s4",
+          "fr": "C'est un bon vétérinaire.",
+          "en": "He's a good vet.",
+          "note": "u29-l7-n1"
+        },
+        {
+          "id": "u29-l7-s5",
+          "fr": "Ils sont canadiens.",
+          "en": "They're Canadian.",
+          "note": "u29-l7-n1"
+        },
+        {
+          "id": "u29-l7-s6",
+          "fr": "Ce sont des amis japonais.",
+          "en": "They're Japanese friends.",
+          "note": "u29-l7-n1"
+        },
+        {
+          "id": "u29-l7-s7",
+          "fr": "Mon professeur est allemand.",
+          "en": "My teacher is German.",
+          "note": "u29-l7-n1"
+        },
+        {
+          "id": "u29-l7-s8",
+          "fr": "Elle est secrétaire dans une école.",
+          "en": "She's a secretary in a school.",
+          "note": "u29-l7-n1"
+        },
+        {
+          "id": "u29-l7-s9",
+          "fr": "Qui est-ce ? C'est moi !",
+          "en": "Who is it? It's me!",
+          "note": "u29-l7-n2"
+        },
+        {
+          "id": "u29-l7-s10",
+          "fr": "C'est Hugo, mon ami.",
+          "en": "It's Hugo, my friend.",
+          "note": "u29-l7-n2"
+        },
+        {
+          "id": "u29-l7-s11",
+          "fr": "Ma voisine est portugaise. Elle est très intelligente.",
+          "en": "My neighbour is Portuguese. She's very clever.",
+          "note": "u29-l7-n2"
+        },
+        {
+          "id": "u29-l7-s12",
+          "fr": "Apprendre le chinois, c'est difficile.",
+          "en": "Learning Chinese is hard.",
+          "note": "u29-l7-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u29-l7-g1",
+          "prompt": "Kenji ? ___ ingénieur.",
+          "en": "Kenji? He's an engineer.",
+          "answer": "Il est",
+          "options": [
+            "Il est",
+            "C'est",
+            "Il est un"
+          ],
+          "why": "u29-l7-n1"
+        },
+        {
+          "id": "u29-l7-g2",
+          "prompt": "Marta ? ___ une vétérinaire.",
+          "en": "Marta? She's a vet.",
+          "answer": "C'est",
+          "options": [
+            "C'est",
+            "Elle est",
+            "Elle"
+          ],
+          "why": "u29-l7-n1"
+        },
+        {
+          "id": "u29-l7-g3",
+          "prompt": "Ils sont ___.",
+          "en": "They're Canadian.",
+          "answer": "canadiens",
+          "options": [
+            "canadiens",
+            "des Canadiens",
+            "canadien"
+          ],
+          "why": "u29-l7-n1"
+        },
+        {
+          "id": "u29-l7-g4",
+          "prompt": "Mon professeur est ___.",
+          "en": "My teacher is German.",
+          "answer": "allemand",
+          "options": [
+            "allemand",
+            "allemande",
+            "allemands"
+          ],
+          "why": "u29-l7-n1"
+        },
+        {
+          "id": "u29-l7-g5",
+          "prompt": "Qui est-ce ? ___ Hugo.",
+          "en": "Who is it? It's Hugo.",
+          "answer": "C'est",
+          "options": [
+            "C'est",
+            "Il est",
+            "Elle est"
+          ],
+          "why": "u29-l7-n2"
+        },
+        {
+          "id": "u29-l7-g6",
+          "prompt": "Apprendre le chinois, ___ difficile.",
+          "en": "Learning Chinese is hard.",
+          "answer": "c'est",
+          "options": [
+            "c'est",
+            "il est",
+            "elle est"
+          ],
+          "why": "u29-l7-n2"
+        },
+        {
+          "id": "u29-l7-g7",
+          "prompt": "Ma voisine est très ___.",
+          "en": "My neighbour is very clever.",
+          "answer": "intelligente",
+          "options": [
+            "intelligente",
+            "intelligent",
+            "intelligents"
+          ],
+          "why": "u29-l7-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u29-l7-v1",
+          "kind": "table",
+          "title": "C'est or il / elle est?",
+          "caption": "C'est comes before un, une, mon, ma or a name. Il / elle est comes before a bare job, nationality or adjective.",
+          "head": [
+            "Use",
+            "C'est…",
+            "Il / Elle est…"
+          ],
+          "rows": [
+            [
+              "A job",
+              "C'est un ingénieur.",
+              "Il est ingénieur."
+            ],
+            [
+              "A nationality",
+              "C'est une Canadienne.",
+              "Elle est canadienne."
+            ],
+            [
+              "A name, moi",
+              "C'est Hugo. C'est moi.",
+              "(not used)"
+            ],
+            [
+              "An adjective",
+              "C'est facile ! (an idea)",
+              "Elle est intelligente. (a person)"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u29-l7-r1",
+          "kind": "dialogue",
+          "title": "Who's who at the party?",
+          "source": "Written for the course",
+          "intro": "Léa is having a party. Capucine doesn't know many of the guests.",
+          "lines": [
+            {
+              "who": "Capucine",
+              "fr": "Léa, qui est-ce, le garçon près de la fenêtre ?",
+              "en": "Léa, who's the boy near the window?"
+            },
+            {
+              "who": "Léa",
+              "fr": "C'est Kenji, un ami de l'université. Il est japonais.",
+              "en": "That's Kenji, a friend from university. He's Japanese."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Il est étudiant ?",
+              "en": "Is he a student?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Non, il est ingénieur. Il est très intelligent, et très gentil.",
+              "en": "No, he's an engineer. He's very clever, and very nice."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Et elle, avec le chien ?",
+              "en": "And her, with the dog?"
+            },
+            {
+              "who": "Léa",
+              "fr": "C'est Marta, ma voisine. Elle est portugaise, et elle est vétérinaire.",
+              "en": "That's Marta, my neighbour. She's Portuguese, and she's a vet."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Une vétérinaire avec un chien, c'est amusant !",
+              "en": "A vet with a dog, that's funny!"
+            },
+            {
+              "who": "Léa",
+              "fr": "Ha ha ! Et lui, c'est Thomas. Il est suisse, il habite à Genève.",
+              "en": "Ha ha! And him, that's Thomas. He's Swiss, he lives in Geneva."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Qu'est-ce qu'il fait ?",
+              "en": "What does he do?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Il est agriculteur. Il travaille à la campagne.",
+              "en": "He's a farmer. He works in the country."
+            },
+            {
+              "who": "Capucine",
+              "fr": "J'aime bien tes amis. C'est une belle soirée !",
+              "en": "I like your friends. It's a lovely evening!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is Kenji's job?",
+              "options": [
+                "Engineer",
+                "Student",
+                "Vet"
+              ],
+              "answer": "Engineer"
+            },
+            {
+              "q": "Who is Marta?",
+              "options": [
+                "Léa's Portuguese neighbour, a vet",
+                "A Swiss farmer",
+                "A friend from university"
+              ],
+              "answer": "Léa's Portuguese neighbour, a vet"
+            },
+            {
+              "q": "Where does Thomas live?",
+              "options": [
+                "In Geneva",
+                "In Japan",
+                "In Portugal"
+              ],
+              "answer": "In Geneva"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

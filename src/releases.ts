@@ -3,6 +3,17 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.44.0',
+    released: '2026-12-21 09:00',
+    title: "Pictures in every early lesson, and the gaps the level check found",
+    notes: [
+      "Every lesson in A1 and A2 now has a picture of its idea: a table, timeline, scale or chart (144 new ones).",
+      "12 new A1–A2 lessons that a check against the official French levels found missing: the alphabet and forms, me/toi/lui, little words, a pronunciation review, pour and chez, DELF A1 practice, venir de, si + present, c'est or il est, phone calls, tout, and more little words. All recorded.",
+      "Getting things done for you (faire réparer, se faire couper les cheveux) in unit 78.",
+      "Reading questions are now in French from B2.",
+    ],
+  },
+  {
     version: '0.43.0',
     released: '2026-12-21 07:30',
     title: "C2 complete: the whole course",
