@@ -1,0 +1,2256 @@
+{
+  "id": "u114",
+  "number": 114,
+  "title": "Rhetoric",
+  "summary": "Name and use the great figures of speech (metaphor, anaphora, antithesis, chiasmus) and say what each one does. Then analyse the speech Capucine gives to open the Coteaux garden.",
+  "canDo": [
+    "I can recognise a metaphor, a simile, a metonymy and an extended metaphor, and explain their effect.",
+    "I can spot repetition and rhythm in a speech: anaphora, three-part rhythm, asyndeton.",
+    "I can tell an antithesis from an oxymoron and a chiasmus, and use them in my own writing.",
+    "I can analyse a speech: its genre, its appeals to credibility, emotion and reason, and its figures."
+  ],
+  "lessons": [
+    {
+      "id": "u114-l1",
+      "title": "La métaphore",
+      "goal": "Je peux distinguer comparaison, métaphore, métonymie et synecdoque, et dire ce qu'elles apportent à un texte.",
+      "notes": [
+        {
+          "id": "u114-l1-n1",
+          "title": "Comparaison et métaphore",
+          "body": "La **comparaison** rapproche deux réalités : le **comparé** (ce dont on parle) et le **comparant** (l'image), reliés par un **outil de comparaison** : *comme, tel, pareil à, semblable à, ressembler à*. La **métaphore** supprime l'outil : le rapprochement devient une identification, plus brève et plus forte. « Cet homme est rusé comme un renard » est une comparaison ; « cet homme est un renard » est une métaphore. Une métaphore réussie est **saisissante** : elle fait voir une chose sous un jour neuf.",
+          "examples": [
+            {
+              "fr": "Ta voix est douce comme du miel.",
+              "en": "Your voice is as sweet as honey."
+            },
+            {
+              "fr": "« Ma jeunesse ne fut qu'un ténébreux orage » (Baudelaire, « L'Ennemi », 1857).",
+              "en": "\"My youth was nothing but a dark storm\" (Baudelaire, 1857)."
+            },
+            {
+              "fr": "Ce dossier est un véritable champ de mines.",
+              "en": "This file is a real minefield."
+            }
+          ]
+        },
+        {
+          "id": "u114-l1-n2",
+          "title": "Métaphore filée et personnification",
+          "body": "La **métaphore filée** prolonge la même image sur plusieurs phrases : chaque mot nouveau appartient au même champ que le comparant. La **personnification** prête à une chose ou à une idée des sentiments ou des gestes humains. Un style **fleuri** multiplie ces figures ; mal dosées, elles deviennent vite pesantes.",
+          "examples": [
+            {
+              "fr": "Le débat s'est enflammé : chaque réplique jetait de l'huile sur le feu, et le maire a dû éteindre l'incendie.",
+              "en": "The debate caught fire: every retort poured oil on the flames, and the mayor had to put out the blaze."
+            },
+            {
+              "fr": "La ville s'éveille, s'étire et ouvre ses volets.",
+              "en": "The town wakes up, stretches and opens its shutters."
+            },
+            {
+              "fr": "La colère du vent secouait les volets.",
+              "en": "The wind's anger shook the shutters."
+            }
+          ]
+        },
+        {
+          "id": "u114-l1-n3",
+          "title": "Métonymie, synecdoque et images usées",
+          "body": "La **métonymie** désigne une chose par une autre qui lui est liée : le contenant pour le contenu (*boire un verre*), l'auteur pour l'œuvre (*lire un Zola*), le lieu pour l'institution (*l'Élysée a réagi*). La **synecdoque** désigne le tout par une partie (*une voile* pour un bateau, *un toit* pour un logement). Une **catachrèse** est une métaphore qu'on ne remarque plus : *le pied de la table, les ailes du moulin*. Enfin, le **cliché** est une image **usée**, **rebattue** à force d'être employée : *un silence de mort, une peur bleue*. On distingue toujours le **sens propre** (premier, concret) du **sens figuré**.",
+          "examples": [
+            {
+              "fr": "Venez boire un verre à la maison.",
+              "en": "Come round for a drink."
+            },
+            {
+              "fr": "L'Élysée n'a pas encore réagi.",
+              "en": "The Élysée (the President's office) hasn't reacted yet."
+            },
+            {
+              "fr": "Il cherche un toit pour l'hiver.",
+              "en": "He's looking for a roof over his head for the winter."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u114-l1-w1",
+          "fr": "la rhétorique",
+          "en": "rhetoric",
+          "tip": "From the Greek rhêtorikê, the art of the orator."
+        },
+        {
+          "id": "u114-l1-w2",
+          "fr": "la figure de style",
+          "en": "figure of speech",
+          "tip": "Also: la figure de rhétorique."
+        },
+        {
+          "id": "u114-l1-w3",
+          "fr": "la métaphore",
+          "en": "metaphor",
+          "tip": "Métaphorique = metaphorical."
+        },
+        {
+          "id": "u114-l1-w4",
+          "fr": "la comparaison",
+          "en": "simile; comparison",
+          "tip": "In stylistics: a simile, with comme or tel."
+        },
+        {
+          "id": "u114-l1-w5",
+          "fr": "le comparé",
+          "en": "thing being compared (tenor)",
+          "tip": "In « fort comme un lion », the comparé is the person."
+        },
+        {
+          "id": "u114-l1-w6",
+          "fr": "le comparant",
+          "en": "image used for comparison (vehicle)",
+          "tip": "In « fort comme un lion », the comparant is the lion."
+        },
+        {
+          "id": "u114-l1-w7",
+          "fr": "l'outil de comparaison",
+          "en": "comparison word",
+          "tip": "Comme, tel, pareil à, semblable à, ressembler à…"
+        },
+        {
+          "id": "u114-l1-w8",
+          "fr": "la métaphore filée",
+          "en": "extended metaphor",
+          "tip": "Filer une métaphore = to spin it out."
+        },
+        {
+          "id": "u114-l1-w9",
+          "fr": "la personnification",
+          "en": "personification",
+          "tip": "Masculine or feminine things become people."
+        },
+        {
+          "id": "u114-l1-w10",
+          "fr": "personnifier",
+          "en": "to personify",
+          "tip": "Hugo personnifie souvent la nature."
+        },
+        {
+          "id": "u114-l1-w11",
+          "fr": "la métonymie",
+          "en": "metonymy",
+          "tip": "Lire un Zola, boire une bouteille."
+        },
+        {
+          "id": "u114-l1-w12",
+          "fr": "la synecdoque",
+          "en": "synecdoche",
+          "tip": "The part for the whole: une voile = un bateau."
+        },
+        {
+          "id": "u114-l1-w13",
+          "fr": "le sens propre",
+          "en": "literal meaning",
+          "tip": "Opposite: le sens figuré."
+        },
+        {
+          "id": "u114-l1-w14",
+          "fr": "le sens figuré",
+          "en": "figurative meaning",
+          "tip": "Au sens figuré = figuratively."
+        },
+        {
+          "id": "u114-l1-w15",
+          "fr": "fleuri(e)",
+          "en": "flowery, ornate (style)",
+          "tip": "Un style fleuri, souvent trop orné."
+        },
+        {
+          "id": "u114-l1-w16",
+          "fr": "le cliché",
+          "en": "cliché, hackneyed phrase",
+          "tip": "Also: a photograph, a snapshot."
+        },
+        {
+          "id": "u114-l1-w17",
+          "fr": "usé(e)",
+          "en": "worn out, stale",
+          "tip": "Une image usée a perdu sa force."
+        },
+        {
+          "id": "u114-l1-w18",
+          "fr": "rebattu(e)",
+          "en": "hackneyed, trite",
+          "tip": "Rebattre les oreilles = to go on and on."
+        },
+        {
+          "id": "u114-l1-w19",
+          "fr": "la catachrèse",
+          "en": "catachresis, dead metaphor",
+          "tip": "Le pied de la table, les bras du fauteuil."
+        },
+        {
+          "id": "u114-l1-w20",
+          "fr": "connoter",
+          "en": "to connote, to suggest",
+          "tip": "Le mot « campagne » connote le calme."
+        },
+        {
+          "id": "u114-l1-w21",
+          "fr": "la connotation",
+          "en": "connotation",
+          "tip": "Opposite: la dénotation (the plain meaning)."
+        },
+        {
+          "id": "u114-l1-w22",
+          "fr": "insolite",
+          "en": "unusual, unexpected",
+          "tip": "Une image insolite surprend le lecteur."
+        },
+        {
+          "id": "u114-l1-w23",
+          "fr": "saisissant(e)",
+          "en": "striking, gripping",
+          "tip": "Un contraste saisissant."
+        },
+        {
+          "id": "u114-l1-w24",
+          "fr": "s'apparenter à",
+          "en": "to be akin to, to resemble",
+          "tip": "Ce procédé s'apparente à une métaphore."
+        },
+        {
+          "id": "u114-l1-w25",
+          "fr": "le rapprochement",
+          "en": "comparison, link (between two things)",
+          "tip": "Faire un rapprochement entre deux idées."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u114-l1-s1",
+          "fr": "La rhétorique est l'art de persuader par la parole.",
+          "en": "Rhetoric is the art of persuading through speech.",
+          "note": "u114-l1-n1"
+        },
+        {
+          "id": "u114-l1-s2",
+          "fr": "Dans « rusé comme un renard », le comparant est le renard.",
+          "en": "In \"as sly as a fox\", the image is the fox.",
+          "note": "u114-l1-n1"
+        },
+        {
+          "id": "u114-l1-s3",
+          "fr": "Sans outil de comparaison, la comparaison devient une métaphore.",
+          "en": "Without a comparison word, the simile becomes a metaphor.",
+          "note": "u114-l1-n1"
+        },
+        {
+          "id": "u114-l1-s4",
+          "fr": "Le rapprochement entre la ville et une ruche est saisissant.",
+          "en": "The comparison between the town and a beehive is striking.",
+          "note": "u114-l1-n1"
+        },
+        {
+          "id": "u114-l1-s5",
+          "fr": "Toute la tirade repose sur une métaphore filée : la vie est un voyage.",
+          "en": "The whole speech rests on an extended metaphor: life is a journey.",
+          "note": "u114-l1-n2"
+        },
+        {
+          "id": "u114-l1-s6",
+          "fr": "Le poète personnifie la mer, qui gronde et se lamente.",
+          "en": "The poet personifies the sea, which growls and laments.",
+          "note": "u114-l1-n2"
+        },
+        {
+          "id": "u114-l1-s7",
+          "fr": "Trop fleuri, son style finit par lasser le lecteur.",
+          "en": "Too flowery, his style ends up tiring the reader.",
+          "note": "u114-l1-n2"
+        },
+        {
+          "id": "u114-l1-s8",
+          "fr": "« Boire un verre » est une métonymie : on boit le contenu, pas le verre.",
+          "en": "\"Boire un verre\" is a metonymy: you drink what's in the glass, not the glass.",
+          "note": "u114-l1-n3"
+        },
+        {
+          "id": "u114-l1-s9",
+          "fr": "Au sens propre, un renard est un animal ; au sens figuré, c'est une personne rusée.",
+          "en": "Literally, a fox is an animal; figuratively, it's a sly person.",
+          "note": "u114-l1-n3"
+        },
+        {
+          "id": "u114-l1-s10",
+          "fr": "« Le pied de la table » est une catachrèse que plus personne ne remarque.",
+          "en": "\"The leg of the table\" is a dead metaphor nobody notices any more.",
+          "note": "u114-l1-n3"
+        },
+        {
+          "id": "u114-l1-s11",
+          "fr": "Évitez les clichés rebattus comme « un silence de mort ».",
+          "en": "Avoid trite clichés such as \"a deathly silence\".",
+          "note": "u114-l1-n3"
+        },
+        {
+          "id": "u114-l1-s12",
+          "fr": "Pour beaucoup de lecteurs, le mot « campagne » a une connotation paisible.",
+          "en": "For many readers, the word \"countryside\" has a peaceful connotation.",
+          "note": "u114-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u114-l1-g1",
+          "prompt": "Le comparé est relié au comparant par un ___ de comparaison.",
+          "en": "The tenor is linked to the image by a comparison word.",
+          "answer": "outil",
+          "options": [
+            "outil",
+            "outils",
+            "outiller"
+          ],
+          "why": "u114-l1-n1"
+        },
+        {
+          "id": "u114-l1-g2",
+          "prompt": "Le rapprochement entre la ville et une ruche est ___.",
+          "en": "The comparison between the town and a beehive is striking.",
+          "answer": "saisissant",
+          "options": [
+            "saisissant",
+            "saisissante",
+            "saisie"
+          ],
+          "why": "u114-l1-n1"
+        },
+        {
+          "id": "u114-l1-g3",
+          "prompt": "Toute la tirade ___ une métaphore filée.",
+          "en": "The whole speech rests on an extended metaphor.",
+          "answer": "repose sur",
+          "options": [
+            "repose sur",
+            "repose à",
+            "repose de"
+          ],
+          "why": "u114-l1-n2"
+        },
+        {
+          "id": "u114-l1-g4",
+          "prompt": "Le poète ___ la mer, qui gronde et se lamente.",
+          "en": "The poet personifies the sea, which growls and laments.",
+          "answer": "personnifie",
+          "options": [
+            "personnifie",
+            "personnifié",
+            "personnification"
+          ],
+          "why": "u114-l1-n2"
+        },
+        {
+          "id": "u114-l1-g5",
+          "prompt": "Au sens ___, un renard est un animal.",
+          "en": "Literally, a fox is an animal.",
+          "answer": "propre",
+          "options": [
+            "propre",
+            "propres",
+            "proprement"
+          ],
+          "why": "u114-l1-n3"
+        },
+        {
+          "id": "u114-l1-g6",
+          "prompt": "Cette image s'apparente ___ une métaphore.",
+          "en": "This image is akin to a metaphor.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "en"
+          ],
+          "why": "u114-l1-n1"
+        },
+        {
+          "id": "u114-l1-g7",
+          "prompt": "Évitez les images ___ comme « un silence de mort ».",
+          "en": "Avoid worn-out images such as \"a deathly silence\".",
+          "answer": "usées",
+          "options": [
+            "usées",
+            "usés",
+            "user"
+          ],
+          "why": "u114-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u114-l1-v1",
+          "kind": "table",
+          "title": "Les figures de l'image",
+          "caption": "Six figures that make the reader see one thing through another.",
+          "head": [
+            "Figure",
+            "Principe",
+            "Exemple"
+          ],
+          "rows": [
+            [
+              "la comparaison",
+              "comparé + outil + comparant",
+              "fort comme un lion"
+            ],
+            [
+              "la métaphore",
+              "l'outil disparaît",
+              "cet homme est un lion"
+            ],
+            [
+              "la métaphore filée",
+              "la même image sur plusieurs phrases",
+              "le débat s'enflamme… éteindre l'incendie"
+            ],
+            [
+              "la personnification",
+              "une chose agit comme une personne",
+              "la mer gronde et se lamente"
+            ],
+            [
+              "la métonymie",
+              "un lien logique (contenant, auteur, lieu)",
+              "boire un verre, lire un Zola"
+            ],
+            [
+              "la synecdoque",
+              "la partie pour le tout",
+              "chercher un toit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u114-l2",
+      "title": "L'anaphore et le rythme",
+      "goal": "Je peux repérer les répétitions et les rythmes d'un discours, et en expliquer l'effet.",
+      "notes": [
+        {
+          "id": "u114-l2-n1",
+          "title": "L'anaphore et l'épiphore",
+          "body": "L'**anaphore** répète un mot ou un groupe de mots au début de plusieurs phrases ou de plusieurs vers. Elle crée un **martèlement** : l'idée s'impose par l'insistance, et le rythme devient presque **incantatoire**. L'**épiphore** fait la même chose en fin de phrase. Bien employée, la répétition crée l'**insistance** ; employée sans raison, elle devient **répétitive**, puis **lassante**.",
+          "examples": [
+            {
+              "fr": "« Rome, l'unique objet de mon ressentiment ! / Rome, à qui vient ton bras d'immoler mon amant ! » (Corneille, Horace, 1640)",
+              "en": "\"Rome, the sole object of my resentment! Rome, to whom your arm has just sacrificed my lover!\" (Corneille, 1640)"
+            },
+            {
+              "fr": "Nous voulons des écoles. Nous voulons des médecins. Nous voulons des trains.",
+              "en": "We want schools. We want doctors. We want trains."
+            },
+            {
+              "fr": "Le chômage recule, c'est un fait. Les salaires montent, c'est un fait.",
+              "en": "Unemployment is falling, that's a fact. Wages are rising, that's a fact."
+            }
+          ]
+        },
+        {
+          "id": "u114-l2-n2",
+          "title": "Rythme binaire, rythme ternaire",
+          "body": "Le **parallélisme** répète la même construction grammaticale. Le rythme **binaire** (deux éléments) suggère l'équilibre ou l'opposition ; le **rythme ternaire** (trois éléments) donne une impression d'achèvement et se retient facilement : c'est le rythme préféré des devises et des fins de discours. La **phrase périodique**, longue et ample, monte puis redescend ; c'est la phrase des grands orateurs classiques. Une prose **rythmée** a un **tempo** qu'on entend à voix haute : **ample** dans la phrase périodique, **haché** quand les phrases sont courtes.",
+          "examples": [
+            {
+              "fr": "Liberté, Égalité, Fraternité.",
+              "en": "Liberty, Equality, Fraternity."
+            },
+            {
+              "fr": "Plus vite, plus haut, plus fort.",
+              "en": "Faster, higher, stronger."
+            },
+            {
+              "fr": "Je suis venu, j'ai vu, j'ai vaincu.",
+              "en": "I came, I saw, I conquered."
+            }
+          ]
+        },
+        {
+          "id": "u114-l2-n3",
+          "title": "Accumuler, supprimer les liens, ou les répéter",
+          "body": "L'**énumération** aligne des éléments ; l'**accumulation** les entasse pour produire un effet de masse, souvent en **crescendo**, jusqu'au **paroxysme**. L'**asyndète** supprime les mots de liaison et procède par **juxtaposition** : le texte devient rapide, haletant. La **polysyndète** répète au contraire la conjonction *et* : elle ralentit et insiste. Ne confondez pas ces figures avec la **redondance** fautive : le pléonasme (*monter en haut, prévoir à l'avance*) répète sans rien ajouter.",
+          "examples": [
+            {
+              "fr": "Il est venu, il a parlé, il est reparti.",
+              "en": "He came, he spoke, he left again."
+            },
+            {
+              "fr": "Et il pleut, et il vente, et personne ne vient.",
+              "en": "And it's raining, and it's windy, and nobody comes."
+            },
+            {
+              "fr": "« Prévoir à l'avance » est un pléonasme.",
+              "en": "\"To plan in advance\" is a pleonasm."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u114-l2-w1",
+          "fr": "l'anaphore",
+          "en": "anaphora (repetition at the start)",
+          "tip": "Feminine: une anaphore."
+        },
+        {
+          "id": "u114-l2-w2",
+          "fr": "l'épiphore",
+          "en": "epiphora (repetition at the end)",
+          "tip": "Feminine. Rarer than l'anaphore."
+        },
+        {
+          "id": "u114-l2-w3",
+          "fr": "le martèlement",
+          "en": "hammering (of a word, an idea)",
+          "tip": "From marteler, to hammer home."
+        },
+        {
+          "id": "u114-l2-w4",
+          "fr": "répétitif / répétitive",
+          "en": "repetitive",
+          "tip": "Un travail répétitif, un style répétitif."
+        },
+        {
+          "id": "u114-l2-w5",
+          "fr": "le parallélisme",
+          "en": "parallelism",
+          "tip": "Same construction, repeated."
+        },
+        {
+          "id": "u114-l2-w6",
+          "fr": "le rythme ternaire",
+          "en": "three-part rhythm",
+          "tip": "Trois éléments : venu, vu, vaincu."
+        },
+        {
+          "id": "u114-l2-w7",
+          "fr": "binaire",
+          "en": "two-part, binary",
+          "tip": "Un rythme binaire."
+        },
+        {
+          "id": "u114-l2-w8",
+          "fr": "l'accumulation",
+          "en": "accumulation, piling up",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u114-l2-w9",
+          "fr": "l'énumération",
+          "en": "list, enumeration",
+          "tip": "Énumérer = to list."
+        },
+        {
+          "id": "u114-l2-w10",
+          "fr": "le tempo",
+          "en": "tempo, pace",
+          "tip": "First a music word: un tempo lent."
+        },
+        {
+          "id": "u114-l2-w11",
+          "fr": "la phrase périodique",
+          "en": "long, balanced sentence (period)",
+          "tip": "Typical of Bossuet's sermons."
+        },
+        {
+          "id": "u114-l2-w12",
+          "fr": "l'asyndète",
+          "en": "asyndeton (no linking words)",
+          "tip": "Feminine. Veni, vidi, vici."
+        },
+        {
+          "id": "u114-l2-w13",
+          "fr": "la polysyndète",
+          "en": "polysyndeton (repeated \"and\")",
+          "tip": "Et… et… et…"
+        },
+        {
+          "id": "u114-l2-w14",
+          "fr": "ample",
+          "en": "broad, full, sweeping",
+          "tip": "Une phrase ample, un geste ample."
+        },
+        {
+          "id": "u114-l2-w15",
+          "fr": "haché(e)",
+          "en": "choppy, jerky",
+          "tip": "Un style haché : des phrases courtes, coupées."
+        },
+        {
+          "id": "u114-l2-w16",
+          "fr": "insistant(e)",
+          "en": "insistent",
+          "tip": "Un regard insistant."
+        },
+        {
+          "id": "u114-l2-w17",
+          "fr": "l'insistance",
+          "en": "insistence, emphasis",
+          "tip": "Feminine. Avec insistance = insistently."
+        },
+        {
+          "id": "u114-l2-w18",
+          "fr": "incantatoire",
+          "en": "incantatory, spell-like",
+          "tip": "Un ton incantatoire."
+        },
+        {
+          "id": "u114-l2-w19",
+          "fr": "le paroxysme",
+          "en": "height, climax, paroxysm",
+          "tip": "Atteindre son paroxysme."
+        },
+        {
+          "id": "u114-l2-w20",
+          "fr": "le crescendo",
+          "en": "crescendo",
+          "tip": "From Italian; pronounced [kʁeʃɛndo]."
+        },
+        {
+          "id": "u114-l2-w21",
+          "fr": "rythmé(e)",
+          "en": "rhythmic",
+          "tip": "Une prose très rythmée."
+        },
+        {
+          "id": "u114-l2-w22",
+          "fr": "la redondance",
+          "en": "redundancy, needless repetition",
+          "tip": "Redondant(e) = redundant."
+        },
+        {
+          "id": "u114-l2-w23",
+          "fr": "la juxtaposition",
+          "en": "juxtaposition, placing side by side",
+          "tip": "Des phrases juxtaposées, sans mot de liaison."
+        },
+        {
+          "id": "u114-l2-w24",
+          "fr": "l'amplification",
+          "en": "amplification, heightening",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u114-l2-w25",
+          "fr": "lassant(e)",
+          "en": "tiresome, wearing",
+          "tip": "Lasser = to tire, to weary."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u114-l2-s1",
+          "fr": "L'anaphore répète le même mot au début de chaque phrase.",
+          "en": "Anaphora repeats the same word at the start of each sentence.",
+          "note": "u114-l2-n1"
+        },
+        {
+          "id": "u114-l2-s2",
+          "fr": "Le martèlement du mot « ensemble » a galvanisé la salle.",
+          "en": "Hammering home the word \"together\" fired up the room.",
+          "note": "u114-l2-n1"
+        },
+        {
+          "id": "u114-l2-s3",
+          "fr": "Ce discours a un rythme presque incantatoire.",
+          "en": "This speech has an almost spell-like rhythm.",
+          "note": "u114-l2-n1"
+        },
+        {
+          "id": "u114-l2-s4",
+          "fr": "L'insistance sur le mot « demain » donne au discours son unité.",
+          "en": "The emphasis on the word \"tomorrow\" gives the speech its unity.",
+          "note": "u114-l2-n1"
+        },
+        {
+          "id": "u114-l2-s5",
+          "fr": "À force de répéter les mêmes arguments, il est devenu lassant.",
+          "en": "By repeating the same arguments over and over, he became tiresome.",
+          "note": "u114-l2-n1"
+        },
+        {
+          "id": "u114-l2-s6",
+          "fr": "Ses phrases courtes donnent au texte un rythme haché.",
+          "en": "Her short sentences give the text a choppy rhythm.",
+          "note": "u114-l2-n2"
+        },
+        {
+          "id": "u114-l2-s7",
+          "fr": "« Liberté, Égalité, Fraternité » repose sur un rythme ternaire.",
+          "en": "\"Liberty, Equality, Fraternity\" rests on a three-part rhythm.",
+          "note": "u114-l2-n2"
+        },
+        {
+          "id": "u114-l2-s8",
+          "fr": "Le parallélisme des deux phrases souligne leur opposition.",
+          "en": "The parallel structure of the two sentences underlines their contrast.",
+          "note": "u114-l2-n2"
+        },
+        {
+          "id": "u114-l2-s9",
+          "fr": "Ses longues phrases périodiques imitent l'éloquence classique.",
+          "en": "His long periodic sentences imitate classical eloquence.",
+          "note": "u114-l2-n2"
+        },
+        {
+          "id": "u114-l2-s10",
+          "fr": "L'énumération des victimes s'achève sur un crescendo bouleversant.",
+          "en": "The list of victims ends in a devastating crescendo.",
+          "note": "u114-l2-n3"
+        },
+        {
+          "id": "u114-l2-s11",
+          "fr": "L'asyndète donne au récit un tempo rapide et haletant.",
+          "en": "Asyndeton gives the story a fast, breathless tempo.",
+          "note": "u114-l2-n3"
+        },
+        {
+          "id": "u114-l2-s12",
+          "fr": "« Monter en haut » est un pléonasme à éviter.",
+          "en": "\"Go up upstairs\" is a pleonasm to avoid.",
+          "note": "u114-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u114-l2-g1",
+          "prompt": "L'___ répète un mot en tête de phrase.",
+          "en": "Anaphora repeats a word at the start of a sentence.",
+          "answer": "anaphore",
+          "options": [
+            "anaphore",
+            "anaphores",
+            "anaphorique"
+          ],
+          "why": "u114-l2-n1"
+        },
+        {
+          "id": "u114-l2-g2",
+          "prompt": "Ce discours a un rythme presque ___.",
+          "en": "This speech has an almost spell-like rhythm.",
+          "answer": "incantatoire",
+          "options": [
+            "incantatoire",
+            "incantation",
+            "incanter"
+          ],
+          "why": "u114-l2-n1"
+        },
+        {
+          "id": "u114-l2-g3",
+          "prompt": "Son style, trop ___, a fini par lasser.",
+          "en": "Her style, too repetitive, ended up tiring people.",
+          "answer": "répétitif",
+          "options": [
+            "répétitif",
+            "répétitive",
+            "répétition"
+          ],
+          "why": "u114-l2-n1"
+        },
+        {
+          "id": "u114-l2-g4",
+          "prompt": "À force de répéter les mêmes arguments, il est devenu ___.",
+          "en": "By repeating the same arguments, he became tiresome.",
+          "answer": "lassant",
+          "options": [
+            "lassant",
+            "lassante",
+            "lasser"
+          ],
+          "why": "u114-l2-n1"
+        },
+        {
+          "id": "u114-l2-g5",
+          "prompt": "« Liberté, Égalité, Fraternité » repose sur un rythme ___.",
+          "en": "\"Liberty, Equality, Fraternity\" rests on a three-part rhythm.",
+          "answer": "ternaire",
+          "options": [
+            "ternaire",
+            "ternaires",
+            "trinité"
+          ],
+          "why": "u114-l2-n2"
+        },
+        {
+          "id": "u114-l2-g6",
+          "prompt": "L'énumération s'achève sur un ___ bouleversant.",
+          "en": "The list ends in a devastating crescendo.",
+          "answer": "crescendo",
+          "options": [
+            "crescendo",
+            "crescendos",
+            "crescente"
+          ],
+          "why": "u114-l2-n3"
+        },
+        {
+          "id": "u114-l2-g7",
+          "prompt": "« Monter en haut » est un ___ à éviter.",
+          "en": "\"Go up upstairs\" is a pleonasm to avoid.",
+          "answer": "pléonasme",
+          "options": [
+            "pléonasme",
+            "pléonasmes",
+            "pléonastique"
+          ],
+          "why": "u114-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u114-l2-v1",
+          "kind": "table",
+          "title": "Répéter, rythmer, accumuler",
+          "caption": "Figures you hear as much as you read: try them out loud.",
+          "head": [
+            "Figure",
+            "Ce qui se passe",
+            "Exemple"
+          ],
+          "rows": [
+            [
+              "l'anaphore",
+              "le même mot en tête",
+              "Nous voulons des écoles. Nous voulons des trains."
+            ],
+            [
+              "l'épiphore",
+              "le même mot en fin",
+              "Le chômage recule, c'est un fait."
+            ],
+            [
+              "le rythme ternaire",
+              "trois éléments",
+              "Liberté, Égalité, Fraternité."
+            ],
+            [
+              "l'asyndète",
+              "aucun mot de liaison",
+              "Je suis venu, j'ai vu, j'ai vaincu."
+            ],
+            [
+              "la polysyndète",
+              "et… et… et…",
+              "Et il pleut, et il vente."
+            ],
+            [
+              "l'accumulation",
+              "un entassement, souvent en crescendo",
+              "des cris, des larmes, une foule entière"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u114-l3",
+      "title": "L'antithèse et l'oxymore",
+      "goal": "Je peux faire jouer les contraires dans une phrase et distinguer antithèse, oxymore et paradoxe.",
+      "notes": [
+        {
+          "id": "u114-l3-n1",
+          "title": "L'antithèse",
+          "body": "L'antithèse rapproche deux mots ou deux idées opposés dans une même phrase pour les **faire ressortir** l'un par l'autre. Elle s'appuie souvent sur un parallélisme : l'opposition se fait **terme à terme**, et la phrase prend un **balancement** régulier. Un texte **antithétique** **met en regard** deux mondes : le passé et le présent, les riches et les pauvres, l'ombre et la lumière.",
+          "examples": [
+            {
+              "fr": "« À vaincre sans péril, on triomphe sans gloire. » (Corneille, Le Cid, 1637)",
+              "en": "\"To conquer without danger is to triumph without glory.\" (Corneille, 1637)"
+            },
+            {
+              "fr": "« L'homme n'est ni ange ni bête. » (Pascal)",
+              "en": "\"Man is neither angel nor beast.\" (Pascal)"
+            },
+            {
+              "fr": "Ils étaient riches de promesses et pauvres d'actes.",
+              "en": "They were rich in promises and poor in deeds."
+            }
+          ]
+        },
+        {
+          "id": "u114-l3-n2",
+          "title": "L'oxymore",
+          "body": "L'**oxymore** (on dit aussi **alliance de mots**) réunit deux termes contradictoires dans un même groupe de mots, souvent un nom et son adjectif. L'antithèse oppose deux idées dans une phrase ; l'oxymore les fond en une seule image, qui paraît d'abord impossible. Employé par erreur ou par mauvaise foi, ce rapprochement devient une **contradiction dans les termes**.",
+          "examples": [
+            {
+              "fr": "« Cette obscure clarté qui tombe des étoiles » (Corneille, Le Cid, 1637)",
+              "en": "\"This dark brightness that falls from the stars\" (Corneille, 1637)"
+            },
+            {
+              "fr": "Un silence assourdissant a suivi l'annonce.",
+              "en": "A deafening silence followed the announcement."
+            },
+            {
+              "fr": "Elle a accepté avec une joie triste.",
+              "en": "She accepted with a sad joy."
+            }
+          ]
+        },
+        {
+          "id": "u114-l3-n3",
+          "title": "Analyser les contrastes",
+          "body": "Pour commenter un texte construit sur les contraires, on parle de **dualité**, d'**ambivalence** (un sentiment fait de deux sentiments opposés) ou de personnage **tiraillé**, **écartelé** entre deux exigences. Un discours **manichéen** divise le monde en bons et en méchants, sans nuance : le **manichéisme** est l'ennemi de la pensée fine. Et parfois, **les extrêmes se touchent**.",
+          "examples": [
+            {
+              "fr": "Rodrigue est écartelé entre son amour et son honneur.",
+              "en": "Rodrigue is torn between his love and his honour."
+            },
+            {
+              "fr": "Ce discours manichéen oppose les bons citoyens aux mauvais.",
+              "en": "This black-and-white speech sets good citizens against bad ones."
+            },
+            {
+              "fr": "Leurs positions sont aux antipodes l'une de l'autre.",
+              "en": "Their positions are poles apart."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u114-l3-w1",
+          "fr": "antithétique",
+          "en": "antithetical, opposed",
+          "tip": "Deux idées antithétiques."
+        },
+        {
+          "id": "u114-l3-w2",
+          "fr": "l'oxymore",
+          "en": "oxymoron",
+          "tip": "Masculine: un oxymore. Also: l'oxymoron."
+        },
+        {
+          "id": "u114-l3-w3",
+          "fr": "l'alliance de mots",
+          "en": "pairing of contrasting words",
+          "tip": "Another name for the oxymoron."
+        },
+        {
+          "id": "u114-l3-w4",
+          "fr": "la contradiction dans les termes",
+          "en": "contradiction in terms",
+          "tip": "Une « guerre propre » ?"
+        },
+        {
+          "id": "u114-l3-w5",
+          "fr": "contrasté(e)",
+          "en": "full of contrasts, mixed",
+          "tip": "Des résultats contrastés = mixed results."
+        },
+        {
+          "id": "u114-l3-w6",
+          "fr": "terme à terme",
+          "en": "point by point, term by term",
+          "tip": "Comparer deux textes terme à terme."
+        },
+        {
+          "id": "u114-l3-w7",
+          "fr": "mettre en regard",
+          "en": "to set side by side",
+          "tip": "Mettre en regard deux époques."
+        },
+        {
+          "id": "u114-l3-w8",
+          "fr": "faire ressortir",
+          "en": "to bring out, to make stand out",
+          "tip": "Le fond sombre fait ressortir le rouge."
+        },
+        {
+          "id": "u114-l3-w9",
+          "fr": "accentuer",
+          "en": "to heighten, to accentuate",
+          "tip": "Accentuer un contraste."
+        },
+        {
+          "id": "u114-l3-w10",
+          "fr": "inconciliable",
+          "en": "irreconcilable",
+          "tip": "Des intérêts inconciliables."
+        },
+        {
+          "id": "u114-l3-w11",
+          "fr": "la dualité",
+          "en": "duality",
+          "tip": "La dualité de l'âme humaine."
+        },
+        {
+          "id": "u114-l3-w12",
+          "fr": "tiraillé(e)",
+          "en": "torn (between)",
+          "tip": "Tiraillé entre deux choix."
+        },
+        {
+          "id": "u114-l3-w13",
+          "fr": "écartelé(e)",
+          "en": "torn apart, pulled two ways",
+          "tip": "Stronger than tiraillé."
+        },
+        {
+          "id": "u114-l3-w14",
+          "fr": "osciller",
+          "en": "to swing, to waver",
+          "tip": "Osciller entre l'espoir et la peur."
+        },
+        {
+          "id": "u114-l3-w15",
+          "fr": "le balancement",
+          "en": "balance, swing (of a sentence)",
+          "tip": "Le balancement d'une phrase en deux parties."
+        },
+        {
+          "id": "u114-l3-w16",
+          "fr": "la dissonance",
+          "en": "dissonance, clash",
+          "tip": "First a music word."
+        },
+        {
+          "id": "u114-l3-w17",
+          "fr": "le contrepoint",
+          "en": "counterpoint",
+          "tip": "En contrepoint = as a contrast."
+        },
+        {
+          "id": "u114-l3-w18",
+          "fr": "aux antipodes",
+          "en": "poles apart",
+          "tip": "Aux antipodes de = at the opposite extreme from."
+        },
+        {
+          "id": "u114-l3-w19",
+          "fr": "le clivage",
+          "en": "divide, split",
+          "tip": "Le clivage gauche-droite."
+        },
+        {
+          "id": "u114-l3-w20",
+          "fr": "manichéen / manichéenne",
+          "en": "black-and-white (view), Manichean",
+          "tip": "Une vision manichéenne du monde."
+        },
+        {
+          "id": "u114-l3-w21",
+          "fr": "le manichéisme",
+          "en": "black-and-white thinking",
+          "tip": "From Mani, a 3rd-century prophet."
+        },
+        {
+          "id": "u114-l3-w22",
+          "fr": "l'ambivalence",
+          "en": "ambivalence",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u114-l3-w23",
+          "fr": "ambivalent(e)",
+          "en": "ambivalent, mixed",
+          "tip": "Des sentiments ambivalents."
+        },
+        {
+          "id": "u114-l3-w24",
+          "fr": "la contradiction",
+          "en": "contradiction",
+          "tip": "Être en contradiction avec soi-même."
+        },
+        {
+          "id": "u114-l3-w25",
+          "fr": "les extrêmes se touchent",
+          "en": "extremes meet",
+          "tip": "A set phrase, often about politics."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u114-l3-s1",
+          "fr": "L'antithèse rapproche deux idées opposées pour les faire ressortir.",
+          "en": "Antithesis brings two opposite ideas together to make them stand out.",
+          "note": "u114-l3-n1"
+        },
+        {
+          "id": "u114-l3-s2",
+          "fr": "« À vaincre sans péril, on triomphe sans gloire. »",
+          "en": "\"To conquer without danger is to triumph without glory.\"",
+          "note": "u114-l3-n1"
+        },
+        {
+          "id": "u114-l3-s3",
+          "fr": "L'orateur met en regard le passé glorieux et le présent difficile.",
+          "en": "The speaker sets the glorious past against the difficult present.",
+          "note": "u114-l3-n1"
+        },
+        {
+          "id": "u114-l3-s4",
+          "fr": "Le texte est construit sur une opposition terme à terme.",
+          "en": "The text is built on a point-by-point opposition.",
+          "note": "u114-l3-n1"
+        },
+        {
+          "id": "u114-l3-s5",
+          "fr": "Le balancement de la phrase accentue le contraste entre les deux camps.",
+          "en": "The swing of the sentence heightens the contrast between the two sides.",
+          "note": "u114-l3-n1"
+        },
+        {
+          "id": "u114-l3-s6",
+          "fr": "« Un silence assourdissant » est un oxymore.",
+          "en": "\"A deafening silence\" is an oxymoron.",
+          "note": "u114-l3-n2"
+        },
+        {
+          "id": "u114-l3-s7",
+          "fr": "Parler d'une « guerre propre » est une contradiction dans les termes.",
+          "en": "Talking about a \"clean war\" is a contradiction in terms.",
+          "note": "u114-l3-n2"
+        },
+        {
+          "id": "u114-l3-s8",
+          "fr": "Rodrigue est écartelé entre son amour et son honneur.",
+          "en": "Rodrigue is torn between his love and his honour.",
+          "note": "u114-l3-n3"
+        },
+        {
+          "id": "u114-l3-s9",
+          "fr": "Ce discours manichéen oppose les bons citoyens aux mauvais.",
+          "en": "This black-and-white speech sets good citizens against bad ones.",
+          "note": "u114-l3-n3"
+        },
+        {
+          "id": "u114-l3-s10",
+          "fr": "Le narrateur éprouve des sentiments ambivalents envers son père.",
+          "en": "The narrator has mixed feelings towards his father.",
+          "note": "u114-l3-n3"
+        },
+        {
+          "id": "u114-l3-s11",
+          "fr": "Sur cette réforme, le clivage entre la gauche et la droite reste profond.",
+          "en": "On this reform, the divide between left and right remains deep.",
+          "note": "u114-l3-n3"
+        },
+        {
+          "id": "u114-l3-s12",
+          "fr": "Elle oscille sans cesse entre l'enthousiasme et le découragement.",
+          "en": "She keeps swinging between enthusiasm and discouragement.",
+          "note": "u114-l3-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u114-l3-g1",
+          "prompt": "L'antithèse rapproche deux idées opposées pour les faire ___.",
+          "en": "Antithesis brings two opposite ideas together to make them stand out.",
+          "answer": "ressortir",
+          "options": [
+            "ressortir",
+            "ressortent",
+            "ressorti"
+          ],
+          "why": "u114-l3-n1"
+        },
+        {
+          "id": "u114-l3-g2",
+          "prompt": "L'orateur met en ___ le passé et le présent.",
+          "en": "The speaker sets the past against the present.",
+          "answer": "regard",
+          "options": [
+            "regard",
+            "regards",
+            "regarder"
+          ],
+          "why": "u114-l3-n1"
+        },
+        {
+          "id": "u114-l3-g3",
+          "prompt": "« Un silence assourdissant » est un ___.",
+          "en": "\"A deafening silence\" is an oxymoron.",
+          "answer": "oxymore",
+          "options": [
+            "oxymore",
+            "oxymores",
+            "oxymorique"
+          ],
+          "why": "u114-l3-n2"
+        },
+        {
+          "id": "u114-l3-g4",
+          "prompt": "Rodrigue est écartelé ___ son amour et son honneur.",
+          "en": "Rodrigue is torn between his love and his honour.",
+          "answer": "entre",
+          "options": [
+            "entre",
+            "parmi",
+            "sur"
+          ],
+          "why": "u114-l3-n3"
+        },
+        {
+          "id": "u114-l3-g5",
+          "prompt": "Leurs positions sont aux ___ l'une de l'autre.",
+          "en": "Their positions are poles apart.",
+          "answer": "antipodes",
+          "options": [
+            "antipodes",
+            "antipode",
+            "antipodales"
+          ],
+          "why": "u114-l3-n3"
+        },
+        {
+          "id": "u114-l3-g6",
+          "prompt": "Le narrateur éprouve des sentiments ___ envers son père.",
+          "en": "The narrator has mixed feelings towards his father.",
+          "answer": "ambivalents",
+          "options": [
+            "ambivalents",
+            "ambivalentes",
+            "ambivalence"
+          ],
+          "why": "u114-l3-n3"
+        },
+        {
+          "id": "u114-l3-g7",
+          "prompt": "Ce discours ___ oppose les bons citoyens aux mauvais.",
+          "en": "This black-and-white speech sets good citizens against bad ones.",
+          "answer": "manichéen",
+          "options": [
+            "manichéen",
+            "manichéenne",
+            "manichéisme"
+          ],
+          "why": "u114-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u114-l3-v1",
+          "kind": "table",
+          "title": "Antithèse, oxymore ou paradoxe ?",
+          "caption": "Three ways to bring opposites together. Where do the opposites sit?",
+          "head": [
+            "Figure",
+            "Où sont les contraires ?",
+            "Exemple"
+          ],
+          "rows": [
+            [
+              "l'antithèse",
+              "dans deux parties de la phrase",
+              "riches de promesses et pauvres d'actes"
+            ],
+            [
+              "l'oxymore",
+              "dans un même groupe de mots",
+              "un silence assourdissant"
+            ],
+            [
+              "le paradoxe",
+              "dans l'idée, contraire à l'opinion courante",
+              "Il faut parfois perdre pour gagner."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u114-l4",
+      "title": "Le chiasme",
+      "goal": "Je peux reconnaître et construire un chiasme, et repérer les formules et les jeux de sonorités qui rendent une phrase mémorable.",
+      "notes": [
+        {
+          "id": "u114-l4-n1",
+          "title": "Le chiasme : A B, B A",
+          "body": "Le **chiasme** dispose deux groupes de mots en **structure en miroir** : le second reprend les éléments du premier dans l'ordre inverse (A B / B A). Quand ce sont exactement les mêmes mots, on parle aussi d'**antimétabole**. L'**effet de miroir** souligne une opposition ou une réciprocité, et la **permutation** des termes produit souvent un **renversement** de sens qui frappe l'esprit.",
+          "examples": [
+            {
+              "fr": "« Il faut manger pour vivre, et non pas vivre pour manger. » (Molière, L'Avare, 1668)",
+              "en": "\"One must eat to live, and not live to eat.\" (Molière, 1668)"
+            },
+            {
+              "fr": "« Tous pour un, un pour tous ! » (Dumas, Les Trois Mousquetaires, 1844)",
+              "en": "\"All for one, one for all!\" (Dumas, 1844)"
+            },
+            {
+              "fr": "Ce n'est pas l'école qui doit suivre le marché, c'est le marché qui doit suivre l'école.",
+              "en": "It isn't schools that should follow the market, it's the market that should follow schools."
+            }
+          ]
+        },
+        {
+          "id": "u114-l4-n2",
+          "title": "Maximes et formules",
+          "body": "Chiasme, antithèse et brièveté font les phrases qu'on retient : la **maxime**, l'**aphorisme**, la **sentence** énoncent une vérité générale en peu de mots. Un style **lapidaire** dit beaucoup en une ligne ; une phrase **ciselée** ou **bien frappée** a été travaillée comme un bijou. Un discours ou un article se termine volontiers sur une **pointe**, un trait final inattendu qui fait mouche. L'**épigramme**, petit poème satirique, en a fait tout un art.",
+          "examples": [
+            {
+              "fr": "« Nous avons tous assez de force pour supporter les maux d'autrui. » (La Rochefoucauld, Maximes, 1665)",
+              "en": "\"We all have strength enough to bear the misfortunes of others.\" (La Rochefoucauld, 1665)"
+            },
+            {
+              "fr": "Sa conclusion, lapidaire, a fait mouche.",
+              "en": "Her terse conclusion hit the mark."
+            },
+            {
+              "fr": "Le discours se termine sur une pointe ironique.",
+              "en": "The speech ends with an ironic twist."
+            }
+          ]
+        },
+        {
+          "id": "u114-l4-n3",
+          "title": "Les jeux de sonorités",
+          "body": "Une formule se retient aussi par ses **sonorités**. La **paronomase** rapproche des mots aux sons voisins mais au sens différent. L'**harmonie imitative** fait entendre ce que dit le texte, par exemple grâce à une allitération (unité 86). L'**euphonie** est l'harmonie agréable des sons ; on l'oppose à la cacophonie.",
+          "examples": [
+            {
+              "fr": "« Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine, Andromaque, 1667)",
+              "en": "\"For whom are these serpents hissing on your heads?\" (Racine, 1667)"
+            },
+            {
+              "fr": "Qui se ressemble s'assemble.",
+              "en": "Birds of a feather flock together."
+            },
+            {
+              "fr": "Le slogan joue sur la paronomase entre « rêver » et « lever ».",
+              "en": "The slogan plays on the near-rhyme between \"dream\" and \"rise\"."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u114-l4-w1",
+          "fr": "le chiasme",
+          "en": "chiasmus (A B, B A)",
+          "tip": "Pronounced [kjasm]: the ch sounds like k."
+        },
+        {
+          "id": "u114-l4-w2",
+          "fr": "la structure en miroir",
+          "en": "mirror structure",
+          "tip": "The second half reflects the first."
+        },
+        {
+          "id": "u114-l4-w3",
+          "fr": "l'effet de miroir",
+          "en": "mirror effect",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u114-l4-w4",
+          "fr": "l'antimétabole",
+          "en": "antimetabole (same words, reversed)",
+          "tip": "Feminine. A chiasmus with the same words."
+        },
+        {
+          "id": "u114-l4-w5",
+          "fr": "la permutation",
+          "en": "swapping, permutation",
+          "tip": "Une simple permutation de deux mots."
+        },
+        {
+          "id": "u114-l4-w6",
+          "fr": "permuter",
+          "en": "to swap round",
+          "tip": "Permuter deux termes."
+        },
+        {
+          "id": "u114-l4-w7",
+          "fr": "inverser",
+          "en": "to reverse, to invert",
+          "tip": "Inverser l'ordre des mots."
+        },
+        {
+          "id": "u114-l4-w8",
+          "fr": "le renversement",
+          "en": "reversal",
+          "tip": "Un renversement de situation."
+        },
+        {
+          "id": "u114-l4-w9",
+          "fr": "le retournement",
+          "en": "turnaround",
+          "tip": "Un retournement spectaculaire."
+        },
+        {
+          "id": "u114-l4-w10",
+          "fr": "se retourner contre",
+          "en": "to backfire on, to turn against",
+          "tip": "L'argument s'est retourné contre lui."
+        },
+        {
+          "id": "u114-l4-w11",
+          "fr": "symétrique",
+          "en": "symmetrical",
+          "tip": "Une construction symétrique."
+        },
+        {
+          "id": "u114-l4-w12",
+          "fr": "la symétrie",
+          "en": "symmetry",
+          "tip": "Par symétrie = symmetrically."
+        },
+        {
+          "id": "u114-l4-w13",
+          "fr": "la maxime",
+          "en": "maxim",
+          "tip": "Les Maximes de La Rochefoucauld."
+        },
+        {
+          "id": "u114-l4-w14",
+          "fr": "l'aphorisme",
+          "en": "aphorism",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u114-l4-w15",
+          "fr": "la sentence",
+          "en": "maxim, pithy saying; (court) sentence",
+          "tip": "Here: a short moral truth."
+        },
+        {
+          "id": "u114-l4-w16",
+          "fr": "la pointe",
+          "en": "punchline, witty ending",
+          "tip": "Also: the tip, the point."
+        },
+        {
+          "id": "u114-l4-w17",
+          "fr": "lapidaire",
+          "en": "terse, pithy",
+          "tip": "Literally: engraved in stone."
+        },
+        {
+          "id": "u114-l4-w18",
+          "fr": "ciselé(e)",
+          "en": "finely crafted, chiselled",
+          "tip": "Une phrase ciselée."
+        },
+        {
+          "id": "u114-l4-w19",
+          "fr": "bien frappé(e)",
+          "en": "well turned, punchy",
+          "tip": "Une formule bien frappée."
+        },
+        {
+          "id": "u114-l4-w20",
+          "fr": "l'épigramme",
+          "en": "epigram",
+          "tip": "Feminine: une épigramme mordante."
+        },
+        {
+          "id": "u114-l4-w21",
+          "fr": "la formule choc",
+          "en": "punchy phrase, soundbite",
+          "tip": "Plural: les formules chocs."
+        },
+        {
+          "id": "u114-l4-w22",
+          "fr": "la paronomase",
+          "en": "paronomasia (near-homophones)",
+          "tip": "Qui se ressemble s'assemble."
+        },
+        {
+          "id": "u114-l4-w23",
+          "fr": "l'euphonie",
+          "en": "euphony",
+          "tip": "Feminine. Opposite: la cacophonie."
+        },
+        {
+          "id": "u114-l4-w24",
+          "fr": "l'harmonie imitative",
+          "en": "imitative harmony",
+          "tip": "The sounds imitate the meaning."
+        },
+        {
+          "id": "u114-l4-w25",
+          "fr": "les sonorités",
+          "en": "sounds (of words)",
+          "tip": "Usually plural in this sense."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u114-l4-s1",
+          "fr": "« Il faut manger pour vivre, et non pas vivre pour manger. »",
+          "en": "\"One must eat to live, and not live to eat.\"",
+          "note": "u114-l4-n1"
+        },
+        {
+          "id": "u114-l4-s2",
+          "fr": "Le chiasme reprend les mêmes mots dans l'ordre inverse.",
+          "en": "Chiasmus takes the same words in reverse order.",
+          "note": "u114-l4-n1"
+        },
+        {
+          "id": "u114-l4-s3",
+          "fr": "Cette structure en miroir donne à la phrase une forme symétrique.",
+          "en": "This mirror structure gives the sentence a symmetrical shape.",
+          "note": "u114-l4-n1"
+        },
+        {
+          "id": "u114-l4-s4",
+          "fr": "Il suffit de permuter deux mots pour changer tout le sens.",
+          "en": "Swapping two words round is enough to change the whole meaning.",
+          "note": "u114-l4-n1"
+        },
+        {
+          "id": "u114-l4-s5",
+          "fr": "L'argument de son adversaire s'est retourné contre lui.",
+          "en": "His opponent's argument backfired on him.",
+          "note": "u114-l4-n1"
+        },
+        {
+          "id": "u114-l4-s6",
+          "fr": "Ce retournement final surprend le lecteur.",
+          "en": "This final turnaround surprises the reader.",
+          "note": "u114-l4-n1"
+        },
+        {
+          "id": "u114-l4-s7",
+          "fr": "La Rochefoucauld a publié ses Maximes en 1665.",
+          "en": "La Rochefoucauld published his Maxims in 1665.",
+          "note": "u114-l4-n2"
+        },
+        {
+          "id": "u114-l4-s8",
+          "fr": "Sa conclusion, lapidaire, a fait mouche.",
+          "en": "Her terse conclusion hit the mark.",
+          "note": "u114-l4-n2"
+        },
+        {
+          "id": "u114-l4-s9",
+          "fr": "Le discours se termine sur une pointe ironique.",
+          "en": "The speech ends with an ironic twist.",
+          "note": "u114-l4-n2"
+        },
+        {
+          "id": "u114-l4-s10",
+          "fr": "Les journalistes n'ont retenu qu'une formule choc.",
+          "en": "The journalists only remembered one punchy phrase.",
+          "note": "u114-l4-n2"
+        },
+        {
+          "id": "u114-l4-s11",
+          "fr": "Dans ce vers de Racine, les « s » imitent le sifflement des serpents.",
+          "en": "In this line by Racine, the \"s\" sounds imitate the hissing of the snakes.",
+          "note": "u114-l4-n3"
+        },
+        {
+          "id": "u114-l4-s12",
+          "fr": "« Qui se ressemble s'assemble » repose sur une paronomase.",
+          "en": "\"Birds of a feather flock together\" rests on a play on similar sounds.",
+          "note": "u114-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u114-l4-g1",
+          "prompt": "Le chiasme reprend les mêmes mots dans l'ordre ___.",
+          "en": "Chiasmus takes the same words in reverse order.",
+          "answer": "inverse",
+          "options": [
+            "inverse",
+            "inverses",
+            "inverser"
+          ],
+          "why": "u114-l4-n1"
+        },
+        {
+          "id": "u114-l4-g2",
+          "prompt": "Il suffit de ___ deux mots pour changer le sens.",
+          "en": "Swapping two words round is enough to change the meaning.",
+          "answer": "permuter",
+          "options": [
+            "permuter",
+            "permute",
+            "permuté"
+          ],
+          "why": "u114-l4-n1"
+        },
+        {
+          "id": "u114-l4-g3",
+          "prompt": "L'argument s'est retourné ___ lui.",
+          "en": "The argument backfired on him.",
+          "answer": "contre",
+          "options": [
+            "contre",
+            "à",
+            "de"
+          ],
+          "why": "u114-l4-n1"
+        },
+        {
+          "id": "u114-l4-g4",
+          "prompt": "Sa conclusion, lapidaire, a fait ___.",
+          "en": "Her terse conclusion hit the mark.",
+          "answer": "mouche",
+          "options": [
+            "mouche",
+            "mouches",
+            "moucher"
+          ],
+          "why": "u114-l4-n2"
+        },
+        {
+          "id": "u114-l4-g5",
+          "prompt": "Le discours se termine sur une ___ ironique.",
+          "en": "The speech ends with an ironic twist.",
+          "answer": "pointe",
+          "options": [
+            "pointe",
+            "point",
+            "pointu"
+          ],
+          "why": "u114-l4-n2"
+        },
+        {
+          "id": "u114-l4-g6",
+          "prompt": "La Rochefoucauld a publié ses ___ en 1665.",
+          "en": "La Rochefoucauld published his Maxims in 1665.",
+          "answer": "Maximes",
+          "options": [
+            "Maximes",
+            "Maxime",
+            "Maximales"
+          ],
+          "why": "u114-l4-n2"
+        },
+        {
+          "id": "u114-l4-g7",
+          "prompt": "« Qui se ressemble s'assemble » repose sur une ___.",
+          "en": "\"Birds of a feather flock together\" rests on a play on similar sounds.",
+          "answer": "paronomase",
+          "options": [
+            "paronomase",
+            "paronome",
+            "paronomases"
+          ],
+          "why": "u114-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u114-l4-v1",
+          "kind": "table",
+          "title": "Le chiasme, pas à pas",
+          "caption": "Read across: the second half mirrors the first (A B, B A).",
+          "head": [
+            "A",
+            "B",
+            "B",
+            "A"
+          ],
+          "rows": [
+            [
+              "manger",
+              "pour vivre",
+              "vivre",
+              "pour manger"
+            ],
+            [
+              "Tous",
+              "pour un",
+              "un",
+              "pour tous"
+            ],
+            [
+              "l'école",
+              "suit le marché",
+              "le marché",
+              "suit l'école"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u114-l5",
+      "title": "Analyser un discours",
+      "goal": "Je peux analyser un discours : son genre, ses trois preuves (ethos, pathos, logos) et l'effet de ses figures.",
+      "notes": [
+        {
+          "id": "u114-l5-n1",
+          "title": "Les trois preuves d'Aristote",
+          "body": "Depuis Aristote, on distingue trois moyens de persuader. L'**ethos** est l'image que l'orateur donne de lui-même : compétent, honnête, proche de son public. Le **pathos** touche les émotions de l'auditoire. Le **logos** s'adresse à la raison : faits, chiffres, raisonnements. On oppose souvent *convaincre* (par la raison) et *persuader* (par l'émotion) ; un grand discours fait les deux.",
+          "examples": [
+            {
+              "fr": "« J'étais là dès la première réunion. » : l'ethos.",
+              "en": "\"I was there from the very first meeting\": ethos."
+            },
+            {
+              "fr": "« Regardez Mme Garnier. » : le pathos.",
+              "en": "\"Look at Mme Garnier\": pathos."
+            },
+            {
+              "fr": "« La ville a donné la moitié des douze mille euros. » : le logos.",
+              "en": "\"The town gave half of the twelve thousand euros\": logos."
+            }
+          ]
+        },
+        {
+          "id": "u114-l5-n2",
+          "title": "Les trois genres",
+          "body": "Aristote classe aussi les discours en trois genres. Le genre **judiciaire** accuse ou défend, au tribunal : il juge le passé. Le genre **délibératif** conseille ou déconseille une décision, à l'assemblée : il regarde vers l'avenir. Le genre **épidictique** fait l'**éloge** ou le **blâme** d'une personne ou d'un événement : discours d'inauguration, de remise de prix, **oraison funèbre**. Un discours **pathétique**, au sens classique, cherche à émouvoir.",
+          "examples": [
+            {
+              "fr": "Un discours d'inauguration relève du genre épidictique.",
+              "en": "An opening speech belongs to the epideictic genre."
+            },
+            {
+              "fr": "Le débat sur le budget relève du genre délibératif.",
+              "en": "The debate on the budget belongs to the deliberative genre."
+            },
+            {
+              "fr": "L'oraison funèbre fait l'éloge d'un défunt.",
+              "en": "A funeral oration praises a dead person."
+            }
+          ]
+        },
+        {
+          "id": "u114-l5-n3",
+          "title": "Commenter un discours",
+          "body": "Un commentaire répond à trois questions. Qui parle et à qui ? On identifie l'**énonciateur** et l'auditoire, et l'on repère le **nous inclusif**, qui associe le public à l'orateur. Que veut-il obtenir ? C'est la **visée argumentative**. Comment ? On relève les figures et, surtout, on dit leur effet : une figure n'est jamais un simple ornement.",
+          "examples": [
+            {
+              "fr": "Le nous inclusif fait de chaque auditeur un acteur du projet.",
+              "en": "The inclusive \"we\" turns every listener into a player in the project."
+            },
+            {
+              "fr": "Cette anaphore n'est pas un ornement : elle martèle l'idée du changement.",
+              "en": "This anaphora isn't decoration: it hammers home the idea of change."
+            },
+            {
+              "fr": "La visée argumentative est claire : faire participer les habitants.",
+              "en": "The persuasive aim is clear: to get residents involved."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u114-l5-w1",
+          "fr": "judiciaire",
+          "en": "judicial; (of a speech) forensic",
+          "tip": "Le genre judiciaire : accuser ou défendre."
+        },
+        {
+          "id": "u114-l5-w2",
+          "fr": "l'oraison funèbre",
+          "en": "funeral oration",
+          "tip": "Feminine. Bossuet's are the most famous."
+        },
+        {
+          "id": "u114-l5-w3",
+          "fr": "l'ethos",
+          "en": "ethos (the speaker's credibility)",
+          "tip": "Masculine. A Greek word."
+        },
+        {
+          "id": "u114-l5-w4",
+          "fr": "le pathos",
+          "en": "pathos (appeal to emotion)",
+          "tip": "In everyday French, often negative: too much emotion."
+        },
+        {
+          "id": "u114-l5-w5",
+          "fr": "le logos",
+          "en": "logos (appeal to reason)",
+          "tip": "The third of Aristotle's proofs."
+        },
+        {
+          "id": "u114-l5-w6",
+          "fr": "la visée argumentative",
+          "en": "persuasive aim",
+          "tip": "La visée = the aim, the purpose."
+        },
+        {
+          "id": "u114-l5-w7",
+          "fr": "l'énonciateur",
+          "en": "speaker (in a text), utterer",
+          "tip": "Feminine: l'énonciatrice."
+        },
+        {
+          "id": "u114-l5-w8",
+          "fr": "le nous inclusif",
+          "en": "inclusive \"we\"",
+          "tip": "Nous = moi + vous."
+        },
+        {
+          "id": "u114-l5-w9",
+          "fr": "l'éloge",
+          "en": "praise, eulogy",
+          "tip": "Masculine: un éloge vibrant. Faire l'éloge de…"
+        },
+        {
+          "id": "u114-l5-w10",
+          "fr": "le blâme",
+          "en": "blame, censure",
+          "tip": "Also: an official reprimand."
+        },
+        {
+          "id": "u114-l5-w11",
+          "fr": "épidictique",
+          "en": "epideictic (praising or blaming)",
+          "tip": "A term from classical rhetoric."
+        },
+        {
+          "id": "u114-l5-w12",
+          "fr": "délibératif / délibérative",
+          "en": "deliberative (about a decision)",
+          "tip": "Le genre délibératif."
+        },
+        {
+          "id": "u114-l5-w13",
+          "fr": "pathétique",
+          "en": "moving, stirring; pathetic",
+          "tip": "Classical sense: moving. Today also: pitiful."
+        },
+        {
+          "id": "u114-l5-w14",
+          "fr": "inaugurer",
+          "en": "to inaugurate, to open",
+          "tip": "Inaugurer un jardin, une exposition."
+        },
+        {
+          "id": "u114-l5-w15",
+          "fr": "le bitume",
+          "en": "asphalt, tarmac",
+          "tip": "Familiar: la ville, la rue."
+        },
+        {
+          "id": "u114-l5-w16",
+          "fr": "le béton",
+          "en": "concrete",
+          "tip": "Bétonner = to concrete over."
+        },
+        {
+          "id": "u114-l5-w17",
+          "fr": "germer",
+          "en": "to sprout, to germinate",
+          "tip": "Une idée a germé dans son esprit."
+        },
+        {
+          "id": "u114-l5-w18",
+          "fr": "semer",
+          "en": "to sow",
+          "tip": "Je sème, nous semons."
+        },
+        {
+          "id": "u114-l5-w19",
+          "fr": "la semence",
+          "en": "seed (for sowing)",
+          "tip": "Les semences paysannes."
+        },
+        {
+          "id": "u114-l5-w20",
+          "fr": "le terreau",
+          "en": "potting compost; breeding ground",
+          "tip": "Figuré : le terreau de la violence."
+        },
+        {
+          "id": "u114-l5-w21",
+          "fr": "fertile",
+          "en": "fertile",
+          "tip": "Une imagination fertile."
+        },
+        {
+          "id": "u114-l5-w22",
+          "fr": "le bourgeon",
+          "en": "bud",
+          "tip": "Bourgeonner = to bud."
+        },
+        {
+          "id": "u114-l5-w23",
+          "fr": "éclore",
+          "en": "to hatch, to blossom",
+          "tip": "Les fleurs sont écloses. Mostly in the 3rd person."
+        },
+        {
+          "id": "u114-l5-w24",
+          "fr": "porter ses fruits",
+          "en": "to bear fruit, to pay off",
+          "tip": "Nos efforts ont porté leurs fruits."
+        },
+        {
+          "id": "u114-l5-w25",
+          "fr": "défricher",
+          "en": "to clear (land); to break new ground",
+          "tip": "Défricher un sujet = to explore it first."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u114-l5-s1",
+          "fr": "« Il y a un an, ici, il n'y avait que du bitume. »",
+          "en": "\"A year ago, there was nothing here but tarmac.\"",
+          "note": "u114-l5-n3"
+        },
+        {
+          "id": "u114-l5-s2",
+          "fr": "Ce terrain, c'était du béton ; c'est devenu du terreau.",
+          "en": "This land was concrete; it has become rich soil.",
+          "note": "u114-l5-n3"
+        },
+        {
+          "id": "u114-l5-s3",
+          "fr": "« Nous croyions cultiver la terre ; c'est la terre qui nous a cultivés. »",
+          "en": "\"We thought we were cultivating the land; it is the land that has cultivated us.\"",
+          "note": "u114-l5-n3"
+        },
+        {
+          "id": "u114-l5-s4",
+          "fr": "Les graines de la solidarité ont germé.",
+          "en": "The seeds of solidarity have sprouted.",
+          "note": "u114-l5-n3"
+        },
+        {
+          "id": "u114-l5-s5",
+          "fr": "Capucine rappelle qu'elle était là dès la première réunion : c'est son ethos.",
+          "en": "Capucine reminds us she was there from the first meeting: that's her ethos.",
+          "note": "u114-l5-n1"
+        },
+        {
+          "id": "u114-l5-s6",
+          "fr": "L'anecdote de Mme Garnier relève du pathos.",
+          "en": "The anecdote about Mme Garnier is an appeal to emotion.",
+          "note": "u114-l5-n1"
+        },
+        {
+          "id": "u114-l5-s7",
+          "fr": "Les chiffres précis appartiennent au logos.",
+          "en": "Precise figures belong to logos.",
+          "note": "u114-l5-n1"
+        },
+        {
+          "id": "u114-l5-s8",
+          "fr": "Il ne suffit pas de convaincre, il faut aussi persuader.",
+          "en": "Convincing isn't enough; you must also persuade.",
+          "note": "u114-l5-n1"
+        },
+        {
+          "id": "u114-l5-s9",
+          "fr": "Un discours d'inauguration relève du genre épidictique.",
+          "en": "An opening speech belongs to the epideictic genre.",
+          "note": "u114-l5-n2"
+        },
+        {
+          "id": "u114-l5-s10",
+          "fr": "Le maire a inauguré le jardin sous les applaudissements.",
+          "en": "The mayor opened the garden to applause.",
+          "note": "u114-l5-n2"
+        },
+        {
+          "id": "u114-l5-s11",
+          "fr": "Le nous inclusif fait de chaque auditeur un acteur du projet.",
+          "en": "The inclusive \"we\" turns every listener into a player in the project.",
+          "note": "u114-l5-n3"
+        },
+        {
+          "id": "u114-l5-s12",
+          "fr": "La visée argumentative du discours est claire : faire participer les habitants.",
+          "en": "The persuasive aim of the speech is clear: to get residents involved.",
+          "note": "u114-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u114-l5-g1",
+          "prompt": "Ce terrain, c'était du béton ; c'est devenu du ___.",
+          "en": "This land was concrete; it has become rich soil.",
+          "answer": "terreau",
+          "options": [
+            "terreau",
+            "terreaux",
+            "terre"
+          ],
+          "why": "u114-l5-n3"
+        },
+        {
+          "id": "u114-l5-g2",
+          "prompt": "Les graines de la solidarité ont ___.",
+          "en": "The seeds of solidarity have sprouted.",
+          "answer": "germé",
+          "options": [
+            "germé",
+            "germer",
+            "germée"
+          ],
+          "why": "u114-l5-n3"
+        },
+        {
+          "id": "u114-l5-g3",
+          "prompt": "L'anecdote de Mme Garnier relève ___ pathos.",
+          "en": "The anecdote about Mme Garnier is an appeal to emotion.",
+          "answer": "du",
+          "options": [
+            "du",
+            "au",
+            "le"
+          ],
+          "why": "u114-l5-n1"
+        },
+        {
+          "id": "u114-l5-g4",
+          "prompt": "L'oraison funèbre fait l'___ d'un défunt.",
+          "en": "A funeral oration praises a dead person.",
+          "answer": "éloge",
+          "options": [
+            "éloge",
+            "éloges",
+            "élogieux"
+          ],
+          "why": "u114-l5-n2"
+        },
+        {
+          "id": "u114-l5-g5",
+          "prompt": "Un discours d'inauguration relève du genre ___.",
+          "en": "An opening speech belongs to the epideictic genre.",
+          "answer": "épidictique",
+          "options": [
+            "épidictique",
+            "épidictiques",
+            "épidicte"
+          ],
+          "why": "u114-l5-n2"
+        },
+        {
+          "id": "u114-l5-g6",
+          "prompt": "Je suis sûre que nos efforts porteront leurs ___.",
+          "en": "I'm sure our efforts will bear fruit.",
+          "answer": "fruits",
+          "options": [
+            "fruits",
+            "fruit",
+            "fruitiers"
+          ],
+          "why": "u114-l5-n2"
+        },
+        {
+          "id": "u114-l5-g7",
+          "prompt": "Le nous ___ fait de chaque auditeur un acteur du projet.",
+          "en": "The inclusive \"we\" turns every listener into a player in the project.",
+          "answer": "inclusif",
+          "options": [
+            "inclusif",
+            "inclusive",
+            "inclusion"
+          ],
+          "why": "u114-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u114-l5-v1",
+          "kind": "table",
+          "title": "Les figures de style : la carte",
+          "caption": "The figures of this unit, and where Capucine uses them in her speech.",
+          "head": [
+            "Figure",
+            "Définition",
+            "Dans le discours de Capucine"
+          ],
+          "rows": [
+            [
+              "la métaphore filée",
+              "une image prolongée",
+              "semer, germer, porter ses fruits : le jardin devient la solidarité"
+            ],
+            [
+              "l'anaphore",
+              "un mot répété en tête",
+              "« Il y a un an… » trois fois"
+            ],
+            [
+              "l'antithèse",
+              "deux idées opposées",
+              "du béton / du terreau ; un lieu de passage / un lieu de rencontre"
+            ],
+            [
+              "le chiasme",
+              "A B, B A",
+              "« cultiver la terre… la terre qui nous a cultivés »"
+            ],
+            [
+              "le rythme ternaire",
+              "trois éléments",
+              "« Faites-le vivre, faites-le grandir, faites-le fleurir. »"
+            ],
+            [
+              "la question rhétorique",
+              "une question qui n'attend pas de réponse",
+              "« Qui veut des voisins ? »"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u114-l5-r1",
+          "kind": "culture",
+          "title": "« La terre qui nous a cultivés » : discours d'inauguration",
+          "source": "Written for the course",
+          "intro": "A spring morning in Vallonsec. The Coteaux shared garden, whose project Capucine presented to the neighbourhood council (unit 92), opens today. Read her short speech aloud and listen for its repetitions, contrasts and images.",
+          "lines": [
+            {
+              "fr": "Monsieur le Maire, chers voisins, chers amis,",
+              "en": "Mr Mayor, dear neighbours, dear friends,"
+            },
+            {
+              "fr": "Il y a un an, ici, il n'y avait que du bitume, des flaques et des voitures garées. Il y a un an, trente familles attendaient une parcelle. Il y a un an, beaucoup d'entre nous ne se connaissaient pas.",
+              "en": "A year ago, there was nothing here but tarmac, puddles and parked cars. A year ago, thirty families were waiting for a plot. A year ago, many of us didn't know each other."
+            },
+            {
+              "fr": "Aujourd'hui, ce parking oublié est devenu un jardin : vingt-cinq parcelles, cinq bacs surélevés, un point d'eau et des rires d'enfants.",
+              "en": "Today, this forgotten car park has become a garden: twenty-five plots, five raised beds, a water point and children's laughter."
+            },
+            {
+              "fr": "Je me souviens de la première réunion. Nous étions une poignée. On nous disait : « Un jardin sur un parking ? Vous rêvez ! » Eh bien oui, nous avons rêvé. Et puis nous avons bêché.",
+              "en": "I remember the first meeting. There were only a handful of us. People told us: \"A garden on a car park? You're dreaming!\" Well, yes, we dreamt. And then we dug."
+            },
+            {
+              "fr": "Car un jardin ne pousse pas tout seul. Il a fallu défricher, faire analyser la terre, monter la clôture sous la pluie de février. Il a fallu trouver douze mille euros : la ville en a donné la moitié, et vous, par centaines, avez donné le reste.",
+              "en": "Because a garden doesn't grow by itself. We had to clear the ground, have the soil tested, put up the fence in the February rain. We had to find twelve thousand euros: the town gave half, and you, in your hundreds, gave the rest."
+            },
+            {
+              "fr": "Ce terrain, c'était du béton ; c'est devenu du terreau. C'était un lieu de passage ; c'est devenu un lieu de rencontre.",
+              "en": "This land was concrete; it has become rich soil. It was a place people passed through; it has become a place where people meet."
+            },
+            {
+              "fr": "Regardez Mme Garnier. Le jour des premières plantations, elle m'a dit : « À mon âge, je ne pensais plus rien semer. » La voilà, debout devant son bac, et ses tomates promettent d'être les plus belles du quartier.",
+              "en": "Look at Mme Garnier. On the day of the first planting, she told me: \"At my age, I didn't think I'd ever sow anything again.\" There she is, standing at her raised bed, and her tomatoes promise to be the finest in the neighbourhood."
+            },
+            {
+              "fr": "Car ce que nous avons semé ici, ce ne sont pas seulement des graines : ce sont des liens. Chaque samedi, des voisins qui se croisaient sans se voir se parlent, s'entraident, échangent des boutures et des recettes.",
+              "en": "Because what we have sown here is not just seeds: it is bonds. Every Saturday, neighbours who used to pass each other without seeing each other talk, help each other, swap cuttings and recipes."
+            },
+            {
+              "fr": "Nous croyions cultiver la terre ; c'est la terre qui nous a cultivés.",
+              "en": "We thought we were cultivating the land; it is the land that has cultivated us."
+            },
+            {
+              "fr": "Bien sûr, tout n'est pas fini. Les bourgeons ne sont pas encore des fruits. Il faudra arroser l'été, s'organiser, accueillir les nouveaux. Mais les graines de la solidarité ont germé, et je suis sûre qu'elles porteront leurs fruits.",
+              "en": "Of course, it isn't all finished. Buds aren't fruit yet. We'll have to water in summer, get organised, welcome newcomers. But the seeds of solidarity have sprouted, and I'm sure they will bear fruit."
+            },
+            {
+              "fr": "Alors, qui veut une parcelle ? Qui veut un coin de terre ? Qui veut des voisins ?",
+              "en": "So, who wants a plot? Who wants a patch of earth? Who wants neighbours?"
+            },
+            {
+              "fr": "Ce jardin est le vôtre. Faites-le vivre, faites-le grandir, faites-le fleurir. Je déclare le jardin des Coteaux ouvert !",
+              "en": "This garden is yours. Make it live, make it grow, make it flower. I declare the Coteaux garden open!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does the repeated phrase \"Il y a un an\" set up?",
+              "options": [
+                "A contrast between the past and today",
+                "A list of the garden's rules",
+                "A joke about the weather"
+              ],
+              "answer": "A contrast between the past and today"
+            },
+            {
+              "q": "Where did the twelve thousand euros come from?",
+              "options": [
+                "Half from the town, the rest from residents' donations",
+                "All from the town",
+                "From selling the tomatoes"
+              ],
+              "answer": "Half from the town, the rest from residents' donations"
+            },
+            {
+              "q": "Why does Capucine mention Mme Garnier?",
+              "options": [
+                "To move the audience with a human example",
+                "To thank her for the money",
+                "To announce that she is leaving"
+              ],
+              "answer": "To move the audience with a human example"
+            },
+            {
+              "q": "What does the garden stand for in Capucine's extended metaphor?",
+              "options": [
+                "The bonds between neighbours",
+                "The town's budget",
+                "The children's school"
+              ],
+              "answer": "The bonds between neighbours"
+            }
+          ]
+        },
+        {
+          "id": "u114-l5-r2",
+          "kind": "culture",
+          "title": "Analyse : comment Capucine persuade",
+          "source": "Written for the course",
+          "intro": "A short commentary on Capucine's speech, the way a French student would write it, using the tools of classical rhetoric.",
+          "lines": [
+            {
+              "fr": "Au IVe siècle avant notre ère, Aristote consacre un traité entier à la rhétorique. Il y distingue trois genres de discours et trois moyens de persuader : ces outils servent encore aujourd'hui.",
+              "en": "In the 4th century BC, Aristotle devoted a whole treatise to rhetoric. In it he distinguished three genres of speech and three means of persuasion: these tools are still used today."
+            },
+            {
+              "fr": "Le discours de Capucine relève du genre épidictique : c'est un éloge, celui du jardin et de ceux qui l'ont créé.",
+              "en": "Capucine's speech belongs to the epideictic genre: it is a eulogy, of the garden and of those who created it."
+            },
+            {
+              "fr": "Son ethos est celui d'une voisine parmi les autres : elle était là dès la première réunion et elle a bêché comme tout le monde. Le pathos passe par l'anecdote de Mme Garnier, qui émeut l'auditoire. Le logos, enfin, s'appuie sur des chiffres précis : vingt-cinq parcelles, douze mille euros.",
+              "en": "Her ethos is that of one neighbour among the others: she was there from the first meeting and she dug like everyone else. Pathos comes through the anecdote about Mme Garnier, which moves the audience. Finally, logos relies on precise figures: twenty-five plots, twelve thousand euros."
+            },
+            {
+              "fr": "Les figures soutiennent cette stratégie. L'anaphore « Il y a un an » ouvre le discours sur le souvenir ; les antithèses (du béton, du terreau ; un lieu de passage, un lieu de rencontre) font ressortir le chemin parcouru.",
+              "en": "The figures support this strategy. The anaphora \"Il y a un an\" opens the speech on memory; the antitheses (concrete, rich soil; a place to pass through, a place to meet) bring out how far they have come."
+            },
+            {
+              "fr": "La métaphore filée des graines, des bourgeons et des fruits transforme le jardin en symbole de la solidarité. Le chiasme « Nous croyions cultiver la terre ; c'est la terre qui nous a cultivés » fournit la formule que chacun retiendra.",
+              "en": "The extended metaphor of seeds, buds and fruit turns the garden into a symbol of solidarity. The chiasmus \"We thought we were cultivating the land; it is the land that has cultivated us\" provides the phrase everyone will remember."
+            },
+            {
+              "fr": "La péroraison associe des questions rhétoriques, un rythme ternaire et un appel. Le nous inclusif, présent du début à la fin, fait de chaque auditeur un acteur du projet.",
+              "en": "The closing combines rhetorical questions, a three-part rhythm and an appeal. The inclusive \"we\", present from beginning to end, makes every listener a player in the project."
+            },
+            {
+              "fr": "Instruire, plaire, émouvoir : selon une formule héritée de Cicéron, ce sont les trois devoirs de l'orateur. En trois minutes, Capucine les remplit tous.",
+              "en": "To instruct, to please, to move: according to a formula inherited from Cicero, these are the orator's three duties. In three minutes, Capucine fulfils all of them."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Which genre does Capucine's speech belong to, according to the analysis?",
+              "options": [
+                "Epideictic: it praises the garden and its creators",
+                "Judicial: it accuses the town",
+                "Deliberative: it asks for a vote"
+              ],
+              "answer": "Epideictic: it praises the garden and its creators"
+            },
+            {
+              "q": "What builds Capucine's ethos?",
+              "options": [
+                "She presents herself as a neighbour who worked like the others",
+                "She quotes Aristotle",
+                "She gives the budget in detail"
+              ],
+              "answer": "She presents herself as a neighbour who worked like the others"
+            },
+            {
+              "q": "Which figure gives the speech its most memorable phrase?",
+              "options": [
+                "The chiasmus about cultivating the land",
+                "The list of plots",
+                "The greeting to the mayor"
+              ],
+              "answer": "The chiasmus about cultivating the land"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -24,9 +24,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **C2** (Stage 8)
 
-- [ ] Unit 114: Rhetoric
-- [ ] Unit 115: Literature I
-- [ ] Unit 116: Literature II
 - [ ] Unit 117: Literature III
 - [ ] Unit 118: History through texts
 - [ ] Unit 119: Thought and essays
@@ -54,6 +51,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 116: Literature II — Hugo, Flaubert, Baudelaire, Zola; L'Albatros
+- [x] Unit 115: Literature I — Molière, La Fontaine, Voltaire; Le Bourgeois gentilhomme
+- [x] Unit 114: Rhetoric — metaphor, anaphora, antithesis, chiasmus; analysing a speech
 - [x] Unit 113: Rewriting — literary, formal, standard, familiar; one story four ways
 - [x] Unit 112: Shades of meaning — intensity, attenuation, litotes, hyperbole; from bien to sublime
 - [x] Unit 111: Fine synonyms — looking, speaking, walking, thinking; Rimbaud, Ma Bohème
