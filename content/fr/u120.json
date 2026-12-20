@@ -1,0 +1,2267 @@
+{
+  "id": "u120",
+  "number": 120,
+  "title": "Science writing",
+  "summary": "Read and write about science like a specialist: popular science, research abstracts, data and method. Then read a popular-science article about a famous figure that turned out to be wrong.",
+  "canDo": [
+    "I can explain a scientific idea to a non-specialist, with comparisons and orders of magnitude.",
+    "I can read and write the abstract of a research article.",
+    "I can describe a graph and compare figures precisely.",
+    "I can describe a research method and tell correlation from causation."
+  ],
+  "lessons": [
+    {
+      "id": "u120-l1",
+      "title": "Popular science",
+      "goal": "I can explain a scientific idea to a non-specialist, with comparisons and orders of magnitude.",
+      "notes": [
+        {
+          "id": "u120-l1-n1",
+          "title": "Vulgariser : comparer pour faire comprendre",
+          "body": "Pour rendre une notion accessible à un public **profane**, le vulgarisateur part du connu pour aller vers l'inconnu. Il recourt à l'**analogie** (*c'est comme si…*, *imaginez que…*), il ramène les grandeurs à l'échelle humaine (*si le Soleil avait la taille d'un ballon…*) et il reformule (*pour le dire simplement*, *en d'autres termes*). Pour bâtir ces mondes imaginaires, on emploie *si* + imparfait, puis le conditionnel présent.",
+          "examples": [
+            {
+              "fr": "Si le Soleil avait la taille d'un ballon de football, la Terre serait une bille de deux millimètres, placée à environ vingt-quatre mètres.",
+              "en": "If the Sun were the size of a football, the Earth would be a two-millimetre marble, about twenty-four metres away."
+            },
+            {
+              "fr": "Imaginez une bibliothèque dont chaque livre serait une étoile : la Voie lactée en compterait des centaines de milliards.",
+              "en": "Imagine a library in which each book was a star: the Milky Way would hold hundreds of billions of them."
+            },
+            {
+              "fr": "Pour le dire simplement, un trou noir est une région de l'espace dont même la lumière ne peut s'échapper.",
+              "en": "To put it simply, a black hole is a region of space from which not even light can escape."
+            }
+          ]
+        },
+        {
+          "id": "u120-l1-n2",
+          "title": "Les écueils de la vulgarisation",
+          "body": "Bien vulgariser, c'est simplifier sans trahir. Un exposé trop **abscons** rebute le néophyte ; un exposé trop **simplificateur** déforme la science. Le **sensationnalisme** (*une découverte qui va tout changer*) guette les titres. Pour corriger une erreur fréquente sans heurter le lecteur, on dispose de tournures comme *contrairement à ce que l'on croit souvent*, *en réalité* ou *il serait abusif de dire que*.",
+          "examples": [
+            {
+              "fr": "Un exposé trop abscons rebute le néophyte, un exposé trop simplificateur trahit la science.",
+              "en": "A talk that is too obscure puts beginners off; one that is too simplistic betrays science."
+            },
+            {
+              "fr": "Contrairement à ce que suggère son nom, une année-lumière est une distance, et non une durée.",
+              "en": "Contrary to what its name suggests, a light year is a distance, not a length of time."
+            },
+            {
+              "fr": "Il serait abusif de dire que cette découverte va tout changer.",
+              "en": "It would be going too far to say that this discovery will change everything."
+            }
+          ]
+        },
+        {
+          "id": "u120-l1-n3",
+          "title": "Donner un ordre de grandeur",
+          "body": "Un chiffre brut ne parle guère au grand public : mieux vaut donner un **ordre de grandeur**. *Quelque*, placé devant un nombre, signifie *environ* et reste **invariable** : *quelque cent mille années-lumière*. On dit aussi *près de*, *à peine*, *un peu plus de*, *pas moins de*. Le verbe *parvenir à* (atteindre) est fréquent pour la lumière, les signaux, les informations.",
+          "examples": [
+            {
+              "fr": "La lumière du Soleil met un peu plus de huit minutes à nous parvenir.",
+              "en": "Sunlight takes a little over eight minutes to reach us."
+            },
+            {
+              "fr": "La Voie lactée mesure quelque cent mille années-lumière de diamètre.",
+              "en": "The Milky Way is some hundred thousand light years across."
+            },
+            {
+              "fr": "L'étoile la plus proche du Soleil se trouve à un peu plus de quatre années-lumière.",
+              "en": "The star closest to the Sun is a little over four light years away."
+            }
+          ],
+          "more": "*Quelque* devant un nombre est un adverbe, donc invariable. Devant un nom, c'est un déterminant qui s'accorde : *quelques étoiles*. Comparez : *quelque deux cents étoiles* (environ deux cents) et *quelques centaines d'étoiles*."
+        }
+      ],
+      "words": [
+        {
+          "id": "u120-l1-w1",
+          "fr": "la vulgarisation scientifique",
+          "en": "popular science, science communication",
+          "tip": "Vulgariser n'a rien de vulgaire : c'est rendre le savoir accessible au plus grand nombre."
+        },
+        {
+          "id": "u120-l1-w2",
+          "fr": "le vulgarisateur / la vulgarisatrice",
+          "en": "science communicator, populariser"
+        },
+        {
+          "id": "u120-l1-w3",
+          "fr": "la médiation scientifique",
+          "en": "science outreach",
+          "tip": "Le métier de ceux qui animent musées, ateliers et fêtes de la science."
+        },
+        {
+          "id": "u120-l1-w4",
+          "fr": "la culture scientifique",
+          "en": "scientific literacy, general science knowledge"
+        },
+        {
+          "id": "u120-l1-w5",
+          "fr": "le profane / la profane",
+          "en": "layperson, non-specialist",
+          "tip": "Aussi adjectif : un public profane."
+        },
+        {
+          "id": "u120-l1-w6",
+          "fr": "le néophyte / la néophyte",
+          "en": "newcomer, beginner"
+        },
+        {
+          "id": "u120-l1-w7",
+          "fr": "à la portée de",
+          "en": "within reach of, accessible to",
+          "tip": "Mettre une notion à la portée de tous."
+        },
+        {
+          "id": "u120-l1-w8",
+          "fr": "rebutant(e)",
+          "en": "off-putting, forbidding"
+        },
+        {
+          "id": "u120-l1-w9",
+          "fr": "abscons(e)",
+          "en": "abstruse, obscure",
+          "tip": "Soutenu. Se prononce [aps-kɔ̃]."
+        },
+        {
+          "id": "u120-l1-w10",
+          "fr": "ardu(e)",
+          "en": "arduous, hard"
+        },
+        {
+          "id": "u120-l1-w11",
+          "fr": "l'analogie",
+          "en": "analogy",
+          "tip": "Nom féminin : une analogie éclairante."
+        },
+        {
+          "id": "u120-l1-w12",
+          "fr": "imagé(e)",
+          "en": "vivid, full of images",
+          "tip": "Un style imagé, une explication imagée."
+        },
+        {
+          "id": "u120-l1-w13",
+          "fr": "schématiser",
+          "en": "to simplify, to outline",
+          "tip": "Parfois péjoratif : simplifier à l'excès."
+        },
+        {
+          "id": "u120-l1-w14",
+          "fr": "simplificateur / simplificatrice",
+          "en": "simplistic, oversimplifying",
+          "tip": "Souvent péjoratif : une vision simplificatrice."
+        },
+        {
+          "id": "u120-l1-w15",
+          "fr": "le sensationnalisme",
+          "en": "sensationalism"
+        },
+        {
+          "id": "u120-l1-w16",
+          "fr": "l'ordre de grandeur",
+          "en": "order of magnitude",
+          "tip": "Nom masculin."
+        },
+        {
+          "id": "u120-l1-w17",
+          "fr": "infinitésimal(e)",
+          "en": "infinitesimal, minute",
+          "tip": "Pluriel masculin : infinitésimaux."
+        },
+        {
+          "id": "u120-l1-w18",
+          "fr": "vertigineux / vertigineuse",
+          "en": "dizzying, staggering"
+        },
+        {
+          "id": "u120-l1-w19",
+          "fr": "contre-intuitif / contre-intuitive",
+          "en": "counter-intuitive"
+        },
+        {
+          "id": "u120-l1-w20",
+          "fr": "l'année-lumière",
+          "en": "light year",
+          "tip": "Nom féminin, pluriel : des années-lumière. C'est une distance."
+        },
+        {
+          "id": "u120-l1-w21",
+          "fr": "le système solaire",
+          "en": "solar system"
+        },
+        {
+          "id": "u120-l1-w22",
+          "fr": "la Voie lactée",
+          "en": "the Milky Way",
+          "tip": "Notre galaxie. Majuscule à Voie."
+        },
+        {
+          "id": "u120-l1-w23",
+          "fr": "le trou noir",
+          "en": "black hole"
+        },
+        {
+          "id": "u120-l1-w24",
+          "fr": "l'astrophysicien / l'astrophysicienne",
+          "en": "astrophysicist"
+        },
+        {
+          "id": "u120-l1-w25",
+          "fr": "l'émerveillement",
+          "en": "wonder, amazement",
+          "tip": "Nom masculin."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u120-l1-s1",
+          "fr": "Si le Soleil avait la taille d'un ballon de football, la Terre serait une bille de deux millimètres, placée à environ vingt-quatre mètres.",
+          "en": "If the Sun were the size of a football, the Earth would be a two-millimetre marble, about twenty-four metres away.",
+          "note": "u120-l1-n1"
+        },
+        {
+          "id": "u120-l1-s2",
+          "fr": "Imaginez une bibliothèque dont chaque livre serait une étoile : la Voie lactée en compterait des centaines de milliards.",
+          "en": "Imagine a library in which each book was a star: the Milky Way would hold hundreds of billions of them.",
+          "note": "u120-l1-n1"
+        },
+        {
+          "id": "u120-l1-s3",
+          "fr": "Pour le dire simplement, un trou noir est une région de l'espace dont même la lumière ne peut s'échapper.",
+          "en": "To put it simply, a black hole is a region of space from which not even light can escape.",
+          "note": "u120-l1-n1"
+        },
+        {
+          "id": "u120-l1-s4",
+          "fr": "Un exposé trop abscons rebute le néophyte, un exposé trop simplificateur trahit la science.",
+          "en": "A talk that is too obscure puts beginners off; one that is too simplistic betrays science.",
+          "note": "u120-l1-n2"
+        },
+        {
+          "id": "u120-l1-s5",
+          "fr": "Contrairement à ce que suggère son nom, une année-lumière est une distance, et non une durée.",
+          "en": "Contrary to what its name suggests, a light year is a distance, not a length of time.",
+          "note": "u120-l1-n2"
+        },
+        {
+          "id": "u120-l1-s6",
+          "fr": "Il serait abusif de dire que cette découverte va tout changer.",
+          "en": "It would be going too far to say that this discovery will change everything.",
+          "note": "u120-l1-n2"
+        },
+        {
+          "id": "u120-l1-s7",
+          "fr": "La lumière du Soleil met un peu plus de huit minutes à nous parvenir.",
+          "en": "Sunlight takes a little over eight minutes to reach us.",
+          "note": "u120-l1-n3"
+        },
+        {
+          "id": "u120-l1-s8",
+          "fr": "La Voie lactée mesure quelque cent mille années-lumière de diamètre.",
+          "en": "The Milky Way is some hundred thousand light years across.",
+          "note": "u120-l1-n3"
+        },
+        {
+          "id": "u120-l1-s9",
+          "fr": "L'étoile la plus proche du Soleil se trouve à un peu plus de quatre années-lumière.",
+          "en": "The star closest to the Sun is a little over four light years away.",
+          "note": "u120-l1-n3"
+        },
+        {
+          "id": "u120-l1-s10",
+          "fr": "Pour bien des néophytes, la physique quantique reste une matière ardue, voire rebutante.",
+          "en": "For many beginners, quantum physics remains a hard, even off-putting, subject.",
+          "note": "u120-l1-n2"
+        },
+        {
+          "id": "u120-l1-s11",
+          "fr": "Le résultat est contre-intuitif : dans le vide, une plume et une bille de plomb tombent à la même vitesse.",
+          "en": "The result is counter-intuitive: in a vacuum, a feather and a lead ball fall at the same speed.",
+          "note": "u120-l1-n2"
+        },
+        {
+          "id": "u120-l1-s12",
+          "fr": "Cette astrophysicienne a le don de mettre les trous noirs à la portée de tous, sans jamais tomber dans le sensationnalisme.",
+          "en": "This astrophysicist has a gift for making black holes accessible to everyone, without ever sliding into sensationalism.",
+          "note": "u120-l1-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u120-l1-g1",
+          "prompt": "La Voie lactée mesure ___ cent mille années-lumière de diamètre.",
+          "en": "The Milky Way is some hundred thousand light years across.",
+          "answer": "quelque",
+          "options": [
+            "quelque",
+            "quelques",
+            "quel que"
+          ],
+          "why": "u120-l1-n3"
+        },
+        {
+          "id": "u120-l1-g2",
+          "prompt": "Si le Soleil avait la taille d'un ballon, la Terre ___ une bille de deux millimètres.",
+          "en": "If the Sun were the size of a ball, the Earth would be a two-millimetre marble.",
+          "answer": "serait",
+          "options": [
+            "serait",
+            "sera",
+            "soit"
+          ],
+          "why": "u120-l1-n1"
+        },
+        {
+          "id": "u120-l1-g3",
+          "prompt": "Un exposé trop ___ rebute le néophyte.",
+          "en": "A talk that is too obscure puts beginners off.",
+          "answer": "abscons",
+          "options": [
+            "abscons",
+            "absconse",
+            "absconds"
+          ],
+          "why": "u120-l1-n2"
+        },
+        {
+          "id": "u120-l1-g4",
+          "prompt": "Contrairement ___ ce que suggère son nom, une année-lumière est une distance.",
+          "en": "Contrary to what its name suggests, a light year is a distance.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "avec"
+          ],
+          "why": "u120-l1-n2"
+        },
+        {
+          "id": "u120-l1-g5",
+          "prompt": "Elle met les trous noirs à la ___ de tous.",
+          "en": "She makes black holes accessible to everyone.",
+          "answer": "portée",
+          "options": [
+            "portée",
+            "porté",
+            "portes"
+          ],
+          "why": "u120-l1-n1"
+        },
+        {
+          "id": "u120-l1-g6",
+          "prompt": "Dans le vide, le résultat est ___ : la plume tombe aussi vite que la bille.",
+          "en": "In a vacuum the result is counter-intuitive: the feather falls as fast as the ball.",
+          "answer": "contre-intuitif",
+          "options": [
+            "contre-intuitif",
+            "contre-intuitive",
+            "contre-intuitifs"
+          ],
+          "why": "u120-l1-n2"
+        },
+        {
+          "id": "u120-l1-g7",
+          "prompt": "La lumière du Soleil met un peu plus de huit minutes à nous ___.",
+          "en": "Sunlight takes a little over eight minutes to reach us.",
+          "answer": "parvenir",
+          "options": [
+            "parvenir",
+            "parvient",
+            "parvenu"
+          ],
+          "why": "u120-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u120-l1-v1",
+          "kind": "bars",
+          "title": "Distance moyenne des planètes au Soleil",
+          "unit": "millions de km",
+          "caption": "Chiffres arrondis. Jupiter est un peu plus de cinq fois plus loin du Soleil que la Terre.",
+          "items": [
+            {
+              "label": "Mercure",
+              "value": 58
+            },
+            {
+              "label": "Vénus",
+              "value": 108
+            },
+            {
+              "label": "Terre",
+              "value": 150
+            },
+            {
+              "label": "Mars",
+              "value": 228
+            },
+            {
+              "label": "Jupiter",
+              "value": 778
+            }
+          ]
+        },
+        {
+          "id": "u120-l1-v2",
+          "kind": "scale",
+          "title": "Du plus clair au plus obscur",
+          "from": "limpide",
+          "to": "abscons",
+          "items": [
+            {
+              "fr": "limpide",
+              "en": "crystal clear"
+            },
+            {
+              "fr": "accessible",
+              "en": "accessible"
+            },
+            {
+              "fr": "technique",
+              "en": "technical"
+            },
+            {
+              "fr": "ardu",
+              "en": "hard going"
+            },
+            {
+              "fr": "abscons",
+              "en": "abstruse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u120-l2",
+      "title": "Abstracts",
+      "goal": "I can read and write the abstract of a research article, with its fixed plan and phrases.",
+      "notes": [
+        {
+          "id": "u120-l2-n1",
+          "title": "Le plan d'un résumé d'article",
+          "body": "Le résumé (on dit aussi *abstract*) tient en 150 à 300 mots et suit presque toujours le même plan : contexte, objectif, méthode, résultats, conclusion. Chaque partie a ses tournures : *peu d'études se sont intéressées à…* (contexte), *cet article vise à…* (objectif), *nous avons analysé…* (méthode), *nos résultats montrent que…* (résultats), *ces travaux ouvrent la voie à…* (conclusion). *À notre connaissance* signale prudemment que l'étude est la première du genre.",
+          "examples": [
+            {
+              "fr": "À notre connaissance, aucune étude n'a encore mesuré cet effet chez l'adulte.",
+              "en": "To our knowledge, no study has yet measured this effect in adults."
+            },
+            {
+              "fr": "Nos résultats corroborent l'hypothèse de travail formulée en amont de l'étude.",
+              "en": "Our results corroborate the working hypothesis put forward before the study."
+            },
+            {
+              "fr": "Ces travaux ouvrent de nouvelles pistes de recherche.",
+              "en": "This work opens up new lines of research."
+            }
+          ]
+        },
+        {
+          "id": "u120-l2-n2",
+          "title": "Les temps et le « nous » du résumé",
+          "body": "On emploie le **passé composé** pour ce que l'équipe a fait (*nous avons interrogé…*), le **présent** pour ce que montrent les résultats (*les données suggèrent que…*) et des formes prudentes pour ce qui reste incertain (*pourrait*, *est susceptible de*). Le **nous de modestie** s'emploie même pour un auteur seul : le verbe est au pluriel, mais l'adjectif et le participe s'accordent avec la personne réelle (*nous sommes parti*, pour un homme ; *nous sommes partie*, pour une femme).",
+          "examples": [
+            {
+              "fr": "Nous avons interrogé quatre cents enseignants dans trois académies.",
+              "en": "We surveyed four hundred teachers in three education authorities."
+            },
+            {
+              "fr": "Ce mécanisme est susceptible d'expliquer en partie la baisse observée.",
+              "en": "This mechanism may partly explain the decline observed."
+            },
+            {
+              "fr": "Dans cette thèse, écrit la doctorante, nous sommes partie d'une question simple.",
+              "en": "In this thesis, the doctoral student writes, we started from a simple question."
+            }
+          ]
+        },
+        {
+          "id": "u120-l2-n3",
+          "title": "Le circuit de la publication",
+          "body": "Avant d'être publié dans une **revue à comité de lecture**, un manuscrit est examiné par des relecteurs anonymes, qui peuvent demander des corrections ou le refuser. Beaucoup de chercheurs déposent d'abord une **prépublication** en ligne, en **libre accès**. Prudence face aux **revues prédatrices**, qui publient presque tout contre paiement.",
+          "examples": [
+            {
+              "fr": "Le manuscrit a été examiné par deux relecteurs anonymes avant d'être accepté.",
+              "en": "The manuscript was reviewed by two anonymous referees before being accepted."
+            },
+            {
+              "fr": "Avant même sa parution, l'article circulait déjà sous forme de prépublication.",
+              "en": "Even before it came out, the article was already circulating as a preprint."
+            },
+            {
+              "fr": "Cette revue prédatrice accepte presque tous les articles, pourvu que leurs auteurs paient.",
+              "en": "This predatory journal accepts almost every article, provided its authors pay."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u120-l2-w1",
+          "fr": "la revue à comité de lecture",
+          "en": "peer-reviewed journal"
+        },
+        {
+          "id": "u120-l2-w2",
+          "fr": "le relecteur / la relectrice",
+          "en": "reviewer, referee (of a paper)"
+        },
+        {
+          "id": "u120-l2-w3",
+          "fr": "le rapporteur / la rapporteure",
+          "en": "examiner (of a thesis), rapporteur",
+          "tip": "Il rédige un rapport sur une thèse avant la soutenance."
+        },
+        {
+          "id": "u120-l2-w4",
+          "fr": "la prépublication",
+          "en": "preprint",
+          "tip": "On dit aussi un preprint."
+        },
+        {
+          "id": "u120-l2-w5",
+          "fr": "le libre accès",
+          "en": "open access",
+          "tip": "Un article en libre accès se lit gratuitement."
+        },
+        {
+          "id": "u120-l2-w6",
+          "fr": "le facteur d'impact",
+          "en": "impact factor",
+          "tip": "Indicateur, très discuté, du prestige d'une revue."
+        },
+        {
+          "id": "u120-l2-w7",
+          "fr": "la revue prédatrice",
+          "en": "predatory journal"
+        },
+        {
+          "id": "u120-l2-w8",
+          "fr": "le coauteur / la coautrice",
+          "en": "co-author"
+        },
+        {
+          "id": "u120-l2-w9",
+          "fr": "la littérature scientifique",
+          "en": "the scientific literature",
+          "tip": "Ici, littérature = l'ensemble des publications sur un sujet."
+        },
+        {
+          "id": "u120-l2-w10",
+          "fr": "la revue de littérature",
+          "en": "literature review"
+        },
+        {
+          "id": "u120-l2-w11",
+          "fr": "la bibliographie",
+          "en": "bibliography, list of references"
+        },
+        {
+          "id": "u120-l2-w12",
+          "fr": "la thèse de doctorat",
+          "en": "doctoral thesis, PhD thesis"
+        },
+        {
+          "id": "u120-l2-w13",
+          "fr": "le doctorant / la doctorante",
+          "en": "doctoral student, PhD student"
+        },
+        {
+          "id": "u120-l2-w14",
+          "fr": "l'auteur correspondant",
+          "en": "corresponding author",
+          "tip": "Nom masculin. C'est lui que l'on contacte au sujet de l'article."
+        },
+        {
+          "id": "u120-l2-w15",
+          "fr": "corroborer",
+          "en": "to corroborate"
+        },
+        {
+          "id": "u120-l2-w16",
+          "fr": "l'hypothèse de travail",
+          "en": "working hypothesis",
+          "tip": "Nom féminin."
+        },
+        {
+          "id": "u120-l2-w17",
+          "fr": "la piste de recherche",
+          "en": "line of research, lead"
+        },
+        {
+          "id": "u120-l2-w18",
+          "fr": "pluridisciplinaire",
+          "en": "multidisciplinary"
+        },
+        {
+          "id": "u120-l2-w19",
+          "fr": "novateur / novatrice",
+          "en": "innovative, ground-breaking"
+        },
+        {
+          "id": "u120-l2-w20",
+          "fr": "susceptible de",
+          "en": "likely to, liable to",
+          "tip": "Suivi de l'infinitif : susceptible d'expliquer."
+        },
+        {
+          "id": "u120-l2-w21",
+          "fr": "à notre connaissance",
+          "en": "to our knowledge"
+        },
+        {
+          "id": "u120-l2-w22",
+          "fr": "se prêter à",
+          "en": "to lend itself to",
+          "tip": "Ce sujet se prête mal à une enquête."
+        },
+        {
+          "id": "u120-l2-w23",
+          "fr": "en amont",
+          "en": "beforehand, upstream",
+          "tip": "En amont de l'étude : avant elle."
+        },
+        {
+          "id": "u120-l2-w24",
+          "fr": "en aval",
+          "en": "afterwards, downstream"
+        },
+        {
+          "id": "u120-l2-w25",
+          "fr": "lacunaire",
+          "en": "incomplete, patchy",
+          "tip": "Des données lacunaires présentent des trous."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u120-l2-s1",
+          "fr": "À notre connaissance, aucune étude n'a encore mesuré cet effet chez l'adulte.",
+          "en": "To our knowledge, no study has yet measured this effect in adults.",
+          "note": "u120-l2-n1"
+        },
+        {
+          "id": "u120-l2-s2",
+          "fr": "Nos résultats corroborent l'hypothèse de travail formulée en amont de l'étude.",
+          "en": "Our results corroborate the working hypothesis put forward before the study.",
+          "note": "u120-l2-n1"
+        },
+        {
+          "id": "u120-l2-s3",
+          "fr": "Ces travaux ouvrent de nouvelles pistes de recherche.",
+          "en": "This work opens up new lines of research.",
+          "note": "u120-l2-n1"
+        },
+        {
+          "id": "u120-l2-s4",
+          "fr": "Nous avons interrogé quatre cents enseignants dans trois académies.",
+          "en": "We surveyed four hundred teachers in three education authorities.",
+          "note": "u120-l2-n2"
+        },
+        {
+          "id": "u120-l2-s5",
+          "fr": "Ce mécanisme est susceptible d'expliquer en partie la baisse observée.",
+          "en": "This mechanism may partly explain the decline observed.",
+          "note": "u120-l2-n2"
+        },
+        {
+          "id": "u120-l2-s6",
+          "fr": "Dans cette thèse, écrit la doctorante, nous sommes partie d'une question simple.",
+          "en": "In this thesis, the doctoral student writes, we started from a simple question.",
+          "note": "u120-l2-n2"
+        },
+        {
+          "id": "u120-l2-s7",
+          "fr": "Le manuscrit a été examiné par deux relecteurs anonymes avant d'être accepté.",
+          "en": "The manuscript was reviewed by two anonymous referees before being accepted.",
+          "note": "u120-l2-n3"
+        },
+        {
+          "id": "u120-l2-s8",
+          "fr": "Avant même sa parution, l'article circulait déjà sous forme de prépublication.",
+          "en": "Even before it came out, the article was already circulating as a preprint.",
+          "note": "u120-l2-n3"
+        },
+        {
+          "id": "u120-l2-s9",
+          "fr": "Cette revue prédatrice accepte presque tous les articles, pourvu que leurs auteurs paient.",
+          "en": "This predatory journal accepts almost every article, provided its authors pay.",
+          "note": "u120-l2-n3"
+        },
+        {
+          "id": "u120-l2-s10",
+          "fr": "Ma directrice de thèse m'a conseillé d'étoffer ma revue de littérature avant d'écrire à l'auteur correspondant.",
+          "en": "My supervisor advised me to flesh out my literature review before writing to the corresponding author.",
+          "note": "u120-l2-n1"
+        },
+        {
+          "id": "u120-l2-s11",
+          "fr": "Les données disponibles sont trop lacunaires pour trancher.",
+          "en": "The available data are too patchy to settle the question.",
+          "note": "u120-l2-n2"
+        },
+        {
+          "id": "u120-l2-s12",
+          "fr": "Ce sujet se prête mal à une approche purement chiffrée : il exige une équipe pluridisciplinaire.",
+          "en": "This subject does not lend itself to a purely numerical approach: it needs a multidisciplinary team.",
+          "note": "u120-l2-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u120-l2-g1",
+          "prompt": "___ notre connaissance, aucune étude n'a mesuré cet effet.",
+          "en": "To our knowledge, no study has measured this effect.",
+          "answer": "À",
+          "options": [
+            "À",
+            "De",
+            "Pour"
+          ],
+          "why": "u120-l2-n1"
+        },
+        {
+          "id": "u120-l2-g2",
+          "prompt": "Nos résultats ___ l'hypothèse de travail.",
+          "en": "Our results corroborate the working hypothesis.",
+          "answer": "corroborent",
+          "options": [
+            "corroborent",
+            "corroborant",
+            "corroborer"
+          ],
+          "why": "u120-l2-n1"
+        },
+        {
+          "id": "u120-l2-g3",
+          "prompt": "Pour cette enquête, nous ___ interrogé quatre cents enseignants.",
+          "en": "For this survey, we interviewed four hundred teachers.",
+          "answer": "avons",
+          "options": [
+            "avons",
+            "sommes",
+            "ayons"
+          ],
+          "why": "u120-l2-n2"
+        },
+        {
+          "id": "u120-l2-g4",
+          "prompt": "L'autrice écrit : « Dans cette thèse, nous sommes ___ d'une question simple. »",
+          "en": "The author (a woman) writes: 'In this thesis, we started from a simple question.'",
+          "answer": "partie",
+          "options": [
+            "partie",
+            "parties",
+            "partis"
+          ],
+          "why": "u120-l2-n2"
+        },
+        {
+          "id": "u120-l2-g5",
+          "prompt": "Ce mécanisme est ___ d'expliquer la baisse observée.",
+          "en": "This mechanism may explain the decline observed.",
+          "answer": "susceptible",
+          "options": [
+            "susceptible",
+            "susceptibles",
+            "suspectible"
+          ],
+          "why": "u120-l2-n2"
+        },
+        {
+          "id": "u120-l2-g6",
+          "prompt": "Le manuscrit a été examiné par deux ___ anonymes.",
+          "en": "The manuscript was reviewed by two anonymous referees.",
+          "answer": "relecteurs",
+          "options": [
+            "relecteurs",
+            "relecteur",
+            "relectrice"
+          ],
+          "why": "u120-l2-n3"
+        },
+        {
+          "id": "u120-l2-g7",
+          "prompt": "Cette revue ___ publie presque tout contre paiement.",
+          "en": "This predatory journal publishes almost anything for a fee.",
+          "answer": "prédatrice",
+          "options": [
+            "prédatrice",
+            "prédateur",
+            "prédatrices"
+          ],
+          "why": "u120-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u120-l2-v1",
+          "kind": "table",
+          "title": "Le plan d'un résumé",
+          "caption": "Cinq parties, cinq tournures à connaître.",
+          "head": [
+            "Partie",
+            "Tournure type",
+            "En anglais"
+          ],
+          "rows": [
+            [
+              "Contexte",
+              "Peu d'études se sont intéressées à…",
+              "Few studies have looked at…"
+            ],
+            [
+              "Objectif",
+              "Cet article vise à…",
+              "This article aims to…"
+            ],
+            [
+              "Méthode",
+              "Nous avons analysé…",
+              "We analysed…"
+            ],
+            [
+              "Résultats",
+              "Nos résultats montrent que…",
+              "Our results show that…"
+            ],
+            [
+              "Conclusion",
+              "Ces travaux ouvrent la voie à…",
+              "This work paves the way for…"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u120-l2-r1",
+          "kind": "article",
+          "title": "Résumé : sieste courte et mémorisation au lycée",
+          "source": "Written for the course (a made-up study)",
+          "intro": "A model abstract for an imaginary study. Spot the five parts of the plan and the tense used in each.",
+          "lines": [
+            {
+              "fr": "Contexte. Si les effets du sommeil nocturne sur la mémoire sont bien documentés, ceux de la sieste chez l'adolescent restent mal connus.",
+              "en": "Background. While the effects of night-time sleep on memory are well documented, those of napping in teenagers remain poorly understood."
+            },
+            {
+              "fr": "Objectif. Cette étude vise à déterminer si une sieste de vingt minutes améliore la mémorisation d'un vocabulaire nouveau.",
+              "en": "Aim. This study aims to find out whether a twenty-minute nap improves the memorisation of new vocabulary."
+            },
+            {
+              "fr": "Méthode. Nous avons réparti au hasard 120 lycéens de Vallonsec en deux groupes : le premier faisait une sieste après le déjeuner, le second regardait un documentaire. Tous ont appris une liste de quarante mots, puis ont été testés le lendemain.",
+              "en": "Method. We randomly divided 120 secondary-school pupils from Vallonsec into two groups: the first took a nap after lunch, the second watched a documentary. All of them learned a list of forty words and were tested the next day."
+            },
+            {
+              "fr": "Résultats. Le groupe « sieste » a retenu en moyenne 31 mots, contre 26 pour le groupe témoin ; la différence est statistiquement significative.",
+              "en": "Results. The 'nap' group remembered 31 words on average, against 26 for the control group; the difference is statistically significant."
+            },
+            {
+              "fr": "Conclusion. À notre connaissance, il s'agit de la première étude de ce type menée en France. Ces résultats, qui demandent à être corroborés sur un échantillon plus large, ouvrent des pistes pour l'organisation de la journée scolaire.",
+              "en": "Conclusion. To our knowledge, this is the first study of its kind carried out in France. These results, which need to be corroborated on a larger sample, open up avenues for organising the school day."
+            },
+            {
+              "fr": "Mots-clés : sommeil, mémoire, adolescence, rythmes scolaires.",
+              "en": "Keywords: sleep, memory, adolescence, school timetables."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What did the control group do after lunch?",
+              "options": [
+                "Watched a documentary",
+                "Took a nap",
+                "Learned a second list of words"
+              ],
+              "answer": "Watched a documentary"
+            },
+            {
+              "q": "Which tense describes what the team did?",
+              "options": [
+                "The passé composé",
+                "The future",
+                "The conditional"
+              ],
+              "answer": "The passé composé"
+            },
+            {
+              "q": "What do the authors say about their results?",
+              "options": [
+                "They need to be confirmed on a larger sample",
+                "They are final",
+                "They contradict all earlier studies"
+              ],
+              "answer": "They need to be confirmed on a larger sample"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u120-l3",
+      "title": "Data",
+      "goal": "I can describe a graph and compare figures precisely, and read statistics with care.",
+      "notes": [
+        {
+          "id": "u120-l3-n1",
+          "title": "Fois plus, fois moins",
+          "body": "Pour comparer deux valeurs, on dit *deux fois plus* (× 2) et *trois fois moins* (÷ 3) ; cette dernière tournure, longtemps critiquée, est aujourd'hui courante et admise. Attention aux pourcentages : *augmenter de 300 %*, c'est **quadrupler**, et non tripler. *Plus que* + participe insiste : *la population a plus que triplé*. Pour une quantité minuscule : *une part infime*.",
+          "examples": [
+            {
+              "fr": "Entre 1950 et 2020, la population mondiale a plus que triplé.",
+              "en": "Between 1950 and 2020, the world's population more than tripled."
+            },
+            {
+              "fr": "Ce nouveau capteur consomme dix fois moins d'énergie que l'ancien.",
+              "en": "This new sensor uses ten times less energy than the old one."
+            },
+            {
+              "fr": "Augmenter de 300 pour cent, c'est quadrupler, et non tripler.",
+              "en": "Increasing by 300 per cent means quadrupling, not tripling."
+            }
+          ]
+        },
+        {
+          "id": "u120-l3-n2",
+          "title": "Décrire un graphique",
+          "body": "On présente d'abord les axes (*en abscisse, le temps ; en ordonnée, la température*), puis la **tendance de fond**, enfin les accidents : un pic, un **creux**, une **valeur aberrante**. Une croissance **exponentielle** double à intervalles réguliers ; une croissance **linéaire** ajoute chaque année la même quantité. *Lisser* une courbe, c'est en gommer les petites variations pour faire apparaître la tendance.",
+          "examples": [
+            {
+              "fr": "En abscisse figurent les années, en ordonnée le nombre d'habitants.",
+              "en": "The years are on the x-axis, the number of inhabitants on the y-axis."
+            },
+            {
+              "fr": "Une fois la courbe lissée, la tendance de fond apparaît clairement.",
+              "en": "Once the curve has been smoothed, the underlying trend shows up clearly."
+            },
+            {
+              "fr": "Ce point isolé est sans doute une valeur aberrante due à une erreur de saisie.",
+              "en": "This isolated point is probably an outlier caused by a data-entry error."
+            }
+          ]
+        },
+        {
+          "id": "u120-l3-n3",
+          "title": "Lire les statistiques avec rigueur",
+          "body": "Un écart est **statistiquement significatif** quand il a peu de chances d'être dû au hasard ; cela ne dit rien de son importance pratique. Un **échantillon représentatif** reproduit la structure de la population étudiée ; sinon, gare au **biais de sélection**. On présente un résultat avec son **intervalle de confiance**, et l'on se garde d'**extrapoler** au-delà de ce que les données permettent.",
+          "examples": [
+            {
+              "fr": "L'écart entre les deux groupes est statistiquement significatif, mais il reste faible.",
+              "en": "The gap between the two groups is statistically significant, but it is still small."
+            },
+            {
+              "fr": "Interroger seulement des internautes introduit un biais de sélection.",
+              "en": "Surveying only internet users introduces a selection bias."
+            },
+            {
+              "fr": "Il est risqué d'extrapoler ces résultats à l'ensemble de la population.",
+              "en": "It is risky to extrapolate these results to the whole population."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u120-l3-w1",
+          "fr": "le jeu de données",
+          "en": "dataset"
+        },
+        {
+          "id": "u120-l3-w2",
+          "fr": "l'écart-type",
+          "en": "standard deviation",
+          "tip": "Nom masculin, pluriel : des écarts-types."
+        },
+        {
+          "id": "u120-l3-w3",
+          "fr": "la valeur aberrante",
+          "en": "outlier"
+        },
+        {
+          "id": "u120-l3-w4",
+          "fr": "l'intervalle de confiance",
+          "en": "confidence interval",
+          "tip": "Nom masculin."
+        },
+        {
+          "id": "u120-l3-w5",
+          "fr": "significatif / significative",
+          "en": "significant (statistically), telling"
+        },
+        {
+          "id": "u120-l3-w6",
+          "fr": "statistiquement",
+          "en": "statistically"
+        },
+        {
+          "id": "u120-l3-w7",
+          "fr": "l'échantillon représentatif",
+          "en": "representative sample",
+          "tip": "Nom masculin."
+        },
+        {
+          "id": "u120-l3-w8",
+          "fr": "le biais de sélection",
+          "en": "selection bias"
+        },
+        {
+          "id": "u120-l3-w9",
+          "fr": "la variable",
+          "en": "variable"
+        },
+        {
+          "id": "u120-l3-w10",
+          "fr": "l'abscisse",
+          "en": "x-axis, horizontal axis",
+          "tip": "Nom féminin : en abscisse."
+        },
+        {
+          "id": "u120-l3-w11",
+          "fr": "l'ordonnée",
+          "en": "y-axis, vertical axis",
+          "tip": "Nom féminin : en ordonnée."
+        },
+        {
+          "id": "u120-l3-w12",
+          "fr": "le nuage de points",
+          "en": "scatter plot"
+        },
+        {
+          "id": "u120-l3-w13",
+          "fr": "l'histogramme",
+          "en": "histogram, bar chart",
+          "tip": "Nom masculin."
+        },
+        {
+          "id": "u120-l3-w14",
+          "fr": "le camembert",
+          "en": "pie chart",
+          "tip": "Familier ; le terme technique est le diagramme circulaire."
+        },
+        {
+          "id": "u120-l3-w15",
+          "fr": "exponentiel / exponentielle",
+          "en": "exponential"
+        },
+        {
+          "id": "u120-l3-w16",
+          "fr": "linéaire",
+          "en": "linear"
+        },
+        {
+          "id": "u120-l3-w17",
+          "fr": "décupler",
+          "en": "to increase tenfold",
+          "tip": "Soutenu ; de même centupler (× 100)."
+        },
+        {
+          "id": "u120-l3-w18",
+          "fr": "quadrupler",
+          "en": "to quadruple"
+        },
+        {
+          "id": "u120-l3-w19",
+          "fr": "le ratio",
+          "en": "ratio"
+        },
+        {
+          "id": "u120-l3-w20",
+          "fr": "extrapoler",
+          "en": "to extrapolate"
+        },
+        {
+          "id": "u120-l3-w21",
+          "fr": "la pondération",
+          "en": "weighting"
+        },
+        {
+          "id": "u120-l3-w22",
+          "fr": "lisser",
+          "en": "to smooth (a curve, data)"
+        },
+        {
+          "id": "u120-l3-w23",
+          "fr": "la tendance de fond",
+          "en": "underlying trend"
+        },
+        {
+          "id": "u120-l3-w24",
+          "fr": "le creux",
+          "en": "trough, dip, low point",
+          "tip": "Le contraire du pic."
+        },
+        {
+          "id": "u120-l3-w25",
+          "fr": "infime",
+          "en": "tiny, minute"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u120-l3-s1",
+          "fr": "Entre 1950 et 2020, la population mondiale a plus que triplé.",
+          "en": "Between 1950 and 2020, the world's population more than tripled.",
+          "note": "u120-l3-n1"
+        },
+        {
+          "id": "u120-l3-s2",
+          "fr": "Ce nouveau capteur consomme dix fois moins d'énergie que l'ancien.",
+          "en": "This new sensor uses ten times less energy than the old one.",
+          "note": "u120-l3-n1"
+        },
+        {
+          "id": "u120-l3-s3",
+          "fr": "Augmenter de 300 pour cent, c'est quadrupler, et non tripler.",
+          "en": "Increasing by 300 per cent means quadrupling, not tripling.",
+          "note": "u120-l3-n1"
+        },
+        {
+          "id": "u120-l3-s4",
+          "fr": "En abscisse figurent les années, en ordonnée le nombre d'habitants.",
+          "en": "The years are on the x-axis, the number of inhabitants on the y-axis.",
+          "note": "u120-l3-n2"
+        },
+        {
+          "id": "u120-l3-s5",
+          "fr": "Une fois la courbe lissée, la tendance de fond apparaît clairement.",
+          "en": "Once the curve has been smoothed, the underlying trend shows up clearly.",
+          "note": "u120-l3-n2"
+        },
+        {
+          "id": "u120-l3-s6",
+          "fr": "Ce point isolé est sans doute une valeur aberrante due à une erreur de saisie.",
+          "en": "This isolated point is probably an outlier caused by a data-entry error.",
+          "note": "u120-l3-n2"
+        },
+        {
+          "id": "u120-l3-s7",
+          "fr": "L'écart entre les deux groupes est statistiquement significatif, mais il reste faible.",
+          "en": "The gap between the two groups is statistically significant, but it is still small.",
+          "note": "u120-l3-n3"
+        },
+        {
+          "id": "u120-l3-s8",
+          "fr": "Interroger seulement des internautes introduit un biais de sélection.",
+          "en": "Surveying only internet users introduces a selection bias.",
+          "note": "u120-l3-n3"
+        },
+        {
+          "id": "u120-l3-s9",
+          "fr": "Il est risqué d'extrapoler ces résultats à l'ensemble de la population.",
+          "en": "It is risky to extrapolate these results to the whole population.",
+          "note": "u120-l3-n3"
+        },
+        {
+          "id": "u120-l3-s10",
+          "fr": "Le jeu de données comprend plus de dix mille observations, réparties en vingt variables.",
+          "en": "The dataset contains over ten thousand observations, spread across twenty variables.",
+          "note": "u120-l3-n3"
+        },
+        {
+          "id": "u120-l3-s11",
+          "fr": "La part des personnes sans opinion est infime : moins de 1 pour cent.",
+          "en": "The share of people with no opinion is tiny: under 1 per cent.",
+          "note": "u120-l3-n1"
+        },
+        {
+          "id": "u120-l3-s12",
+          "fr": "À Vallonsec, le nombre d'abonnés au service de vélos partagés a décuplé en cinq ans.",
+          "en": "In Vallonsec, the number of subscribers to the bike-sharing scheme has increased tenfold in five years.",
+          "note": "u120-l3-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u120-l3-g1",
+          "prompt": "Entre 1950 et 2020, la population mondiale a plus ___ triplé.",
+          "en": "Between 1950 and 2020, the world's population more than tripled.",
+          "answer": "que",
+          "options": [
+            "que",
+            "de",
+            "qu'à"
+          ],
+          "why": "u120-l3-n1"
+        },
+        {
+          "id": "u120-l3-g2",
+          "prompt": "Ce capteur consomme dix fois ___ d'énergie que l'ancien.",
+          "en": "This sensor uses ten times less energy than the old one.",
+          "answer": "moins",
+          "options": [
+            "moins",
+            "moindre",
+            "mois"
+          ],
+          "why": "u120-l3-n1"
+        },
+        {
+          "id": "u120-l3-g3",
+          "prompt": "En ___ figurent les années, en ordonnée le nombre d'habitants.",
+          "en": "The years are on the x-axis, the number of inhabitants on the y-axis.",
+          "answer": "abscisse",
+          "options": [
+            "abscisse",
+            "absisse",
+            "abcisse"
+          ],
+          "why": "u120-l3-n2"
+        },
+        {
+          "id": "u120-l3-g4",
+          "prompt": "Une fois la courbe ___, la tendance de fond apparaît.",
+          "en": "Once the curve has been smoothed, the underlying trend appears.",
+          "answer": "lissée",
+          "options": [
+            "lissée",
+            "lissé",
+            "lisser"
+          ],
+          "why": "u120-l3-n2"
+        },
+        {
+          "id": "u120-l3-g5",
+          "prompt": "Une croissance ___ double à intervalles réguliers.",
+          "en": "Exponential growth doubles at regular intervals.",
+          "answer": "exponentielle",
+          "options": [
+            "exponentielle",
+            "exponentiel",
+            "exponentielles"
+          ],
+          "why": "u120-l3-n2"
+        },
+        {
+          "id": "u120-l3-g6",
+          "prompt": "L'écart est statistiquement ___, mais il reste faible.",
+          "en": "The gap is statistically significant, but it is still small.",
+          "answer": "significatif",
+          "options": [
+            "significatif",
+            "significative",
+            "signifiant"
+          ],
+          "why": "u120-l3-n3"
+        },
+        {
+          "id": "u120-l3-g7",
+          "prompt": "Il est risqué ___ ces résultats à toute la population.",
+          "en": "It is risky to extrapolate these results to the whole population.",
+          "answer": "d'extrapoler",
+          "options": [
+            "d'extrapoler",
+            "à extrapoler",
+            "extrapoler"
+          ],
+          "why": "u120-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u120-l3-v1",
+          "kind": "bars",
+          "title": "La population mondiale franchit ses milliards",
+          "unit": "milliards d'habitants",
+          "caption": "Années où chaque milliard a été atteint, d'après les estimations arrondies des Nations unies. Il a fallu des millénaires pour atteindre le premier, puis onze ans seulement pour passer de 7 à 8.",
+          "items": [
+            {
+              "label": "vers 1800",
+              "value": 1
+            },
+            {
+              "label": "1927",
+              "value": 2
+            },
+            {
+              "label": "1960",
+              "value": 3
+            },
+            {
+              "label": "1974",
+              "value": 4
+            },
+            {
+              "label": "1987",
+              "value": 5
+            },
+            {
+              "label": "1999",
+              "value": 6
+            },
+            {
+              "label": "2011",
+              "value": 7
+            },
+            {
+              "label": "2022",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "u120-l3-v2",
+          "kind": "table",
+          "title": "Fois plus, fois moins",
+          "head": [
+            "Opération",
+            "Verbe",
+            "Comparaison"
+          ],
+          "rows": [
+            [
+              "× 2",
+              "doubler",
+              "deux fois plus"
+            ],
+            [
+              "× 3",
+              "tripler",
+              "trois fois plus"
+            ],
+            [
+              "× 4",
+              "quadrupler",
+              "quatre fois plus"
+            ],
+            [
+              "× 10",
+              "décupler",
+              "dix fois plus"
+            ],
+            [
+              "÷ 2",
+              "diminuer de moitié",
+              "deux fois moins"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u120-l4",
+      "title": "Method",
+      "goal": "I can describe a research method and tell correlation from causation.",
+      "notes": [
+        {
+          "id": "u120-l4-n1",
+          "title": "Le passif et l'impersonnel de la méthode",
+          "body": "La partie *Méthode* d'un article efface le chercheur : on préfère le **passif** (*les échantillons ont été prélevés*), le pronom *on* ou les tournures impersonnelles (*il a été procédé à*, *il convient de*). Les étapes se décrivent au passé composé, dans l'ordre : *dans un premier temps…, puis…, enfin…*. Au passif, le participe s'accorde avec le sujet : *les mesures ont été répétées*.",
+          "examples": [
+            {
+              "fr": "Les échantillons ont été centrifugés, puis analysés au microscope.",
+              "en": "The samples were centrifuged, then analysed under the microscope."
+            },
+            {
+              "fr": "Avant chaque mesure, les instruments ont été soigneusement étalonnés.",
+              "en": "Before each measurement, the instruments were carefully calibrated."
+            },
+            {
+              "fr": "Il a été procédé à une méta-analyse de quarante études.",
+              "en": "A meta-analysis of forty studies was carried out."
+            }
+          ]
+        },
+        {
+          "id": "u120-l4-n2",
+          "title": "Corrélation, causalité, facteur de confusion",
+          "body": "Une **étude observationnelle** peut révéler une corrélation sans prouver de **causalité**. Souvent, un **facteur de confusion** agit sur les deux phénomènes à la fois. Exemple classique : les ventes de glaces et les noyades augmentent ensemble… parce qu'il fait chaud. *Si* + adjectif + *que* + subjonctif exprime la concession : *si vaste qu'elle soit*.",
+          "examples": [
+            {
+              "fr": "Les ventes de glaces et les noyades augmentent en même temps : la chaleur estivale est un facteur de confusion.",
+              "en": "Ice-cream sales and drownings rise at the same time: summer heat is a confounding factor."
+            },
+            {
+              "fr": "Une étude observationnelle, si vaste qu'elle soit, ne suffit pas à établir une causalité.",
+              "en": "An observational study, however large, is not enough to establish causation."
+            },
+            {
+              "fr": "Les méta-analyses d'essais randomisés offrent le niveau de preuve le plus élevé.",
+              "en": "Meta-analyses of randomised trials provide the highest level of evidence."
+            }
+          ]
+        },
+        {
+          "id": "u120-l4-n3",
+          "title": "Raisonner en scientifique",
+          "body": "L'**induction** va des faits observés à une loi générale ; la **déduction**, d'une loi aux conséquences particulières. Pour le philosophe Karl Popper, une théorie n'est scientifique que si elle est **réfutable** : on doit pouvoir imaginer une observation qui la contredise. Le **rasoir d'Ockham** conseille de préférer, à pouvoir explicatif égal, l'hypothèse la plus simple. Descartes, lui, faisait du **doute méthodique** le point de départ de toute connaissance.",
+          "examples": [
+            {
+              "fr": "Pour Popper, une théorie qui ne peut être réfutée par aucune observation n'est pas scientifique.",
+              "en": "For Popper, a theory that no observation can refute is not scientific."
+            },
+            {
+              "fr": "Selon le rasoir d'Ockham, il faut préférer l'hypothèse la plus simple, à pouvoir explicatif égal.",
+              "en": "According to Occam's razor, the simplest hypothesis should be preferred, all else being equal."
+            },
+            {
+              "fr": "Descartes fait du doute méthodique le point de départ de sa démarche.",
+              "en": "Descartes makes methodical doubt the starting point of his approach."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u120-l4-w1",
+          "fr": "la démarche scientifique",
+          "en": "scientific method, scientific approach"
+        },
+        {
+          "id": "u120-l4-w2",
+          "fr": "l'empirisme",
+          "en": "empiricism",
+          "tip": "Nom masculin : la connaissance vient de l'expérience."
+        },
+        {
+          "id": "u120-l4-w3",
+          "fr": "empirique",
+          "en": "empirical"
+        },
+        {
+          "id": "u120-l4-w4",
+          "fr": "la déduction",
+          "en": "deduction"
+        },
+        {
+          "id": "u120-l4-w5",
+          "fr": "l'induction",
+          "en": "induction",
+          "tip": "Nom féminin."
+        },
+        {
+          "id": "u120-l4-w6",
+          "fr": "la causalité",
+          "en": "causality, causation"
+        },
+        {
+          "id": "u120-l4-w7",
+          "fr": "le facteur de confusion",
+          "en": "confounding factor"
+        },
+        {
+          "id": "u120-l4-w8",
+          "fr": "la cohorte",
+          "en": "cohort",
+          "tip": "Groupe de personnes suivies dans le temps."
+        },
+        {
+          "id": "u120-l4-w9",
+          "fr": "l'étude longitudinale",
+          "en": "longitudinal study",
+          "tip": "Nom féminin : on suit les mêmes personnes pendant des années."
+        },
+        {
+          "id": "u120-l4-w10",
+          "fr": "l'étude observationnelle",
+          "en": "observational study",
+          "tip": "On observe sans intervenir."
+        },
+        {
+          "id": "u120-l4-w11",
+          "fr": "la méta-analyse",
+          "en": "meta-analysis"
+        },
+        {
+          "id": "u120-l4-w12",
+          "fr": "le niveau de preuve",
+          "en": "level of evidence"
+        },
+        {
+          "id": "u120-l4-w13",
+          "fr": "le rasoir d'Ockham",
+          "en": "Occam's razor"
+        },
+        {
+          "id": "u120-l4-w14",
+          "fr": "l'artefact",
+          "en": "artefact (false result)",
+          "tip": "Nom masculin : un résultat produit par l'instrument, non par le phénomène."
+        },
+        {
+          "id": "u120-l4-w15",
+          "fr": "réfutable",
+          "en": "falsifiable, refutable"
+        },
+        {
+          "id": "u120-l4-w16",
+          "fr": "la réfutabilité",
+          "en": "falsifiability"
+        },
+        {
+          "id": "u120-l4-w17",
+          "fr": "étalonner",
+          "en": "to calibrate"
+        },
+        {
+          "id": "u120-l4-w18",
+          "fr": "la paillasse",
+          "en": "lab bench"
+        },
+        {
+          "id": "u120-l4-w19",
+          "fr": "la pipette",
+          "en": "pipette"
+        },
+        {
+          "id": "u120-l4-w20",
+          "fr": "l'éprouvette",
+          "en": "test tube",
+          "tip": "Nom féminin."
+        },
+        {
+          "id": "u120-l4-w21",
+          "fr": "la centrifugeuse",
+          "en": "centrifuge"
+        },
+        {
+          "id": "u120-l4-w22",
+          "fr": "l'expérience de pensée",
+          "en": "thought experiment",
+          "tip": "Nom féminin."
+        },
+        {
+          "id": "u120-l4-w23",
+          "fr": "le doute méthodique",
+          "en": "methodical doubt",
+          "tip": "Notion associée à Descartes."
+        },
+        {
+          "id": "u120-l4-w24",
+          "fr": "la conjecture",
+          "en": "conjecture"
+        },
+        {
+          "id": "u120-l4-w25",
+          "fr": "reproductible",
+          "en": "reproducible"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u120-l4-s1",
+          "fr": "Les échantillons ont été centrifugés, puis analysés au microscope.",
+          "en": "The samples were centrifuged, then analysed under the microscope.",
+          "note": "u120-l4-n1"
+        },
+        {
+          "id": "u120-l4-s2",
+          "fr": "Avant chaque mesure, les instruments ont été soigneusement étalonnés.",
+          "en": "Before each measurement, the instruments were carefully calibrated.",
+          "note": "u120-l4-n1"
+        },
+        {
+          "id": "u120-l4-s3",
+          "fr": "Il a été procédé à une méta-analyse de quarante études.",
+          "en": "A meta-analysis of forty studies was carried out.",
+          "note": "u120-l4-n1"
+        },
+        {
+          "id": "u120-l4-s4",
+          "fr": "Les ventes de glaces et les noyades augmentent en même temps : la chaleur estivale est un facteur de confusion.",
+          "en": "Ice-cream sales and drownings rise at the same time: summer heat is a confounding factor.",
+          "note": "u120-l4-n2"
+        },
+        {
+          "id": "u120-l4-s5",
+          "fr": "Une étude observationnelle, si vaste qu'elle soit, ne suffit pas à établir une causalité.",
+          "en": "An observational study, however large, is not enough to establish causation.",
+          "note": "u120-l4-n2"
+        },
+        {
+          "id": "u120-l4-s6",
+          "fr": "Les méta-analyses d'essais randomisés offrent le niveau de preuve le plus élevé.",
+          "en": "Meta-analyses of randomised trials provide the highest level of evidence.",
+          "note": "u120-l4-n2"
+        },
+        {
+          "id": "u120-l4-s7",
+          "fr": "Pour Popper, une théorie qui ne peut être réfutée par aucune observation n'est pas scientifique.",
+          "en": "For Popper, a theory that no observation can refute is not scientific.",
+          "note": "u120-l4-n3"
+        },
+        {
+          "id": "u120-l4-s8",
+          "fr": "Selon le rasoir d'Ockham, il faut préférer l'hypothèse la plus simple, à pouvoir explicatif égal.",
+          "en": "According to Occam's razor, the simplest hypothesis should be preferred, all else being equal.",
+          "note": "u120-l4-n3"
+        },
+        {
+          "id": "u120-l4-s9",
+          "fr": "Descartes fait du doute méthodique le point de départ de sa démarche.",
+          "en": "Descartes makes methodical doubt the starting point of his approach.",
+          "note": "u120-l4-n3"
+        },
+        {
+          "id": "u120-l4-s10",
+          "fr": "Ce pic n'est qu'un artefact, dû à un capteur mal étalonné.",
+          "en": "This peak is just an artefact, caused by a badly calibrated sensor.",
+          "note": "u120-l4-n1"
+        },
+        {
+          "id": "u120-l4-s11",
+          "fr": "Dans une étude longitudinale, on suit la même cohorte pendant des années.",
+          "en": "In a longitudinal study, the same cohort is followed for years.",
+          "note": "u120-l4-n2"
+        },
+        {
+          "id": "u120-l4-s12",
+          "fr": "Einstein imaginait des expériences de pensée pour mettre ses idées à l'épreuve.",
+          "en": "Einstein imagined thought experiments to put his ideas to the test.",
+          "note": "u120-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u120-l4-g1",
+          "prompt": "Les échantillons ont été ___, puis analysés.",
+          "en": "The samples were centrifuged, then analysed.",
+          "answer": "centrifugés",
+          "options": [
+            "centrifugés",
+            "centrifugées",
+            "centrifuger"
+          ],
+          "why": "u120-l4-n1"
+        },
+        {
+          "id": "u120-l4-g2",
+          "prompt": "Il a été ___ à une méta-analyse de quarante études.",
+          "en": "A meta-analysis of forty studies was carried out.",
+          "answer": "procédé",
+          "options": [
+            "procédé",
+            "procédée",
+            "procéder"
+          ],
+          "why": "u120-l4-n1"
+        },
+        {
+          "id": "u120-l4-g3",
+          "prompt": "Avant chaque mesure, les instruments ont été ___.",
+          "en": "Before each measurement, the instruments were calibrated.",
+          "answer": "étalonnés",
+          "options": [
+            "étalonnés",
+            "étalonnées",
+            "étalonner"
+          ],
+          "why": "u120-l4-n1"
+        },
+        {
+          "id": "u120-l4-g4",
+          "prompt": "Une étude observationnelle, si vaste qu'elle ___, ne prouve pas une causalité.",
+          "en": "An observational study, however large, does not prove causation.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera"
+          ],
+          "why": "u120-l4-n2"
+        },
+        {
+          "id": "u120-l4-g5",
+          "prompt": "La chaleur estivale est un facteur ___ confusion.",
+          "en": "Summer heat is a confounding factor.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "en"
+          ],
+          "why": "u120-l4-n2"
+        },
+        {
+          "id": "u120-l4-g6",
+          "prompt": "Une théorie n'est scientifique ___ si elle est réfutable.",
+          "en": "A theory is only scientific if it is falsifiable.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qu'",
+            "pas"
+          ],
+          "why": "u120-l4-n3"
+        },
+        {
+          "id": "u120-l4-g7",
+          "prompt": "Il faut préférer l'hypothèse la plus simple, à pouvoir explicatif ___.",
+          "en": "The simplest hypothesis should be preferred, all else being equal.",
+          "answer": "égal",
+          "options": [
+            "égal",
+            "égale",
+            "également"
+          ],
+          "why": "u120-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u120-l4-v1",
+          "kind": "timeline",
+          "title": "Les étapes de la démarche scientifique",
+          "points": [
+            {
+              "label": "1",
+              "fr": "Observer un phénomène",
+              "en": "Observe a phenomenon"
+            },
+            {
+              "label": "2",
+              "fr": "Poser une question",
+              "en": "Ask a question"
+            },
+            {
+              "label": "3",
+              "fr": "Formuler une hypothèse réfutable",
+              "en": "Put forward a falsifiable hypothesis"
+            },
+            {
+              "label": "4",
+              "fr": "Concevoir un protocole et expérimenter",
+              "en": "Design a protocol and experiment"
+            },
+            {
+              "label": "5",
+              "fr": "Analyser les résultats",
+              "en": "Analyse the results"
+            },
+            {
+              "label": "6",
+              "fr": "Conclure, publier, faire reproduire",
+              "en": "Conclude, publish, have it reproduced"
+            }
+          ]
+        },
+        {
+          "id": "u120-l4-v2",
+          "kind": "scale",
+          "title": "Du plus faible au plus fort niveau de preuve",
+          "from": "faible",
+          "to": "élevé",
+          "items": [
+            {
+              "fr": "l'avis d'expert",
+              "en": "expert opinion"
+            },
+            {
+              "fr": "l'étude de cas",
+              "en": "case study"
+            },
+            {
+              "fr": "l'étude observationnelle",
+              "en": "observational study"
+            },
+            {
+              "fr": "l'essai randomisé",
+              "en": "randomised trial"
+            },
+            {
+              "fr": "la méta-analyse d'essais randomisés",
+              "en": "meta-analysis of randomised trials"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u120-l5",
+      "title": "A popular-science article",
+      "goal": "I can follow a popular-science article that tells the story of a figure and corrects a misconception.",
+      "notes": [
+        {
+          "id": "u120-l5-n1",
+          "title": "Le futur historique : « il faudra attendre… »",
+          "body": "Dans un récit au passé, le **futur historique** projette le lecteur vers ce qui viendra ensuite : *le chiffre sera repris pendant quarante ans*. La tournure *il faudra attendre* + date + *pour que* + subjonctif souligne une longue attente. C'est un procédé très apprécié de la vulgarisation, qui raconte la science comme une enquête.",
+          "examples": [
+            {
+              "fr": "Il faudra attendre 2016 pour qu'une équipe rectifie le tir.",
+              "en": "It would take until 2016 for a team to set the record straight."
+            },
+            {
+              "fr": "Calculé à la louche en 1972, ce chiffre sera repris en boucle pendant plus de quarante ans.",
+              "en": "Worked out roughly in 1972, this figure would be repeated over and over for more than forty years."
+            },
+            {
+              "fr": "Darwin publiera L'Origine des espèces en 1859, plus de vingt ans après son retour de voyage.",
+              "en": "Darwin would publish On the Origin of Species in 1859, over twenty years after returning from his voyage."
+            }
+          ]
+        },
+        {
+          "id": "u120-l5-n2",
+          "title": "Démonter une idée reçue",
+          "body": "Pour corriger une erreur répandue, on annonce l'**idée reçue**, puis on la renverse : *contrairement à une idée reçue…*, *on a longtemps cru que… ; il n'en est rien*, *rien n'est moins sûr*. Après un comparatif d'inégalité, le registre soigné ajoute un **ne explétif**, qui n'a pas de sens négatif : *il compte moins qu'on ne le pensait*.",
+          "examples": [
+            {
+              "fr": "Contrairement à une idée reçue, nos bactéries ne sont pas dix fois plus nombreuses que nos cellules.",
+              "en": "Contrary to a widespread belief, our bacteria do not outnumber our cells ten to one."
+            },
+            {
+              "fr": "On a longtemps cru l'affaire entendue ; il n'en est rien.",
+              "en": "People long thought the matter was settled; it is nothing of the sort."
+            },
+            {
+              "fr": "Le microbiote compterait-il moins qu'on ne le pensait ? Certainement pas.",
+              "en": "Could the microbiota matter less than we thought? Certainly not."
+            }
+          ]
+        },
+        {
+          "id": "u120-l5-n3",
+          "title": "Les mots du microbiote",
+          "body": "Le **microbiote** intestinal (on disait autrefois la **flore intestinale**) désigne l'ensemble des micro-organismes qui vivent dans notre **tube digestif**, surtout dans le **côlon**. Il vit en **symbiose** avec son **hôte** : chacun y trouve son compte. *Abriter* (héberger) et *grouiller de* (être plein d'êtres vivants qui bougent) servent souvent à le décrire.",
+          "examples": [
+            {
+              "fr": "Le côlon abrite l'essentiel de nos bactéries.",
+              "en": "The colon is home to most of our bacteria."
+            },
+            {
+              "fr": "La flore intestinale vit en symbiose avec son hôte.",
+              "en": "The gut flora lives in symbiosis with its host."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u120-l5-w1",
+          "fr": "le microbiote",
+          "en": "microbiota"
+        },
+        {
+          "id": "u120-l5-w2",
+          "fr": "la flore intestinale",
+          "en": "gut flora",
+          "tip": "Expression ancienne mais toujours courante pour le microbiote intestinal."
+        },
+        {
+          "id": "u120-l5-w3",
+          "fr": "le côlon",
+          "en": "colon (part of the gut)",
+          "tip": "Accent circonflexe sur le o."
+        },
+        {
+          "id": "u120-l5-w4",
+          "fr": "le globule rouge",
+          "en": "red blood cell"
+        },
+        {
+          "id": "u120-l5-w5",
+          "fr": "l'idée reçue",
+          "en": "received idea, misconception",
+          "tip": "Nom féminin."
+        },
+        {
+          "id": "u120-l5-w6",
+          "fr": "le mythe",
+          "en": "myth"
+        },
+        {
+          "id": "u120-l5-w7",
+          "fr": "rectifier",
+          "en": "to correct, to put right",
+          "tip": "Rectifier le tir : corriger le cap."
+        },
+        {
+          "id": "u120-l5-w8",
+          "fr": "à la louche",
+          "en": "roughly, at a rough guess",
+          "tip": "Familier : calculé à la louche."
+        },
+        {
+          "id": "u120-l5-w9",
+          "fr": "réviser à la baisse",
+          "en": "to revise downwards"
+        },
+        {
+          "id": "u120-l5-w10",
+          "fr": "en boucle",
+          "en": "over and over, on a loop"
+        },
+        {
+          "id": "u120-l5-w11",
+          "fr": "la symbiose",
+          "en": "symbiosis"
+        },
+        {
+          "id": "u120-l5-w12",
+          "fr": "l'hôte",
+          "en": "host",
+          "tip": "Nom masculin. En biologie, l'organisme qui en héberge un autre."
+        },
+        {
+          "id": "u120-l5-w13",
+          "fr": "la fibre alimentaire",
+          "en": "dietary fibre"
+        },
+        {
+          "id": "u120-l5-w14",
+          "fr": "le tube digestif",
+          "en": "digestive tract"
+        },
+        {
+          "id": "u120-l5-w15",
+          "fr": "l'intestin",
+          "en": "intestine, gut",
+          "tip": "Nom masculin."
+        },
+        {
+          "id": "u120-l5-w16",
+          "fr": "microscopique",
+          "en": "microscopic"
+        },
+        {
+          "id": "u120-l5-w17",
+          "fr": "abriter",
+          "en": "to be home to, to shelter"
+        },
+        {
+          "id": "u120-l5-w18",
+          "fr": "pulluler",
+          "en": "to proliferate, to swarm",
+          "tip": "Se dit d'êtres vivants très nombreux : les bactéries pullulent."
+        },
+        {
+          "id": "u120-l5-w19",
+          "fr": "grouiller",
+          "en": "to swarm, to teem",
+          "tip": "Grouiller de : être plein de."
+        },
+        {
+          "id": "u120-l5-w20",
+          "fr": "dénombrer",
+          "en": "to count, to enumerate"
+        },
+        {
+          "id": "u120-l5-w21",
+          "fr": "le chiffre rond",
+          "en": "round number"
+        },
+        {
+          "id": "u120-l5-w22",
+          "fr": "recenser",
+          "en": "to list, to take stock of"
+        },
+        {
+          "id": "u120-l5-w23",
+          "fr": "la note de bas de page",
+          "en": "footnote"
+        },
+        {
+          "id": "u120-l5-w24",
+          "fr": "de seconde main",
+          "en": "second-hand",
+          "tip": "Une information de seconde main ne vient pas de la source."
+        },
+        {
+          "id": "u120-l5-w25",
+          "fr": "erroné(e)",
+          "en": "wrong, mistaken"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u120-l5-s1",
+          "fr": "Il faudra attendre 2016 pour qu'une équipe rectifie le tir.",
+          "en": "It would take until 2016 for a team to set the record straight.",
+          "note": "u120-l5-n1"
+        },
+        {
+          "id": "u120-l5-s2",
+          "fr": "Calculé à la louche en 1972, ce chiffre sera repris en boucle pendant plus de quarante ans.",
+          "en": "Worked out roughly in 1972, this figure would be repeated over and over for more than forty years.",
+          "note": "u120-l5-n1"
+        },
+        {
+          "id": "u120-l5-s3",
+          "fr": "Darwin publiera L'Origine des espèces en 1859, plus de vingt ans après son retour de voyage.",
+          "en": "Darwin would publish On the Origin of Species in 1859, over twenty years after returning from his voyage.",
+          "note": "u120-l5-n1"
+        },
+        {
+          "id": "u120-l5-s4",
+          "fr": "Contrairement à une idée reçue, nos bactéries ne sont pas dix fois plus nombreuses que nos cellules.",
+          "en": "Contrary to a widespread belief, our bacteria do not outnumber our cells ten to one.",
+          "note": "u120-l5-n2"
+        },
+        {
+          "id": "u120-l5-s5",
+          "fr": "On a longtemps cru l'affaire entendue ; il n'en est rien.",
+          "en": "People long thought the matter was settled; it is nothing of the sort.",
+          "note": "u120-l5-n2"
+        },
+        {
+          "id": "u120-l5-s6",
+          "fr": "Le microbiote compterait-il moins qu'on ne le pensait ? Certainement pas.",
+          "en": "Could the microbiota matter less than we thought? Certainly not.",
+          "note": "u120-l5-n2"
+        },
+        {
+          "id": "u120-l5-s7",
+          "fr": "Le côlon abrite l'essentiel de nos bactéries.",
+          "en": "The colon is home to most of our bacteria.",
+          "note": "u120-l5-n3"
+        },
+        {
+          "id": "u120-l5-s8",
+          "fr": "Dans le côlon, les bactéries pullulent : on en compte des milliards dans chaque gramme de contenu.",
+          "en": "In the colon, bacteria swarm: there are billions of them in every gram of contents.",
+          "note": "u120-l5-n3"
+        },
+        {
+          "id": "u120-l5-s9",
+          "fr": "La flore intestinale vit en symbiose avec son hôte.",
+          "en": "The gut flora lives in symbiosis with its host.",
+          "note": "u120-l5-n3"
+        },
+        {
+          "id": "u120-l5-s10",
+          "fr": "Plus des quatre cinquièmes de nos cellules sont des globules rouges.",
+          "en": "More than four fifths of our cells are red blood cells.",
+          "note": "u120-l5-n3"
+        },
+        {
+          "id": "u120-l5-s11",
+          "fr": "Le chiffre a été fortement révisé à la baisse.",
+          "en": "The figure has been sharply revised downwards.",
+          "note": "u120-l5-n2"
+        },
+        {
+          "id": "u120-l5-s12",
+          "fr": "Avant de reprendre un chiffre, remontez à la source, quitte à lire les notes de bas de page.",
+          "en": "Before repeating a figure, go back to the source, even if it means reading the footnotes.",
+          "note": "u120-l5-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u120-l5-g1",
+          "prompt": "Il faudra attendre 2016 pour qu'une équipe ___ le tir.",
+          "en": "It would take until 2016 for a team to set the record straight.",
+          "answer": "rectifie",
+          "options": [
+            "rectifie",
+            "rectifiait",
+            "rectifiera"
+          ],
+          "why": "u120-l5-n1"
+        },
+        {
+          "id": "u120-l5-g2",
+          "prompt": "Le microbiote compterait-il moins qu'on ne le ___ ?",
+          "en": "Could the microbiota matter less than we thought?",
+          "answer": "pensait",
+          "options": [
+            "pensait",
+            "pensions",
+            "pensaient"
+          ],
+          "why": "u120-l5-n2"
+        },
+        {
+          "id": "u120-l5-g3",
+          "prompt": "Contrairement à une idée ___, nos bactéries ne sont pas dix fois plus nombreuses.",
+          "en": "Contrary to a widespread belief, our bacteria are not ten times more numerous.",
+          "answer": "reçue",
+          "options": [
+            "reçue",
+            "reçu",
+            "reçues"
+          ],
+          "why": "u120-l5-n2"
+        },
+        {
+          "id": "u120-l5-g4",
+          "prompt": "Le chiffre a été fortement ___ à la baisse.",
+          "en": "The figure has been sharply revised downwards.",
+          "answer": "révisé",
+          "options": [
+            "révisé",
+            "révisée",
+            "réviser"
+          ],
+          "why": "u120-l5-n2"
+        },
+        {
+          "id": "u120-l5-g5",
+          "prompt": "Le côlon ___ l'essentiel de nos bactéries.",
+          "en": "The colon is home to most of our bacteria.",
+          "answer": "abrite",
+          "options": [
+            "abrite",
+            "abritent",
+            "abri"
+          ],
+          "why": "u120-l5-n3"
+        },
+        {
+          "id": "u120-l5-g6",
+          "prompt": "La flore intestinale vit en ___ avec son hôte.",
+          "en": "The gut flora lives in symbiosis with its host.",
+          "answer": "symbiose",
+          "options": [
+            "symbiose",
+            "symbiote",
+            "symbioses"
+          ],
+          "why": "u120-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u120-l5-v1",
+          "kind": "bars",
+          "title": "Combien de cellules dans un corps humain ?",
+          "unit": "milliers de milliards",
+          "caption": "Estimations publiées en 2016 (Sender, Fuchs et Milo) pour un homme de 70 kilos, arrondies.",
+          "items": [
+            {
+              "label": "Globules rouges",
+              "value": 25
+            },
+            {
+              "label": "Autres cellules humaines",
+              "value": 5
+            },
+            {
+              "label": "Bactéries",
+              "value": 38
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u120-l5-r1",
+          "kind": "article",
+          "title": "Dix bactéries pour une cellule ? Histoire d'un chiffre trop beau",
+          "source": "Written for the course",
+          "intro": "Plume writes a popular-science piece for L'Écho de Vallonsec about a famous figure that turned out to be wrong. Notice how she tells the story like an investigation, and how she ends with a lesson about method.",
+          "lines": [
+            {
+              "fr": "« Nous sommes plus bactéries qu'humains. » La formule a fait le tour des magazines, des conférences et des réseaux sociaux.",
+              "en": "'We are more bacteria than human.' The line has been round every magazine, conference and social network."
+            },
+            {
+              "fr": "On l'a lue et entendue en boucle : notre corps abriterait dix bactéries pour une seule de nos cellules.",
+              "en": "We have read and heard it over and over: our body supposedly houses ten bacteria for every one of our cells."
+            },
+            {
+              "fr": "L'idée a de quoi fasciner. Elle n'a qu'un défaut : elle est erronée.",
+              "en": "It is a fascinating idea. It has just one flaw: it is wrong."
+            },
+            {
+              "fr": "D'où vient ce chiffre ? Il remonte au début des années 1970. Le microbiologiste américain Thomas Luckey multiplie alors le nombre de bactéries contenues dans un gramme de contenu intestinal par le volume estimé du tube digestif.",
+              "en": "Where does the figure come from? It goes back to the early 1970s. The American microbiologist Thomas Luckey multiplied the number of bacteria in a gram of gut contents by the estimated volume of the digestive tract."
+            },
+            {
+              "fr": "Il obtient quelque cent mille milliards de bactéries, soit environ dix fois le nombre de cellules humaines que l'on admettait à l'époque.",
+              "en": "He came up with some hundred thousand billion bacteria, roughly ten times the number of human cells accepted at the time."
+            },
+            {
+              "fr": "Ce n'était qu'un ordre de grandeur, calculé à la louche. Mais, cité de seconde main, d'article en article et de manuel en manuel, il a fini par passer pour un fait établi.",
+              "en": "It was only an order of magnitude, worked out roughly. But quoted second-hand, from article to article and textbook to textbook, it ended up passing for an established fact."
+            },
+            {
+              "fr": "Il faudra attendre 2016 pour qu'une équipe de chercheurs israéliens et canadiens rectifie le tir.",
+              "en": "It would take until 2016 for a team of Israeli and Canadian researchers to set the record straight."
+            },
+            {
+              "fr": "Dénombrer des êtres microscopiques n'a rien de simple. Les chercheurs ont donc recensé les mesures les plus récentes du volume du côlon, où vit l'essentiel de nos bactéries, et de leur densité, avant de refaire le calcul de zéro.",
+              "en": "Counting microscopic beings is far from simple. So the researchers took stock of the latest measurements of the volume of the colon, where most of our bacteria live, and of their density, before redoing the sum from scratch."
+            },
+            {
+              "fr": "Résultat : un homme de référence, de 70 kilos, abriterait environ 38 000 milliards de bactéries.",
+              "en": "The result: a reference man weighing 70 kilos would house about 38,000 billion bacteria."
+            },
+            {
+              "fr": "Et ses propres cellules ? Environ 30 000 milliards, dont plus des quatre cinquièmes sont des globules rouges.",
+              "en": "And his own cells? About 30,000 billion, more than four fifths of which are red blood cells."
+            },
+            {
+              "fr": "Le rapport est donc fortement révisé à la baisse : non plus dix pour un, mais à peu près un pour un, ou plus exactement 1,3 bactérie par cellule humaine.",
+              "en": "So the ratio is sharply revised downwards: no longer ten to one, but roughly one to one, or more precisely 1.3 bacteria per human cell."
+            },
+            {
+              "fr": "Et comme les bactéries sont minuscules, elles ne pèseraient au total qu'environ 200 grammes.",
+              "en": "And since bacteria are tiny, altogether they would weigh only about 200 grams."
+            },
+            {
+              "fr": "Les auteurs relèvent même un détail savoureux : un seul passage aux toilettes évacue une part importante des bactéries du côlon, si bien que l'équilibre peut, pour quelques heures, pencher du côté de nos cellules.",
+              "en": "The authors even point out a delightful detail: a single trip to the toilet gets rid of a large share of the colon's bacteria, so the balance can tip, for a few hours, in favour of our own cells."
+            },
+            {
+              "fr": "Le microbiote compterait-il donc moins qu'on ne le pensait ? Certainement pas.",
+              "en": "Does the microbiota matter less than we thought, then? Certainly not."
+            },
+            {
+              "fr": "Cette flore intestinale foisonnante, qui grouille de centaines d'espèces, vit en symbiose avec son hôte : elle digère une partie des fibres alimentaires que nous ne savons pas dégrader, produit certaines vitamines et participe à nos défenses.",
+              "en": "This teeming gut flora, swarming with hundreds of species, lives in symbiosis with its host: it digests some of the dietary fibre we cannot break down, makes certain vitamins and helps our defences."
+            },
+            {
+              "fr": "Son importance ne dépend pas d'un chiffre rond.",
+              "en": "Its importance does not depend on a round number."
+            },
+            {
+              "fr": "L'histoire est surtout une leçon de méthode. Un chiffre spectaculaire, répété sans être vérifié, peut survivre des décennies.",
+              "en": "Above all, the story is a lesson in method. A spectacular figure, repeated without being checked, can survive for decades."
+            },
+            {
+              "fr": "Avant de reprendre une donnée, le bon réflexe consiste à remonter à la source, quitte à lire les notes de bas de page.",
+              "en": "Before repeating a piece of data, the right reflex is to go back to the source, even if it means reading the footnotes."
+            },
+            {
+              "fr": "Car un mythe scientifique, une fois installé, a la vie dure : il faut toujours plus d'efforts pour le démentir que pour le répandre.",
+              "en": "For a scientific myth, once it has taken hold, dies hard: it always takes more effort to refute it than to spread it."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where did the 'ten bacteria for one cell' figure come from?",
+              "options": [
+                "A rough estimate from the early 1970s, repeated for decades",
+                "A precise count made in 2016",
+                "A study of red blood cells"
+              ],
+              "answer": "A rough estimate from the early 1970s, repeated for decades"
+            },
+            {
+              "q": "What ratio did the 2016 study find?",
+              "options": [
+                "About 1.3 bacteria per human cell",
+                "Ten bacteria per human cell",
+                "One bacterium per hundred human cells"
+              ],
+              "answer": "About 1.3 bacteria per human cell"
+            },
+            {
+              "q": "Most of our own cells are…",
+              "options": [
+                "red blood cells",
+                "nerve cells",
+                "skin cells"
+              ],
+              "answer": "red blood cells"
+            },
+            {
+              "q": "What lesson does Plume draw?",
+              "options": [
+                "Go back to the original source before repeating a figure",
+                "The microbiota does not matter",
+                "Scientists should never be trusted"
+              ],
+              "answer": "Go back to the original source before repeating a figure"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
