@@ -3,6 +3,17 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.7.0',
+    released: '2026-12-20 18:00',
+    title: 'Flashcards',
+    notes: [
+      'New Cards tab: every word from the lessons you finish becomes a flashcard. See one side, try to remember the other, flip, then tap Again, Hard, Good or Easy.',
+      'Memory levels: each card climbs from Level 1 to Level 5, then long-term memory. Reviews come back after 1, 3, 7, 16 and 35 days, then every few months. Forget one and it starts over.',
+      'Choose how many new cards a day (0 to 30) and which side shows first: French, English or a mix.',
+      'Add your own cards for words you meet outside the course.',
+    ],
+  },
+  {
     version: '0.6.0',
     released: '2026-12-20 12:00',
     title: 'The whole course',

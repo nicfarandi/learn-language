@@ -158,3 +158,13 @@ export function HeadphonesIcon({ size, color, off }: P & { off?: boolean }) {
     </Svg>
   );
 }
+
+/** Two stacked flashcards, for the Cards tab. */
+export function CardsIcon({ size, color }: P) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24">
+      <Rect x={7} y={3} width={14} height={17} rx={2.5} fill={color} opacity={0.45} />
+      <Rect x={3} y={5.5} width={14} height={16} rx={2.5} fill={color} />
+    </Svg>
+  );
+}

@@ -1,6 +1,6 @@
 # French course plan: zero to an excellent DELF A2
 
-36 units in four stages. Goal: **90+/100 on the DELF A2, every time** (see [GOAL.md](GOAL.md)).
+36 units in four stages. The rest of the course, B1 to C2, is planned in [LEVELS.md](LEVELS.md). Goal: **90+/100 on the DELF A2, every time** (see [GOAL.md](GOAL.md)).
 
 | Stage | Units | Level reached | Words (total) | Time at 30 min/day |
 | --- | --- | --- | --- | --- |

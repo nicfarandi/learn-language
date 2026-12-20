@@ -1,9 +1,9 @@
 import { Tabs } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { HomeIcon, BookIcon, PawIcon } from '../../src/components/Icons';
+import { HomeIcon, BookIcon, CardsIcon, PawIcon } from '../../src/components/Icons';
 import { fonts, sz, typography, usePalette } from '../../src/theme';
 
-/** Three tabs: Today (what to do now and the town), Words (everything learnt), Minou (progress and settings). */
+/** Four tabs: Today (what to do now and the town), Words (everything learnt), Cards (flashcards), Minou (progress and settings). */
 export default function TabsLayout() {
   const p = usePalette();
   // A fixed height replaces the one the tab bar works out itself, so add the system bar's inset back.
@@ -21,6 +21,7 @@ export default function TabsLayout() {
     >
       <Tabs.Screen name="index" options={{ title: 'Today', tabBarIcon: ({ color }) => <HomeIcon size={sz(24)} color={String(color)} /> }} />
       <Tabs.Screen name="words" options={{ title: 'Words', tabBarIcon: ({ color }) => <BookIcon size={sz(24)} color={String(color)} /> }} />
+      <Tabs.Screen name="cards" options={{ title: 'Cards', tabBarIcon: ({ color }) => <CardsIcon size={sz(24)} color={String(color)} /> }} />
       <Tabs.Screen name="minou" options={{ title: 'Minou', tabBarIcon: ({ color }) => <PawIcon size={sz(24)} color={String(color)} /> }} />
     </Tabs>
   );

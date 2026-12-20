@@ -1,5 +1,6 @@
 import * as SQLite from 'expo-sqlite';
 import { ACTIVITY_SCHEMA } from './activitySchema';
+import { FLASHCARDS_SCHEMA } from './flashcardsSchema';
 import { PROGRESS_SCHEMA } from './progressSchema';
 import { runMigrations } from './migrations';
 
@@ -19,7 +20,7 @@ let initPromise: Promise<void> | null = null;
 export function initDb(): Promise<void> {
   initPromise ??= (async () => {
     await db.execAsync('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON;');
-    await db.execAsync(CORE_SCHEMA + PROGRESS_SCHEMA + ACTIVITY_SCHEMA);
+    await db.execAsync(CORE_SCHEMA + PROGRESS_SCHEMA + ACTIVITY_SCHEMA + FLASHCARDS_SCHEMA);
     for (const [table, column, definition] of ADDED_COLUMNS) {
       const cols = await db.getAllAsync<{ name: string }>(`PRAGMA table_info(${table})`);
       if (!cols.some((c) => c.name === column)) {
