@@ -843,6 +843,498 @@
           "why": "u22-l4-n2"
         }
       ]
+    },
+    {
+      "id": "u22-l5",
+      "title": "More words: A strange evening",
+      "goal": "Tell a short story in order with connectors such as au début, pendant ce temps and finalement, and use se passer, se cacher and découvrir in the past.",
+      "notes": [
+        {
+          "id": "u22-l5-n1",
+          "title": "Connectors for a story",
+          "body": "Story connectors show when something happens and how the story moves on. **Au début** means *at first*, **pendant ce temps** means *meanwhile*, **finalement** means *in the end* and **en fait** means *actually*. **Heureusement** means *luckily*. Put a comma after the connector when it starts a sentence.",
+          "examples": [
+            {
+              "fr": "Au début, il n'a rien fait.",
+              "en": "At first, he did nothing."
+            },
+            {
+              "fr": "Pendant ce temps, le bruit continuait.",
+              "en": "Meanwhile, the noise went on."
+            },
+            {
+              "fr": "Finalement, Hugo a ouvert le placard.",
+              "en": "In the end, Hugo opened the cupboard."
+            }
+          ]
+        },
+        {
+          "id": "u22-l5-n2",
+          "title": "Reflexive verbs take être in the past",
+          "body": "Reflexive verbs such as **se cacher** and **se passer** use **être** in the past, and the past form agrees with the subject: *elle s'est cachée*. Most other verbs, such as **découvrir**, **raconter** and **allumer**, use **avoir**, and the past form does not change: *il a allumé*. In *Qu'est-ce qui s'est passé ?* the last word stays *passé*.",
+          "examples": [
+            {
+              "fr": "Qu'est-ce qui s'est passé ?",
+              "en": "What happened?"
+            },
+            {
+              "fr": "La souris s'est cachée derrière le frigo.",
+              "en": "The mouse hid behind the fridge."
+            },
+            {
+              "fr": "Il a allumé la lumière.",
+              "en": "He switched on the light."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u22-l5-w1",
+          "fr": "finalement",
+          "en": "in the end, finally",
+          "tip": "Finalement, Hugo a ouvert le placard = In the end, Hugo opened the cupboard."
+        },
+        {
+          "id": "u22-l5-w2",
+          "fr": "pendant ce temps",
+          "en": "meanwhile",
+          "tip": "Pendant ce temps, le bruit continuait = Meanwhile, the noise went on."
+        },
+        {
+          "id": "u22-l5-w3",
+          "fr": "au début",
+          "en": "at first, at the start",
+          "tip": "Au début, il n'a rien fait = At first, he did nothing."
+        },
+        {
+          "id": "u22-l5-w4",
+          "fr": "heureusement",
+          "en": "luckily",
+          "tip": "Heureusement, tout va bien = Luckily, everything is fine."
+        },
+        {
+          "id": "u22-l5-w5",
+          "fr": "en fait",
+          "en": "actually, in fact",
+          "tip": "En fait, c'était une souris = Actually, it was a mouse."
+        },
+        {
+          "id": "u22-l5-w6",
+          "fr": "raconter",
+          "en": "to tell (a story)",
+          "tip": "Minou a raconté la soirée = Minou told the story of the evening."
+        },
+        {
+          "id": "u22-l5-w7",
+          "fr": "se passer",
+          "en": "to happen",
+          "tip": "Qu'est-ce qui s'est passé ? = What happened?"
+        },
+        {
+          "id": "u22-l5-w8",
+          "fr": "se cacher",
+          "en": "to hide",
+          "tip": "La souris s'est cachée = The mouse hid."
+        },
+        {
+          "id": "u22-l5-w10",
+          "fr": "allumer",
+          "en": "to switch on, to light",
+          "tip": "Allumer la lumière = to switch on the light."
+        },
+        {
+          "id": "u22-l5-w11",
+          "fr": "la lumière",
+          "en": "light",
+          "tip": "Il a allumé la lumière = He switched on the light."
+        },
+        {
+          "id": "u22-l5-w12",
+          "fr": "miauler",
+          "en": "to meow",
+          "tip": "Le chat miaule = The cat meows."
+        },
+        {
+          "id": "u22-l5-w13",
+          "fr": "un fantôme",
+          "en": "ghost",
+          "tip": "C'est un fantôme ! = It's a ghost!"
+        },
+        {
+          "id": "u22-l5-w14",
+          "fr": "une souris",
+          "en": "mouse",
+          "tip": "Une petite souris = a small mouse."
+        },
+        {
+          "id": "u22-l5-w15",
+          "fr": "un cri",
+          "en": "cry, shout",
+          "tip": "Un petit cri = a small cry."
+        },
+        {
+          "id": "u22-l5-w16",
+          "fr": "mystérieux(euse)",
+          "en": "mysterious",
+          "tip": "Un bruit mystérieux = a mysterious noise."
+        },
+        {
+          "id": "u22-l5-w17",
+          "fr": "étrange",
+          "en": "strange, odd",
+          "tip": "Un bruit étrange = a strange noise. Same word for a man or a woman."
+        },
+        {
+          "id": "u22-l5-w18",
+          "fr": "le silence",
+          "en": "silence",
+          "tip": "Dans le silence = in the silence."
+        },
+        {
+          "id": "u22-l5-w19",
+          "fr": "bizarre",
+          "en": "odd, weird",
+          "tip": "Une soirée bizarre = a weird evening. Same word for a man or a woman."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u22-l5-s1",
+          "fr": "Finalement, Léa a ouvert la fenêtre.",
+          "en": "In the end, Léa opened the window.",
+          "note": "u22-l5-n1"
+        },
+        {
+          "id": "u22-l5-s2",
+          "fr": "Au début, le chat avait peur.",
+          "en": "At first, the cat was scared.",
+          "note": "u22-l5-n1"
+        },
+        {
+          "id": "u22-l5-s3",
+          "fr": "Pendant ce temps, Hugo prépare le café.",
+          "en": "Meanwhile, Hugo is making the coffee.",
+          "note": "u22-l5-n1"
+        },
+        {
+          "id": "u22-l5-s4",
+          "fr": "En fait, c'est très bien.",
+          "en": "Actually, it's very good.",
+          "note": "u22-l5-n1"
+        },
+        {
+          "id": "u22-l5-s5",
+          "fr": "Heureusement, il fait beau.",
+          "en": "Luckily, the weather is nice.",
+          "note": "u22-l5-n1"
+        },
+        {
+          "id": "u22-l5-s6",
+          "fr": "Qu'est-ce qui s'est passé, Basile ?",
+          "en": "What happened, Basile?",
+          "note": "u22-l5-n2"
+        },
+        {
+          "id": "u22-l5-s7",
+          "fr": "La souris s'est cachée derrière le frigo.",
+          "en": "The mouse hid behind the fridge.",
+          "note": "u22-l5-n2"
+        },
+        {
+          "id": "u22-l5-s8",
+          "fr": "Je me suis caché sous la table, monsieur.",
+          "en": "I hid under the table, sir.",
+          "note": "u22-l5-n2"
+        },
+        {
+          "id": "u22-l5-s9",
+          "fr": "Léa a découvert le chat dans le jardin.",
+          "en": "Léa found the cat in the garden.",
+          "note": "u22-l5-n2"
+        },
+        {
+          "id": "u22-l5-s10",
+          "fr": "Il a allumé la lumière de la cuisine.",
+          "en": "He switched on the kitchen light.",
+          "note": "u22-l5-n2"
+        },
+        {
+          "id": "u22-l5-s11",
+          "fr": "Le lendemain, Minou a raconté la soirée à Léa.",
+          "en": "The next day, Minou told Léa about the evening.",
+          "note": "u22-l5-n2"
+        },
+        {
+          "id": "u22-l5-s12",
+          "fr": "C'était une soirée bizarre, madame.",
+          "en": "It was an odd evening, madam."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u22-l5-g1",
+          "prompt": "___, le chat avait peur.",
+          "en": "At first, the cat was scared.",
+          "answer": "Au début",
+          "options": [
+            "Au début",
+            "En fait"
+          ],
+          "why": "u22-l5-n1"
+        },
+        {
+          "id": "u22-l5-g2",
+          "prompt": "Pendant ___, Hugo prépare le café.",
+          "en": "Meanwhile, Hugo is making the coffee.",
+          "answer": "ce temps",
+          "options": [
+            "ce temps",
+            "ce soir"
+          ],
+          "why": "u22-l5-n1"
+        },
+        {
+          "id": "u22-l5-g3",
+          "prompt": "___, c'était une souris.",
+          "en": "Actually, it was a mouse.",
+          "answer": "En fait",
+          "options": [
+            "En fait",
+            "Heureusement"
+          ],
+          "why": "u22-l5-n1"
+        },
+        {
+          "id": "u22-l5-g4",
+          "prompt": "Qu'est-ce qui s'___ passé ?",
+          "en": "What happened?",
+          "answer": "est",
+          "options": [
+            "est",
+            "a"
+          ],
+          "why": "u22-l5-n2"
+        },
+        {
+          "id": "u22-l5-g5",
+          "prompt": "La souris s'___ cachée derrière le frigo.",
+          "en": "The mouse hid behind the fridge.",
+          "answer": "est",
+          "options": [
+            "est",
+            "a"
+          ],
+          "why": "u22-l5-n2"
+        },
+        {
+          "id": "u22-l5-g6",
+          "prompt": "Il a ___ la lumière.",
+          "en": "He switched on the light.",
+          "answer": "allumé",
+          "options": [
+            "allumé",
+            "allumée"
+          ],
+          "why": "u22-l5-n2"
+        },
+        {
+          "id": "u22-l5-g7",
+          "prompt": "Léa a ___ une petite souris.",
+          "en": "Léa found a small mouse.",
+          "answer": "découvert",
+          "options": [
+            "découvert",
+            "découverte"
+          ],
+          "why": "u22-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u22-l5-v1",
+          "kind": "timeline",
+          "title": "How the evening unfolded",
+          "caption": "Read from left to right. Each step starts with a story connector.",
+          "points": [
+            {
+              "label": "Soudain",
+              "fr": "Soudain, Minou a entendu un bruit étrange.",
+              "en": "Suddenly, Minou heard a strange noise."
+            },
+            {
+              "label": "Au début",
+              "fr": "Au début, il n'a rien fait.",
+              "en": "At first, he did nothing."
+            },
+            {
+              "label": "Puis",
+              "fr": "Puis il a allumé la lumière.",
+              "en": "Then he switched on the light."
+            },
+            {
+              "label": "Pendant ce temps",
+              "fr": "Pendant ce temps, le bruit continuait.",
+              "en": "Meanwhile, the noise went on."
+            },
+            {
+              "label": "Finalement",
+              "fr": "Finalement, Hugo a ouvert le placard.",
+              "en": "In the end, Hugo opened the cupboard."
+            },
+            {
+              "label": "En fait",
+              "fr": "En fait, c'était une souris.",
+              "en": "Actually, it was a mouse."
+            },
+            {
+              "label": "Heureusement",
+              "fr": "Heureusement, tout va bien.",
+              "en": "Luckily, everything is fine."
+            },
+            {
+              "label": "Le lendemain",
+              "fr": "Le lendemain, Minou a raconté la soirée.",
+              "en": "The next day, Minou told everyone about the evening."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u22-l5-r1",
+          "kind": "story",
+          "title": "A strange evening",
+          "source": "Written for the course",
+          "intro": "On a quiet Saturday, Minou the cat is alone at home when a strange noise comes from the kitchen. The story is in the past tense, and the connectors show the order of events.",
+          "lines": [
+            {
+              "fr": "Samedi soir, Minou est resté à la maison.",
+              "en": "On Saturday evening, Minou stayed at home."
+            },
+            {
+              "fr": "Il était neuf heures, et il faisait nuit.",
+              "en": "It was nine o'clock, and it was dark."
+            },
+            {
+              "fr": "Soudain, Minou a entendu un bruit étrange dans la cuisine.",
+              "en": "Suddenly, Minou heard a strange noise in the kitchen."
+            },
+            {
+              "fr": "Dans le silence, c'était un bruit mystérieux.",
+              "en": "In the silence, it was a mysterious noise."
+            },
+            {
+              "fr": "Minou a pensé : c'est un fantôme !",
+              "en": "Minou thought: it's a ghost!"
+            },
+            {
+              "fr": "Il a eu très peur et il a miaulé très fort.",
+              "en": "He was very scared and he meowed very loudly."
+            },
+            {
+              "fr": "Au début, il n'a rien fait.",
+              "en": "At first, he did nothing."
+            },
+            {
+              "fr": "Puis il a allumé la lumière.",
+              "en": "Then he switched on the light."
+            },
+            {
+              "fr": "Pendant ce temps, le bruit continuait : boum, boum !",
+              "en": "Meanwhile, the noise went on: boom, boom!"
+            },
+            {
+              "fr": "Minou a ouvert la porte de la cuisine.",
+              "en": "Minou opened the kitchen door."
+            },
+            {
+              "fr": "Il n'y avait personne, mais un petit cri est sorti du placard.",
+              "en": "Nobody was there, but a small cry came out of the cupboard."
+            },
+            {
+              "fr": "Minou a téléphoné à Léa.",
+              "en": "Minou phoned Léa."
+            },
+            {
+              "fr": "Dix minutes plus tard, Léa est arrivée avec Hugo.",
+              "en": "Ten minutes later, Léa arrived with Hugo."
+            },
+            {
+              "fr": "« Qu'est-ce qui s'est passé, Minou ? » a demandé Léa.",
+              "en": "\"What happened, Minou?\" asked Léa."
+            },
+            {
+              "fr": "Finalement, Hugo a ouvert le placard.",
+              "en": "In the end, Hugo opened the cupboard."
+            },
+            {
+              "fr": "Léa a découvert une petite souris qui s'était cachée.",
+              "en": "Léa found a small mouse that had hidden."
+            },
+            {
+              "fr": "En fait, c'était la souris qui faisait tout ce bruit !",
+              "en": "Actually, it was the mouse making all that noise!"
+            },
+            {
+              "fr": "Minou, le grand chat, avait peur d'une souris !",
+              "en": "Minou, the big cat, was scared of a mouse!"
+            },
+            {
+              "fr": "Heureusement, tout va bien.",
+              "en": "Luckily, everything is fine."
+            },
+            {
+              "fr": "Hugo a pris une photo de Minou.",
+              "en": "Hugo took a photo of Minou."
+            },
+            {
+              "fr": "Le lendemain, Minou a raconté la soirée à Basile.",
+              "en": "The next day, Minou told Basile about the evening."
+            },
+            {
+              "fr": "Basile a donné du fromage à Minou.",
+              "en": "Basile gave Minou some cheese."
+            },
+            {
+              "fr": "C'était une soirée bizarre, mais une bonne soirée.",
+              "en": "It was a strange evening, but a good evening."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What was making the noise in the kitchen?",
+              "options": [
+                "A ghost",
+                "A mouse",
+                "Hugo",
+                "The wind"
+              ],
+              "answer": "A mouse"
+            },
+            {
+              "q": "Who opened the cupboard?",
+              "options": [
+                "Léa",
+                "Basile",
+                "Hugo",
+                "Minou"
+              ],
+              "answer": "Hugo"
+            },
+            {
+              "q": "What did Basile give Minou the next day?",
+              "options": [
+                "Some cheese",
+                "A cake",
+                "A bottle of milk",
+                "A fish"
+              ],
+              "answer": "Some cheese"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

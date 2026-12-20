@@ -58,7 +58,7 @@ def spoken(text):
 
 # Loanwords the voice would say the English or spelled-out way: respelled before recording. A text whose
 # respelling changes must have its clip deleted (assets/audio/<key>.m4a) to be recorded again.
-SAY = {'jean': 'djine', 'shampooing': 'champouin'}
+SAY = {'jean': 'djine', 'shampooing': 'champouin', 'camping': 'campigne'}
 
 
 def say(text):

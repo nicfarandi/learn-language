@@ -3,6 +3,16 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.12.0',
+    released: '2026-12-20 23:00',
+    title: 'More words, units 19–24',
+    notes: [
+      'Units 19 to 24 each get a new fifth lesson: verbs of change and the market, weekend outings, coming and going, story words, childhood and school, and breaks and mishaps.',
+      'Read Léa’s postcard from Lyon, a trip back from Bordeaux, Minou’s strange evening (who is making that noise?) and Plume’s very bad Saturday, and sing Au clair de la lune.',
+      'New pictures: the “être house” of verbs that use être in the past, a weekend timeline, then and now, and a timeline that shows when to use the imparfait and when the passé composé.',
+    ],
+  },
+  {
     version: '0.11.0',
     released: '2026-12-20 22:00',
     title: 'More words, units 13–18',

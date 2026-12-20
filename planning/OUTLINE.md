@@ -50,7 +50,7 @@ rule card on how to use them, sentences, gaps, and one extra.
 | 20 | Weekend activities in the past (le cinéma, la balade, le concert) | ✉️ A postcard home |
 | 21 | Movement and travel verbs (arriver, partir, monter, descendre, tomber) | 📊 timeline: the *être* verbs house |
 | 22 | Story connectors (d'abord, ensuite, puis, enfin, soudain, tout à coup) | 📖 A strange evening |
-| 23 | Childhood and school memories (la cour, la récré, le jouet, le maître) | ✒️ traditional: *Au clair de la lune* |
+| 23 | Childhood and school memories (la cour, la récré, le jouet, le maître) | 🎵 traditional: *Au clair de la lune* |
 | 24 | Accidents and surprises (casser, perdre, oublier, la panne, l'accident) | 📊 timeline: background vs event |
 | 25 | Gifts and favours (offrir, prêter, emprunter, rendre, le cadeau) | 💬 Choosing a birthday present |
 | 26 | Groceries and quantities (assez de, beaucoup de, un peu de, une tranche) | 🎵 original: *Au marché, j'en prends* |

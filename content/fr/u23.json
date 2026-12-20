@@ -823,6 +823,433 @@
           "why": "u23-l4-n2"
         }
       ]
+    },
+    {
+      "id": "u23-l5",
+      "title": "More words: childhood and school",
+      "goal": "Talk about your childhood and school days with new words for school, play and the past, and sing the old lullaby Au clair de la lune.",
+      "notes": [
+        {
+          "id": "u23-l5-n1",
+          "title": "À with a place or a game",
+          "body": "With a place or a game, **à** joins with the article: *à la* before a feminine word, *à l'* before a vowel, and **au** before a masculine word. So *à la récréation* (at break time), *à la cantine* (in the canteen) and *au jardin* (in the garden). For a game, use **jouer à** plus the article: *jouer à la marelle* (to play hopscotch), *jouer au football* (to play football).",
+          "examples": [
+            {
+              "fr": "À la récréation, je mangeais un bonbon.",
+              "en": "At break time, I used to eat a sweet."
+            },
+            {
+              "fr": "À la cantine, nous mangions des pâtes.",
+              "en": "In the canteen, we used to eat pasta."
+            },
+            {
+              "fr": "Nous jouions au football dans la cour.",
+              "en": "We used to play football in the playground."
+            }
+          ]
+        },
+        {
+          "id": "u23-l5-n2",
+          "title": "Le maître and la maîtresse",
+          "body": "In French primary school, children call their teacher **la maîtresse** (a woman) or **le maître** (a man). Both words keep the circumflex accent (î). They are the usual words for a primary teacher, while *le professeur* is used more often for older pupils. Use the article to show the gender, as with any noun.",
+          "examples": [
+            {
+              "fr": "Notre maître était très gentil.",
+              "en": "Our teacher was very kind."
+            },
+            {
+              "fr": "La maîtresse nous donnait une leçon chaque matin.",
+              "en": "The teacher used to give us a lesson every morning."
+            },
+            {
+              "fr": "Ma maîtresse s'appelait Madame Blanc.",
+              "en": "My teacher was called Madame Blanc."
+            }
+          ]
+        },
+        {
+          "id": "u23-l5-n3",
+          "title": "Reflexive verbs in the imparfait",
+          "body": "Reflexive verbs keep their pronoun (**me, te, se, nous, vous, se**) and change only the verb ending in the imparfait. *Se disputer* becomes *je me disputais*, *tu te disputais*, *nous nous disputions*. The pronoun goes before the verb, as in the present. The same rule works for *s'amuser*: *je m'amusais*.",
+          "examples": [
+            {
+              "fr": "Je me disputais avec mon frère chaque jour.",
+              "en": "I used to argue with my brother every day."
+            },
+            {
+              "fr": "Nous nous disputions souvent, mais nous étions amis.",
+              "en": "We often argued, but we were friends."
+            },
+            {
+              "fr": "Tu t'amusais à la récré, Paul ?",
+              "en": "Did you have fun at break time, Paul?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u23-l5-w1",
+          "fr": "la cour",
+          "en": "playground",
+          "tip": "Dans la cour = in the playground. Cour also means courtyard."
+        },
+        {
+          "id": "u23-l5-w2",
+          "fr": "la récréation",
+          "en": "break time",
+          "tip": "À la récréation = at break time. Short form: la récré."
+        },
+        {
+          "id": "u23-l5-w3",
+          "fr": "le jouet",
+          "en": "toy",
+          "tip": "Mon jouet = my toy. Les jouets = the toys."
+        },
+        {
+          "id": "u23-l5-w4",
+          "fr": "la poupée",
+          "en": "doll",
+          "tip": "Ma poupée s'appelait Lili = My doll was called Lili."
+        },
+        {
+          "id": "u23-l5-w5",
+          "fr": "le maître",
+          "en": "teacher (male, primary school)",
+          "tip": "Notre maître = our teacher (a man)."
+        },
+        {
+          "id": "u23-l5-w6",
+          "fr": "la maîtresse",
+          "en": "teacher (female, primary school)",
+          "tip": "La maîtresse = the teacher (a woman). Children use it for their teacher."
+        },
+        {
+          "id": "u23-l5-w7",
+          "fr": "la colonie de vacances",
+          "en": "holiday camp for children",
+          "tip": "En colonie de vacances = at a holiday camp. Say en, not à."
+        },
+        {
+          "id": "u23-l5-w8",
+          "fr": "le goûter",
+          "en": "afternoon snack",
+          "tip": "Le goûter is the snack children eat after school."
+        },
+        {
+          "id": "u23-l5-w9",
+          "fr": "la craie",
+          "en": "chalk",
+          "tip": "Écrire à la craie = to write in chalk."
+        },
+        {
+          "id": "u23-l5-w10",
+          "fr": "la leçon",
+          "en": "lesson",
+          "tip": "Donner une leçon = to give a lesson. Leçon is feminine."
+        },
+        {
+          "id": "u23-l5-w11",
+          "fr": "la balançoire",
+          "en": "swing",
+          "tip": "Une balançoire = a swing. Il y avait une balançoire = There was a swing."
+        },
+        {
+          "id": "u23-l5-w12",
+          "fr": "le bonbon",
+          "en": "sweet",
+          "tip": "Un bonbon = one sweet. Des bonbons = some sweets."
+        },
+        {
+          "id": "u23-l5-w13",
+          "fr": "la cantine",
+          "en": "school canteen",
+          "tip": "À la cantine = in the canteen."
+        },
+        {
+          "id": "u23-l5-w14",
+          "fr": "la punition",
+          "en": "punishment",
+          "tip": "Une punition = a punishment. Être puni = to be punished."
+        },
+        {
+          "id": "u23-l5-w15",
+          "fr": "la peluche",
+          "en": "soft toy",
+          "tip": "Une peluche = a cuddly toy, often an animal."
+        },
+        {
+          "id": "u23-l5-w16",
+          "fr": "le cerf-volant",
+          "en": "kite",
+          "tip": "Faire voler un cerf-volant = to fly a kite."
+        },
+        {
+          "id": "u23-l5-w17",
+          "fr": "la marelle",
+          "en": "hopscotch",
+          "tip": "Jouer à la marelle = to play hopscotch."
+        },
+        {
+          "id": "u23-l5-w18",
+          "fr": "se disputer",
+          "en": "to argue, to have a row",
+          "tip": "Nous nous disputions = we used to argue."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u23-l5-s1",
+          "fr": "Dans la cour, nous jouions à la marelle.",
+          "en": "In the playground, we used to play hopscotch.",
+          "note": "u23-l5-n1"
+        },
+        {
+          "id": "u23-l5-s2",
+          "fr": "À la récréation, je mangeais un bonbon.",
+          "en": "At break time, I used to eat a sweet.",
+          "note": "u23-l5-n1"
+        },
+        {
+          "id": "u23-l5-s3",
+          "fr": "J'avais un cerf-volant rouge.",
+          "en": "I had a red kite."
+        },
+        {
+          "id": "u23-l5-s4",
+          "fr": "Ma poupée s'appelait Lili.",
+          "en": "My doll was called Lili."
+        },
+        {
+          "id": "u23-l5-s5",
+          "fr": "Notre maître était très gentil.",
+          "en": "Our teacher was very kind.",
+          "note": "u23-l5-n2"
+        },
+        {
+          "id": "u23-l5-s6",
+          "fr": "La maîtresse nous donnait une leçon chaque matin.",
+          "en": "The teacher used to give us a lesson every morning.",
+          "note": "u23-l5-n2"
+        },
+        {
+          "id": "u23-l5-s7",
+          "fr": "À la cantine, nous mangions des pâtes.",
+          "en": "In the canteen, we used to eat pasta.",
+          "note": "u23-l5-n1"
+        },
+        {
+          "id": "u23-l5-s8",
+          "fr": "Le goûter était toujours le meilleur moment.",
+          "en": "Snack time was always the best moment."
+        },
+        {
+          "id": "u23-l5-s9",
+          "fr": "Nous nous disputions souvent, mais nous étions amis.",
+          "en": "We often argued, but we were friends.",
+          "note": "u23-l5-n3"
+        },
+        {
+          "id": "u23-l5-s10",
+          "fr": "Je me disputais avec mon frère chaque jour.",
+          "en": "I used to argue with my brother every day.",
+          "note": "u23-l5-n3"
+        },
+        {
+          "id": "u23-l5-s11",
+          "fr": "Il y avait une balançoire dans le jardin.",
+          "en": "There was a swing in the garden."
+        },
+        {
+          "id": "u23-l5-s12",
+          "fr": "L'été, j'allais en colonie de vacances.",
+          "en": "In the summer, I went to a holiday camp."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u23-l5-g1",
+          "prompt": "À ___ récréation, je mangeais un bonbon.",
+          "en": "At break time, I used to eat a sweet.",
+          "answer": "la",
+          "options": [
+            "la",
+            "le"
+          ],
+          "why": "u23-l5-n1"
+        },
+        {
+          "id": "u23-l5-g2",
+          "prompt": "Nous mangions à ___ cantine.",
+          "en": "We used to eat in the canteen.",
+          "answer": "la",
+          "options": [
+            "la",
+            "le"
+          ],
+          "why": "u23-l5-n1"
+        },
+        {
+          "id": "u23-l5-g3",
+          "prompt": "Notre ___ était très gentil.",
+          "en": "Our teacher was very kind.",
+          "answer": "maître",
+          "options": [
+            "maître",
+            "maîtresse"
+          ],
+          "why": "u23-l5-n2"
+        },
+        {
+          "id": "u23-l5-g4",
+          "prompt": "La ___ nous donnait une leçon.",
+          "en": "The teacher used to give us a lesson.",
+          "answer": "maîtresse",
+          "options": [
+            "maîtresse",
+            "maître"
+          ],
+          "why": "u23-l5-n2"
+        },
+        {
+          "id": "u23-l5-g5",
+          "prompt": "Je me ___ avec mon frère chaque jour.",
+          "en": "I used to argue with my brother every day.",
+          "answer": "disputais",
+          "options": [
+            "disputais",
+            "disputé"
+          ],
+          "why": "u23-l5-n3"
+        },
+        {
+          "id": "u23-l5-g6",
+          "prompt": "Nous jouions ___ football dans la cour.",
+          "en": "We used to play football in the playground.",
+          "answer": "au",
+          "options": [
+            "au",
+            "à la"
+          ],
+          "why": "u23-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u23-l5-v1",
+          "kind": "table",
+          "title": "Then and now",
+          "caption": "The imparfait tells what used to be; the present tells what is true now.",
+          "head": [
+            "Topic",
+            "Quand j'étais petit(e)…",
+            "Maintenant…"
+          ],
+          "rows": [
+            [
+              "Le trajet",
+              "J'allais à l'école à pied.",
+              "Je vais au bureau en voiture."
+            ],
+            [
+              "La récré",
+              "Je jouais dans la cour.",
+              "Je prends un café avec mes collègues."
+            ],
+            [
+              "Le goûter",
+              "Je mangeais un bonbon.",
+              "Je mange un fruit."
+            ],
+            [
+              "Mes jouets",
+              "J'avais une poupée et une peluche.",
+              "J'ai un ordinateur portable."
+            ],
+            [
+              "Le soir",
+              "Je me couchais à huit heures.",
+              "Je me couche tard."
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u23-l5-r1",
+          "kind": "song",
+          "title": "Au clair de la lune",
+          "source": "Traditional French song, 18th century",
+          "intro": "French children learn this old song early, often at school, and many know it by heart. A friend called Pierrot is asked for help by moonlight: a pen to write, and a door to open.",
+          "lines": [
+            {
+              "fr": "Au clair de la lune,",
+              "en": "By the light of the moon,"
+            },
+            {
+              "fr": "Mon ami Pierrot,",
+              "en": "My friend Pierrot,"
+            },
+            {
+              "fr": "Prête-moi ta plume",
+              "en": "Lend me your pen"
+            },
+            {
+              "fr": "Pour écrire un mot.",
+              "en": "To write a word."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Ma chandelle est morte,",
+              "en": "My candle has gone out,"
+            },
+            {
+              "fr": "Je n'ai plus de feu ;",
+              "en": "I have no more fire;"
+            },
+            {
+              "fr": "Ouvre-moi ta porte,",
+              "en": "Open your door to me,"
+            },
+            {
+              "fr": "Pour l'amour de Dieu.",
+              "en": "For the love of God."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does the speaker ask Pierrot for?",
+              "options": [
+                "His pen, to write a word",
+                "His bike, to ride home",
+                "His coat, against the cold"
+              ],
+              "answer": "His pen, to write a word"
+            },
+            {
+              "q": "What has happened to the speaker's candle?",
+              "options": [
+                "It has gone out",
+                "It is being lit",
+                "It is too big"
+              ],
+              "answer": "It has gone out"
+            },
+            {
+              "q": "What does the speaker finally ask Pierrot to do?",
+              "options": [
+                "Open the door",
+                "Sing a song",
+                "Turn off the moon"
+              ],
+              "answer": "Open the door"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
