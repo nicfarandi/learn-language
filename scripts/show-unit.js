@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* global __dirname */
 // Prints the French of a unit compactly, for review: words, note examples, sentences, gaps, readings, visuals.
 // Usage: node scripts/show-unit.js 36 [lesson number]
 const fs = require('fs');

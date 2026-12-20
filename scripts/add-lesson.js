@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* global __dirname */
 // Appends a drafted lesson (content/fr/drafts/uNN-lK.json, one Lesson object) to its unit file, then deletes
 // the draft. Usage: node scripts/add-lesson.js content/fr/drafts/u04-l5.json
 const fs = require('fs');
