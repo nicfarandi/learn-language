@@ -1,0 +1,1926 @@
+{
+  "id": "u103",
+  "number": 103,
+  "title": "Arts and heritage",
+  "summary": "Describe a painting, tell Romanesque from Gothic, review a film like a critic, talk about protecting heritage, and follow the story of the Impressionists.",
+  "canDo": [
+    "I can describe a painting: its composition, technique, light and colours.",
+    "I can describe a building and tell Romanesque from Gothic architecture.",
+    "I can review a film with nuance, using the vocabulary of the camera and of criticism.",
+    "I can explain how heritage is protected and passed on, and tell the story of the Impressionists."
+  ],
+  "lessons": [
+    {
+      "id": "u103-l1",
+      "title": "Painting",
+      "goal": "Je peux décrire un tableau : sa composition, sa technique, sa lumière et ses couleurs.",
+      "notes": [
+        {
+          "id": "u103-l1-n1",
+          "title": "Décrire un tableau : de l'ensemble au détail",
+          "body": "Pour décrire un tableau, on part de l'ensemble : le genre (**portrait**, paysage, nature morte), puis la **composition**. On situe ensuite chaque élément : **au premier plan**, à l'arrière-plan, au centre, en haut à gauche. Les verbes utiles sont *représenter*, *on distingue*, *on aperçoit*, *se détacher sur*. In short: start with the genre and the composition, then place each element (au premier plan, à l'arrière-plan) with verbs like on distingue and se détacher sur.",
+          "examples": [
+            {
+              "fr": "Au premier plan, une jeune femme lit une lettre près d'une fenêtre.",
+              "en": "In the foreground, a young woman is reading a letter by a window."
+            },
+            {
+              "fr": "La composition est construite autour d'une diagonale.",
+              "en": "The composition is built around a diagonal."
+            },
+            {
+              "fr": "Le visage se détache sur un fond sombre.",
+              "en": "The face stands out against a dark background."
+            }
+          ]
+        },
+        {
+          "id": "u103-l1-n2",
+          "title": "Techniques et matériaux",
+          "body": "La **peinture à l'huile** sèche lentement et permet de travailler la **matière** ; l'**aquarelle**, plus légère, joue sur la transparence. Avant l'œuvre finale, le peintre fait souvent un **croquis**, dessin rapide, puis une **esquisse** plus travaillée. Le **trait** peut être précis ou nerveux. Une peinture **figurative** représente le réel ; une peinture abstraite, non. In short: oil paint versus watercolour, from croquis to esquisse to the finished work; figurative painting shows the real world.",
+          "examples": [
+            {
+              "fr": "Le peintre a posé sa toile sur le chevalet et préparé sa palette.",
+              "en": "The painter put the canvas on the easel and got the palette ready."
+            },
+            {
+              "fr": "Cette esquisse au crayon prépare un grand tableau d'histoire.",
+              "en": "This pencil study is the groundwork for a large history painting."
+            },
+            {
+              "fr": "L'aquarelle convient bien aux paysages de brume.",
+              "en": "Watercolour suits misty landscapes well."
+            }
+          ]
+        },
+        {
+          "id": "u103-l1-n3",
+          "title": "Parler de la lumière et des couleurs",
+          "body": "Le **clair-obscur** oppose violemment l'ombre et la lumière : Caravage et Georges de La Tour en sont les maîtres. On parle de couleurs chaudes (rouge, orange) ou froides (bleu, vert), de **teintes**, de **dégradés**, de **contrastes**. Quand les contours s'**estompent**, l'image devient **floue**, comme dans la brume. In short: clair-obscur opposes light and shadow; talk about warm or cold colours, teintes, dégradés and contrastes; estomper means to soften the outlines.",
+          "examples": [
+            {
+              "fr": "Chez Georges de La Tour, une simple bougie éclaire tout le tableau.",
+              "en": "In Georges de La Tour's paintings, a single candle lights up the whole picture."
+            },
+            {
+              "fr": "Le ciel passe du rose à l'orange dans un dégradé très doux.",
+              "en": "The sky moves from pink to orange in a very soft gradation."
+            },
+            {
+              "fr": "Dans le lointain, les collines s'estompent dans la brume.",
+              "en": "In the distance, the hills fade into the mist."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u103-l1-w1",
+          "fr": "le chevalet",
+          "en": "easel"
+        },
+        {
+          "id": "u103-l1-w2",
+          "fr": "la palette",
+          "en": "palette",
+          "tip": "Aussi : l'ensemble des couleurs d'un peintre."
+        },
+        {
+          "id": "u103-l1-w3",
+          "fr": "la peinture à l'huile",
+          "en": "oil painting"
+        },
+        {
+          "id": "u103-l1-w4",
+          "fr": "l'aquarelle",
+          "en": "watercolour",
+          "tip": "Féminin. Une peinture à l'eau, légère et transparente."
+        },
+        {
+          "id": "u103-l1-w5",
+          "fr": "le croquis",
+          "en": "rough sketch",
+          "tip": "Un dessin rapide, pris sur le vif."
+        },
+        {
+          "id": "u103-l1-w6",
+          "fr": "l'esquisse",
+          "en": "preliminary sketch, study",
+          "tip": "Féminin. Le premier état d'une œuvre."
+        },
+        {
+          "id": "u103-l1-w7",
+          "fr": "le portrait",
+          "en": "portrait"
+        },
+        {
+          "id": "u103-l1-w8",
+          "fr": "figuratif / figurative",
+          "en": "figurative",
+          "tip": "Contraire : abstrait."
+        },
+        {
+          "id": "u103-l1-w9",
+          "fr": "le premier plan",
+          "en": "foreground",
+          "tip": "Au premier plan = in the foreground."
+        },
+        {
+          "id": "u103-l1-w10",
+          "fr": "le clair-obscur",
+          "en": "chiaroscuro",
+          "tip": "Le contraste fort entre l'ombre et la lumière."
+        },
+        {
+          "id": "u103-l1-w11",
+          "fr": "le contraste",
+          "en": "contrast"
+        },
+        {
+          "id": "u103-l1-w12",
+          "fr": "la composition",
+          "en": "composition, layout",
+          "tip": "La façon dont les éléments sont placés."
+        },
+        {
+          "id": "u103-l1-w13",
+          "fr": "le trait",
+          "en": "line, stroke",
+          "tip": "Un trait fin, un trait épais."
+        },
+        {
+          "id": "u103-l1-w14",
+          "fr": "la matière",
+          "en": "texture, thickness of paint",
+          "tip": "Une peinture riche en matière."
+        },
+        {
+          "id": "u103-l1-w15",
+          "fr": "flou(e)",
+          "en": "blurred, hazy"
+        },
+        {
+          "id": "u103-l1-w16",
+          "fr": "la teinte",
+          "en": "shade, hue"
+        },
+        {
+          "id": "u103-l1-w17",
+          "fr": "le pigment",
+          "en": "pigment"
+        },
+        {
+          "id": "u103-l1-w18",
+          "fr": "le dégradé",
+          "en": "gradation, shading",
+          "tip": "Un dégradé de bleus."
+        },
+        {
+          "id": "u103-l1-w19",
+          "fr": "estomper",
+          "en": "to soften, to blur",
+          "tip": "Les contours s'estompent dans la brume."
+        },
+        {
+          "id": "u103-l1-w20",
+          "fr": "le mouvement artistique",
+          "en": "art movement"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u103-l1-s1",
+          "fr": "Au premier plan, une jeune femme lit une lettre près d'une fenêtre.",
+          "en": "In the foreground, a young woman is reading a letter by a window.",
+          "note": "u103-l1-n1"
+        },
+        {
+          "id": "u103-l1-s2",
+          "fr": "La composition est construite autour d'une diagonale.",
+          "en": "The composition is built around a diagonal.",
+          "note": "u103-l1-n1"
+        },
+        {
+          "id": "u103-l1-s3",
+          "fr": "Le visage se détache sur un fond sombre.",
+          "en": "The face stands out against a dark background.",
+          "note": "u103-l1-n1"
+        },
+        {
+          "id": "u103-l1-s4",
+          "fr": "Ce portrait de femme est l'un des plus célèbres du musée.",
+          "en": "This portrait of a woman is one of the most famous in the museum.",
+          "note": "u103-l1-n1"
+        },
+        {
+          "id": "u103-l1-s5",
+          "fr": "Le peintre a posé sa toile sur le chevalet et préparé sa palette.",
+          "en": "The painter put the canvas on the easel and got the palette ready.",
+          "note": "u103-l1-n2"
+        },
+        {
+          "id": "u103-l1-s6",
+          "fr": "Cette esquisse au crayon prépare un grand tableau d'histoire.",
+          "en": "This pencil study is the groundwork for a large history painting.",
+          "note": "u103-l1-n2"
+        },
+        {
+          "id": "u103-l1-s7",
+          "fr": "Dans ses carnets, Capucine fait des croquis de tous les passants.",
+          "en": "In her notebooks, Capucine makes quick sketches of everyone passing by.",
+          "note": "u103-l1-n2"
+        },
+        {
+          "id": "u103-l1-s8",
+          "fr": "La peinture à l'huile permet des couches épaisses, riches en matière.",
+          "en": "Oil paint allows thick layers, rich in texture.",
+          "note": "u103-l1-n2"
+        },
+        {
+          "id": "u103-l1-s9",
+          "fr": "Chez Georges de La Tour, une simple bougie éclaire tout le tableau.",
+          "en": "In Georges de La Tour's paintings, a single candle lights up the whole picture.",
+          "note": "u103-l1-n3"
+        },
+        {
+          "id": "u103-l1-s10",
+          "fr": "Le ciel passe du rose à l'orange dans un dégradé très doux.",
+          "en": "The sky moves from pink to orange in a very soft gradation.",
+          "note": "u103-l1-n3"
+        },
+        {
+          "id": "u103-l1-s11",
+          "fr": "Ce bleu intense vient d'un pigment autrefois plus cher que l'or.",
+          "en": "This intense blue comes from a pigment that was once more expensive than gold.",
+          "note": "u103-l1-n3"
+        },
+        {
+          "id": "u103-l1-s12",
+          "fr": "Le contraste entre les teintes chaudes et froides donne de la profondeur.",
+          "en": "The contrast between warm and cold shades gives depth.",
+          "note": "u103-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u103-l1-g1",
+          "prompt": "___ premier plan, une jeune femme lit une lettre.",
+          "en": "In the foreground, a young woman is reading a letter.",
+          "answer": "Au",
+          "options": [
+            "Au",
+            "Le",
+            "À"
+          ],
+          "why": "u103-l1-n1"
+        },
+        {
+          "id": "u103-l1-g2",
+          "prompt": "Le visage se ___ sur un fond sombre.",
+          "en": "The face stands out against a dark background.",
+          "answer": "détache",
+          "options": [
+            "détache",
+            "détaché",
+            "détacher"
+          ],
+          "why": "u103-l1-n1"
+        },
+        {
+          "id": "u103-l1-g3",
+          "prompt": "Le peintre a posé sa toile sur le ___.",
+          "en": "The painter put the canvas on the easel.",
+          "answer": "chevalet",
+          "options": [
+            "chevalet",
+            "chevalets",
+            "chevalée"
+          ],
+          "why": "u103-l1-n2"
+        },
+        {
+          "id": "u103-l1-g4",
+          "prompt": "Cette ___ au crayon prépare un grand tableau.",
+          "en": "This pencil study is the groundwork for a large painting.",
+          "answer": "esquisse",
+          "options": [
+            "esquisse",
+            "esquissé",
+            "esquisser"
+          ],
+          "why": "u103-l1-n2"
+        },
+        {
+          "id": "u103-l1-g5",
+          "prompt": "Chez La Tour, le ___ oppose l'ombre et la lumière.",
+          "en": "In La Tour's work, chiaroscuro sets shadow against light.",
+          "answer": "clair-obscur",
+          "options": [
+            "clair-obscur",
+            "clair-obscure",
+            "clairs-obscur"
+          ],
+          "why": "u103-l1-n3"
+        },
+        {
+          "id": "u103-l1-g6",
+          "prompt": "Le ciel passe du rose à l'orange dans un ___ très doux.",
+          "en": "The sky moves from pink to orange in a very soft gradation.",
+          "answer": "dégradé",
+          "options": [
+            "dégradé",
+            "dégradée",
+            "dégrader"
+          ],
+          "why": "u103-l1-n3"
+        },
+        {
+          "id": "u103-l1-g7",
+          "prompt": "Au loin, les collines s'___ dans la brume.",
+          "en": "In the distance, the hills fade into the mist.",
+          "answer": "estompent",
+          "options": [
+            "estompent",
+            "estompe",
+            "estomper"
+          ],
+          "why": "u103-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u103-l1-v1",
+          "kind": "timeline",
+          "title": "French painting: the great movements",
+          "caption": "Dates are landmarks: each movement grew over several years.",
+          "points": [
+            {
+              "label": "XVIIe s.",
+              "fr": "Le classicisme : ordre, mesure, sujets antiques (Poussin).",
+              "en": "Classicism: order, balance, subjects from antiquity (Poussin)."
+            },
+            {
+              "label": "1830",
+              "fr": "Le romantisme : Delacroix peint La Liberté guidant le peuple.",
+              "en": "Romanticism: Delacroix paints Liberty Leading the People."
+            },
+            {
+              "label": "vers 1850",
+              "fr": "Le réalisme : Courbet peint la vie ordinaire.",
+              "en": "Realism: Courbet paints ordinary life."
+            },
+            {
+              "label": "1874",
+              "fr": "L'impressionnisme : première exposition du groupe.",
+              "en": "Impressionism: the group's first exhibition."
+            },
+            {
+              "label": "1905",
+              "fr": "Le fauvisme : Matisse et ses couleurs violentes.",
+              "en": "Fauvism: Matisse and his violent colours."
+            },
+            {
+              "label": "1907",
+              "fr": "Le cubisme : Picasso peint Les Demoiselles d'Avignon.",
+              "en": "Cubism: Picasso paints Les Demoiselles d'Avignon."
+            },
+            {
+              "label": "1924",
+              "fr": "Le surréalisme : André Breton publie son manifeste.",
+              "en": "Surrealism: André Breton publishes his manifesto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u103-l2",
+      "title": "Architecture",
+      "goal": "Je peux décrire un édifice, distinguer le roman du gothique et parler de l'architecture moderne.",
+      "notes": [
+        {
+          "id": "u103-l2-n1",
+          "title": "Roman ou gothique ?",
+          "body": "L'art **roman** (XIe–XIIe siècles) construit des églises aux murs épais, aux petites fenêtres, avec des arcs en plein cintre, c'est-à-dire en demi-cercle. L'art **gothique** naît en Île-de-France vers 1140, avec l'abbatiale de Saint-Denis : l'arc brisé et les **arcs-boutants** permettent de monter plus haut et d'ouvrir les murs à la lumière des **vitraux** et des **rosaces**. In short: Romanesque means thick walls and round arches; Gothic, born around 1140, uses pointed arches and flying buttresses to let in light through stained glass.",
+          "examples": [
+            {
+              "fr": "Les églises romanes sont souvent sombres et massives.",
+              "en": "Romanesque churches are often dark and massive."
+            },
+            {
+              "fr": "Grâce aux arcs-boutants, les murs gothiques peuvent s'ouvrir à la lumière.",
+              "en": "Thanks to flying buttresses, Gothic walls can open up to the light."
+            },
+            {
+              "fr": "Le soleil traverse les vitraux et colore la nef de bleu et de rouge.",
+              "en": "The sun shines through the stained glass and colours the nave blue and red."
+            }
+          ]
+        },
+        {
+          "id": "u103-l2-n2",
+          "title": "Notre-Dame de Paris",
+          "body": "Commencée en 1163, Notre-Dame de Paris est un chef-d'œuvre du gothique. Au XIXe siècle, l'architecte Viollet-le-Duc la restaure et lui ajoute une **flèche** et de nombreuses chimères à côté des **gargouilles**. Le 15 avril 2019, un incendie détruit la flèche et la **charpente** médiévale, surnommée « la forêt ». Après cinq ans de travaux, la cathédrale rouvre en décembre 2024. In short: Notre-Dame was begun in 1163; Viollet-le-Duc added the spire in the 19th century; the 2019 fire destroyed the spire and the roof timbers, and the cathedral reopened in December 2024.",
+          "examples": [
+            {
+              "fr": "En 2019, la flèche de Notre-Dame s'est effondrée sous les yeux du monde entier.",
+              "en": "In 2019, the spire of Notre-Dame collapsed before the eyes of the whole world."
+            },
+            {
+              "fr": "La charpente de chêne était surnommée « la forêt ».",
+              "en": "The oak roof frame was nicknamed \"the forest\"."
+            },
+            {
+              "fr": "Des milliers de visiteurs attendaient sur le parvis le jour de la réouverture.",
+              "en": "Thousands of visitors were waiting on the forecourt on the day it reopened."
+            }
+          ]
+        },
+        {
+          "id": "u103-l2-n3",
+          "title": "Du fer au béton",
+          "body": "Sous Napoléon III, le préfet Haussmann transforme Paris : larges boulevards, **immeubles haussmanniens** en pierre, balcons au deuxième et au cinquième étage. Le fer et le verre permettent les grandes **verrières** des gares, puis la tour Eiffel (1889). Au XXe siècle, le **béton armé** libère les architectes : Le Corbusier construit la villa Savoye (1931), au style **épuré**, sans **ornement**. In short: Haussmann rebuilt Paris with stone apartment blocks; iron and glass gave station roofs and the Eiffel Tower; reinforced concrete led to the clean lines of Le Corbusier.",
+          "examples": [
+            {
+              "fr": "Les immeubles haussmanniens ont souvent un balcon filant au cinquième étage.",
+              "en": "Haussmann-style buildings often have a continuous balcony on the fifth floor."
+            },
+            {
+              "fr": "La gare est couverte d'une immense verrière.",
+              "en": "The station is covered by a huge glass roof."
+            },
+            {
+              "fr": "Le Corbusier a fait du béton armé un matériau noble.",
+              "en": "Le Corbusier turned reinforced concrete into a noble material."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u103-l2-w1",
+          "fr": "l'édifice",
+          "en": "building, edifice",
+          "tip": "Masculin. Un grand bâtiment, souvent public."
+        },
+        {
+          "id": "u103-l2-w2",
+          "fr": "le château fort",
+          "en": "fortified castle",
+          "tip": "Pluriel : des châteaux forts."
+        },
+        {
+          "id": "u103-l2-w3",
+          "fr": "roman(e)",
+          "en": "Romanesque",
+          "tip": "Aussi : un roman = a novel."
+        },
+        {
+          "id": "u103-l2-w4",
+          "fr": "gothique",
+          "en": "Gothic",
+          "tip": "Même forme au masculin et au féminin."
+        },
+        {
+          "id": "u103-l2-w5",
+          "fr": "la nef",
+          "en": "nave",
+          "tip": "La partie centrale d'une église."
+        },
+        {
+          "id": "u103-l2-w6",
+          "fr": "le chœur",
+          "en": "choir, chancel",
+          "tip": "Prononcé comme cœur."
+        },
+        {
+          "id": "u103-l2-w7",
+          "fr": "la voûte",
+          "en": "vault",
+          "tip": "Le plafond en arc d'une église."
+        },
+        {
+          "id": "u103-l2-w8",
+          "fr": "la colonne",
+          "en": "column"
+        },
+        {
+          "id": "u103-l2-w9",
+          "fr": "l'arc-boutant",
+          "en": "flying buttress",
+          "tip": "Masculin. Pluriel : des arcs-boutants."
+        },
+        {
+          "id": "u103-l2-w10",
+          "fr": "le vitrail",
+          "en": "stained-glass window",
+          "tip": "Pluriel irrégulier : des vitraux."
+        },
+        {
+          "id": "u103-l2-w11",
+          "fr": "la rosace",
+          "en": "rose window"
+        },
+        {
+          "id": "u103-l2-w12",
+          "fr": "la gargouille",
+          "en": "gargoyle",
+          "tip": "Elle évacue l'eau de pluie du toit."
+        },
+        {
+          "id": "u103-l2-w13",
+          "fr": "la flèche",
+          "en": "spire",
+          "tip": "Aussi : arrow."
+        },
+        {
+          "id": "u103-l2-w14",
+          "fr": "le parvis",
+          "en": "forecourt, square in front of a church"
+        },
+        {
+          "id": "u103-l2-w15",
+          "fr": "la charpente",
+          "en": "roof timbers, framework"
+        },
+        {
+          "id": "u103-l2-w16",
+          "fr": "l'ornement",
+          "en": "ornament, decoration",
+          "tip": "Masculin."
+        },
+        {
+          "id": "u103-l2-w17",
+          "fr": "l'immeuble haussmannien",
+          "en": "Haussmann-style apartment building",
+          "tip": "Masculin. Du baron Haussmann, préfet de Paris."
+        },
+        {
+          "id": "u103-l2-w18",
+          "fr": "la verrière",
+          "en": "glass roof"
+        },
+        {
+          "id": "u103-l2-w19",
+          "fr": "le béton armé",
+          "en": "reinforced concrete"
+        },
+        {
+          "id": "u103-l2-w20",
+          "fr": "épuré(e)",
+          "en": "pared-down, clean-lined",
+          "tip": "Un style épuré, sans ornement."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u103-l2-s1",
+          "fr": "Les églises romanes sont souvent sombres et massives.",
+          "en": "Romanesque churches are often dark and massive.",
+          "note": "u103-l2-n1"
+        },
+        {
+          "id": "u103-l2-s2",
+          "fr": "Grâce aux arcs-boutants, les murs gothiques peuvent s'ouvrir à la lumière.",
+          "en": "Thanks to flying buttresses, Gothic walls can open up to the light.",
+          "note": "u103-l2-n1"
+        },
+        {
+          "id": "u103-l2-s3",
+          "fr": "Le soleil traverse les vitraux et colore la nef de bleu et de rouge.",
+          "en": "The sun shines through the stained glass and colours the nave blue and red.",
+          "note": "u103-l2-n1"
+        },
+        {
+          "id": "u103-l2-s4",
+          "fr": "Au-dessus du portail, une grande rosace éclaire la nef.",
+          "en": "Above the main doorway, a large rose window lights up the nave.",
+          "note": "u103-l2-n1"
+        },
+        {
+          "id": "u103-l2-s5",
+          "fr": "Les colonnes soutiennent une voûte de plus de trente mètres de haut.",
+          "en": "The columns hold up a vault more than thirty metres high.",
+          "note": "u103-l2-n1"
+        },
+        {
+          "id": "u103-l2-s6",
+          "fr": "En 2019, la flèche de Notre-Dame s'est effondrée sous les yeux du monde entier.",
+          "en": "In 2019, the spire of Notre-Dame collapsed before the eyes of the whole world.",
+          "note": "u103-l2-n2"
+        },
+        {
+          "id": "u103-l2-s7",
+          "fr": "Les gargouilles évacuent l'eau de pluie loin des murs.",
+          "en": "The gargoyles carry rainwater away from the walls.",
+          "note": "u103-l2-n2"
+        },
+        {
+          "id": "u103-l2-s8",
+          "fr": "Des milliers de visiteurs attendaient sur le parvis le jour de la réouverture.",
+          "en": "Thousands of visitors were waiting on the forecourt on the day it reopened.",
+          "note": "u103-l2-n2"
+        },
+        {
+          "id": "u103-l2-s9",
+          "fr": "Ce château fort du XIIIe siècle domine toute la vallée.",
+          "en": "This thirteenth-century castle towers over the whole valley."
+        },
+        {
+          "id": "u103-l2-s10",
+          "fr": "Les immeubles haussmanniens ont souvent un balcon filant au cinquième étage.",
+          "en": "Haussmann-style buildings often have a continuous balcony on the fifth floor.",
+          "note": "u103-l2-n3"
+        },
+        {
+          "id": "u103-l2-s11",
+          "fr": "Le Corbusier a fait du béton armé un matériau noble.",
+          "en": "Le Corbusier turned reinforced concrete into a noble material.",
+          "note": "u103-l2-n3"
+        },
+        {
+          "id": "u103-l2-s12",
+          "fr": "Ce musée moderne est un édifice épuré, sans le moindre ornement.",
+          "en": "This modern museum is a clean-lined building without the slightest decoration.",
+          "note": "u103-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u103-l2-g1",
+          "prompt": "Grâce aux ___, les murs gothiques s'ouvrent à la lumière.",
+          "en": "Thanks to flying buttresses, Gothic walls open up to the light.",
+          "answer": "arcs-boutants",
+          "options": [
+            "arcs-boutants",
+            "arc-boutants",
+            "arcs-boutant"
+          ],
+          "why": "u103-l2-n1"
+        },
+        {
+          "id": "u103-l2-g2",
+          "prompt": "Le soleil traverse les ___ et colore la nef.",
+          "en": "The sun shines through the stained glass and colours the nave.",
+          "answer": "vitraux",
+          "options": [
+            "vitraux",
+            "vitrails",
+            "vitrais"
+          ],
+          "why": "u103-l2-n1"
+        },
+        {
+          "id": "u103-l2-g3",
+          "prompt": "Les églises ___ sont souvent sombres et massives.",
+          "en": "Romanesque churches are often dark and massive.",
+          "answer": "romanes",
+          "options": [
+            "romanes",
+            "romans",
+            "romanées"
+          ],
+          "why": "u103-l2-n1"
+        },
+        {
+          "id": "u103-l2-g4",
+          "prompt": "Des milliers de visiteurs attendaient sur le ___.",
+          "en": "Thousands of visitors were waiting on the forecourt.",
+          "answer": "parvis",
+          "options": [
+            "parvis",
+            "parvi",
+            "parvie"
+          ],
+          "why": "u103-l2-n2"
+        },
+        {
+          "id": "u103-l2-g5",
+          "prompt": "L'incendie a détruit la ___ médiévale, surnommée « la forêt ».",
+          "en": "The fire destroyed the medieval roof frame, nicknamed \"the forest\".",
+          "answer": "charpente",
+          "options": [
+            "charpente",
+            "charpentier",
+            "charpenté"
+          ],
+          "why": "u103-l2-n2"
+        },
+        {
+          "id": "u103-l2-g6",
+          "prompt": "Ce musée est un édifice ___, sans ornement.",
+          "en": "This museum is a clean-lined building with no decoration.",
+          "answer": "épuré",
+          "options": [
+            "épuré",
+            "épurée",
+            "épurer"
+          ],
+          "why": "u103-l2-n3"
+        },
+        {
+          "id": "u103-l2-g7",
+          "prompt": "Le Corbusier a fait du béton ___ un matériau noble.",
+          "en": "Le Corbusier turned reinforced concrete into a noble material.",
+          "answer": "armé",
+          "options": [
+            "armé",
+            "armée",
+            "armure"
+          ],
+          "why": "u103-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u103-l2-v1",
+          "kind": "table",
+          "title": "Romanesque or Gothic?",
+          "caption": "Two ways of building a church, a century apart.",
+          "head": [
+            "",
+            "Roman",
+            "Gothique"
+          ],
+          "rows": [
+            [
+              "Époque",
+              "XIe–XIIe siècles",
+              "XIIe–XVe siècles"
+            ],
+            [
+              "Arc",
+              "en plein cintre (demi-cercle)",
+              "brisé (pointu)"
+            ],
+            [
+              "Murs",
+              "épais, petites fenêtres",
+              "minces, soutenus par des arcs-boutants"
+            ],
+            [
+              "Lumière",
+              "pénombre",
+              "vitraux et rosaces"
+            ],
+            [
+              "Impression",
+              "massive, recueillie",
+              "élancée, verticale"
+            ],
+            [
+              "Exemple",
+              "Saint-Sernin de Toulouse",
+              "Notre-Dame de Paris"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u103-l3",
+      "title": "Film criticism",
+      "goal": "Je peux analyser un film et donner un avis nuancé, comme un critique.",
+      "notes": [
+        {
+          "id": "u103-l3-n1",
+          "title": "Le langage de la caméra",
+          "body": "Le **cadrage** choisit ce qu'on voit : un **gros plan** isole un visage, un plan large montre le décor. Dans un **travelling**, la caméra se déplace ; dans un **plan-séquence**, la scène est filmée sans coupe. Un **huis clos** enferme les personnages dans un seul lieu. In short: framing (cadrage), close-up (gros plan), tracking shot (travelling), long take (plan-séquence); a huis clos takes place in one enclosed space.",
+          "examples": [
+            {
+              "fr": "Un gros plan sur ses mains suffit à montrer son angoisse.",
+              "en": "A close-up of the character's hands is enough to show their anxiety."
+            },
+            {
+              "fr": "Le film s'ouvre sur un plan-séquence de huit minutes.",
+              "en": "The film opens with an eight-minute long take."
+            },
+            {
+              "fr": "Ce huis clos se déroule tout entier dans un ascenseur en panne.",
+              "en": "This single-location drama takes place entirely in a broken-down lift."
+            }
+          ]
+        },
+        {
+          "id": "u103-l3-n2",
+          "title": "Juger un film avec nuance",
+          "body": "Un bon critique ne dit pas seulement « j'aime » ou « je n'aime pas ». Il **encense** ou il **éreinte**, mais surtout il nuance : *si le scénario est* **convenu**, *la mise en scène, elle, est brillante*. Côté positif : **haletant**, porté par une belle **distribution**. Côté négatif : **mièvre**, **longuet**, plein de **rebondissements** artificiels. Un film peut aussi *pécher par* excès d'ambition (pécher, avec un accent aigu). In short: praise (encenser) or pan (éreinter), but above all qualify your view with si…, elle… and pécher par.",
+          "examples": [
+            {
+              "fr": "Si le scénario est convenu, la mise en scène, elle, est brillante.",
+              "en": "While the script is predictable, the direction is brilliant."
+            },
+            {
+              "fr": "Ce thriller haletant ne laisse pas une seconde de répit.",
+              "en": "This gripping thriller doesn't give you a second's rest."
+            },
+            {
+              "fr": "Le film pèche par sa longueur : la dernière heure est longuette.",
+              "en": "The film's weakness is its length: the last hour drags."
+            }
+          ]
+        },
+        {
+          "id": "u103-l3-n3",
+          "title": "Le cinéma français en quelques dates",
+          "body": "Le 28 décembre 1895, les frères Lumière organisent à Paris la première projection publique et payante : le **septième art** est né. Le Festival de Cannes ouvre en 1946 ; la **Palme d'or** y est décernée depuis 1955. À la fin des années 1950, la Nouvelle Vague (Truffaut, Godard) impose le **film d'auteur** : petits budgets, tournage dans la rue, liberté de ton. In short: the Lumière brothers' first paid screening was in 1895; Cannes opened in 1946 and has awarded the Palme d'or since 1955; the New Wave of the late 1950s championed the art-house film.",
+          "examples": [
+            {
+              "fr": "En 1959, Truffaut présente Les Quatre Cents Coups au Festival de Cannes.",
+              "en": "In 1959, Truffaut presented The 400 Blows at the Cannes Festival."
+            },
+            {
+              "fr": "La Palme d'or récompense chaque année le meilleur film de la compétition.",
+              "en": "Every year the Palme d'or rewards the best film in the competition."
+            },
+            {
+              "fr": "La Nouvelle Vague a fait du réalisateur l'auteur de son film.",
+              "en": "The New Wave made the director the author of the film."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u103-l3-w1",
+          "fr": "le septième art",
+          "en": "cinema (the seventh art)"
+        },
+        {
+          "id": "u103-l3-w2",
+          "fr": "le film d'auteur",
+          "en": "art-house film",
+          "tip": "Un film qui porte la marque personnelle de son réalisateur."
+        },
+        {
+          "id": "u103-l3-w3",
+          "fr": "le scénariste / la scénariste",
+          "en": "screenwriter"
+        },
+        {
+          "id": "u103-l3-w4",
+          "fr": "la distribution",
+          "en": "cast",
+          "tip": "Aussi : distribution (to cinemas)."
+        },
+        {
+          "id": "u103-l3-w5",
+          "fr": "le premier rôle",
+          "en": "lead role"
+        },
+        {
+          "id": "u103-l3-w6",
+          "fr": "le second rôle",
+          "en": "supporting role"
+        },
+        {
+          "id": "u103-l3-w7",
+          "fr": "le plan-séquence",
+          "en": "long take, single-shot sequence",
+          "tip": "Une scène filmée sans aucune coupe."
+        },
+        {
+          "id": "u103-l3-w8",
+          "fr": "le gros plan",
+          "en": "close-up"
+        },
+        {
+          "id": "u103-l3-w9",
+          "fr": "le travelling",
+          "en": "tracking shot",
+          "tip": "La caméra se déplace sur des rails ou un véhicule."
+        },
+        {
+          "id": "u103-l3-w10",
+          "fr": "le cadrage",
+          "en": "framing"
+        },
+        {
+          "id": "u103-l3-w11",
+          "fr": "le rebondissement",
+          "en": "twist, new turn of events"
+        },
+        {
+          "id": "u103-l3-w12",
+          "fr": "le huis clos",
+          "en": "story set in one enclosed place",
+          "tip": "Aussi : à huis clos = behind closed doors."
+        },
+        {
+          "id": "u103-l3-w13",
+          "fr": "haletant(e)",
+          "en": "gripping, breathless",
+          "tip": "Un thriller haletant."
+        },
+        {
+          "id": "u103-l3-w14",
+          "fr": "convenu(e)",
+          "en": "predictable, conventional",
+          "tip": "Une fin convenue."
+        },
+        {
+          "id": "u103-l3-w15",
+          "fr": "mièvre",
+          "en": "soppy, insipid"
+        },
+        {
+          "id": "u103-l3-w16",
+          "fr": "longuet / longuette",
+          "en": "a bit long, overlong",
+          "tip": "Familier : un film un peu longuet."
+        },
+        {
+          "id": "u103-l3-w17",
+          "fr": "dithyrambique",
+          "en": "glowing, rave",
+          "tip": "Une critique dithyrambique."
+        },
+        {
+          "id": "u103-l3-w18",
+          "fr": "encenser",
+          "en": "to praise to the skies"
+        },
+        {
+          "id": "u103-l3-w19",
+          "fr": "éreinter",
+          "en": "to savage, to pan",
+          "tip": "La critique a éreinté le film."
+        },
+        {
+          "id": "u103-l3-w20",
+          "fr": "la Palme d'or",
+          "en": "the Palme d'Or (top prize at Cannes)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u103-l3-s1",
+          "fr": "Un gros plan sur ses mains suffit à montrer son angoisse.",
+          "en": "A close-up of the character's hands is enough to show their anxiety.",
+          "note": "u103-l3-n1"
+        },
+        {
+          "id": "u103-l3-s2",
+          "fr": "Le film s'ouvre sur un plan-séquence de huit minutes.",
+          "en": "The film opens with an eight-minute long take.",
+          "note": "u103-l3-n1"
+        },
+        {
+          "id": "u103-l3-s3",
+          "fr": "Un long travelling suit l'héroïne à travers le marché.",
+          "en": "A long tracking shot follows the heroine through the market.",
+          "note": "u103-l3-n1"
+        },
+        {
+          "id": "u103-l3-s4",
+          "fr": "Ce huis clos se déroule tout entier dans un ascenseur en panne.",
+          "en": "This single-location drama takes place entirely in a broken-down lift.",
+          "note": "u103-l3-n1"
+        },
+        {
+          "id": "u103-l3-s5",
+          "fr": "Si le scénario est convenu, la mise en scène, elle, est brillante.",
+          "en": "While the script is predictable, the direction is brilliant.",
+          "note": "u103-l3-n2"
+        },
+        {
+          "id": "u103-l3-s6",
+          "fr": "Ce thriller haletant ne laisse pas une seconde de répit.",
+          "en": "This gripping thriller doesn't give you a second's rest.",
+          "note": "u103-l3-n2"
+        },
+        {
+          "id": "u103-l3-s7",
+          "fr": "La critique a éreinté cette comédie romantique, jugée mièvre.",
+          "en": "The critics savaged this romantic comedy, which they found soppy.",
+          "note": "u103-l3-n2"
+        },
+        {
+          "id": "u103-l3-s8",
+          "fr": "L'actrice qui tient le premier rôle est remarquable, et les seconds rôles ne sont pas en reste.",
+          "en": "The actress in the lead role is remarkable, and the supporting cast is just as good.",
+          "note": "u103-l3-n2"
+        },
+        {
+          "id": "u103-l3-s9",
+          "fr": "Trop de rebondissements tuent le suspense.",
+          "en": "Too many twists kill the suspense.",
+          "note": "u103-l3-n2"
+        },
+        {
+          "id": "u103-l3-s10",
+          "fr": "La presse est dithyrambique : tous les journaux encensent le film.",
+          "en": "The reviews are glowing: every paper is praising the film to the skies.",
+          "note": "u103-l3-n2"
+        },
+        {
+          "id": "u103-l3-s11",
+          "fr": "La Palme d'or récompense chaque année le meilleur film de la compétition.",
+          "en": "Every year the Palme d'or rewards the best film in the competition.",
+          "note": "u103-l3-n3"
+        },
+        {
+          "id": "u103-l3-s12",
+          "fr": "Pour ce film d'auteur, la scénariste a mis six ans à écrire le scénario.",
+          "en": "For this art-house film, the screenwriter took six years to write the script.",
+          "note": "u103-l3-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u103-l3-g1",
+          "prompt": "Le film s'ouvre sur un ___ de huit minutes.",
+          "en": "The film opens with an eight-minute long take.",
+          "answer": "plan-séquence",
+          "options": [
+            "plan-séquence",
+            "plans-séquence",
+            "plan-séquences"
+          ],
+          "why": "u103-l3-n1"
+        },
+        {
+          "id": "u103-l3-g2",
+          "prompt": "Un ___ plan sur ses mains montre son angoisse.",
+          "en": "A close-up of the character's hands shows their anxiety.",
+          "answer": "gros",
+          "options": [
+            "gros",
+            "gras",
+            "grosse"
+          ],
+          "why": "u103-l3-n1"
+        },
+        {
+          "id": "u103-l3-g3",
+          "prompt": "Si le scénario est ___, la mise en scène, elle, est brillante.",
+          "en": "While the script is predictable, the direction is brilliant.",
+          "answer": "convenu",
+          "options": [
+            "convenu",
+            "convenue",
+            "convenir"
+          ],
+          "why": "u103-l3-n2"
+        },
+        {
+          "id": "u103-l3-g4",
+          "prompt": "La critique a ___ cette comédie, jugée mièvre.",
+          "en": "The critics savaged this comedy, which they found soppy.",
+          "answer": "éreinté",
+          "options": [
+            "éreinté",
+            "éreintée",
+            "éreinter"
+          ],
+          "why": "u103-l3-n2"
+        },
+        {
+          "id": "u103-l3-g5",
+          "prompt": "Ce thriller ___ ne laisse pas une seconde de répit.",
+          "en": "This gripping thriller doesn't give you a second's rest.",
+          "answer": "haletant",
+          "options": [
+            "haletant",
+            "haletante",
+            "haleter"
+          ],
+          "why": "u103-l3-n2"
+        },
+        {
+          "id": "u103-l3-g6",
+          "prompt": "Le film ___ par sa longueur.",
+          "en": "The film's weakness is its length.",
+          "answer": "pèche",
+          "options": [
+            "pèche",
+            "pêche",
+            "péché"
+          ],
+          "why": "u103-l3-n2"
+        },
+        {
+          "id": "u103-l3-g7",
+          "prompt": "La Palme d'or est ___ à Cannes depuis 1955.",
+          "en": "The Palme d'or has been awarded at Cannes since 1955.",
+          "answer": "décernée",
+          "options": [
+            "décernée",
+            "décerné",
+            "décerner"
+          ],
+          "why": "u103-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u103-l3-v1",
+          "kind": "scale",
+          "title": "From panning to raving",
+          "caption": "How strongly does the critic feel?",
+          "from": "savaged",
+          "to": "praised to the skies",
+          "items": [
+            {
+              "fr": "éreinter un film",
+              "en": "to savage a film"
+            },
+            {
+              "fr": "être déçu(e)",
+              "en": "to be disappointed"
+            },
+            {
+              "fr": "un avis mitigé",
+              "en": "a mixed opinion"
+            },
+            {
+              "fr": "saluer un film",
+              "en": "to praise a film"
+            },
+            {
+              "fr": "encenser un film",
+              "en": "to praise a film to the skies"
+            },
+            {
+              "fr": "une critique dithyrambique",
+              "en": "a rave review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u103-l4",
+      "title": "Heritage",
+      "goal": "Je peux expliquer comment on protège, restaure et transmet le patrimoine, matériel et immatériel.",
+      "notes": [
+        {
+          "id": "u103-l4-n1",
+          "title": "Protéger : classer, inscrire",
+          "body": "En France, la loi de 1913 permet de protéger un édifice comme **monument historique**. Il existe deux niveaux : un bâtiment peut être **inscrit**, ou, s'il est plus important, **classé**. À l'échelle du monde, l'UNESCO tient la liste du **patrimoine mondial** : la France y compte plus de cinquante sites, du Mont-Saint-Michel au canal du Midi. In short: under the 1913 law a building can be inscrit or, at the higher level, classé; UNESCO's world heritage list includes more than fifty French sites.",
+          "examples": [
+            {
+              "fr": "Cette abbaye du XIIe siècle est classée monument historique.",
+              "en": "This 12th-century abbey is a listed historic monument."
+            },
+            {
+              "fr": "Le Mont-Saint-Michel est inscrit au patrimoine mondial depuis 1979.",
+              "en": "Mont-Saint-Michel has been on the World Heritage list since 1979."
+            },
+            {
+              "fr": "Sans protection, le château serait tombé en ruine.",
+              "en": "Without protection, the castle would have fallen into ruin."
+            }
+          ]
+        },
+        {
+          "id": "u103-l4-n2",
+          "title": "Le patrimoine immatériel",
+          "body": "Le patrimoine, ce ne sont pas seulement des pierres. Le **patrimoine immatériel** réunit des savoir-faire, des fêtes, des pratiques transmises de génération en génération. L'UNESCO y a inscrit le repas gastronomique des Français et le **compagnonnage** (2010), puis le savoir-faire artisanal et la culture de la baguette de pain (2022). In short: intangible heritage means skills, festivals and practices; UNESCO has listed the French gastronomic meal, compagnonnage and, in 2022, the baguette.",
+          "examples": [
+            {
+              "fr": "En 2022, la baguette de pain est entrée au patrimoine immatériel de l'UNESCO.",
+              "en": "In 2022, the baguette joined UNESCO's intangible heritage list."
+            },
+            {
+              "fr": "Le compagnonnage forme des tailleurs de pierre, des charpentiers et des boulangers.",
+              "en": "The compagnonnage trains stonemasons, carpenters and bakers."
+            },
+            {
+              "fr": "Ce savoir-faire menacé ne se transmet plus que dans quelques ateliers.",
+              "en": "This endangered skill is now passed on in only a handful of workshops."
+            }
+          ]
+        },
+        {
+          "id": "u103-l4-n3",
+          "title": "Restaurer et financer",
+          "body": "**Restaurer**, c'est rendre à un édifice son état d'origine ; **réhabiliter**, c'est lui donner une nouvelle vie, parfois un nouvel usage. Ces travaux coûtent cher : l'État aide, mais le **mécénat** des entreprises et les dons des particuliers comptent beaucoup. Après l'incendie de Notre-Dame, une **souscription** nationale a réuni des centaines de milliers de **donateurs**. Chaque année, les **Journées européennes du patrimoine**, créées en France en 1984, ouvrent au public des lieux habituellement fermés. In short: restaurer means bringing a building back to its original state, réhabiliter means giving it a new life; the work is funded by the state, sponsorship and public appeals.",
+          "examples": [
+            {
+              "fr": "La restauration de la chapelle a duré sept ans.",
+              "en": "The restoration of the chapel took seven years."
+            },
+            {
+              "fr": "L'ancienne usine a été réhabilitée en médiathèque.",
+              "en": "The old factory has been converted into a library."
+            },
+            {
+              "fr": "Pendant les Journées du patrimoine, la mairie ouvre ses archives au public.",
+              "en": "During Heritage Days, the town hall opens its archives to the public."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u103-l4-w1",
+          "fr": "le monument historique",
+          "en": "listed building, historic monument"
+        },
+        {
+          "id": "u103-l4-w2",
+          "fr": "classé(e)",
+          "en": "listed, protected",
+          "tip": "Classé monument historique."
+        },
+        {
+          "id": "u103-l4-w3",
+          "fr": "inscrit(e)",
+          "en": "registered, inscribed",
+          "tip": "Inscrit au patrimoine mondial de l'UNESCO."
+        },
+        {
+          "id": "u103-l4-w4",
+          "fr": "le patrimoine mondial",
+          "en": "world heritage"
+        },
+        {
+          "id": "u103-l4-w5",
+          "fr": "le patrimoine immatériel",
+          "en": "intangible heritage",
+          "tip": "Les savoir-faire, les fêtes, les traditions."
+        },
+        {
+          "id": "u103-l4-w6",
+          "fr": "le bâti",
+          "en": "buildings, built heritage",
+          "tip": "Le bâti ancien d'un village."
+        },
+        {
+          "id": "u103-l4-w7",
+          "fr": "le vestige",
+          "en": "remains, trace",
+          "tip": "Souvent au pluriel : les vestiges d'un château."
+        },
+        {
+          "id": "u103-l4-w8",
+          "fr": "tomber en ruine",
+          "en": "to fall into ruin"
+        },
+        {
+          "id": "u103-l4-w9",
+          "fr": "menacé(e)",
+          "en": "under threat, endangered"
+        },
+        {
+          "id": "u103-l4-w10",
+          "fr": "l'abbaye",
+          "en": "abbey",
+          "tip": "Féminin."
+        },
+        {
+          "id": "u103-l4-w11",
+          "fr": "la restauration",
+          "en": "restoration",
+          "tip": "Aussi : the restaurant trade."
+        },
+        {
+          "id": "u103-l4-w12",
+          "fr": "restaurer",
+          "en": "to restore"
+        },
+        {
+          "id": "u103-l4-w13",
+          "fr": "réhabiliter",
+          "en": "to renovate, to give new life to (a building)",
+          "tip": "Réhabiliter une usine en logements."
+        },
+        {
+          "id": "u103-l4-w14",
+          "fr": "le tailleur de pierre",
+          "en": "stonemason"
+        },
+        {
+          "id": "u103-l4-w15",
+          "fr": "le compagnonnage",
+          "en": "craft guild apprenticeship",
+          "tip": "Un réseau de transmission des métiers, inscrit à l'UNESCO en 2010."
+        },
+        {
+          "id": "u103-l4-w16",
+          "fr": "le mécénat",
+          "en": "sponsorship, patronage",
+          "tip": "Le mécénat d'entreprise."
+        },
+        {
+          "id": "u103-l4-w17",
+          "fr": "le donateur / la donatrice",
+          "en": "donor"
+        },
+        {
+          "id": "u103-l4-w18",
+          "fr": "la souscription",
+          "en": "public appeal, subscription",
+          "tip": "Lancer une souscription nationale."
+        },
+        {
+          "id": "u103-l4-w19",
+          "fr": "la mise en valeur",
+          "en": "showcasing, enhancement",
+          "tip": "La mise en valeur d'un site."
+        },
+        {
+          "id": "u103-l4-w20",
+          "fr": "les Journées européennes du patrimoine",
+          "en": "European Heritage Days",
+          "tip": "Le troisième week-end de septembre."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u103-l4-s1",
+          "fr": "Cette abbaye du XIIe siècle est classée monument historique.",
+          "en": "This 12th-century abbey is a listed historic monument.",
+          "note": "u103-l4-n1"
+        },
+        {
+          "id": "u103-l4-s2",
+          "fr": "Le Mont-Saint-Michel est inscrit au patrimoine mondial depuis 1979.",
+          "en": "Mont-Saint-Michel has been on the World Heritage list since 1979.",
+          "note": "u103-l4-n1"
+        },
+        {
+          "id": "u103-l4-s3",
+          "fr": "Sans protection, le château serait tombé en ruine.",
+          "en": "Without protection, the castle would have fallen into ruin.",
+          "note": "u103-l4-n1"
+        },
+        {
+          "id": "u103-l4-s4",
+          "fr": "Il ne reste du château que quelques vestiges sur la colline.",
+          "en": "All that remains of the castle is a few ruins on the hill.",
+          "note": "u103-l4-n1"
+        },
+        {
+          "id": "u103-l4-s5",
+          "fr": "Le bâti ancien du village doit être préservé.",
+          "en": "The village's old buildings must be preserved.",
+          "note": "u103-l4-n1"
+        },
+        {
+          "id": "u103-l4-s6",
+          "fr": "En 2022, la baguette de pain est entrée au patrimoine immatériel de l'UNESCO.",
+          "en": "In 2022, the baguette joined UNESCO's intangible heritage list.",
+          "note": "u103-l4-n2"
+        },
+        {
+          "id": "u103-l4-s7",
+          "fr": "Basile était fier : son métier fait désormais partie du patrimoine immatériel.",
+          "en": "Basile was proud: his trade is now part of intangible heritage.",
+          "note": "u103-l4-n2"
+        },
+        {
+          "id": "u103-l4-s8",
+          "fr": "Le compagnonnage forme des tailleurs de pierre, des charpentiers et des boulangers.",
+          "en": "The compagnonnage trains stonemasons, carpenters and bakers.",
+          "note": "u103-l4-n2"
+        },
+        {
+          "id": "u103-l4-s9",
+          "fr": "La restauration de la chapelle a duré sept ans.",
+          "en": "The restoration of the chapel took seven years.",
+          "note": "u103-l4-n3"
+        },
+        {
+          "id": "u103-l4-s10",
+          "fr": "L'ancienne usine a été réhabilitée en médiathèque.",
+          "en": "The old factory has been converted into a library.",
+          "note": "u103-l4-n3"
+        },
+        {
+          "id": "u103-l4-s11",
+          "fr": "Grâce au mécénat d'une entreprise locale, les vitraux ont été restaurés.",
+          "en": "Thanks to sponsorship from a local company, the stained-glass windows have been restored.",
+          "note": "u103-l4-n3"
+        },
+        {
+          "id": "u103-l4-s12",
+          "fr": "La mise en valeur du site attire chaque année plus de visiteurs.",
+          "en": "Showcasing the site attracts more visitors every year.",
+          "note": "u103-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u103-l4-g1",
+          "prompt": "Cette abbaye est ___ monument historique.",
+          "en": "This abbey is a listed historic monument.",
+          "answer": "classée",
+          "options": [
+            "classée",
+            "classé",
+            "classer"
+          ],
+          "why": "u103-l4-n1"
+        },
+        {
+          "id": "u103-l4-g2",
+          "prompt": "Le Mont-Saint-Michel est ___ au patrimoine mondial.",
+          "en": "Mont-Saint-Michel is on the World Heritage list.",
+          "answer": "inscrit",
+          "options": [
+            "inscrit",
+            "inscrite",
+            "inscrire"
+          ],
+          "why": "u103-l4-n1"
+        },
+        {
+          "id": "u103-l4-g3",
+          "prompt": "Sans protection, le château serait ___ en ruine.",
+          "en": "Without protection, the castle would have fallen into ruin.",
+          "answer": "tombé",
+          "options": [
+            "tombé",
+            "tombée",
+            "tomber"
+          ],
+          "why": "u103-l4-n1"
+        },
+        {
+          "id": "u103-l4-g4",
+          "prompt": "La baguette est entrée au patrimoine ___ de l'UNESCO.",
+          "en": "The baguette joined UNESCO's intangible heritage list.",
+          "answer": "immatériel",
+          "options": [
+            "immatériel",
+            "immatérielle",
+            "immatériaux"
+          ],
+          "why": "u103-l4-n2"
+        },
+        {
+          "id": "u103-l4-g5",
+          "prompt": "L'ancienne usine a été ___ en médiathèque.",
+          "en": "The old factory has been converted into a library.",
+          "answer": "réhabilitée",
+          "options": [
+            "réhabilitée",
+            "réhabilité",
+            "réhabiliter"
+          ],
+          "why": "u103-l4-n3"
+        },
+        {
+          "id": "u103-l4-g6",
+          "prompt": "Une ___ nationale a réuni des milliers de donateurs.",
+          "en": "A national appeal brought together thousands of donors.",
+          "answer": "souscription",
+          "options": [
+            "souscription",
+            "souscrit",
+            "souscrire"
+          ],
+          "why": "u103-l4-n3"
+        },
+        {
+          "id": "u103-l4-g7",
+          "prompt": "Grâce au ___ d'une entreprise, les vitraux ont été restaurés.",
+          "en": "Thanks to a company's sponsorship, the stained glass has been restored.",
+          "answer": "mécénat",
+          "options": [
+            "mécénat",
+            "mécénats",
+            "mécéner"
+          ],
+          "why": "u103-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u103-l4-v1",
+          "kind": "table",
+          "title": "Tangible and intangible heritage",
+          "caption": "Some French entries on UNESCO's lists.",
+          "head": [
+            "Patrimoine matériel",
+            "Patrimoine immatériel"
+          ],
+          "rows": [
+            [
+              "le Mont-Saint-Michel et sa baie",
+              "le repas gastronomique des Français (2010)"
+            ],
+            [
+              "le château et le parc de Versailles",
+              "le compagnonnage (2010)"
+            ],
+            [
+              "le canal du Midi",
+              "la culture de la baguette de pain (2022)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u103-l5",
+      "title": "The Impressionists",
+      "goal": "Je peux raconter l'histoire des impressionnistes et expliquer ce qui rendait leur peinture nouvelle.",
+      "notes": [
+        {
+          "id": "u103-l5-n1",
+          "title": "Le présent de narration",
+          "body": "Les livres d'histoire et d'histoire de l'art racontent souvent le passé au **présent** : *En 1874, Monet expose Impression, soleil levant.* Ce présent de narration rend le récit plus vivant. Pour ce qui s'est passé avant, on emploie le plus-que-parfait (*le Salon des refusés avait fait scandale*) ; pour la suite, le futur (*le sobriquet restera*). In short: art history often tells the past in the present tense; use the pluperfect for what came before and the future for what came after.",
+          "examples": [
+            {
+              "fr": "En 1874, Monet expose une vue du port du Havre.",
+              "en": "In 1874, Monet exhibits a view of the port of Le Havre."
+            },
+            {
+              "fr": "Onze ans plus tôt, le Salon des refusés avait déjà fait scandale.",
+              "en": "Eleven years earlier, the Salon des refusés had already caused a scandal."
+            },
+            {
+              "fr": "Le sobriquet restera, et les peintres finiront par l'adopter.",
+              "en": "The nickname will stick, and the painters will end up adopting it."
+            }
+          ]
+        },
+        {
+          "id": "u103-l5-n2",
+          "title": "Du scandale à la consécration",
+          "body": "Pour raconter comment une œuvre est reçue, on dispose de verbes forts. D'abord le rejet : *le tableau* **scandalise**, *la critique le* **raille**, *on le juge* **bâclé**. Puis la reconnaissance : *l'artiste est* **consacré**, *son* **audace** *est saluée*, *il devient le* **chef de file** *d'un mouvement*. In short: rejection (scandaliser, railler, bâclé) and then recognition (être consacré, l'audace saluée, le chef de file).",
+          "examples": [
+            {
+              "fr": "Le critique raille ces tableaux qu'il juge bâclés.",
+              "en": "The critic mocks these paintings, which he considers slapdash."
+            },
+            {
+              "fr": "Ces toiles ont d'abord scandalisé le public.",
+              "en": "These canvases shocked the public at first."
+            },
+            {
+              "fr": "Aujourd'hui, ces peintres sont consacrés et leur audace est saluée.",
+              "en": "Today, these painters are fully recognised and their daring is celebrated."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u103-l5-w1",
+          "fr": "l'académisme",
+          "en": "academic art",
+          "tip": "Masculin. L'art officiel, qui suit des règles strictes."
+        },
+        {
+          "id": "u103-l5-w2",
+          "fr": "le Salon des refusés",
+          "en": "the Salon des Refusés (1863)",
+          "tip": "L'exposition des œuvres refusées par le Salon officiel."
+        },
+        {
+          "id": "u103-l5-w3",
+          "fr": "le critique d'art / la critique d'art",
+          "en": "art critic",
+          "tip": "La critique (sans « d'art ») = criticism, review."
+        },
+        {
+          "id": "u103-l5-w4",
+          "fr": "railler",
+          "en": "to mock, to ridicule",
+          "tip": "Soutenu. Familier : se moquer de."
+        },
+        {
+          "id": "u103-l5-w5",
+          "fr": "le sobriquet",
+          "en": "nickname (often mocking)"
+        },
+        {
+          "id": "u103-l5-w6",
+          "fr": "saisir sur le vif",
+          "en": "to capture as it happens"
+        },
+        {
+          "id": "u103-l5-w7",
+          "fr": "fugitif / fugitive",
+          "en": "fleeting",
+          "tip": "Aussi : a fugitive, someone on the run."
+        },
+        {
+          "id": "u103-l5-w8",
+          "fr": "le reflet",
+          "en": "reflection",
+          "tip": "Le reflet des arbres dans l'eau."
+        },
+        {
+          "id": "u103-l5-w9",
+          "fr": "l'éclat",
+          "en": "glare, brilliance",
+          "tip": "Masculin. L'éclat du soleil."
+        },
+        {
+          "id": "u103-l5-w10",
+          "fr": "le tube de peinture",
+          "en": "paint tube"
+        },
+        {
+          "id": "u103-l5-w11",
+          "fr": "juxtaposer",
+          "en": "to place side by side"
+        },
+        {
+          "id": "u103-l5-w12",
+          "fr": "la série",
+          "en": "series",
+          "tip": "Le même sujet peint plusieurs fois."
+        },
+        {
+          "id": "u103-l5-w13",
+          "fr": "inlassablement",
+          "en": "tirelessly"
+        },
+        {
+          "id": "u103-l5-w14",
+          "fr": "le nénuphar",
+          "en": "water lily",
+          "tip": "Pluriel : des nénuphars."
+        },
+        {
+          "id": "u103-l5-w15",
+          "fr": "scandaliser",
+          "en": "to shock, to scandalise"
+        },
+        {
+          "id": "u103-l5-w16",
+          "fr": "bâclé(e)",
+          "en": "slapdash, botched",
+          "tip": "Du verbe bâcler, faire vite et mal."
+        },
+        {
+          "id": "u103-l5-w17",
+          "fr": "le marchand d'art",
+          "en": "art dealer"
+        },
+        {
+          "id": "u103-l5-w18",
+          "fr": "le chef de file",
+          "en": "leader (of a movement)"
+        },
+        {
+          "id": "u103-l5-w19",
+          "fr": "l'audace",
+          "en": "daring, boldness",
+          "tip": "Féminin. Adjectif : audacieux."
+        },
+        {
+          "id": "u103-l5-w20",
+          "fr": "avant-gardiste",
+          "en": "avant-garde",
+          "tip": "Même forme au masculin et au féminin."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u103-l5-s1",
+          "fr": "En 1874, Monet expose une vue du port du Havre.",
+          "en": "In 1874, Monet exhibits a view of the port of Le Havre.",
+          "note": "u103-l5-n1"
+        },
+        {
+          "id": "u103-l5-s2",
+          "fr": "Onze ans plus tôt, le Salon des refusés avait déjà fait scandale.",
+          "en": "Eleven years earlier, the Salon des refusés had already caused a scandal.",
+          "note": "u103-l5-n1"
+        },
+        {
+          "id": "u103-l5-s3",
+          "fr": "Le sobriquet restera, et les peintres finiront par l'adopter.",
+          "en": "The nickname will stick, and the painters will end up adopting it.",
+          "note": "u103-l5-n1"
+        },
+        {
+          "id": "u103-l5-s4",
+          "fr": "Le jury du Salon défend l'académisme et refuse leurs toiles.",
+          "en": "The Salon jury defends academic art and rejects their canvases.",
+          "note": "u103-l5-n1"
+        },
+        {
+          "id": "u103-l5-s5",
+          "fr": "Le critique raille ces tableaux qu'il juge bâclés.",
+          "en": "The critic mocks these paintings, which he considers slapdash.",
+          "note": "u103-l5-n2"
+        },
+        {
+          "id": "u103-l5-s6",
+          "fr": "Ces toiles ont d'abord scandalisé le public.",
+          "en": "These canvases shocked the public at first.",
+          "note": "u103-l5-n2"
+        },
+        {
+          "id": "u103-l5-s7",
+          "fr": "Aujourd'hui, ces peintres sont consacrés et leur audace est saluée.",
+          "en": "Today, these painters are fully recognised and their daring is celebrated.",
+          "note": "u103-l5-n2"
+        },
+        {
+          "id": "u103-l5-s8",
+          "fr": "Monet est souvent considéré comme le chef de file du mouvement.",
+          "en": "Monet is often seen as the leader of the movement.",
+          "note": "u103-l5-n2"
+        },
+        {
+          "id": "u103-l5-s9",
+          "fr": "Ils veulent saisir sur le vif une lumière fugitive.",
+          "en": "They want to capture fleeting light as it happens."
+        },
+        {
+          "id": "u103-l5-s10",
+          "fr": "Le tube de peinture leur permet de travailler en plein air.",
+          "en": "The paint tube lets them work outdoors."
+        },
+        {
+          "id": "u103-l5-s11",
+          "fr": "Ils juxtaposent de petites taches de couleur pure.",
+          "en": "They place small dabs of pure colour side by side."
+        },
+        {
+          "id": "u103-l5-s12",
+          "fr": "À Giverny, Monet peint inlassablement les nénuphars de son jardin.",
+          "en": "At Giverny, Monet tirelessly paints the water lilies in his garden."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u103-l5-g1",
+          "prompt": "En 1874, Monet ___ une vue du port du Havre.",
+          "en": "In 1874, Monet exhibits a view of the port of Le Havre.",
+          "answer": "expose",
+          "options": [
+            "expose",
+            "exposes",
+            "exposent"
+          ],
+          "why": "u103-l5-n1"
+        },
+        {
+          "id": "u103-l5-g2",
+          "prompt": "Onze ans plus tôt, le Salon des refusés ___ déjà fait scandale.",
+          "en": "Eleven years earlier, the Salon des refusés had already caused a scandal.",
+          "answer": "avait",
+          "options": [
+            "avait",
+            "avais",
+            "aura"
+          ],
+          "why": "u103-l5-n1"
+        },
+        {
+          "id": "u103-l5-g3",
+          "prompt": "Le critique ___ ces tableaux qu'il juge bâclés.",
+          "en": "The critic mocks these paintings, which he considers slapdash.",
+          "answer": "raille",
+          "options": [
+            "raille",
+            "railles",
+            "railler"
+          ],
+          "why": "u103-l5-n2"
+        },
+        {
+          "id": "u103-l5-g4",
+          "prompt": "Ces toiles ont d'abord ___ le public.",
+          "en": "These canvases shocked the public at first.",
+          "answer": "scandalisé",
+          "options": [
+            "scandalisé",
+            "scandalisée",
+            "scandaliser"
+          ],
+          "why": "u103-l5-n2"
+        },
+        {
+          "id": "u103-l5-g5",
+          "prompt": "Ils veulent saisir ___ le vif une lumière fugitive.",
+          "en": "They want to capture fleeting light as it happens.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "dans",
+            "au"
+          ],
+          "why": "u103-l5-n2"
+        },
+        {
+          "id": "u103-l5-g6",
+          "prompt": "Ils ___ de petites taches de couleur pure.",
+          "en": "They place small dabs of pure colour side by side.",
+          "answer": "juxtaposent",
+          "options": [
+            "juxtaposent",
+            "juxtapose",
+            "juxtaposer"
+          ],
+          "why": "u103-l5-n2"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u103-l5-r1",
+          "kind": "culture",
+          "title": "Les impressionnistes : une révolution en plein air",
+          "source": "Written for the course",
+          "intro": "How a group of painters rejected by the official Salon changed the history of art. The text uses the present tense to tell the past, as art history books often do.",
+          "lines": [
+            {
+              "fr": "Le 15 avril 1874, une trentaine d'artistes ouvrent leur propre exposition à Paris, dans l'ancien atelier du photographe Nadar, boulevard des Capucines.",
+              "en": "On 15 April 1874, some thirty artists open their own exhibition in Paris, in the former studio of the photographer Nadar, on the boulevard des Capucines."
+            },
+            {
+              "fr": "Ils sont las d'être refusés par le jury du Salon officiel, qui défend l'académisme : sujets historiques ou mythologiques, dessin précis, finition lisse. Onze ans plus tôt, déjà, le Salon des refusés avait fait scandale.",
+              "en": "They are tired of being rejected by the jury of the official Salon, which defends academic art: historical or mythological subjects, precise drawing, a smooth finish. Eleven years earlier, the Salon des refusés had already caused a scandal."
+            },
+            {
+              "fr": "Parmi eux, Claude Monet, Auguste Renoir, Edgar Degas, Camille Pissarro, Alfred Sisley, Paul Cézanne et une femme, Berthe Morisot.",
+              "en": "Among them are Claude Monet, Auguste Renoir, Edgar Degas, Camille Pissarro, Alfred Sisley, Paul Cézanne and one woman, Berthe Morisot."
+            },
+            {
+              "fr": "Monet expose une vue du port du Havre dans la brume, qu'il intitule Impression, soleil levant.",
+              "en": "Monet shows a view of the port of Le Havre in the mist, which he calls Impression, Sunrise."
+            },
+            {
+              "fr": "Dans le journal satirique Le Charivari, le critique d'art Louis Leroy raille le tableau et invente, pour se moquer, le mot « impressionnistes ». Le sobriquet restera, et les peintres finiront par l'adopter.",
+              "en": "In the satirical paper Le Charivari, the art critic Louis Leroy mocks the painting and, to make fun of them, coins the word \"Impressionists\". The nickname sticks, and the painters eventually adopt it."
+            },
+            {
+              "fr": "Que veulent-ils ? Peindre en plein air, pour saisir sur le vif une lumière fugitive : un reflet sur l'eau, la fumée d'un train, l'éclat du soleil sur la neige.",
+              "en": "What do they want? To paint outdoors, to capture fleeting light as it happens: a reflection on the water, the smoke of a train, the glare of the sun on snow."
+            },
+            {
+              "fr": "Le tube de peinture, inventé en 1841, leur permet d'emporter leurs couleurs dans la nature.",
+              "en": "The paint tube, invented in 1841, lets them take their colours out into the countryside."
+            },
+            {
+              "fr": "Leur touche est rapide et fragmentée : ils juxtaposent de petites taches de couleur pure, que l'œil du spectateur mélange à distance.",
+              "en": "Their brushwork is quick and broken up: they place small dabs of pure colour side by side, which the viewer's eye blends from a distance."
+            },
+            {
+              "fr": "Monet pousse l'idée très loin. Il peint la cathédrale de Rouen à différentes heures du jour : c'est le principe de la série. À Giverny, à la fin de sa vie, il peint inlassablement les nénuphars de son jardin d'eau.",
+              "en": "Monet takes the idea very far. He paints Rouen Cathedral at different times of day: that is the idea of the series. At Giverny, late in life, he tirelessly paints the water lilies in his water garden."
+            },
+            {
+              "fr": "Le public et la critique sont d'abord scandalisés : on parle de tableaux bâclés, inachevés.",
+              "en": "The public and the critics are scandalised at first: people talk of slapdash, unfinished paintings."
+            },
+            {
+              "fr": "Mais le groupe tient bon : huit expositions ont lieu entre 1874 et 1886. Le marchand d'art Paul Durand-Ruel les soutient et fait connaître leurs œuvres, jusqu'aux États-Unis.",
+              "en": "But the group holds firm: eight exhibitions take place between 1874 and 1886. The art dealer Paul Durand-Ruel backs them and makes their work known, as far as the United States."
+            },
+            {
+              "fr": "Monet, que beaucoup considèrent comme le chef de file du mouvement, finit par connaître la gloire.",
+              "en": "Monet, whom many see as the leader of the movement, eventually becomes famous."
+            },
+            {
+              "fr": "Aujourd'hui, ces peintres avant-gardistes sont consacrés et leur audace est saluée : le musée d'Orsay, à Paris, abrite l'une des plus riches collections impressionnistes au monde, et Impression, soleil levant est conservé au musée Marmottan Monet.",
+              "en": "Today, these avant-garde painters are fully recognised and their daring is celebrated: the Musée d'Orsay in Paris houses one of the richest Impressionist collections in the world, and Impression, Sunrise is kept at the Musée Marmottan Monet."
+            },
+            {
+              "fr": "En brisant les règles, les impressionnistes ont ouvert la voie à toute la peinture moderne.",
+              "en": "By breaking the rules, the Impressionists paved the way for all modern painting."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where did the first Impressionist exhibition take place?",
+              "options": [
+                "In Nadar's former studio in Paris",
+                "At the official Salon",
+                "At the Musée d'Orsay"
+              ],
+              "answer": "In Nadar's former studio in Paris"
+            },
+            {
+              "q": "Where does the word 'impressionnistes' come from?",
+              "options": [
+                "A critic who wanted to mock them",
+                "Monet's own manifesto",
+                "The jury of the Salon"
+              ],
+              "answer": "A critic who wanted to mock them"
+            },
+            {
+              "q": "What made painting outdoors easier?",
+              "options": [
+                "The paint tube",
+                "Photography",
+                "Electric light"
+              ],
+              "answer": "The paint tube"
+            },
+            {
+              "q": "What is the idea of Monet's series?",
+              "options": [
+                "Painting the same subject at different times of day",
+                "Painting many different cathedrals",
+                "Copying old masters"
+              ],
+              "answer": "Painting the same subject at different times of day"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

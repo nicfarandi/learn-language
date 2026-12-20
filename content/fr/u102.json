@@ -1,0 +1,1986 @@
+{
+  "id": "u102",
+  "number": 102,
+  "title": "Media and information",
+  "summary": "Spot fake news and doctored images, see how a newspaper works, talk about social networks and advertising, and read Plume's article about a media-literacy workshop at the library.",
+  "canDo": [
+    "I can explain how fake news is made and how it spreads, with words like infox, truqué and sorti de son contexte.",
+    "I can describe how a newspaper works and the rights and duties of journalists.",
+    "I can discuss social networks: filter bubbles, echo chambers and the attention economy.",
+    "I can analyse an advert and recognise misleading techniques such as greenwashing."
+  ],
+  "lessons": [
+    {
+      "id": "u102-l1",
+      "title": "Fake news",
+      "goal": "Je peux expliquer comment une infox est fabriquée et comment elle circule.",
+      "notes": [
+        {
+          "id": "u102-l1-n1",
+          "title": "Infox, intox, canular",
+          "body": "Une **infox** est une fausse information diffusée comme si elle était vraie, souvent pour tromper ; ce mot officiel remplace *fake news*. L'**intox**, plus familier, désigne un mensonge organisé, une propagande. Le **canular**, lui, est une farce : on veut faire rire ou piéger, pas forcément nuire. Enfin, la **théorie du complot** explique un événement par un plan secret « qu'on nous cache ». In short: an infox is meant to deceive, a canular is a prank, and a théorie du complot sees a hidden plot everywhere.",
+          "examples": [
+            {
+              "fr": "Cette photo du pont effondré est une infox : elle date de 2010.",
+              "en": "This photo of the collapsed bridge is fake news: it dates from 2010."
+            },
+            {
+              "fr": "Le poisson d'avril de L'Écho était un canular particulièrement réussi.",
+              "en": "L'Écho's April Fool was a particularly good hoax."
+            },
+            {
+              "fr": "Les complotistes voient une manipulation derrière chaque événement.",
+              "en": "Conspiracy theorists see manipulation behind every event."
+            }
+          ]
+        },
+        {
+          "id": "u102-l1-n2",
+          "title": "Le participe passé pour décrire une déformation",
+          "body": "Pour dire **comment** une information a été déformée, on emploie souvent un participe passé comme adjectif. Il s'accorde avec le nom : *une image* **truquée**, *des propos* **tronqués**, *une vidéo* **sortie de son contexte**. Le verbe se met souvent au passif : *la citation a été tronquée*, *les images ont été détournées*. In short: past participles such as truqué, tronqué and détourné describe the distortion, and they agree with the noun.",
+          "examples": [
+            {
+              "fr": "Cette citation tronquée lui fait dire le contraire de sa pensée.",
+              "en": "This truncated quotation makes the speaker say the opposite of what they meant."
+            },
+            {
+              "fr": "La vidéo, sortie de son contexte, a été vue un million de fois.",
+              "en": "The video, taken out of context, was viewed a million times."
+            },
+            {
+              "fr": "Ces images ont été détournées à des fins politiques.",
+              "en": "These pictures were twisted for political purposes."
+            }
+          ]
+        },
+        {
+          "id": "u102-l1-n3",
+          "title": "Comment une infox circule",
+          "body": "Une infox **se propage** quand des milliers d'internautes la **relaient** sans la vérifier. Notre **crédulité** et le **biais de confirmation** l'aident : on partage plus volontiers ce qui confirme ce qu'on pense déjà. Selon une étude du MIT publiée en 2018, les fausses nouvelles circulent plus vite et plus loin que les vraies sur Twitter. In short: fake news spreads (se propager) because people pass it on (relayer) without checking, helped by confirmation bias.",
+          "examples": [
+            {
+              "fr": "Beaucoup d'internautes ont relayé l'infox sans même lire l'article.",
+              "en": "Many internet users passed on the fake news without even reading the article."
+            },
+            {
+              "fr": "La fausse nouvelle s'est propagée en quelques heures.",
+              "en": "The false story spread within a few hours."
+            },
+            {
+              "fr": "Le biais de confirmation nous rend crédules face à ce qui nous arrange.",
+              "en": "Confirmation bias makes us gullible about whatever suits us."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u102-l1-w1",
+          "fr": "l'infox",
+          "en": "fake news (official term)",
+          "tip": "Féminin : une infox. De information + intoxication."
+        },
+        {
+          "id": "u102-l1-w2",
+          "fr": "l'intox",
+          "en": "propaganda, lies (informal)",
+          "tip": "Féminin. C'est de l'intox ! = It's all lies!"
+        },
+        {
+          "id": "u102-l1-w3",
+          "fr": "le canular",
+          "en": "hoax, prank",
+          "tip": "Pour rire ou pour piéger, pas forcément pour nuire."
+        },
+        {
+          "id": "u102-l1-w4",
+          "fr": "la théorie du complot",
+          "en": "conspiracy theory"
+        },
+        {
+          "id": "u102-l1-w5",
+          "fr": "le complotiste / la complotiste",
+          "en": "conspiracy theorist"
+        },
+        {
+          "id": "u102-l1-w6",
+          "fr": "truqué(e)",
+          "en": "doctored, faked",
+          "tip": "Une photo truquée, un match truqué."
+        },
+        {
+          "id": "u102-l1-w7",
+          "fr": "l'hypertrucage",
+          "en": "deepfake",
+          "tip": "Masculin. Terme officiel pour deepfake."
+        },
+        {
+          "id": "u102-l1-w8",
+          "fr": "détourner",
+          "en": "to twist, to misuse",
+          "tip": "Détourner une image de son sens."
+        },
+        {
+          "id": "u102-l1-w9",
+          "fr": "sorti(e) de son contexte",
+          "en": "taken out of context"
+        },
+        {
+          "id": "u102-l1-w10",
+          "fr": "tronqué(e)",
+          "en": "cut short, truncated",
+          "tip": "Une citation tronquée."
+        },
+        {
+          "id": "u102-l1-w11",
+          "fr": "relayer",
+          "en": "to pass on, to share",
+          "tip": "Relayer une information sur les réseaux."
+        },
+        {
+          "id": "u102-l1-w12",
+          "fr": "la viralité",
+          "en": "virality, how fast something spreads",
+          "tip": "De viral : la viralité d'une vidéo."
+        },
+        {
+          "id": "u102-l1-w13",
+          "fr": "crédule",
+          "en": "gullible",
+          "tip": "Même forme au masculin et au féminin."
+        },
+        {
+          "id": "u102-l1-w14",
+          "fr": "la crédulité",
+          "en": "gullibility"
+        },
+        {
+          "id": "u102-l1-w15",
+          "fr": "invérifiable",
+          "en": "unverifiable"
+        },
+        {
+          "id": "u102-l1-w16",
+          "fr": "la manipulation",
+          "en": "manipulation"
+        },
+        {
+          "id": "u102-l1-w17",
+          "fr": "le biais de confirmation",
+          "en": "confirmation bias",
+          "tip": "On croit plus vite ce qui confirme nos idées."
+        },
+        {
+          "id": "u102-l1-w18",
+          "fr": "l'emballement",
+          "en": "frenzy, runaway reaction",
+          "tip": "Masculin. L'emballement médiatique."
+        },
+        {
+          "id": "u102-l1-w19",
+          "fr": "démêler le vrai du faux",
+          "en": "to sort truth from lies",
+          "tip": "Démêler = to untangle."
+        },
+        {
+          "id": "u102-l1-w20",
+          "fr": "à des fins de",
+          "en": "for the purpose of",
+          "tip": "À des fins politiques, à des fins commerciales."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u102-l1-s1",
+          "fr": "Cette photo du pont effondré est une infox : elle date de 2010.",
+          "en": "This photo of the collapsed bridge is fake news: it dates from 2010.",
+          "note": "u102-l1-n1"
+        },
+        {
+          "id": "u102-l1-s2",
+          "fr": "Le poisson d'avril de L'Écho était un canular particulièrement réussi.",
+          "en": "L'Écho's April Fool was a particularly good hoax.",
+          "note": "u102-l1-n1"
+        },
+        {
+          "id": "u102-l1-s3",
+          "fr": "Les complotistes voient une manipulation derrière chaque événement.",
+          "en": "Conspiracy theorists see manipulation behind every event.",
+          "note": "u102-l1-n1"
+        },
+        {
+          "id": "u102-l1-s4",
+          "fr": "Une photo truquée et un chiffre invérifiable : c'est de l'intox !",
+          "en": "A doctored photo and an unverifiable figure: it's all lies!",
+          "note": "u102-l1-n1"
+        },
+        {
+          "id": "u102-l1-s5",
+          "fr": "Cette citation tronquée lui fait dire le contraire de sa pensée.",
+          "en": "This truncated quotation makes the speaker say the opposite of what they meant.",
+          "note": "u102-l1-n2"
+        },
+        {
+          "id": "u102-l1-s6",
+          "fr": "La vidéo, sortie de son contexte, a été vue un million de fois.",
+          "en": "The video, taken out of context, was viewed a million times.",
+          "note": "u102-l1-n2"
+        },
+        {
+          "id": "u102-l1-s7",
+          "fr": "Ces images ont été détournées à des fins politiques.",
+          "en": "These pictures were twisted for political purposes.",
+          "note": "u102-l1-n2"
+        },
+        {
+          "id": "u102-l1-s8",
+          "fr": "Avec l'hypertrucage, on peut faire dire n'importe quoi à n'importe qui.",
+          "en": "With deepfakes, you can make anyone say anything.",
+          "note": "u102-l1-n2"
+        },
+        {
+          "id": "u102-l1-s9",
+          "fr": "Beaucoup d'internautes ont relayé l'infox sans même lire l'article.",
+          "en": "Many internet users passed on the fake news without even reading the article.",
+          "note": "u102-l1-n3"
+        },
+        {
+          "id": "u102-l1-s10",
+          "fr": "Le biais de confirmation nous rend crédules face à ce qui nous arrange.",
+          "en": "Confirmation bias makes us gullible about whatever suits us.",
+          "note": "u102-l1-n3"
+        },
+        {
+          "id": "u102-l1-s11",
+          "fr": "La viralité d'une infox dépend surtout de l'émotion qu'elle provoque.",
+          "en": "How fast fake news spreads depends above all on the emotion it stirs up.",
+          "note": "u102-l1-n3"
+        },
+        {
+          "id": "u102-l1-s12",
+          "fr": "Face à l'emballement des réseaux, prenons le temps de démêler le vrai du faux.",
+          "en": "Faced with the online frenzy, let's take the time to sort truth from lies.",
+          "note": "u102-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u102-l1-g1",
+          "prompt": "Ce n'est pas une vraie information, c'est une ___.",
+          "en": "It isn't real news, it's fake news.",
+          "answer": "infox",
+          "options": [
+            "infox",
+            "infos",
+            "informe"
+          ],
+          "why": "u102-l1-n1"
+        },
+        {
+          "id": "u102-l1-g2",
+          "prompt": "Cette citation ___ lui fait dire le contraire de sa pensée.",
+          "en": "This truncated quotation makes the speaker say the opposite of what they meant.",
+          "answer": "tronquée",
+          "options": [
+            "tronquée",
+            "tronqué",
+            "tronquer"
+          ],
+          "why": "u102-l1-n2"
+        },
+        {
+          "id": "u102-l1-g3",
+          "prompt": "La vidéo, sortie de son ___, a été vue un million de fois.",
+          "en": "The video, taken out of context, was viewed a million times.",
+          "answer": "contexte",
+          "options": [
+            "contexte",
+            "contextes",
+            "contextuel"
+          ],
+          "why": "u102-l1-n2"
+        },
+        {
+          "id": "u102-l1-g4",
+          "prompt": "Ces images ont été ___ à des fins politiques.",
+          "en": "These pictures were twisted for political purposes.",
+          "answer": "détournées",
+          "options": [
+            "détournées",
+            "détournés",
+            "détourner"
+          ],
+          "why": "u102-l1-n2"
+        },
+        {
+          "id": "u102-l1-g5",
+          "prompt": "La fausse nouvelle s'est ___ en quelques heures.",
+          "en": "The false story spread within a few hours.",
+          "answer": "propagée",
+          "options": [
+            "propagée",
+            "propagé",
+            "propager"
+          ],
+          "why": "u102-l1-n3"
+        },
+        {
+          "id": "u102-l1-g6",
+          "prompt": "Beaucoup d'internautes ont ___ l'infox sans la vérifier.",
+          "en": "Many internet users passed on the fake news without checking it.",
+          "answer": "relayé",
+          "options": [
+            "relayé",
+            "relayer",
+            "relais"
+          ],
+          "why": "u102-l1-n3"
+        },
+        {
+          "id": "u102-l1-g7",
+          "prompt": "Prenons le temps de démêler le vrai ___ faux.",
+          "en": "Let's take the time to sort truth from lies.",
+          "answer": "du",
+          "options": [
+            "du",
+            "au",
+            "de"
+          ],
+          "why": "u102-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u102-l1-v1",
+          "kind": "scale",
+          "title": "From mistake to manipulation",
+          "caption": "Not every false story is a lie: what matters is the intention behind it.",
+          "from": "no intention to deceive",
+          "to": "organised deception",
+          "items": [
+            {
+              "fr": "l'erreur",
+              "en": "an honest mistake"
+            },
+            {
+              "fr": "le canular",
+              "en": "a prank, a hoax"
+            },
+            {
+              "fr": "la rumeur",
+              "en": "an unchecked rumour"
+            },
+            {
+              "fr": "l'infox",
+              "en": "fake news meant to deceive"
+            },
+            {
+              "fr": "la campagne de désinformation",
+              "en": "an organised disinformation campaign"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u102-l2",
+      "title": "The press",
+      "goal": "Je peux décrire le fonctionnement d'un journal et les droits et devoirs des journalistes.",
+      "notes": [
+        {
+          "id": "u102-l2-n1",
+          "title": "Le paysage de la presse",
+          "body": "On distingue la **presse écrite**, sur papier, et la presse en ligne ; selon le rythme de parution, le quotidien, l'hebdomadaire et le mensuel. En France, la **presse quotidienne régionale** (la PQR) est très lue : *Ouest-France* est le quotidien le plus diffusé du pays. Une **agence de presse** comme l'AFP envoie des **dépêches** à toutes les rédactions. In short: print versus online press; the regional dailies are widely read; news agencies send wire stories (dépêches) to newsrooms.",
+          "examples": [
+            {
+              "fr": "Ouest-France est un titre de la presse quotidienne régionale.",
+              "en": "Ouest-France is a regional daily newspaper."
+            },
+            {
+              "fr": "La nouvelle est tombée sous forme de dépêche à six heures du matin.",
+              "en": "The news came in as a wire story at six in the morning."
+            },
+            {
+              "fr": "Ce magazine a perdu la moitié de son tirage en dix ans.",
+              "en": "This magazine has lost half its circulation in ten years."
+            }
+          ]
+        },
+        {
+          "id": "u102-l2-n2",
+          "title": "La vie d'une rédaction",
+          "body": "Le matin, la **conférence de rédaction** choisit les sujets et ce qui va **faire la une**. Les journalistes salariés et les **pigistes**, payés à l'article, enquêtent et écrivent. Le soir, c'est le **bouclage** : le journal part à l'impression. La **ligne éditoriale** donne le ton général du titre. In short: the morning editorial meeting picks the stories, the bouclage is the final deadline, and the ligne éditoriale sets the paper's tone.",
+          "examples": [
+            {
+              "fr": "En conférence de rédaction, on a décidé que l'incendie ferait la une.",
+              "en": "At the editorial meeting, it was decided that the fire would make the front page."
+            },
+            {
+              "fr": "Plume a commencé comme pigiste avant d'être embauchée à L'Écho.",
+              "en": "Plume started as a freelancer before being taken on at L'Écho."
+            },
+            {
+              "fr": "Le soir du bouclage, personne ne quitte la rédaction avant minuit.",
+              "en": "On deadline night, nobody leaves the newsroom before midnight."
+            }
+          ]
+        },
+        {
+          "id": "u102-l2-n3",
+          "title": "Droits et devoirs du journaliste",
+          "body": "En France, la **liberté de la presse** est garantie par la loi du 29 juillet 1881. Le journaliste doit respecter une **déontologie** : vérifier, citer ses sources, corriger ses erreurs, comme le demande la Charte de Munich (1971). La loi protège le **secret des sources**, et toute personne mise en cause dispose d'un **droit de réponse**. On s'inquiète aussi de la **concentration des médias** : quand quelques groupes possèdent de nombreux titres, le **pluralisme** est menacé. In short: press freedom (law of 1881), professional ethics, protection of sources and the right of reply; media concentration threatens pluralism.",
+          "examples": [
+            {
+              "fr": "La loi de 1881 garantit la liberté de la presse.",
+              "en": "The 1881 law guarantees press freedom."
+            },
+            {
+              "fr": "Un journaliste ne révèle jamais ses sources : c'est le secret des sources.",
+              "en": "A journalist never reveals their sources: that is the protection of sources."
+            },
+            {
+              "fr": "Le maire a exercé son droit de réponse dans le numéro suivant.",
+              "en": "The mayor used the right of reply in the next issue."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u102-l2-w1",
+          "fr": "la presse écrite",
+          "en": "the print press",
+          "tip": "Par opposition à la presse en ligne."
+        },
+        {
+          "id": "u102-l2-w2",
+          "fr": "le titre de presse",
+          "en": "publication, newspaper",
+          "tip": "Le Monde, Ouest-France : des titres de presse."
+        },
+        {
+          "id": "u102-l2-w3",
+          "fr": "la presse quotidienne régionale",
+          "en": "the regional daily press",
+          "tip": "Abrégé : la PQR."
+        },
+        {
+          "id": "u102-l2-w4",
+          "fr": "le tirage",
+          "en": "circulation, print run",
+          "tip": "Un journal à fort tirage."
+        },
+        {
+          "id": "u102-l2-w5",
+          "fr": "faire la une",
+          "en": "to make the front page"
+        },
+        {
+          "id": "u102-l2-w6",
+          "fr": "l'exclusivité",
+          "en": "exclusive (story)",
+          "tip": "Féminin. Terme officiel pour scoop : en exclusivité."
+        },
+        {
+          "id": "u102-l2-w7",
+          "fr": "l'agence de presse",
+          "en": "news agency",
+          "tip": "Féminin. L'AFP est une agence de presse."
+        },
+        {
+          "id": "u102-l2-w8",
+          "fr": "le pigiste / la pigiste",
+          "en": "freelance journalist",
+          "tip": "Payé(e) à la pige, c'est-à-dire à l'article."
+        },
+        {
+          "id": "u102-l2-w9",
+          "fr": "le scoop",
+          "en": "scoop, exclusive",
+          "tip": "Anglicisme courant."
+        },
+        {
+          "id": "u102-l2-w10",
+          "fr": "la conférence de rédaction",
+          "en": "editorial meeting",
+          "tip": "Chaque matin, on y choisit les sujets."
+        },
+        {
+          "id": "u102-l2-w11",
+          "fr": "le bouclage",
+          "en": "going to press, final deadline",
+          "tip": "Le soir du bouclage, tout le monde court."
+        },
+        {
+          "id": "u102-l2-w12",
+          "fr": "la ligne éditoriale",
+          "en": "editorial line",
+          "tip": "Le ton et les choix d'un journal."
+        },
+        {
+          "id": "u102-l2-w13",
+          "fr": "le journalisme d'investigation",
+          "en": "investigative journalism"
+        },
+        {
+          "id": "u102-l2-w14",
+          "fr": "la déontologie",
+          "en": "professional ethics",
+          "tip": "Adjectif : déontologique."
+        },
+        {
+          "id": "u102-l2-w15",
+          "fr": "le secret des sources",
+          "en": "protection of sources"
+        },
+        {
+          "id": "u102-l2-w16",
+          "fr": "l'indépendance",
+          "en": "independence",
+          "tip": "Féminin. L'indépendance d'une rédaction."
+        },
+        {
+          "id": "u102-l2-w17",
+          "fr": "la liberté de la presse",
+          "en": "press freedom",
+          "tip": "En France, loi du 29 juillet 1881."
+        },
+        {
+          "id": "u102-l2-w18",
+          "fr": "la concentration des médias",
+          "en": "media concentration",
+          "tip": "Quand quelques groupes possèdent beaucoup de titres."
+        },
+        {
+          "id": "u102-l2-w19",
+          "fr": "le pluralisme",
+          "en": "pluralism, diversity of opinion",
+          "tip": "Le pluralisme de l'information."
+        },
+        {
+          "id": "u102-l2-w20",
+          "fr": "le droit de réponse",
+          "en": "right of reply",
+          "tip": "Toute personne mise en cause peut l'exercer."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u102-l2-s1",
+          "fr": "Ouest-France est un titre de la presse quotidienne régionale.",
+          "en": "Ouest-France is a regional daily newspaper.",
+          "note": "u102-l2-n1"
+        },
+        {
+          "id": "u102-l2-s2",
+          "fr": "La nouvelle est tombée sous forme de dépêche à six heures du matin.",
+          "en": "The news came in as a wire story at six in the morning.",
+          "note": "u102-l2-n1"
+        },
+        {
+          "id": "u102-l2-s3",
+          "fr": "En conférence de rédaction, on a décidé que l'incendie ferait la une.",
+          "en": "At the editorial meeting, it was decided that the fire would make the front page.",
+          "note": "u102-l2-n2"
+        },
+        {
+          "id": "u102-l2-s4",
+          "fr": "Plume a commencé comme pigiste avant d'être embauchée à L'Écho.",
+          "en": "Plume started as a freelancer before being taken on at L'Écho.",
+          "note": "u102-l2-n2"
+        },
+        {
+          "id": "u102-l2-s5",
+          "fr": "Le soir du bouclage, personne ne quitte la rédaction avant minuit.",
+          "en": "On deadline night, nobody leaves the newsroom before midnight.",
+          "note": "u102-l2-n2"
+        },
+        {
+          "id": "u102-l2-s6",
+          "fr": "Ce scoop, publié en exclusivité, est le fruit de six mois de journalisme d'investigation.",
+          "en": "This scoop, published as an exclusive, is the result of six months of investigative journalism.",
+          "note": "u102-l2-n2"
+        },
+        {
+          "id": "u102-l2-s7",
+          "fr": "La ligne éditoriale de cet hebdomadaire privilégie les reportages de terrain.",
+          "en": "This weekly's editorial line favours on-the-ground reporting.",
+          "note": "u102-l2-n2"
+        },
+        {
+          "id": "u102-l2-s8",
+          "fr": "La loi de 1881 garantit la liberté de la presse.",
+          "en": "The 1881 law guarantees press freedom.",
+          "note": "u102-l2-n3"
+        },
+        {
+          "id": "u102-l2-s9",
+          "fr": "Un journaliste ne révèle jamais ses sources : c'est le secret des sources.",
+          "en": "A journalist never reveals their sources: that is the protection of sources.",
+          "note": "u102-l2-n3"
+        },
+        {
+          "id": "u102-l2-s10",
+          "fr": "Le maire a exercé son droit de réponse dans le numéro suivant.",
+          "en": "The mayor used the right of reply in the next issue.",
+          "note": "u102-l2-n3"
+        },
+        {
+          "id": "u102-l2-s11",
+          "fr": "La concentration des médias inquiète les défenseurs du pluralisme.",
+          "en": "Media concentration worries the defenders of pluralism.",
+          "note": "u102-l2-n3"
+        },
+        {
+          "id": "u102-l2-s12",
+          "fr": "Sans indépendance financière, une rédaction peut difficilement respecter sa déontologie.",
+          "en": "Without financial independence, a newsroom can hardly stick to its ethics.",
+          "note": "u102-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u102-l2-g1",
+          "prompt": "Le soir du ___, personne ne quitte la rédaction.",
+          "en": "On deadline night, nobody leaves the newsroom.",
+          "answer": "bouclage",
+          "options": [
+            "bouclage",
+            "bouclé",
+            "boucler"
+          ],
+          "why": "u102-l2-n2"
+        },
+        {
+          "id": "u102-l2-g2",
+          "prompt": "En conférence de ___, on choisit les sujets du jour.",
+          "en": "At the editorial meeting, the day's stories are chosen.",
+          "answer": "rédaction",
+          "options": [
+            "rédaction",
+            "rédacteur",
+            "rédiger"
+          ],
+          "why": "u102-l2-n2"
+        },
+        {
+          "id": "u102-l2-g3",
+          "prompt": "On a décidé que l'incendie ferait la ___.",
+          "en": "It was decided that the fire would make the front page.",
+          "answer": "une",
+          "options": [
+            "une",
+            "un",
+            "unes"
+          ],
+          "why": "u102-l2-n2"
+        },
+        {
+          "id": "u102-l2-g4",
+          "prompt": "Plume a commencé comme ___ avant d'être embauchée.",
+          "en": "Plume started as a freelancer before being taken on.",
+          "answer": "pigiste",
+          "options": [
+            "pigiste",
+            "pige",
+            "pigée"
+          ],
+          "why": "u102-l2-n2"
+        },
+        {
+          "id": "u102-l2-g5",
+          "prompt": "Un journaliste ne révèle jamais ses ___.",
+          "en": "A journalist never reveals their sources.",
+          "answer": "sources",
+          "options": [
+            "sources",
+            "source",
+            "sourcés"
+          ],
+          "why": "u102-l2-n3"
+        },
+        {
+          "id": "u102-l2-g6",
+          "prompt": "Le maire a exercé son droit ___ réponse.",
+          "en": "The mayor used the right of reply.",
+          "answer": "de",
+          "options": [
+            "de",
+            "du",
+            "pour"
+          ],
+          "why": "u102-l2-n3"
+        },
+        {
+          "id": "u102-l2-g7",
+          "prompt": "La concentration des médias menace le ___.",
+          "en": "Media concentration threatens pluralism.",
+          "answer": "pluralisme",
+          "options": [
+            "pluralisme",
+            "pluraliste",
+            "pluralité"
+          ],
+          "why": "u102-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u102-l2-v1",
+          "kind": "timeline",
+          "title": "A day at a daily paper",
+          "caption": "A typical day; every newsroom has its own rhythm.",
+          "points": [
+            {
+              "label": "6 h",
+              "fr": "Les premières dépêches tombent.",
+              "en": "The first wire stories come in."
+            },
+            {
+              "label": "9 h",
+              "fr": "Conférence de rédaction : on choisit la une.",
+              "en": "Editorial meeting: the front page is chosen."
+            },
+            {
+              "label": "10 h–19 h",
+              "fr": "Reportages, interviews, rédaction des articles.",
+              "en": "Reporting, interviews, writing the articles."
+            },
+            {
+              "label": "21 h",
+              "fr": "Bouclage : plus aucune modification.",
+              "en": "Going to press: no more changes."
+            },
+            {
+              "label": "23 h",
+              "fr": "Impression du journal.",
+              "en": "The paper is printed."
+            },
+            {
+              "label": "6 h",
+              "fr": "Le journal arrive au kiosque.",
+              "en": "The paper reaches the newsstand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u102-l3",
+      "title": "Social networks",
+      "goal": "Je peux parler des réseaux sociaux : bulles de filtres, chambres d'écho et économie de l'attention.",
+      "notes": [
+        {
+          "id": "u102-l3-n1",
+          "title": "Les mots officiels du numérique",
+          "body": "La Commission d'enrichissement de la langue française propose des équivalents aux anglicismes : **mot-dièse** pour *hashtag*, **mention j'aime** pour *like*, *infox* pour *fake news*, *courriel* pour *e-mail*. On les trouve dans la presse et les textes officiels ; à l'oral, la plupart des gens disent encore *hashtag* ou *like*. À l'écrit soutenu, préférez le terme officiel. In short: French has official terms (mot-dièse, mention j'aime), but people still say hashtag and like when speaking.",
+          "examples": [
+            {
+              "fr": "Le mot-dièse de la campagne a été repris des milliers de fois.",
+              "en": "The campaign's hashtag was picked up thousands of times."
+            },
+            {
+              "fr": "Cette publication a recueilli plus de dix mille mentions j'aime.",
+              "en": "This post got more than ten thousand likes."
+            },
+            {
+              "fr": "À l'oral, on dit plutôt : « Ta photo a eu combien de likes ? »",
+              "en": "When speaking, people tend to say: \"How many likes did your photo get?\""
+            }
+          ]
+        },
+        {
+          "id": "u102-l3-n2",
+          "title": "Enfermés dans une bulle",
+          "body": "Les algorithmes nous montrent surtout ce qui nous plaît déjà : c'est la **bulle de filtres**. Dans une **chambre d'écho**, on n'entend plus que des avis semblables au sien, qui se renforcent les uns les autres. Résultat : la **polarisation** augmente et chacun campe sur ses positions. In short: algorithms build a filter bubble; in an echo chamber you only hear views like your own, which fuels polarisation.",
+          "examples": [
+            {
+              "fr": "À force de ne lire que des avis semblables, on finit dans une chambre d'écho.",
+              "en": "If you only ever read similar opinions, you end up in an echo chamber."
+            },
+            {
+              "fr": "Les algorithmes enferment chaque internaute dans une bulle de filtres.",
+              "en": "Algorithms shut each internet user inside a filter bubble."
+            },
+            {
+              "fr": "La polarisation des débats rend toute discussion difficile.",
+              "en": "The polarisation of debates makes any discussion difficult."
+            }
+          ]
+        },
+        {
+          "id": "u102-l3-n3",
+          "title": "Faire + infinitif : ce que les plateformes nous font faire",
+          "body": "**Faire** + infinitif signifie qu'on provoque une action : *faire défiler*, *faire réagir*, *faire circuler*. Les plateformes vivent de l'**économie de l'attention** : plus elles nous font rester, plus elles vendent de publicité. Le pronom se place avant *faire*, et *fait* ne s'accorde jamais ici : *ces vidéos* **les ont fait** *rire*. In short: faire + infinitive means making something happen; the pronoun goes before faire, and fait never agrees in this structure.",
+          "examples": [
+            {
+              "fr": "On fait défiler son fil d'actualité pendant des heures sans s'en rendre compte.",
+              "en": "You scroll through your feed for hours without realising it."
+            },
+            {
+              "fr": "Cette publication est faite pour nous faire réagir.",
+              "en": "This post is designed to get a reaction out of us."
+            },
+            {
+              "fr": "Ces vidéos les ont fait rire aux larmes.",
+              "en": "These videos made them laugh till they cried."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u102-l3-w1",
+          "fr": "la plateforme",
+          "en": "platform",
+          "tip": "Une plateforme de vidéos."
+        },
+        {
+          "id": "u102-l3-w2",
+          "fr": "s'abonner à",
+          "en": "to follow, to subscribe to",
+          "tip": "Je me suis abonnée à son compte."
+        },
+        {
+          "id": "u102-l3-w3",
+          "fr": "le pseudonyme",
+          "en": "pseudonym, username",
+          "tip": "Familier : le pseudo."
+        },
+        {
+          "id": "u102-l3-w4",
+          "fr": "l'anonymat",
+          "en": "anonymity",
+          "tip": "Masculin. Sous couvert d'anonymat."
+        },
+        {
+          "id": "u102-l3-w5",
+          "fr": "l'identité numérique",
+          "en": "digital identity",
+          "tip": "Féminin. Tout ce qu'on trouve sur vous en ligne."
+        },
+        {
+          "id": "u102-l3-w6",
+          "fr": "la notification",
+          "en": "notification"
+        },
+        {
+          "id": "u102-l3-w7",
+          "fr": "faire défiler",
+          "en": "to scroll through",
+          "tip": "Faire défiler son fil d'actualité."
+        },
+        {
+          "id": "u102-l3-w8",
+          "fr": "la mention j'aime",
+          "en": "like (on a post)",
+          "tip": "Terme officiel. On dit souvent « un like »."
+        },
+        {
+          "id": "u102-l3-w9",
+          "fr": "le mot-dièse",
+          "en": "hashtag",
+          "tip": "Terme officiel pour hashtag."
+        },
+        {
+          "id": "u102-l3-w10",
+          "fr": "devenir viral(e)",
+          "en": "to go viral"
+        },
+        {
+          "id": "u102-l3-w11",
+          "fr": "la bulle de filtres",
+          "en": "filter bubble"
+        },
+        {
+          "id": "u102-l3-w12",
+          "fr": "la chambre d'écho",
+          "en": "echo chamber"
+        },
+        {
+          "id": "u102-l3-w13",
+          "fr": "la polarisation",
+          "en": "polarisation"
+        },
+        {
+          "id": "u102-l3-w14",
+          "fr": "l'économie de l'attention",
+          "en": "attention economy",
+          "tip": "Féminin. Notre temps d'écran est une marchandise."
+        },
+        {
+          "id": "u102-l3-w15",
+          "fr": "chronophage",
+          "en": "time-consuming",
+          "tip": "Du grec chronos (le temps) et -phage (qui mange)."
+        },
+        {
+          "id": "u102-l3-w16",
+          "fr": "l'addiction",
+          "en": "addiction",
+          "tip": "Féminin. L'addiction aux écrans."
+        },
+        {
+          "id": "u102-l3-w17",
+          "fr": "le cyberharcèlement",
+          "en": "cyberbullying, online harassment"
+        },
+        {
+          "id": "u102-l3-w18",
+          "fr": "la haine en ligne",
+          "en": "online hate"
+        },
+        {
+          "id": "u102-l3-w19",
+          "fr": "la modération",
+          "en": "content moderation",
+          "tip": "Les modérateurs font la modération."
+        },
+        {
+          "id": "u102-l3-w20",
+          "fr": "le signalement",
+          "en": "report (of a post)",
+          "tip": "De signaler."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u102-l3-s1",
+          "fr": "Le mot-dièse de la campagne a été repris des milliers de fois.",
+          "en": "The campaign's hashtag was picked up thousands of times.",
+          "note": "u102-l3-n1"
+        },
+        {
+          "id": "u102-l3-s2",
+          "fr": "Cette publication a recueilli plus de dix mille mentions j'aime.",
+          "en": "This post got more than ten thousand likes.",
+          "note": "u102-l3-n1"
+        },
+        {
+          "id": "u102-l3-s3",
+          "fr": "Je me suis abonnée au compte de la médiathèque pour suivre ses ateliers.",
+          "en": "I've followed the library's account to keep up with its workshops.",
+          "note": "u102-l3-n1"
+        },
+        {
+          "id": "u102-l3-s4",
+          "fr": "Sous couvert d'anonymat, certains se permettent des insultes.",
+          "en": "Hiding behind anonymity, some people allow themselves to throw insults."
+        },
+        {
+          "id": "u102-l3-s5",
+          "fr": "Le cyberharcèlement peut avoir des conséquences dramatiques chez les adolescents.",
+          "en": "Cyberbullying can have tragic consequences for teenagers."
+        },
+        {
+          "id": "u102-l3-s6",
+          "fr": "À force de ne lire que des avis semblables, on finit dans une chambre d'écho.",
+          "en": "If you only ever read similar opinions, you end up in an echo chamber.",
+          "note": "u102-l3-n2"
+        },
+        {
+          "id": "u102-l3-s7",
+          "fr": "Les algorithmes enferment chaque internaute dans une bulle de filtres.",
+          "en": "Algorithms shut each internet user inside a filter bubble.",
+          "note": "u102-l3-n2"
+        },
+        {
+          "id": "u102-l3-s8",
+          "fr": "La polarisation des débats rend toute discussion difficile.",
+          "en": "The polarisation of debates makes any discussion difficult.",
+          "note": "u102-l3-n2"
+        },
+        {
+          "id": "u102-l3-s9",
+          "fr": "On fait défiler son fil d'actualité pendant des heures sans s'en rendre compte.",
+          "en": "You scroll through your feed for hours without realising it.",
+          "note": "u102-l3-n3"
+        },
+        {
+          "id": "u102-l3-s10",
+          "fr": "Les plateformes vivent de l'économie de l'attention : notre temps vaut de l'or.",
+          "en": "Platforms live off the attention economy: our time is worth its weight in gold.",
+          "note": "u102-l3-n3"
+        },
+        {
+          "id": "u102-l3-s11",
+          "fr": "Les réseaux sont chronophages : coupez les notifications !",
+          "en": "Social networks eat up your time: turn off the notifications!"
+        },
+        {
+          "id": "u102-l3-s12",
+          "fr": "Après plusieurs signalements, la plateforme a supprimé les messages haineux.",
+          "en": "After several reports, the platform deleted the hateful messages."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u102-l3-g1",
+          "prompt": "Le ___ de la campagne a été repris des milliers de fois.",
+          "en": "The campaign's hashtag was picked up thousands of times.",
+          "answer": "mot-dièse",
+          "options": [
+            "mot-dièse",
+            "mots-dièses",
+            "mot-dièses"
+          ],
+          "why": "u102-l3-n1"
+        },
+        {
+          "id": "u102-l3-g2",
+          "prompt": "Cette publication a recueilli dix mille ___ j'aime.",
+          "en": "This post got ten thousand likes.",
+          "answer": "mentions",
+          "options": [
+            "mentions",
+            "mention",
+            "mentionnés"
+          ],
+          "why": "u102-l3-n1"
+        },
+        {
+          "id": "u102-l3-g3",
+          "prompt": "Les algorithmes nous enferment dans une bulle de ___.",
+          "en": "Algorithms shut us inside a filter bubble.",
+          "answer": "filtres",
+          "options": [
+            "filtres",
+            "filtrés",
+            "filtrer"
+          ],
+          "why": "u102-l3-n2"
+        },
+        {
+          "id": "u102-l3-g4",
+          "prompt": "Dans une chambre d'___, on n'entend que des avis semblables.",
+          "en": "In an echo chamber, you only hear similar opinions.",
+          "answer": "écho",
+          "options": [
+            "écho",
+            "écot",
+            "éco"
+          ],
+          "why": "u102-l3-n2"
+        },
+        {
+          "id": "u102-l3-g5",
+          "prompt": "Ces vidéos les ont ___ rire aux larmes.",
+          "en": "These videos made them laugh till they cried.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "faits",
+            "faire"
+          ],
+          "why": "u102-l3-n3"
+        },
+        {
+          "id": "u102-l3-g6",
+          "prompt": "On fait ___ son fil d'actualité pendant des heures.",
+          "en": "You scroll through your feed for hours.",
+          "answer": "défiler",
+          "options": [
+            "défiler",
+            "défilé",
+            "défile"
+          ],
+          "why": "u102-l3-n3"
+        },
+        {
+          "id": "u102-l3-g7",
+          "prompt": "Les réseaux sont très ___ : on y perd des heures.",
+          "en": "Social networks eat up your time: you lose hours on them.",
+          "answer": "chronophages",
+          "options": [
+            "chronophages",
+            "chronophage",
+            "chronophagie"
+          ],
+          "why": "u102-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u102-l3-v1",
+          "kind": "table",
+          "title": "Official term or everyday word?",
+          "caption": "Use the official term in formal writing; you will hear the English word everywhere.",
+          "head": [
+            "Terme officiel",
+            "À l'oral",
+            "English"
+          ],
+          "rows": [
+            [
+              "le mot-dièse",
+              "le hashtag",
+              "hashtag"
+            ],
+            [
+              "la mention j'aime",
+              "le like",
+              "like"
+            ],
+            [
+              "l'infox",
+              "la fake news",
+              "fake news"
+            ],
+            [
+              "l'hypertrucage",
+              "le deepfake",
+              "deepfake"
+            ],
+            [
+              "le courriel",
+              "le mail",
+              "email"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u102-l4",
+      "title": "Advertising",
+      "goal": "Je peux analyser une publicité et reconnaître les procédés trompeurs.",
+      "notes": [
+        {
+          "id": "u102-l4-n1",
+          "title": "Les supports de la publicité",
+          "body": "La **pub** (familier) prend bien des formes : le **spot publicitaire** à la télévision ou à la radio, l'**encart** dans un journal, l'**affichage** sur des **panneaux** dans la rue et, sur les réseaux, le **partenariat rémunéré** avec un influenceur. Au cinéma, le **placement de produit** glisse une marque dans le décor. Celui qui paie la publicité est l'**annonceur** ; celui qui la conçoit, le **publicitaire**. In short: commercials, inserts, posters, paid partnerships, product placement; the annonceur pays, the publicitaire designs.",
+          "examples": [
+            {
+              "fr": "Le spot publicitaire passe juste avant le journal de vingt heures.",
+              "en": "The commercial is shown just before the eight o'clock news."
+            },
+            {
+              "fr": "Dans ce film, le placement de produit est si visible qu'il en devient comique.",
+              "en": "In this film, the product placement is so obvious that it becomes comic."
+            },
+            {
+              "fr": "L'annonceur a acheté une pleine page dans le quotidien.",
+              "en": "The advertiser bought a full page in the daily paper."
+            }
+          ]
+        },
+        {
+          "id": "u102-l4-n2",
+          "title": "Les verbes de la séduction",
+          "body": "Une publicité **vante les mérites** d'un produit. Elle **cible** un public précis, sa **cible**, et joue sur les émotions : une offre **alléchante**, un **slogan** facile à retenir, un titre **racoleur**. Le **matraquage** consiste à répéter le même message partout, sans arrêt. In short: vanter les mérites de (to sing the praises of), cibler (to target), jouer sur les émotions; matraquage is endless repetition.",
+          "examples": [
+            {
+              "fr": "La campagne cible les adolescents de 13 à 17 ans.",
+              "en": "The campaign targets teenagers aged 13 to 17."
+            },
+            {
+              "fr": "Ce spot vante les mérites d'une voiture prétendument propre.",
+              "en": "This commercial sings the praises of a supposedly clean car."
+            },
+            {
+              "fr": "Après trois semaines de matraquage, tout le monde connaît le slogan par cœur.",
+              "en": "After three weeks of relentless plugging, everyone knows the slogan by heart."
+            }
+          ]
+        },
+        {
+          "id": "u102-l4-n3",
+          "title": "Ce que la loi interdit",
+          "body": "En France, la **publicité mensongère** (la loi parle aujourd'hui de *pratique commerciale trompeuse*) est interdite. La loi Évin (1991) encadre strictement la publicité pour l'alcool et le tabac. Depuis 2023, une loi oblige les influenceurs à signaler clairement un **partenariat rémunéré**. Les associations dénoncent aussi l'**écoblanchiment** : se donner une **image de marque** écologique sans changer ses pratiques. In short: misleading ads are illegal, the loi Évin restricts alcohol and tobacco ads, influencers must flag paid partnerships since 2023, and écoblanchiment means greenwashing.",
+          "examples": [
+            {
+              "fr": "Une publicité mensongère peut coûter très cher à l'annonceur.",
+              "en": "Misleading advertising can cost the advertiser dearly."
+            },
+            {
+              "fr": "Planter trois arbres pour se dire écologique, c'est de l'écoblanchiment.",
+              "en": "Planting three trees to call yourself green is greenwashing."
+            },
+            {
+              "fr": "Cette vidéo est un partenariat rémunéré : l'influenceuse doit le signaler.",
+              "en": "This video is a paid partnership: the influencer has to say so."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u102-l4-w1",
+          "fr": "l'annonceur",
+          "en": "advertiser",
+          "tip": "Masculin. L'entreprise qui paie la publicité."
+        },
+        {
+          "id": "u102-l4-w2",
+          "fr": "le publicitaire / la publicitaire",
+          "en": "advertising executive",
+          "tip": "Celui ou celle qui conçoit la publicité."
+        },
+        {
+          "id": "u102-l4-w3",
+          "fr": "le slogan",
+          "en": "slogan"
+        },
+        {
+          "id": "u102-l4-w4",
+          "fr": "le spot publicitaire",
+          "en": "commercial (TV, radio)"
+        },
+        {
+          "id": "u102-l4-w5",
+          "fr": "l'encart publicitaire",
+          "en": "advertising insert (in a paper)",
+          "tip": "Masculin."
+        },
+        {
+          "id": "u102-l4-w6",
+          "fr": "le panneau publicitaire",
+          "en": "billboard"
+        },
+        {
+          "id": "u102-l4-w7",
+          "fr": "l'affichage",
+          "en": "poster advertising",
+          "tip": "Masculin. L'affichage dans la rue, dans le métro."
+        },
+        {
+          "id": "u102-l4-w8",
+          "fr": "le placement de produit",
+          "en": "product placement"
+        },
+        {
+          "id": "u102-l4-w9",
+          "fr": "la cible",
+          "en": "target audience",
+          "tip": "Le cœur de cible = the core target."
+        },
+        {
+          "id": "u102-l4-w10",
+          "fr": "cibler",
+          "en": "to target"
+        },
+        {
+          "id": "u102-l4-w11",
+          "fr": "le matraquage",
+          "en": "relentless plugging, bombardment",
+          "tip": "Du verbe matraquer, frapper sans arrêt."
+        },
+        {
+          "id": "u102-l4-w12",
+          "fr": "racoleur / racoleuse",
+          "en": "sensationalist, clickbait",
+          "tip": "Un titre racoleur."
+        },
+        {
+          "id": "u102-l4-w13",
+          "fr": "la publicité mensongère",
+          "en": "misleading advertising"
+        },
+        {
+          "id": "u102-l4-w14",
+          "fr": "l'image de marque",
+          "en": "brand image",
+          "tip": "Féminin."
+        },
+        {
+          "id": "u102-l4-w15",
+          "fr": "le partenariat rémunéré",
+          "en": "paid partnership",
+          "tip": "La mention obligatoire chez les influenceurs."
+        },
+        {
+          "id": "u102-l4-w16",
+          "fr": "vanter",
+          "en": "to praise, to extol",
+          "tip": "Vanter les mérites de = to sing the praises of."
+        },
+        {
+          "id": "u102-l4-w17",
+          "fr": "alléchant(e)",
+          "en": "tempting, enticing",
+          "tip": "Une offre alléchante."
+        },
+        {
+          "id": "u102-l4-w18",
+          "fr": "l'écoblanchiment",
+          "en": "greenwashing",
+          "tip": "Masculin. Terme officiel."
+        },
+        {
+          "id": "u102-l4-w19",
+          "fr": "l'achat impulsif",
+          "en": "impulse purchase",
+          "tip": "Masculin."
+        },
+        {
+          "id": "u102-l4-w20",
+          "fr": "la société de consommation",
+          "en": "consumer society"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u102-l4-s1",
+          "fr": "Le spot publicitaire passe juste avant le journal de vingt heures.",
+          "en": "The commercial is shown just before the eight o'clock news.",
+          "note": "u102-l4-n1"
+        },
+        {
+          "id": "u102-l4-s2",
+          "fr": "Dans ce film, le placement de produit est si visible qu'il en devient comique.",
+          "en": "In this film, the product placement is so obvious that it becomes comic.",
+          "note": "u102-l4-n1"
+        },
+        {
+          "id": "u102-l4-s3",
+          "fr": "Ce titre racoleur ne sert qu'à attirer les clics.",
+          "en": "This clickbait headline is only there to attract clicks.",
+          "note": "u102-l4-n2"
+        },
+        {
+          "id": "u102-l4-s4",
+          "fr": "La mairie veut réduire le nombre de panneaux publicitaires à l'entrée de la ville.",
+          "en": "The town hall wants to cut the number of billboards at the entrance to the town.",
+          "note": "u102-l4-n1"
+        },
+        {
+          "id": "u102-l4-s5",
+          "fr": "La campagne cible les adolescents de 13 à 17 ans.",
+          "en": "The campaign targets teenagers aged 13 to 17.",
+          "note": "u102-l4-n2"
+        },
+        {
+          "id": "u102-l4-s6",
+          "fr": "Ce spot vante les mérites d'une voiture prétendument propre.",
+          "en": "This commercial sings the praises of a supposedly clean car.",
+          "note": "u102-l4-n2"
+        },
+        {
+          "id": "u102-l4-s7",
+          "fr": "Après trois semaines de matraquage, tout le monde connaît le slogan par cœur.",
+          "en": "After three weeks of relentless plugging, everyone knows the slogan by heart.",
+          "note": "u102-l4-n2"
+        },
+        {
+          "id": "u102-l4-s8",
+          "fr": "Une promotion alléchante pousse souvent à l'achat impulsif.",
+          "en": "A tempting special offer often leads to impulse buying.",
+          "note": "u102-l4-n2"
+        },
+        {
+          "id": "u102-l4-s9",
+          "fr": "Une publicité mensongère peut coûter très cher à l'annonceur.",
+          "en": "Misleading advertising can cost the advertiser dearly.",
+          "note": "u102-l4-n3"
+        },
+        {
+          "id": "u102-l4-s10",
+          "fr": "Planter trois arbres pour se dire écologique, c'est de l'écoblanchiment.",
+          "en": "Planting three trees to call yourself green is greenwashing.",
+          "note": "u102-l4-n3"
+        },
+        {
+          "id": "u102-l4-s11",
+          "fr": "Cette vidéo est un partenariat rémunéré : l'influenceuse doit le signaler.",
+          "en": "This video is a paid partnership: the influencer has to say so.",
+          "note": "u102-l4-n3"
+        },
+        {
+          "id": "u102-l4-s12",
+          "fr": "Pour ses détracteurs, la publicité est le moteur de la société de consommation.",
+          "en": "For its critics, advertising is the engine of consumer society."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u102-l4-g1",
+          "prompt": "Le ___ publicitaire passe juste avant le journal.",
+          "en": "The commercial is shown just before the news.",
+          "answer": "spot",
+          "options": [
+            "spot",
+            "spots",
+            "spotte"
+          ],
+          "why": "u102-l4-n1"
+        },
+        {
+          "id": "u102-l4-g2",
+          "prompt": "La campagne ___ les adolescents de 13 à 17 ans.",
+          "en": "The campaign targets teenagers aged 13 to 17.",
+          "answer": "cible",
+          "options": [
+            "cible",
+            "cibles",
+            "cibler"
+          ],
+          "why": "u102-l4-n2"
+        },
+        {
+          "id": "u102-l4-g3",
+          "prompt": "Ce spot vante les ___ d'une voiture électrique.",
+          "en": "This commercial sings the praises of an electric car.",
+          "answer": "mérites",
+          "options": [
+            "mérites",
+            "méritent",
+            "mériter"
+          ],
+          "why": "u102-l4-n2"
+        },
+        {
+          "id": "u102-l4-g4",
+          "prompt": "Après trois semaines de ___, tout le monde connaît le slogan.",
+          "en": "After three weeks of relentless plugging, everyone knows the slogan.",
+          "answer": "matraquage",
+          "options": [
+            "matraquage",
+            "matraqué",
+            "matraquer"
+          ],
+          "why": "u102-l4-n2"
+        },
+        {
+          "id": "u102-l4-g5",
+          "prompt": "Une promotion ___ pousse à l'achat impulsif.",
+          "en": "A tempting special offer leads to impulse buying.",
+          "answer": "alléchante",
+          "options": [
+            "alléchante",
+            "alléchant",
+            "allécher"
+          ],
+          "why": "u102-l4-n2"
+        },
+        {
+          "id": "u102-l4-g6",
+          "prompt": "Se dire écologique sans rien changer, c'est de l'___.",
+          "en": "Calling yourself green without changing anything is greenwashing.",
+          "answer": "écoblanchiment",
+          "options": [
+            "écoblanchiment",
+            "écoblanchir",
+            "écoblanchi"
+          ],
+          "why": "u102-l4-n3"
+        },
+        {
+          "id": "u102-l4-g7",
+          "prompt": "La publicité ___ est interdite par la loi.",
+          "en": "Misleading advertising is banned by law.",
+          "answer": "mensongère",
+          "options": [
+            "mensongère",
+            "mensonger",
+            "mensonge"
+          ],
+          "why": "u102-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u102-l4-v1",
+          "kind": "table",
+          "title": "How to analyse an advert",
+          "caption": "Six questions to ask about any advert, from a billboard to a paid post.",
+          "head": [
+            "Question",
+            "Ce qu'on cherche"
+          ],
+          "rows": [
+            [
+              "Qui parle ?",
+              "l'annonceur, la marque"
+            ],
+            [
+              "À qui ?",
+              "la cible : âge, goûts, mode de vie"
+            ],
+            [
+              "Sur quel support ?",
+              "spot, affiche, encart, partenariat rémunéré"
+            ],
+            [
+              "Quel message ?",
+              "le slogan, la promesse"
+            ],
+            [
+              "Avec quels procédés ?",
+              "l'émotion, l'humour, la peur, une célébrité"
+            ],
+            [
+              "Que cache-t-elle ?",
+              "le prix réel, les défauts, l'impact écologique"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u102-l5",
+      "title": "Spotting fake news",
+      "goal": "Je peux comprendre un article de presse sur les infox et appliquer une méthode pour vérifier une information.",
+      "notes": [
+        {
+          "id": "u102-l5-n1",
+          "title": "Les verbes de la vigilance",
+          "body": "**Se fier à** (faire confiance à) et *se méfier de* sont contraires : *ne vous fiez pas au titre, méfiez-vous des chiffres sans source*. **Recouper** une information, c'est la comparer avec d'autres sources. **Décrypter**, c'est expliquer ce qui se cache derrière. Une fois le travail fait, on peut **rétablir la vérité**. In short: se fier à is the opposite of se méfier de; recouper means to cross-check, décrypter to decode, rétablir la vérité to set the facts straight.",
+          "examples": [
+            {
+              "fr": "Ne vous fiez jamais à une capture d'écran.",
+              "en": "Never trust a screenshot."
+            },
+            {
+              "fr": "Avant de publier, Plume recoupe toujours ses informations.",
+              "en": "Before publishing, Plume always cross-checks her information."
+            },
+            {
+              "fr": "La mairie a rétabli la vérité dès le lendemain.",
+              "en": "The town hall set the facts straight the very next day."
+            }
+          ]
+        },
+        {
+          "id": "u102-l5-n2",
+          "title": "Conseils : impératif ou infinitif ?",
+          "body": "Dans un article, on donne des conseils à l'**impératif** : *Vérifiez la date.* Dans une liste, une fiche ou un mode d'emploi, on préfère l'**infinitif**, plus neutre : *Vérifier la date. Recouper les sources.* À l'infinitif, la négation se place tout entière **devant** le verbe : *ne pas partager*. Ne mélangez pas les deux formes dans la même liste. In short: advice in an article uses the imperative (vérifiez); a checklist uses the infinitive (vérifier), with ne pas before the verb.",
+          "examples": [
+            {
+              "fr": "Méfiez-vous des titres trop accrocheurs.",
+              "en": "Be wary of headlines that are too catchy."
+            },
+            {
+              "fr": "Vérifier la provenance de l'image.",
+              "en": "Check where the image comes from."
+            },
+            {
+              "fr": "Ne pas partager une information avant de l'avoir recoupée.",
+              "en": "Don't share a piece of news before cross-checking it."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u102-l5-w1",
+          "fr": "l'éducation aux médias",
+          "en": "media literacy",
+          "tip": "Féminin. Enseignée à l'école en France."
+        },
+        {
+          "id": "u102-l5-w2",
+          "fr": "la provenance",
+          "en": "origin, where something comes from"
+        },
+        {
+          "id": "u102-l5-w3",
+          "fr": "la capture d'écran",
+          "en": "screenshot",
+          "tip": "Pluriel : des captures d'écran."
+        },
+        {
+          "id": "u102-l5-w4",
+          "fr": "la recherche d'image inversée",
+          "en": "reverse image search"
+        },
+        {
+          "id": "u102-l5-w5",
+          "fr": "le site parodique",
+          "en": "satirical website"
+        },
+        {
+          "id": "u102-l5-w6",
+          "fr": "accrocheur / accrocheuse",
+          "en": "catchy, eye-catching",
+          "tip": "Un titre accrocheur."
+        },
+        {
+          "id": "u102-l5-w7",
+          "fr": "la méfiance",
+          "en": "mistrust, wariness",
+          "tip": "Contraire : la confiance."
+        },
+        {
+          "id": "u102-l5-w8",
+          "fr": "la fiabilité",
+          "en": "reliability",
+          "tip": "De fiable."
+        },
+        {
+          "id": "u102-l5-w9",
+          "fr": "antérieur(e)",
+          "en": "earlier, previous",
+          "tip": "Antérieur à = before."
+        },
+        {
+          "id": "u102-l5-w10",
+          "fr": "authentique",
+          "en": "genuine, authentic"
+        },
+        {
+          "id": "u102-l5-w11",
+          "fr": "la mise en garde",
+          "en": "warning",
+          "tip": "Faire une mise en garde."
+        },
+        {
+          "id": "u102-l5-w12",
+          "fr": "le recoupement",
+          "en": "cross-checking",
+          "tip": "De recouper : le recoupement des sources."
+        },
+        {
+          "id": "u102-l5-w13",
+          "fr": "se fier à",
+          "en": "to trust, to rely on",
+          "tip": "Ne vous fiez pas au titre."
+        },
+        {
+          "id": "u102-l5-w14",
+          "fr": "décrypter",
+          "en": "to decode, to take apart"
+        },
+        {
+          "id": "u102-l5-w15",
+          "fr": "rétablir la vérité",
+          "en": "to set the facts straight"
+        },
+        {
+          "id": "u102-l5-w16",
+          "fr": "l'émoi",
+          "en": "stir, commotion",
+          "tip": "Masculin. Susciter un vif émoi."
+        },
+        {
+          "id": "u102-l5-w17",
+          "fr": "le photomontage",
+          "en": "photo montage, composite"
+        },
+        {
+          "id": "u102-l5-w18",
+          "fr": "s'indigner",
+          "en": "to be outraged",
+          "tip": "S'indigner de quelque chose, s'indigner que + subjonctif."
+        },
+        {
+          "id": "u102-l5-w19",
+          "fr": "trompeur / trompeuse",
+          "en": "misleading",
+          "tip": "De tromper."
+        },
+        {
+          "id": "u102-l5-w20",
+          "fr": "le réflexe",
+          "en": "reflex, instinct",
+          "tip": "Avoir le bon réflexe."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u102-l5-s1",
+          "fr": "Ne vous fiez jamais à une capture d'écran.",
+          "en": "Never trust a screenshot.",
+          "note": "u102-l5-n1"
+        },
+        {
+          "id": "u102-l5-s2",
+          "fr": "Avant de publier, Plume recoupe toujours ses informations.",
+          "en": "Before publishing, Plume always cross-checks her information.",
+          "note": "u102-l5-n1"
+        },
+        {
+          "id": "u102-l5-s3",
+          "fr": "La mairie a rétabli la vérité dès le lendemain.",
+          "en": "The town hall set the facts straight the very next day.",
+          "note": "u102-l5-n1"
+        },
+        {
+          "id": "u102-l5-s4",
+          "fr": "Le recoupement des sources est la base du métier de journaliste.",
+          "en": "Cross-checking sources is the basis of a journalist's job.",
+          "note": "u102-l5-n1"
+        },
+        {
+          "id": "u102-l5-s5",
+          "fr": "L'image de départ était authentique, mais elle montrait une crue antérieure de plusieurs années.",
+          "en": "The original picture was genuine, but it showed a flood from several years earlier."
+        },
+        {
+          "id": "u102-l5-s6",
+          "fr": "Une simple recherche d'image inversée a suffi à retrouver l'original.",
+          "en": "A simple reverse image search was enough to find the original."
+        },
+        {
+          "id": "u102-l5-s7",
+          "fr": "Ce site parodique publie de fausses nouvelles pour faire rire.",
+          "en": "This satirical website publishes false stories to make people laugh."
+        },
+        {
+          "id": "u102-l5-s8",
+          "fr": "Méfiez-vous des titres trop accrocheurs.",
+          "en": "Be wary of headlines that are too catchy.",
+          "note": "u102-l5-n2"
+        },
+        {
+          "id": "u102-l5-s9",
+          "fr": "Vérifier la provenance de l'image.",
+          "en": "Check where the image comes from.",
+          "note": "u102-l5-n2"
+        },
+        {
+          "id": "u102-l5-s10",
+          "fr": "Ne pas partager une information avant de l'avoir recoupée.",
+          "en": "Don't share a piece of news before cross-checking it.",
+          "note": "u102-l5-n2"
+        },
+        {
+          "id": "u102-l5-s11",
+          "fr": "Le photomontage a suscité un vif émoi dans toute la vallée.",
+          "en": "The photo montage caused a real stir throughout the valley."
+        },
+        {
+          "id": "u102-l5-s12",
+          "fr": "Selon Capucine, l'éducation aux médias n'apprend pas à se méfier de tout, mais à avoir le bon réflexe.",
+          "en": "According to Capucine, media literacy doesn't teach you to mistrust everything, but to have the right reflex."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u102-l5-g1",
+          "prompt": "Ne vous ___ jamais à une capture d'écran.",
+          "en": "Never trust a screenshot.",
+          "answer": "fiez",
+          "options": [
+            "fiez",
+            "fies",
+            "fier"
+          ],
+          "why": "u102-l5-n1"
+        },
+        {
+          "id": "u102-l5-g2",
+          "prompt": "Avant de publier, Plume ___ toujours ses informations.",
+          "en": "Before publishing, Plume always cross-checks her information.",
+          "answer": "recoupe",
+          "options": [
+            "recoupe",
+            "recoupes",
+            "recouper"
+          ],
+          "why": "u102-l5-n1"
+        },
+        {
+          "id": "u102-l5-g3",
+          "prompt": "La mairie a ___ la vérité dès le lendemain.",
+          "en": "The town hall set the facts straight the very next day.",
+          "answer": "rétabli",
+          "options": [
+            "rétabli",
+            "rétablie",
+            "rétablir"
+          ],
+          "why": "u102-l5-n1"
+        },
+        {
+          "id": "u102-l5-g4",
+          "prompt": "Le photomontage a suscité un vif ___ dans la vallée.",
+          "en": "The photo montage caused a real stir in the valley.",
+          "answer": "émoi",
+          "options": [
+            "émoi",
+            "émue",
+            "émouvoir"
+          ],
+          "why": "u102-l5-n1"
+        },
+        {
+          "id": "u102-l5-g5",
+          "prompt": "___ la provenance de l'image.",
+          "en": "Check where the image comes from. (an item on a checklist)",
+          "answer": "Vérifier",
+          "options": [
+            "Vérifier",
+            "Vérifié",
+            "Vérifiait"
+          ],
+          "why": "u102-l5-n2"
+        },
+        {
+          "id": "u102-l5-g6",
+          "prompt": "Ne ___ partager une information avant de l'avoir recoupée.",
+          "en": "Don't share a piece of news before cross-checking it.",
+          "answer": "pas",
+          "options": [
+            "pas",
+            "rien",
+            "aucun"
+          ],
+          "why": "u102-l5-n2"
+        },
+        {
+          "id": "u102-l5-g7",
+          "prompt": "Méfiez-vous des titres trop ___.",
+          "en": "Be wary of headlines that are too catchy.",
+          "answer": "accrocheurs",
+          "options": [
+            "accrocheurs",
+            "accrocheuses",
+            "accrocher"
+          ],
+          "why": "u102-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u102-l5-v1",
+          "kind": "table",
+          "title": "Before you share: the checklist",
+          "caption": "Capucine's checklist, written in the infinitive, as lists usually are.",
+          "head": [
+            "À vérifier",
+            "Comment ?"
+          ],
+          "rows": [
+            [
+              "La source",
+              "Qui publie ? Un média connu, un site parodique, un compte anonyme ?"
+            ],
+            [
+              "La date",
+              "L'information est-elle récente, ou antérieure de plusieurs années ?"
+            ],
+            [
+              "L'image",
+              "Faire une recherche d'image inversée."
+            ],
+            [
+              "Les autres médias",
+              "Recouper : en parle-t-on ailleurs ?"
+            ],
+            [
+              "Le titre",
+              "Se méfier d'un titre trop accrocheur."
+            ],
+            [
+              "Mon émotion",
+              "Si je m'indigne, attendre dix secondes avant de partager."
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u102-l5-r1",
+          "kind": "article",
+          "title": "Infox : à la médiathèque, les ados apprennent à démêler le vrai du faux",
+          "source": "Written for the course",
+          "intro": "An article by Plume in L'Écho de Vallonsec, the town's weekly paper. Last week a fake photo spread online; Capucine, at the library, turned it into a lesson.",
+          "lines": [
+            {
+              "fr": "Infox : à la médiathèque, les ados apprennent à démêler le vrai du faux",
+              "en": "Fake news: at the library, teenagers learn to sort truth from lies"
+            },
+            {
+              "fr": "Après la fausse photo de la place inondée, la médiathèque a organisé un atelier d'éducation aux médias. Nous y étions.",
+              "en": "After the fake photo of the flooded square, the library ran a media-literacy workshop. We were there."
+            },
+            {
+              "fr": "« Vallonsec sous les eaux ! » Mardi dernier, cette photo de la place du marché transformée en lac a fait le tour des réseaux sociaux. En quelques heures, elle a été partagée plus de cinq mille fois.",
+              "en": "\"Vallonsec under water!\" Last Tuesday, this photo of the market square turned into a lake went all round social media. Within a few hours, it had been shared more than five thousand times."
+            },
+            {
+              "fr": "Le photomontage a suscité un vif émoi : des habitants inquiets ont appelé la mairie, d'autres se sont indignés que personne ne les ait prévenus.",
+              "en": "The photo montage caused a real stir: worried residents phoned the town hall, others were outraged that nobody had warned them."
+            },
+            {
+              "fr": "Il n'y avait pourtant pas une goutte d'eau sur la place. L'image de départ était authentique, mais elle montrait une autre ville, lors d'une crue antérieure de plusieurs années. Quelqu'un y avait simplement ajouté la fontaine et la boulangerie de Basile.",
+              "en": "And yet there wasn't a drop of water on the square. The original picture was genuine, but it showed another town, during a flood several years earlier. Someone had simply added the fountain and Basile's bakery."
+            },
+            {
+              "fr": "Le lendemain, la mairie a rétabli la vérité dans un communiqué. Mais le mal était fait.",
+              "en": "The next day, the town hall set the record straight in a statement. But the damage was done."
+            },
+            {
+              "fr": "Pour Capucine, qui travaille à la médiathèque, c'était l'occasion rêvée. Samedi, elle a réuni une quinzaine d'adolescents pour décrypter l'affaire.",
+              "en": "For Capucine, who works at the library, it was the perfect opportunity. On Saturday, she brought together about fifteen teenagers to take the story apart."
+            },
+            {
+              "fr": "« Je ne veux pas leur apprendre à se méfier de tout, mais à avoir le bon réflexe », explique-t-elle.",
+              "en": "\"I don't want to teach them to mistrust everything, but to have the right reflex,\" she explains."
+            },
+            {
+              "fr": "Premier exercice : retrouver la provenance de l'image. Une simple recherche d'image inversée a suffi. En deux minutes, les jeunes ont découvert la photo originale, publiée six ans plus tôt par un journal régional.",
+              "en": "First exercise: find out where the picture came from. A simple reverse image search was enough. In two minutes, the young people found the original photo, published six years earlier by a regional paper."
+            },
+            {
+              "fr": "« Je l'avais partagée sans réfléchir, avoue Inès, 15 ans. Le titre était tellement accrocheur ! »",
+              "en": "\"I'd shared it without thinking,\" admits Inès, 15. \"The headline was so catchy!\""
+            },
+            {
+              "fr": "Deuxième exercice : comparer trois articles sur le même sujet. Le premier venait d'un site parodique, le deuxième d'un compte anonyme, le troisième d'un quotidien. Lequel croire ? Pour juger de la fiabilité d'une source, Capucine conseille de recouper : si aucun autre média n'en parle, prudence.",
+              "en": "Second exercise: compare three articles on the same subject. The first came from a satirical website, the second from an anonymous account, the third from a daily paper. Which one to believe? To judge how reliable a source is, Capucine advises cross-checking: if no other media outlet mentions it, be careful."
+            },
+            {
+              "fr": "Les adolescents ont aussi appris à se méfier des captures d'écran, faciles à truquer, et des chiffres présentés sans source.",
+              "en": "The teenagers also learned to be wary of screenshots, which are easy to fake, and of figures given without a source."
+            },
+            {
+              "fr": "Dernière mise en garde de Capucine : l'émotion. « Une information trompeuse cherche d'abord à vous faire peur ou à vous mettre en colère. Si vous vous indignez en lisant un titre, attendez dix secondes avant de partager. »",
+              "en": "Capucine's last warning: emotion. \"Misleading information first tries to frighten you or make you angry. If a headline makes you outraged, wait ten seconds before sharing.\""
+            },
+            {
+              "fr": "À la fin de l'atelier, chacun est reparti avec une check-list à coller près de son écran.",
+              "en": "At the end of the workshop, everyone left with a checklist to stick next to their screen."
+            },
+            {
+              "fr": "Prochain atelier : samedi 14, à 10 heures. Inscription gratuite à l'accueil de la médiathèque.",
+              "en": "Next workshop: Saturday the 14th, at 10 a.m. Free registration at the library's front desk."
+            },
+            {
+              "fr": "Plume",
+              "en": "Plume"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What did the fake photo show?",
+              "options": [
+                "The market square under water",
+                "Basile's bakery on fire",
+                "A collapsed bridge"
+              ],
+              "answer": "The market square under water"
+            },
+            {
+              "q": "Where did the original picture come from?",
+              "options": [
+                "Another town, during a flood years earlier",
+                "A satirical website",
+                "The town hall's archives"
+              ],
+              "answer": "Another town, during a flood years earlier"
+            },
+            {
+              "q": "How did the teenagers find the original photo?",
+              "options": [
+                "With a reverse image search",
+                "By phoning the regional paper",
+                "By asking the town hall"
+              ],
+              "answer": "With a reverse image search"
+            },
+            {
+              "q": "What does Capucine advise if a headline makes you outraged?",
+              "options": [
+                "Wait ten seconds before sharing",
+                "Share it to warn your friends",
+                "Report it to the police"
+              ],
+              "answer": "Wait ten seconds before sharing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

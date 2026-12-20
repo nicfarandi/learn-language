@@ -21,9 +21,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **C1** (Stage 7)
 
-- [ ] Unit 102: Media and information
-- [ ] Unit 103: Arts and heritage
-- [ ] Unit 104: Philosophy and ideas
 - [ ] Unit 105: French society today
 - [ ] Unit 106: Spoken French
 - [ ] Unit 107: Humour and implicit meaning
@@ -66,6 +63,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 104: Philosophy and ideas — freedom, happiness, progress; Voltaire, Candide
+- [x] Unit 103: Arts and heritage — painting, architecture, film criticism; the Impressionists
+- [x] Unit 102: Media and information — fake news, the press, social networks, advertising
 - [x] Unit 101: Science and environment — climate science, biodiversity, energy; Baudelaire, L'Invitation au voyage
 - [x] Unit 100: Education and work — universities, careers, remote work, management; a performance review
 - [x] Unit 99: Politics and geopolitics — diplomacy, conflicts, organisations, treaties; an editorial
