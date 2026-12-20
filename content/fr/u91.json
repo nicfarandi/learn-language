@@ -1,0 +1,1979 @@
+{
+  "id": "u91",
+  "number": 91,
+  "title": "The argued essay",
+  "summary": "Write the argued essay of the DALF C1: state a thesis, give the antithesis, go beyond both in a synthesis, refute weak arguments and concede with style. Then read Noisette's essay on school marks.",
+  "canDo": [
+    "I can state a clear position and support it with solid reasoning.",
+    "I can show the limits of an idea and its unintended effects.",
+    "I can go beyond two opposing views and give a measured answer.",
+    "I can refute a weak argument and concede a point in formal writing."
+  ],
+  "lessons": [
+    {
+      "id": "u91-l1",
+      "title": "Thesis",
+      "goal": "I can state a clear position and support it with solid reasoning.",
+      "notes": [
+        {
+          "id": "u91-l1-n1",
+          "title": "Annoncer sa thèse",
+          "body": "Dans l'essai argumenté, à la différence de la synthèse, vous donnez votre avis. Votre **prise de position** doit être claire dès l'introduction. Au départ, il y a souvent un **postulat** ou une **prémisse** : une idée qu'on admet sans la démontrer. Une thèse **repose sur** des arguments, chaque argument **se fonde sur** un fait ou un exemple, et les faits qui **militent en faveur de** votre thèse la rendent solide. In short: in the essay, unlike the synthesis, you take a clear position, built on arguments that rest on facts.",
+          "examples": [
+            {
+              "fr": "Cette thèse repose sur trois arguments.",
+              "en": "This thesis rests on three arguments."
+            },
+            {
+              "fr": "Son raisonnement se fonde sur des chiffres récents.",
+              "en": "His reasoning is based on recent figures."
+            },
+            {
+              "fr": "Le coût du projet est un argument de poids.",
+              "en": "The cost of the project is a weighty argument."
+            }
+          ],
+          "more": "At the DALF C1, the argued essay (about 250 words) comes after the synthesis, on the same theme. You may write je, but nous and impersonal phrases (il apparaît que, on peut penser que) are common in formal essays."
+        },
+        {
+          "id": "u91-l1-n2",
+          "title": "Prouver et déduire",
+          "body": "Pour montrer qu'un argument est solide : *une étude **conforte** cette idée*, *un exemple **probant***, ***la preuve en est*** *que…* Pour tirer une conséquence : ***il en résulte que***, *le **corollaire** de…* ***A fortiori*** (du latin, sans accent) veut dire *à plus forte raison* : si c'est vrai pour A, c'est encore plus vrai pour B. In short: phrases to prove a point and draw consequences; a fortiori = all the more so.",
+          "examples": [
+            {
+              "fr": "Plusieurs études confortent cette hypothèse.",
+              "en": "Several studies support this hypothesis."
+            },
+            {
+              "fr": "Les adultes ont du mal à se concentrer devant un écran ; a fortiori, les enfants.",
+              "en": "Adults find it hard to concentrate in front of a screen; all the more so children."
+            },
+            {
+              "fr": "La preuve en est : la médiathèque n'a jamais eu autant de lecteurs.",
+              "en": "The proof: the library has never had so many readers."
+            }
+          ]
+        },
+        {
+          "id": "u91-l1-n3",
+          "title": "Les formules de l'évidence",
+          "body": "***Il est manifeste que*** (il est clair que), ***il va de soi que*** et ***sans conteste*** présentent une idée comme évidente. N'en abusez pas : une évidence ne remplace pas une **démonstration**. ***À juste titre*** veut dire *avec raison*. ***En vertu de*** + nom veut dire *au nom de, d'après* : *en vertu de la loi*. In short: phrases that present an idea as obvious; use them sparingly, they don't replace proof.",
+          "examples": [
+            {
+              "fr": "Il est manifeste que le projet a échoué.",
+              "en": "It is clear that the project has failed."
+            },
+            {
+              "fr": "Il va de soi que la sécurité passe avant tout.",
+              "en": "It goes without saying that safety comes first."
+            },
+            {
+              "fr": "Les parents s'inquiètent, à juste titre, du temps passé sur les écrans.",
+              "en": "Parents are rightly worried about the time spent on screens."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u91-l1-w1",
+          "fr": "la prise de position",
+          "en": "stance, position (taken)",
+          "tip": "Prendre position = to take a stand."
+        },
+        {
+          "id": "u91-l1-w2",
+          "fr": "le postulat",
+          "en": "premise taken for granted, postulate"
+        },
+        {
+          "id": "u91-l1-w3",
+          "fr": "la prémisse",
+          "en": "premise",
+          "tip": "Si la prémisse est fausse, la conclusion l'est aussi."
+        },
+        {
+          "id": "u91-l1-w4",
+          "fr": "reposer sur",
+          "en": "to rest on, to be based on"
+        },
+        {
+          "id": "u91-l1-w5",
+          "fr": "se fonder sur",
+          "en": "to be based on, to rely on",
+          "tip": "Sur quoi vous fondez-vous ?"
+        },
+        {
+          "id": "u91-l1-w6",
+          "fr": "conforter",
+          "en": "to support, to reinforce (an idea)",
+          "tip": "Conforter quelqu'un dans son opinion."
+        },
+        {
+          "id": "u91-l1-w7",
+          "fr": "militer en faveur de",
+          "en": "to argue for, to support (of facts)",
+          "tip": "Tout milite en faveur de cette solution. Also: to campaign (in a party)."
+        },
+        {
+          "id": "u91-l1-w8",
+          "fr": "probant(e)",
+          "en": "conclusive, convincing",
+          "tip": "Un exemple probant, des résultats probants."
+        },
+        {
+          "id": "u91-l1-w9",
+          "fr": "indiscutable",
+          "en": "indisputable, unquestionable"
+        },
+        {
+          "id": "u91-l1-w10",
+          "fr": "l'argument de poids",
+          "en": "weighty argument, strong point",
+          "tip": "Masculine: un argument de poids."
+        },
+        {
+          "id": "u91-l1-w11",
+          "fr": "la démonstration",
+          "en": "demonstration, proof (by reasoning)"
+        },
+        {
+          "id": "u91-l1-w12",
+          "fr": "il en résulte que",
+          "en": "it follows that, as a result",
+          "tip": "+ indicative: il en résulte que les prix montent."
+        },
+        {
+          "id": "u91-l1-w13",
+          "fr": "le corollaire",
+          "en": "corollary, natural consequence",
+          "tip": "Le corollaire de la liberté, c'est la responsabilité."
+        },
+        {
+          "id": "u91-l1-w14",
+          "fr": "en vertu de",
+          "en": "by virtue of, under",
+          "tip": "En vertu de la loi, de ce principe."
+        },
+        {
+          "id": "u91-l1-w15",
+          "fr": "a fortiori",
+          "en": "all the more so",
+          "tip": "Latin, no accent on the a."
+        },
+        {
+          "id": "u91-l1-w16",
+          "fr": "il est manifeste que",
+          "en": "it is clear that, it is evident that",
+          "tip": "+ indicative."
+        },
+        {
+          "id": "u91-l1-w17",
+          "fr": "il va de soi que",
+          "en": "it goes without saying that"
+        },
+        {
+          "id": "u91-l1-w18",
+          "fr": "sans conteste",
+          "en": "unquestionably, without doubt",
+          "tip": "Sans conteste le meilleur = by far the best."
+        },
+        {
+          "id": "u91-l1-w19",
+          "fr": "à juste titre",
+          "en": "rightly, with good reason"
+        },
+        {
+          "id": "u91-l1-w20",
+          "fr": "la preuve en est",
+          "en": "the proof is, as proof of this",
+          "tip": "La preuve en est que… or La preuve en est : …"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u91-l1-s1",
+          "fr": "Ma prise de position doit être claire dès l'introduction.",
+          "en": "My position must be clear from the introduction.",
+          "note": "u91-l1-n1"
+        },
+        {
+          "id": "u91-l1-s2",
+          "fr": "Cette thèse repose sur trois arguments.",
+          "en": "This thesis rests on three arguments.",
+          "note": "u91-l1-n1"
+        },
+        {
+          "id": "u91-l1-s3",
+          "fr": "Son raisonnement se fonde sur des chiffres récents.",
+          "en": "His reasoning is based on recent figures.",
+          "note": "u91-l1-n1"
+        },
+        {
+          "id": "u91-l1-s4",
+          "fr": "Si la prémisse est fausse, toute la démonstration s'effondre.",
+          "en": "If the premise is false, the whole argument collapses.",
+          "note": "u91-l1-n1"
+        },
+        {
+          "id": "u91-l1-s5",
+          "fr": "Plusieurs études confortent cette hypothèse.",
+          "en": "Several studies support this hypothesis.",
+          "note": "u91-l1-n2"
+        },
+        {
+          "id": "u91-l1-s6",
+          "fr": "Les adultes ont du mal à se concentrer devant un écran ; a fortiori, les enfants.",
+          "en": "Adults find it hard to concentrate in front of a screen; all the more so children.",
+          "note": "u91-l1-n2"
+        },
+        {
+          "id": "u91-l1-s7",
+          "fr": "Les loyers ont doublé en dix ans ; il en résulte que les jeunes quittent le centre.",
+          "en": "Rents have doubled in ten years; as a result young people are leaving the centre.",
+          "note": "u91-l1-n2"
+        },
+        {
+          "id": "u91-l1-s8",
+          "fr": "Le corollaire de la liberté, c'est la responsabilité.",
+          "en": "The corollary of freedom is responsibility.",
+          "note": "u91-l1-n2"
+        },
+        {
+          "id": "u91-l1-s9",
+          "fr": "Les résultats de l'essai sont probants.",
+          "en": "The results of the trial are conclusive.",
+          "note": "u91-l1-n2"
+        },
+        {
+          "id": "u91-l1-s10",
+          "fr": "Il est manifeste que le projet a échoué.",
+          "en": "It is clear that the project has failed.",
+          "note": "u91-l1-n3"
+        },
+        {
+          "id": "u91-l1-s11",
+          "fr": "Il va de soi que la sécurité passe avant tout.",
+          "en": "It goes without saying that safety comes first.",
+          "note": "u91-l1-n3"
+        },
+        {
+          "id": "u91-l1-s12",
+          "fr": "Les parents s'inquiètent, à juste titre, du temps passé sur les écrans.",
+          "en": "Parents are rightly worried about the time spent on screens.",
+          "note": "u91-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u91-l1-g1",
+          "prompt": "Cette thèse repose ___ trois arguments.",
+          "en": "This thesis rests on three arguments.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "à",
+            "de"
+          ],
+          "why": "u91-l1-n1"
+        },
+        {
+          "id": "u91-l1-g2",
+          "prompt": "Son raisonnement se ___ sur des chiffres récents.",
+          "en": "His reasoning is based on recent figures.",
+          "answer": "fonde",
+          "options": [
+            "fonde",
+            "fond",
+            "fondé"
+          ],
+          "why": "u91-l1-n1"
+        },
+        {
+          "id": "u91-l1-g3",
+          "prompt": "Tous ces chiffres militent en ___ de la réforme.",
+          "en": "All these figures argue for the reform.",
+          "answer": "faveur",
+          "options": [
+            "faveur",
+            "faveurs",
+            "favorable"
+          ],
+          "why": "u91-l1-n1"
+        },
+        {
+          "id": "u91-l1-g4",
+          "prompt": "Plusieurs études ___ cette hypothèse.",
+          "en": "Several studies support this hypothesis.",
+          "answer": "confortent",
+          "options": [
+            "confortent",
+            "conforte",
+            "confortant"
+          ],
+          "why": "u91-l1-n2"
+        },
+        {
+          "id": "u91-l1-g5",
+          "prompt": "La ___ en est : la médiathèque n'a jamais eu autant de lecteurs.",
+          "en": "The proof: the library has never had so many readers.",
+          "answer": "preuve",
+          "options": [
+            "preuve",
+            "prouve",
+            "preuves"
+          ],
+          "why": "u91-l1-n2"
+        },
+        {
+          "id": "u91-l1-g6",
+          "prompt": "Il est ___ que le projet a échoué.",
+          "en": "It is clear that the project has failed.",
+          "answer": "manifeste",
+          "options": [
+            "manifeste",
+            "manifesté",
+            "manifestation"
+          ],
+          "why": "u91-l1-n3"
+        },
+        {
+          "id": "u91-l1-g7",
+          "prompt": "Il va ___ soi que la sécurité passe avant tout.",
+          "en": "It goes without saying that safety comes first.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "why": "u91-l1-n3"
+        },
+        {
+          "id": "u91-l1-g8",
+          "prompt": "Les parents s'inquiètent, à juste ___, du temps passé sur les écrans.",
+          "en": "Parents are rightly worried about the time spent on screens.",
+          "answer": "titre",
+          "options": [
+            "titre",
+            "titres",
+            "titré"
+          ],
+          "why": "u91-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u91-l1-v1",
+          "kind": "table",
+          "title": "A paragraph that argues",
+          "caption": "Each part of the essay is made of paragraphs like this one: one argument per paragraph.",
+          "head": [
+            "step",
+            "what it does",
+            "example"
+          ],
+          "rows": [
+            [
+              "l'argument",
+              "states the idea",
+              "En premier lieu, la note donne un objectif clair."
+            ],
+            [
+              "l'explication",
+              "explains why",
+              "En effet, l'élève sait exactement où il en est."
+            ],
+            [
+              "l'exemple",
+              "proves it",
+              "La preuve en est : un 12 suivi d'un 15 montre un progrès."
+            ],
+            [
+              "la conclusion partielle",
+              "links back to the thesis",
+              "Il en résulte que la note peut motiver."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u91-l2",
+      "title": "Antithesis",
+      "goal": "I can present the other side, show the limits of an idea and its unintended effects.",
+      "notes": [
+        {
+          "id": "u91-l2-n1",
+          "title": "Le rôle de l'antithèse",
+          "body": "Dans un plan dialectique, la deuxième partie, l'antithèse, examine le point de vue opposé ou **montre les limites** de la thèse. Elle ne dit pas que la thèse est fausse : elle la **relativise**. Pour l'introduire : ***il n'en demeure pas moins que***, *on est **en droit de** se demander si…*, *il faut **mettre un bémol***. In short: the antithesis looks at the other side or the limits of the thesis; it qualifies, it doesn't demolish.",
+          "examples": [
+            {
+              "fr": "Le projet est utile ; il n'en demeure pas moins qu'il coûte cher.",
+              "en": "The project is useful; the fact remains that it is expensive."
+            },
+            {
+              "fr": "On est en droit de se demander si cette mesure suffira.",
+              "en": "We are entitled to wonder whether this measure will be enough."
+            },
+            {
+              "fr": "Je voudrais mettre un bémol à cet enthousiasme.",
+              "en": "I'd like to temper this enthusiasm a little."
+            }
+          ]
+        },
+        {
+          "id": "u91-l2-n2",
+          "title": "Quand une solution se retourne",
+          "body": "Une mesure peut avoir des conséquences imprévues. Un **effet pervers** est une conséquence négative que personne ne voulait. Une mesure **contre-productive** produit le contraire de ce qu'on voulait : c'est **l'effet boomerang**. Une idée **à double tranchant** a du bon et du mauvais. Un **écueil** est un danger à éviter, comme un rocher pour un bateau, et un **travers** est un défaut. In short: words for side effects, backfiring solutions and pitfalls.",
+          "examples": [
+            {
+              "fr": "Interdire les voitures dans le centre pourrait être contre-productif.",
+              "en": "Banning cars from the centre could be counter-productive."
+            },
+            {
+              "fr": "La prime a eu un effet pervers : les prix ont augmenté.",
+              "en": "The subsidy had an unintended effect: prices went up."
+            },
+            {
+              "fr": "Les réseaux sociaux sont une arme à double tranchant.",
+              "en": "Social media is a double-edged sword."
+            }
+          ]
+        },
+        {
+          "id": "u91-l2-n3",
+          "title": "La théorie et la pratique",
+          "body": "***Sur le papier***, une idée peut sembler parfaite ; ***dans les faits***, elle **achoppe sur** des difficultés concrètes. L'antithèse montre aussi ce qu'une thèse **occulte** ou **passe sous silence** : son **angle mort**, **l'envers du décor**, **le prix à payer**. In short: on paper versus in practice; show what the thesis hides: its blind spot, the hidden side, the price to pay.",
+          "examples": [
+            {
+              "fr": "Sur le papier, la réforme est simple ; dans les faits, elle achoppe sur le manque de moyens.",
+              "en": "On paper the reform is simple; in practice it stumbles over a lack of resources."
+            },
+            {
+              "fr": "Ce discours passe sous silence le coût pour les familles.",
+              "en": "This speech says nothing about the cost to families."
+            },
+            {
+              "fr": "Le tourisme fait vivre la région, mais il y a l'envers du décor.",
+              "en": "Tourism keeps the region alive, but there's a flip side."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u91-l2-w1",
+          "fr": "il n'en demeure pas moins que",
+          "en": "the fact remains that, nevertheless",
+          "tip": "+ indicative. Formal partner of toujours est-il que."
+        },
+        {
+          "id": "u91-l2-w2",
+          "fr": "montrer ses limites",
+          "en": "to show its limits"
+        },
+        {
+          "id": "u91-l2-w3",
+          "fr": "relativiser",
+          "en": "to put into perspective, to qualify",
+          "tip": "Il faut relativiser = it's not as big as it looks."
+        },
+        {
+          "id": "u91-l2-w4",
+          "fr": "mettre un bémol",
+          "en": "to tone down, to add a note of caution",
+          "tip": "Un bémol = a flat, in music."
+        },
+        {
+          "id": "u91-l2-w5",
+          "fr": "être en droit de",
+          "en": "to be entitled to, to have the right to",
+          "tip": "On est en droit de se demander…"
+        },
+        {
+          "id": "u91-l2-w6",
+          "fr": "l'effet pervers",
+          "en": "unintended (negative) effect, side effect",
+          "tip": "Masculine. Pervers here has nothing to do with morals."
+        },
+        {
+          "id": "u91-l2-w7",
+          "fr": "contre-productif / contre-productive",
+          "en": "counter-productive"
+        },
+        {
+          "id": "u91-l2-w8",
+          "fr": "l'effet boomerang",
+          "en": "backfire, boomerang effect"
+        },
+        {
+          "id": "u91-l2-w9",
+          "fr": "à double tranchant",
+          "en": "double-edged",
+          "tip": "Une arme à double tranchant."
+        },
+        {
+          "id": "u91-l2-w10",
+          "fr": "l'écueil",
+          "en": "pitfall, stumbling block",
+          "tip": "Masculine. First meaning: a reef."
+        },
+        {
+          "id": "u91-l2-w11",
+          "fr": "le travers",
+          "en": "shortcoming, failing",
+          "tip": "Tomber dans le travers de… Not de travers (crooked)."
+        },
+        {
+          "id": "u91-l2-w12",
+          "fr": "pernicieux / pernicieuse",
+          "en": "pernicious, harmful (often in a hidden way)"
+        },
+        {
+          "id": "u91-l2-w13",
+          "fr": "achopper sur",
+          "en": "to stumble over, to come up against"
+        },
+        {
+          "id": "u91-l2-w14",
+          "fr": "occulter",
+          "en": "to obscure, to hide, to overshadow",
+          "tip": "Occulter un problème."
+        },
+        {
+          "id": "u91-l2-w15",
+          "fr": "passer sous silence",
+          "en": "to say nothing about, to leave out"
+        },
+        {
+          "id": "u91-l2-w16",
+          "fr": "sur le papier",
+          "en": "on paper, in theory"
+        },
+        {
+          "id": "u91-l2-w17",
+          "fr": "dans les faits",
+          "en": "in practice, in reality"
+        },
+        {
+          "id": "u91-l2-w18",
+          "fr": "l'angle mort",
+          "en": "blind spot",
+          "tip": "Also the blind spot of a car mirror."
+        },
+        {
+          "id": "u91-l2-w19",
+          "fr": "l'envers du décor",
+          "en": "the other side of the coin, the hidden side",
+          "tip": "Literally: the back of the stage set."
+        },
+        {
+          "id": "u91-l2-w20",
+          "fr": "le prix à payer",
+          "en": "the price to pay"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u91-l2-s1",
+          "fr": "Le projet est utile ; il n'en demeure pas moins qu'il coûte cher.",
+          "en": "The project is useful; the fact remains that it is expensive.",
+          "note": "u91-l2-n1"
+        },
+        {
+          "id": "u91-l2-s2",
+          "fr": "On est en droit de se demander si cette mesure suffira.",
+          "en": "We are entitled to wonder whether this measure will be enough.",
+          "note": "u91-l2-n1"
+        },
+        {
+          "id": "u91-l2-s3",
+          "fr": "Je voudrais mettre un bémol à cet enthousiasme.",
+          "en": "I'd like to temper this enthusiasm a little.",
+          "note": "u91-l2-n1"
+        },
+        {
+          "id": "u91-l2-s4",
+          "fr": "Il faut relativiser ces bons résultats : ils ne portent que sur un an.",
+          "en": "These good results must be put into perspective: they only cover one year.",
+          "note": "u91-l2-n1"
+        },
+        {
+          "id": "u91-l2-s5",
+          "fr": "Interdire les voitures dans le centre pourrait être contre-productif.",
+          "en": "Banning cars from the centre could be counter-productive.",
+          "note": "u91-l2-n2"
+        },
+        {
+          "id": "u91-l2-s6",
+          "fr": "La prime a eu un effet pervers : les prix ont augmenté.",
+          "en": "The subsidy had an unintended effect: prices went up.",
+          "note": "u91-l2-n2"
+        },
+        {
+          "id": "u91-l2-s7",
+          "fr": "Les réseaux sociaux sont une arme à double tranchant.",
+          "en": "Social media is a double-edged sword.",
+          "note": "u91-l2-n2"
+        },
+        {
+          "id": "u91-l2-s8",
+          "fr": "Le principal écueil serait de décider sans consulter les habitants.",
+          "en": "The main pitfall would be to decide without consulting the residents.",
+          "note": "u91-l2-n2"
+        },
+        {
+          "id": "u91-l2-s9",
+          "fr": "Sur le papier, la réforme est simple ; dans les faits, elle achoppe sur le manque de moyens.",
+          "en": "On paper the reform is simple; in practice it stumbles over a lack of resources.",
+          "note": "u91-l2-n3"
+        },
+        {
+          "id": "u91-l2-s10",
+          "fr": "Ce discours passe sous silence le coût pour les familles.",
+          "en": "This speech says nothing about the cost to families.",
+          "note": "u91-l2-n3"
+        },
+        {
+          "id": "u91-l2-s11",
+          "fr": "Le tourisme fait vivre la région, mais il y a l'envers du décor.",
+          "en": "Tourism keeps the region alive, but there's a flip side.",
+          "note": "u91-l2-n3"
+        },
+        {
+          "id": "u91-l2-s12",
+          "fr": "Les personnes âgées sont l'angle mort de ce projet.",
+          "en": "Elderly people are this project's blind spot.",
+          "note": "u91-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u91-l2-g1",
+          "prompt": "Le projet est utile ; il n'en ___ pas moins qu'il coûte cher.",
+          "en": "The project is useful; the fact remains that it is expensive.",
+          "answer": "demeure",
+          "options": [
+            "demeure",
+            "demeurent",
+            "demeurer"
+          ],
+          "why": "u91-l2-n1"
+        },
+        {
+          "id": "u91-l2-g2",
+          "prompt": "On est en ___ de se demander si cette mesure suffira.",
+          "en": "We are entitled to wonder whether this measure will be enough.",
+          "answer": "droit",
+          "options": [
+            "droit",
+            "droits",
+            "raison"
+          ],
+          "why": "u91-l2-n1"
+        },
+        {
+          "id": "u91-l2-g3",
+          "prompt": "Je voudrais mettre un ___ à cet enthousiasme.",
+          "en": "I'd like to temper this enthusiasm a little.",
+          "answer": "bémol",
+          "options": [
+            "bémol",
+            "bémols",
+            "bémolle"
+          ],
+          "why": "u91-l2-n1"
+        },
+        {
+          "id": "u91-l2-g4",
+          "prompt": "Interdire les voitures pourrait être ___.",
+          "en": "Banning cars could be counter-productive.",
+          "answer": "contre-productif",
+          "options": [
+            "contre-productif",
+            "contre-productive",
+            "contre-production"
+          ],
+          "why": "u91-l2-n2"
+        },
+        {
+          "id": "u91-l2-g5",
+          "prompt": "La prime a eu un effet ___ : les prix ont augmenté.",
+          "en": "The subsidy had an unintended effect: prices went up.",
+          "answer": "pervers",
+          "options": [
+            "pervers",
+            "perverse",
+            "perversion"
+          ],
+          "why": "u91-l2-n2"
+        },
+        {
+          "id": "u91-l2-g6",
+          "prompt": "Les réseaux sociaux sont une arme à double ___.",
+          "en": "Social media is a double-edged sword.",
+          "answer": "tranchant",
+          "options": [
+            "tranchant",
+            "tranchante",
+            "tranche"
+          ],
+          "why": "u91-l2-n2"
+        },
+        {
+          "id": "u91-l2-g7",
+          "prompt": "Sur le ___, la réforme est simple.",
+          "en": "On paper the reform is simple.",
+          "answer": "papier",
+          "options": [
+            "papier",
+            "papiers",
+            "feuille"
+          ],
+          "why": "u91-l2-n3"
+        },
+        {
+          "id": "u91-l2-g8",
+          "prompt": "Ce discours passe ___ silence le coût pour les familles.",
+          "en": "This speech says nothing about the cost to families.",
+          "answer": "sous",
+          "options": [
+            "sous",
+            "sur",
+            "en"
+          ],
+          "why": "u91-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u91-l2-v1",
+          "kind": "scale",
+          "title": "Limiting an idea, from gentle to strong",
+          "caption": "The antithesis usually stays on the left: it qualifies rather than demolishes.",
+          "from": "gentle",
+          "to": "strong",
+          "items": [
+            {
+              "fr": "mettre un bémol",
+              "en": "to add a note of caution"
+            },
+            {
+              "fr": "relativiser",
+              "en": "to put into perspective"
+            },
+            {
+              "fr": "montrer ses limites",
+              "en": "to show its limits"
+            },
+            {
+              "fr": "remettre en cause",
+              "en": "to call into question"
+            },
+            {
+              "fr": "réfuter",
+              "en": "to refute"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u91-l3",
+      "title": "Synthesis",
+      "goal": "I can go beyond two opposing views and give a measured answer.",
+      "notes": [
+        {
+          "id": "u91-l3-n1",
+          "title": "Dépasser l'opposition",
+          "body": "La troisième partie, la synthèse, ne répète pas les deux premières : elle cherche un **dépassement**. Elle peut **concilier** les deux points de vue, proposer une **voie médiane**, ou **transcender l'antagonisme** en posant la question autrement. Ce n'est pas un compromis mou, c'est une réponse plus fine. In short: the synthesis goes beyond the opposition: it reconciles both views or reframes the question.",
+          "examples": [
+            {
+              "fr": "Comment concilier développement économique et protection de la nature ?",
+              "en": "How can economic development and nature protection be reconciled?"
+            },
+            {
+              "fr": "Entre tout interdire et tout autoriser, il existe une voie médiane.",
+              "en": "Between banning everything and allowing everything, there is a middle way."
+            },
+            {
+              "fr": "Il faut transcender l'antagonisme entre la ville et la campagne.",
+              "en": "We need to move beyond the opposition between town and country."
+            }
+          ]
+        },
+        {
+          "id": "u91-l3-n2",
+          "title": "Faire la part des choses",
+          "body": "***Faire la part des choses***, c'est distinguer ce qui est vrai de chaque côté. Pour une réponse **mesurée** : *au cas par cas*, *sous certaines conditions*, ***moyennant*** + nom (en échange de, à condition d'avoir) : *moyennant quelques aménagements*. On peut aussi **combiner** ou **allier** deux solutions. In short: weigh up both sides and give a measured answer, with conditions.",
+          "examples": [
+            {
+              "fr": "Il faut faire la part des choses : tout n'est pas négatif.",
+              "en": "You have to weigh things up: not everything is negative."
+            },
+            {
+              "fr": "Le projet peut réussir, moyennant quelques aménagements.",
+              "en": "The project can succeed, with a few adjustments."
+            },
+            {
+              "fr": "Pourquoi ne pas allier les avantages des deux solutions ?",
+              "en": "Why not combine the advantages of both solutions?"
+            }
+          ]
+        },
+        {
+          "id": "u91-l3-n3",
+          "title": "Se prononcer",
+          "body": "Une bonne synthèse finit par **se prononcer** : elle donne une réponse. Pour cela, on **pondère** les arguments (on donne à chacun son poids), puis on fait un **arbitrage** : on choisit après avoir pesé le pour et le contre. Attention : en français soigné, **une alternative** est un choix entre deux possibilités, pas « une autre solution » (ce sens anglais est courant, mais on l'évite dans un écrit soigné). In short: in the end, give your answer; in careful French, une alternative is a choice between two options.",
+          "examples": [
+            {
+              "fr": "Le conseil municipal devra se prononcer avant l'été.",
+              "en": "The town council will have to make a decision before the summer."
+            },
+            {
+              "fr": "Il faudra faire un arbitrage entre le coût et la qualité.",
+              "en": "A trade-off will have to be made between cost and quality."
+            },
+            {
+              "fr": "L'alternative est simple : réformer ou ne rien changer.",
+              "en": "The choice is simple: reform or change nothing."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u91-l3-w1",
+          "fr": "concilier",
+          "en": "to reconcile, to combine",
+          "tip": "Concilier vie privée et vie professionnelle."
+        },
+        {
+          "id": "u91-l3-w2",
+          "fr": "la conciliation",
+          "en": "reconciliation, conciliation"
+        },
+        {
+          "id": "u91-l3-w3",
+          "fr": "le juste milieu",
+          "en": "the happy medium"
+        },
+        {
+          "id": "u91-l3-w4",
+          "fr": "la voie médiane",
+          "en": "the middle way"
+        },
+        {
+          "id": "u91-l3-w5",
+          "fr": "la troisième voie",
+          "en": "the third way"
+        },
+        {
+          "id": "u91-l3-w6",
+          "fr": "faire la part des choses",
+          "en": "to weigh things up, to keep a sense of proportion"
+        },
+        {
+          "id": "u91-l3-w7",
+          "fr": "combiner",
+          "en": "to combine"
+        },
+        {
+          "id": "u91-l3-w8",
+          "fr": "allier",
+          "en": "to combine, to unite",
+          "tip": "Allier l'utile à l'agréable."
+        },
+        {
+          "id": "u91-l3-w9",
+          "fr": "pondérer",
+          "en": "to weigh up, to give due weight to",
+          "tip": "Also: to moderate. Pondéré(e) = level-headed."
+        },
+        {
+          "id": "u91-l3-w10",
+          "fr": "l'arbitrage",
+          "en": "decision, trade-off, arbitration",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u91-l3-w11",
+          "fr": "se prononcer",
+          "en": "to give a verdict, to come down (for or against)",
+          "tip": "Se prononcer pour, contre, sur."
+        },
+        {
+          "id": "u91-l3-w12",
+          "fr": "au cas par cas",
+          "en": "case by case"
+        },
+        {
+          "id": "u91-l3-w13",
+          "fr": "moyennant",
+          "en": "in return for, with, provided there is",
+          "tip": "Moyennant finance = for a fee."
+        },
+        {
+          "id": "u91-l3-w14",
+          "fr": "sous certaines conditions",
+          "en": "under certain conditions"
+        },
+        {
+          "id": "u91-l3-w15",
+          "fr": "mesuré(e)",
+          "en": "measured, moderate",
+          "tip": "Une réponse mesurée."
+        },
+        {
+          "id": "u91-l3-w16",
+          "fr": "l'alternative",
+          "en": "choice (between two options)",
+          "tip": "Feminine. Strictly: a choice between two things."
+        },
+        {
+          "id": "u91-l3-w17",
+          "fr": "l'antagonisme",
+          "en": "antagonism, opposition",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u91-l3-w18",
+          "fr": "transcender",
+          "en": "to transcend, to go beyond"
+        },
+        {
+          "id": "u91-l3-w19",
+          "fr": "le dépassement",
+          "en": "going beyond, moving past",
+          "tip": "Also: overtaking (on the road), overspending (un dépassement de budget)."
+        },
+        {
+          "id": "u91-l3-w20",
+          "fr": "la position intermédiaire",
+          "en": "middle position, halfway position"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u91-l3-s1",
+          "fr": "Comment concilier développement économique et protection de la nature ?",
+          "en": "How can economic development and nature protection be reconciled?",
+          "note": "u91-l3-n1"
+        },
+        {
+          "id": "u91-l3-s2",
+          "fr": "Entre tout interdire et tout autoriser, il existe une voie médiane.",
+          "en": "Between banning everything and allowing everything, there is a middle way.",
+          "note": "u91-l3-n1"
+        },
+        {
+          "id": "u91-l3-s3",
+          "fr": "Il faut transcender l'antagonisme entre la ville et la campagne.",
+          "en": "We need to move beyond the opposition between town and country.",
+          "note": "u91-l3-n1"
+        },
+        {
+          "id": "u91-l3-s4",
+          "fr": "Certains défendent une position intermédiaire entre les deux camps.",
+          "en": "Some defend a middle position between the two camps.",
+          "note": "u91-l3-n1"
+        },
+        {
+          "id": "u91-l3-s5",
+          "fr": "Il faut faire la part des choses : tout n'est pas négatif.",
+          "en": "You have to weigh things up: not everything is negative.",
+          "note": "u91-l3-n2"
+        },
+        {
+          "id": "u91-l3-s6",
+          "fr": "Le projet peut réussir, moyennant quelques aménagements.",
+          "en": "The project can succeed, with a few adjustments.",
+          "note": "u91-l3-n2"
+        },
+        {
+          "id": "u91-l3-s7",
+          "fr": "Pourquoi ne pas allier les avantages des deux solutions ?",
+          "en": "Why not combine the advantages of both solutions?",
+          "note": "u91-l3-n2"
+        },
+        {
+          "id": "u91-l3-s8",
+          "fr": "Il vaut mieux décider au cas par cas.",
+          "en": "It's better to decide case by case.",
+          "note": "u91-l3-n2"
+        },
+        {
+          "id": "u91-l3-s9",
+          "fr": "Sa réponse est mesurée : oui, mais sous certaines conditions.",
+          "en": "Her answer is measured: yes, but under certain conditions.",
+          "note": "u91-l3-n2"
+        },
+        {
+          "id": "u91-l3-s10",
+          "fr": "Le conseil municipal devra se prononcer avant l'été.",
+          "en": "The town council will have to make a decision before the summer.",
+          "note": "u91-l3-n3"
+        },
+        {
+          "id": "u91-l3-s11",
+          "fr": "Il faudra faire un arbitrage entre le coût et la qualité.",
+          "en": "A trade-off will have to be made between cost and quality.",
+          "note": "u91-l3-n3"
+        },
+        {
+          "id": "u91-l3-s12",
+          "fr": "L'alternative est simple : réformer ou ne rien changer.",
+          "en": "The choice is simple: reform or change nothing.",
+          "note": "u91-l3-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u91-l3-g1",
+          "prompt": "Comment ___ développement économique et protection de la nature ?",
+          "en": "How can economic development and nature protection be reconciled?",
+          "answer": "concilier",
+          "options": [
+            "concilier",
+            "concilie",
+            "conciliation"
+          ],
+          "why": "u91-l3-n1"
+        },
+        {
+          "id": "u91-l3-g2",
+          "prompt": "Entre tout interdire et tout autoriser, il existe une voie ___.",
+          "en": "Between banning everything and allowing everything, there is a middle way.",
+          "answer": "médiane",
+          "options": [
+            "médiane",
+            "médian",
+            "médiation"
+          ],
+          "why": "u91-l3-n1"
+        },
+        {
+          "id": "u91-l3-g3",
+          "prompt": "Il faut faire la ___ des choses.",
+          "en": "You have to weigh things up.",
+          "answer": "part",
+          "options": [
+            "part",
+            "parts",
+            "partage"
+          ],
+          "why": "u91-l3-n2"
+        },
+        {
+          "id": "u91-l3-g4",
+          "prompt": "Le projet peut réussir, ___ quelques aménagements.",
+          "en": "The project can succeed, with a few adjustments.",
+          "answer": "moyennant",
+          "options": [
+            "moyennant",
+            "moyen",
+            "moyenne"
+          ],
+          "why": "u91-l3-n2"
+        },
+        {
+          "id": "u91-l3-g5",
+          "prompt": "Il vaut mieux décider au cas ___ cas.",
+          "en": "It's better to decide case by case.",
+          "answer": "par",
+          "options": [
+            "par",
+            "pour",
+            "à"
+          ],
+          "why": "u91-l3-n2"
+        },
+        {
+          "id": "u91-l3-g6",
+          "prompt": "Le conseil municipal devra se ___ avant l'été.",
+          "en": "The town council will have to make a decision before the summer.",
+          "answer": "prononcer",
+          "options": [
+            "prononcer",
+            "prononce",
+            "prononcé"
+          ],
+          "why": "u91-l3-n3"
+        },
+        {
+          "id": "u91-l3-g7",
+          "prompt": "Il faut ___ chaque argument selon son importance.",
+          "en": "Each argument must be weighed according to its importance.",
+          "answer": "pondérer",
+          "options": [
+            "pondérer",
+            "pondéré",
+            "pondère"
+          ],
+          "why": "u91-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u91-l3-v1",
+          "kind": "table",
+          "title": "Three ways to build the synthesis",
+          "caption": "The third part answers the question; it doesn't just repeat parts 1 and 2.",
+          "head": [
+            "strategy",
+            "idea",
+            "example"
+          ],
+          "rows": [
+            [
+              "concilier",
+              "keep the best of both sides",
+              "Ni tout interdire, ni tout autoriser : réguler."
+            ],
+            [
+              "poser des conditions",
+              "yes, but only if…",
+              "Oui, moyennant quelques aménagements."
+            ],
+            [
+              "changer de question",
+              "reframe the debate",
+              "La question n'est pas « combien », mais « comment »."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u91-l4",
+      "title": "Refuting and conceding",
+      "goal": "I can refute a weak argument and concede a point in formal writing.",
+      "notes": [
+        {
+          "id": "u91-l4-n1",
+          "title": "Réfuter un argument",
+          "body": "**Réfuter**, c'est montrer qu'un argument est faux. On peut **infirmer** un fait (montrer qu'il est inexact), **invalider** un raisonnement, ou **prendre le contre-pied** d'une idée (défendre l'idée inverse). Une affirmation **sujette à caution** est douteuse : on ne peut pas s'y fier. In short: refute by disproving a fact, invalidating the reasoning or arguing the opposite.",
+          "examples": [
+            {
+              "fr": "Les chiffres récents infirment cette hypothèse.",
+              "en": "Recent figures disprove this hypothesis."
+            },
+            {
+              "fr": "Une seule erreur de calcul invalide toute la démonstration.",
+              "en": "A single miscalculation invalidates the whole argument."
+            },
+            {
+              "fr": "Cette étude est sujette à caution : elle porte sur vingt personnes.",
+              "en": "This study is questionable: it covers twenty people."
+            }
+          ]
+        },
+        {
+          "id": "u91-l4-n2",
+          "title": "Les raisonnements fragiles",
+          "body": "Repérez les failles. Une **généralisation abusive** passe d'un cas à tous les cas. Un **sophisme** est un raisonnement **spécieux** : il a l'air logique, mais il est faux. **L'argument d'autorité** dit : c'est vrai, parce qu'un expert l'a dit. Une conclusion **précipitée** est tirée trop vite. Un raisonnement peut aussi **pécher par** naïveté (avoir ce défaut), et on peut croire une chose **à tort** (en se trompant). Enfin, on ne **caricature** pas l'avis adverse : on le présente honnêtement. In short: spot weak reasoning: sweeping generalisations, specious arguments, appeals to authority, hasty conclusions.",
+          "examples": [
+            {
+              "fr": "« Tous les jeunes sont sur leur téléphone » : c'est une généralisation abusive.",
+              "en": "'All young people are on their phones': that's a sweeping generalisation."
+            },
+            {
+              "fr": "Ce raisonnement est spécieux : il confond cause et conséquence.",
+              "en": "This reasoning is specious: it confuses cause and effect."
+            },
+            {
+              "fr": "Ne tirons pas de conclusions précipitées.",
+              "en": "Let's not jump to conclusions."
+            }
+          ]
+        },
+        {
+          "id": "u91-l4-n3",
+          "title": "Concéder à l'écrit",
+          "body": "Concéder, c'est accorder un point à l'adversaire pour mieux défendre sa thèse. À l'écrit : ***on ne saurait nier que*** (on ne peut pas nier que), ***nul doute que*** (+ indicatif), ***il serait vain de*** *nier que…* Pour une concession prudente : ***encore que*** + subjonctif (*bien que*), ***en admettant que*** + subjonctif, ***si tant est que*** + subjonctif (*à supposer que, ce qui n'est pas sûr*). ***À la rigueur*** veut dire *si vraiment il le faut*. In short: written formulas for conceding; encore que, en admettant que and si tant est que take the subjunctive.",
+          "examples": [
+            {
+              "fr": "On ne saurait nier que les notes rassurent les parents.",
+              "en": "There is no denying that marks reassure parents."
+            },
+            {
+              "fr": "Ce projet est intéressant, encore qu'il soit un peu cher.",
+              "en": "This project is interesting, although it is rather expensive."
+            },
+            {
+              "fr": "Cette mesure sera utile, si tant est qu'elle soit appliquée.",
+              "en": "This measure will be useful, provided it is actually applied."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u91-l4-w1",
+          "fr": "réfuter",
+          "en": "to refute"
+        },
+        {
+          "id": "u91-l4-w2",
+          "fr": "infirmer",
+          "en": "to disprove, to invalidate (a fact)",
+          "tip": "The opposite of confirmer."
+        },
+        {
+          "id": "u91-l4-w3",
+          "fr": "invalider",
+          "en": "to invalidate"
+        },
+        {
+          "id": "u91-l4-w4",
+          "fr": "prendre le contre-pied de",
+          "en": "to take the opposite view of, to go against"
+        },
+        {
+          "id": "u91-l4-w5",
+          "fr": "être sujet à caution",
+          "en": "to be questionable, unreliable",
+          "tip": "Une information sujette à caution."
+        },
+        {
+          "id": "u91-l4-w6",
+          "fr": "la généralisation abusive",
+          "en": "sweeping generalisation"
+        },
+        {
+          "id": "u91-l4-w7",
+          "fr": "le sophisme",
+          "en": "fallacy, sophism"
+        },
+        {
+          "id": "u91-l4-w8",
+          "fr": "spécieux / spécieuse",
+          "en": "specious",
+          "tip": "Looks right, but isn't."
+        },
+        {
+          "id": "u91-l4-w9",
+          "fr": "l'argument d'autorité",
+          "en": "appeal to authority",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u91-l4-w10",
+          "fr": "précipité(e)",
+          "en": "hasty, rushed",
+          "tip": "Se précipiter = to rush."
+        },
+        {
+          "id": "u91-l4-w11",
+          "fr": "caricaturer",
+          "en": "to caricature, to misrepresent"
+        },
+        {
+          "id": "u91-l4-w12",
+          "fr": "à tort",
+          "en": "wrongly, mistakenly",
+          "tip": "À tort ou à raison = rightly or wrongly."
+        },
+        {
+          "id": "u91-l4-w13",
+          "fr": "pécher par",
+          "en": "to err on the side of, to suffer from (a fault)",
+          "tip": "Pécher (to sin) is not pêcher (to fish)."
+        },
+        {
+          "id": "u91-l4-w14",
+          "fr": "on ne saurait nier que",
+          "en": "there is no denying that",
+          "tip": "Je ne saurais + infinitive = I couldn't."
+        },
+        {
+          "id": "u91-l4-w15",
+          "fr": "nul doute que",
+          "en": "there is no doubt that",
+          "tip": "+ indicative: nul doute qu'il viendra."
+        },
+        {
+          "id": "u91-l4-w16",
+          "fr": "il serait vain de",
+          "en": "it would be pointless to"
+        },
+        {
+          "id": "u91-l4-w17",
+          "fr": "encore que",
+          "en": "although, even though",
+          "tip": "+ subjunctive, like bien que."
+        },
+        {
+          "id": "u91-l4-w18",
+          "fr": "en admettant que",
+          "en": "assuming that, even supposing that",
+          "tip": "+ subjunctive."
+        },
+        {
+          "id": "u91-l4-w19",
+          "fr": "si tant est que",
+          "en": "provided that, assuming that (it's doubtful)",
+          "tip": "+ subjunctive."
+        },
+        {
+          "id": "u91-l4-w20",
+          "fr": "à la rigueur",
+          "en": "at a pinch, if need be"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u91-l4-s1",
+          "fr": "Les chiffres récents infirment cette hypothèse.",
+          "en": "Recent figures disprove this hypothesis.",
+          "note": "u91-l4-n1"
+        },
+        {
+          "id": "u91-l4-s2",
+          "fr": "Une seule erreur de calcul invalide toute la démonstration.",
+          "en": "A single miscalculation invalidates the whole argument.",
+          "note": "u91-l4-n1"
+        },
+        {
+          "id": "u91-l4-s3",
+          "fr": "Cette étude est sujette à caution : elle porte sur vingt personnes.",
+          "en": "This study is questionable: it covers twenty people.",
+          "note": "u91-l4-n1"
+        },
+        {
+          "id": "u91-l4-s4",
+          "fr": "Noisette prend le contre-pied de l'opinion générale.",
+          "en": "Noisette takes the opposite view to general opinion.",
+          "note": "u91-l4-n1"
+        },
+        {
+          "id": "u91-l4-s5",
+          "fr": "« Tous les jeunes sont sur leur téléphone » : c'est une généralisation abusive.",
+          "en": "'All young people are on their phones': that's a sweeping generalisation.",
+          "note": "u91-l4-n2"
+        },
+        {
+          "id": "u91-l4-s6",
+          "fr": "Ce raisonnement est spécieux : il confond cause et conséquence.",
+          "en": "This reasoning is specious: it confuses cause and effect.",
+          "note": "u91-l4-n2"
+        },
+        {
+          "id": "u91-l4-s7",
+          "fr": "Ne tirons pas de conclusions précipitées.",
+          "en": "Let's not jump to conclusions.",
+          "note": "u91-l4-n2"
+        },
+        {
+          "id": "u91-l4-s8",
+          "fr": "On croit souvent, à tort, que le vélo est réservé aux sportifs.",
+          "en": "People often wrongly believe that cycling is only for the sporty.",
+          "note": "u91-l4-n2"
+        },
+        {
+          "id": "u91-l4-s9",
+          "fr": "Ce plan pèche par excès d'optimisme.",
+          "en": "This plan errs on the side of optimism.",
+          "note": "u91-l4-n2"
+        },
+        {
+          "id": "u91-l4-s10",
+          "fr": "On ne saurait nier que les notes rassurent les parents.",
+          "en": "There is no denying that marks reassure parents.",
+          "note": "u91-l4-n3"
+        },
+        {
+          "id": "u91-l4-s11",
+          "fr": "Ce projet est intéressant, encore qu'il soit un peu cher.",
+          "en": "This project is interesting, although it is rather expensive.",
+          "note": "u91-l4-n3"
+        },
+        {
+          "id": "u91-l4-s12",
+          "fr": "Cette mesure sera utile, si tant est qu'elle soit appliquée.",
+          "en": "This measure will be useful, provided it is actually applied.",
+          "note": "u91-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u91-l4-g1",
+          "prompt": "Les chiffres récents ___ cette hypothèse.",
+          "en": "Recent figures disprove this hypothesis.",
+          "answer": "infirment",
+          "options": [
+            "infirment",
+            "infirme",
+            "infirmier"
+          ],
+          "why": "u91-l4-n1"
+        },
+        {
+          "id": "u91-l4-g2",
+          "prompt": "Cette étude est sujette ___ caution.",
+          "en": "This study is questionable.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "en"
+          ],
+          "why": "u91-l4-n1"
+        },
+        {
+          "id": "u91-l4-g3",
+          "prompt": "Noisette prend le ___ de l'opinion générale.",
+          "en": "Noisette takes the opposite view to general opinion.",
+          "answer": "contre-pied",
+          "options": [
+            "contre-pied",
+            "contre-pieds",
+            "contre-partie"
+          ],
+          "why": "u91-l4-n1"
+        },
+        {
+          "id": "u91-l4-g4",
+          "prompt": "Ne tirons pas de conclusions ___.",
+          "en": "Let's not jump to conclusions.",
+          "answer": "précipitées",
+          "options": [
+            "précipitées",
+            "précipités",
+            "précipitée"
+          ],
+          "why": "u91-l4-n2"
+        },
+        {
+          "id": "u91-l4-g5",
+          "prompt": "On croit souvent, à ___, que le vélo est réservé aux sportifs.",
+          "en": "People often wrongly believe that cycling is only for the sporty.",
+          "answer": "tort",
+          "options": [
+            "tort",
+            "torts",
+            "tord"
+          ],
+          "why": "u91-l4-n2"
+        },
+        {
+          "id": "u91-l4-g6",
+          "prompt": "Ce projet est intéressant, encore qu'il ___ un peu cher.",
+          "en": "This project is interesting, although it is rather expensive.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera"
+          ],
+          "why": "u91-l4-n3"
+        },
+        {
+          "id": "u91-l4-g7",
+          "prompt": "Cette mesure sera utile, si tant est qu'elle ___ appliquée.",
+          "en": "This measure will be useful, provided it is actually applied.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera"
+          ],
+          "why": "u91-l4-n3"
+        },
+        {
+          "id": "u91-l4-g8",
+          "prompt": "On ne ___ nier que les notes rassurent les parents.",
+          "en": "There is no denying that marks reassure parents.",
+          "answer": "saurait",
+          "options": [
+            "saurait",
+            "saurais",
+            "sauraient"
+          ],
+          "why": "u91-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u91-l4-v1",
+          "kind": "table",
+          "title": "Weak reasoning, and how to answer it",
+          "caption": "Spot the flaw, then answer it calmly, without caricature.",
+          "head": [
+            "the flaw",
+            "example",
+            "an answer"
+          ],
+          "rows": [
+            [
+              "généralisation abusive",
+              "Un élève a triché, donc les notes poussent à tricher.",
+              "Un cas isolé ne fait pas une règle."
+            ],
+            [
+              "argument d'autorité",
+              "Un chercheur célèbre l'a dit, donc c'est vrai.",
+              "Sur quelles données s'appuie-t-il ?"
+            ],
+            [
+              "conclusion hâtive",
+              "Les moyennes ont baissé, donc les professeurs sont trop sévères.",
+              "D'autres causes sont possibles."
+            ],
+            [
+              "caricature",
+              "Mes adversaires veulent supprimer toute évaluation.",
+              "Ce n'est pas ce qu'ils proposent."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u91-l5",
+      "title": "A model essay",
+      "goal": "I can follow a model argued essay and find its thesis, antithesis and synthesis.",
+      "notes": [
+        {
+          "id": "u91-l5-n1",
+          "title": "Le plan de Noisette",
+          "body": "Noisette suit un plan dialectique : thèse (les atouts de la note), antithèse (ses effets pervers), synthèse (une voie médiane). Chaque partie commence par un connecteur fort : *force est de constater que*, *il n'en demeure pas moins que*, *faut-il donc… ? Ce serait…* L'introduction annonce le plan ; la conclusion répond, puis ouvre sur une question plus large. In short: a dialectical plan, each part opened by a strong connector.",
+          "examples": [
+            {
+              "fr": "Force est de constater que la note chiffrée a des atouts.",
+              "en": "One has to admit that number marks have their advantages."
+            },
+            {
+              "fr": "Il n'en demeure pas moins que la note a son envers du décor.",
+              "en": "The fact remains that marks have a flip side."
+            },
+            {
+              "fr": "Faut-il donc tout abandonner ? Ce serait tomber dans l'écueil inverse.",
+              "en": "Should we then give it all up? That would be falling into the opposite trap."
+            }
+          ]
+        },
+        {
+          "id": "u91-l5-n2",
+          "title": "Les mots de l'évaluation",
+          "body": "**La note chiffrée** (sur 20 en France) s'oppose à **l'évaluation par compétences**, qui dit si une compétence est acquise, **en cours d'acquisition** ou non acquise. Sur **le bulletin**, le professeur écrit aussi une **appréciation**. **Le rang** (premier, dixième…) et **le palmarès** mettent les élèves en compétition. In short: words for marks, skills-based assessment and school reports.",
+          "examples": [
+            {
+              "fr": "Sur le bulletin, l'appréciation compte autant que la moyenne.",
+              "en": "On the school report, the teacher's comment counts as much as the average."
+            },
+            {
+              "fr": "Cette compétence est en cours d'acquisition.",
+              "en": "This skill is being acquired."
+            },
+            {
+              "fr": "De mauvaises notes répétées peuvent abîmer l'estime de soi.",
+              "en": "Repeated bad marks can damage self-esteem."
+            }
+          ]
+        },
+        {
+          "id": "u91-l5-n3",
+          "title": "Réfuter avec une image",
+          "body": "Pour réfuter, Noisette utilise une image frappante : *casser le thermomètre ne fait pas baisser la fièvre*. Une comparaison bien choisie rend une réfutation plus mémorable qu'une longue explication. Elle dénonce aussi une généralisation abusive, puis concilie les deux approches au lieu de choisir brutalement l'une ou l'autre. In short: a striking image makes a refutation memorable.",
+          "examples": [
+            {
+              "fr": "Supprimer la note ne supprime pas la difficulté.",
+              "en": "Getting rid of marks doesn't get rid of the difficulty."
+            },
+            {
+              "fr": "Casser le thermomètre ne fait pas baisser la fièvre.",
+              "en": "Breaking the thermometer doesn't bring the fever down."
+            },
+            {
+              "fr": "La solution consiste à concilier les deux approches.",
+              "en": "The solution is to reconcile the two approaches."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u91-l5-w1",
+          "fr": "la note chiffrée",
+          "en": "number mark, numerical grade"
+        },
+        {
+          "id": "u91-l5-w2",
+          "fr": "la notation",
+          "en": "marking, grading system"
+        },
+        {
+          "id": "u91-l5-w3",
+          "fr": "l'évaluation par compétences",
+          "en": "skills-based assessment",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u91-l5-w4",
+          "fr": "l'indulgence",
+          "en": "leniency, indulgence",
+          "tip": "Feminine. Indulgent(e) = lenient."
+        },
+        {
+          "id": "u91-l5-w5",
+          "fr": "le rang",
+          "en": "rank, position (in a class)",
+          "tip": "Être au premier rang = to be top / in the front row."
+        },
+        {
+          "id": "u91-l5-w6",
+          "fr": "l'émulation",
+          "en": "healthy competition, emulation",
+          "tip": "Feminine. Positive in French."
+        },
+        {
+          "id": "u91-l5-w7",
+          "fr": "stigmatiser",
+          "en": "to stigmatise, to single out"
+        },
+        {
+          "id": "u91-l5-w8",
+          "fr": "le cancre",
+          "en": "dunce (at school)",
+          "tip": "Familiar."
+        },
+        {
+          "id": "u91-l5-w9",
+          "fr": "l'appréciation",
+          "en": "teacher's comment; assessment",
+          "tip": "Feminine. Also: appreciation."
+        },
+        {
+          "id": "u91-l5-w10",
+          "fr": "le bulletin",
+          "en": "school report",
+          "tip": "Also: le bulletin de vote, le bulletin météo."
+        },
+        {
+          "id": "u91-l5-w11",
+          "fr": "la pression",
+          "en": "pressure",
+          "tip": "Mettre la pression = to put on pressure."
+        },
+        {
+          "id": "u91-l5-w12",
+          "fr": "démotiver",
+          "en": "to demotivate"
+        },
+        {
+          "id": "u91-l5-w13",
+          "fr": "le dossier scolaire",
+          "en": "school record"
+        },
+        {
+          "id": "u91-l5-w14",
+          "fr": "le correcteur / la correctrice",
+          "en": "marker, examiner; corrector"
+        },
+        {
+          "id": "u91-l5-w15",
+          "fr": "l'acquis",
+          "en": "what has been learnt, achievement",
+          "tip": "Masculine, often plural: les acquis."
+        },
+        {
+          "id": "u91-l5-w16",
+          "fr": "en cours d'acquisition",
+          "en": "being acquired, in progress (of a skill)"
+        },
+        {
+          "id": "u91-l5-w17",
+          "fr": "l'estime de soi",
+          "en": "self-esteem",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u91-l5-w18",
+          "fr": "le palmarès",
+          "en": "list of winners, prize list, ranking"
+        },
+        {
+          "id": "u91-l5-w19",
+          "fr": "dévalorisant(e)",
+          "en": "demeaning, discouraging"
+        },
+        {
+          "id": "u91-l5-w20",
+          "fr": "la courbe de progression",
+          "en": "progress curve, how much you have improved"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u91-l5-s1",
+          "fr": "Du collège au baccalauréat, la note sur vingt rythme la vie des élèves.",
+          "en": "From secondary school to the baccalauréat, the mark out of twenty sets the rhythm of pupils' lives.",
+          "note": "u91-l5-n2"
+        },
+        {
+          "id": "u91-l5-s2",
+          "fr": "Certains enseignants préfèrent l'évaluation par compétences.",
+          "en": "Some teachers prefer skills-based assessment.",
+          "note": "u91-l5-n2"
+        },
+        {
+          "id": "u91-l5-s3",
+          "fr": "Viser un 15 après un 12, c'est suivre sa courbe de progression.",
+          "en": "Aiming for 15 after a 12 means following your progress curve.",
+          "note": "u91-l5-n2"
+        },
+        {
+          "id": "u91-l5-s4",
+          "fr": "La note peut créer une émulation positive dans la classe.",
+          "en": "Marks can create healthy competition in the class.",
+          "note": "u91-l5-n2"
+        },
+        {
+          "id": "u91-l5-s5",
+          "fr": "Un 4 sur 20 ne dit rien des acquis de l'élève.",
+          "en": "A 4 out of 20 says nothing about what the pupil has learnt.",
+          "note": "u91-l5-n2"
+        },
+        {
+          "id": "u91-l5-s6",
+          "fr": "De mauvaises notes répétées peuvent démotiver un élève.",
+          "en": "Repeated bad marks can demotivate a pupil.",
+          "note": "u91-l5-n2"
+        },
+        {
+          "id": "u91-l5-s7",
+          "fr": "Afficher le rang de chaque élève augmente la pression.",
+          "en": "Showing each pupil's rank increases the pressure.",
+          "note": "u91-l5-n2"
+        },
+        {
+          "id": "u91-l5-s8",
+          "fr": "Sur le bulletin, l'appréciation compte autant que la moyenne.",
+          "en": "On the school report, the teacher's comment counts as much as the average.",
+          "note": "u91-l5-n2"
+        },
+        {
+          "id": "u91-l5-s9",
+          "fr": "Force est de constater que la note chiffrée a des atouts.",
+          "en": "One has to admit that number marks have their advantages.",
+          "note": "u91-l5-n1"
+        },
+        {
+          "id": "u91-l5-s10",
+          "fr": "Il n'en demeure pas moins que la note a son envers du décor.",
+          "en": "The fact remains that marks have a flip side.",
+          "note": "u91-l5-n1"
+        },
+        {
+          "id": "u91-l5-s11",
+          "fr": "Casser le thermomètre ne fait pas baisser la fièvre.",
+          "en": "Breaking the thermometer doesn't bring the fever down.",
+          "note": "u91-l5-n3"
+        },
+        {
+          "id": "u91-l5-s12",
+          "fr": "La solution consiste à concilier les deux approches.",
+          "en": "The solution is to reconcile the two approaches.",
+          "note": "u91-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u91-l5-g1",
+          "prompt": "Viser un 15 après un 12, c'est suivre sa courbe de ___.",
+          "en": "Aiming for 15 after a 12 means following your progress curve.",
+          "answer": "progression",
+          "options": [
+            "progression",
+            "progressions",
+            "progresser"
+          ],
+          "why": "u91-l5-n2"
+        },
+        {
+          "id": "u91-l5-g2",
+          "prompt": "Cette compétence est en ___ d'acquisition.",
+          "en": "This skill is being acquired.",
+          "answer": "cours",
+          "options": [
+            "cours",
+            "court",
+            "course"
+          ],
+          "why": "u91-l5-n2"
+        },
+        {
+          "id": "u91-l5-g3",
+          "prompt": "De mauvaises notes peuvent abîmer l'estime ___ soi.",
+          "en": "Bad marks can damage self-esteem.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "why": "u91-l5-n2"
+        },
+        {
+          "id": "u91-l5-g4",
+          "prompt": "Il ne faut pas ___ l'élève en difficulté.",
+          "en": "You mustn't single out the pupil who is struggling.",
+          "answer": "stigmatiser",
+          "options": [
+            "stigmatiser",
+            "stigmatisé",
+            "stigmate"
+          ],
+          "why": "u91-l5-n2"
+        },
+        {
+          "id": "u91-l5-g5",
+          "prompt": "Il n'en demeure pas moins que la note a son envers du ___.",
+          "en": "The fact remains that marks have a flip side.",
+          "answer": "décor",
+          "options": [
+            "décor",
+            "décors",
+            "décoré"
+          ],
+          "why": "u91-l5-n1"
+        },
+        {
+          "id": "u91-l5-g6",
+          "prompt": "Casser le thermomètre ne fait pas ___ la fièvre.",
+          "en": "Breaking the thermometer doesn't bring the fever down.",
+          "answer": "baisser",
+          "options": [
+            "baisser",
+            "baissé",
+            "baisse"
+          ],
+          "why": "u91-l5-n3"
+        },
+        {
+          "id": "u91-l5-g7",
+          "prompt": "La solution consiste ___ concilier les deux approches.",
+          "en": "The solution is to reconcile the two approaches.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "en"
+          ],
+          "why": "u91-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u91-l5-v1",
+          "kind": "table",
+          "title": "The dialectical plan",
+          "caption": "Thesis, antithesis, synthesis: the plan of Noisette's essay.",
+          "head": [
+            "part",
+            "question it answers",
+            "in Noisette's essay"
+          ],
+          "rows": [
+            [
+              "Introduction",
+              "What is the debate?",
+              "marks are being questioned; the question; the plan"
+            ],
+            [
+              "I. Thèse",
+              "Why yes?",
+              "clear, they create healthy competition, they help selection"
+            ],
+            [
+              "II. Antithèse",
+              "Why not?",
+              "they judge the pupil, can demotivate, add pressure"
+            ],
+            [
+              "III. Synthèse",
+              "How can we go beyond?",
+              "keep marks, add a detailed comment and the skills"
+            ],
+            [
+              "Conclusion",
+              "So what?",
+              "change how marks are used; a wider question"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u91-l5-r1",
+          "kind": "article",
+          "title": "Faut-il supprimer les notes à l'école ?",
+          "source": "Written for the course",
+          "intro": "Noisette's practice essay for the DALF C1, about 400 words: longer than the 250 the exam asks for, so you can see every step. Find the thesis, the antithesis, the synthesis and the image she uses to refute.",
+          "lines": [
+            {
+              "fr": "Du collège au baccalauréat, la note sur vingt rythme la vie des élèves français. Or, de plus en plus d'enseignants la jugent dévalorisante et lui préfèrent l'évaluation par compétences. Faut-il pour autant supprimer les notes ? Nous verrons d'abord ce qui milite en leur faveur, puis leurs effets pervers, avant de proposer une voie médiane.",
+              "en": "From secondary school to the baccalauréat, the mark out of twenty sets the rhythm of French pupils' lives. Yet more and more teachers find it demeaning and prefer skills-based assessment. Does that mean marks should be abolished? We will first see what argues in their favour, then their unintended effects, before suggesting a middle way."
+            },
+            {
+              "fr": "Force est de constater que la note chiffrée a des atouts. Elle est simple : avec ce système de notation, un élève, ses parents et ses futurs professeurs comprennent tout de suite où il en est. Elle peut aussi créer une émulation positive : viser un 15 après un 12, c'est suivre sa courbe de progression. Enfin, on ne saurait nier que pour entrer dans une formation exigeante, un dossier scolaire avec des notes reste un outil commode.",
+              "en": "One has to admit that number marks have their advantages. They are simple: with this marking system, a pupil, their parents and their future teachers see at once where they stand. They can also create healthy competition: aiming for 15 after a 12 means following your progress curve. Finally, there is no denying that for getting into a demanding course, a school record with marks remains a handy tool."
+            },
+            {
+              "fr": "Il n'en demeure pas moins que la note a son envers du décor. Sur le papier, elle mesure un travail ; dans les faits, elle juge souvent l'élève lui-même. Un 4 sur 20 ne dit rien de ses acquis, ni de ce qui est en cours d'acquisition. Pour les élèves en difficulté, l'effet est parfois contre-productif : de mauvaises notes répétées abîment l'estime de soi, peuvent démotiver et même stigmatiser celui qu'on surnomme vite « le cancre ». Quant au rang dans la classe et au palmarès, ils transforment la classe en compétition et augmentent la pression.",
+              "en": "The fact remains that marks have a flip side. On paper they measure a piece of work; in practice they often judge the pupil. A 4 out of 20 says nothing about what has been learnt, or what is still being learnt. For struggling pupils the effect is sometimes counter-productive: repeated bad marks damage self-esteem, can demotivate and even stigmatise the one who is quickly nicknamed 'the dunce'. As for class rankings and prize lists, they turn the class into a competition and increase the pressure."
+            },
+            {
+              "fr": "Faut-il donc tout abandonner ? Ce serait tomber dans l'écueil inverse. Prétendre que les notes sont la cause de l'échec scolaire relève de la généralisation abusive : supprimer la note ne supprime pas la difficulté, pas plus que casser le thermomètre ne fait baisser la fièvre. La solution consiste plutôt à concilier les deux approches : garder une note, mais l'accompagner d'une appréciation précise et encourageante, sans indulgence excessive, qui explique ce qui est réussi et ce qui reste à travailler. Sur le bulletin, les compétences acquises pourraient figurer à côté de la moyenne. Moyennant une formation des correcteurs, un tel système allierait clarté et encouragement.",
+              "en": "Should we then give it all up? That would be falling into the opposite trap. Claiming that marks cause school failure is a sweeping generalisation: getting rid of marks doesn't get rid of the difficulty, any more than breaking the thermometer brings the fever down. The solution is rather to reconcile the two approaches: keep a mark, but add a precise, encouraging comment, without excessive leniency, explaining what has gone well and what still needs work. On the report, the skills acquired could appear next to the average. With some training for markers, such a system would combine clarity and encouragement."
+            },
+            {
+              "fr": "En somme, la note n'est ni un mal absolu ni un outil parfait. Plutôt que de la supprimer, il faut en changer l'usage : évaluer pour aider à progresser, et non pour classer. Reste une question plus large : l'école doit-elle d'abord sélectionner, ou d'abord former ?",
+              "en": "In short, marks are neither an absolute evil nor a perfect tool. Rather than abolishing them, we should change the way we use them: assess to help pupils progress, not to rank them. A wider question remains: should school select first, or educate first?"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is Noisette's final answer?",
+              "options": [
+                "Keep marks, but add detailed comments and skills",
+                "Abolish marks completely",
+                "Change nothing"
+              ],
+              "answer": "Keep marks, but add detailed comments and skills"
+            },
+            {
+              "q": "Which argument does she give in favour of marks?",
+              "options": [
+                "They are simple and everyone understands them",
+                "They reduce pressure",
+                "They protect self-esteem"
+              ],
+              "answer": "They are simple and everyone understands them"
+            },
+            {
+              "q": "What does the thermometer image show?",
+              "options": [
+                "Removing the measure doesn't remove the problem",
+                "Pupils are often ill before exams",
+                "Marks are too precise"
+              ],
+              "answer": "Removing the measure doesn't remove the problem"
+            },
+            {
+              "q": "How does her conclusion open up the question?",
+              "options": [
+                "It asks whether school should select or educate first",
+                "It gives her own school marks",
+                "It asks for a new law"
+              ],
+              "answer": "It asks whether school should select or educate first"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

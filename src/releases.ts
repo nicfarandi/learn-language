@@ -3,6 +3,15 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.31.0',
+    released: '2026-12-21 04:20',
+    title: "C1: units 90–92",
+    notes: [
+      "Summarising several documents, the argued essay, and giving a presentation, the skills the DALF C1 tests.",
+      "Read a model synthesis, an essay on school marks, and Capucine presenting a shared-garden project.",
+    ],
+  },
+  {
     version: '0.30.0',
     released: '2026-12-21 04:10',
     title: "C1: units 87–89",

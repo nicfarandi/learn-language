@@ -21,9 +21,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **C1** (Stage 7)
 
-- [ ] Unit 90: Summarising
-- [ ] Unit 91: The argued essay
-- [ ] Unit 92: Presenting
 - [ ] Unit 93: Debating
 - [ ] Unit 94: Word building
 - [ ] Unit 95: Collocations
@@ -78,6 +75,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 92: Presenting — announcing a plan, transitions, concluding, questions
+- [x] Unit 91: The argued essay — thesis, antithesis, synthesis; model essay
+- [x] Unit 90: Summarising — key ideas, rewording, staying neutral, linking sources
 - [x] Unit 89: Nominal style — writing with nouns, abstracts, reports, headlines
 - [x] Unit 88: Subtle subjunctive — relative clauses, superlatives, imparfait du subjonctif; a letter from 1890
 - [x] Unit 87: Inversion and style — stylistic inversion, ne explétif, speeches; Hugo against poverty (1849)
