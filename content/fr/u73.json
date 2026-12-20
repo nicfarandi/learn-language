@@ -1,0 +1,1826 @@
+{
+  "id": "u73",
+  "number": 73,
+  "title": "Work and economy",
+  "summary": "Describe a company (fondée en, implantée à), present figures and trends (augmenter de, passer de… à, deux points), negotiate pay and conditions, talk about unemployment, and follow Léa as she negotiates her salary at Cycles Ravel.",
+  "canDo": [
+    "I can describe a company: when it was founded, where it is based, what it does, its turnover and profit.",
+    "I can present figures and describe trends with augmenter, baisser, se stabiliser and the right prepositions.",
+    "I can negotiate pay politely, make a counter-offer and tell gross pay from net pay.",
+    "I can talk about unemployment and report statistics with selon, s'établir à and contre."
+  ],
+  "lessons": [
+    {
+      "id": "u73-l1",
+      "title": "Companies",
+      "goal": "I can describe a company: its size, where it is based, what it does and how much it earns.",
+      "notes": [
+        {
+          "id": "u73-l1-n1",
+          "title": "Fondée en, implantée à, spécialisée dans",
+          "body": "Past participles give a company's ID card: **fondée en** 1962, **implantée à** Vallonsec (based in), **spécialisée dans** les vélos (specialising in). They agree with the noun: *une entreprise fondée en 1962*, but *un groupe fondé en 1962*.",
+          "examples": [
+            {
+              "fr": "Cycles Ravel est une entreprise familiale fondée en 1962 et implantée à Vallonsec.",
+              "en": "Cycles Ravel is a family business founded in 1962 and based in Vallonsec."
+            },
+            {
+              "fr": "C'est une PME spécialisée dans les vélos sur mesure.",
+              "en": "It's a small business specialising in made-to-measure bikes."
+            },
+            {
+              "fr": "Le groupe, implanté à Lyon, a des filiales dans six pays.",
+              "en": "The group, based in Lyon, has subsidiaries in six countries."
+            }
+          ]
+        },
+        {
+          "id": "u73-l1-n2",
+          "title": "Chiffre d'affaires or bénéfice?",
+          "body": "**Le chiffre d'affaires** is all the money a company takes from its sales (its turnover). **Le bénéfice** is what is left once the costs are paid (its profit). A company can sell a lot and still make little profit. If it loses money for too long, it **fait faillite**.",
+          "examples": [
+            {
+              "fr": "L'an dernier, l'atelier a réalisé un chiffre d'affaires de neuf cent mille euros.",
+              "en": "Last year the workshop had a turnover of nine hundred thousand euros."
+            },
+            {
+              "fr": "Le chiffre d'affaires est en hausse, mais le bénéfice reste faible.",
+              "en": "Turnover is up, but profit is still low."
+            },
+            {
+              "fr": "Sans clients, la boutique a fait faillite au bout de deux ans.",
+              "en": "With no customers, the shop went bankrupt after two years."
+            }
+          ]
+        },
+        {
+          "id": "u73-l1-n3",
+          "title": "Un million d'euros, deux mille euros",
+          "body": "**Un million** and **un milliard** (a billion) are nouns: they take an *s* in the plural and **de** before the noun: *deux millions d'habitants*, *trois milliards d'euros*. **Mille** is not a noun: no *s* and no *de*: *deux mille euros*.",
+          "examples": [
+            {
+              "fr": "Une multinationale réalise parfois plusieurs milliards d'euros de chiffre d'affaires.",
+              "en": "A multinational sometimes has a turnover of several billion euros."
+            },
+            {
+              "fr": "Un million d'euros, ce n'est pas grand-chose pour une multinationale.",
+              "en": "A million euros isn't much for a multinational."
+            },
+            {
+              "fr": "Ce vélo sur mesure coûte deux mille euros.",
+              "en": "This made-to-measure bike costs two thousand euros."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u73-l1-w1",
+          "fr": "la PME",
+          "en": "small or medium-sized business",
+          "tip": "Petite et moyenne entreprise: fewer than 250 staff."
+        },
+        {
+          "id": "u73-l1-w2",
+          "fr": "la multinationale",
+          "en": "multinational (company)",
+          "tip": "Present in many countries."
+        },
+        {
+          "id": "u73-l1-w3",
+          "fr": "le siège social",
+          "en": "head office, headquarters",
+          "tip": "Le siège alone = the seat."
+        },
+        {
+          "id": "u73-l1-w4",
+          "fr": "la filiale",
+          "en": "subsidiary",
+          "tip": "A company owned by a bigger one."
+        },
+        {
+          "id": "u73-l1-w5",
+          "fr": "le chiffre d'affaires",
+          "en": "turnover, revenue",
+          "tip": "Often shortened to le CA."
+        },
+        {
+          "id": "u73-l1-w6",
+          "fr": "le bénéfice",
+          "en": "profit",
+          "tip": "Faire des bénéfices = to make a profit."
+        },
+        {
+          "id": "u73-l1-w7",
+          "fr": "le concurrent / la concurrente",
+          "en": "competitor",
+          "tip": "Notre principal concurrent."
+        },
+        {
+          "id": "u73-l1-w8",
+          "fr": "la start-up",
+          "en": "start-up",
+          "tip": "Officially: la jeune pousse. Plural: des start-up."
+        },
+        {
+          "id": "u73-l1-w9",
+          "fr": "l'actionnaire",
+          "en": "shareholder",
+          "tip": "Masculine or feminine: un or une actionnaire."
+        },
+        {
+          "id": "u73-l1-w10",
+          "fr": "implanté(e)",
+          "en": "based, established (in a place)",
+          "tip": "Une entreprise implantée en Bretagne."
+        },
+        {
+          "id": "u73-l1-w11",
+          "fr": "spécialisé(e) dans",
+          "en": "specialising in",
+          "tip": "Spécialisé dans le vélo, dans l'informatique."
+        },
+        {
+          "id": "u73-l1-w12",
+          "fr": "racheter",
+          "en": "to buy out, to take over (a company)",
+          "tip": "Also: to buy some more."
+        },
+        {
+          "id": "u73-l1-w13",
+          "fr": "faire faillite",
+          "en": "to go bankrupt",
+          "tip": "La faillite = bankruptcy."
+        },
+        {
+          "id": "u73-l1-w14",
+          "fr": "exporter",
+          "en": "to export",
+          "tip": "L'exportation = export."
+        },
+        {
+          "id": "u73-l1-w15",
+          "fr": "le milliard",
+          "en": "billion (1,000,000,000)",
+          "tip": "Un milliard d'euros. Not un billion, which is a million million."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u73-l1-s1",
+          "fr": "Cycles Ravel est une entreprise familiale fondée en 1962 et implantée à Vallonsec.",
+          "en": "Cycles Ravel is a family business founded in 1962 and based in Vallonsec.",
+          "note": "u73-l1-n1"
+        },
+        {
+          "id": "u73-l1-s2",
+          "fr": "C'est une PME spécialisée dans les vélos sur mesure.",
+          "en": "It's a small business specialising in made-to-measure bikes.",
+          "note": "u73-l1-n1"
+        },
+        {
+          "id": "u73-l1-s3",
+          "fr": "Le groupe a son siège social à Lyon et des filiales dans six pays.",
+          "en": "The group has its head office in Lyon and subsidiaries in six countries.",
+          "note": "u73-l1-n1"
+        },
+        {
+          "id": "u73-l1-s4",
+          "fr": "L'an dernier, l'atelier a réalisé un chiffre d'affaires de neuf cent mille euros.",
+          "en": "Last year the workshop had a turnover of nine hundred thousand euros.",
+          "note": "u73-l1-n2"
+        },
+        {
+          "id": "u73-l1-s5",
+          "fr": "Le chiffre d'affaires est en hausse, mais le bénéfice reste faible.",
+          "en": "Turnover is up, but profit is still low.",
+          "note": "u73-l1-n2"
+        },
+        {
+          "id": "u73-l1-s6",
+          "fr": "Sans clients, la boutique a fait faillite au bout de deux ans.",
+          "en": "With no customers, the shop went bankrupt after two years.",
+          "note": "u73-l1-n2"
+        },
+        {
+          "id": "u73-l1-s7",
+          "fr": "Une multinationale réalise parfois plusieurs milliards d'euros de chiffre d'affaires.",
+          "en": "A multinational sometimes has a turnover of several billion euros.",
+          "note": "u73-l1-n3"
+        },
+        {
+          "id": "u73-l1-s8",
+          "fr": "Ce vélo sur mesure coûte deux mille euros.",
+          "en": "This made-to-measure bike costs two thousand euros.",
+          "note": "u73-l1-n3"
+        },
+        {
+          "id": "u73-l1-s9",
+          "fr": "La France exporte des avions, du vin et des produits de luxe.",
+          "en": "France exports planes, wine and luxury goods."
+        },
+        {
+          "id": "u73-l1-s10",
+          "fr": "Face à la concurrence des grandes marques, les petits magasins souffrent.",
+          "en": "Faced with competition from the big brands, small shops are struggling."
+        },
+        {
+          "id": "u73-l1-s11",
+          "fr": "Leur principal concurrent vient d'être racheté par un groupe allemand.",
+          "en": "Their main competitor has just been bought out by a German group."
+        },
+        {
+          "id": "u73-l1-s12",
+          "fr": "Les actionnaires attendent des bénéfices chaque année.",
+          "en": "The shareholders expect profits every year."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u73-l1-g1",
+          "prompt": "C'est une entreprise ___ en 1962.",
+          "en": "It's a company founded in 1962.",
+          "answer": "fondée",
+          "options": [
+            "fondée",
+            "fondé",
+            "fondés"
+          ],
+          "why": "u73-l1-n1"
+        },
+        {
+          "id": "u73-l1-g2",
+          "prompt": "Le groupe, ___ à Lyon, a des filiales dans six pays.",
+          "en": "The group, based in Lyon, has subsidiaries in six countries.",
+          "answer": "implanté",
+          "options": [
+            "implanté",
+            "implantée",
+            "implanter"
+          ],
+          "why": "u73-l1-n1"
+        },
+        {
+          "id": "u73-l1-g3",
+          "prompt": "C'est une PME spécialisée ___ les vélos sur mesure.",
+          "en": "It's a small business specialising in made-to-measure bikes.",
+          "answer": "dans",
+          "options": [
+            "dans",
+            "à",
+            "de"
+          ],
+          "why": "u73-l1-n1"
+        },
+        {
+          "id": "u73-l1-g4",
+          "prompt": "Après deux ans sans clients, la boutique a fait ___.",
+          "en": "After two years with no customers, the shop went bankrupt.",
+          "answer": "faillite",
+          "options": [
+            "faillite",
+            "faillites",
+            "la faillite"
+          ],
+          "why": "u73-l1-n2"
+        },
+        {
+          "id": "u73-l1-g5",
+          "prompt": "Ce groupe réalise deux milliards ___ euros de chiffre d'affaires.",
+          "en": "This group has a turnover of two billion euros.",
+          "answer": "d'",
+          "options": [
+            "d'",
+            "de",
+            "des"
+          ],
+          "why": "u73-l1-n3"
+        },
+        {
+          "id": "u73-l1-g6",
+          "prompt": "Ce vélo coûte deux ___ euros.",
+          "en": "This bike costs two thousand euros.",
+          "answer": "mille",
+          "options": [
+            "mille",
+            "milles",
+            "milliers"
+          ],
+          "why": "u73-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u73-l1-v1",
+          "kind": "table",
+          "title": "A company's ID card",
+          "caption": "Cycles Ravel, the Vallonsec bike workshop from unit 62. The turnover is made up for the course.",
+          "head": [
+            "",
+            "Cycles Ravel"
+          ],
+          "rows": [
+            [
+              "Fondée en",
+              "1962"
+            ],
+            [
+              "Implantée à",
+              "Vallonsec, rue des Tanneurs"
+            ],
+            [
+              "Spécialisée dans",
+              "les vélos sur mesure, électriques et cargos"
+            ],
+            [
+              "Effectif",
+              "9 personnes"
+            ],
+            [
+              "Chiffre d'affaires",
+              "environ 900 000 € (inventé)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u73-l2",
+      "title": "Figures and trends",
+      "goal": "I can describe figures going up, down or levelling off, with the right prepositions.",
+      "notes": [
+        {
+          "id": "u73-l2-n1",
+          "title": "Augmenter de, passer de… à",
+          "body": "The size of the change takes **de**: *les ventes ont augmenté de 10 %*, *le prix a baissé de deux euros*. The start and end points take **de… à**: *le prix est passé d'un euro à un euro vingt*. The level reached takes **atteindre** (no preposition): *le chômage a atteint 10 %*.",
+          "examples": [
+            {
+              "fr": "Les ventes ont augmenté de dix pour cent cette année.",
+              "en": "Sales rose by ten per cent this year."
+            },
+            {
+              "fr": "Chez Basile, le prix du croissant est passé d'un euro à un euro vingt.",
+              "en": "At Basile's, the price of a croissant has gone from one euro to one euro twenty."
+            },
+            {
+              "fr": "Le taux de chômage des jeunes a baissé de deux points cette année.",
+              "en": "The youth unemployment rate fell by two points this year."
+            }
+          ]
+        },
+        {
+          "id": "u73-l2-n2",
+          "title": "From a rocket to a crash",
+          "body": "Rising: **grimper** (to climb fast), **augmenter**, **progresser** (to grow steadily). Flat: **stagner** (no progress), **se stabiliser** (to level off after moving). Falling: **baisser**, **diminuer**, **chuter** (to drop sharply), **s'effondrer** (to collapse). In the passé composé, the reflexive ones take *être* and agree: *les ventes se sont stabilisées*.",
+          "examples": [
+            {
+              "fr": "Après une forte hausse, les ventes se sont stabilisées.",
+              "en": "After a sharp rise, sales levelled off."
+            },
+            {
+              "fr": "Après le confinement de 2020, les ventes de vélos ont grimpé en France.",
+              "en": "After the 2020 lockdown, bike sales shot up in France."
+            },
+            {
+              "fr": "En 2008, les marchés financiers se sont effondrés.",
+              "en": "In 2008 the financial markets collapsed."
+            }
+          ]
+        },
+        {
+          "id": "u73-l2-n3",
+          "title": "Un pourcentage ou des points ?",
+          "body": "A **taux** (rate) is given as a **pourcentage**. When a rate changes, count the difference in **points**: from 10 % to 8 %, unemployment falls by **deux points**, not by *deux pour cent* (that would be a fall of 20 %). Journalists say *deux points* for short.",
+          "examples": [
+            {
+              "fr": "Si le chômage passe de 10 % à 8 %, il baisse de deux points.",
+              "en": "If unemployment goes from 10% to 8%, it falls by two points."
+            },
+            {
+              "fr": "Quel pourcentage de vos clients sont des entreprises ?",
+              "en": "What percentage of your customers are companies?"
+            },
+            {
+              "fr": "Sur le graphique, la courbe atteint un pic en 2015.",
+              "en": "On the chart, the line reaches a peak in 2015."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u73-l2-w1",
+          "fr": "augmenter",
+          "en": "to rise, to increase",
+          "tip": "Takes avoir: les prix ont augmenté."
+        },
+        {
+          "id": "u73-l2-w2",
+          "fr": "baisser",
+          "en": "to fall, to go down",
+          "tip": "Also: to lower (baisser les prix)."
+        },
+        {
+          "id": "u73-l2-w3",
+          "fr": "diminuer",
+          "en": "to decrease, to go down",
+          "tip": "A little more formal than baisser."
+        },
+        {
+          "id": "u73-l2-w4",
+          "fr": "se stabiliser",
+          "en": "to level off, to stabilise",
+          "tip": "After a rise or a fall."
+        },
+        {
+          "id": "u73-l2-w5",
+          "fr": "chuter",
+          "en": "to drop sharply, to plunge",
+          "tip": "From la chute, the fall."
+        },
+        {
+          "id": "u73-l2-w6",
+          "fr": "s'effondrer",
+          "en": "to collapse",
+          "tip": "Les ventes se sont effondrées."
+        },
+        {
+          "id": "u73-l2-w7",
+          "fr": "stagner",
+          "en": "to stagnate, to flatline",
+          "tip": "No real progress."
+        },
+        {
+          "id": "u73-l2-w8",
+          "fr": "progresser",
+          "en": "to grow (steadily), to make progress",
+          "tip": "Le chiffre d'affaires progresse de 5 %."
+        },
+        {
+          "id": "u73-l2-w9",
+          "fr": "le taux",
+          "en": "rate",
+          "tip": "Le taux de chômage, le taux d'intérêt."
+        },
+        {
+          "id": "u73-l2-w10",
+          "fr": "le pourcentage",
+          "en": "percentage",
+          "tip": "Read 7 % as sept pour cent."
+        },
+        {
+          "id": "u73-l2-w11",
+          "fr": "le point de pourcentage",
+          "en": "percentage point",
+          "tip": "Often just: un point, deux points."
+        },
+        {
+          "id": "u73-l2-w12",
+          "fr": "le chiffre",
+          "en": "figure, number",
+          "tip": "Les chiffres du chômage."
+        },
+        {
+          "id": "u73-l2-w13",
+          "fr": "la courbe",
+          "en": "curve, line (on a graph)",
+          "tip": "La courbe monte, puis redescend."
+        },
+        {
+          "id": "u73-l2-w14",
+          "fr": "remonter",
+          "en": "to go back up, to pick up again",
+          "tip": "Les ventes remontent doucement."
+        },
+        {
+          "id": "u73-l2-w15",
+          "fr": "le pic",
+          "en": "peak",
+          "tip": "Atteindre un pic."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u73-l2-s1",
+          "fr": "Les ventes ont augmenté de dix pour cent cette année.",
+          "en": "Sales rose by ten per cent this year.",
+          "note": "u73-l2-n1"
+        },
+        {
+          "id": "u73-l2-s2",
+          "fr": "Chez Basile, le prix du croissant est passé d'un euro à un euro vingt.",
+          "en": "At Basile's, the price of a croissant has gone from one euro to one euro twenty.",
+          "note": "u73-l2-n1"
+        },
+        {
+          "id": "u73-l2-s3",
+          "fr": "Le taux de chômage des jeunes a baissé de deux points cette année.",
+          "en": "The youth unemployment rate fell by two points this year.",
+          "note": "u73-l2-n1"
+        },
+        {
+          "id": "u73-l2-s4",
+          "fr": "Après une forte hausse, les ventes se sont stabilisées.",
+          "en": "After a sharp rise, sales levelled off.",
+          "note": "u73-l2-n2"
+        },
+        {
+          "id": "u73-l2-s5",
+          "fr": "Après le confinement de 2020, les ventes de vélos ont grimpé en France.",
+          "en": "After the 2020 lockdown, bike sales shot up in France.",
+          "note": "u73-l2-n2"
+        },
+        {
+          "id": "u73-l2-s6",
+          "fr": "Le nombre de clients a chuté pendant les travaux de la rue.",
+          "en": "The number of customers dropped sharply during the roadworks.",
+          "note": "u73-l2-n2"
+        },
+        {
+          "id": "u73-l2-s7",
+          "fr": "En 2008, les marchés financiers se sont effondrés.",
+          "en": "In 2008 the financial markets collapsed.",
+          "note": "u73-l2-n2"
+        },
+        {
+          "id": "u73-l2-s8",
+          "fr": "Le chiffre d'affaires du magasin stagne depuis deux ans.",
+          "en": "The shop's turnover has been flat for two years.",
+          "note": "u73-l2-n2"
+        },
+        {
+          "id": "u73-l2-s9",
+          "fr": "Si le chômage passe de 10 % à 8 %, il baisse de deux points.",
+          "en": "If unemployment goes from 10% to 8%, it falls by two points.",
+          "note": "u73-l2-n3"
+        },
+        {
+          "id": "u73-l2-s10",
+          "fr": "Sur le graphique, la courbe atteint un pic en 2015.",
+          "en": "On the chart, the line reaches a peak in 2015.",
+          "note": "u73-l2-n3"
+        },
+        {
+          "id": "u73-l2-s11",
+          "fr": "Quel pourcentage de vos clients sont des entreprises ?",
+          "en": "What percentage of your customers are companies?",
+          "note": "u73-l2-n3"
+        },
+        {
+          "id": "u73-l2-s12",
+          "fr": "Après avoir chuté, les ventes remontent, mais elles progressent lentement.",
+          "en": "After dropping sharply, sales are picking up again, but they are growing slowly."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u73-l2-g1",
+          "prompt": "Les ventes ont augmenté ___ dix pour cent.",
+          "en": "Sales rose by ten per cent.",
+          "answer": "de",
+          "options": [
+            "de",
+            "en",
+            "par"
+          ],
+          "why": "u73-l2-n1"
+        },
+        {
+          "id": "u73-l2-g2",
+          "prompt": "Le prix est passé d'un euro ___ un euro vingt.",
+          "en": "The price has gone from one euro to one euro twenty.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "en"
+          ],
+          "why": "u73-l2-n1"
+        },
+        {
+          "id": "u73-l2-g3",
+          "prompt": "Après une forte hausse, les ventes se sont ___.",
+          "en": "After a sharp rise, sales levelled off.",
+          "answer": "stabilisées",
+          "options": [
+            "stabilisées",
+            "stabilisés",
+            "stabilisé"
+          ],
+          "why": "u73-l2-n2"
+        },
+        {
+          "id": "u73-l2-g4",
+          "prompt": "En 2008, les marchés se sont ___.",
+          "en": "In 2008 the markets collapsed.",
+          "answer": "effondrés",
+          "options": [
+            "effondrés",
+            "effondré",
+            "effondrées"
+          ],
+          "why": "u73-l2-n2"
+        },
+        {
+          "id": "u73-l2-g5",
+          "prompt": "Le nombre de clients a ___ pendant les travaux.",
+          "en": "The number of customers dropped sharply during the works.",
+          "answer": "chuté",
+          "options": [
+            "chuté",
+            "chutée",
+            "chuter"
+          ],
+          "why": "u73-l2-n2"
+        },
+        {
+          "id": "u73-l2-g6",
+          "prompt": "Le chiffre d'affaires ___ depuis deux ans.",
+          "en": "Turnover has been flat for two years.",
+          "answer": "stagne",
+          "options": [
+            "stagne",
+            "stagnent",
+            "stagné"
+          ],
+          "why": "u73-l2-n2"
+        },
+        {
+          "id": "u73-l2-g7",
+          "prompt": "Le chômage est passé de 10 % à 8 % : il a baissé de deux ___.",
+          "en": "Unemployment went from 10% to 8%: it fell by two points.",
+          "answer": "points",
+          "options": [
+            "points",
+            "point",
+            "pourcents"
+          ],
+          "why": "u73-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u73-l2-v1",
+          "kind": "bars",
+          "title": "Unemployment in France",
+          "caption": "Unemployment rate in France, annual average, in %, rounded to the nearest whole number (INSEE, international ILO definition): about 10 % in 2015, about 7 % in 2023.",
+          "unit": "%",
+          "items": [
+            {
+              "label": "2015",
+              "value": 10
+            },
+            {
+              "label": "2017",
+              "value": 9
+            },
+            {
+              "label": "2019",
+              "value": 8
+            },
+            {
+              "label": "2021",
+              "value": 8
+            },
+            {
+              "label": "2023",
+              "value": 7
+            }
+          ]
+        },
+        {
+          "id": "u73-l2-v2",
+          "kind": "scale",
+          "title": "From a crash to a rocket",
+          "caption": "Trend verbs, from the sharpest fall to the fastest rise.",
+          "from": "Sharp fall",
+          "to": "Sharp rise",
+          "items": [
+            {
+              "fr": "s'effondrer",
+              "en": "to collapse"
+            },
+            {
+              "fr": "chuter",
+              "en": "to drop sharply"
+            },
+            {
+              "fr": "baisser",
+              "en": "to fall"
+            },
+            {
+              "fr": "stagner",
+              "en": "to flatline"
+            },
+            {
+              "fr": "progresser",
+              "en": "to grow steadily"
+            },
+            {
+              "fr": "augmenter",
+              "en": "to rise"
+            },
+            {
+              "fr": "grimper",
+              "en": "to shoot up"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u73-l3",
+      "title": "Negotiating",
+      "goal": "I can ask for better pay or conditions politely, make a counter-offer and talk about gross and net pay.",
+      "notes": [
+        {
+          "id": "u73-l3-n1",
+          "title": "Asking politely: je souhaiterais, serait-il possible de…",
+          "body": "The conditional softens a request: **je souhaiterais** + infinitive (I would like to), **serait-il possible de** + infinitive? (would it be possible to). To say what you want the other person to do, use **j'aimerais que** + subjunctive: *j'aimerais que nous trouvions un terrain d'entente*.",
+          "examples": [
+            {
+              "fr": "Je souhaiterais négocier mon salaire avant de signer.",
+              "en": "I would like to negotiate my salary before signing."
+            },
+            {
+              "fr": "Serait-il possible de revoir votre offre à la hausse ?",
+              "en": "Would it be possible to revise your offer upwards?"
+            },
+            {
+              "fr": "J'aimerais que nous trouvions un terrain d'entente.",
+              "en": "I would like us to find common ground."
+            }
+          ]
+        },
+        {
+          "id": "u73-l3-n2",
+          "title": "Counter-offers: si…, en contrepartie",
+          "body": "For a real offer, use **si + present**, then the present or future: *si vous acceptez le télétravail, je peux renoncer à la prime*. For a more careful one, use **si + imparfait**, then the conditional: *si vous pouviez ajouter un treizième mois, j'accepterais*. **En contrepartie** = in return.",
+          "examples": [
+            {
+              "fr": "Si vous acceptez le télétravail le vendredi, je peux renoncer à la prime.",
+              "en": "If you accept working from home on Fridays, I can give up the bonus."
+            },
+            {
+              "fr": "Si vous pouviez ajouter un treizième mois, j'accepterais tout de suite.",
+              "en": "If you could add a thirteenth month, I would accept straight away."
+            },
+            {
+              "fr": "En contrepartie, je m'engage à rester au moins trois ans.",
+              "en": "In return, I commit to staying at least three years."
+            }
+          ]
+        },
+        {
+          "id": "u73-l3-n3",
+          "title": "Brut or net?",
+          "body": "In France, a salary is usually given **brut** (gross), per year or per month. **Net** pay, after social contributions, is roughly a fifth to a quarter lower. Say *trente mille euros bruts par an*, *deux mille euros nets par mois*. **Soit** introduces the same amount said another way: *soit environ deux mille euros nets*.",
+          "examples": [
+            {
+              "fr": "L'offre est de trente mille euros bruts par an, soit environ deux mille euros nets par mois.",
+              "en": "The offer is thirty thousand euros gross a year, which is about two thousand euros net a month."
+            },
+            {
+              "fr": "Le directeur a fait une contre-proposition à deux mille trois cents euros bruts par mois.",
+              "en": "The manager made a counter-offer of two thousand three hundred euros gross a month."
+            },
+            {
+              "fr": "Pour ce poste, la fourchette de salaire est assez large.",
+              "en": "For this job, the salary range is quite wide."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u73-l3-w1",
+          "fr": "négocier",
+          "en": "to negotiate",
+          "tip": "Like manger: nous négocions."
+        },
+        {
+          "id": "u73-l3-w2",
+          "fr": "la prime",
+          "en": "bonus",
+          "tip": "Une prime de fin d'année."
+        },
+        {
+          "id": "u73-l3-w3",
+          "fr": "le treizième mois",
+          "en": "thirteenth-month salary",
+          "tip": "An extra month's pay, usually in December."
+        },
+        {
+          "id": "u73-l3-w4",
+          "fr": "les avantages en nature",
+          "en": "benefits in kind, perks",
+          "tip": "A company car or a flat paid by the employer."
+        },
+        {
+          "id": "u73-l3-w5",
+          "fr": "en contrepartie",
+          "en": "in return",
+          "tip": "En contrepartie de vos efforts…"
+        },
+        {
+          "id": "u73-l3-w6",
+          "fr": "revoir à la hausse",
+          "en": "to revise upwards",
+          "tip": "Opposite: revoir à la baisse."
+        },
+        {
+          "id": "u73-l3-w7",
+          "fr": "la rupture conventionnelle",
+          "en": "mutually agreed end of a contract",
+          "tip": "A way to leave a permanent job by agreement, with a payment."
+        },
+        {
+          "id": "u73-l3-w8",
+          "fr": "mettre en avant",
+          "en": "to highlight, to put forward",
+          "tip": "Mettre en avant son expérience."
+        },
+        {
+          "id": "u73-l3-w9",
+          "fr": "être en position de force",
+          "en": "to be in a strong position",
+          "tip": "When you have other offers, for example."
+        },
+        {
+          "id": "u73-l3-w10",
+          "fr": "la contre-proposition",
+          "en": "counter-offer",
+          "tip": "Faire une contre-proposition."
+        },
+        {
+          "id": "u73-l3-w11",
+          "fr": "net(te)",
+          "en": "net (after deductions)",
+          "tip": "The opposite of brut."
+        },
+        {
+          "id": "u73-l3-w12",
+          "fr": "valoriser",
+          "en": "to show off, to make the most of (skills)",
+          "tip": "Valoriser ses compétences."
+        },
+        {
+          "id": "u73-l3-w13",
+          "fr": "la mutuelle",
+          "en": "top-up health insurance",
+          "tip": "Employers pay at least half of it."
+        },
+        {
+          "id": "u73-l3-w14",
+          "fr": "le salaire de base",
+          "en": "basic salary",
+          "tip": "Before bonuses and extras."
+        },
+        {
+          "id": "u73-l3-w15",
+          "fr": "la fourchette de salaire",
+          "en": "salary range",
+          "tip": "La fourchette alone = the fork."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u73-l3-s1",
+          "fr": "Je souhaiterais négocier mon salaire avant de signer.",
+          "en": "I would like to negotiate my salary before signing.",
+          "note": "u73-l3-n1"
+        },
+        {
+          "id": "u73-l3-s2",
+          "fr": "Serait-il possible de revoir votre offre à la hausse ?",
+          "en": "Would it be possible to revise your offer upwards?",
+          "note": "u73-l3-n1"
+        },
+        {
+          "id": "u73-l3-s3",
+          "fr": "J'aimerais que nous trouvions un terrain d'entente.",
+          "en": "I would like us to find common ground.",
+          "note": "u73-l3-n1"
+        },
+        {
+          "id": "u73-l3-s4",
+          "fr": "Si vous acceptez le télétravail le vendredi, je peux renoncer à la prime.",
+          "en": "If you accept working from home on Fridays, I can give up the bonus.",
+          "note": "u73-l3-n2"
+        },
+        {
+          "id": "u73-l3-s5",
+          "fr": "Si vous pouviez ajouter un treizième mois, j'accepterais tout de suite.",
+          "en": "If you could add a thirteenth month, I would accept straight away.",
+          "note": "u73-l3-n2"
+        },
+        {
+          "id": "u73-l3-s6",
+          "fr": "En contrepartie, je m'engage à rester au moins trois ans.",
+          "en": "In return, I commit to staying at least three years.",
+          "note": "u73-l3-n2"
+        },
+        {
+          "id": "u73-l3-s7",
+          "fr": "L'offre est de trente mille euros bruts par an, soit environ deux mille euros nets par mois.",
+          "en": "The offer is thirty thousand euros gross a year, which is about two thousand euros net a month.",
+          "note": "u73-l3-n3"
+        },
+        {
+          "id": "u73-l3-s8",
+          "fr": "Le directeur a fait une contre-proposition : un salaire de base de deux mille trois cents euros bruts.",
+          "en": "The manager made a counter-offer: a basic salary of two thousand three hundred euros gross.",
+          "note": "u73-l3-n3"
+        },
+        {
+          "id": "u73-l3-s9",
+          "fr": "Après dix ans dans l'entreprise, Marc a négocié une rupture conventionnelle.",
+          "en": "After ten years at the company, Marc negotiated a mutually agreed departure."
+        },
+        {
+          "id": "u73-l3-s10",
+          "fr": "Avec deux autres offres, Léa est en position de force.",
+          "en": "With two other offers, Léa is in a strong position."
+        },
+        {
+          "id": "u73-l3-s11",
+          "fr": "Pendant l'entretien, mettez en avant votre expérience et valorisez vos résultats.",
+          "en": "During the interview, highlight your experience and make the most of your results."
+        },
+        {
+          "id": "u73-l3-s12",
+          "fr": "Mon préavis est d'un mois : je peux commencer en mars.",
+          "en": "My notice period is one month: I can start in March."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u73-l3-g1",
+          "prompt": "Je ___ négocier mon salaire avant de signer.",
+          "en": "I would like to negotiate my salary before signing.",
+          "answer": "souhaiterais",
+          "options": [
+            "souhaiterais",
+            "souhaiterait",
+            "souhaiter"
+          ],
+          "why": "u73-l3-n1"
+        },
+        {
+          "id": "u73-l3-g2",
+          "prompt": "___-il possible de revoir votre offre à la hausse ?",
+          "en": "Would it be possible to revise your offer upwards?",
+          "answer": "Serait",
+          "options": [
+            "Serait",
+            "Sera",
+            "Serais"
+          ],
+          "why": "u73-l3-n1"
+        },
+        {
+          "id": "u73-l3-g3",
+          "prompt": "J'aimerais que nous ___ un terrain d'entente.",
+          "en": "I would like us to find common ground.",
+          "answer": "trouvions",
+          "options": [
+            "trouvions",
+            "trouvons",
+            "trouverons"
+          ],
+          "why": "u73-l3-n1"
+        },
+        {
+          "id": "u73-l3-g4",
+          "prompt": "Si vous pouviez ajouter un treizième mois, j'___ tout de suite.",
+          "en": "If you could add a thirteenth month, I would accept straight away.",
+          "answer": "accepterais",
+          "options": [
+            "accepterais",
+            "accepterai",
+            "accepte"
+          ],
+          "why": "u73-l3-n2"
+        },
+        {
+          "id": "u73-l3-g5",
+          "prompt": "Si vous acceptez le télétravail, je ___ renoncer à la prime.",
+          "en": "If you accept working from home, I can give up the bonus.",
+          "answer": "peux",
+          "options": [
+            "peux",
+            "puisse",
+            "pouvais"
+          ],
+          "why": "u73-l3-n2"
+        },
+        {
+          "id": "u73-l3-g6",
+          "prompt": "___ contrepartie, je m'engage à rester trois ans.",
+          "en": "In return, I commit to staying three years.",
+          "answer": "En",
+          "options": [
+            "En",
+            "Dans",
+            "À"
+          ],
+          "why": "u73-l3-n2"
+        },
+        {
+          "id": "u73-l3-g7",
+          "prompt": "L'offre est de trente mille euros bruts ___ an.",
+          "en": "The offer is thirty thousand euros gross a year.",
+          "answer": "par",
+          "options": [
+            "par",
+            "pour",
+            "à"
+          ],
+          "why": "u73-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u73-l3-v1",
+          "kind": "table",
+          "title": "Gross and net pay",
+          "caption": "Rounded examples for a private-sector employee: net pay is roughly 22 % lower than gross. The exact rate depends on the job and the contract.",
+          "head": [
+            "",
+            "Brut",
+            "Net (environ)"
+          ],
+          "rows": [
+            [
+              "par mois",
+              "2 500 €",
+              "1 950 €"
+            ],
+            [
+              "par an",
+              "30 000 €",
+              "23 400 €"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u73-l4",
+      "title": "Unemployment",
+      "goal": "I can talk about unemployment and the job market, and report statistics.",
+      "notes": [
+        {
+          "id": "u73-l4-n1",
+          "title": "Se voir proposer: things that happen to you",
+          "body": "**Se voir** + infinitive says that something is done to you, a bit like a passive: *il s'est vu proposer une formation* (he was offered training), *elle s'est vu refuser l'allocation* (she was refused the benefit). Here **vu** does not agree.",
+          "examples": [
+            {
+              "fr": "Après la fermeture de l'usine, Paul s'est vu proposer une formation.",
+              "en": "After the factory closed, Paul was offered training."
+            },
+            {
+              "fr": "Elle s'est vu refuser l'allocation chômage.",
+              "en": "She was refused unemployment benefit."
+            },
+            {
+              "fr": "Les salariés se sont vu offrir une prime de départ.",
+              "en": "The employees were offered a leaving bonus."
+            }
+          ]
+        },
+        {
+          "id": "u73-l4-n2",
+          "title": "Faute de, à la suite de: causes in the news",
+          "body": "Economic news is full of causes. **Faute de** + noun = for lack of: *faute de commandes, l'usine a fermé*. **À la suite de** = following, as a result of: *à la suite de la crise, le chômage a augmenté*. Both are followed by a noun, without an article after *faute de*.",
+          "examples": [
+            {
+              "fr": "Faute de commandes, l'usine a dû fermer.",
+              "en": "For lack of orders, the factory had to close."
+            },
+            {
+              "fr": "À la suite de la crise, le chômage a augmenté.",
+              "en": "Following the crisis, unemployment rose."
+            },
+            {
+              "fr": "En 2020, la France est entrée en récession à cause de la crise sanitaire.",
+              "en": "In 2020 France went into recession because of the health crisis."
+            }
+          ]
+        },
+        {
+          "id": "u73-l4-n3",
+          "title": "Reporting statistics: s'établir à, contre",
+          "body": "**S'établir à** gives the level of a figure: *le taux de chômage s'établit à 7 %*. **Contre** compares it with an earlier figure: *contre 10 % en 2015* (compared with). **Selon** gives the source: *selon l'INSEE*, the national statistics office.",
+          "examples": [
+            {
+              "fr": "Le taux de chômage s'établit à 7 %, contre 10 % en 2015.",
+              "en": "The unemployment rate stands at 7%, compared with 10% in 2015."
+            },
+            {
+              "fr": "Selon l'INSEE, le chômage a baissé d'environ trois points entre 2015 et 2023.",
+              "en": "According to INSEE, unemployment fell by about three points between 2015 and 2023."
+            },
+            {
+              "fr": "Quand l'inflation est forte, le pouvoir d'achat baisse.",
+              "en": "When inflation is high, purchasing power falls."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u73-l4-w1",
+          "fr": "le demandeur d'emploi / la demandeuse d'emploi",
+          "en": "job seeker",
+          "tip": "The official word for someone looking for work."
+        },
+        {
+          "id": "u73-l4-w2",
+          "fr": "France Travail",
+          "en": "France's public employment service",
+          "tip": "Called Pôle emploi until 2024."
+        },
+        {
+          "id": "u73-l4-w3",
+          "fr": "l'allocation chômage",
+          "en": "unemployment benefit",
+          "tip": "Feminine. Toucher le chômage (familiar) = to be on benefit."
+        },
+        {
+          "id": "u73-l4-w4",
+          "fr": "le chômage partiel",
+          "en": "short-time working (paid partly by the state)",
+          "tip": "Used for millions of employees during the 2020 lockdown."
+        },
+        {
+          "id": "u73-l4-w5",
+          "fr": "le marché du travail",
+          "en": "job market",
+          "tip": "Entrer sur le marché du travail."
+        },
+        {
+          "id": "u73-l4-w6",
+          "fr": "le plan social",
+          "en": "redundancy plan, mass lay-offs",
+          "tip": "Annoncer un plan social."
+        },
+        {
+          "id": "u73-l4-w7",
+          "fr": "délocaliser",
+          "en": "to move (production) abroad, to offshore",
+          "tip": "La délocalisation = offshoring."
+        },
+        {
+          "id": "u73-l4-w8",
+          "fr": "le jeune diplômé / la jeune diplômée",
+          "en": "recent graduate",
+          "tip": "Le diplôme = the degree, the qualification."
+        },
+        {
+          "id": "u73-l4-w9",
+          "fr": "la récession",
+          "en": "recession",
+          "tip": "When the economy shrinks."
+        },
+        {
+          "id": "u73-l4-w10",
+          "fr": "le plein emploi",
+          "en": "full employment",
+          "tip": "Almost everyone who wants a job has one."
+        },
+        {
+          "id": "u73-l4-w11",
+          "fr": "précaire",
+          "en": "insecure, precarious (a job)",
+          "tip": "Un emploi précaire: short contracts, low pay."
+        },
+        {
+          "id": "u73-l4-w12",
+          "fr": "le chômage de longue durée",
+          "en": "long-term unemployment",
+          "tip": "More than a year without work."
+        },
+        {
+          "id": "u73-l4-w13",
+          "fr": "la crise",
+          "en": "crisis",
+          "tip": "La crise économique, la crise sanitaire."
+        },
+        {
+          "id": "u73-l4-w14",
+          "fr": "l'inflation",
+          "en": "inflation",
+          "tip": "Feminine. Prices rising across the board."
+        },
+        {
+          "id": "u73-l4-w15",
+          "fr": "le pouvoir d'achat",
+          "en": "purchasing power",
+          "tip": "What your income can actually buy."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u73-l4-s1",
+          "fr": "Après la fermeture de l'usine, Paul s'est vu proposer une formation.",
+          "en": "After the factory closed, Paul was offered training.",
+          "note": "u73-l4-n1"
+        },
+        {
+          "id": "u73-l4-s2",
+          "fr": "Elle s'est vu refuser l'allocation chômage.",
+          "en": "She was refused unemployment benefit.",
+          "note": "u73-l4-n1"
+        },
+        {
+          "id": "u73-l4-s3",
+          "fr": "Faute de commandes, l'usine a dû fermer.",
+          "en": "For lack of orders, the factory had to close.",
+          "note": "u73-l4-n2"
+        },
+        {
+          "id": "u73-l4-s4",
+          "fr": "À la suite de la crise, le chômage a augmenté.",
+          "en": "Following the crisis, unemployment rose.",
+          "note": "u73-l4-n2"
+        },
+        {
+          "id": "u73-l4-s5",
+          "fr": "En 2020, la France est entrée en récession à cause de la crise sanitaire.",
+          "en": "In 2020 France went into recession because of the health crisis.",
+          "note": "u73-l4-n2"
+        },
+        {
+          "id": "u73-l4-s6",
+          "fr": "Le taux de chômage s'établit à 7 %, contre 10 % en 2015.",
+          "en": "The unemployment rate stands at 7%, compared with 10% in 2015.",
+          "note": "u73-l4-n3"
+        },
+        {
+          "id": "u73-l4-s7",
+          "fr": "Selon l'INSEE, le chômage a baissé d'environ trois points entre 2015 et 2023.",
+          "en": "According to INSEE, unemployment fell by about three points between 2015 and 2023.",
+          "note": "u73-l4-n3"
+        },
+        {
+          "id": "u73-l4-s8",
+          "fr": "Quand l'inflation est forte, le pouvoir d'achat baisse.",
+          "en": "When inflation is high, purchasing power falls.",
+          "note": "u73-l4-n3"
+        },
+        {
+          "id": "u73-l4-s9",
+          "fr": "Les demandeurs d'emploi s'inscrivent à France Travail.",
+          "en": "Job seekers register with France Travail."
+        },
+        {
+          "id": "u73-l4-s10",
+          "fr": "L'entreprise a délocalisé sa production en Asie et annoncé un plan social.",
+          "en": "The company moved its production to Asia and announced mass lay-offs."
+        },
+        {
+          "id": "u73-l4-s11",
+          "fr": "Beaucoup de jeunes diplômés commencent par un emploi précaire.",
+          "en": "Many recent graduates start with an insecure job."
+        },
+        {
+          "id": "u73-l4-s12",
+          "fr": "Pendant le confinement de 2020, des millions de salariés ont été mis au chômage partiel.",
+          "en": "During the 2020 lockdown, millions of employees were put on short-time working."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u73-l4-g1",
+          "prompt": "Paul s'est ___ proposer une formation.",
+          "en": "Paul was offered training.",
+          "answer": "vu",
+          "options": [
+            "vu",
+            "vue",
+            "voir"
+          ],
+          "why": "u73-l4-n1"
+        },
+        {
+          "id": "u73-l4-g2",
+          "prompt": "Elle s'est vu ___ l'allocation chômage.",
+          "en": "She was refused unemployment benefit.",
+          "answer": "refuser",
+          "options": [
+            "refuser",
+            "refusé",
+            "refusée"
+          ],
+          "why": "u73-l4-n1"
+        },
+        {
+          "id": "u73-l4-g3",
+          "prompt": "___ commandes, l'usine a dû fermer.",
+          "en": "For lack of orders, the factory had to close.",
+          "answer": "Faute de",
+          "options": [
+            "Faute de",
+            "Faute des",
+            "Faute du"
+          ],
+          "why": "u73-l4-n2"
+        },
+        {
+          "id": "u73-l4-g4",
+          "prompt": "À la suite ___ la crise, le chômage a augmenté.",
+          "en": "Following the crisis, unemployment rose.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "par"
+          ],
+          "why": "u73-l4-n2"
+        },
+        {
+          "id": "u73-l4-g5",
+          "prompt": "Le taux s'établit à 7 %, ___ 10 % en 2015.",
+          "en": "The rate stands at 7%, compared with 10% in 2015.",
+          "answer": "contre",
+          "options": [
+            "contre",
+            "que",
+            "de"
+          ],
+          "why": "u73-l4-n3"
+        },
+        {
+          "id": "u73-l4-g6",
+          "prompt": "Le taux de chômage ___ à 7 % cette année.",
+          "en": "The unemployment rate stands at 7% this year.",
+          "answer": "s'établit",
+          "options": [
+            "s'établit",
+            "établit",
+            "s'établie"
+          ],
+          "why": "u73-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u73-l4-v1",
+          "kind": "timeline",
+          "title": "From losing a job to finding one",
+          "caption": "The usual steps in France. Benefits depend on how long you have worked.",
+          "points": [
+            {
+              "label": "1",
+              "fr": "perdre son emploi",
+              "en": "lose your job"
+            },
+            {
+              "label": "2",
+              "fr": "s'inscrire à France Travail",
+              "en": "register with France Travail"
+            },
+            {
+              "label": "3",
+              "fr": "toucher l'allocation chômage",
+              "en": "receive unemployment benefit"
+            },
+            {
+              "label": "4",
+              "fr": "suivre une formation",
+              "en": "go on a training course"
+            },
+            {
+              "label": "5",
+              "fr": "retrouver un emploi",
+              "en": "find a job again"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u73-l5",
+      "title": "A salary negotiation",
+      "goal": "I can follow and hold a salary negotiation: state my expectations, answer a counter-offer and sum up the deal.",
+      "notes": [
+        {
+          "id": "u73-l5-n1",
+          "title": "Saying it's not enough, politely",
+          "body": "To turn down an offer without closing the door, compare it with your expectations: **cette offre se situe en dessous de mes attentes**. To ask for more, use **faire un effort** or **s'aligner sur** another offer. The other side sets a limit with **je ne peux pas aller au-delà de…**",
+          "examples": [
+            {
+              "fr": "Cette offre se situe en dessous de mes attentes.",
+              "en": "This offer is below my expectations."
+            },
+            {
+              "fr": "Pourriez-vous vous aligner sur ce chiffre ?",
+              "en": "Could you match that figure?"
+            },
+            {
+              "fr": "Je ne peux pas aller au-delà de trente mille euros.",
+              "en": "I can't go beyond thirty thousand euros."
+            }
+          ]
+        },
+        {
+          "id": "u73-l5-n2",
+          "title": "Closing the deal",
+          "body": "Sum up before you agree: **si je résume**… Say yes with **c'est envisageable** (that's possible), **ça me convient** (that suits me) and, at the end, **affaire conclue !** (it's a deal!). **Prendre ses fonctions** is the formal way to say *start a job*.",
+          "examples": [
+            {
+              "fr": "Alors, si je résume : trente mille euros et un jour de télétravail.",
+              "en": "So, to sum up: thirty thousand euros and one day working from home."
+            },
+            {
+              "fr": "Quand pourriez-vous prendre vos fonctions ?",
+              "en": "When could you start?"
+            },
+            {
+              "fr": "Parfait. Affaire conclue !",
+              "en": "Perfect. It's a deal!"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u73-l5-w1",
+          "fr": "le chargé / la chargée de clientèle",
+          "en": "account manager",
+          "tip": "Looks after a group of clients."
+        },
+        {
+          "id": "u73-l5-w2",
+          "fr": "annuel(le)",
+          "en": "annual, yearly",
+          "tip": "Un salaire annuel."
+        },
+        {
+          "id": "u73-l5-w3",
+          "fr": "mensuel(le)",
+          "en": "monthly",
+          "tip": "Le salaire mensuel."
+        },
+        {
+          "id": "u73-l5-w4",
+          "fr": "de fonction",
+          "en": "company (car, phone…) provided with the job",
+          "tip": "Une voiture de fonction, un téléphone de fonction."
+        },
+        {
+          "id": "u73-l5-w5",
+          "fr": "se situer",
+          "en": "to be (in a range or a place)",
+          "tip": "L'offre se situe entre trente et trente-quatre mille euros."
+        },
+        {
+          "id": "u73-l5-w6",
+          "fr": "les attentes",
+          "en": "expectations",
+          "tip": "Feminine plural. Répondre aux attentes."
+        },
+        {
+          "id": "u73-l5-w7",
+          "fr": "envisageable",
+          "en": "possible, worth considering",
+          "tip": "From envisager, to consider."
+        },
+        {
+          "id": "u73-l5-w8",
+          "fr": "affaire conclue",
+          "en": "it's a deal",
+          "tip": "Also: marché conclu !"
+        },
+        {
+          "id": "u73-l5-w9",
+          "fr": "la fiche de poste",
+          "en": "job description",
+          "tip": "Lists the tasks of a job."
+        },
+        {
+          "id": "u73-l5-w10",
+          "fr": "le portefeuille clients",
+          "en": "client portfolio",
+          "tip": "Un portefeuille alone = a wallet."
+        },
+        {
+          "id": "u73-l5-w11",
+          "fr": "prendre ses fonctions",
+          "en": "to take up a post, to start a job",
+          "tip": "Formal."
+        },
+        {
+          "id": "u73-l5-w12",
+          "fr": "au-delà de",
+          "en": "beyond, more than",
+          "tip": "Au-delà de trente mille euros."
+        },
+        {
+          "id": "u73-l5-w13",
+          "fr": "faire un effort",
+          "en": "to make an effort, to go a bit further",
+          "tip": "In a negotiation: to give a little more."
+        },
+        {
+          "id": "u73-l5-w14",
+          "fr": "s'aligner sur",
+          "en": "to match (an offer, a price)",
+          "tip": "S'aligner sur la concurrence."
+        },
+        {
+          "id": "u73-l5-w15",
+          "fr": "franc / franche",
+          "en": "frank, honest",
+          "tip": "Je vais être franche = I'll be frank."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u73-l5-s1",
+          "fr": "Vous avez lu la fiche de poste ?",
+          "en": "Have you read the job description?"
+        },
+        {
+          "id": "u73-l5-s2",
+          "fr": "Léa serait chargée de clientèle pour les entreprises qui louent des vélos.",
+          "en": "Léa would be the account manager for the companies that rent bikes."
+        },
+        {
+          "id": "u73-l5-s3",
+          "fr": "Vous auriez un portefeuille clients d'une trentaine d'entreprises.",
+          "en": "You'd have a client portfolio of about thirty companies."
+        },
+        {
+          "id": "u73-l5-s4",
+          "fr": "Nous proposons vingt-huit mille euros bruts annuels.",
+          "en": "We're offering twenty-eight thousand euros gross a year."
+        },
+        {
+          "id": "u73-l5-s5",
+          "fr": "Cette offre se situe en dessous de mes attentes.",
+          "en": "This offer is below my expectations.",
+          "note": "u73-l5-n1"
+        },
+        {
+          "id": "u73-l5-s6",
+          "fr": "Je ne peux pas aller au-delà de trente mille euros.",
+          "en": "I can't go beyond thirty thousand euros.",
+          "note": "u73-l5-n1"
+        },
+        {
+          "id": "u73-l5-s7",
+          "fr": "Une autre entreprise m'a fait une offre : pourriez-vous vous aligner sur ce chiffre ?",
+          "en": "Another company has made me an offer: could you match that figure?",
+          "note": "u73-l5-n1"
+        },
+        {
+          "id": "u73-l5-s8",
+          "fr": "Je ne peux pas changer le salaire mensuel, mais je peux faire un effort.",
+          "en": "I can't change the monthly salary, but I can go a bit further."
+        },
+        {
+          "id": "u73-l5-s9",
+          "fr": "Vous aurez un vélo électrique de fonction.",
+          "en": "You'll have a company e-bike."
+        },
+        {
+          "id": "u73-l5-s10",
+          "fr": "Quand pourriez-vous prendre vos fonctions ?",
+          "en": "When could you start?",
+          "note": "u73-l5-n2"
+        },
+        {
+          "id": "u73-l5-s11",
+          "fr": "Sur ma fiche de paie, cela fera environ mille neuf cent cinquante euros nets.",
+          "en": "On my payslip, it will be about one thousand nine hundred and fifty euros net."
+        },
+        {
+          "id": "u73-l5-s12",
+          "fr": "Je vais être franche : cette offre ne me convient pas.",
+          "en": "I'll be frank: this offer doesn't suit me.",
+          "note": "u73-l5-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u73-l5-g1",
+          "prompt": "Cette offre ___ en dessous de mes attentes.",
+          "en": "This offer is below my expectations.",
+          "answer": "se situe",
+          "options": [
+            "se situe",
+            "situe",
+            "se situent"
+          ],
+          "why": "u73-l5-n1"
+        },
+        {
+          "id": "u73-l5-g2",
+          "prompt": "Pourriez-vous vous aligner ___ ce chiffre ?",
+          "en": "Could you match that figure?",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "à",
+            "de"
+          ],
+          "why": "u73-l5-n1"
+        },
+        {
+          "id": "u73-l5-g3",
+          "prompt": "Je ne peux pas aller ___ de trente mille euros.",
+          "en": "I can't go beyond thirty thousand euros.",
+          "answer": "au-delà",
+          "options": [
+            "au-delà",
+            "plus loin",
+            "plus"
+          ],
+          "why": "u73-l5-n1"
+        },
+        {
+          "id": "u73-l5-g4",
+          "prompt": "Quand pourriez-vous prendre ___ fonctions ?",
+          "en": "When could you start?",
+          "answer": "vos",
+          "options": [
+            "vos",
+            "votre",
+            "vôtres"
+          ],
+          "why": "u73-l5-n2"
+        },
+        {
+          "id": "u73-l5-g5",
+          "prompt": "Parfait. Affaire ___ !",
+          "en": "Perfect. It's a deal!",
+          "answer": "conclue",
+          "options": [
+            "conclue",
+            "conclu",
+            "conclus"
+          ],
+          "why": "u73-l5-n2"
+        },
+        {
+          "id": "u73-l5-g6",
+          "prompt": "Un jour par semaine, ça vous ___ ?",
+          "en": "One day a week, does that suit you?",
+          "answer": "convient",
+          "options": [
+            "convient",
+            "conviens",
+            "convenez"
+          ],
+          "why": "u73-l5-n2"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u73-l5-r1",
+          "kind": "dialogue",
+          "title": "La négociation",
+          "source": "Written for the course",
+          "intro": "Cycles Ravel, the family bike workshop in Vallonsec, is growing and now rents bikes to local companies. Agnès Ravel, who runs it, wants Léa to look after these business clients. Today they talk about pay. Listen for polite requests, counter-offers and the final deal.",
+          "lines": [
+            {
+              "who": "Agnès",
+              "fr": "Bonjour Léa, asseyez-vous. Vous avez lu la fiche de poste ?",
+              "en": "Hello Léa, have a seat. Have you read the job description?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui, et le poste me plaît beaucoup. Je serais chargée de clientèle pour les entreprises qui louent vos vélos, c'est bien ça ?",
+              "en": "Yes, and I like the job very much. I'd be the account manager for the companies that rent your bikes, is that right?"
+            },
+            {
+              "who": "Agnès",
+              "fr": "Exactement. Vous auriez un portefeuille d'une trentaine de clients, et nous voulons le doubler en deux ans. Côté salaire, nous proposons vingt-huit mille euros bruts annuels.",
+              "en": "Exactly. You'd have a portfolio of about thirty clients, and we want to double it in two years. As for pay, we're offering twenty-eight thousand euros gross a year."
+            },
+            {
+              "who": "Léa",
+              "fr": "Merci. Je vais être franche : cette offre se situe en dessous de mes attentes. Pour ce type de poste, la fourchette de salaire va plutôt de trente à trente-quatre mille euros.",
+              "en": "Thank you. I'll be frank: this offer is below my expectations. For this kind of job, the salary range is more like thirty to thirty-four thousand euros."
+            },
+            {
+              "who": "Agnès",
+              "fr": "Je comprends, mais nous sommes une PME, pas une multinationale. Je ne peux pas aller au-delà de trente mille.",
+              "en": "I understand, but we're a small business, not a multinational. I can't go beyond thirty thousand."
+            },
+            {
+              "who": "Léa",
+              "fr": "Je travaille depuis cinq ans à la banque avec les entreprises de la région : je connais déjà beaucoup de vos futurs clients. Serait-il possible de faire un effort ?",
+              "en": "I've been working at the bank with local companies for five years: I already know many of your future clients. Would it be possible to make an effort?"
+            },
+            {
+              "who": "Agnès",
+              "fr": "Je vous fais une contre-proposition : trente mille euros, plus une prime si vous atteignez vos objectifs.",
+              "en": "I'll make you a counter-offer: thirty thousand euros, plus a bonus if you reach your targets."
+            },
+            {
+              "who": "Léa",
+              "fr": "C'est envisageable. En contrepartie, j'aimerais que nous parlions du télétravail.",
+              "en": "That's possible. In return, I'd like us to talk about working from home."
+            },
+            {
+              "who": "Agnès",
+              "fr": "Un jour par semaine, ça vous convient ? De toute façon, vous serez souvent chez les clients.",
+              "en": "One day a week, does that suit you? You'll often be at clients' offices anyway."
+            },
+            {
+              "who": "Léa",
+              "fr": "Ça me convient. Autre chose : une autre entreprise m'a proposé trente et un mille euros. Pourriez-vous vous aligner sur ce chiffre ?",
+              "en": "That suits me. One more thing: another company has offered me thirty-one thousand euros. Could you match that figure?"
+            },
+            {
+              "who": "Agnès",
+              "fr": "Vous êtes en position de force, je vois ! Je ne peux pas changer le salaire mensuel, mais je peux ajouter un treizième mois à partir de la deuxième année.",
+              "en": "You're in a strong position, I see! I can't change the monthly salary, but I can add a thirteenth month from the second year."
+            },
+            {
+              "who": "Léa",
+              "fr": "Et la mutuelle ?",
+              "en": "And the health insurance?"
+            },
+            {
+              "who": "Agnès",
+              "fr": "L'entreprise en paie soixante pour cent. Et vous aurez un vélo électrique de fonction, bien sûr : ici, personne ne vient au travail en voiture !",
+              "en": "The company pays sixty per cent of it. And you'll have a company e-bike, of course: here, nobody comes to work by car!"
+            },
+            {
+              "who": "Léa",
+              "fr": "Voilà un avantage en nature qui me plaît ! Sur ma fiche de paie, cela fera combien par mois ?",
+              "en": "Now that's a perk I like! How much will that be a month on my payslip?"
+            },
+            {
+              "who": "Agnès",
+              "fr": "Environ mille neuf cent cinquante euros nets, sans la prime.",
+              "en": "About one thousand nine hundred and fifty euros net, without the bonus."
+            },
+            {
+              "who": "Léa",
+              "fr": "Alors, si je résume : trente mille euros, une prime sur objectifs, un jour de télétravail et un treizième mois dès la deuxième année.",
+              "en": "So, to sum up: thirty thousand euros, a performance bonus, one day working from home and a thirteenth month from the second year."
+            },
+            {
+              "who": "Agnès",
+              "fr": "C'est ça. Quand pourriez-vous prendre vos fonctions ?",
+              "en": "That's it. When could you start?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Mon préavis est d'un mois. Je pourrais commencer le premier mars.",
+              "en": "My notice period is one month. I could start on the first of March."
+            },
+            {
+              "who": "Agnès",
+              "fr": "Parfait. Affaire conclue ! Je vous envoie le contrat demain.",
+              "en": "Perfect. It's a deal! I'll send you the contract tomorrow."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is Agnès's first salary offer?",
+              "options": [
+                "€28,000 gross a year",
+                "€30,000 gross a year",
+                "€31,000 gross a year"
+              ],
+              "answer": "€28,000 gross a year"
+            },
+            {
+              "q": "Why does Léa think she deserves more?",
+              "options": [
+                "She already knows many local companies from her work at the bank",
+                "She has a degree in engineering",
+                "She has worked at Cycles Ravel before"
+              ],
+              "answer": "She already knows many local companies from her work at the bank"
+            },
+            {
+              "q": "What does Agnès add instead of raising the monthly salary?",
+              "options": [
+                "A thirteenth month from the second year",
+                "Two days working from home",
+                "A company car"
+              ],
+              "answer": "A thirteenth month from the second year"
+            },
+            {
+              "q": "When can Léa start?",
+              "options": [
+                "On the first of March",
+                "Tomorrow",
+                "In two years"
+              ],
+              "answer": "On the first of March"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -18,9 +18,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **B2** (Stage 6)
 
-- [ ] Unit 71: Idioms I
-- [ ] Unit 72: Environment
-- [ ] Unit 73: Work and economy
 - [ ] Unit 74: Science and technology
 - [ ] Unit 75: Society
 - [ ] Unit 76: Culture
@@ -97,6 +94,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 73: Work and economy — companies, trends, negotiating, unemployment; salary negotiation
+- [x] Unit 72: Environment — climate, energy, waste, solutions; France's electricity mix
+- [x] Unit 71: Idioms I — body, food, animal and money idioms; where idioms come from
 - [x] Unit 70: Registers — formal/standard/familiar, tu or vous, dropping ne; one story three ways
 - [x] Unit 69: Building an argument — introducing, adding, opposing, concluding; model essay
 - [x] Unit 68: Concession — bien que, avoir beau, malgré, tout en; Hugo's Demain, dès l'aube

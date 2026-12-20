@@ -1,0 +1,1764 @@
+{
+  "id": "u72",
+  "number": 72,
+  "title": "Environment",
+  "summary": "Talk about climate change, energy and waste, say how worried you are (je crains que la sécheresse ne dure), propose solutions (il faudrait que, pourquoi ne pas), and read L'Écho de Vallonsec's report on the town's first climate study.",
+  "canDo": [
+    "I can describe climate change and its effects, and express worry with craindre que and avoir peur que + subjunctive.",
+    "I can describe how France produces its electricity, with shares, fractions and percentages.",
+    "I can talk about sorting and recycling using the passive and se recycler.",
+    "I can propose solutions politely or urgently, with il faudrait que, on pourrait and pourquoi ne pas."
+  ],
+  "lessons": [
+    {
+      "id": "u72-l1",
+      "title": "Climate",
+      "goal": "I can talk about climate change and its effects, and say how worried I am.",
+      "notes": [
+        {
+          "id": "u72-l1-n1",
+          "title": "Craindre que, avoir peur que + subjunctive",
+          "body": "Verbs of worry take **que + subjunctive**: *je crains que*, *j'ai peur que*, *il est à craindre que* (it is to be feared that). In careful French, a little **ne** can come before the verb: *je crains que la sécheresse ne dure*. This *ne* is not a negative: it adds nothing to the meaning, and you can leave it out when you speak.",
+          "examples": [
+            {
+              "fr": "Je crains que la sécheresse ne dure encore tout l'été.",
+              "en": "I'm afraid the drought will last all summer."
+            },
+            {
+              "fr": "Les agriculteurs ont peur qu'il ne pleuve pas avant septembre.",
+              "en": "The farmers are afraid it won't rain before September."
+            },
+            {
+              "fr": "Il est à craindre que les inondations soient de plus en plus fréquentes.",
+              "en": "It is to be feared that floods will become more and more frequent."
+            }
+          ]
+        },
+        {
+          "id": "u72-l1-n2",
+          "title": "Préoccupant, inquiétant, alarmant: how worried?",
+          "body": "Three adjectives, from mild to strong: **préoccupant** (of concern), **inquiétant** (worrying), **alarmant** (alarming). They agree like any adjective: *des chiffres inquiétants*, *une situation alarmante*. To put your worry first, use **ce qui m'inquiète, c'est…**",
+          "examples": [
+            {
+              "fr": "Ces chiffres sont inquiétants, mais il n'est pas trop tard.",
+              "en": "These figures are worrying, but it's not too late."
+            },
+            {
+              "fr": "La situation est alarmante : il faut agir tout de suite.",
+              "en": "The situation is alarming: we must act right away."
+            },
+            {
+              "fr": "Ce qui m'inquiète le plus, c'est que la biodiversité disparaît.",
+              "en": "What worries me most is that biodiversity is disappearing."
+            }
+          ]
+        },
+        {
+          "id": "u72-l1-n3",
+          "title": "Causes and effects",
+          "body": "To link a cause and its effect, use the verbs you already know: **provoquer**, **entraîner**, **causer**: *la canicule a provoqué des incendies*. With **quand** or **si**, a general truth stays in the present: *quand les glaciers fondent, le niveau de la mer monte*.",
+          "examples": [
+            {
+              "fr": "La canicule a provoqué des incendies dans le Sud.",
+              "en": "The heatwave caused fires in the South."
+            },
+            {
+              "fr": "Quand les glaciers fondent, le niveau de la mer monte.",
+              "en": "When glaciers melt, sea level rises."
+            },
+            {
+              "fr": "La sécheresse entraîne des problèmes d'eau dans toute la région.",
+              "en": "The drought is causing water problems across the whole region."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u72-l1-w1",
+          "fr": "l'effet de serre",
+          "en": "greenhouse effect",
+          "tip": "Masculine. Une serre = a greenhouse."
+        },
+        {
+          "id": "u72-l1-w2",
+          "fr": "le gaz à effet de serre",
+          "en": "greenhouse gas",
+          "tip": "Often written GES."
+        },
+        {
+          "id": "u72-l1-w3",
+          "fr": "les émissions",
+          "en": "emissions",
+          "tip": "Feminine. Les émissions de CO2 (say « cé-o-deux »). Not the TV sense here."
+        },
+        {
+          "id": "u72-l1-w4",
+          "fr": "la sécheresse",
+          "en": "drought",
+          "tip": "From sec, sèche (dry)."
+        },
+        {
+          "id": "u72-l1-w5",
+          "fr": "l'inondation",
+          "en": "flood",
+          "tip": "Feminine. Une rue inondée = a flooded street."
+        },
+        {
+          "id": "u72-l1-w6",
+          "fr": "la canicule",
+          "en": "heatwave",
+          "tip": "Officially: several very hot days and nights in a row."
+        },
+        {
+          "id": "u72-l1-w7",
+          "fr": "la fonte des glaces",
+          "en": "melting of the ice",
+          "tip": "From fondre, to melt."
+        },
+        {
+          "id": "u72-l1-w8",
+          "fr": "la banquise",
+          "en": "sea ice, pack ice",
+          "tip": "Ice floating on the sea, at the poles."
+        },
+        {
+          "id": "u72-l1-w9",
+          "fr": "le niveau de la mer",
+          "en": "sea level",
+          "tip": "Le niveau = the level."
+        },
+        {
+          "id": "u72-l1-w10",
+          "fr": "la catastrophe naturelle",
+          "en": "natural disaster",
+          "tip": "Floods, storms, fires…"
+        },
+        {
+          "id": "u72-l1-w11",
+          "fr": "inquiétant(e)",
+          "en": "worrying",
+          "tip": "From s'inquiéter."
+        },
+        {
+          "id": "u72-l1-w12",
+          "fr": "préoccupant(e)",
+          "en": "of concern, troubling",
+          "tip": "Milder than inquiétant."
+        },
+        {
+          "id": "u72-l1-w13",
+          "fr": "alarmant(e)",
+          "en": "alarming",
+          "tip": "Stronger than inquiétant."
+        },
+        {
+          "id": "u72-l1-w14",
+          "fr": "le dérèglement climatique",
+          "en": "climate disruption",
+          "tip": "Dérégler = to upset, to throw out of balance."
+        },
+        {
+          "id": "u72-l1-w15",
+          "fr": "la biodiversité",
+          "en": "biodiversity",
+          "tip": "All the living species of a place."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u72-l1-s1",
+          "fr": "Je crains que la sécheresse ne dure encore tout l'été.",
+          "en": "I'm afraid the drought will last all summer.",
+          "note": "u72-l1-n1"
+        },
+        {
+          "id": "u72-l1-s2",
+          "fr": "Les agriculteurs ont peur qu'il ne pleuve pas avant septembre.",
+          "en": "The farmers are afraid it won't rain before September.",
+          "note": "u72-l1-n1"
+        },
+        {
+          "id": "u72-l1-s3",
+          "fr": "Il est à craindre que les inondations soient de plus en plus fréquentes.",
+          "en": "It is to be feared that floods will become more and more frequent.",
+          "note": "u72-l1-n1"
+        },
+        {
+          "id": "u72-l1-s4",
+          "fr": "Ces chiffres sont inquiétants, mais il n'est pas trop tard.",
+          "en": "These figures are worrying, but it's not too late.",
+          "note": "u72-l1-n2"
+        },
+        {
+          "id": "u72-l1-s5",
+          "fr": "La fonte des glaces est un phénomène très préoccupant.",
+          "en": "The melting of the ice is a very troubling phenomenon.",
+          "note": "u72-l1-n2"
+        },
+        {
+          "id": "u72-l1-s6",
+          "fr": "Ce qui m'inquiète le plus, c'est que la biodiversité disparaît.",
+          "en": "What worries me most is that biodiversity is disappearing.",
+          "note": "u72-l1-n2"
+        },
+        {
+          "id": "u72-l1-s7",
+          "fr": "Quand les glaciers fondent, le niveau de la mer monte.",
+          "en": "When glaciers melt, sea level rises.",
+          "note": "u72-l1-n3"
+        },
+        {
+          "id": "u72-l1-s8",
+          "fr": "La canicule a provoqué des incendies dans le Sud.",
+          "en": "The heatwave caused fires in the South.",
+          "note": "u72-l1-n3"
+        },
+        {
+          "id": "u72-l1-s9",
+          "fr": "L'effet de serre est naturel, mais nos émissions le rendent beaucoup trop fort.",
+          "en": "The greenhouse effect is natural, but our emissions make it far too strong."
+        },
+        {
+          "id": "u72-l1-s10",
+          "fr": "Le CO2 est le principal gaz à effet de serre produit par l'homme.",
+          "en": "CO2 is the main greenhouse gas produced by humans."
+        },
+        {
+          "id": "u72-l1-s11",
+          "fr": "En juillet 2019, il a fait plus de quarante degrés à Paris.",
+          "en": "In July 2019 it was over forty degrees in Paris."
+        },
+        {
+          "id": "u72-l1-s12",
+          "fr": "Avec le dérèglement climatique, les canicules arrivent parfois dès le mois de juin.",
+          "en": "With climate disruption, heatwaves sometimes come as early as June."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u72-l1-g1",
+          "prompt": "Les agriculteurs ont peur qu'il ne ___ pas avant septembre.",
+          "en": "The farmers are afraid it won't rain before September.",
+          "answer": "pleuve",
+          "options": [
+            "pleuve",
+            "pleut",
+            "pleuvra"
+          ],
+          "why": "u72-l1-n1"
+        },
+        {
+          "id": "u72-l1-g2",
+          "prompt": "Il est à craindre que les inondations ___ plus fréquentes.",
+          "en": "It is to be feared that floods will become more frequent.",
+          "answer": "soient",
+          "options": [
+            "soient",
+            "sont",
+            "seront"
+          ],
+          "why": "u72-l1-n1"
+        },
+        {
+          "id": "u72-l1-g3",
+          "prompt": "Ces chiffres sont ___.",
+          "en": "These figures are worrying.",
+          "answer": "inquiétants",
+          "options": [
+            "inquiétants",
+            "inquiétantes",
+            "inquiétant"
+          ],
+          "why": "u72-l1-n2"
+        },
+        {
+          "id": "u72-l1-g4",
+          "prompt": "La situation est ___ : il faut agir tout de suite.",
+          "en": "The situation is alarming: we must act right away.",
+          "answer": "alarmante",
+          "options": [
+            "alarmante",
+            "alarmant",
+            "alarmantes"
+          ],
+          "why": "u72-l1-n2"
+        },
+        {
+          "id": "u72-l1-g5",
+          "prompt": "Quand les glaciers ___, le niveau de la mer monte.",
+          "en": "When glaciers melt, sea level rises.",
+          "answer": "fondent",
+          "options": [
+            "fondent",
+            "fondes",
+            "fond"
+          ],
+          "why": "u72-l1-n3"
+        },
+        {
+          "id": "u72-l1-g6",
+          "prompt": "La canicule a ___ des incendies dans le Sud.",
+          "en": "The heatwave caused fires in the South.",
+          "answer": "provoqué",
+          "options": [
+            "provoqué",
+            "provoquée",
+            "provoquer"
+          ],
+          "why": "u72-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u72-l1-v1",
+          "kind": "scale",
+          "title": "How worrying is it?",
+          "caption": "From a reason to keep an eye on things to a reason to panic.",
+          "from": "Mild concern",
+          "to": "Disaster",
+          "items": [
+            {
+              "fr": "préoccupant",
+              "en": "of concern"
+            },
+            {
+              "fr": "inquiétant",
+              "en": "worrying"
+            },
+            {
+              "fr": "alarmant",
+              "en": "alarming"
+            },
+            {
+              "fr": "dramatique",
+              "en": "dramatic, very serious"
+            },
+            {
+              "fr": "catastrophique",
+              "en": "catastrophic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u72-l2",
+      "title": "Energy",
+      "goal": "I can name sources of energy and describe how France produces its electricity, with shares and fractions.",
+      "notes": [
+        {
+          "id": "u72-l2-n1",
+          "title": "Shares and figures: la part, représenter, environ",
+          "body": "**La part du nucléaire** = nuclear's share. Give the figure with **représenter**: *le nucléaire représente environ deux tiers de l'électricité*. Fractions: **un tiers** (⅓), **deux tiers**, **un quart**, **la moitié**. Read *65 %* as *soixante-cinq pour cent*; French puts a space before % and uses a comma for decimals: *4,5 %*.",
+          "examples": [
+            {
+              "fr": "En France, le nucléaire représente environ deux tiers de l'électricité.",
+              "en": "In France nuclear power makes up about two thirds of electricity."
+            },
+            {
+              "fr": "Les énergies renouvelables représentent plus d'un quart de notre électricité.",
+              "en": "Renewables make up more than a quarter of our electricity."
+            },
+            {
+              "fr": "Dans notre village, un tiers des maisons sont chauffées au bois.",
+              "en": "In our village, a third of the houses are heated with wood."
+            }
+          ]
+        },
+        {
+          "id": "u72-l2-n2",
+          "title": "Le nucléaire, le solaire, l'éolien",
+          "body": "Energy adjectives turn into nouns for the whole sector: **le nucléaire** (nuclear power), **le solaire** (solar power), **l'éolien** (wind power). Careful: **l'éolien** is the sector, **une éolienne** is the machine, the wind turbine.",
+          "examples": [
+            {
+              "fr": "Le solaire et l'éolien se développent vite depuis dix ans.",
+              "en": "Solar and wind power have been growing fast for ten years."
+            },
+            {
+              "fr": "Il y a une éolienne sur la colline au-dessus du village.",
+              "en": "There's a wind turbine on the hill above the village."
+            },
+            {
+              "fr": "Le pétrole et le gaz sont des énergies fossiles.",
+              "en": "Oil and gas are fossil fuels."
+            }
+          ]
+        },
+        {
+          "id": "u72-l2-n3",
+          "title": "Comparing figures: deux fois plus, plus forte qu'en été",
+          "body": "To compare amounts, use **deux fois plus de** (twice as much), **trois fois moins de** (a third as much), **autant de… que** (as much… as). After **plus… que**, *que* becomes **qu'** before a vowel: *plus forte qu'en été*.",
+          "examples": [
+            {
+              "fr": "L'éolien produit presque deux fois plus d'électricité que le solaire.",
+              "en": "Wind power produces almost twice as much electricity as solar."
+            },
+            {
+              "fr": "En hiver, la consommation d'électricité est plus forte qu'en été.",
+              "en": "In winter electricity consumption is higher than in summer."
+            },
+            {
+              "fr": "Le charbon ne représente presque plus rien dans l'électricité française.",
+              "en": "Coal now makes up almost none of France's electricity."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u72-l2-w1",
+          "fr": "le nucléaire",
+          "en": "nuclear power",
+          "tip": "Also: l'énergie nucléaire."
+        },
+        {
+          "id": "u72-l2-w2",
+          "fr": "la centrale nucléaire",
+          "en": "nuclear power station",
+          "tip": "France has nearly sixty nuclear reactors."
+        },
+        {
+          "id": "u72-l2-w3",
+          "fr": "l'éolienne",
+          "en": "wind turbine",
+          "tip": "Feminine. L'éolien (masculine) = wind power."
+        },
+        {
+          "id": "u72-l2-w4",
+          "fr": "le panneau solaire",
+          "en": "solar panel",
+          "tip": "Des panneaux solaires sur le toit."
+        },
+        {
+          "id": "u72-l2-w5",
+          "fr": "renouvelable",
+          "en": "renewable",
+          "tip": "Les énergies renouvelables."
+        },
+        {
+          "id": "u72-l2-w6",
+          "fr": "les énergies fossiles",
+          "en": "fossil fuels",
+          "tip": "Coal, oil and gas."
+        },
+        {
+          "id": "u72-l2-w7",
+          "fr": "le charbon",
+          "en": "coal",
+          "tip": "Also charcoal for a barbecue."
+        },
+        {
+          "id": "u72-l2-w8",
+          "fr": "le pétrole",
+          "en": "oil, petroleum",
+          "tip": "Not l'huile, which is for cooking."
+        },
+        {
+          "id": "u72-l2-w9",
+          "fr": "le gaz",
+          "en": "gas",
+          "tip": "Le gaz naturel. The z is pronounced."
+        },
+        {
+          "id": "u72-l2-w10",
+          "fr": "le barrage",
+          "en": "dam",
+          "tip": "Hydroelectric power: l'hydraulique."
+        },
+        {
+          "id": "u72-l2-w11",
+          "fr": "la consommation",
+          "en": "consumption",
+          "tip": "From consommer."
+        },
+        {
+          "id": "u72-l2-w12",
+          "fr": "la part",
+          "en": "share",
+          "tip": "La part du nucléaire."
+        },
+        {
+          "id": "u72-l2-w13",
+          "fr": "environ",
+          "en": "about, roughly",
+          "tip": "Environ deux tiers = about two thirds."
+        },
+        {
+          "id": "u72-l2-w14",
+          "fr": "le tiers",
+          "en": "third (⅓)",
+          "tip": "Un tiers, deux tiers."
+        },
+        {
+          "id": "u72-l2-w15",
+          "fr": "représenter",
+          "en": "to make up, to account for",
+          "tip": "Le nucléaire représente 66 %."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u72-l2-s1",
+          "fr": "En France, le nucléaire représente environ deux tiers de l'électricité.",
+          "en": "In France nuclear power makes up about two thirds of electricity.",
+          "note": "u72-l2-n1"
+        },
+        {
+          "id": "u72-l2-s2",
+          "fr": "Les énergies renouvelables représentent plus d'un quart de notre électricité.",
+          "en": "Renewables make up more than a quarter of our electricity.",
+          "note": "u72-l2-n1"
+        },
+        {
+          "id": "u72-l2-s3",
+          "fr": "Dans notre village, un tiers des maisons sont chauffées au bois.",
+          "en": "In our village, a third of the houses are heated with wood.",
+          "note": "u72-l2-n1"
+        },
+        {
+          "id": "u72-l2-s4",
+          "fr": "Le solaire et l'éolien se développent vite depuis dix ans.",
+          "en": "Solar and wind power have been growing fast for ten years.",
+          "note": "u72-l2-n2"
+        },
+        {
+          "id": "u72-l2-s5",
+          "fr": "Il y a une éolienne sur la colline au-dessus du village.",
+          "en": "There's a wind turbine on the hill above the village.",
+          "note": "u72-l2-n2"
+        },
+        {
+          "id": "u72-l2-s6",
+          "fr": "Le pétrole et le gaz sont des énergies fossiles : ils émettent beaucoup de CO2.",
+          "en": "Oil and gas are fossil fuels: they give off a lot of CO2.",
+          "note": "u72-l2-n2"
+        },
+        {
+          "id": "u72-l2-s7",
+          "fr": "L'éolien produit presque deux fois plus d'électricité que le solaire.",
+          "en": "Wind power produces almost twice as much electricity as solar.",
+          "note": "u72-l2-n3"
+        },
+        {
+          "id": "u72-l2-s8",
+          "fr": "En hiver, la consommation d'électricité est plus forte qu'en été.",
+          "en": "In winter electricity consumption is higher than in summer.",
+          "note": "u72-l2-n3"
+        },
+        {
+          "id": "u72-l2-s9",
+          "fr": "Le charbon ne représente presque plus rien dans l'électricité française.",
+          "en": "Coal now makes up almost none of France's electricity.",
+          "note": "u72-l2-n3"
+        },
+        {
+          "id": "u72-l2-s10",
+          "fr": "Le barrage produit de l'électricité grâce à l'eau de la rivière.",
+          "en": "The dam produces electricity from the river's water."
+        },
+        {
+          "id": "u72-l2-s11",
+          "fr": "Olive a fait installer des panneaux solaires sur son toit.",
+          "en": "Olive has had solar panels put on her roof."
+        },
+        {
+          "id": "u72-l2-s12",
+          "fr": "Le prix du gaz a beaucoup monté en 2022.",
+          "en": "The price of gas went up a lot in 2022."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u72-l2-g1",
+          "prompt": "Le nucléaire représente environ deux ___ de l'électricité.",
+          "en": "Nuclear power makes up about two thirds of electricity.",
+          "answer": "tiers",
+          "options": [
+            "tiers",
+            "tier",
+            "tierses"
+          ],
+          "why": "u72-l2-n1"
+        },
+        {
+          "id": "u72-l2-g2",
+          "prompt": "La ___ du nucléaire est très importante en France.",
+          "en": "Nuclear power's share is very large in France.",
+          "answer": "part",
+          "options": [
+            "part",
+            "parts",
+            "parte"
+          ],
+          "why": "u72-l2-n1"
+        },
+        {
+          "id": "u72-l2-g3",
+          "prompt": "Le solaire et ___ éolien se développent vite.",
+          "en": "Solar and wind power are growing fast.",
+          "answer": "l'",
+          "options": [
+            "l'",
+            "le",
+            "la"
+          ],
+          "why": "u72-l2-n2"
+        },
+        {
+          "id": "u72-l2-g4",
+          "prompt": "Il y a une ___ sur la colline au-dessus du village.",
+          "en": "There's a wind turbine on the hill above the village.",
+          "answer": "éolienne",
+          "options": [
+            "éolienne",
+            "éolien",
+            "éoliens"
+          ],
+          "why": "u72-l2-n2"
+        },
+        {
+          "id": "u72-l2-g5",
+          "prompt": "L'éolien produit presque deux fois ___ d'électricité que le solaire.",
+          "en": "Wind power produces almost twice as much electricity as solar.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "plus de",
+            "mieux"
+          ],
+          "why": "u72-l2-n3"
+        },
+        {
+          "id": "u72-l2-g6",
+          "prompt": "En hiver, la consommation est plus forte ___ en été.",
+          "en": "In winter consumption is higher than in summer.",
+          "answer": "qu'",
+          "options": [
+            "qu'",
+            "que",
+            "de"
+          ],
+          "why": "u72-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u72-l2-v1",
+          "kind": "bars",
+          "title": "Where France's electricity comes from",
+          "caption": "About how much of France's electricity each source produced, in %, rounded: average of 2023 and 2024 (figures from RTE, the French grid operator). Nuclear: about two thirds.",
+          "unit": "%",
+          "items": [
+            {
+              "label": "Nucléaire",
+              "value": 66
+            },
+            {
+              "label": "Hydraulique (barrages)",
+              "value": 13
+            },
+            {
+              "label": "Éolien",
+              "value": 9
+            },
+            {
+              "label": "Gaz",
+              "value": 5
+            },
+            {
+              "label": "Solaire",
+              "value": 5
+            },
+            {
+              "label": "Bioénergies",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u72-l3",
+      "title": "Waste",
+      "goal": "I can talk about sorting, recycling and cutting down waste, using the passive.",
+      "notes": [
+        {
+          "id": "u72-l3-n1",
+          "title": "The passive: les bouteilles sont triées",
+          "body": "The passive is **être + past participle**, and the participle agrees with the subject: *les bouteilles sont triées*, *ce cahier a été fabriqué*. Use it when what happens matters more than who does it. To say who, add **par**: *les déchets sont ramassés par la commune*.",
+          "examples": [
+            {
+              "fr": "Les bouteilles en plastique sont triées puis recyclées.",
+              "en": "Plastic bottles are sorted and then recycled."
+            },
+            {
+              "fr": "Les ordures ménagères sont ramassées le mardi à Vallonsec.",
+              "en": "Household rubbish is collected on Tuesdays in Vallonsec."
+            },
+            {
+              "fr": "En France, l'obsolescence programmée est interdite par la loi depuis 2015.",
+              "en": "In France planned obsolescence has been banned by law since 2015."
+            }
+          ]
+        },
+        {
+          "id": "u72-l3-n2",
+          "title": "Le verre se recycle: the se passive",
+          "body": "For general rules and facts, French often uses **se + verb** instead of the passive: *le verre se recycle à l'infini* (glass can be recycled forever), *les piles ne se jettent pas à la poubelle* (batteries don't go in the bin). The verb agrees with its subject: *se recycle*, *se recyclent*.",
+          "examples": [
+            {
+              "fr": "Le verre se recycle à l'infini.",
+              "en": "Glass can be recycled again and again, forever."
+            },
+            {
+              "fr": "Les piles ne se jettent pas à la poubelle : on les rapporte au magasin.",
+              "en": "Batteries don't go in the bin: you take them back to the shop."
+            },
+            {
+              "fr": "Ces emballages se recyclent très bien.",
+              "en": "This packaging recycles very well."
+            }
+          ]
+        },
+        {
+          "id": "u72-l3-n3",
+          "title": "-able: what can be done",
+          "body": "The ending **-able** means *can be …*: **recyclable** (can be recycled), **réparable** (can be repaired), **biodégradable**. You already know *jetable* and *réutilisable*. The opposite often starts with **non** or **ir-**: *non recyclable*, *irréparable*.",
+          "examples": [
+            {
+              "fr": "Cette lampe n'est pas réparable : la pièce n'existe plus.",
+              "en": "This lamp can't be repaired: the part doesn't exist any more."
+            },
+            {
+              "fr": "Les restes de légumes sont biodégradables : ils vont au compost.",
+              "en": "Vegetable scraps are biodegradable: they go on the compost."
+            },
+            {
+              "fr": "Ce pot de yaourt n'est pas recyclable partout.",
+              "en": "This yoghurt pot can't be recycled everywhere."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u72-l3-w1",
+          "fr": "le tri sélectif",
+          "en": "sorting rubbish for recycling",
+          "tip": "From trier, to sort."
+        },
+        {
+          "id": "u72-l3-w2",
+          "fr": "le gaspillage alimentaire",
+          "en": "food waste",
+          "tip": "From gaspiller, to waste."
+        },
+        {
+          "id": "u72-l3-w3",
+          "fr": "le compost",
+          "en": "compost",
+          "tip": "Composter = to compost."
+        },
+        {
+          "id": "u72-l3-w4",
+          "fr": "en vrac",
+          "en": "loose, unpackaged (sold by weight)",
+          "tip": "Acheter des lentilles en vrac."
+        },
+        {
+          "id": "u72-l3-w5",
+          "fr": "la décharge",
+          "en": "landfill, rubbish dump",
+          "tip": "Where rubbish that isn't recycled ends up."
+        },
+        {
+          "id": "u72-l3-w6",
+          "fr": "les ordures ménagères",
+          "en": "household rubbish",
+          "tip": "Feminine plural. Ménager = of the home."
+        },
+        {
+          "id": "u72-l3-w7",
+          "fr": "le suremballage",
+          "en": "excess packaging",
+          "tip": "Sur- = over, too much."
+        },
+        {
+          "id": "u72-l3-w8",
+          "fr": "la déchetterie",
+          "en": "recycling centre, tip",
+          "tip": "For big or special items: furniture, paint, old fridges."
+        },
+        {
+          "id": "u72-l3-w9",
+          "fr": "recyclable",
+          "en": "recyclable",
+          "tip": "Opposite: non recyclable."
+        },
+        {
+          "id": "u72-l3-w10",
+          "fr": "réparable",
+          "en": "repairable, can be fixed",
+          "tip": "Opposite: irréparable."
+        },
+        {
+          "id": "u72-l3-w11",
+          "fr": "le bac de tri",
+          "en": "recycling bin",
+          "tip": "Often yellow in France, but colours vary by town."
+        },
+        {
+          "id": "u72-l3-w12",
+          "fr": "biodégradable",
+          "en": "biodegradable",
+          "tip": "Breaks down naturally."
+        },
+        {
+          "id": "u72-l3-w13",
+          "fr": "l'obsolescence programmée",
+          "en": "planned obsolescence",
+          "tip": "Feminine. Making things that break on purpose."
+        },
+        {
+          "id": "u72-l3-w14",
+          "fr": "la pile",
+          "en": "battery (small)",
+          "tip": "A car battery is une batterie."
+        },
+        {
+          "id": "u72-l3-w15",
+          "fr": "le conteneur à verre",
+          "en": "bottle bank",
+          "tip": "For glass bottles and jars."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u72-l3-s1",
+          "fr": "Les bouteilles en plastique sont triées puis recyclées.",
+          "en": "Plastic bottles are sorted and then recycled.",
+          "note": "u72-l3-n1"
+        },
+        {
+          "id": "u72-l3-s2",
+          "fr": "Les ordures ménagères sont ramassées le mardi à Vallonsec.",
+          "en": "Household rubbish is collected on Tuesdays in Vallonsec.",
+          "note": "u72-l3-n1"
+        },
+        {
+          "id": "u72-l3-s3",
+          "fr": "En France, l'obsolescence programmée est interdite par la loi depuis 2015.",
+          "en": "In France planned obsolescence has been banned by law since 2015.",
+          "note": "u72-l3-n1"
+        },
+        {
+          "id": "u72-l3-s4",
+          "fr": "Le verre se recycle à l'infini.",
+          "en": "Glass can be recycled again and again, forever.",
+          "note": "u72-l3-n2"
+        },
+        {
+          "id": "u72-l3-s5",
+          "fr": "Les piles ne se jettent pas à la poubelle : on les rapporte au magasin.",
+          "en": "Batteries don't go in the bin: you take them back to the shop.",
+          "note": "u72-l3-n2"
+        },
+        {
+          "id": "u72-l3-s6",
+          "fr": "Cette lampe n'est pas réparable : la pièce n'existe plus.",
+          "en": "This lamp can't be repaired: the part doesn't exist any more.",
+          "note": "u72-l3-n3"
+        },
+        {
+          "id": "u72-l3-s7",
+          "fr": "Les restes de légumes sont biodégradables : ils vont au compost.",
+          "en": "Vegetable scraps are biodegradable: they go on the compost.",
+          "note": "u72-l3-n3"
+        },
+        {
+          "id": "u72-l3-s8",
+          "fr": "Au marché, Capucine achète les lentilles et le riz en vrac.",
+          "en": "At the market, Capucine buys lentils and rice loose."
+        },
+        {
+          "id": "u72-l3-s9",
+          "fr": "Chaque année, des tonnes de nourriture finissent à la poubelle : c'est le gaspillage alimentaire.",
+          "en": "Every year tonnes of food end up in the bin: that's food waste."
+        },
+        {
+          "id": "u72-l3-s10",
+          "fr": "Le vieux frigo ? Emporte-le à la déchetterie.",
+          "en": "The old fridge? Take it to the recycling centre."
+        },
+        {
+          "id": "u72-l3-s11",
+          "fr": "Trois couches de plastique pour quatre biscuits : quel suremballage !",
+          "en": "Three layers of plastic for four biscuits: what excess packaging!"
+        },
+        {
+          "id": "u72-l3-s12",
+          "fr": "Grâce au tri sélectif, moins de déchets partent à la décharge.",
+          "en": "Thanks to sorting, less rubbish goes to landfill."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u72-l3-g1",
+          "prompt": "Les bouteilles en plastique sont ___ puis recyclées.",
+          "en": "Plastic bottles are sorted and then recycled.",
+          "answer": "triées",
+          "options": [
+            "triées",
+            "trié",
+            "triés"
+          ],
+          "why": "u72-l3-n1"
+        },
+        {
+          "id": "u72-l3-g2",
+          "prompt": "Les ordures ménagères sont ___ le mardi.",
+          "en": "Household rubbish is collected on Tuesdays.",
+          "answer": "ramassées",
+          "options": [
+            "ramassées",
+            "ramassés",
+            "ramasser"
+          ],
+          "why": "u72-l3-n1"
+        },
+        {
+          "id": "u72-l3-g3",
+          "prompt": "Ce cahier a été ___ avec du papier recyclé.",
+          "en": "This exercise book was made from recycled paper.",
+          "answer": "fabriqué",
+          "options": [
+            "fabriqué",
+            "fabriquée",
+            "fabriquer"
+          ],
+          "why": "u72-l3-n1"
+        },
+        {
+          "id": "u72-l3-g4",
+          "prompt": "Le verre ___ recycle à l'infini.",
+          "en": "Glass can be recycled forever.",
+          "answer": "se",
+          "options": [
+            "se",
+            "s'",
+            "est"
+          ],
+          "why": "u72-l3-n2"
+        },
+        {
+          "id": "u72-l3-g5",
+          "prompt": "Les piles ne se ___ pas à la poubelle.",
+          "en": "Batteries don't go in the bin.",
+          "answer": "jettent",
+          "options": [
+            "jettent",
+            "jetent",
+            "jette"
+          ],
+          "why": "u72-l3-n2"
+        },
+        {
+          "id": "u72-l3-g6",
+          "prompt": "Cette lampe n'est pas ___ : la pièce n'existe plus.",
+          "en": "This lamp can't be repaired: the part doesn't exist any more.",
+          "answer": "réparable",
+          "options": [
+            "réparable",
+            "réparables",
+            "réparible"
+          ],
+          "why": "u72-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u72-l3-v1",
+          "kind": "table",
+          "title": "Where does it go?",
+          "caption": "Sorting rules and bin colours vary from town to town in France; this is a common pattern.",
+          "head": [
+            "Déchet",
+            "Où ?"
+          ],
+          "rows": [
+            [
+              "une bouteille en plastique",
+              "le bac de tri"
+            ],
+            [
+              "un pot de confiture vide",
+              "le conteneur à verre"
+            ],
+            [
+              "des restes de légumes",
+              "le compost"
+            ],
+            [
+              "des piles usagées",
+              "le magasin (point de collecte)"
+            ],
+            [
+              "un vieux frigo",
+              "la déchetterie"
+            ],
+            [
+              "un sac de déchets non recyclables",
+              "la poubelle des ordures ménagères"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u72-l4",
+      "title": "Solutions",
+      "goal": "I can propose solutions, from a gentle suggestion to an urgent demand.",
+      "notes": [
+        {
+          "id": "u72-l4-n1",
+          "title": "Il faudrait que, il serait souhaitable que",
+          "body": "The conditional makes a proposal polite: **il faudrait** + infinitive for a general idea, **il faudrait que** + subjunctive when you say who should act. **Il serait souhaitable que** (it would be desirable that) is more formal, also with the subjunctive.",
+          "examples": [
+            {
+              "fr": "Il faudrait que la mairie fasse une piste cyclable jusqu'au lycée.",
+              "en": "The town hall should make a cycle lane up to the high school."
+            },
+            {
+              "fr": "Il serait souhaitable que chaque école ait un potager.",
+              "en": "It would be desirable for every school to have a vegetable garden."
+            },
+            {
+              "fr": "Il faudrait isoler les vieux bâtiments avant l'hiver.",
+              "en": "Old buildings should be insulated before winter."
+            }
+          ]
+        },
+        {
+          "id": "u72-l4-n2",
+          "title": "On pourrait, pourquoi ne pas, et si on…",
+          "body": "Three friendly ways to suggest: **on pourrait** + infinitive; **pourquoi ne pas** + infinitive?; **et si on** + imparfait? After *et si*, use the imparfait, never the conditional: *et si on prenait le bus ?*, not *et si on prendrait*.",
+          "examples": [
+            {
+              "fr": "On pourrait végétaliser la cour de l'école pour qu'elle soit moins chaude.",
+              "en": "We could put plants in the schoolyard so it's less hot."
+            },
+            {
+              "fr": "Pourquoi ne pas acheter nos légumes en circuit court ?",
+              "en": "Why not buy our vegetables from local producers?"
+            },
+            {
+              "fr": "Et si on prenait les transports en commun pour aller au festival ?",
+              "en": "What if we took public transport to the festival?"
+            }
+          ]
+        },
+        {
+          "id": "u72-l4-n3",
+          "title": "Plutôt que de, au lieu de, inciter à: the right little word",
+          "body": "Before an infinitive, **plutôt que de** and **au lieu de** both mean *instead of*: *plutôt que de prendre la voiture, prends le vélo*. Some verbs need **à** before the infinitive: **inciter quelqu'un à** faire, **encourager quelqu'un à** faire.",
+          "examples": [
+            {
+              "fr": "Plutôt que de prendre la voiture, Léa va au travail à vélo.",
+              "en": "Rather than take the car, Léa goes to work by bike."
+            },
+            {
+              "fr": "Au lieu de jeter ce vieux vélo, Hugo l'a réparé.",
+              "en": "Instead of throwing away this old bike, Hugo repaired it."
+            },
+            {
+              "fr": "La taxe carbone doit inciter les entreprises à moins polluer.",
+              "en": "The carbon tax should push companies to pollute less."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u72-l4-w1",
+          "fr": "la transition écologique",
+          "en": "ecological transition",
+          "tip": "Moving to a greener economy."
+        },
+        {
+          "id": "u72-l4-w2",
+          "fr": "l'empreinte carbone",
+          "en": "carbon footprint",
+          "tip": "Feminine. Une empreinte = a footprint, a print."
+        },
+        {
+          "id": "u72-l4-w3",
+          "fr": "la sobriété énergétique",
+          "en": "energy restraint, using less energy",
+          "tip": "A phrase heard everywhere in France since 2022."
+        },
+        {
+          "id": "u72-l4-w4",
+          "fr": "isoler",
+          "en": "to insulate",
+          "tip": "Also: to isolate. Isoler les murs."
+        },
+        {
+          "id": "u72-l4-w5",
+          "fr": "les transports en commun",
+          "en": "public transport",
+          "tip": "Bus, tram, train, métro."
+        },
+        {
+          "id": "u72-l4-w6",
+          "fr": "la piste cyclable",
+          "en": "cycle lane",
+          "tip": "Cyclable = for bikes."
+        },
+        {
+          "id": "u72-l4-w7",
+          "fr": "le circuit court",
+          "en": "short supply chain (from producer to buyer)",
+          "tip": "Acheter en circuit court = to buy local, with few middlemen."
+        },
+        {
+          "id": "u72-l4-w8",
+          "fr": "la neutralité carbone",
+          "en": "carbon neutrality, net zero",
+          "tip": "France has set itself the goal of reaching it by 2050."
+        },
+        {
+          "id": "u72-l4-w9",
+          "fr": "la taxe carbone",
+          "en": "carbon tax",
+          "tip": "A tax on fuels that give off CO2."
+        },
+        {
+          "id": "u72-l4-w10",
+          "fr": "végétaliser",
+          "en": "to green, to add plants to",
+          "tip": "Végétaliser une place, un toit."
+        },
+        {
+          "id": "u72-l4-w11",
+          "fr": "inciter à",
+          "en": "to encourage, to push (someone) to",
+          "tip": "Inciter quelqu'un à faire quelque chose."
+        },
+        {
+          "id": "u72-l4-w12",
+          "fr": "limiter",
+          "en": "to limit",
+          "tip": "Limiter sa consommation."
+        },
+        {
+          "id": "u72-l4-w13",
+          "fr": "la pompe à chaleur",
+          "en": "heat pump",
+          "tip": "Heats a house using heat from the air or the ground."
+        },
+        {
+          "id": "u72-l4-w14",
+          "fr": "la voiture électrique",
+          "en": "electric car",
+          "tip": "Recharger sa voiture électrique."
+        },
+        {
+          "id": "u72-l4-w15",
+          "fr": "il est indispensable que",
+          "en": "it is essential that (+ subjunctive)",
+          "tip": "Il est indispensable que tout le monde participe."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u72-l4-s1",
+          "fr": "Il faudrait que la mairie fasse une piste cyclable jusqu'au lycée.",
+          "en": "The town hall should make a cycle lane up to the high school.",
+          "note": "u72-l4-n1"
+        },
+        {
+          "id": "u72-l4-s2",
+          "fr": "Il serait souhaitable que chaque école ait un potager.",
+          "en": "It would be desirable for every school to have a vegetable garden.",
+          "note": "u72-l4-n1"
+        },
+        {
+          "id": "u72-l4-s3",
+          "fr": "Il faudrait isoler les vieux bâtiments avant l'hiver.",
+          "en": "Old buildings should be insulated before winter.",
+          "note": "u72-l4-n1"
+        },
+        {
+          "id": "u72-l4-s4",
+          "fr": "On pourrait végétaliser la cour de l'école pour qu'elle soit moins chaude.",
+          "en": "We could put plants in the schoolyard so it's less hot.",
+          "note": "u72-l4-n2"
+        },
+        {
+          "id": "u72-l4-s5",
+          "fr": "Pourquoi ne pas acheter nos légumes en circuit court ?",
+          "en": "Why not buy our vegetables from local producers?",
+          "note": "u72-l4-n2"
+        },
+        {
+          "id": "u72-l4-s6",
+          "fr": "Et si on prenait les transports en commun pour aller au festival ?",
+          "en": "What if we took public transport to the festival?",
+          "note": "u72-l4-n2"
+        },
+        {
+          "id": "u72-l4-s7",
+          "fr": "Plutôt que de prendre la voiture, Léa va au travail à vélo.",
+          "en": "Rather than take the car, Léa goes to work by bike.",
+          "note": "u72-l4-n3"
+        },
+        {
+          "id": "u72-l4-s8",
+          "fr": "Au lieu de jeter ce vieux vélo, Hugo l'a réparé.",
+          "en": "Instead of throwing away this old bike, Hugo repaired it.",
+          "note": "u72-l4-n3"
+        },
+        {
+          "id": "u72-l4-s9",
+          "fr": "La taxe carbone doit inciter les entreprises à moins polluer.",
+          "en": "The carbon tax should push companies to pollute less.",
+          "note": "u72-l4-n3"
+        },
+        {
+          "id": "u72-l4-s10",
+          "fr": "Pour atteindre la neutralité carbone, il est indispensable que nous consommions moins.",
+          "en": "To reach net zero, it is essential that we use less energy.",
+          "note": "u72-l4-n1"
+        },
+        {
+          "id": "u72-l4-s11",
+          "fr": "Grâce à sa pompe à chaleur et à sa voiture électrique, Olive a réduit son empreinte carbone.",
+          "en": "Thanks to her heat pump and her electric car, Olive has reduced her carbon footprint."
+        },
+        {
+          "id": "u72-l4-s12",
+          "fr": "En 2022, le gouvernement a lancé un plan de sobriété énergétique.",
+          "en": "In 2022 the government launched an energy-saving plan."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u72-l4-g1",
+          "prompt": "Il faudrait que la mairie ___ une piste cyclable.",
+          "en": "The town hall should make a cycle lane.",
+          "answer": "fasse",
+          "options": [
+            "fasse",
+            "fait",
+            "fera"
+          ],
+          "why": "u72-l4-n1"
+        },
+        {
+          "id": "u72-l4-g2",
+          "prompt": "Il serait souhaitable que chaque école ___ un potager.",
+          "en": "It would be desirable for every school to have a vegetable garden.",
+          "answer": "ait",
+          "options": [
+            "ait",
+            "a",
+            "aura"
+          ],
+          "why": "u72-l4-n1"
+        },
+        {
+          "id": "u72-l4-g3",
+          "prompt": "Il est indispensable que nous ___ moins.",
+          "en": "It is essential that we use less energy.",
+          "answer": "consommions",
+          "options": [
+            "consommions",
+            "consommons",
+            "consommerons"
+          ],
+          "why": "u72-l4-n1"
+        },
+        {
+          "id": "u72-l4-g4",
+          "prompt": "Pourquoi ne pas ___ nos légumes en circuit court ?",
+          "en": "Why not buy our vegetables from local producers?",
+          "answer": "acheter",
+          "options": [
+            "acheter",
+            "achetons",
+            "achète"
+          ],
+          "why": "u72-l4-n2"
+        },
+        {
+          "id": "u72-l4-g5",
+          "prompt": "Et si on ___ les transports en commun ?",
+          "en": "What if we took public transport?",
+          "answer": "prenait",
+          "options": [
+            "prenait",
+            "prenne",
+            "prendrait"
+          ],
+          "why": "u72-l4-n2"
+        },
+        {
+          "id": "u72-l4-g6",
+          "prompt": "Au lieu ___ jeter ce vieux vélo, Hugo l'a réparé.",
+          "en": "Instead of throwing away this old bike, Hugo repaired it.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "que"
+          ],
+          "why": "u72-l4-n3"
+        },
+        {
+          "id": "u72-l4-g7",
+          "prompt": "La taxe carbone doit inciter les entreprises ___ moins polluer.",
+          "en": "The carbon tax should push companies to pollute less.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "why": "u72-l4-n3"
+        },
+        {
+          "id": "u72-l4-g8",
+          "prompt": "Plutôt que ___ prendre la voiture, prends ton vélo.",
+          "en": "Rather than take the car, take your bike.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "why": "u72-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u72-l4-v1",
+          "kind": "scale",
+          "title": "Proposing: from gentle to firm",
+          "caption": "The further right, the more urgent and the less polite.",
+          "from": "Gentle suggestion",
+          "to": "Urgent demand",
+          "items": [
+            {
+              "fr": "Pourquoi ne pas… ?",
+              "en": "Why not…?"
+            },
+            {
+              "fr": "On pourrait…",
+              "en": "We could…"
+            },
+            {
+              "fr": "Il serait souhaitable que…",
+              "en": "It would be desirable that…"
+            },
+            {
+              "fr": "Il faudrait que…",
+              "en": "… should …"
+            },
+            {
+              "fr": "Il est urgent que…",
+              "en": "It is urgent that…"
+            },
+            {
+              "fr": "Il faut absolument que…",
+              "en": "… absolutely must …"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u72-l5",
+      "title": "Climate report",
+      "goal": "I can read a news article about a climate report and pick out the findings, the worries and the proposals.",
+      "notes": [
+        {
+          "id": "u72-l5-n1",
+          "title": "Reading a report: le constat, selon, d'ici",
+          "body": "A report first gives **le constat** (the finding), then the proposals. **Selon** (according to) says where a figure comes from: *selon Météo-France*. **D'ici** + a date means *by*: *d'ici 2030* = by 2030. The future passive announces plans: *cinq cents arbres seront plantés*.",
+          "examples": [
+            {
+              "fr": "Selon la station météo, le nombre de jours de canicule a doublé en vingt ans.",
+              "en": "According to the weather station, the number of heatwave days has doubled in twenty years."
+            },
+            {
+              "fr": "Cinq cents arbres seront plantés d'ici 2030.",
+              "en": "Five hundred trees will be planted by 2030."
+            },
+            {
+              "fr": "Le constat est clair : il fait de plus en plus chaud.",
+              "en": "The finding is clear: it's getting hotter and hotter."
+            }
+          ]
+        },
+        {
+          "id": "u72-l5-n2",
+          "title": "Worries and proposals in the article",
+          "body": "The article uses the structures of this unit. Worry: *je crains que nos vignes ne supportent pas…*, *certains craignent que ces travaux coûtent trop cher* (subjunctive). Proposal: *il serait souhaitable que chaque habitant fasse sa part*, *plutôt que d'acheter un climatiseur…*",
+          "examples": [
+            {
+              "fr": "Je crains que nos vignes ne supportent pas d'autres étés comme celui-là.",
+              "en": "I'm afraid our vines won't survive more summers like that one."
+            },
+            {
+              "fr": "Il serait souhaitable que chaque habitant fasse aussi sa part.",
+              "en": "It would be good for every resident to do their bit too."
+            },
+            {
+              "fr": "Plutôt que d'acheter un climatiseur, on peut fermer les volets le jour.",
+              "en": "Rather than buying an air conditioner, you can close the shutters by day."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u72-l5-w1",
+          "fr": "la vigne",
+          "en": "vine, vineyard",
+          "tip": "Le vigneron = winemaker."
+        },
+        {
+          "id": "u72-l5-w2",
+          "fr": "la nappe phréatique",
+          "en": "groundwater, water table",
+          "tip": "Water stored underground, which feeds wells and springs."
+        },
+        {
+          "id": "u72-l5-w3",
+          "fr": "aérer",
+          "en": "to air, to ventilate",
+          "tip": "Aérer la maison la nuit, quand il fait plus frais."
+        },
+        {
+          "id": "u72-l5-w4",
+          "fr": "les restrictions d'eau",
+          "en": "water restrictions",
+          "tip": "Feminine. Ordered by the préfecture in a drought."
+        },
+        {
+          "id": "u72-l5-w5",
+          "fr": "l'arrosage",
+          "en": "watering",
+          "tip": "Masculine. From arroser."
+        },
+        {
+          "id": "u72-l5-w6",
+          "fr": "le viticulteur / la viticultrice",
+          "en": "winegrower",
+          "tip": "La vigne = the vine."
+        },
+        {
+          "id": "u72-l5-w7",
+          "fr": "la personne âgée",
+          "en": "elderly person",
+          "tip": "More polite than vieux."
+        },
+        {
+          "id": "u72-l5-w8",
+          "fr": "l'îlot de fraîcheur",
+          "en": "cool spot (in a hot town)",
+          "tip": "Masculine. Un îlot = a small island."
+        },
+        {
+          "id": "u72-l5-w9",
+          "fr": "l'eau de pluie",
+          "en": "rainwater",
+          "tip": "Récupérer l'eau de pluie."
+        },
+        {
+          "id": "u72-l5-w10",
+          "fr": "les aides publiques",
+          "en": "public subsidies, financial help",
+          "tip": "Feminine plural."
+        },
+        {
+          "id": "u72-l5-w11",
+          "fr": "la consultation publique",
+          "en": "public consultation",
+          "tip": "Everyone can give their opinion."
+        },
+        {
+          "id": "u72-l5-w12",
+          "fr": "s'adapter",
+          "en": "to adapt",
+          "tip": "S'adapter au climat."
+        },
+        {
+          "id": "u72-l5-w13",
+          "fr": "la station météo",
+          "en": "weather station",
+          "tip": "Measures temperature, rain and wind."
+        },
+        {
+          "id": "u72-l5-w14",
+          "fr": "le gymnase",
+          "en": "gym, sports hall",
+          "tip": "In a school or a town."
+        },
+        {
+          "id": "u72-l5-w15",
+          "fr": "le climatiseur",
+          "en": "air conditioner",
+          "tip": "La climatisation (la clim) = air conditioning."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u72-l5-s1",
+          "fr": "Le conseil municipal a présenté le premier rapport sur le climat de la commune.",
+          "en": "The town council presented the town's first report on the climate."
+        },
+        {
+          "id": "u72-l5-s2",
+          "fr": "Selon la station météo, le nombre de jours de canicule a doublé en vingt ans.",
+          "en": "According to the weather station, the number of heatwave days has doubled in twenty years.",
+          "note": "u72-l5-n1"
+        },
+        {
+          "id": "u72-l5-s3",
+          "fr": "L'été dernier, la nappe phréatique était au plus bas.",
+          "en": "Last summer the groundwater was at its lowest."
+        },
+        {
+          "id": "u72-l5-s4",
+          "fr": "Pendant les restrictions d'eau, l'arrosage des jardins était interdit l'après-midi.",
+          "en": "During the water restrictions, watering gardens was banned in the afternoon."
+        },
+        {
+          "id": "u72-l5-s5",
+          "fr": "Les personnes âgées souffrent beaucoup pendant les vagues de chaleur.",
+          "en": "Elderly people suffer a great deal during heatwaves."
+        },
+        {
+          "id": "u72-l5-s6",
+          "fr": "Cinq cents arbres seront plantés d'ici 2030 pour créer des îlots de fraîcheur.",
+          "en": "Five hundred trees will be planted by 2030 to create cool spots.",
+          "note": "u72-l5-n1"
+        },
+        {
+          "id": "u72-l5-s7",
+          "fr": "La mairie veut récupérer l'eau de pluie pour arroser les espaces verts.",
+          "en": "The town hall wants to collect rainwater to water the green spaces."
+        },
+        {
+          "id": "u72-l5-s8",
+          "fr": "Le jour, on ferme les volets ; la nuit, on aère la maison.",
+          "en": "By day you close the shutters; at night you air the house."
+        },
+        {
+          "id": "u72-l5-s9",
+          "fr": "Je crains que nos vignes ne supportent pas d'autres étés comme celui-là.",
+          "en": "I'm afraid our vines won't survive more summers like that one.",
+          "note": "u72-l5-n2"
+        },
+        {
+          "id": "u72-l5-s10",
+          "fr": "Il serait souhaitable que chaque habitant fasse aussi sa part.",
+          "en": "It would be good for every resident to do their bit too.",
+          "note": "u72-l5-n2"
+        },
+        {
+          "id": "u72-l5-s11",
+          "fr": "Plutôt que d'acheter un climatiseur, on peut fermer les volets le jour.",
+          "en": "Rather than buying an air conditioner, you can close the shutters by day.",
+          "note": "u72-l5-n2"
+        },
+        {
+          "id": "u72-l5-s12",
+          "fr": "Une consultation publique est ouverte jusqu'à la fin du mois.",
+          "en": "A public consultation is open until the end of the month."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u72-l5-g1",
+          "prompt": "Cinq cents arbres seront ___ d'ici 2030.",
+          "en": "Five hundred trees will be planted by 2030.",
+          "answer": "plantés",
+          "options": [
+            "plantés",
+            "plantées",
+            "planter"
+          ],
+          "why": "u72-l5-n1"
+        },
+        {
+          "id": "u72-l5-g2",
+          "prompt": "___ Météo-France, 2022 a été l'année la plus chaude jamais enregistrée.",
+          "en": "According to Météo-France, 2022 was the hottest year ever recorded.",
+          "answer": "Selon",
+          "options": [
+            "Selon",
+            "Depuis",
+            "D'ici"
+          ],
+          "why": "u72-l5-n1"
+        },
+        {
+          "id": "u72-l5-g3",
+          "prompt": "Les travaux seront finis ___ 2030.",
+          "en": "The work will be finished by 2030.",
+          "answer": "d'ici",
+          "options": [
+            "d'ici",
+            "depuis",
+            "selon"
+          ],
+          "why": "u72-l5-n1"
+        },
+        {
+          "id": "u72-l5-g4",
+          "prompt": "Je crains que nos vignes ne ___ pas d'autres étés comme celui-là.",
+          "en": "I'm afraid our vines won't survive more summers like that one.",
+          "answer": "supportent",
+          "options": [
+            "supportent",
+            "supporteront",
+            "supporte"
+          ],
+          "why": "u72-l5-n2"
+        },
+        {
+          "id": "u72-l5-g5",
+          "prompt": "Il serait souhaitable que chaque habitant ___ aussi sa part.",
+          "en": "It would be good for every resident to do their bit too.",
+          "answer": "fasse",
+          "options": [
+            "fasse",
+            "fait",
+            "fera"
+          ],
+          "why": "u72-l5-n2"
+        },
+        {
+          "id": "u72-l5-g6",
+          "prompt": "Plutôt ___ d'acheter un climatiseur, on peut fermer les volets.",
+          "en": "Rather than buying an air conditioner, you can close the shutters.",
+          "answer": "que",
+          "options": [
+            "que",
+            "de",
+            "qu'"
+          ],
+          "why": "u72-l5-n2"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u72-l5-r1",
+          "kind": "article",
+          "title": "Vallonsec face à la chaleur",
+          "source": "Written for the course",
+          "intro": "Plume reports for L'Écho de Vallonsec on the town's first climate report: what has changed, what worries people and what the town council proposes. The figures about Vallonsec are invented; the ones about France are real and rounded.",
+          "lines": [
+            {
+              "fr": "Vallonsec face à la chaleur : ce que dit le rapport",
+              "en": "Vallonsec and the heat: what the report says"
+            },
+            {
+              "fr": "Le conseil municipal a présenté hier soir le premier rapport sur le climat de la commune, préparé avec une équipe de chercheurs.",
+              "en": "Last night the town council presented the town's first report on the climate, prepared with a team of researchers."
+            },
+            {
+              "fr": "Le constat est clair : il fait de plus en plus chaud. Selon la station météo du village, le nombre de jours de canicule a doublé en vingt ans.",
+              "en": "The finding is clear: it's getting hotter and hotter. According to the village weather station, the number of heatwave days has doubled in twenty years."
+            },
+            {
+              "fr": "Vallonsec n'est pas une exception. En France, la température moyenne a gagné environ 1,7 °C depuis 1900, et 2022 a été l'année la plus chaude jamais enregistrée, selon Météo-France.",
+              "en": "Vallonsec is not an exception. In France the average temperature has risen by about 1.7 °C since 1900, and 2022 was the hottest year ever recorded, according to Météo-France."
+            },
+            {
+              "fr": "La sécheresse inquiète aussi. L'été dernier, le débit de la Vallonne était presque nul, la nappe phréatique était au plus bas, et la préfecture a imposé des restrictions d'eau : l'arrosage des jardins était interdit l'après-midi.",
+              "en": "The drought is worrying too. Last summer the flow of the Vallonne was almost zero, the groundwater was at its lowest, and the prefecture imposed water restrictions: watering gardens was banned in the afternoon."
+            },
+            {
+              "fr": "Les viticulteurs sont les premiers touchés. « Je crains que nos vignes ne supportent pas d'autres étés comme celui-là », explique Jeanne Morel, viticultrice depuis trente ans.",
+              "en": "Winegrowers are the hardest hit. \"I'm afraid our vines won't survive more summers like that one,\" explains Jeanne Morel, a winegrower for thirty years."
+            },
+            {
+              "fr": "Le rapport s'inquiète aussi pour les personnes âgées, qui souffrent beaucoup pendant les vagues de chaleur.",
+              "en": "The report is also worried about elderly people, who suffer a great deal during heatwaves."
+            },
+            {
+              "fr": "Que propose la mairie ? D'abord, végétaliser la place du marché et la cour de l'école : cinq cents arbres seront plantés d'ici 2030 pour créer des îlots de fraîcheur.",
+              "en": "What does the town hall propose? First, greening the market square and the schoolyard: five hundred trees will be planted by 2030 to create cool spots."
+            },
+            {
+              "fr": "Ensuite, isoler l'école et installer des panneaux solaires sur le toit du gymnase. Enfin, récupérer l'eau de pluie pour arroser les espaces verts.",
+              "en": "Next, insulating the school and putting solar panels on the roof of the gym. Finally, collecting rainwater to water the green spaces."
+            },
+            {
+              "fr": "« Il serait souhaitable que chaque habitant fasse aussi sa part, a déclaré le maire. Plutôt que d'acheter un climatiseur, qui consomme beaucoup, on peut fermer les volets le jour et aérer la nuit. »",
+              "en": "\"It would be good for every resident to do their bit too,\" said the mayor. \"Rather than buying an air conditioner, which uses a lot of energy, you can close the shutters by day and air the house at night.\""
+            },
+            {
+              "fr": "Tout le monde n'est pas convaincu. Certains habitants craignent que ces travaux coûtent trop cher. La mairie répond que des aides publiques financeront une grande partie du projet.",
+              "en": "Not everyone is convinced. Some residents fear the work will cost too much. The town hall replies that public subsidies will pay for a large part of the project."
+            },
+            {
+              "fr": "Basile, le boulanger, voit les choses autrement : « Mon four consomme énormément. S'il existe des aides, je changerai de four l'année prochaine. Il faut s'adapter, on n'a pas le choix. »",
+              "en": "Basile, the baker, sees things differently: \"My oven uses a huge amount of energy. If there's financial help, I'll change my oven next year. We have to adapt, we have no choice.\""
+            },
+            {
+              "fr": "Le rapport est disponible à la mairie. Une consultation publique est ouverte jusqu'à la fin du mois : chacun peut donner son avis sur les propositions.",
+              "en": "The report is available at the town hall. A public consultation is open until the end of the month: everyone can give their opinion on the proposals."
+            },
+            {
+              "fr": "Plume, pour L'Écho de Vallonsec",
+              "en": "Plume, for L'Écho de Vallonsec"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What has doubled in Vallonsec in twenty years?",
+              "options": [
+                "The number of heatwave days",
+                "The flow of the river",
+                "The number of trees"
+              ],
+              "answer": "The number of heatwave days"
+            },
+            {
+              "q": "What was banned last summer?",
+              "options": [
+                "Watering gardens in the afternoon",
+                "Using air conditioners",
+                "Driving into the town centre"
+              ],
+              "answer": "Watering gardens in the afternoon"
+            },
+            {
+              "q": "What does the mayor suggest instead of buying an air conditioner?",
+              "options": [
+                "Closing the shutters by day and airing at night",
+                "Going to the gym",
+                "Planting a tree in the garden"
+              ],
+              "answer": "Closing the shutters by day and airing at night"
+            },
+            {
+              "q": "What will Basile do if there is financial help?",
+              "options": [
+                "Change his oven",
+                "Close the bakery in summer",
+                "Put solar panels on the gym"
+              ],
+              "answer": "Change his oven"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
