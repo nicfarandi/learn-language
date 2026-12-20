@@ -206,6 +206,41 @@
           ],
           "why": "u35-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u35-l1-v1",
+          "kind": "table",
+          "title": "The four DELF A2 papers",
+          "caption": "Listening, reading and writing are taken together, about 1 h 40 in all. You pass with 50 out of 100, and you need at least 5 out of 25 in each paper.",
+          "head": [
+            "Paper",
+            "Time",
+            "Marks"
+          ],
+          "rows": [
+            [
+              "Listening (compréhension de l'oral)",
+              "about 25 min",
+              "out of 25"
+            ],
+            [
+              "Reading (compréhension des écrits)",
+              "30 min",
+              "out of 25"
+            ],
+            [
+              "Writing (production écrite)",
+              "45 min",
+              "out of 25"
+            ],
+            [
+              "Speaking (production orale)",
+              "6 to 8 min, plus 10 min to prepare",
+              "out of 25"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -413,6 +448,41 @@
           ],
           "why": "u35-l2-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u35-l2-v1",
+          "kind": "table",
+          "title": "Reading a document, step by step",
+          "caption": "The same four steps work for a notice, an advert, an email or an article.",
+          "head": [
+            "Step",
+            "What to do",
+            "On the paper"
+          ],
+          "rows": [
+            [
+              "1",
+              "Skim the title and the first line.",
+              "Parcourez le texte."
+            ],
+            [
+              "2",
+              "Read the questions and find their key words in the text.",
+              "Lisez les questions d'abord."
+            ],
+            [
+              "3",
+              "Answer true, false, or not said.",
+              "Vrai, faux ou on ne sait pas ?"
+            ],
+            [
+              "4",
+              "Copy the words that prove your answer.",
+              "Justifiez avec le texte."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -613,6 +683,36 @@
             "demain"
           ],
           "why": "u35-l3-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u35-l3-v1",
+          "kind": "table",
+          "title": "Openings and closings",
+          "caption": "Match the greeting and the goodbye to the person you write to.",
+          "head": [
+            "Part",
+            "To a friend",
+            "Formal"
+          ],
+          "rows": [
+            [
+              "Opening",
+              "Salut Léa !",
+              "Bonjour Madame,"
+            ],
+            [
+              "Letter opening",
+              "Chère Léa,",
+              "Cher Monsieur,"
+            ],
+            [
+              "Closing",
+              "Bises ! or Amicalement,",
+              "Cordialement,"
+            ]
+          ]
         }
       ]
     },
@@ -815,6 +915,36 @@
             "veux"
           ],
           "why": "u35-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u35-l4-v1",
+          "kind": "table",
+          "title": "The three parts of the speaking test",
+          "caption": "Timings are approximate. The 10 minutes to prepare are for parts 2 and 3; the interview has none.",
+          "head": [
+            "Part",
+            "What you do",
+            "Time"
+          ],
+          "rows": [
+            [
+              "1. Interview (entretien dirigé)",
+              "Answer questions about yourself.",
+              "about 1 min 30"
+            ],
+            [
+              "2. Short talk (monologue suivi)",
+              "Talk about a topic from your daily life.",
+              "about 2 min"
+            ],
+            [
+              "3. Role-play (exercice en interaction)",
+              "Buy, book or ask for information.",
+              "about 3 to 4 min"
+            ]
+          ]
         }
       ]
     }

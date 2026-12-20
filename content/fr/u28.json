@@ -214,6 +214,37 @@
           ],
           "why": "u28-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u28-l1-v1",
+          "kind": "bars",
+          "title": "How fast? Comparing with plus, aussi and moins",
+          "caption": "Rough speeds, made up for this example. Le train est plus rapide que la voiture. Le métro est aussi rapide que le bus. Le vélo est moins rapide que le bus.",
+          "unit": "km/h",
+          "items": [
+            {
+              "label": "le train",
+              "value": 300
+            },
+            {
+              "label": "la voiture",
+              "value": 90
+            },
+            {
+              "label": "le bus",
+              "value": 30
+            },
+            {
+              "label": "le métro",
+              "value": 30
+            },
+            {
+              "label": "le vélo",
+              "value": 15
+            }
+          ]
+        }
       ]
     },
     {
@@ -415,6 +446,36 @@
           ],
           "why": "u28-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u28-l2-v1",
+          "kind": "table",
+          "title": "Better and worse",
+          "caption": "Meilleur and pire describe a noun. Mieux says how well something is done and never changes.",
+          "head": [
+            "Basic word",
+            "Better or worse",
+            "Example"
+          ],
+          "rows": [
+            [
+              "bon (good)",
+              "meilleur, meilleure",
+              "Cette maison est meilleure que l'appartement."
+            ],
+            [
+              "bien (well)",
+              "mieux",
+              "Je travaille mieux le matin."
+            ],
+            [
+              "mauvais (bad)",
+              "pire",
+              "C'est pire qu'hier."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -606,6 +667,30 @@
           ],
           "why": "u28-l3-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u28-l3-v1",
+          "kind": "scale",
+          "title": "From the least calm to the calmest",
+          "caption": "Le moins and le plus name the end of the line. The article agrees with the noun.",
+          "from": "le moins (the least)",
+          "to": "le plus (the most)",
+          "items": [
+            {
+              "fr": "La ville est la moins calme.",
+              "en": "The city is the least calm."
+            },
+            {
+              "fr": "Le village est plus calme que la ville.",
+              "en": "The village is calmer than the city."
+            },
+            {
+              "fr": "La campagne est la plus calme.",
+              "en": "The countryside is the calmest."
+            }
+          ]
+        }
       ]
     },
     {
@@ -791,6 +876,41 @@
             "mauvais"
           ],
           "why": "u28-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u28-l4-v1",
+          "kind": "table",
+          "title": "Paris or the countryside?",
+          "caption": "What the story says about each place.",
+          "head": [
+            "About",
+            "Paris",
+            "La campagne"
+          ],
+          "rows": [
+            [
+              "Who lives there",
+              "Léa",
+              "Marc"
+            ],
+            [
+              "A detail",
+              "un petit appartement",
+              "un voisin très gentil"
+            ],
+            [
+              "Noise",
+              "Paris est très bruyant.",
+              "La campagne est tranquille."
+            ],
+            [
+              "For Léa",
+              "Le bruit de la ville est pire.",
+              "Léa respire mieux à la campagne."
+            ]
+          ]
         }
       ]
     },

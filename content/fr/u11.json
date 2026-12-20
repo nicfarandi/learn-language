@@ -206,6 +206,51 @@
           ],
           "why": "u11-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u11-l1-v1",
+          "kind": "table",
+          "title": "Faire: to do, to make",
+          "caption": "Each activity keeps its own article: *les courses*, *la cuisine*, *le ménage*.",
+          "head": [
+            "Form",
+            "Example",
+            "English"
+          ],
+          "rows": [
+            [
+              "je fais",
+              "Je fais les courses.",
+              "I go shopping."
+            ],
+            [
+              "tu fais",
+              "Tu fais la cuisine ?",
+              "Are you cooking?"
+            ],
+            [
+              "il / elle fait",
+              "Elle fait le ménage.",
+              "She does the housework."
+            ],
+            [
+              "nous faisons",
+              "Nous faisons la cuisine.",
+              "We cook."
+            ],
+            [
+              "vous faites",
+              "Vous faites un gâteau ?",
+              "Are you baking a cake?"
+            ],
+            [
+              "ils / elles font",
+              "Ils font un gâteau.",
+              "They are baking a cake."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -401,6 +446,41 @@
             "chaude"
           ],
           "why": "u11-l2-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u11-l2-v1",
+          "kind": "timeline",
+          "title": "A made-up week of weather",
+          "caption": "**Il fait** + *beau*, *chaud* or *froid*. Rain and snow stand alone: **il pleut**, **il neige**.",
+          "points": [
+            {
+              "label": "Monday",
+              "fr": "Lundi, il neige.",
+              "en": "On Monday, it's snowing."
+            },
+            {
+              "label": "Tuesday",
+              "fr": "Mardi, il fait froid.",
+              "en": "On Tuesday, it's cold."
+            },
+            {
+              "label": "Wednesday",
+              "fr": "Mercredi, il pleut.",
+              "en": "On Wednesday, it's raining."
+            },
+            {
+              "label": "Thursday",
+              "fr": "Jeudi, il fait beau.",
+              "en": "On Thursday, it's nice."
+            },
+            {
+              "label": "Friday",
+              "fr": "Vendredi, il fait chaud.",
+              "en": "On Friday, it's hot."
+            }
+          ]
         }
       ]
     },
@@ -598,6 +678,41 @@
           ],
           "why": "u11-l3-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u11-l3-v1",
+          "kind": "table",
+          "title": "Jouer à or jouer de?",
+          "caption": "**Jouer à** for a sport or a game, **jouer de** for an instrument. *À + le* = **au**, *de + le* = **du**.",
+          "head": [
+            "Thing",
+            "Kind",
+            "Say"
+          ],
+          "rows": [
+            [
+              "le foot",
+              "sport",
+              "jouer au foot"
+            ],
+            [
+              "le tennis",
+              "sport",
+              "jouer au tennis"
+            ],
+            [
+              "la guitare",
+              "instrument",
+              "jouer de la guitare"
+            ],
+            [
+              "le piano",
+              "instrument",
+              "jouer du piano"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -783,6 +898,38 @@
             "toujours"
           ],
           "why": "u11-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u11-l4-v1",
+          "kind": "scale",
+          "title": "From never to always",
+          "caption": "*Jamais* wraps the verb with **ne**. The other words go straight after the verb.",
+          "from": "Never",
+          "to": "Always",
+          "items": [
+            {
+              "fr": "Je ne fais jamais le ménage.",
+              "en": "I never do the housework."
+            },
+            {
+              "fr": "Je fais rarement le ménage.",
+              "en": "I rarely do the housework."
+            },
+            {
+              "fr": "Je fais parfois le ménage.",
+              "en": "I sometimes do the housework."
+            },
+            {
+              "fr": "Je fais souvent le ménage.",
+              "en": "I often do the housework."
+            },
+            {
+              "fr": "Je fais toujours le ménage.",
+              "en": "I always do the housework."
+            }
+          ]
         }
       ]
     },

@@ -182,6 +182,36 @@
           ],
           "why": "u01-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u01-l1-v1",
+          "kind": "timeline",
+          "title": "Hello through the day",
+          "caption": "Say **bonjour** until early evening and **bonsoir** from about 6 pm. **Au revoir** works at any time.",
+          "points": [
+            {
+              "label": "9 am, arriving",
+              "fr": "Bonjour, monsieur.",
+              "en": "Hello, sir."
+            },
+            {
+              "label": "3 pm, in a shop",
+              "fr": "Bonjour, madame.",
+              "en": "Hello, madam."
+            },
+            {
+              "label": "7 pm, arriving",
+              "fr": "Bonsoir, madame.",
+              "en": "Good evening, madam."
+            },
+            {
+              "label": "Leaving, any time",
+              "fr": "Au revoir, monsieur.",
+              "en": "Goodbye, sir."
+            }
+          ]
+        }
       ]
     },
     {
@@ -354,6 +384,51 @@
             "s'il vous plaît"
           ],
           "why": "u01-l2-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u01-l2-v1",
+          "kind": "table",
+          "title": "Which polite word, when?",
+          "caption": "*S'il vous plaît* for a stranger or a group, *s'il te plaît* for a friend.",
+          "head": [
+            "When",
+            "Say",
+            "English"
+          ],
+          "rows": [
+            [
+              "Asking a stranger",
+              "S'il vous plaît.",
+              "Please."
+            ],
+            [
+              "Asking a friend",
+              "S'il te plaît.",
+              "Please."
+            ],
+            [
+              "Someone helps you",
+              "Merci !",
+              "Thank you!"
+            ],
+            [
+              "Someone thanks you",
+              "De rien.",
+              "You're welcome."
+            ],
+            [
+              "You bump into someone",
+              "Pardon !",
+              "Sorry!"
+            ],
+            [
+              "Before you ask something",
+              "Excusez-moi.",
+              "Excuse me."
+            ]
+          ]
         }
       ]
     },
@@ -532,6 +607,46 @@
           ],
           "why": "u01-l3-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u01-l3-v1",
+          "kind": "table",
+          "title": "Names, step by step",
+          "caption": "*Enchanté* and *enchantée* sound exactly the same: only the spelling changes.",
+          "head": [
+            "Step",
+            "Say",
+            "English"
+          ],
+          "rows": [
+            [
+              "Ask a friend",
+              "Comment tu t'appelles ?",
+              "What's your name?"
+            ],
+            [
+              "Ask politely",
+              "Comment vous appelez-vous ?",
+              "What's your name?"
+            ],
+            [
+              "Answer",
+              "Je m'appelle Léa.",
+              "My name is Léa."
+            ],
+            [
+              "Reply, a man",
+              "Enchanté.",
+              "Nice to meet you."
+            ],
+            [
+              "Reply, a woman",
+              "Enchantée.",
+              "Nice to meet you."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -702,6 +817,30 @@
             "très"
           ],
           "why": "u01-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u01-l4-v1",
+          "kind": "scale",
+          "title": "How are you doing?",
+          "caption": "Three answers to *Ça va ?*, from okay to great. Then ask back: *et toi ?* to a friend, *et vous ?* to anyone else.",
+          "from": "Okay",
+          "to": "Great",
+          "items": [
+            {
+              "fr": "Pas mal, merci.",
+              "en": "Not bad, thanks."
+            },
+            {
+              "fr": "Bien, merci.",
+              "en": "Well, thanks."
+            },
+            {
+              "fr": "Très bien, merci.",
+              "en": "Very well, thanks."
+            }
+          ]
         }
       ]
     },

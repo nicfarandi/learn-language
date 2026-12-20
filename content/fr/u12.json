@@ -220,6 +220,41 @@
           ],
           "why": "u12-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u12-l1-v1",
+          "kind": "table",
+          "title": "Ask and answer",
+          "caption": "With a stranger, ask with **vous**. Put **où** at the end of the question.",
+          "head": [
+            "Question",
+            "Answer",
+            "English"
+          ],
+          "rows": [
+            [
+              "Vous habitez où ?",
+              "J'habite à Paris.",
+              "Where do you live? I live in Paris."
+            ],
+            [
+              "Vous travaillez où ?",
+              "Je travaille ici.",
+              "Where do you work? I work here."
+            ],
+            [
+              "Vous êtes français ?",
+              "Non, je suis anglais.",
+              "Are you French? No, I'm English."
+            ],
+            [
+              "Vous êtes étudiante ?",
+              "Oui, je suis étudiante.",
+              "Are you a student? Yes, I am."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -432,6 +467,37 @@
           ],
           "why": "u12-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u12-l2-v1",
+          "kind": "bars",
+          "title": "Ça coûte combien ? (a made-up café)",
+          "caption": "Made-up prices. Order with **je voudrais**, then ask *ça coûte combien ?*",
+          "unit": "euros",
+          "items": [
+            {
+              "label": "un café",
+              "value": 2
+            },
+            {
+              "label": "un croissant",
+              "value": 2
+            },
+            {
+              "label": "un thé",
+              "value": 3
+            },
+            {
+              "label": "un jus d'orange",
+              "value": 4
+            },
+            {
+              "label": "un verre de vin",
+              "value": 5
+            }
+          ]
+        }
       ]
     },
     {
@@ -629,6 +695,41 @@
             "la"
           ],
           "why": "u12-l3-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u12-l3-v1",
+          "kind": "table",
+          "title": "Where is it? Is it far?",
+          "caption": "Start the answer with **c'est**: *c'est tout droit*, *c'est près*.",
+          "head": [
+            "Question",
+            "Answer",
+            "English"
+          ],
+          "rows": [
+            [
+              "Où est la gare ?",
+              "C'est tout droit.",
+              "It's straight on."
+            ],
+            [
+              "Où est le parc ?",
+              "C'est à gauche.",
+              "It's on the left."
+            ],
+            [
+              "Où est l'école ?",
+              "C'est à droite.",
+              "It's on the right."
+            ],
+            [
+              "C'est loin ?",
+              "Non, c'est près.",
+              "No, it's near."
+            ]
+          ]
         }
       ]
     },
@@ -828,6 +929,41 @@
             "voudrait"
           ],
           "why": "u12-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u12-l4-v1",
+          "kind": "timeline",
+          "title": "A short conversation, step by step",
+          "caption": "Most short talks go the same way: greet, say who you are, ask, then thank and say goodbye.",
+          "points": [
+            {
+              "label": "Greet",
+              "fr": "Bonjour, madame.",
+              "en": "Hello, madam."
+            },
+            {
+              "label": "Say who you are",
+              "fr": "Je m'appelle Marc.",
+              "en": "My name is Marc."
+            },
+            {
+              "label": "Ask",
+              "fr": "Je voudrais une tasse de thé, s'il vous plaît.",
+              "en": "I'd like a cup of tea, please."
+            },
+            {
+              "label": "Thank",
+              "fr": "Merci, madame.",
+              "en": "Thank you, madam."
+            },
+            {
+              "label": "Goodbye",
+              "fr": "Au revoir, madame !",
+              "en": "Goodbye, madam!"
+            }
+          ]
         }
       ]
     },

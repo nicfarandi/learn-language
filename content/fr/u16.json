@@ -218,6 +218,37 @@
           ],
           "why": "u16-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u16-l1-v1",
+          "kind": "bars",
+          "title": "How a made-up class gets to school",
+          "caption": "Made-up figures. **En** for what you sit inside, **à** for a bike and on foot.",
+          "unit": "élèves",
+          "items": [
+            {
+              "label": "en bus",
+              "value": 10
+            },
+            {
+              "label": "à pied",
+              "value": 8
+            },
+            {
+              "label": "à vélo",
+              "value": 5
+            },
+            {
+              "label": "en voiture",
+              "value": 4
+            },
+            {
+              "label": "en métro",
+              "value": 3
+            }
+          ]
+        }
       ]
     },
     {
@@ -427,6 +458,51 @@
           ],
           "why": "u16-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u16-l2-v1",
+          "kind": "table",
+          "title": "Prendre and comprendre",
+          "caption": "The plural changes its stem to *prenn-*. *Apprendre* follows the same pattern.",
+          "head": [
+            "Who",
+            "Prendre",
+            "Comprendre"
+          ],
+          "rows": [
+            [
+              "I",
+              "je prends",
+              "je comprends"
+            ],
+            [
+              "you (friend)",
+              "tu prends",
+              "tu comprends"
+            ],
+            [
+              "he / she",
+              "il / elle prend",
+              "il / elle comprend"
+            ],
+            [
+              "we",
+              "nous prenons",
+              "nous comprenons"
+            ],
+            [
+              "you",
+              "vous prenez",
+              "vous comprenez"
+            ],
+            [
+              "they",
+              "ils / elles prennent",
+              "ils / elles comprennent"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -635,6 +711,41 @@
             "venez"
           ],
           "why": "u16-l3-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u16-l3-v1",
+          "kind": "table",
+          "title": "Countries: in, to and from",
+          "caption": "Feminine: **en** and **de**. Masculine: **au** and **du**. Plural: **aux** and **des**.",
+          "head": [
+            "Country",
+            "In or to",
+            "From"
+          ],
+          "rows": [
+            [
+              "la France",
+              "en France",
+              "de France"
+            ],
+            [
+              "le Japon",
+              "au Japon",
+              "du Japon"
+            ],
+            [
+              "le Canada",
+              "au Canada",
+              "du Canada"
+            ],
+            [
+              "les États-Unis",
+              "aux États-Unis",
+              "des États-Unis"
+            ]
+          ]
         }
       ]
     },
@@ -851,6 +962,41 @@
             "pars"
           ],
           "why": "u16-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u16-l4-v1",
+          "kind": "table",
+          "title": "Departures (made-up board)",
+          "caption": "Made-up trains. Ask *À quelle heure part le train ?* and answer with **à** and the time.",
+          "head": [
+            "To",
+            "Leaves",
+            "Platform"
+          ],
+          "rows": [
+            [
+              "Paris",
+              "à huit heures",
+              "quai 2"
+            ],
+            [
+              "Lille",
+              "à neuf heures et demie",
+              "quai 5"
+            ],
+            [
+              "Nice",
+              "à midi",
+              "quai 1"
+            ],
+            [
+              "Lyon",
+              "à trois heures et quart",
+              "quai 3"
+            ]
+          ]
         }
       ]
     },

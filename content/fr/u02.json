@@ -211,6 +211,61 @@
           ],
           "why": "u02-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u02-l1-v1",
+          "kind": "table",
+          "title": "Who is who?",
+          "caption": "Use **ils** as soon as one man is in the group. In everyday talk, **on** often replaces *nous*.",
+          "head": [
+            "French",
+            "English",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "je",
+              "I",
+              "yourself"
+            ],
+            [
+              "tu",
+              "you",
+              "one friend"
+            ],
+            [
+              "vous",
+              "you",
+              "a stranger, or more than one"
+            ],
+            [
+              "il",
+              "he",
+              "one man"
+            ],
+            [
+              "elle",
+              "she",
+              "one woman"
+            ],
+            [
+              "nous, on",
+              "we",
+              "you and others"
+            ],
+            [
+              "ils",
+              "they",
+              "men, or a mixed group"
+            ],
+            [
+              "elles",
+              "they",
+              "women only"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -415,6 +470,51 @@
           ],
           "why": "u02-l2-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u02-l2-v1",
+          "kind": "table",
+          "title": "Être: to be",
+          "caption": "Learn the six forms as a set. For a woman add **-e**, for more than one add **-s**.",
+          "head": [
+            "Form",
+            "English",
+            "Example"
+          ],
+          "rows": [
+            [
+              "je suis",
+              "I am",
+              "Je suis étudiant."
+            ],
+            [
+              "tu es",
+              "you are",
+              "Tu es content ?"
+            ],
+            [
+              "il / elle est",
+              "he / she is",
+              "Léa est fatiguée."
+            ],
+            [
+              "nous sommes",
+              "we are",
+              "Nous sommes contents."
+            ],
+            [
+              "vous êtes",
+              "you are",
+              "Vous êtes étudiante ?"
+            ],
+            [
+              "ils / elles sont",
+              "they are",
+              "Elles sont contentes."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -612,6 +712,51 @@
           ],
           "why": "u02-l3-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u02-l3-v1",
+          "kind": "table",
+          "title": "Nationalities: a man and a woman",
+          "caption": "No capital letter in French. Watch the double **n** in *italienne* and *australienne*.",
+          "head": [
+            "Man",
+            "Woman",
+            "English"
+          ],
+          "rows": [
+            [
+              "français",
+              "française",
+              "French"
+            ],
+            [
+              "anglais",
+              "anglaise",
+              "English"
+            ],
+            [
+              "américain",
+              "américaine",
+              "American"
+            ],
+            [
+              "espagnol",
+              "espagnole",
+              "Spanish"
+            ],
+            [
+              "italien",
+              "italienne",
+              "Italian"
+            ],
+            [
+              "australien",
+              "australienne",
+              "Australian"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -797,6 +942,41 @@
             "non"
           ],
           "why": "u02-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u02-l4-v1",
+          "kind": "table",
+          "title": "Ne … pas wraps the verb",
+          "caption": "**ne** goes before the verb and **pas** after it. Before a vowel, *ne* becomes **n'**.",
+          "head": [
+            "Yes",
+            "Not",
+            "English"
+          ],
+          "rows": [
+            [
+              "Je suis français.",
+              "Je ne suis pas français.",
+              "I am (not) French."
+            ],
+            [
+              "Tu es content.",
+              "Tu n'es pas content.",
+              "You are (not) happy."
+            ],
+            [
+              "Elle est espagnole.",
+              "Elle n'est pas espagnole.",
+              "She is (not) Spanish."
+            ],
+            [
+              "Nous sommes fatigués.",
+              "Nous ne sommes pas fatigués.",
+              "We are (not) tired."
+            ]
+          ]
         }
       ]
     },

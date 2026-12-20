@@ -219,6 +219,51 @@
           ],
           "why": "u19-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u19-l1-v1",
+          "kind": "table",
+          "title": "-ir verbs: finir and choisir",
+          "caption": "The singular forms sound the same. The plural adds -iss- before the ending.",
+          "head": [
+            "Subject",
+            "Finir",
+            "Choisir"
+          ],
+          "rows": [
+            [
+              "je",
+              "je finis",
+              "je choisis"
+            ],
+            [
+              "tu",
+              "tu finis",
+              "tu choisis"
+            ],
+            [
+              "il / elle",
+              "il finit",
+              "elle choisit"
+            ],
+            [
+              "nous",
+              "nous finissons",
+              "nous choisissons"
+            ],
+            [
+              "vous",
+              "vous finissez",
+              "vous choisissez"
+            ],
+            [
+              "ils / elles",
+              "ils finissent",
+              "elles choisissent"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -432,6 +477,51 @@
           ],
           "why": "u19-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u19-l2-v1",
+          "kind": "table",
+          "title": "-re verbs: attendre and vendre",
+          "caption": "Drop -re. The d is silent in je, tu and il, and said in the plural.",
+          "head": [
+            "Subject",
+            "Attendre",
+            "Vendre"
+          ],
+          "rows": [
+            [
+              "je",
+              "j'attends",
+              "je vends"
+            ],
+            [
+              "tu",
+              "tu attends",
+              "tu vends"
+            ],
+            [
+              "il / elle",
+              "il attend",
+              "elle vend"
+            ],
+            [
+              "nous",
+              "nous attendons",
+              "nous vendons"
+            ],
+            [
+              "vous",
+              "vous attendez",
+              "vous vendez"
+            ],
+            [
+              "ils / elles",
+              "ils attendent",
+              "elles vendent"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -637,6 +727,75 @@
             "dit"
           ],
           "why": "u19-l3-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u19-l3-v1",
+          "kind": "table",
+          "title": "Savoir or connaître?",
+          "caption": "Savoir is for a fact or for how to do something. Connaître is for a person or a place.",
+          "head": [
+            "Savoir (a fact, how to)",
+            "Connaître (a person, a place)"
+          ],
+          "rows": [
+            [
+              "Je sais nager.",
+              "Je connais Paris."
+            ],
+            [
+              "Nous savons la réponse.",
+              "Vous connaissez Léa ?"
+            ],
+            [
+              "Elle ne sait pas nager.",
+              "Je connais le marché."
+            ]
+          ]
+        },
+        {
+          "id": "u19-l3-v2",
+          "kind": "table",
+          "title": "Dire and mettre in full",
+          "caption": "Two irregular verbs. Note vous dites, and the t of mettre that you only hear in the plural.",
+          "head": [
+            "Subject",
+            "Dire",
+            "Mettre"
+          ],
+          "rows": [
+            [
+              "je",
+              "je dis",
+              "je mets"
+            ],
+            [
+              "tu",
+              "tu dis",
+              "tu mets"
+            ],
+            [
+              "il / elle",
+              "il dit",
+              "elle met"
+            ],
+            [
+              "nous",
+              "nous disons",
+              "nous mettons"
+            ],
+            [
+              "vous",
+              "vous dites",
+              "vous mettez"
+            ],
+            [
+              "ils / elles",
+              "ils disent",
+              "elles mettent"
+            ]
+          ]
         }
       ]
     },
@@ -847,6 +1006,46 @@
             "arrivent"
           ],
           "why": "u19-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u19-l4-v1",
+          "kind": "timeline",
+          "title": "A morning at the market",
+          "caption": "The story in order. Every verb is in the present tense.",
+          "points": [
+            {
+              "label": "Ce matin",
+              "fr": "Ce matin, je vais au marché.",
+              "en": "This morning, I am going to the market."
+            },
+            {
+              "label": "At the stall",
+              "fr": "Je choisis une pomme et une tomate.",
+              "en": "I choose an apple and a tomato."
+            },
+            {
+              "label": "Next",
+              "fr": "J'achète une baguette.",
+              "en": "I buy a baguette."
+            },
+            {
+              "label": "At the café",
+              "fr": "J'attends mon ami au café.",
+              "en": "I'm waiting for my friend at the café."
+            },
+            {
+              "label": "11 h",
+              "fr": "Il arrive à onze heures.",
+              "en": "He arrives at eleven o'clock."
+            },
+            {
+              "label": "The end",
+              "fr": "Nous mettons les fruits dans le sac.",
+              "en": "We put the fruit in the bag."
+            }
+          ]
         }
       ]
     },

@@ -219,6 +219,51 @@
           ],
           "why": "u14-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u14-l1-v1",
+          "kind": "table",
+          "title": "Vouloir: to want",
+          "caption": "The stem is *veu-*, but *voul-* for *nous* and *vous*. In a shop, *je voudrais* is softer than *je veux*.",
+          "head": [
+            "Form",
+            "English",
+            "Example"
+          ],
+          "rows": [
+            [
+              "je veux",
+              "I want",
+              "Je veux du pain."
+            ],
+            [
+              "tu veux",
+              "you want",
+              "Tu veux quelque chose ?"
+            ],
+            [
+              "il / elle veut",
+              "he / she wants",
+              "Elle veut une table."
+            ],
+            [
+              "nous voulons",
+              "we want",
+              "Nous voulons une table."
+            ],
+            [
+              "vous voulez",
+              "you want",
+              "Vous voulez quelque chose ?"
+            ],
+            [
+              "ils / elles veulent",
+              "they want",
+              "Ils veulent des chaises."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -429,6 +474,51 @@
             "veux"
           ],
           "why": "u14-l2-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u14-l2-v1",
+          "kind": "table",
+          "title": "Pouvoir: can",
+          "caption": "The verb after *pouvoir* stays in its basic form: *je peux entrer*.",
+          "head": [
+            "Form",
+            "English",
+            "Example"
+          ],
+          "rows": [
+            [
+              "je peux",
+              "I can",
+              "Je peux entrer ?"
+            ],
+            [
+              "tu peux",
+              "you can",
+              "Tu peux aider Léa ?"
+            ],
+            [
+              "il / elle peut",
+              "he / she can",
+              "Il peut ouvrir la porte."
+            ],
+            [
+              "nous pouvons",
+              "we can",
+              "Nous pouvons aider."
+            ],
+            [
+              "vous pouvez",
+              "you can",
+              "Vous pouvez entrer."
+            ],
+            [
+              "ils / elles peuvent",
+              "they can",
+              "Ils peuvent ouvrir la fenêtre."
+            ]
+          ]
         }
       ]
     },
@@ -641,6 +731,51 @@
           ],
           "why": "u14-l3-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u14-l3-v1",
+          "kind": "table",
+          "title": "Devoir: must",
+          "caption": "**Il faut** never changes: before a verb it means *one must*, before a noun *you need*.",
+          "head": [
+            "Form",
+            "English",
+            "Example"
+          ],
+          "rows": [
+            [
+              "je dois",
+              "I must",
+              "Je dois partir."
+            ],
+            [
+              "tu dois",
+              "you must",
+              "Tu dois rester ici."
+            ],
+            [
+              "il / elle doit",
+              "he / she must",
+              "Elle doit partir."
+            ],
+            [
+              "nous devons",
+              "we must",
+              "Nous devons rester ici."
+            ],
+            [
+              "vous devez",
+              "you must",
+              "Vous devez partir ?"
+            ],
+            [
+              "ils / elles doivent",
+              "they must",
+              "Ils doivent partir à huit heures."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -846,6 +981,46 @@
             "suis"
           ],
           "why": "u14-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u14-l4-v1",
+          "kind": "table",
+          "title": "Verb + verb",
+          "caption": "The first verb changes; the second stays in its basic form. *Savoir*: je sais, tu sais, il sait, nous savons, vous savez, ils savent.",
+          "head": [
+            "First verb",
+            "Second verb",
+            "English"
+          ],
+          "rows": [
+            [
+              "je veux",
+              "manger",
+              "I want to eat"
+            ],
+            [
+              "je peux",
+              "entrer",
+              "I can come in"
+            ],
+            [
+              "je dois",
+              "partir",
+              "I must leave"
+            ],
+            [
+              "je sais",
+              "nager",
+              "I know how to swim"
+            ],
+            [
+              "il faut",
+              "rester",
+              "one must stay"
+            ]
+          ]
         }
       ]
     },

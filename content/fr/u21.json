@@ -227,6 +227,56 @@
           ],
           "why": "u21-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u21-l1-v1",
+          "kind": "table",
+          "title": "Seven verbs that take être",
+          "caption": "Learn these seven first. A woman adds -e to the past form: je suis allée.",
+          "head": [
+            "Infinitive",
+            "Passé composé",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "aller",
+              "je suis allé(e)",
+              "I went"
+            ],
+            [
+              "venir",
+              "je suis venu(e)",
+              "I came"
+            ],
+            [
+              "partir",
+              "je suis parti(e)",
+              "I left"
+            ],
+            [
+              "arriver",
+              "je suis arrivé(e)",
+              "I arrived"
+            ],
+            [
+              "entrer",
+              "je suis entré(e)",
+              "I went in"
+            ],
+            [
+              "sortir",
+              "je suis sorti(e)",
+              "I went out"
+            ],
+            [
+              "rester",
+              "je suis resté(e)",
+              "I stayed"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -441,6 +491,46 @@
           ],
           "why": "u21-l2-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u21-l2-v1",
+          "kind": "table",
+          "title": "The past form agrees with the subject",
+          "caption": "Add -e for a woman, -s for a group of men or a mixed group, -es for a group of women.",
+          "head": [
+            "Who",
+            "Ending",
+            "Aller",
+            "Partir"
+          ],
+          "rows": [
+            [
+              "il",
+              "no ending",
+              "il est allé",
+              "il est parti"
+            ],
+            [
+              "elle",
+              "-e",
+              "elle est allée",
+              "elle est partie"
+            ],
+            [
+              "ils",
+              "-s",
+              "ils sont allés",
+              "ils sont partis"
+            ],
+            [
+              "elles",
+              "-es",
+              "elles sont allées",
+              "elles sont parties"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -642,6 +732,51 @@
             "amuser"
           ],
           "why": "u21-l3-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u21-l3-v1",
+          "kind": "table",
+          "title": "Se lever in the past",
+          "caption": "The small word goes before être, and the past form agrees with the subject.",
+          "head": [
+            "Subject",
+            "A man (or men)",
+            "A woman (or women)"
+          ],
+          "rows": [
+            [
+              "je",
+              "je me suis levé",
+              "je me suis levée"
+            ],
+            [
+              "tu",
+              "tu t'es levé",
+              "tu t'es levée"
+            ],
+            [
+              "il / elle",
+              "il s'est levé",
+              "elle s'est levée"
+            ],
+            [
+              "nous",
+              "nous nous sommes levés",
+              "nous nous sommes levées"
+            ],
+            [
+              "vous (a group)",
+              "vous vous êtes levés",
+              "vous vous êtes levées"
+            ],
+            [
+              "ils / elles",
+              "ils se sont levés",
+              "elles se sont levées"
+            ]
+          ]
         }
       ]
     },
@@ -849,6 +984,46 @@
             "est"
           ],
           "why": "u21-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u21-l4-v1",
+          "kind": "timeline",
+          "title": "The trip to Lyon, in order",
+          "caption": "Movement verbs take être. Acheter and prendre take avoir.",
+          "points": [
+            {
+              "label": "Samedi",
+              "fr": "Samedi, je suis parti à Lyon en voiture.",
+              "en": "On Saturday, I left for Lyon by car."
+            },
+            {
+              "label": "10 h",
+              "fr": "Nous sommes arrivés à dix heures.",
+              "en": "We arrived at ten o'clock."
+            },
+            {
+              "label": "Next",
+              "fr": "Nous sommes entrés dans un café.",
+              "en": "We went into a café."
+            },
+            {
+              "label": "Then",
+              "fr": "Nous sommes allés au parc.",
+              "en": "We went to the park."
+            },
+            {
+              "label": "In the city",
+              "fr": "J'ai pris une photo de la ville.",
+              "en": "I took a photo of the city."
+            },
+            {
+              "label": "Le soir",
+              "fr": "Le soir, je suis rentré à la maison.",
+              "en": "In the evening, I went back home."
+            }
+          ]
         }
       ]
     },
@@ -1167,7 +1342,7 @@
         {
           "id": "u21-l5-v1",
           "kind": "table",
-          "title": "The être house",
+          "title": "The être house (1)",
           "caption": "Verbs of going and coming, in pairs. All of them take être in the passé composé. Add -e for a woman and -s for more than one person (-es for women together).",
           "head": [
             "Pair",
@@ -1223,7 +1398,21 @@
               "descendre",
               "descendu(e)(s)",
               "Elles sont descendues."
-            ],
+            ]
+          ]
+        },
+        {
+          "id": "u21-l5-v2",
+          "kind": "table",
+          "title": "The être house (2)",
+          "caption": "More verbs of going and coming. They take être too, and the past form agrees in the same way.",
+          "head": [
+            "Pair",
+            "Infinitive",
+            "Past form",
+            "Example"
+          ],
+          "rows": [
             [
               "Go and come",
               "aller",

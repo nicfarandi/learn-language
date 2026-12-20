@@ -237,6 +237,52 @@
           ],
           "why": "u05-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u05-l1-v1",
+          "kind": "table",
+          "title": "One to ten",
+          "caption": "Before them all comes **zéro**. After *deux* and bigger numbers, the noun is plural: *deux stylos*.",
+          "head": [
+            "1–5",
+            "French",
+            "6–10",
+            "French"
+          ],
+          "rows": [
+            [
+              "1",
+              "un",
+              "6",
+              "six"
+            ],
+            [
+              "2",
+              "deux",
+              "7",
+              "sept"
+            ],
+            [
+              "3",
+              "trois",
+              "8",
+              "huit"
+            ],
+            [
+              "4",
+              "quatre",
+              "9",
+              "neuf"
+            ],
+            [
+              "5",
+              "cinq",
+              "10",
+              "dix"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -458,6 +504,52 @@
           ],
           "why": "u05-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u05-l2-v1",
+          "kind": "table",
+          "title": "Eleven to twenty",
+          "caption": "11 to 16 are words of their own. 17, 18 and 19 are *ten-seven*, *ten-eight* and *ten-nine*.",
+          "head": [
+            "11–15",
+            "French",
+            "16–20",
+            "French"
+          ],
+          "rows": [
+            [
+              "11",
+              "onze",
+              "16",
+              "seize"
+            ],
+            [
+              "12",
+              "douze",
+              "17",
+              "dix-sept"
+            ],
+            [
+              "13",
+              "treize",
+              "18",
+              "dix-huit"
+            ],
+            [
+              "14",
+              "quatorze",
+              "19",
+              "dix-neuf"
+            ],
+            [
+              "15",
+              "quinze",
+              "20",
+              "vingt"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -650,6 +742,46 @@
             "Six"
           ],
           "why": "u05-l3-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u05-l3-v1",
+          "kind": "table",
+          "title": "Tens and units",
+          "caption": "The **1** takes *et* with no hyphens: *trente et un*. Every other unit joins with a hyphen: *trente-deux*.",
+          "head": [
+            "Ten",
+            "+ 1",
+            "+ 2"
+          ],
+          "rows": [
+            [
+              "20 vingt",
+              "vingt et un",
+              "vingt-deux"
+            ],
+            [
+              "30 trente",
+              "trente et un",
+              "trente-deux"
+            ],
+            [
+              "40 quarante",
+              "quarante et un",
+              "quarante-deux"
+            ],
+            [
+              "50 cinquante",
+              "cinquante et un",
+              "cinquante-deux"
+            ],
+            [
+              "60 soixante",
+              "soixante et un",
+              "soixante-deux"
+            ]
+          ]
         }
       ]
     },
@@ -850,6 +982,33 @@
             "pris"
           ],
           "why": "u05-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u05-l4-v1",
+          "kind": "bars",
+          "title": "Quel âge ? A made-up group of friends",
+          "caption": "Made-up ages. In French you *have* your years: Léa says « J'ai trente ans. »",
+          "unit": "ans",
+          "items": [
+            {
+              "label": "Marc",
+              "value": 18
+            },
+            {
+              "label": "Léa",
+              "value": 30
+            },
+            {
+              "label": "Paul",
+              "value": 42
+            },
+            {
+              "label": "Madame Martin",
+              "value": 65
+            }
+          ]
         }
       ]
     },

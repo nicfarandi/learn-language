@@ -206,6 +206,51 @@
           ],
           "why": "u06-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u06-l1-v1",
+          "kind": "table",
+          "title": "Avoir: to have",
+          "caption": "*Je* becomes **j'** before a vowel: *j'ai*.",
+          "head": [
+            "Form",
+            "English",
+            "Example"
+          ],
+          "rows": [
+            [
+              "j'ai",
+              "I have",
+              "J'ai un chien."
+            ],
+            [
+              "tu as",
+              "you have",
+              "Tu as une voiture ?"
+            ],
+            [
+              "il / elle a",
+              "he / she has",
+              "Elle a un chat."
+            ],
+            [
+              "nous avons",
+              "we have",
+              "Nous avons une voiture."
+            ],
+            [
+              "vous avez",
+              "you have",
+              "Vous avez un chien ?"
+            ],
+            [
+              "ils / elles ont",
+              "they have",
+              "Ils ont un chat."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -403,6 +448,41 @@
             "les"
           ],
           "why": "u06-l2-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u06-l2-v1",
+          "kind": "table",
+          "title": "Family: le or la?",
+          "caption": "**Le** for a man or a boy, **la** for a woman or a girl. *Les parents* are both, and *un enfant* is a boy or a girl.",
+          "head": [
+            "Man or boy",
+            "Woman or girl",
+            "English"
+          ],
+          "rows": [
+            [
+              "le père",
+              "la mère",
+              "father, mother"
+            ],
+            [
+              "le frère",
+              "la sœur",
+              "brother, sister"
+            ],
+            [
+              "un ami",
+              "une amie",
+              "friend"
+            ],
+            [
+              "un enfant",
+              "un enfant",
+              "child"
+            ]
+          ]
         }
       ]
     },
@@ -606,6 +686,40 @@
           ],
           "why": "u06-l3-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u06-l3-v1",
+          "kind": "table",
+          "title": "My, your, his or her",
+          "caption": "Pick the form by the **thing owned**. Before a vowel, use *mon*, *ton*, *son*: *mon amie*.",
+          "head": [
+            "Whose",
+            "Masculine",
+            "Feminine",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "my",
+              "mon père",
+              "ma mère",
+              "mes parents"
+            ],
+            [
+              "your (friend)",
+              "ton frère",
+              "ta sœur",
+              "tes amis"
+            ],
+            [
+              "his / her",
+              "son chat",
+              "sa voiture",
+              "ses enfants"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -801,6 +915,51 @@
             "vieille"
           ],
           "why": "u06-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u06-l4-v1",
+          "kind": "table",
+          "title": "Adjectives for a man and a woman",
+          "caption": "*Grand*, *petit*, *jeune*, *vieux* and *beau* go **before** the noun: *un petit chat*.",
+          "head": [
+            "Man",
+            "Woman",
+            "English"
+          ],
+          "rows": [
+            [
+              "grand",
+              "grande",
+              "tall, big"
+            ],
+            [
+              "petit",
+              "petite",
+              "small"
+            ],
+            [
+              "jeune",
+              "jeune",
+              "young"
+            ],
+            [
+              "gentil",
+              "gentille",
+              "kind"
+            ],
+            [
+              "vieux",
+              "vieille",
+              "old"
+            ],
+            [
+              "beau",
+              "belle",
+              "beautiful"
+            ]
+          ]
         }
       ]
     },
@@ -1071,7 +1230,7 @@
         {
           "id": "u06-l5-v1",
           "kind": "table",
-          "title": "Hugo's family tree",
+          "title": "Hugo's family tree, part 1",
           "caption": "Read it from Hugo's side: mon, ma and mes all mean my.",
           "head": [
             "Who",
@@ -1113,7 +1272,20 @@
               "Cousin (a girl)",
               "ma cousine",
               "my cousin"
-            ],
+            ]
+          ]
+        },
+        {
+          "id": "u06-l5-v2",
+          "kind": "table",
+          "title": "Hugo's family tree, part 2",
+          "caption": "Still from Hugo's side: mon before a masculine word, ma before a feminine one.",
+          "head": [
+            "Who",
+            "Français",
+            "English"
+          ],
+          "rows": [
             [
               "Son",
               "mon fils",

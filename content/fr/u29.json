@@ -220,6 +220,51 @@
           ],
           "why": "u29-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u29-l1-v1",
+          "kind": "table",
+          "title": "Job words for a man and a woman",
+          "caption": "Most job words change their ending for a woman.",
+          "head": [
+            "Ending",
+            "Man",
+            "Woman"
+          ],
+          "rows": [
+            [
+              "-eur, -euse",
+              "serveur",
+              "serveuse"
+            ],
+            [
+              "-eur, -euse",
+              "vendeur",
+              "vendeuse"
+            ],
+            [
+              "-ier, -ière",
+              "infirmier",
+              "infirmière"
+            ],
+            [
+              "-ier, -ière",
+              "cuisinier",
+              "cuisinière"
+            ],
+            [
+              "-er, -ère",
+              "boulanger",
+              "boulangère"
+            ],
+            [
+              "-eur, -eure",
+              "professeur",
+              "professeure"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -423,6 +468,41 @@
             "des"
           ],
           "why": "u29-l2-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u29-l2-v1",
+          "kind": "table",
+          "title": "Depuis or pendant?",
+          "caption": "Depuis goes with the present for something still going on. Pendant goes with the past for something finished.",
+          "head": [
+            "Word",
+            "Example",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "depuis + present",
+              "Je travaille ici depuis deux ans.",
+              "I have worked here for two years (and still do)."
+            ],
+            [
+              "depuis quand ?",
+              "Depuis quand tu habites à Paris ?",
+              "Since when have you lived in Paris?"
+            ],
+            [
+              "depuis combien de temps ?",
+              "Depuis combien de temps tu parles français ?",
+              "How long have you been speaking French?"
+            ],
+            [
+              "pendant + past",
+              "J'ai habité en France pendant un an.",
+              "I lived in France for a year (it is over)."
+            ]
+          ]
         }
       ]
     },
@@ -632,6 +712,41 @@
           ],
           "why": "u29-l3-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u29-l3-v1",
+          "kind": "table",
+          "title": "Au, à la, à l'",
+          "caption": "À joins up with le to make au. It stays separate before la and l'.",
+          "head": [
+            "Place",
+            "With à",
+            "Example"
+          ],
+          "rows": [
+            [
+              "le bureau",
+              "au bureau",
+              "Je travaille au bureau."
+            ],
+            [
+              "la réunion",
+              "à la réunion",
+              "Mon patron est à la réunion."
+            ],
+            [
+              "l'université",
+              "à l'université",
+              "Je suis étudiant à l'université."
+            ],
+            [
+              "l'hôpital",
+              "à l'hôpital",
+              "Ma sœur travaille à l'hôpital."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -819,6 +934,44 @@
             "gagner"
           ],
           "why": "u29-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u29-l4-v1",
+          "kind": "table",
+          "title": "The new job at a glance",
+          "caption": "The story's key facts, one per row.",
+          "head": [
+            "About",
+            "From the story"
+          ],
+          "rows": [
+            [
+              "Before",
+              "Avant, c'était très difficile."
+            ],
+            [
+              "Today",
+              "Aujourd'hui, je commence un nouveau travail."
+            ],
+            [
+              "The job",
+              "Je suis vendeuse dans une grande boutique."
+            ],
+            [
+              "The contract",
+              "J'ai un contrat de trois mois."
+            ],
+            [
+              "The pay",
+              "Le salaire est bon."
+            ],
+            [
+              "The feeling",
+              "Je suis très contente."
+            ]
+          ]
         }
       ]
     },
@@ -1176,11 +1329,6 @@
               "Closing",
               "Bien cordialement,",
               "Kind regards,"
-            ],
-            [
-              "Closing",
-              "Hugo",
-              "Hugo"
             ]
           ]
         }

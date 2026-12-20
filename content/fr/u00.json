@@ -99,7 +99,57 @@
         }
       ],
       "sentences": [],
-      "gaps": []
+      "gaps": [],
+      "visuals": [
+        {
+          "id": "u00-l1-v1",
+          "kind": "table",
+          "title": "Said or silent?",
+          "caption": "Most last letters are silent. Keep **c, r, f** and **l** in mind: they are often said.",
+          "head": [
+            "Word",
+            "Last letter",
+            "Said?"
+          ],
+          "rows": [
+            [
+              "petit",
+              "t",
+              "silent"
+            ],
+            [
+              "grand",
+              "d",
+              "silent"
+            ],
+            [
+              "Paris",
+              "s",
+              "silent"
+            ],
+            [
+              "avec",
+              "c",
+              "said (k)"
+            ],
+            [
+              "bonjour",
+              "r",
+              "said"
+            ],
+            [
+              "neuf",
+              "f",
+              "said"
+            ],
+            [
+              "il",
+              "l",
+              "said"
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "u00-l2",
@@ -186,7 +236,47 @@
         }
       ],
       "sentences": [],
-      "gaps": []
+      "gaps": [],
+      "visuals": [
+        {
+          "id": "u00-l2-v1",
+          "kind": "table",
+          "title": "What the accent tells you",
+          "caption": "Learn the accent with the letter: it tells you how to say the word.",
+          "head": [
+            "Letter",
+            "Sounds like",
+            "Example"
+          ],
+          "rows": [
+            [
+              "é",
+              "ay in day",
+              "café, élève"
+            ],
+            [
+              "è",
+              "eh in bed",
+              "très, crème"
+            ],
+            [
+              "ê",
+              "eh in bed",
+              "fête"
+            ],
+            [
+              "e",
+              "uh in sofa, or silent at the end",
+              "le"
+            ],
+            [
+              "ç",
+              "s, never k",
+              "garçon"
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "u00-l3",
@@ -277,7 +367,47 @@
         }
       ],
       "sentences": [],
-      "gaps": []
+      "gaps": [],
+      "visuals": [
+        {
+          "id": "u00-l3-v1",
+          "kind": "table",
+          "title": "Letter teams: two letters, one sound",
+          "caption": "Read each team together as one sound.",
+          "head": [
+            "Team",
+            "Sounds like",
+            "Example"
+          ],
+          "rows": [
+            [
+              "ou",
+              "oo in food",
+              "vous"
+            ],
+            [
+              "oi",
+              "wa in want",
+              "moi"
+            ],
+            [
+              "au, eau",
+              "oh in go",
+              "eau, beau"
+            ],
+            [
+              "ai",
+              "eh in bed",
+              "lait"
+            ],
+            [
+              "eu",
+              "between uh and ur, lips round",
+              "deux, bleu"
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "u00-l4",
@@ -368,7 +498,47 @@
         }
       ],
       "sentences": [],
-      "gaps": []
+      "gaps": [],
+      "visuals": [
+        {
+          "id": "u00-l4-v1",
+          "kind": "table",
+          "title": "Nasal sounds: no n at the end",
+          "caption": "In all of these, the vowel goes through the nose and the **n** is not said. Before a vowel, a silent letter can link: *vous‿avez*, *les‿amis*.",
+          "head": [
+            "Letters",
+            "Words",
+            "English"
+          ],
+          "rows": [
+            [
+              "an, en",
+              "enfant",
+              "child"
+            ],
+            [
+              "on",
+              "bon",
+              "good"
+            ],
+            [
+              "in, ain",
+              "vin, pain",
+              "wine, bread"
+            ],
+            [
+              "un",
+              "un",
+              "one, a"
+            ],
+            [
+              "ien",
+              "bien, chien",
+              "well, dog"
+            ]
+          ]
+        }
+      ]
     }
   ]
 }

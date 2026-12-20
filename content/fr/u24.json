@@ -208,6 +208,36 @@
           ],
           "why": "u24-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u24-l1-v1",
+          "kind": "table",
+          "title": "The scene, then the event",
+          "caption": "Read across: the scene is in the imparfait, and quand brings in the event in the passé composé.",
+          "head": [
+            "The scene (imparfait)",
+            "The event (passé composé)"
+          ],
+          "rows": [
+            [
+              "Il pleuvait",
+              "quand je suis sorti."
+            ],
+            [
+              "Je dormais",
+              "quand Paul est arrivé."
+            ],
+            [
+              "Il faisait froid",
+              "quand je suis parti."
+            ],
+            [
+              "Je prenais une douche",
+              "quand Paul a frappé."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -409,6 +439,41 @@
             "as mangé"
           ],
           "why": "u24-l2-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u24-l2-v1",
+          "kind": "table",
+          "title": "Going on, and breaking in",
+          "caption": "Pendant que joins two things going on together. Quand and au moment où bring in a short event.",
+          "head": [
+            "Pattern",
+            "Example",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "pendant que + imparfait",
+              "Pendant que je mangeais, tu lisais.",
+              "While I was eating, you were reading."
+            ],
+            [
+              "imparfait + quand",
+              "Je prenais une douche quand Paul a frappé.",
+              "I was having a shower when Paul knocked."
+            ],
+            [
+              "au moment où",
+              "Au moment où Paul a frappé, je mangeais.",
+              "Just as Paul knocked, I was eating."
+            ],
+            [
+              "être en train de",
+              "J'étais en train de manger.",
+              "I was in the middle of eating."
+            ]
+          ]
         }
       ]
     },
@@ -612,6 +677,46 @@
           ],
           "why": "u24-l3-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u24-l3-v1",
+          "kind": "table",
+          "title": "Time words and their tense",
+          "caption": "A word for something that went on takes the imparfait. A word for something that happened takes the passé composé.",
+          "head": [
+            "Time word",
+            "Tense",
+            "Example"
+          ],
+          "rows": [
+            [
+              "encore (still)",
+              "imparfait",
+              "Il pleuvait encore à midi."
+            ],
+            [
+              "la veille (the day before)",
+              "imparfait, for a state",
+              "La veille, j'étais malade."
+            ],
+            [
+              "tout de suite (right away)",
+              "passé composé",
+              "Je suis parti tout de suite."
+            ],
+            [
+              "de nouveau (again)",
+              "passé composé",
+              "Paul a frappé de nouveau."
+            ],
+            [
+              "à ce moment-là (at that moment)",
+              "passé composé",
+              "À ce moment-là, le téléphone a sonné."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -813,6 +918,46 @@
             "restés"
           ],
           "why": "u24-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u24-l4-v1",
+          "kind": "timeline",
+          "title": "The breakdown: scene and events",
+          "caption": "The labels show which lines set the scene and which ones move the story on.",
+          "points": [
+            {
+              "label": "Scene (imparfait)",
+              "fr": "Il faisait très chaud.",
+              "en": "It was very hot."
+            },
+            {
+              "label": "Scene (imparfait)",
+              "fr": "Mon père conduisait la voiture.",
+              "en": "My father was driving the car."
+            },
+            {
+              "label": "Event (passé composé)",
+              "fr": "Soudain, la voiture est tombée en panne.",
+              "en": "Suddenly, the car broke down."
+            },
+            {
+              "label": "Event (passé composé)",
+              "fr": "Mon père a appelé un mécanicien.",
+              "en": "My father called a mechanic."
+            },
+            {
+              "label": "Scene (imparfait)",
+              "fr": "Nous attendions sur la route.",
+              "en": "We were waiting on the road."
+            },
+            {
+              "label": "Event (passé composé)",
+              "fr": "Le mécanicien est arrivé après une heure.",
+              "en": "The mechanic arrived after an hour."
+            }
+          ]
         }
       ]
     },

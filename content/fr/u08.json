@@ -219,6 +219,31 @@
           ],
           "why": "u08-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u08-l1-v1",
+          "kind": "timeline",
+          "title": "Yesterday, today, tomorrow",
+          "caption": "Use **c'est** for today and tomorrow, and **c'était** for yesterday. Days take a small letter.",
+          "points": [
+            {
+              "label": "Yesterday",
+              "fr": "Hier, c'était dimanche.",
+              "en": "Yesterday was Sunday."
+            },
+            {
+              "label": "Today",
+              "fr": "Aujourd'hui, c'est lundi.",
+              "en": "Today is Monday."
+            },
+            {
+              "label": "Tomorrow",
+              "fr": "Demain, c'est mardi.",
+              "en": "Tomorrow is Tuesday."
+            }
+          ]
+        }
       ]
     },
     {
@@ -446,6 +471,51 @@
           ],
           "why": "u08-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u08-l2-v1",
+          "kind": "table",
+          "title": "Writing and saying a date",
+          "caption": "Only the first of the month is **le premier** (written *1er*). Every other day is *le* + the number.",
+          "head": [
+            "Date",
+            "Write",
+            "Say"
+          ],
+          "rows": [
+            [
+              "1 January",
+              "le 1er janvier",
+              "le premier janvier"
+            ],
+            [
+              "3 March",
+              "le 3 mars",
+              "le trois mars"
+            ],
+            [
+              "5 May",
+              "le 5 mai",
+              "le cinq mai"
+            ],
+            [
+              "14 July",
+              "le 14 juillet",
+              "le quatorze juillet"
+            ],
+            [
+              "26 November",
+              "le 26 novembre",
+              "le vingt-six novembre"
+            ],
+            [
+              "25 December",
+              "le 25 décembre",
+              "le vingt-cinq décembre"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -665,6 +735,41 @@
           ],
           "why": "u08-l3-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u08-l3-v1",
+          "kind": "timeline",
+          "title": "One hour, quarter by quarter",
+          "caption": "After the half hour, count to the next hour with **moins le quart**. Noon is *midi* and midnight is *minuit*, with no *heures*.",
+          "points": [
+            {
+              "label": "3:00",
+              "fr": "Il est trois heures.",
+              "en": "It's three o'clock."
+            },
+            {
+              "label": "3:15",
+              "fr": "Il est trois heures et quart.",
+              "en": "It's quarter past three."
+            },
+            {
+              "label": "3:30",
+              "fr": "Il est trois heures et demie.",
+              "en": "It's half past three."
+            },
+            {
+              "label": "3:45",
+              "fr": "Il est quatre heures moins le quart.",
+              "en": "It's quarter to four."
+            },
+            {
+              "label": "4:00",
+              "fr": "Il est quatre heures.",
+              "en": "It's four o'clock."
+            }
+          ]
+        }
       ]
     },
     {
@@ -857,6 +962,33 @@
             "Le après-midi"
           ],
           "why": "u08-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u08-l4-v1",
+          "kind": "bars",
+          "title": "When does Léa work? (made-up hours)",
+          "caption": "Made-up figures. *Le matin, Léa travaille tôt.* At night she does not work: *la nuit, elle ne travaille pas.*",
+          "unit": "h",
+          "items": [
+            {
+              "label": "le matin",
+              "value": 4
+            },
+            {
+              "label": "l'après-midi",
+              "value": 3
+            },
+            {
+              "label": "le soir",
+              "value": 2
+            },
+            {
+              "label": "la nuit",
+              "value": 0
+            }
+          ]
         }
       ]
     },

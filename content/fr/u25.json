@@ -213,6 +213,40 @@
           ],
           "why": "u25-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u25-l1-v1",
+          "kind": "table",
+          "title": "Le, la, les take the noun's place",
+          "caption": "The pronoun goes before the verb. With two verbs, it goes before the second one.",
+          "head": [
+            "With the noun",
+            "With a pronoun"
+          ],
+          "rows": [
+            [
+              "Je cherche le livre.",
+              "Je le cherche."
+            ],
+            [
+              "Je ferme la porte.",
+              "Je la ferme."
+            ],
+            [
+              "J'invite Léa demain.",
+              "Je l'invite demain."
+            ],
+            [
+              "Tu oublies tes livres ?",
+              "Tu les oublies ?"
+            ],
+            [
+              "Je veux préparer les fruits.",
+              "Je veux les préparer."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -417,6 +451,40 @@
             "vous"
           ],
           "why": "u25-l2-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u25-l2-v1",
+          "kind": "table",
+          "title": "À + a person becomes lui or leur",
+          "caption": "The à disappears into the pronoun. A thing stays after the verb.",
+          "head": [
+            "With the person",
+            "With a pronoun"
+          ],
+          "rows": [
+            [
+              "Je parle à Paul.",
+              "Je lui parle."
+            ],
+            [
+              "Je téléphone à Léa.",
+              "Je lui téléphone."
+            ],
+            [
+              "Il donne un livre à Léa.",
+              "Il lui donne un livre."
+            ],
+            [
+              "Je montre mes livres à mes amis.",
+              "Je leur montre mes livres."
+            ],
+            [
+              "Nous demandons l'heure à Marc.",
+              "Nous lui demandons l'heure."
+            ]
+          ]
         }
       ]
     },
@@ -624,6 +692,41 @@
           ],
           "why": "u25-l3-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u25-l3-v1",
+          "kind": "table",
+          "title": "Me, te, nous, vous",
+          "caption": "All four go before the verb. Me and te become m' and t' before a vowel.",
+          "head": [
+            "Pronoun",
+            "Who",
+            "Example"
+          ],
+          "rows": [
+            [
+              "me, m'",
+              "me",
+              "Tu m'aides ?"
+            ],
+            [
+              "te, t'",
+              "you (a friend)",
+              "Je te remercie, Léa."
+            ],
+            [
+              "nous",
+              "us",
+              "Tu nous quittes déjà ?"
+            ],
+            [
+              "vous",
+              "you (polite, or more than one)",
+              "Nous vous attendons, madame."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -803,6 +906,46 @@
             "nous"
           ],
           "why": "u25-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u25-l4-v1",
+          "kind": "table",
+          "title": "The pronouns in the gift story",
+          "caption": "Each pronoun stands for something already named in the story.",
+          "head": [
+            "From the story",
+            "The pronoun stands for",
+            "Which kind"
+          ],
+          "rows": [
+            [
+              "Il le donne à Léa.",
+              "le cadeau",
+              "a thing: le"
+            ],
+            [
+              "Léa l'ouvre.",
+              "le cadeau",
+              "a thing: l' before a vowel"
+            ],
+            [
+              "Léa lui dit merci.",
+              "à Marc",
+              "à + a person: lui"
+            ],
+            [
+              "Marc lui répond.",
+              "à Léa",
+              "à + a person: lui"
+            ],
+            [
+              "Léa la prend.",
+              "la surprise",
+              "a thing: la"
+            ]
+          ]
         }
       ]
     },

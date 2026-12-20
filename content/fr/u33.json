@@ -218,6 +218,41 @@
           ],
           "why": "u33-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u33-l1-v1",
+          "kind": "table",
+          "title": "Four ways to give your opinion",
+          "caption": "Keep que after penser, trouver and croire. À mon avis takes a comma.",
+          "head": [
+            "Opener",
+            "What follows",
+            "Example"
+          ],
+          "rows": [
+            [
+              "je pense que",
+              "a full sentence",
+              "Je pense que le film est intéressant."
+            ],
+            [
+              "je trouve que",
+              "a description",
+              "Je trouve que la ville est belle."
+            ],
+            [
+              "à mon avis,",
+              "a comma, then a sentence",
+              "À mon avis, c'est très bien."
+            ],
+            [
+              "je crois que",
+              "a softer opinion",
+              "Je crois que oui."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -418,6 +453,51 @@
             "Mais"
           ],
           "why": "u33-l2-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u33-l2-v1",
+          "kind": "table",
+          "title": "Linking words and what they do",
+          "caption": "Each word shows how the second idea relates to the first.",
+          "head": [
+            "Word",
+            "What it does",
+            "Example"
+          ],
+          "rows": [
+            [
+              "mais",
+              "a different idea",
+              "Je voudrais aller au parc, mais il pleut."
+            ],
+            [
+              "donc",
+              "a result",
+              "Il pleut, donc je reste à la maison."
+            ],
+            [
+              "alors",
+              "so, more casual",
+              "Il est tard, alors je rentre."
+            ],
+            [
+              "pourtant",
+              "not what you expect",
+              "Il fait froid. Pourtant, je vais nager."
+            ],
+            [
+              "quand même",
+              "all the same",
+              "Il est tard, mais je reste quand même."
+            ],
+            [
+              "c'est pour ça que",
+              "the reason",
+              "C'est pour ça que je reste à Paris."
+            ]
+          ]
         }
       ]
     },
@@ -624,6 +704,62 @@
           ],
           "why": "u33-l3-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u33-l3-v1",
+          "kind": "scale",
+          "title": "From yes to no",
+          "caption": "Pick the answer that matches how much you agree.",
+          "from": "I agree completely",
+          "to": "I don't agree at all",
+          "items": [
+            {
+              "fr": "Bien sûr, c'est vrai !",
+              "en": "Of course, it's true!"
+            },
+            {
+              "fr": "Je suis d'accord.",
+              "en": "I agree."
+            },
+            {
+              "fr": "Je ne suis pas d'accord.",
+              "en": "I don't agree."
+            },
+            {
+              "fr": "Ce n'est pas du tout vrai.",
+              "en": "It's not true at all."
+            }
+          ]
+        },
+        {
+          "id": "u33-l3-v2",
+          "kind": "table",
+          "title": "Moi aussi or moi non plus?",
+          "caption": "Agree with a positive sentence with moi aussi, and with a negative one with moi non plus.",
+          "head": [
+            "They say",
+            "You agree"
+          ],
+          "rows": [
+            [
+              "J'aime le café.",
+              "Moi aussi !"
+            ],
+            [
+              "Je suis fatigué.",
+              "Moi aussi !"
+            ],
+            [
+              "Je n'aime pas le sport.",
+              "Moi non plus."
+            ],
+            [
+              "Je ne connais pas Paris.",
+              "Moi non plus."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -825,6 +961,44 @@
             "Avec"
           ],
           "why": "u33-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u33-l4-v1",
+          "kind": "table",
+          "title": "The parts of a friend's email",
+          "caption": "An email to a friend moves from a greeting to news, an opinion, a plan and a goodbye.",
+          "head": [
+            "Part",
+            "From the email"
+          ],
+          "rows": [
+            [
+              "Greeting",
+              "Salut ! Comment ça va ?"
+            ],
+            [
+              "News",
+              "J'ai vu un spectacle de danse hier."
+            ],
+            [
+              "Opinion",
+              "C'était génial !"
+            ],
+            [
+              "Linking two ideas",
+              "Le repas est cher, mais il est bon."
+            ],
+            [
+              "A question",
+              "Est-ce que tu viens avec moi ?"
+            ],
+            [
+              "Goodbye",
+              "À bientôt !"
+            ]
+          ]
         }
       ]
     },

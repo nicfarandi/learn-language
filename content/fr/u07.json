@@ -207,6 +207,51 @@
           ],
           "why": "u07-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u07-l1-v1",
+          "kind": "table",
+          "title": "Parler: one pattern for -er verbs",
+          "caption": "Four forms sound exactly alike. Only *nous* and *vous* have an ending you hear.",
+          "head": [
+            "Form",
+            "English",
+            "Ending you hear"
+          ],
+          "rows": [
+            [
+              "je parle",
+              "I speak",
+              "none"
+            ],
+            [
+              "tu parles",
+              "you speak",
+              "none"
+            ],
+            [
+              "il / elle parle",
+              "he / she speaks",
+              "none"
+            ],
+            [
+              "nous parlons",
+              "we speak",
+              "-ons"
+            ],
+            [
+              "vous parlez",
+              "you speak",
+              "-ez, like é"
+            ],
+            [
+              "ils / elles parlent",
+              "they speak",
+              "none"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -404,6 +449,52 @@
           ],
           "why": "u07-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u07-l2-v1",
+          "kind": "table",
+          "title": "Five verbs, one pattern",
+          "caption": "Before a vowel or a silent h, *je* becomes **j'**: *j'habite*, *j'aime*.",
+          "head": [
+            "Verb",
+            "English",
+            "je / j'",
+            "il / elle"
+          ],
+          "rows": [
+            [
+              "habiter",
+              "to live",
+              "j'habite",
+              "elle habite"
+            ],
+            [
+              "travailler",
+              "to work",
+              "je travaille",
+              "il travaille"
+            ],
+            [
+              "aimer",
+              "to like",
+              "j'aime",
+              "elle aime"
+            ],
+            [
+              "écouter",
+              "to listen to",
+              "j'écoute",
+              "il écoute"
+            ],
+            [
+              "regarder",
+              "to watch",
+              "je regarde",
+              "elle regarde"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -595,6 +686,38 @@
             "aimes"
           ],
           "why": "u07-l3-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u07-l3-v1",
+          "kind": "scale",
+          "title": "From hate to love",
+          "caption": "Keep the article after these verbs: *le sport*, *la musique*, *les films*.",
+          "from": "Hate",
+          "to": "Love",
+          "items": [
+            {
+              "fr": "Je déteste le sport.",
+              "en": "I hate sport."
+            },
+            {
+              "fr": "Je n'aime pas le sport.",
+              "en": "I don't like sport."
+            },
+            {
+              "fr": "J'aime bien le sport.",
+              "en": "I quite like sport."
+            },
+            {
+              "fr": "J'aime le sport.",
+              "en": "I like sport."
+            },
+            {
+              "fr": "J'adore le sport.",
+              "en": "I love sport."
+            }
+          ]
         }
       ]
     },
@@ -788,6 +911,46 @@
             "parles"
           ],
           "why": "u07-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u07-l4-v1",
+          "kind": "table",
+          "title": "Question words",
+          "caption": "Put the question word first, or start any question with **est-ce que**. Answer *pourquoi* with **parce que**.",
+          "head": [
+            "French",
+            "English",
+            "Example"
+          ],
+          "rows": [
+            [
+              "est-ce que",
+              "(starts a question)",
+              "Est-ce que tu parles anglais ?"
+            ],
+            [
+              "où",
+              "where",
+              "Où est-ce que tu habites ?"
+            ],
+            [
+              "quand",
+              "when",
+              "Quand est-ce que tu travailles ?"
+            ],
+            [
+              "pourquoi",
+              "why",
+              "Pourquoi est-ce que tu travailles ici ?"
+            ],
+            [
+              "parce que",
+              "because",
+              "Parce que j'aime la musique."
+            ]
+          ]
         }
       ]
     },

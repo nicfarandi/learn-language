@@ -211,6 +211,58 @@
           ],
           "why": "u27-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u27-l1-v1",
+          "kind": "table",
+          "title": "The future: infinitive plus endings",
+          "caption": "Keep the infinitive and add -ai, -as, -a, -ons, -ez, -ont. Prendre drops its final -e first.",
+          "head": [
+            "Subject",
+            "Parler",
+            "Finir",
+            "Prendre"
+          ],
+          "rows": [
+            [
+              "je",
+              "je parlerai",
+              "je finirai",
+              "je prendrai"
+            ],
+            [
+              "tu",
+              "tu parleras",
+              "tu finiras",
+              "tu prendras"
+            ],
+            [
+              "il / elle",
+              "il parlera",
+              "elle finira",
+              "il prendra"
+            ],
+            [
+              "nous",
+              "nous parlerons",
+              "nous finirons",
+              "nous prendrons"
+            ],
+            [
+              "vous",
+              "vous parlerez",
+              "vous finirez",
+              "vous prendrez"
+            ],
+            [
+              "ils / elles",
+              "ils parleront",
+              "elles finiront",
+              "ils prendront"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -409,6 +461,56 @@
             "faudrait"
           ],
           "why": "u27-l2-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u27-l2-v1",
+          "kind": "table",
+          "title": "Irregular future stems",
+          "caption": "The stem changes, but the endings are the usual ones.",
+          "head": [
+            "Verb",
+            "Future stem",
+            "Example"
+          ],
+          "rows": [
+            [
+              "être",
+              "ser-",
+              "je serai"
+            ],
+            [
+              "avoir",
+              "aur-",
+              "j'aurai"
+            ],
+            [
+              "aller",
+              "ir-",
+              "j'irai"
+            ],
+            [
+              "faire",
+              "fer-",
+              "je ferai"
+            ],
+            [
+              "pouvoir",
+              "pourr-",
+              "je pourrai"
+            ],
+            [
+              "venir",
+              "viendr-",
+              "je viendrai"
+            ],
+            [
+              "il faut",
+              "faudr-",
+              "il faudra"
+            ]
+          ]
         }
       ]
     },
@@ -611,6 +713,41 @@
           ],
           "why": "u27-l3-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u27-l3-v1",
+          "kind": "timeline",
+          "title": "Soon or later?",
+          "caption": "Near, planned things use aller + verb. Things further away use the future.",
+          "points": [
+            {
+              "label": "This evening",
+              "fr": "Ce soir, je vais manger au restaurant.",
+              "en": "This evening, I'm going to eat at the restaurant."
+            },
+            {
+              "label": "In two days",
+              "fr": "Je vais partir dans deux jours.",
+              "en": "I'm going to leave in two days."
+            },
+            {
+              "label": "In a month",
+              "fr": "Dans un mois, je déménagerai.",
+              "en": "In a month, I will move house."
+            },
+            {
+              "label": "Next year",
+              "fr": "L'année prochaine, je voyagerai.",
+              "en": "Next year, I will travel."
+            },
+            {
+              "label": "One day",
+              "fr": "Un jour, je partirai au Canada.",
+              "en": "One day, I will go to Canada."
+            }
+          ]
+        }
       ]
     },
     {
@@ -790,6 +927,46 @@
             "parle"
           ],
           "why": "u27-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u27-l4-v1",
+          "kind": "table",
+          "title": "Léa's plans: near and later",
+          "caption": "The near plan uses aller + verb. The later plans use the future.",
+          "head": [
+            "When",
+            "From the story",
+            "Form"
+          ],
+          "rows": [
+            [
+              "Tomorrow",
+              "Demain, elle va parler à Marc.",
+              "aller + verb"
+            ],
+            [
+              "On Saturdays",
+              "Le samedi, elle ira au parc.",
+              "future (aller: ir-)"
+            ],
+            [
+              "Later",
+              "Elle prendra un cours de danse.",
+              "future"
+            ],
+            [
+              "At the weekend",
+              "Marc fera du vélo le week-end.",
+              "future (faire: fer-)"
+            ],
+            [
+              "One day",
+              "Un jour, ils habiteront ensemble.",
+              "future"
+            ]
+          ]
         }
       ]
     },

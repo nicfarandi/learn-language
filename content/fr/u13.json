@@ -209,6 +209,51 @@
           ],
           "why": "u13-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u13-l1-v1",
+          "kind": "table",
+          "title": "The seventies: sixty plus a teen",
+          "caption": "Only **71** takes *et*: *soixante et onze*.",
+          "head": [
+            "Number",
+            "French",
+            "Built as"
+          ],
+          "rows": [
+            [
+              "70",
+              "soixante-dix",
+              "60 + 10"
+            ],
+            [
+              "71",
+              "soixante et onze",
+              "60 + 11"
+            ],
+            [
+              "72",
+              "soixante-douze",
+              "60 + 12"
+            ],
+            [
+              "75",
+              "soixante-quinze",
+              "60 + 15"
+            ],
+            [
+              "78",
+              "soixante-dix-huit",
+              "60 + 18"
+            ],
+            [
+              "79",
+              "soixante-dix-neuf",
+              "60 + 19"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -408,6 +453,51 @@
             "deux"
           ],
           "why": "u13-l2-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u13-l2-v1",
+          "kind": "table",
+          "title": "Eighty to ninety-nine: four twenties",
+          "caption": "Never *et* here. **Quatre-vingts** keeps its **s** only when it stands alone.",
+          "head": [
+            "Number",
+            "French",
+            "Built as"
+          ],
+          "rows": [
+            [
+              "80",
+              "quatre-vingts",
+              "4 × 20"
+            ],
+            [
+              "81",
+              "quatre-vingt-un",
+              "4 × 20 + 1"
+            ],
+            [
+              "85",
+              "quatre-vingt-cinq",
+              "4 × 20 + 5"
+            ],
+            [
+              "90",
+              "quatre-vingt-dix",
+              "4 × 20 + 10"
+            ],
+            [
+              "92",
+              "quatre-vingt-douze",
+              "4 × 20 + 12"
+            ],
+            [
+              "99",
+              "quatre-vingt-dix-neuf",
+              "4 × 20 + 19"
+            ]
+          ]
         }
       ]
     },
@@ -627,6 +717,51 @@
           ],
           "why": "u13-l3-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u13-l3-v1",
+          "kind": "table",
+          "title": "Hundreds, thousands and years",
+          "caption": "**Cents** takes an *s* only for an exact number of hundreds. **Mille** never does.",
+          "head": [
+            "Number",
+            "French",
+            "The s"
+          ],
+          "rows": [
+            [
+              "100",
+              "cent",
+              "no s"
+            ],
+            [
+              "200",
+              "deux cents",
+              "s: exact hundreds"
+            ],
+            [
+              "201",
+              "deux cent un",
+              "no s: a number follows"
+            ],
+            [
+              "1 000",
+              "mille",
+              "never an s"
+            ],
+            [
+              "2 000",
+              "deux mille",
+              "never an s"
+            ],
+            [
+              "2026",
+              "deux mille vingt-six",
+              "never an s"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -838,6 +973,46 @@
             "dernière"
           ],
           "why": "u13-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u13-l4-v1",
+          "kind": "table",
+          "title": "Floors of a building, from the top",
+          "caption": "In a four-floor building. The ground floor is not counted, so *le premier étage* is one floor up.",
+          "head": [
+            "Floor",
+            "Say",
+            "English"
+          ],
+          "rows": [
+            [
+              "4 (top)",
+              "au dernier étage",
+              "on the top floor"
+            ],
+            [
+              "3",
+              "au troisième étage",
+              "on the third floor"
+            ],
+            [
+              "2",
+              "au deuxième étage",
+              "on the second floor"
+            ],
+            [
+              "1",
+              "au premier étage",
+              "on the first floor"
+            ],
+            [
+              "0",
+              "not counted",
+              "on the ground floor"
+            ]
+          ]
         }
       ]
     },

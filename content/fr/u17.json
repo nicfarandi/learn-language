@@ -214,6 +214,56 @@
           ],
           "why": "u17-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u17-l1-v1",
+          "kind": "table",
+          "title": "The body: le, la and mine",
+          "caption": "Use **mon** for a masculine body part and **ma** for a feminine one. *La main* is feminine with no *-e*.",
+          "head": [
+            "Body part",
+            "Gender",
+            "Mine"
+          ],
+          "rows": [
+            [
+              "la tête",
+              "feminine",
+              "ma tête"
+            ],
+            [
+              "la main",
+              "feminine",
+              "ma main"
+            ],
+            [
+              "la jambe",
+              "feminine",
+              "ma jambe"
+            ],
+            [
+              "le bras",
+              "masculine",
+              "mon bras"
+            ],
+            [
+              "le pied",
+              "masculine",
+              "mon pied"
+            ],
+            [
+              "le dos",
+              "masculine",
+              "mon dos"
+            ],
+            [
+              "le ventre",
+              "masculine",
+              "mon ventre"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -419,6 +469,46 @@
             "jambe"
           ],
           "why": "u17-l2-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u17-l2-v1",
+          "kind": "table",
+          "title": "Where does it hurt?",
+          "caption": "**À la** before a feminine word, **au** before a masculine one, **aux** before a plural.",
+          "head": [
+            "Body part",
+            "Say",
+            "English"
+          ],
+          "rows": [
+            [
+              "la tête",
+              "J'ai mal à la tête.",
+              "I have a headache."
+            ],
+            [
+              "la gorge",
+              "J'ai mal à la gorge.",
+              "I have a sore throat."
+            ],
+            [
+              "le dos",
+              "J'ai mal au dos.",
+              "My back hurts."
+            ],
+            [
+              "le ventre",
+              "J'ai mal au ventre.",
+              "I have a stomach ache."
+            ],
+            [
+              "les dents",
+              "J'ai mal aux dents.",
+              "I have toothache."
+            ]
+          ]
         }
       ]
     },
@@ -633,6 +723,51 @@
           ],
           "why": "u17-l3-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u17-l3-v1",
+          "kind": "table",
+          "title": "Feelings with avoir",
+          "caption": "You *have* these feelings, so never say *je suis faim*. Add **très** for *very*.",
+          "head": [
+            "I'm…",
+            "Avoir",
+            "Very"
+          ],
+          "rows": [
+            [
+              "hungry",
+              "j'ai faim",
+              "j'ai très faim"
+            ],
+            [
+              "thirsty",
+              "j'ai soif",
+              "j'ai très soif"
+            ],
+            [
+              "hot",
+              "j'ai chaud",
+              "j'ai très chaud"
+            ],
+            [
+              "cold",
+              "j'ai froid",
+              "j'ai très froid"
+            ],
+            [
+              "scared",
+              "j'ai peur",
+              "j'ai très peur"
+            ],
+            [
+              "sleepy",
+              "j'ai sommeil",
+              "j'ai très sommeil"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -838,6 +973,36 @@
             "suis"
           ],
           "why": "u17-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u17-l4-v1",
+          "kind": "table",
+          "title": "Avoir besoin de + the article",
+          "caption": "*De* joins the article: **d'un**, **d'une**, and **du** for *de + le*.",
+          "head": [
+            "Article",
+            "Becomes",
+            "Example"
+          ],
+          "rows": [
+            [
+              "un",
+              "d'un",
+              "J'ai besoin d'un médecin."
+            ],
+            [
+              "une",
+              "d'une",
+              "Il a besoin d'une chaise."
+            ],
+            [
+              "le",
+              "du",
+              "J'ai besoin du médicament."
+            ]
+          ]
         }
       ]
     },

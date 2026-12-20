@@ -218,6 +218,51 @@
           ],
           "why": "u15-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u15-l1-v1",
+          "kind": "table",
+          "title": "Clothes and their article",
+          "caption": "*Un pantalon* is one item, and *des chaussures* is always plural. The colour comes after.",
+          "head": [
+            "Item",
+            "Article",
+            "Example"
+          ],
+          "rows": [
+            [
+              "un pantalon",
+              "masculine, one item",
+              "un pantalon noir"
+            ],
+            [
+              "un pull",
+              "masculine",
+              "un pull bleu"
+            ],
+            [
+              "un manteau",
+              "masculine",
+              "un manteau vert"
+            ],
+            [
+              "une robe",
+              "feminine",
+              "une robe rouge"
+            ],
+            [
+              "une chemise",
+              "feminine",
+              "une chemise blanche"
+            ],
+            [
+              "des chaussures",
+              "always plural",
+              "des chaussures noires"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -425,6 +470,41 @@
           ],
           "why": "u15-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u15-l2-v1",
+          "kind": "table",
+          "title": "Ce, cet, cette, ces",
+          "caption": "*Cet* and *cette* sound the same. Use **ces** for more than one, whatever the gender.",
+          "head": [
+            "Form",
+            "Use it for",
+            "Example"
+          ],
+          "rows": [
+            [
+              "ce",
+              "a masculine noun",
+              "ce pull"
+            ],
+            [
+              "cet",
+              "a masculine noun starting with a vowel",
+              "cet ami"
+            ],
+            [
+              "cette",
+              "a feminine noun",
+              "cette robe"
+            ],
+            [
+              "ces",
+              "more than one",
+              "ces chaussures"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -623,6 +703,51 @@
             "Quelle"
           ],
           "why": "u15-l3-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u15-l3-v1",
+          "kind": "table",
+          "title": "Acheter: when the e gets an accent",
+          "caption": "When the ending is silent, *e* becomes **è**. When you hear the ending (*nous*, *vous*), it stays *e*.",
+          "head": [
+            "Form",
+            "English",
+            "Spelling"
+          ],
+          "rows": [
+            [
+              "j'achète",
+              "I buy",
+              "è"
+            ],
+            [
+              "tu achètes",
+              "you buy",
+              "è"
+            ],
+            [
+              "il / elle achète",
+              "he / she buys",
+              "è"
+            ],
+            [
+              "nous achetons",
+              "we buy",
+              "e"
+            ],
+            [
+              "vous achetez",
+              "you buy",
+              "e"
+            ],
+            [
+              "ils / elles achètent",
+              "they buy",
+              "è"
+            ]
+          ]
         }
       ]
     },
@@ -832,6 +957,29 @@
             "une"
           ],
           "why": "u15-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u15-l4-v1",
+          "kind": "bars",
+          "title": "Three coats (made-up prices)",
+          "caption": "Made-up prices. *Le manteau noir est trop cher. Le manteau vert est moins cher.*",
+          "unit": "euros",
+          "items": [
+            {
+              "label": "le manteau noir",
+              "value": 200
+            },
+            {
+              "label": "le manteau bleu",
+              "value": 120
+            },
+            {
+              "label": "le manteau vert",
+              "value": 80
+            }
+          ]
         }
       ]
     },

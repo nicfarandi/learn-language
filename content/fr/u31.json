@@ -221,6 +221,36 @@
           ],
           "why": "u31-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u31-l1-v1",
+          "kind": "table",
+          "title": "Two sentences become one with qui",
+          "caption": "Qui stands for the one doing the action, and the verb comes straight after it.",
+          "head": [
+            "Two sentences",
+            "One sentence"
+          ],
+          "rows": [
+            [
+              "L'homme parle. C'est mon voisin.",
+              "L'homme qui parle est mon voisin."
+            ],
+            [
+              "La femme court. C'est ma sœur.",
+              "La femme qui court est ma sœur."
+            ],
+            [
+              "Le garçon sourit. C'est Paul.",
+              "Le garçon qui sourit, c'est Paul."
+            ],
+            [
+              "Le café est chaud. Il est à moi.",
+              "Le café qui est chaud est à moi."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -440,6 +470,36 @@
           ],
           "why": "u31-l2-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u31-l2-v1",
+          "kind": "table",
+          "title": "Two sentences become one with que",
+          "caption": "Que stands for the thing the action is done to. Its own subject comes next.",
+          "head": [
+            "Two sentences",
+            "One sentence"
+          ],
+          "rows": [
+            [
+              "Je lis le roman. Il est bien.",
+              "Le roman que je lis est bien."
+            ],
+            [
+              "Tu aimes la chanson. Elle est belle.",
+              "La chanson que tu aimes est belle."
+            ],
+            [
+              "Je prépare le plat. Il est bon.",
+              "Le plat que je prépare est bon."
+            ],
+            [
+              "Tu manges le sandwich. Il est petit.",
+              "Le sandwich que tu manges est petit."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -647,6 +707,36 @@
           ],
           "why": "u31-l3-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u31-l3-v1",
+          "kind": "table",
+          "title": "Two sentences become one with où",
+          "caption": "Où joins a place or a time to what happens there or then.",
+          "head": [
+            "Two sentences",
+            "One sentence"
+          ],
+          "rows": [
+            [
+              "J'habite dans la ville. Elle est belle.",
+              "La ville où j'habite est belle."
+            ],
+            [
+              "Nous arrivons à l'aéroport. Il est loin.",
+              "L'aéroport où nous arrivons est loin."
+            ],
+            [
+              "Je travaille à la bibliothèque. Elle est près d'ici.",
+              "La bibliothèque où je travaille est près d'ici."
+            ],
+            [
+              "Nous dormons à l'hôtel. Voici l'hôtel.",
+              "Voici l'hôtel où nous dormons."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -836,6 +926,36 @@
             "mangeait"
           ],
           "why": "u31-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u31-l4-v1",
+          "kind": "table",
+          "title": "Qui, que or où?",
+          "caption": "Ask what the word stands for in its part of the sentence.",
+          "head": [
+            "Word",
+            "It stands for",
+            "Example"
+          ],
+          "rows": [
+            [
+              "qui",
+              "the one doing the action",
+              "C'est ma grand-mère qui a construit la maison."
+            ],
+            [
+              "que",
+              "the thing the action is done to",
+              "C'est la maison que j'aime le plus."
+            ],
+            [
+              "où",
+              "a place or a time",
+              "C'est le grenier où je jouais."
+            ]
+          ]
         }
       ]
     },

@@ -201,6 +201,37 @@
           ],
           "why": "u10-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u10-l1-v1",
+          "kind": "bars",
+          "title": "A made-up flat: how big is each room?",
+          "caption": "Made-up sizes. *Le jardin est grand. La salle de bains est petite.*",
+          "unit": "m²",
+          "items": [
+            {
+              "label": "le jardin",
+              "value": 30
+            },
+            {
+              "label": "le salon",
+              "value": 20
+            },
+            {
+              "label": "la chambre",
+              "value": 12
+            },
+            {
+              "label": "la cuisine",
+              "value": 10
+            },
+            {
+              "label": "la salle de bains",
+              "value": 5
+            }
+          ]
+        }
       ]
     },
     {
@@ -400,6 +431,36 @@
           ],
           "why": "u10-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u10-l2-v1",
+          "kind": "table",
+          "title": "There is, there isn't any",
+          "caption": "After *il n'y a pas*, **un**, **une** and **des** all become **de**.",
+          "head": [
+            "There is…",
+            "There isn't any…"
+          ],
+          "rows": [
+            [
+              "Il y a un lit.",
+              "Il n'y a pas de lit."
+            ],
+            [
+              "Il y a une lampe.",
+              "Il n'y a pas de lampe."
+            ],
+            [
+              "Il y a un frigo.",
+              "Il n'y a pas de frigo."
+            ],
+            [
+              "Il y a des chaises.",
+              "Il n'y a pas de chaises."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -592,6 +653,46 @@
             "verte"
           ],
           "why": "u10-l3-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u10-l3-v1",
+          "kind": "table",
+          "title": "Colours that agree",
+          "caption": "The colour comes after the noun and adds **-e** for a feminine noun. *Rouge* already ends in *-e*, so it does not change.",
+          "head": [
+            "Masculine",
+            "Feminine",
+            "Colour"
+          ],
+          "rows": [
+            [
+              "un sac blanc",
+              "une table blanche",
+              "white"
+            ],
+            [
+              "un sac noir",
+              "une chaise noire",
+              "black"
+            ],
+            [
+              "un stylo bleu",
+              "une porte bleue",
+              "blue"
+            ],
+            [
+              "un livre vert",
+              "une lampe verte",
+              "green"
+            ],
+            [
+              "un sac rouge",
+              "une chaise rouge",
+              "red"
+            ]
+          ]
         }
       ]
     },
@@ -799,6 +900,51 @@
             "dans"
           ],
           "why": "u10-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u10-l4-v1",
+          "kind": "table",
+          "title": "Where is it?",
+          "caption": "With *à côté de*, **de + le** becomes **du**: *à côté du téléphone*.",
+          "head": [
+            "French",
+            "English",
+            "Example"
+          ],
+          "rows": [
+            [
+              "sur",
+              "on",
+              "Le livre est sur la table."
+            ],
+            [
+              "sous",
+              "under",
+              "Le chat est sous le lit."
+            ],
+            [
+              "dans",
+              "in",
+              "Le stylo est dans le sac."
+            ],
+            [
+              "devant",
+              "in front of",
+              "Le frigo est devant la fenêtre."
+            ],
+            [
+              "derrière",
+              "behind",
+              "Le lit est derrière la porte."
+            ],
+            [
+              "à côté de",
+              "next to",
+              "La clé est à côté du téléphone."
+            ]
+          ]
         }
       ]
     },

@@ -214,6 +214,52 @@
           ],
           "why": "u30-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u30-l1-v1",
+          "kind": "table",
+          "title": "Commands: tu, vous and let's",
+          "caption": "Take the subject away. With tu, an -er verb also drops its -s. Let's is the nous form.",
+          "head": [
+            "Verb",
+            "To a friend",
+            "Polite",
+            "Let's"
+          ],
+          "rows": [
+            [
+              "écouter",
+              "Écoute !",
+              "Écoutez !",
+              "Écoutons !"
+            ],
+            [
+              "manger",
+              "Mange !",
+              "Mangez !",
+              "Mangeons !"
+            ],
+            [
+              "tourner",
+              "Tourne !",
+              "Tournez !",
+              "Tournons !"
+            ],
+            [
+              "attendre",
+              "Attends !",
+              "Attendez !",
+              "Attendons !"
+            ],
+            [
+              "fermer",
+              "Ferme !",
+              "Fermez !",
+              "Fermons !"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -407,6 +453,34 @@
             "pourrons"
           ],
           "why": "u30-l2-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u30-l2-v1",
+          "kind": "scale",
+          "title": "How polite is the request?",
+          "caption": "The same wish, from direct to very polite. The conditional softens it.",
+          "from": "Direct",
+          "to": "Very polite",
+          "items": [
+            {
+              "fr": "Je veux un café.",
+              "en": "I want a coffee."
+            },
+            {
+              "fr": "J'aimerais un café.",
+              "en": "I would like a coffee."
+            },
+            {
+              "fr": "J'aimerais un café, s'il vous plaît.",
+              "en": "I would like a coffee, please."
+            },
+            {
+              "fr": "Ce serait possible d'avoir un café ?",
+              "en": "Would it be possible to have a coffee?"
+            }
+          ]
         }
       ]
     },
@@ -618,6 +692,46 @@
           ],
           "why": "u30-l3-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u30-l3-v1",
+          "kind": "table",
+          "title": "Ways to give advice",
+          "caption": "The verb after each phrase stays in its basic form.",
+          "head": [
+            "Phrase",
+            "Example",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "tu devrais",
+              "Tu devrais dormir.",
+              "You should sleep."
+            ],
+            [
+              "vous devriez",
+              "Vous devriez prendre une pause.",
+              "You should take a break."
+            ],
+            [
+              "il vaut mieux",
+              "Il vaut mieux boire de l'eau.",
+              "It is better to drink water."
+            ],
+            [
+              "il vaut mieux ne pas",
+              "Il vaut mieux ne pas partir tard.",
+              "It is better not to leave late."
+            ],
+            [
+              "je vous conseille de",
+              "Je vous conseille de prendre une pause.",
+              "I advise you to take a break."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -807,6 +921,46 @@
             "il y a"
           ],
           "why": "u30-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u30-l4-v1",
+          "kind": "timeline",
+          "title": "The visit to the doctor, in order",
+          "caption": "What happened is in the passé composé. The illness still going on takes depuis and the present.",
+          "points": [
+            {
+              "label": "Since yesterday",
+              "fr": "J'ai une toux et un rhume depuis hier.",
+              "en": "I have had a cough and a cold since yesterday."
+            },
+            {
+              "label": "Monday",
+              "fr": "Lundi, j'ai vu le médecin.",
+              "en": "On Monday, I saw the doctor."
+            },
+            {
+              "label": "The answer",
+              "fr": "Vous avez la grippe, a dit le médecin.",
+              "en": "You have the flu, said the doctor."
+            },
+            {
+              "label": "The prescription",
+              "fr": "Il m'a donné une ordonnance.",
+              "en": "He gave me a prescription."
+            },
+            {
+              "label": "Every morning",
+              "fr": "Je dois prendre un comprimé le matin.",
+              "en": "I must take a tablet in the morning."
+            },
+            {
+              "label": "Soon",
+              "fr": "Je vais guérir bientôt.",
+              "en": "I will get better soon."
+            }
+          ]
         }
       ]
     },

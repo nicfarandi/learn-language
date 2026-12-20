@@ -210,6 +210,36 @@
           ],
           "why": "u09-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u09-l1-v1",
+          "kind": "table",
+          "title": "One place, more than one",
+          "caption": "The adjective agrees with the place: **-e** for a feminine place, **-s** for more than one.",
+          "head": [
+            "One",
+            "More than one"
+          ],
+          "rows": [
+            [
+              "Le parc est grand.",
+              "Les parcs sont grands."
+            ],
+            [
+              "La ville est belle.",
+              "Les villes sont belles."
+            ],
+            [
+              "L'école est grande.",
+              "Les écoles sont grandes."
+            ],
+            [
+              "La maison est petite.",
+              "Les maisons sont petites."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -409,6 +439,84 @@
             "à la"
           ],
           "why": "u09-l2-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u09-l2-v1",
+          "kind": "table",
+          "title": "Aller: to go",
+          "caption": "*Aller* is irregular: learn the six forms by heart.",
+          "head": [
+            "Form",
+            "English",
+            "Example"
+          ],
+          "rows": [
+            [
+              "je vais",
+              "I go",
+              "Je vais au parc."
+            ],
+            [
+              "tu vas",
+              "you go",
+              "Tu vas à la gare ?"
+            ],
+            [
+              "il / elle va",
+              "he / she goes",
+              "Elle va à l'école."
+            ],
+            [
+              "nous allons",
+              "we go",
+              "Nous allons à la maison."
+            ],
+            [
+              "vous allez",
+              "you go",
+              "Vous allez au supermarché ?"
+            ],
+            [
+              "ils / elles vont",
+              "they go",
+              "Ils vont aux parcs."
+            ]
+          ]
+        },
+        {
+          "id": "u09-l2-v2",
+          "kind": "table",
+          "title": "À + the article",
+          "caption": "*À* joins *le* to make **au** and *les* to make **aux**. *À la* and *à l'* stay apart.",
+          "head": [
+            "Place",
+            "Going there",
+            "English"
+          ],
+          "rows": [
+            [
+              "le parc",
+              "au parc",
+              "to the park"
+            ],
+            [
+              "la gare",
+              "à la gare",
+              "to the station"
+            ],
+            [
+              "l'école",
+              "à l'école",
+              "to school"
+            ],
+            [
+              "les parcs",
+              "aux parcs",
+              "to the parks"
+            ]
+          ]
         }
       ]
     },
@@ -611,6 +719,36 @@
           ],
           "why": "u09-l3-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u09-l3-v1",
+          "kind": "timeline",
+          "title": "Now and soon",
+          "caption": "For the near future, change only **aller**. The verb after it stays in its basic form.",
+          "points": [
+            {
+              "label": "Now",
+              "fr": "Je travaille.",
+              "en": "I'm working."
+            },
+            {
+              "label": "Soon",
+              "fr": "Nous allons manger bientôt.",
+              "en": "We're going to eat soon."
+            },
+            {
+              "label": "Tonight",
+              "fr": "Ce soir, je vais regarder un film.",
+              "en": "Tonight, I'm going to watch a film."
+            },
+            {
+              "label": "This weekend",
+              "fr": "Ce week-end, je vais écouter de la musique.",
+              "en": "This weekend, I'm going to listen to music."
+            }
+          ]
+        }
       ]
     },
     {
@@ -811,6 +949,46 @@
             "droite"
           ],
           "why": "u09-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u09-l4-v1",
+          "kind": "table",
+          "title": "Which way?",
+          "caption": "Put the direction after **est**: *La gare est à gauche.*",
+          "head": [
+            "French",
+            "English",
+            "Example"
+          ],
+          "rows": [
+            [
+              "à gauche",
+              "on the left",
+              "La gare est à gauche."
+            ],
+            [
+              "à droite",
+              "on the right",
+              "Le parc est à droite."
+            ],
+            [
+              "tout droit",
+              "straight ahead",
+              "Tout droit, monsieur."
+            ],
+            [
+              "près",
+              "near",
+              "Le supermarché est près."
+            ],
+            [
+              "loin",
+              "far",
+              "L'école est loin."
+            ]
+          ]
         }
       ]
     },

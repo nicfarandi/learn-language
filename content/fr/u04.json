@@ -211,6 +211,56 @@
           ],
           "why": "u04-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u04-l1-v1",
+          "kind": "table",
+          "title": "Food words and their article",
+          "caption": "Learn each food with its article. Before a vowel sound, *le* and *la* become **l'**.",
+          "head": [
+            "Food",
+            "Gender",
+            "English"
+          ],
+          "rows": [
+            [
+              "le pain",
+              "masculine",
+              "bread"
+            ],
+            [
+              "le fromage",
+              "masculine",
+              "cheese"
+            ],
+            [
+              "le lait",
+              "masculine",
+              "milk"
+            ],
+            [
+              "le café",
+              "masculine",
+              "coffee"
+            ],
+            [
+              "le thé",
+              "masculine",
+              "tea"
+            ],
+            [
+              "la pomme",
+              "feminine",
+              "apple"
+            ],
+            [
+              "l'eau",
+              "feminine (before a vowel)",
+              "water"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -413,6 +463,36 @@
           ],
           "why": "u04-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u04-l2-v1",
+          "kind": "table",
+          "title": "Manger and boire",
+          "caption": "*Manger* follows a regular pattern. *Boire* is irregular, so learn it as it is.",
+          "head": [
+            "Who",
+            "Manger (to eat)",
+            "Boire (to drink)"
+          ],
+          "rows": [
+            [
+              "I",
+              "je mange",
+              "je bois"
+            ],
+            [
+              "you (friend)",
+              "tu manges",
+              "tu bois"
+            ],
+            [
+              "he / she",
+              "il / elle mange",
+              "il / elle boit"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -612,6 +692,41 @@
           ],
           "why": "u04-l3-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u04-l3-v1",
+          "kind": "table",
+          "title": "Some, and not any",
+          "caption": "After *ne … pas*, **du**, **de la**, **de l'** and **des** all become **de**.",
+          "head": [
+            "Yes",
+            "No",
+            "Food"
+          ],
+          "rows": [
+            [
+              "Je mange du poisson.",
+              "Je ne mange pas de poisson.",
+              "fish"
+            ],
+            [
+              "Je mange de la viande.",
+              "Je ne mange pas de viande.",
+              "meat"
+            ],
+            [
+              "Je mange des légumes.",
+              "Je ne mange pas de légumes.",
+              "vegetables"
+            ],
+            [
+              "Je bois du lait.",
+              "Je ne bois pas de lait.",
+              "milk"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -803,6 +918,41 @@
             "la addition"
           ],
           "why": "u04-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u04-l4-v1",
+          "kind": "timeline",
+          "title": "A visit to the café",
+          "caption": "Greet, order with **je voudrais**, then ask for **l'addition**.",
+          "points": [
+            {
+              "label": "Arrive",
+              "fr": "Bonjour, madame.",
+              "en": "Hello, madam."
+            },
+            {
+              "label": "Order",
+              "fr": "Je voudrais un thé, s'il vous plaît.",
+              "en": "I'd like a tea, please."
+            },
+            {
+              "label": "The waiter",
+              "fr": "Voici un thé, madame.",
+              "en": "Here's a tea, madam."
+            },
+            {
+              "label": "Pay",
+              "fr": "L'addition, s'il vous plaît !",
+              "en": "The bill, please!"
+            },
+            {
+              "label": "Leave",
+              "fr": "Merci, au revoir !",
+              "en": "Thank you, goodbye!"
+            }
+          ]
         }
       ]
     },

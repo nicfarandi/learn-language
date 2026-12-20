@@ -210,6 +210,46 @@
           ],
           "why": "u22-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u22-l1-v1",
+          "kind": "timeline",
+          "title": "Linking words, in order",
+          "caption": "Each linking word starts the sentence, with a comma after it.",
+          "points": [
+            {
+              "label": "d'abord (first)",
+              "fr": "D'abord, je me suis levé.",
+              "en": "First, I got up."
+            },
+            {
+              "label": "ensuite (next)",
+              "fr": "Ensuite, j'ai pris le petit-déjeuner.",
+              "en": "Next, I had breakfast."
+            },
+            {
+              "label": "puis (then)",
+              "fr": "Puis, je suis allé au travail.",
+              "en": "Then, I went to work."
+            },
+            {
+              "label": "après (afterwards)",
+              "fr": "Après, nous avons mangé au café.",
+              "en": "Afterwards, we ate at the café."
+            },
+            {
+              "label": "enfin (finally)",
+              "fr": "Enfin, je suis rentré à la maison.",
+              "en": "Finally, I went back home."
+            },
+            {
+              "label": "le lendemain (the next day)",
+              "fr": "Le lendemain, j'ai travaillé.",
+              "en": "The next day, I worked."
+            }
+          ]
+        }
       ]
     },
     {
@@ -423,6 +463,41 @@
           ],
           "why": "u22-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u22-l2-v1",
+          "kind": "timeline",
+          "title": "Looking back from today",
+          "caption": "From long ago to an hour ago. Il y a gives a point in the past; pendant gives how long it lasted.",
+          "points": [
+            {
+              "label": "Long ago",
+              "fr": "Il y a longtemps, j'ai habité à Lyon pendant deux ans.",
+              "en": "Long ago, I lived in Lyon for two years."
+            },
+            {
+              "label": "Last year",
+              "fr": "L'année dernière, je suis allé à Paris.",
+              "en": "Last year, I went to Paris."
+            },
+            {
+              "label": "Last month",
+              "fr": "Le mois dernier, Paul a travaillé à Lyon.",
+              "en": "Last month, Paul worked in Lyon."
+            },
+            {
+              "label": "Last week",
+              "fr": "La semaine dernière, j'ai vu un film.",
+              "en": "Last week, I saw a film."
+            },
+            {
+              "label": "An hour ago",
+              "fr": "Il y a une heure, j'ai mangé.",
+              "en": "An hour ago, I ate."
+            }
+          ]
+        }
       ]
     },
     {
@@ -628,6 +703,51 @@
             "pas"
           ],
           "why": "u22-l3-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u22-l3-v1",
+          "kind": "table",
+          "title": "Negatives in the past",
+          "caption": "Pas, jamais, plus and rien go after the helper. Personne goes after the past form, or first when it is the subject.",
+          "head": [
+            "Negative",
+            "Example",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "ne … pas",
+              "Je n'ai pas fini.",
+              "I have not finished."
+            ],
+            [
+              "ne … jamais",
+              "Je n'ai jamais vu ce film.",
+              "I have never seen this film."
+            ],
+            [
+              "ne … plus",
+              "Il n'est plus venu.",
+              "He did not come any more."
+            ],
+            [
+              "ne … rien",
+              "Je n'ai rien mangé.",
+              "I ate nothing."
+            ],
+            [
+              "ne … personne",
+              "Je n'ai vu personne.",
+              "I saw nobody."
+            ],
+            [
+              "personne ne",
+              "Personne n'est venu.",
+              "Nobody came."
+            ]
+          ]
         }
       ]
     },
@@ -841,6 +961,46 @@
             "déçue"
           ],
           "why": "u22-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u22-l4-v1",
+          "kind": "timeline",
+          "title": "How the evening went wrong",
+          "caption": "Lines about going and arriving take être; the others take avoir.",
+          "points": [
+            {
+              "label": "d'abord",
+              "fr": "D'abord, j'ai pris le train.",
+              "en": "First, I took the train."
+            },
+            {
+              "label": "The problem",
+              "fr": "Le train est arrivé en retard.",
+              "en": "The train arrived late."
+            },
+            {
+              "label": "ensuite",
+              "fr": "Ensuite, j'ai raté le bus.",
+              "en": "Next, I missed the bus."
+            },
+            {
+              "label": "puis",
+              "fr": "Puis, j'ai pris un taxi.",
+              "en": "Then, I took a taxi."
+            },
+            {
+              "label": "At the restaurant",
+              "fr": "Nous avons bu un verre.",
+              "en": "We had a drink."
+            },
+            {
+              "label": "The end",
+              "fr": "Je suis rentré à la maison, déçu.",
+              "en": "I went home, disappointed."
+            }
+          ]
         }
       ]
     },
@@ -1155,7 +1315,7 @@
           "id": "u22-l5-v1",
           "kind": "timeline",
           "title": "How the evening unfolded",
-          "caption": "Read from left to right. Each step starts with a story connector.",
+          "caption": "Read from top to bottom. Each step starts with a story connector.",
           "points": [
             {
               "label": "Soudain",

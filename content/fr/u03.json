@@ -195,6 +195,46 @@
           ],
           "why": "u03-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u03-l1-v1",
+          "kind": "table",
+          "title": "Un or une?",
+          "caption": "You can't guess the gender from the meaning, so learn each noun with its article.",
+          "head": [
+            "Noun",
+            "Gender",
+            "English"
+          ],
+          "rows": [
+            [
+              "un livre",
+              "masculine",
+              "a book"
+            ],
+            [
+              "un stylo",
+              "masculine",
+              "a pen"
+            ],
+            [
+              "un sac",
+              "masculine",
+              "a bag"
+            ],
+            [
+              "une table",
+              "feminine",
+              "a table"
+            ],
+            [
+              "une chaise",
+              "feminine",
+              "a chair"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -394,6 +434,41 @@
           ],
           "why": "u03-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u03-l2-v1",
+          "kind": "table",
+          "title": "Four ways to say the",
+          "caption": "Never write *le ordinateur*: before a vowel, *le* and *la* both become **l'**.",
+          "head": [
+            "Article",
+            "Use it for",
+            "Example"
+          ],
+          "rows": [
+            [
+              "le",
+              "a masculine noun",
+              "le téléphone"
+            ],
+            [
+              "la",
+              "a feminine noun",
+              "la porte"
+            ],
+            [
+              "l'",
+              "a noun starting with a vowel",
+              "l'ordinateur"
+            ],
+            [
+              "les",
+              "more than one",
+              "les chaises"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -584,6 +659,46 @@
             "chaise"
           ],
           "why": "u03-l3-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u03-l3-v1",
+          "kind": "table",
+          "title": "One and more than one",
+          "caption": "The **-s** is silent: you hear the plural in the article, *des*.",
+          "head": [
+            "One",
+            "More than one",
+            "English"
+          ],
+          "rows": [
+            [
+              "une clé",
+              "des clés",
+              "key, keys"
+            ],
+            [
+              "un livre",
+              "des livres",
+              "book, books"
+            ],
+            [
+              "un stylo",
+              "des stylos",
+              "pen, pens"
+            ],
+            [
+              "une fenêtre",
+              "des fenêtres",
+              "window, windows"
+            ],
+            [
+              "un sac",
+              "des sacs",
+              "bag, bags"
+            ]
+          ]
         }
       ]
     },
@@ -788,6 +903,36 @@
             "fenêtre"
           ],
           "why": "u03-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u03-l4-v1",
+          "kind": "table",
+          "title": "C'est or ce sont?",
+          "caption": "*Qu'est-ce que c'est ?* Answer with **c'est** for one thing and **ce sont** for more than one.",
+          "head": [
+            "One thing",
+            "More than one"
+          ],
+          "rows": [
+            [
+              "C'est un livre.",
+              "Ce sont des livres."
+            ],
+            [
+              "C'est une clé.",
+              "Ce sont des clés."
+            ],
+            [
+              "C'est un cahier.",
+              "Ce sont des cahiers."
+            ],
+            [
+              "C'est une montre.",
+              "Ce sont des montres."
+            ]
+          ]
         }
       ]
     },

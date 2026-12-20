@@ -221,6 +221,51 @@
           ],
           "why": "u18-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u18-l1-v1",
+          "kind": "table",
+          "title": "Se lever: the small word changes",
+          "caption": "Keep the verb's ending and change the small word. Before a vowel, me, te and se become m', t' and s': je m'habille, elle s'habille.",
+          "head": [
+            "Subject",
+            "Small word",
+            "Se lever"
+          ],
+          "rows": [
+            [
+              "je",
+              "me",
+              "je me lève"
+            ],
+            [
+              "tu",
+              "te",
+              "tu te lèves"
+            ],
+            [
+              "il / elle",
+              "se",
+              "il se lève"
+            ],
+            [
+              "nous",
+              "nous",
+              "nous nous levons"
+            ],
+            [
+              "vous",
+              "vous",
+              "vous vous levez"
+            ],
+            [
+              "ils / elles",
+              "se",
+              "elles se lèvent"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -434,6 +479,41 @@
           ],
           "why": "u18-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u18-l2-v1",
+          "kind": "timeline",
+          "title": "Paul's day, by the clock",
+          "caption": "Put à before each clock time. Tap a line to hear it.",
+          "points": [
+            {
+              "label": "7 h",
+              "fr": "Je me lève tôt.",
+              "en": "I get up early."
+            },
+            {
+              "label": "8 h",
+              "fr": "Je prends le petit-déjeuner à huit heures.",
+              "en": "I have breakfast at eight o'clock."
+            },
+            {
+              "label": "12 h",
+              "fr": "Je déjeune à midi.",
+              "en": "I have lunch at noon."
+            },
+            {
+              "label": "19 h",
+              "fr": "Je dîne à sept heures.",
+              "en": "I have dinner at seven."
+            },
+            {
+              "label": "0 h",
+              "fr": "Je me couche à minuit.",
+              "en": "I go to bed at midnight."
+            }
+          ]
+        }
       ]
     },
     {
@@ -627,6 +707,40 @@
             "pas"
           ],
           "why": "u18-l3-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u18-l3-v1",
+          "kind": "table",
+          "title": "Ne … pas goes around both words",
+          "caption": "The small word stays next to the verb, so ne goes before it and pas after the verb.",
+          "head": [
+            "Yes",
+            "No"
+          ],
+          "rows": [
+            [
+              "Je me lève tôt.",
+              "Je ne me lève pas tôt."
+            ],
+            [
+              "Tu te reposes.",
+              "Tu ne te reposes pas."
+            ],
+            [
+              "Il se dépêche.",
+              "Il ne se dépêche pas."
+            ],
+            [
+              "Elle s'habille.",
+              "Elle ne s'habille pas."
+            ],
+            [
+              "Nous nous promenons.",
+              "Nous ne nous promenons pas."
+            ]
+          ]
         }
       ]
     },
@@ -836,6 +950,32 @@
             "as"
           ],
           "why": "u18-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u18-l4-v1",
+          "kind": "table",
+          "title": "Avoir or être?",
+          "caption": "Hunger and pain use avoir. Being ill or tired uses être.",
+          "head": [
+            "With avoir",
+            "With être"
+          ],
+          "rows": [
+            [
+              "J'ai faim.",
+              "Je suis malade."
+            ],
+            [
+              "J'ai mal à la tête.",
+              "Tu es fatigué ?"
+            ],
+            [
+              "Il a faim.",
+              "Elle est malade."
+            ]
+          ]
         }
       ]
     },

@@ -203,6 +203,40 @@
           ],
           "why": "u26-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u26-l1-v1",
+          "kind": "table",
+          "title": "Y takes the place of à + a place",
+          "caption": "Y goes before the verb, and between ne and the verb in a negative.",
+          "head": [
+            "With the place",
+            "With y"
+          ],
+          "rows": [
+            [
+              "Tu vas à la banque ?",
+              "Oui, j'y vais."
+            ],
+            [
+              "Nous allons à la piscine.",
+              "Nous y allons demain."
+            ],
+            [
+              "Elle est à la poste.",
+              "Elle y est."
+            ],
+            [
+              "Je vais au musée.",
+              "J'y vais."
+            ],
+            [
+              "Je ne vais pas à la boulangerie.",
+              "Je n'y vais pas."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -402,6 +436,40 @@
           ],
           "why": "u26-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u26-l2-v1",
+          "kind": "table",
+          "title": "En takes the place of some",
+          "caption": "En goes before the verb. A number or a quantity stays after the verb.",
+          "head": [
+            "With the thing",
+            "With en"
+          ],
+          "rows": [
+            [
+              "Tu veux du sucre ?",
+              "Oui, j'en veux."
+            ],
+            [
+              "Tu as des œufs ?",
+              "Oui, j'en ai six."
+            ],
+            [
+              "Nous avons du beurre.",
+              "Nous en avons."
+            ],
+            [
+              "Je veux un kilo de carottes.",
+              "J'en veux un kilo."
+            ],
+            [
+              "Tu veux des carottes ?",
+              "Non, je n'en veux pas."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -598,6 +666,46 @@
           ],
           "why": "u26-l3-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u26-l3-v1",
+          "kind": "table",
+          "title": "Which word do I need?",
+          "caption": "Look at what comes after the verb, then pick the word. It always goes before the verb.",
+          "head": [
+            "After the verb",
+            "Pronoun",
+            "Example"
+          ],
+          "rows": [
+            [
+              "le, la, les + a thing",
+              "le, la, les",
+              "Je le prends."
+            ],
+            [
+              "à + one person",
+              "lui",
+              "Je lui parle demain."
+            ],
+            [
+              "à + two people or more",
+              "leur",
+              "Je leur parle demain."
+            ],
+            [
+              "à + a place",
+              "y",
+              "Tu y vas ce soir ?"
+            ],
+            [
+              "du, de la, des, or a number",
+              "en",
+              "Oui, j'en ai un."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -771,6 +879,41 @@
             "les"
           ],
           "why": "u26-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u26-l4-v1",
+          "kind": "table",
+          "title": "Y, en and lui at the market",
+          "caption": "Each pronoun saves repeating a word from the story.",
+          "head": [
+            "From the story",
+            "It stands for",
+            "Pronoun"
+          ],
+          "rows": [
+            [
+              "Oui, j'en ai.",
+              "des fraises",
+              "en: some"
+            ],
+            [
+              "Bon, j'en prends un kilo.",
+              "des fraises",
+              "en: with a quantity"
+            ],
+            [
+              "Le marchand lui donne une salade.",
+              "à Léa",
+              "lui: to her"
+            ],
+            [
+              "Elle y va souvent le samedi.",
+              "au marché",
+              "y: there"
+            ]
+          ]
         }
       ]
     },

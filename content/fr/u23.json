@@ -210,6 +210,58 @@
           ],
           "why": "u23-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u23-l1-v1",
+          "kind": "table",
+          "title": "Making the imparfait",
+          "caption": "Take the nous form, drop -ons and add the endings. Être is the exception, with the stem ét-.",
+          "head": [
+            "Subject",
+            "Habiter",
+            "Avoir",
+            "Être"
+          ],
+          "rows": [
+            [
+              "je",
+              "j'habitais",
+              "j'avais",
+              "j'étais"
+            ],
+            [
+              "tu",
+              "tu habitais",
+              "tu avais",
+              "tu étais"
+            ],
+            [
+              "il / elle",
+              "il habitait",
+              "il avait",
+              "il était"
+            ],
+            [
+              "nous",
+              "nous habitions",
+              "nous avions",
+              "nous étions"
+            ],
+            [
+              "vous",
+              "vous habitiez",
+              "vous aviez",
+              "vous étiez"
+            ],
+            [
+              "ils / elles",
+              "ils habitaient",
+              "ils avaient",
+              "ils étaient"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -412,6 +464,36 @@
           ],
           "why": "u23-l2-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u23-l2-v1",
+          "kind": "table",
+          "title": "Again and again, or just once?",
+          "caption": "A habit takes the imparfait. One time takes the passé composé. The time word tells you which.",
+          "head": [
+            "A habit (imparfait)",
+            "Once (passé composé)"
+          ],
+          "rows": [
+            [
+              "Tous les jours, je jouais au foot.",
+              "Hier, j'ai joué au foot."
+            ],
+            [
+              "Chaque matin, je prenais un café.",
+              "Ce matin, j'ai pris un café."
+            ],
+            [
+              "Chaque été, nous allions à Lyon.",
+              "L'année dernière, nous sommes allés à Lyon."
+            ],
+            [
+              "Tous les soirs, je lisais un livre.",
+              "Hier soir, j'ai lu un livre."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -613,6 +695,51 @@
             "est"
           ],
           "why": "u23-l3-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u23-l3-v1",
+          "kind": "table",
+          "title": "Setting the scene: now and then",
+          "caption": "The words for the weather and for what there was change to the imparfait.",
+          "head": [
+            "Now",
+            "Then (imparfait)",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "il fait beau",
+              "il faisait beau",
+              "the weather was nice"
+            ],
+            [
+              "il pleut",
+              "il pleuvait",
+              "it was raining"
+            ],
+            [
+              "il neige",
+              "il neigeait",
+              "it was snowing"
+            ],
+            [
+              "il fait froid",
+              "il faisait froid",
+              "it was cold"
+            ],
+            [
+              "il y a",
+              "il y avait",
+              "there was"
+            ],
+            [
+              "c'est",
+              "c'était",
+              "it was"
+            ]
+          ]
         }
       ]
     },
@@ -821,6 +948,36 @@
             "tristes"
           ],
           "why": "u23-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u23-l4-v1",
+          "kind": "table",
+          "title": "Scene or event?",
+          "caption": "The left column paints the scene. The right column tells what happened once.",
+          "head": [
+            "The scene (imparfait)",
+            "What happened (passé composé)"
+          ],
+          "rows": [
+            [
+              "J'habitais dans un village.",
+              "Un matin, j'ai pris mon vélo."
+            ],
+            [
+              "Le village était petit et beau.",
+              "Je suis tombé de mon vélo."
+            ],
+            [
+              "Chaque jour, je jouais dans le jardin.",
+              "Nous sommes rentrés à la maison."
+            ],
+            [
+              "Ma mère était très triste.",
+              "Le soir, je me suis couché tôt."
+            ]
+          ]
         }
       ]
     },

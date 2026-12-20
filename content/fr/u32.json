@@ -198,6 +198,41 @@
           ],
           "why": "u32-l1-n2"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u32-l1-v1",
+          "kind": "timeline",
+          "title": "Checking in, step by step",
+          "caption": "Réserver takes avoir in the past: j'ai réservé, nous avons réservé.",
+          "points": [
+            {
+              "label": "Arriving",
+              "fr": "Bonjour, j'ai réservé une chambre.",
+              "en": "Hello, I have booked a room."
+            },
+            {
+              "label": "The question",
+              "fr": "Vous avez réservé ?",
+              "en": "Have you booked?"
+            },
+            {
+              "label": "The answer",
+              "fr": "Oui, nous avons réservé deux nuits.",
+              "en": "Yes, we have booked two nights."
+            },
+            {
+              "label": "The passport",
+              "fr": "Voici mon passeport.",
+              "en": "Here is my passport."
+            },
+            {
+              "label": "The key",
+              "fr": "Voici la clé de la chambre.",
+              "en": "Here is the room key."
+            }
+          ]
+        }
       ]
     },
     {
@@ -395,6 +430,44 @@
             "remboursez"
           ],
           "why": "u32-l2-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u32-l2-v1",
+          "kind": "table",
+          "title": "Saying what is wrong",
+          "caption": "Say sorry, say what is wrong, then ask politely for help.",
+          "head": [
+            "What you want to say",
+            "In French"
+          ],
+          "rows": [
+            [
+              "Something does not work",
+              "Le chauffage ne marche pas."
+            ],
+            [
+              "Something is missing",
+              "Il manque une serviette."
+            ],
+            [
+              "There is not enough of something",
+              "Il manque du sucre."
+            ],
+            [
+              "There is a problem",
+              "Il y a un problème, madame."
+            ],
+            [
+              "Sorry (a man / a woman)",
+              "Je suis désolé. / Je suis désolée."
+            ],
+            [
+              "Asking for your money back",
+              "Pourriez-vous me rembourser ?"
+            ]
+          ]
         }
       ]
     },
@@ -595,6 +668,41 @@
             "eu"
           ],
           "why": "u32-l3-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u32-l3-v1",
+          "kind": "timeline",
+          "title": "Last summer, and what comes next",
+          "caption": "The past events use the passé composé, the scene uses the imparfait, and the plan uses aller + verb.",
+          "points": [
+            {
+              "label": "Last summer",
+              "fr": "L'été dernier, je suis allé à la plage.",
+              "en": "Last summer, I went to the beach."
+            },
+            {
+              "label": "The scene",
+              "fr": "Il y avait du soleil.",
+              "en": "It was sunny."
+            },
+            {
+              "label": "One day",
+              "fr": "Nous avons visité un vieux monument.",
+              "en": "We visited an old monument."
+            },
+            {
+              "label": "Another day",
+              "fr": "On a fait une excursion à vélo.",
+              "en": "We went on a day trip by bike."
+            },
+            {
+              "label": "Tomorrow",
+              "fr": "Demain, je vais nager.",
+              "en": "Tomorrow, I'm going to swim."
+            }
+          ]
         }
       ]
     },
@@ -801,6 +909,36 @@
             "avons"
           ],
           "why": "u32-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u32-l4-v1",
+          "kind": "table",
+          "title": "The Brittany story: scene and events",
+          "caption": "Habits and the scene take the imparfait. Things that happened once take the passé composé.",
+          "head": [
+            "Scene or habit (imparfait)",
+            "Once (passé composé)"
+          ],
+          "rows": [
+            [
+              "Il faisait beau tous les jours.",
+              "L'été dernier, nous sommes allés en Bretagne."
+            ],
+            [
+              "Le matin, nous allions à la plage.",
+              "Nous avons dormi sous une tente près de la côte."
+            ],
+            [
+              "Le midi, nous mangions près de la tente.",
+              "Un jour, nous avons fait un pique-nique."
+            ],
+            [
+              "Le soir, il y avait du vent.",
+              "Mon frère a pris un bateau."
+            ]
+          ]
         }
       ]
     },

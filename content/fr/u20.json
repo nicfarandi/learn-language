@@ -227,6 +227,51 @@
           ],
           "why": "u20-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u20-l1-v1",
+          "kind": "table",
+          "title": "The passé composé: avoir plus a past form",
+          "caption": "Only avoir changes. The past form of an -er verb ends in -é and stays the same.",
+          "head": [
+            "Subject",
+            "Passé composé",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "je",
+              "j'ai mangé",
+              "I ate"
+            ],
+            [
+              "tu",
+              "tu as parlé",
+              "you spoke"
+            ],
+            [
+              "il / elle",
+              "il a travaillé",
+              "he worked"
+            ],
+            [
+              "nous",
+              "nous avons habité",
+              "we lived"
+            ],
+            [
+              "vous",
+              "vous avez écouté",
+              "you listened"
+            ],
+            [
+              "ils / elles",
+              "ils ont regardé",
+              "they watched"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -446,6 +491,56 @@
           ],
           "why": "u20-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u20-l2-v1",
+          "kind": "table",
+          "title": "From the infinitive to the past form",
+          "caption": "-er becomes -é, -ir becomes -i, -re becomes -u. The helper is still avoir.",
+          "head": [
+            "Infinitive",
+            "Past form",
+            "Passé composé"
+          ],
+          "rows": [
+            [
+              "parler",
+              "parlé",
+              "j'ai parlé"
+            ],
+            [
+              "finir",
+              "fini",
+              "j'ai fini"
+            ],
+            [
+              "choisir",
+              "choisi",
+              "j'ai choisi"
+            ],
+            [
+              "attendre",
+              "attendu",
+              "j'ai attendu"
+            ],
+            [
+              "vendre",
+              "vendu",
+              "j'ai vendu"
+            ],
+            [
+              "répondre",
+              "répondu",
+              "j'ai répondu"
+            ],
+            [
+              "entendre",
+              "entendu",
+              "j'ai entendu"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -659,6 +754,61 @@
           ],
           "why": "u20-l3-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u20-l3-v1",
+          "kind": "table",
+          "title": "Irregular past forms",
+          "caption": "Learn each verb with its past form. All of them still take avoir.",
+          "head": [
+            "Infinitive",
+            "Past form",
+            "Example"
+          ],
+          "rows": [
+            [
+              "faire",
+              "fait",
+              "j'ai fait"
+            ],
+            [
+              "prendre",
+              "pris",
+              "j'ai pris"
+            ],
+            [
+              "boire",
+              "bu",
+              "j'ai bu"
+            ],
+            [
+              "mettre",
+              "mis",
+              "j'ai mis"
+            ],
+            [
+              "voir",
+              "vu",
+              "j'ai vu"
+            ],
+            [
+              "écrire",
+              "écrit",
+              "j'ai écrit"
+            ],
+            [
+              "lire",
+              "lu",
+              "j'ai lu"
+            ],
+            [
+              "être",
+              "été",
+              "j'ai été"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -870,6 +1020,41 @@
             "eu"
           ],
           "why": "u20-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u20-l4-v1",
+          "kind": "timeline",
+          "title": "My weekend, in order",
+          "caption": "Each line is one finished action: avoir plus a past form.",
+          "points": [
+            {
+              "label": "Samedi",
+              "fr": "Samedi, j'ai fait les courses.",
+              "en": "On Saturday, I did the shopping."
+            },
+            {
+              "label": "Samedi soir",
+              "fr": "Samedi soir, j'ai vu un film.",
+              "en": "On Saturday evening, I saw a film."
+            },
+            {
+              "label": "Dimanche matin",
+              "fr": "Dimanche matin, j'ai écrit une lettre à mon ami.",
+              "en": "On Sunday morning, I wrote a letter to my friend."
+            },
+            {
+              "label": "L'après-midi",
+              "fr": "L'après-midi, j'ai lu un livre.",
+              "en": "In the afternoon, I read a book."
+            },
+            {
+              "label": "Le soir",
+              "fr": "Le soir, j'ai mangé avec ma sœur.",
+              "en": "In the evening, I ate with my sister."
+            }
+          ]
         }
       ]
     },

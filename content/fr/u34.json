@@ -214,6 +214,41 @@
           ],
           "why": "u34-l1-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u34-l1-v1",
+          "kind": "timeline",
+          "title": "Past, present and future on one line",
+          "caption": "From long ago to tomorrow. The label shows the tense of each line.",
+          "points": [
+            {
+              "label": "Long ago (imparfait)",
+              "fr": "Quand j'étais petit, je jouais au foot.",
+              "en": "When I was little, I used to play football."
+            },
+            {
+              "label": "Yesterday (passé composé)",
+              "fr": "Hier, j'ai mangé une pomme.",
+              "en": "Yesterday, I ate an apple."
+            },
+            {
+              "label": "Now (présent)",
+              "fr": "Maintenant, je mange.",
+              "en": "Now, I'm eating."
+            },
+            {
+              "label": "In a little while (je vais)",
+              "fr": "Tout à l'heure, je vais manger.",
+              "en": "In a little while, I'm going to eat."
+            },
+            {
+              "label": "Tomorrow (futur)",
+              "fr": "Demain, je partirai en train.",
+              "en": "Tomorrow, I will leave by train."
+            }
+          ]
+        }
       ]
     },
     {
@@ -420,6 +455,46 @@
           ],
           "why": "u34-l2-n1"
         }
+      ],
+      "visuals": [
+        {
+          "id": "u34-l2-v1",
+          "kind": "table",
+          "title": "All the pronouns in one table",
+          "caption": "Every one of them goes before the verb.",
+          "head": [
+            "It replaces",
+            "Pronoun",
+            "Example"
+          ],
+          "rows": [
+            [
+              "le, la + a noun",
+              "le, la",
+              "Je le vois ce soir."
+            ],
+            [
+              "à + one person",
+              "lui",
+              "Je lui donne le cadeau."
+            ],
+            [
+              "à + people",
+              "leur",
+              "Il leur téléphone."
+            ],
+            [
+              "à + a place",
+              "y",
+              "Oui, j'y vais."
+            ],
+            [
+              "du, de la, des, or a number",
+              "en",
+              "J'en ai deux."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -619,6 +694,46 @@
             "fait"
           ],
           "why": "u34-l3-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u34-l3-v1",
+          "kind": "timeline",
+          "title": "A day out, in order",
+          "caption": "The scene is in the imparfait. Each event, linked by d'abord, ensuite, puis and enfin, is in the passé composé.",
+          "points": [
+            {
+              "label": "The scene",
+              "fr": "C'était samedi. Il faisait beau.",
+              "en": "It was Saturday. The weather was nice."
+            },
+            {
+              "label": "The outing",
+              "fr": "Nous sommes allés au parc.",
+              "en": "We went to the park."
+            },
+            {
+              "label": "d'abord",
+              "fr": "D'abord, nous avons acheté un gâteau.",
+              "en": "First, we bought a cake."
+            },
+            {
+              "label": "ensuite",
+              "fr": "Ensuite, on a fait une promenade.",
+              "en": "Then we went for a walk."
+            },
+            {
+              "label": "puis",
+              "fr": "Puis, Léa a eu une surprise.",
+              "en": "Then Léa had a surprise."
+            },
+            {
+              "label": "enfin",
+              "fr": "Enfin, nous sommes rentrés.",
+              "en": "Finally, we went home."
+            }
+          ]
         }
       ]
     },
@@ -822,6 +937,46 @@
             "avais"
           ],
           "why": "u34-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u34-l4-v1",
+          "kind": "table",
+          "title": "The time word picks the tense",
+          "caption": "Find the time word first, then choose the tense.",
+          "head": [
+            "Time word",
+            "Tense",
+            "Example"
+          ],
+          "rows": [
+            [
+              "hier",
+              "passé composé",
+              "J'ai fait une réservation hier."
+            ],
+            [
+              "ce matin",
+              "passé composé",
+              "J'ai lu un e-mail ce matin."
+            ],
+            [
+              "d'habitude",
+              "imparfait",
+              "D'habitude, nous mangions à la maison."
+            ],
+            [
+              "tout à l'heure",
+              "je vais + verb",
+              "Tout à l'heure, je vais manger."
+            ],
+            [
+              "demain",
+              "futur",
+              "Demain, je partirai en train."
+            ]
+          ]
         }
       ]
     },
