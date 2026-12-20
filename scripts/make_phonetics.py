@@ -18,7 +18,7 @@ OUT = os.path.join(ROOT, 'content', 'fr', 'phonetics.json')
 OVERRIDES = {}
 
 # English loanwords espeak reads in English: respelled so it reads them the French way.
-RESPELL = {'dos': 'dô', 'week-end': 'ouikènde', 'foot': 'foute', 'pull': 'pule', 'sport': 'spore', 'tennis': 'ténisse', 'sandwich': 'sandouitch'}
+RESPELL = {'dos': 'dô', "qu'hier": 'kièr', 'e-mail': 'imèle', 'week-end': 'ouikènde', 'foot': 'foute', 'pull': 'pule', 'sport': 'spore', 'tennis': 'ténisse', 'sandwich': 'sandouitch'}
 
 
 # Words after which the "z" liaison is required. espeak also links after verbs and plural nouns
