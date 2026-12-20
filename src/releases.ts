@@ -3,6 +3,15 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.21.0',
+    released: '2026-12-21 01:50',
+    title: "B2: units 59–61",
+    notes: [
+      "Pour que, avant que and à moins que; the past subjunctive; reported speech with tense shifts.",
+      "Organise Vallonsec's festival with the committee, throw Basile a surprise party, and follow a witness when the takings go missing.",
+    ],
+  },
+  {
     version: '0.20.0',
     released: '2026-12-21 01:40',
     title: "B2 begins: units 56–58",

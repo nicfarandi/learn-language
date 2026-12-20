@@ -18,9 +18,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **B2** (Stage 6)
 
-- [ ] Unit 59: So that, before
-- [ ] Unit 60: Past subjunctive
-- [ ] Unit 61: He said he would
 - [ ] Unit 62: Which, to which
 - [ ] Unit 63: Agreement
 - [ ] Unit 64: Highlighting
@@ -109,6 +106,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 61: He said he would — sequence of tenses, la veille / le lendemain, reporting verbs; story Le témoin
+- [x] Unit 60: Past subjunctive — forms, feelings about the past, wishes; Basile's surprise party
+- [x] Unit 59: So that, before — conjunctions + subjunctive; organising the festival
 - [x] Unit 58: By the time — futur antérieur, dès que / une fois que, deadlines; planning a wedding
 - [x] Unit 57: Had I known — past conditional, si + plus-que-parfait, regrets and reproaches; poem Si j'avais su
 - [x] Unit 56: Back to the past — biographies, mixing past tenses, history words, dates; Marie Curie

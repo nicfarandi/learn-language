@@ -1,0 +1,1814 @@
+{
+  "id": "u61",
+  "number": 61,
+  "title": "He said he would",
+  "summary": "Report what people said in the past with the right tense shifts (il a dit qu'il viendrait), move time words (ce jour-là, le surlendemain), pick precise reporting verbs and follow a witness statement, when the festival's cash box goes missing.",
+  "canDo": [
+    "I can report what someone said in the past, moving the present to the imparfait, the passé composé to the plus-que-parfait and the future to the conditional.",
+    "I can change time words in reported speech: ce jour-là, l'avant-veille, la semaine suivante.",
+    "I can choose a precise reporting verb such as nier, assurer, révéler, se vanter or répliquer.",
+    "I can understand and give a simple witness statement, and report the questions I was asked."
+  ],
+  "lessons": [
+    {
+      "id": "u61-l1",
+      "title": "Sequence of tenses",
+      "goal": "I can report in the past what someone said, moving each tense back one step.",
+      "notes": [
+        {
+          "id": "u61-l1-n1",
+          "title": "Il a dit que: the tense moves back",
+          "body": "In unit 49 the reporting verb was in the present (*il dit que*) and nothing changed. When it is in the past (*il a dit, elle a expliqué*), the reported verb moves back one step. The **present** becomes the **imparfait**: « Je suis fatigué » → *il a dit qu'il était fatigué*. The **passé composé** becomes the **plus-que-parfait**: « J'ai perdu mes clés » → *elle a expliqué qu'elle avait perdu ses clés*.",
+          "examples": [
+            {
+              "fr": "« Je suis fatigué. » → Hugo a dit qu'il était fatigué.",
+              "en": "\"I'm tired.\" → Hugo said he was tired."
+            },
+            {
+              "fr": "« J'ai perdu mes clés. » → Léa a expliqué qu'elle avait perdu ses clés.",
+              "en": "\"I've lost my keys.\" → Léa explained that she had lost her keys."
+            },
+            {
+              "fr": "« Nous habitons ici. » → Ils ont dit qu'ils habitaient là.",
+              "en": "\"We live here.\" → They said they lived there."
+            }
+          ]
+        },
+        {
+          "id": "u61-l1-n2",
+          "title": "The future becomes the conditional",
+          "body": "The **future** becomes the **conditional**: « Je viendrai » → *il a dit qu'il viendrait* (he said he would come). The **futur antérieur** becomes the **past conditional**: « J'aurai fini » → *elle a promis qu'elle aurait fini*. *Aller* + infinitive moves to the imparfait: *il a dit qu'il allait appeler*.",
+          "examples": [
+            {
+              "fr": "« Je viendrai demain. » → Basile a dit qu'il viendrait le lendemain.",
+              "en": "\"I'll come tomorrow.\" → Basile said he would come the next day."
+            },
+            {
+              "fr": "« J'aurai fini avant midi. » → Elle a promis qu'elle aurait fini avant midi.",
+              "en": "\"I'll have finished before noon.\" → She promised she would have finished before noon."
+            },
+            {
+              "fr": "« Je vais appeler la mairie. » → Hugo a dit qu'il allait appeler la mairie.",
+              "en": "\"I'm going to call the town hall.\" → Hugo said he was going to call the town hall."
+            }
+          ],
+          "more": "The conditional also reports news that is not confirmed, as in the press: selon la rumeur, Basile serait millionnaire (Basile is said to be a millionaire)."
+        },
+        {
+          "id": "u61-l1-n3",
+          "title": "What doesn't move",
+          "body": "The **imparfait**, the **plus-que-parfait**, the **conditional** and the **subjunctive** stay as they are. An order becomes **de** + infinitive: « Viens à huit heures ! » → *elle m'a dit de venir à huit heures*.",
+          "examples": [
+            {
+              "fr": "« Il faisait froid. » → Elle a dit qu'il faisait froid.",
+              "en": "\"It was cold.\" → She said it was cold."
+            },
+            {
+              "fr": "« Je voudrais un café. » → Il a dit qu'il voudrait un café.",
+              "en": "\"I'd like a coffee.\" → He said he would like a coffee."
+            },
+            {
+              "fr": "« Viens à huit heures ! » → Elle m'a dit de venir à huit heures.",
+              "en": "\"Come at eight!\" → She told me to come at eight."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u61-l1-w1",
+          "fr": "le bruit court que",
+          "en": "rumour has it that",
+          "tip": "Le bruit court que le café va fermer."
+        },
+        {
+          "id": "u61-l1-w2",
+          "fr": "il paraît que",
+          "en": "apparently, they say that",
+          "tip": "Il paraît que tu déménages ?"
+        },
+        {
+          "id": "u61-l1-w3",
+          "fr": "se répandre",
+          "en": "to spread (news, a rumour)",
+          "tip": "La nouvelle s'est répandue très vite."
+        },
+        {
+          "id": "u61-l1-w4",
+          "fr": "le ragot",
+          "en": "malicious gossip, tittle-tattle",
+          "tip": "Usually plural: des ragots. Ruder than un potin."
+        },
+        {
+          "id": "u61-l1-w5",
+          "fr": "colporter",
+          "en": "to spread, to peddle (rumours)",
+          "tip": "Colporter des ragots."
+        },
+        {
+          "id": "u61-l1-w6",
+          "fr": "infondé(e)",
+          "en": "unfounded, groundless",
+          "tip": "Une rumeur infondée."
+        },
+        {
+          "id": "u61-l1-w7",
+          "fr": "démentir",
+          "en": "to deny (officially)",
+          "tip": "Like mentir: elle dément, ils démentent."
+        },
+        {
+          "id": "u61-l1-w8",
+          "fr": "le démenti",
+          "en": "official denial",
+          "tip": "Publier un démenti."
+        },
+        {
+          "id": "u61-l1-w9",
+          "fr": "officiel(le)",
+          "en": "official",
+          "tip": "Une annonce officielle."
+        },
+        {
+          "id": "u61-l1-w10",
+          "fr": "confidentiel(le)",
+          "en": "confidential",
+          "tip": "Ce document est confidentiel."
+        },
+        {
+          "id": "u61-l1-w11",
+          "fr": "de source sûre",
+          "en": "from a reliable source",
+          "tip": "Je le sais de source sûre."
+        },
+        {
+          "id": "u61-l1-w12",
+          "fr": "tenir de",
+          "en": "to have heard (something) from",
+          "tip": "Je le tiens de Basile = Basile told me."
+        },
+        {
+          "id": "u61-l1-w13",
+          "fr": "à en croire",
+          "en": "if we are to believe",
+          "tip": "À en croire Léa, tout va bien."
+        },
+        {
+          "id": "u61-l1-w14",
+          "fr": "soi-disant",
+          "en": "so-called, supposedly",
+          "tip": "Never changes: une soi-disant experte."
+        },
+        {
+          "id": "u61-l1-w15",
+          "fr": "la commère",
+          "en": "gossip, busybody",
+          "tip": "A person who spreads gossip. Always feminine."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u61-l1-s1",
+          "fr": "Hugo a dit qu'il était fatigué.",
+          "en": "Hugo said he was tired.",
+          "note": "u61-l1-n1"
+        },
+        {
+          "id": "u61-l1-s2",
+          "fr": "Léa a expliqué qu'elle avait perdu ses clés.",
+          "en": "Léa explained that she had lost her keys.",
+          "note": "u61-l1-n1"
+        },
+        {
+          "id": "u61-l1-s3",
+          "fr": "Basile a dit qu'il viendrait le lendemain.",
+          "en": "Basile said he would come the next day.",
+          "note": "u61-l1-n2"
+        },
+        {
+          "id": "u61-l1-s4",
+          "fr": "Hugo a dit qu'il allait appeler la mairie.",
+          "en": "Hugo said he was going to call the town hall.",
+          "note": "u61-l1-n2"
+        },
+        {
+          "id": "u61-l1-s5",
+          "fr": "Elle a promis qu'elle aurait fini avant midi.",
+          "en": "She promised she would have finished before noon.",
+          "note": "u61-l1-n2"
+        },
+        {
+          "id": "u61-l1-s6",
+          "fr": "Elle m'a dit de venir à huit heures.",
+          "en": "She told me to come at eight.",
+          "note": "u61-l1-n3"
+        },
+        {
+          "id": "u61-l1-s7",
+          "fr": "Le bruit courait que la boulangerie allait fermer.",
+          "en": "Rumour had it that the bakery was going to close.",
+          "note": "u61-l1-n2"
+        },
+        {
+          "id": "u61-l1-s8",
+          "fr": "La mairie a démenti la rumeur : le marché du samedi ne disparaîtra pas.",
+          "en": "The town hall has denied the rumour: the Saturday market won't disappear."
+        },
+        {
+          "id": "u61-l1-s9",
+          "fr": "Je le tiens de Capucine, qui le tient de sa voisine.",
+          "en": "I heard it from Capucine, who heard it from her neighbour."
+        },
+        {
+          "id": "u61-l1-s10",
+          "fr": "À en croire les commères, Basile serait millionnaire.",
+          "en": "If the gossips are to be believed, Basile is a millionaire.",
+          "note": "u61-l1-n2"
+        },
+        {
+          "id": "u61-l1-s11",
+          "fr": "Cette rumeur est infondée, mais elle s'est répandue très vite.",
+          "en": "This rumour is groundless, but it spread very fast."
+        },
+        {
+          "id": "u61-l1-s12",
+          "fr": "Les commères colportent des ragots sur tout le monde.",
+          "en": "The gossips spread rumours about everyone."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u61-l1-g1",
+          "prompt": "« Je suis fatigué. » → Hugo a dit qu'il ___ fatigué.",
+          "en": "Hugo said he was tired.",
+          "answer": "était",
+          "options": [
+            "était",
+            "soit",
+            "être"
+          ],
+          "why": "u61-l1-n1"
+        },
+        {
+          "id": "u61-l1-g2",
+          "prompt": "Léa a expliqué qu'elle ___ perdu ses clés.",
+          "en": "Léa explained that she had lost her keys.",
+          "answer": "avait",
+          "options": [
+            "avait",
+            "ait",
+            "était"
+          ],
+          "why": "u61-l1-n1"
+        },
+        {
+          "id": "u61-l1-g3",
+          "prompt": "Basile a dit qu'il ___ le lendemain.",
+          "en": "Basile said he would come the next day.",
+          "answer": "viendrait",
+          "options": [
+            "viendrait",
+            "vienne",
+            "viendrai"
+          ],
+          "why": "u61-l1-n2"
+        },
+        {
+          "id": "u61-l1-g4",
+          "prompt": "Hugo a dit qu'il ___ appeler la mairie.",
+          "en": "Hugo said he was going to call the town hall.",
+          "answer": "allait",
+          "options": [
+            "allait",
+            "aille",
+            "aller"
+          ],
+          "why": "u61-l1-n2"
+        },
+        {
+          "id": "u61-l1-g5",
+          "prompt": "Elle m'a dit ___ venir à huit heures.",
+          "en": "She told me to come at eight.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "à"
+          ],
+          "why": "u61-l1-n3"
+        },
+        {
+          "id": "u61-l1-g6",
+          "prompt": "La mairie a ___ la rumeur.",
+          "en": "The town hall has denied the rumour.",
+          "answer": "démenti",
+          "options": [
+            "démenti",
+            "démentir",
+            "démentie"
+          ],
+          "why": "u61-l1-n2"
+        },
+        {
+          "id": "u61-l1-g7",
+          "prompt": "Je le tiens ___ Capucine.",
+          "en": "I heard it from Capucine.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "par"
+          ],
+          "why": "u61-l1-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u61-l1-v1",
+          "kind": "table",
+          "title": "Tense shifts after a past reporting verb",
+          "caption": "After il a dit que, each tense moves one step back into the past.",
+          "head": [
+            "He says",
+            "He said that…",
+            "Tense change"
+          ],
+          "rows": [
+            [
+              "« Je suis prêt. »",
+              "il était prêt",
+              "present → imparfait"
+            ],
+            [
+              "« J'ai fini. »",
+              "il avait fini",
+              "passé composé → plus-que-parfait"
+            ],
+            [
+              "« Je viendrai. »",
+              "il viendrait",
+              "future → conditional"
+            ],
+            [
+              "« J'aurai fini. »",
+              "il aurait fini",
+              "futur antérieur → past conditional"
+            ],
+            [
+              "« Je vais partir. »",
+              "il allait partir",
+              "aller + infinitive → imparfait"
+            ],
+            [
+              "« Je partais. »",
+              "il partait",
+              "imparfait: no change"
+            ],
+            [
+              "« Viens ! »",
+              "de venir",
+              "order → de + infinitive"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u61-l2",
+      "title": "Time words that shift",
+      "goal": "I can change time words when I report in the past: ce jour-là, l'avant-veille, le surlendemain, la semaine suivante.",
+      "notes": [
+        {
+          "id": "u61-l2-n1",
+          "title": "Here and now become there and then",
+          "body": "When you report later what someone said, words that point to *now* change. *Aujourd'hui* becomes **ce jour-là**, *hier* becomes *la veille*, *demain* becomes *le lendemain*, *maintenant* becomes *à ce moment-là*, and *ici* becomes *là*. You already know *la veille* and *le lendemain*.",
+          "examples": [
+            {
+              "fr": "« Je pars aujourd'hui. » → Il a dit qu'il partait ce jour-là.",
+              "en": "\"I'm leaving today.\" → He said he was leaving that day."
+            },
+            {
+              "fr": "« Je suis arrivée hier. » → Elle a dit qu'elle était arrivée la veille.",
+              "en": "\"I arrived yesterday.\" → She said she had arrived the day before."
+            },
+            {
+              "fr": "« Je reviens ici demain. » → Il a dit qu'il revenait là le lendemain.",
+              "en": "\"I'm coming back here tomorrow.\" → He said he was coming back there the next day."
+            }
+          ]
+        },
+        {
+          "id": "u61-l2-n2",
+          "title": "Two days, a week, a year",
+          "body": "*Avant-hier* becomes **l'avant-veille** (two days before) and *après-demain* becomes **le surlendemain** (two days after). *La semaine dernière* becomes **la semaine précédente** (or *d'avant*), and *la semaine prochaine* becomes **la semaine suivante**. *Il y a deux jours* becomes **deux jours plus tôt**, and *dans deux jours* becomes *deux jours plus tard*.",
+          "examples": [
+            {
+              "fr": "« Je l'ai vu avant-hier. » → Il a dit qu'il l'avait vu l'avant-veille.",
+              "en": "\"I saw him the day before yesterday.\" → He said he had seen him two days before."
+            },
+            {
+              "fr": "« Je partirai après-demain. » → Elle a dit qu'elle partirait le surlendemain.",
+              "en": "\"I'll leave the day after tomorrow.\" → She said she would leave two days later."
+            },
+            {
+              "fr": "« La semaine prochaine, je serai à Lyon. » → Plume a dit que la semaine suivante, elle serait à Lyon.",
+              "en": "\"Next week I'll be in Lyon.\" → Plume said that the following week she would be in Lyon."
+            }
+          ]
+        },
+        {
+          "id": "u61-l2-n3",
+          "title": "Ce soir-là, cette année-là",
+          "body": "Add **-là** to a time noun to point back to a moment in the past: *ce soir-là* (that evening), *ce matin-là*, *cette année-là*. Use *ce* for a masculine noun and *cette* for a feminine one.",
+          "examples": [
+            {
+              "fr": "Ce soir-là, il pleuvait sur Vallonsec.",
+              "en": "That evening, it was raining on Vallonsec."
+            },
+            {
+              "fr": "Cette année-là, Basile a ouvert sa boulangerie.",
+              "en": "That year, Basile opened his bakery."
+            },
+            {
+              "fr": "Ce matin-là, personne ne se doutait de rien.",
+              "en": "That morning, nobody suspected a thing."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u61-l2-w1",
+          "fr": "ce jour-là",
+          "en": "that day",
+          "tip": "Reported form of aujourd'hui."
+        },
+        {
+          "id": "u61-l2-w2",
+          "fr": "ce soir-là",
+          "en": "that evening",
+          "tip": "Reported form of ce soir."
+        },
+        {
+          "id": "u61-l2-w3",
+          "fr": "ce matin-là",
+          "en": "that morning",
+          "tip": "Reported form of ce matin."
+        },
+        {
+          "id": "u61-l2-w4",
+          "fr": "cette année-là",
+          "en": "that year",
+          "tip": "Reported form of cette année."
+        },
+        {
+          "id": "u61-l2-w5",
+          "fr": "l'avant-veille",
+          "en": "two days before",
+          "tip": "Feminine. Reported form of avant-hier."
+        },
+        {
+          "id": "u61-l2-w6",
+          "fr": "le surlendemain",
+          "en": "two days later, two days after",
+          "tip": "Reported form of après-demain."
+        },
+        {
+          "id": "u61-l2-w7",
+          "fr": "précédent(e)",
+          "en": "previous, before",
+          "tip": "La semaine précédente = the week before."
+        },
+        {
+          "id": "u61-l2-w8",
+          "fr": "suivant(e)",
+          "en": "following, next",
+          "tip": "La semaine suivante = the following week."
+        },
+        {
+          "id": "u61-l2-w9",
+          "fr": "plus tôt",
+          "en": "earlier",
+          "tip": "Deux jours plus tôt = two days earlier."
+        },
+        {
+          "id": "u61-l2-w10",
+          "fr": "la veille au soir",
+          "en": "the evening before",
+          "tip": "Reported form of hier soir."
+        },
+        {
+          "id": "u61-l2-w11",
+          "fr": "le lendemain matin",
+          "en": "the next morning",
+          "tip": "Reported form of demain matin."
+        },
+        {
+          "id": "u61-l2-w12",
+          "fr": "le jour même",
+          "en": "the same day",
+          "tip": "Il a appelé le jour même = he called that very day."
+        },
+        {
+          "id": "u61-l2-w13",
+          "fr": "au même moment",
+          "en": "at the same time, just then",
+          "tip": "Au même moment, le téléphone a sonné."
+        },
+        {
+          "id": "u61-l2-w14",
+          "fr": "d'avant",
+          "en": "before, previous (informal)",
+          "tip": "La semaine d'avant = the week before."
+        },
+        {
+          "id": "u61-l2-w15",
+          "fr": "entre-temps",
+          "en": "meanwhile, in the meantime",
+          "tip": "With a hyphen. Entre-temps, il avait plu."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u61-l2-s1",
+          "fr": "Il a dit qu'il partait ce jour-là.",
+          "en": "He said he was leaving that day.",
+          "note": "u61-l2-n1"
+        },
+        {
+          "id": "u61-l2-s2",
+          "fr": "Elle a dit qu'elle était arrivée la veille.",
+          "en": "She said she had arrived the day before.",
+          "note": "u61-l2-n1"
+        },
+        {
+          "id": "u61-l2-s3",
+          "fr": "Il a dit qu'il l'avait vu l'avant-veille.",
+          "en": "He said he had seen him two days before.",
+          "note": "u61-l2-n2"
+        },
+        {
+          "id": "u61-l2-s4",
+          "fr": "Elle a dit qu'elle partirait le surlendemain.",
+          "en": "She said she would leave two days later.",
+          "note": "u61-l2-n2"
+        },
+        {
+          "id": "u61-l2-s5",
+          "fr": "Plume a dit que la semaine suivante, elle serait à Lyon.",
+          "en": "Plume said that the following week she would be in Lyon.",
+          "note": "u61-l2-n2"
+        },
+        {
+          "id": "u61-l2-s6",
+          "fr": "La réunion avait eu lieu deux jours plus tôt.",
+          "en": "The meeting had taken place two days earlier.",
+          "note": "u61-l2-n2"
+        },
+        {
+          "id": "u61-l2-s7",
+          "fr": "Ce soir-là, il pleuvait sur Vallonsec.",
+          "en": "That evening, it was raining on Vallonsec.",
+          "note": "u61-l2-n3"
+        },
+        {
+          "id": "u61-l2-s8",
+          "fr": "Cette année-là, Basile a ouvert sa boulangerie.",
+          "en": "That year, Basile opened his bakery.",
+          "note": "u61-l2-n3"
+        },
+        {
+          "id": "u61-l2-s9",
+          "fr": "Il a précisé qu'il avait mal dormi la veille au soir.",
+          "en": "He said he had slept badly the evening before.",
+          "note": "u61-l2-n1"
+        },
+        {
+          "id": "u61-l2-s10",
+          "fr": "Le lendemain matin, tout le monde en parlait.",
+          "en": "The next morning, everyone was talking about it."
+        },
+        {
+          "id": "u61-l2-s11",
+          "fr": "Hugo a appelé le jour même pour s'excuser.",
+          "en": "Hugo called that very day to apologise."
+        },
+        {
+          "id": "u61-l2-s12",
+          "fr": "Entre-temps, la rumeur avait fait le tour de la ville.",
+          "en": "In the meantime, the rumour had gone all round the town."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u61-l2-g1",
+          "prompt": "Il a dit qu'il partait ce ___-là.",
+          "en": "He said he was leaving that day.",
+          "answer": "jour",
+          "options": [
+            "jour",
+            "journée",
+            "jours"
+          ],
+          "why": "u61-l2-n1"
+        },
+        {
+          "id": "u61-l2-g2",
+          "prompt": "Elle a dit qu'elle ___ le surlendemain.",
+          "en": "She said she would leave two days later.",
+          "answer": "partirait",
+          "options": [
+            "partirait",
+            "parte",
+            "partirai"
+          ],
+          "why": "u61-l2-n2"
+        },
+        {
+          "id": "u61-l2-g3",
+          "prompt": "Il a dit qu'il l'avait vu l'___.",
+          "en": "He said he had seen him two days before.",
+          "answer": "avant-veille",
+          "options": [
+            "avant-veille",
+            "avant-hier",
+            "veille-avant"
+          ],
+          "why": "u61-l2-n2"
+        },
+        {
+          "id": "u61-l2-g4",
+          "prompt": "Plume a dit que la semaine ___, elle serait à Lyon.",
+          "en": "Plume said that the following week she would be in Lyon.",
+          "answer": "suivante",
+          "options": [
+            "suivante",
+            "suivant",
+            "prochain"
+          ],
+          "why": "u61-l2-n2"
+        },
+        {
+          "id": "u61-l2-g5",
+          "prompt": "___ soir-là, il pleuvait sur Vallonsec.",
+          "en": "That evening, it was raining on Vallonsec.",
+          "answer": "Ce",
+          "options": [
+            "Ce",
+            "Cette",
+            "Cet"
+          ],
+          "why": "u61-l2-n3"
+        },
+        {
+          "id": "u61-l2-g6",
+          "prompt": "Cette ___-là, Basile a ouvert sa boulangerie.",
+          "en": "That year, Basile opened his bakery.",
+          "answer": "année",
+          "options": [
+            "année",
+            "an",
+            "ans"
+          ],
+          "why": "u61-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u61-l2-v1",
+          "kind": "table",
+          "title": "Time words in reported speech",
+          "caption": "When you report later, words that point to now change.",
+          "head": [
+            "Said at the time",
+            "Reported later"
+          ],
+          "rows": [
+            [
+              "aujourd'hui",
+              "ce jour-là"
+            ],
+            [
+              "hier",
+              "la veille"
+            ],
+            [
+              "avant-hier",
+              "l'avant-veille"
+            ],
+            [
+              "demain",
+              "le lendemain"
+            ],
+            [
+              "après-demain",
+              "le surlendemain"
+            ],
+            [
+              "la semaine dernière",
+              "la semaine précédente"
+            ],
+            [
+              "la semaine prochaine",
+              "la semaine suivante"
+            ],
+            [
+              "il y a deux jours",
+              "deux jours plus tôt"
+            ],
+            [
+              "maintenant",
+              "à ce moment-là"
+            ],
+            [
+              "ici",
+              "là"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u61-l3",
+      "title": "Reporting verbs",
+      "goal": "I can choose a reporting verb that shows how something was said: assurer, nier, révéler, se vanter, répliquer.",
+      "notes": [
+        {
+          "id": "u61-l3-n1",
+          "title": "Choosing a precise verb",
+          "body": "**Dire** is neutral. Other verbs add the speaker's attitude: **assurer** (to assure), **révéler** (to reveal), **soutenir** (to maintain firmly), **nier** (to deny). Most take *que* + indicative, with the usual tense shifts. **Nier** is often followed by an infinitive, with no *de*: *il a nié avoir pris l'argent*.",
+          "examples": [
+            {
+              "fr": "Il a assuré qu'il n'avait rien vu.",
+              "en": "He assured us that he had seen nothing."
+            },
+            {
+              "fr": "Le maire a révélé que le festival avait attiré trois mille personnes.",
+              "en": "The mayor revealed that the festival had drawn three thousand people."
+            },
+            {
+              "fr": "Le jeune homme a nié avoir pris l'argent.",
+              "en": "The young man denied taking the money."
+            }
+          ]
+        },
+        {
+          "id": "u61-l3-n2",
+          "title": "After a quote: a répliqué Hugo",
+          "body": "After a quotation, French puts the verb before the subject: *« C'est faux ! » a répliqué Hugo*. With a pronoun, add a hyphen, and *-t-* between two vowels: *a-t-il répliqué*. Verbs with *se* keep être: *« Quelle surprise ! » s'est exclamée Léa*.",
+          "examples": [
+            {
+              "fr": "« C'est faux ! » a répliqué Hugo.",
+              "en": "\"That's not true!\" Hugo retorted."
+            },
+            {
+              "fr": "« Quelle surprise ! » s'est exclamée Léa.",
+              "en": "\"What a surprise!\" Léa exclaimed."
+            },
+            {
+              "fr": "« Et le budget ? » a objecté Olive.",
+              "en": "\"And the budget?\" Olive objected."
+            }
+          ]
+        },
+        {
+          "id": "u61-l3-n3",
+          "title": "Se vanter de, insinuer que, soutenir que",
+          "body": "**Se vanter de** (to boast about) takes *de* + infinitive, often a past infinitive: *il se vante d'avoir gagné*. **Insinuer que** suggests something bad without saying it openly. **Soutenir que** means you keep saying it, even if others don't believe you.",
+          "examples": [
+            {
+              "fr": "Il se vante d'avoir gagné le concours de pâtisserie.",
+              "en": "He boasts that he won the pastry competition."
+            },
+            {
+              "fr": "Tu insinues que j'ai menti ?",
+              "en": "Are you suggesting that I lied?"
+            },
+            {
+              "fr": "Elle soutient qu'elle était chez elle ce soir-là.",
+              "en": "She maintains that she was at home that evening."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u61-l3-w1",
+          "fr": "assurer",
+          "en": "to assure, to state confidently",
+          "tip": "Je t'assure que c'est vrai."
+        },
+        {
+          "id": "u61-l3-w2",
+          "fr": "révéler",
+          "en": "to reveal",
+          "tip": "Like préférer: je révèle, nous révélons."
+        },
+        {
+          "id": "u61-l3-w3",
+          "fr": "nier",
+          "en": "to deny",
+          "tip": "Nier + infinitive: il nie avoir menti."
+        },
+        {
+          "id": "u61-l3-w4",
+          "fr": "se vanter de",
+          "en": "to boast about, to brag about",
+          "tip": "Il se vante d'être le meilleur."
+        },
+        {
+          "id": "u61-l3-w5",
+          "fr": "insinuer",
+          "en": "to insinuate, to hint (something bad)",
+          "tip": "Qu'est-ce que tu insinues ?"
+        },
+        {
+          "id": "u61-l3-w6",
+          "fr": "soutenir",
+          "en": "to maintain, to claim firmly",
+          "tip": "Also to support someone: like tenir, il soutient."
+        },
+        {
+          "id": "u61-l3-w7",
+          "fr": "répliquer",
+          "en": "to retort, to reply",
+          "tip": "A quick answer back."
+        },
+        {
+          "id": "u61-l3-w8",
+          "fr": "rétorquer",
+          "en": "to retort (sharply)",
+          "tip": "More cutting than répliquer."
+        },
+        {
+          "id": "u61-l3-w9",
+          "fr": "s'exclamer",
+          "en": "to exclaim",
+          "tip": "Takes être: elle s'est exclamée."
+        },
+        {
+          "id": "u61-l3-w10",
+          "fr": "objecter",
+          "en": "to object, to raise an objection",
+          "tip": "Objecter que… = to object that…"
+        },
+        {
+          "id": "u61-l3-w11",
+          "fr": "protester",
+          "en": "to protest, to complain",
+          "tip": "Protester contre le bruit."
+        },
+        {
+          "id": "u61-l3-w12",
+          "fr": "murmurer",
+          "en": "to murmur",
+          "tip": "Softer and longer than chuchoter."
+        },
+        {
+          "id": "u61-l3-w13",
+          "fr": "bafouiller",
+          "en": "to stammer, to mumble",
+          "tip": "When you are nervous and the words get mixed up."
+        },
+        {
+          "id": "u61-l3-w14",
+          "fr": "concéder",
+          "en": "to concede, to admit (a point)",
+          "tip": "Like préférer: je concède."
+        },
+        {
+          "id": "u61-l3-w15",
+          "fr": "faire remarquer",
+          "en": "to point out",
+          "tip": "Il m'a fait remarquer que j'étais en retard."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u61-l3-s1",
+          "fr": "Il a assuré qu'il n'avait rien vu.",
+          "en": "He assured us that he had seen nothing.",
+          "note": "u61-l3-n1"
+        },
+        {
+          "id": "u61-l3-s2",
+          "fr": "Le maire a révélé que le festival avait attiré trois mille personnes.",
+          "en": "The mayor revealed that the festival had drawn three thousand people.",
+          "note": "u61-l3-n1"
+        },
+        {
+          "id": "u61-l3-s3",
+          "fr": "Le jeune homme a nié avoir pris l'argent.",
+          "en": "The young man denied taking the money.",
+          "note": "u61-l3-n1"
+        },
+        {
+          "id": "u61-l3-s4",
+          "fr": "« C'est faux ! » a répliqué Hugo.",
+          "en": "\"That's not true!\" Hugo retorted.",
+          "note": "u61-l3-n2"
+        },
+        {
+          "id": "u61-l3-s5",
+          "fr": "« Quelle surprise ! » s'est exclamée Léa.",
+          "en": "\"What a surprise!\" Léa exclaimed.",
+          "note": "u61-l3-n2"
+        },
+        {
+          "id": "u61-l3-s6",
+          "fr": "« Et le budget ? » a objecté Olive.",
+          "en": "\"And the budget?\" Olive objected.",
+          "note": "u61-l3-n2"
+        },
+        {
+          "id": "u61-l3-s7",
+          "fr": "Il se vante d'avoir gagné le concours de pâtisserie.",
+          "en": "He boasts that he won the pastry competition.",
+          "note": "u61-l3-n3"
+        },
+        {
+          "id": "u61-l3-s8",
+          "fr": "Tu insinues que j'ai menti ?",
+          "en": "Are you suggesting that I lied?",
+          "note": "u61-l3-n3"
+        },
+        {
+          "id": "u61-l3-s9",
+          "fr": "Elle soutient qu'elle était chez elle ce soir-là.",
+          "en": "She maintains that she was at home that evening.",
+          "note": "u61-l3-n3"
+        },
+        {
+          "id": "u61-l3-s10",
+          "fr": "Les riverains ont protesté contre le bruit.",
+          "en": "The local residents protested about the noise."
+        },
+        {
+          "id": "u61-l3-s11",
+          "fr": "Très gêné, il a bafouillé quelques mots et il est parti.",
+          "en": "Very embarrassed, he mumbled a few words and left."
+        },
+        {
+          "id": "u61-l3-s12",
+          "fr": "Olive a concédé que les dépenses avaient été trop élevées.",
+          "en": "Olive conceded that the expenses had been too high.",
+          "note": "u61-l3-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u61-l3-g1",
+          "prompt": "Il a assuré qu'il n'___ rien vu.",
+          "en": "He assured us that he had seen nothing.",
+          "answer": "avait",
+          "options": [
+            "avait",
+            "ait",
+            "était"
+          ],
+          "why": "u61-l3-n1"
+        },
+        {
+          "id": "u61-l3-g2",
+          "prompt": "Le jeune homme a nié ___ pris l'argent.",
+          "en": "The young man denied taking the money.",
+          "answer": "avoir",
+          "options": [
+            "avoir",
+            "d'avoir",
+            "qu'avoir"
+          ],
+          "why": "u61-l3-n1"
+        },
+        {
+          "id": "u61-l3-g3",
+          "prompt": "« Quelle surprise ! » s'est ___ Léa.",
+          "en": "\"What a surprise!\" Léa exclaimed.",
+          "answer": "exclamée",
+          "options": [
+            "exclamée",
+            "exclamé",
+            "exclamer"
+          ],
+          "why": "u61-l3-n2"
+        },
+        {
+          "id": "u61-l3-g4",
+          "prompt": "« C'est faux ! » a ___ Hugo.",
+          "en": "\"That's not true!\" Hugo retorted.",
+          "answer": "répliqué",
+          "options": [
+            "répliqué",
+            "répliquer",
+            "réplique"
+          ],
+          "why": "u61-l3-n2"
+        },
+        {
+          "id": "u61-l3-g5",
+          "prompt": "Il se vante ___ gagné le concours.",
+          "en": "He boasts that he won the competition.",
+          "answer": "d'avoir",
+          "options": [
+            "d'avoir",
+            "avoir",
+            "de avoir"
+          ],
+          "why": "u61-l3-n3"
+        },
+        {
+          "id": "u61-l3-g6",
+          "prompt": "Tu ___ que j'ai menti ?",
+          "en": "Are you suggesting that I lied?",
+          "answer": "insinues",
+          "options": [
+            "insinues",
+            "insinue",
+            "insinuez"
+          ],
+          "why": "u61-l3-n3"
+        },
+        {
+          "id": "u61-l3-g7",
+          "prompt": "Elle soutient qu'elle ___ chez elle ce soir-là.",
+          "en": "She maintains that she was at home that evening.",
+          "answer": "était",
+          "options": [
+            "était",
+            "soit",
+            "été"
+          ],
+          "why": "u61-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u61-l3-v1",
+          "kind": "scale",
+          "title": "How firmly was it said?",
+          "from": "Neutral",
+          "to": "Very firm",
+          "items": [
+            {
+              "fr": "dire",
+              "en": "to say"
+            },
+            {
+              "fr": "affirmer",
+              "en": "to state firmly"
+            },
+            {
+              "fr": "assurer",
+              "en": "to assure"
+            },
+            {
+              "fr": "soutenir",
+              "en": "to maintain"
+            },
+            {
+              "fr": "jurer",
+              "en": "to swear"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u61-l4",
+      "title": "Testimony",
+      "goal": "I can understand a witness statement and report in the past the questions a witness was asked.",
+      "notes": [
+        {
+          "id": "u61-l4-n1",
+          "title": "A statement: the facts in order",
+          "body": "A witness statement reported in the past mixes three tenses after *il a déclaré que*: the **plus-que-parfait** for what had happened (*il avait vu*), the **imparfait** for the scene (*l'homme portait un sac*), and the conditional for what would happen next.",
+          "examples": [
+            {
+              "fr": "Le témoin a déclaré qu'il avait vu un homme près de la caisse.",
+              "en": "The witness stated that he had seen a man near the till."
+            },
+            {
+              "fr": "Elle a précisé que l'homme portait un sac noir.",
+              "en": "She specified that the man was carrying a black bag."
+            },
+            {
+              "fr": "Il a ajouté qu'il était environ minuit.",
+              "en": "He added that it was about midnight."
+            }
+          ]
+        },
+        {
+          "id": "u61-l4-n2",
+          "title": "Reporting questions in the past",
+          "body": "Questions move back too. Yes-or-no questions use **si**: « Avez-vous vu quelqu'un ? » → *il lui a demandé s'il avait vu quelqu'un*. Question words stay, with normal word order: « Où étiez-vous ? » → *où il était*. *Qu'est-ce que* becomes **ce que**, and *qu'est-ce qui* becomes **ce qui**.",
+          "examples": [
+            {
+              "fr": "L'enquêtrice lui a demandé où il était ce soir-là.",
+              "en": "The investigator asked him where he was that evening."
+            },
+            {
+              "fr": "Le gendarme a voulu savoir s'il avait aperçu quelqu'un.",
+              "en": "The gendarme wanted to know if he had seen anyone."
+            },
+            {
+              "fr": "Elle m'a demandé ce que je faisais près de la buvette.",
+              "en": "She asked me what I was doing near the bar."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u61-l4-w1",
+          "fr": "le témoignage",
+          "en": "testimony, account",
+          "tip": "From le témoin, the witness."
+        },
+        {
+          "id": "u61-l4-w2",
+          "fr": "témoigner",
+          "en": "to testify, to give evidence",
+          "tip": "Témoigner devant un juge."
+        },
+        {
+          "id": "u61-l4-w3",
+          "fr": "le témoin oculaire",
+          "en": "eyewitness",
+          "tip": "Oculaire comes from the Latin for eye."
+        },
+        {
+          "id": "u61-l4-w4",
+          "fr": "la déposition",
+          "en": "statement (to the police)",
+          "tip": "Faire sa déposition = to make a statement."
+        },
+        {
+          "id": "u61-l4-w5",
+          "fr": "la gendarmerie",
+          "en": "police station (in small towns)",
+          "tip": "In the French countryside, the police are the gendarmes."
+        },
+        {
+          "id": "u61-l4-w6",
+          "fr": "le gendarme",
+          "en": "gendarme, police officer",
+          "tip": "A police officer with military status, in charge of policing outside the big cities."
+        },
+        {
+          "id": "u61-l4-w7",
+          "fr": "l'enquêteur / l'enquêtrice",
+          "en": "investigator",
+          "tip": "From l'enquête, the inquiry."
+        },
+        {
+          "id": "u61-l4-w8",
+          "fr": "le suspect / la suspecte",
+          "en": "suspect",
+          "tip": "Also an adjective: un bruit suspect."
+        },
+        {
+          "id": "u61-l4-w9",
+          "fr": "l'alibi",
+          "en": "alibi",
+          "tip": "Masculine: un alibi solide."
+        },
+        {
+          "id": "u61-l4-w10",
+          "fr": "les faits",
+          "en": "the facts, what happened",
+          "tip": "The final -ts is silent in the plural: les faits [fè]."
+        },
+        {
+          "id": "u61-l4-w11",
+          "fr": "la silhouette",
+          "en": "figure, outline",
+          "tip": "A shape seen from far away or in the dark."
+        },
+        {
+          "id": "u61-l4-w12",
+          "fr": "s'enfuir",
+          "en": "to run away, to flee",
+          "tip": "Like fuir: il s'enfuit. Takes être."
+        },
+        {
+          "id": "u61-l4-w13",
+          "fr": "contredire",
+          "en": "to contradict",
+          "tip": "Careful: vous contredisez, not contredites."
+        },
+        {
+          "id": "u61-l4-w14",
+          "fr": "crédible",
+          "en": "believable, credible",
+          "tip": "Same form for masculine and feminine."
+        },
+        {
+          "id": "u61-l4-w15",
+          "fr": "apercevoir",
+          "en": "to catch sight of, to glimpse",
+          "tip": "Past: j'ai aperçu."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u61-l4-s1",
+          "fr": "Le témoin a déclaré qu'il avait vu un homme près de la caisse.",
+          "en": "The witness stated that he had seen a man near the till.",
+          "note": "u61-l4-n1"
+        },
+        {
+          "id": "u61-l4-s2",
+          "fr": "Elle a précisé que l'homme portait un sac noir.",
+          "en": "She specified that the man was carrying a black bag.",
+          "note": "u61-l4-n1"
+        },
+        {
+          "id": "u61-l4-s3",
+          "fr": "Il a ajouté qu'il était environ minuit.",
+          "en": "He added that it was about midnight.",
+          "note": "u61-l4-n1"
+        },
+        {
+          "id": "u61-l4-s4",
+          "fr": "L'enquêtrice lui a demandé où il était ce soir-là.",
+          "en": "The investigator asked him where he was that evening.",
+          "note": "u61-l4-n2"
+        },
+        {
+          "id": "u61-l4-s5",
+          "fr": "Le gendarme a voulu savoir s'il avait aperçu quelqu'un.",
+          "en": "The gendarme wanted to know if he had seen anyone.",
+          "note": "u61-l4-n2"
+        },
+        {
+          "id": "u61-l4-s6",
+          "fr": "Elle m'a demandé ce que je faisais près de la buvette.",
+          "en": "She asked me what I was doing near the bar.",
+          "note": "u61-l4-n2"
+        },
+        {
+          "id": "u61-l4-s7",
+          "fr": "Léa est allée à la gendarmerie pour faire sa déposition.",
+          "en": "Léa went to the police station to make her statement."
+        },
+        {
+          "id": "u61-l4-s8",
+          "fr": "Selon un témoin oculaire, une silhouette s'est enfuie vers le parc.",
+          "en": "According to an eyewitness, a figure ran off towards the park."
+        },
+        {
+          "id": "u61-l4-s9",
+          "fr": "Le suspect a un alibi : il dînait chez sa sœur.",
+          "en": "The suspect has an alibi: he was having dinner at his sister's."
+        },
+        {
+          "id": "u61-l4-s10",
+          "fr": "Les deux témoignages se contredisent.",
+          "en": "The two accounts contradict each other."
+        },
+        {
+          "id": "u61-l4-s11",
+          "fr": "Sa version des faits n'est pas très crédible.",
+          "en": "His version of the facts is not very believable."
+        },
+        {
+          "id": "u61-l4-s12",
+          "fr": "Plume a accepté de témoigner.",
+          "en": "Plume agreed to give evidence."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u61-l4-g1",
+          "prompt": "Le témoin a déclaré qu'il ___ vu un homme près de la caisse.",
+          "en": "The witness stated that he had seen a man near the till.",
+          "answer": "avait",
+          "options": [
+            "avait",
+            "ait",
+            "était"
+          ],
+          "why": "u61-l4-n1"
+        },
+        {
+          "id": "u61-l4-g2",
+          "prompt": "Elle a précisé que l'homme ___ un sac noir.",
+          "en": "She specified that the man was carrying a black bag.",
+          "answer": "portait",
+          "options": [
+            "portait",
+            "porté",
+            "portant"
+          ],
+          "why": "u61-l4-n1"
+        },
+        {
+          "id": "u61-l4-g3",
+          "prompt": "L'enquêtrice lui a demandé où il ___ ce soir-là.",
+          "en": "The investigator asked him where he was that evening.",
+          "answer": "était",
+          "options": [
+            "était",
+            "est",
+            "soit"
+          ],
+          "why": "u61-l4-n2"
+        },
+        {
+          "id": "u61-l4-g4",
+          "prompt": "Le gendarme a voulu savoir ___ avait aperçu quelqu'un.",
+          "en": "The gendarme wanted to know if he had seen anyone.",
+          "answer": "s'il",
+          "options": [
+            "s'il",
+            "si il",
+            "qu'il"
+          ],
+          "why": "u61-l4-n2"
+        },
+        {
+          "id": "u61-l4-g5",
+          "prompt": "Elle m'a demandé ___ je faisais près de la buvette.",
+          "en": "She asked me what I was doing near the bar.",
+          "answer": "ce que",
+          "options": [
+            "ce que",
+            "qu'est-ce que",
+            "que"
+          ],
+          "why": "u61-l4-n2"
+        },
+        {
+          "id": "u61-l4-g6",
+          "prompt": "Une silhouette s'est ___ vers le parc.",
+          "en": "A figure ran off towards the park.",
+          "answer": "enfuie",
+          "options": [
+            "enfuie",
+            "enfui",
+            "enfuir"
+          ],
+          "why": "u61-l4-n1"
+        },
+        {
+          "id": "u61-l4-g7",
+          "prompt": "Les deux témoignages se ___.",
+          "en": "The two accounts contradict each other.",
+          "answer": "contredisent",
+          "options": [
+            "contredisent",
+            "contredit",
+            "contredisez"
+          ],
+          "why": "u61-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u61-l4-v1",
+          "kind": "table",
+          "title": "Reporting a question in the past",
+          "caption": "Si for yes or no, question words stay, and the tense moves back.",
+          "head": [
+            "The question",
+            "Reported: il lui a demandé…"
+          ],
+          "rows": [
+            [
+              "« Où étiez-vous ? »",
+              "où il était"
+            ],
+            [
+              "« Avez-vous vu quelqu'un ? »",
+              "s'il avait vu quelqu'un"
+            ],
+            [
+              "« Que faisiez-vous ? »",
+              "ce qu'il faisait"
+            ],
+            [
+              "« Qu'est-ce qui s'est passé ? »",
+              "ce qui s'était passé"
+            ],
+            [
+              "« Reviendrez-vous ? »",
+              "s'il reviendrait"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u61-l5",
+      "title": "The witness",
+      "goal": "I can follow a whole story told in reported speech, and talk about a case, a mystery and its solution.",
+      "notes": [
+        {
+          "id": "u61-l5-n1",
+          "title": "Reporting a whole story",
+          "body": "When a story is told through what people said, every verb after the reporting verb shifts into the past. When two facts are reported, repeat **que** before each one: *elle a expliqué qu'il faisait sombre, mais qu'elle avait aperçu une silhouette*.",
+          "examples": [
+            {
+              "fr": "Basile a découvert que la caisse avait disparu.",
+              "en": "Basile discovered that the cash box had disappeared."
+            },
+            {
+              "fr": "Elle a expliqué qu'il faisait sombre, mais qu'elle avait aperçu une silhouette.",
+              "en": "She explained that it was dark, but that she had caught sight of a figure."
+            },
+            {
+              "fr": "Olive a révélé qu'elle avait mis la caisse dans le coffre-fort de la mairie.",
+              "en": "Olive revealed that she had put the cash box in the town hall safe."
+            }
+          ]
+        },
+        {
+          "id": "u61-l5-n2",
+          "title": "A case: l'affaire, l'énigme, élucider",
+          "body": "**L'affaire** is a case for the police or the courts; **classer l'affaire** means to close the case. **Une énigme** is a mystery or a riddle, and **élucider** means to clear it up. A person is either **coupable** (guilty) or **innocent(e)**, and new facts can **disculper** a suspect (clear them).",
+          "examples": [
+            {
+              "fr": "L'énigme a été élucidée le surlendemain.",
+              "en": "The mystery was cleared up two days later."
+            },
+            {
+              "fr": "Ce n'était qu'un malentendu : personne n'était coupable.",
+              "en": "It was only a misunderstanding: nobody was guilty."
+            },
+            {
+              "fr": "L'enquêteur a classé l'affaire.",
+              "en": "The investigator closed the case."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u61-l5-w1",
+          "fr": "le coffre-fort",
+          "en": "safe (for money)",
+          "tip": "Plural: les coffres-forts."
+        },
+        {
+          "id": "u61-l5-w2",
+          "fr": "l'affaire",
+          "en": "case (for the police or a court)",
+          "tip": "Feminine. Also business: les affaires."
+        },
+        {
+          "id": "u61-l5-w3",
+          "fr": "classer l'affaire",
+          "en": "to close the case",
+          "tip": "Une affaire classée = a closed case."
+        },
+        {
+          "id": "u61-l5-w4",
+          "fr": "conclure",
+          "en": "to conclude",
+          "tip": "Past: il a conclu. Nous concluons."
+        },
+        {
+          "id": "u61-l5-w5",
+          "fr": "l'énigme",
+          "en": "mystery, riddle",
+          "tip": "Feminine: une énigme."
+        },
+        {
+          "id": "u61-l5-w6",
+          "fr": "élucider",
+          "en": "to clear up, to solve (a mystery)",
+          "tip": "Formal: élucider une affaire."
+        },
+        {
+          "id": "u61-l5-w7",
+          "fr": "disculper",
+          "en": "to clear (someone) of blame",
+          "tip": "Le témoignage a disculpé le suspect."
+        },
+        {
+          "id": "u61-l5-w8",
+          "fr": "innocent(e)",
+          "en": "innocent",
+          "tip": "Il est innocent, elle est innocente."
+        },
+        {
+          "id": "u61-l5-w9",
+          "fr": "la tombola",
+          "en": "raffle",
+          "tip": "Gagner un lot à la tombola = to win a prize in the raffle."
+        },
+        {
+          "id": "u61-l5-w10",
+          "fr": "sombre",
+          "en": "dark",
+          "tip": "Il fait sombre = it is dark."
+        },
+        {
+          "id": "u61-l5-w11",
+          "fr": "récupérer",
+          "en": "to get back, to collect",
+          "tip": "Like préférer: je récupère."
+        },
+        {
+          "id": "u61-l5-w12",
+          "fr": "dedans",
+          "en": "inside, in it",
+          "tip": "Le contraire: dehors."
+        },
+        {
+          "id": "u61-l5-w13",
+          "fr": "dessus",
+          "en": "on it, on top",
+          "tip": "Le contraire: dessous, underneath."
+        },
+        {
+          "id": "u61-l5-w14",
+          "fr": "rassurer",
+          "en": "to reassure",
+          "tip": "Cette nouvelle a rassuré tout le monde."
+        },
+        {
+          "id": "u61-l5-w15",
+          "fr": "se venger",
+          "en": "to take revenge",
+          "tip": "Se venger de quelqu'un."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u61-l5-s1",
+          "fr": "Basile a découvert que la caisse avait disparu.",
+          "en": "Basile discovered that the cash box had disappeared.",
+          "note": "u61-l5-n1"
+        },
+        {
+          "id": "u61-l5-s2",
+          "fr": "Elle a expliqué qu'il faisait sombre, mais qu'elle avait aperçu une silhouette.",
+          "en": "She explained that it was dark, but that she had caught sight of a figure.",
+          "note": "u61-l5-n1"
+        },
+        {
+          "id": "u61-l5-s3",
+          "fr": "Olive a révélé qu'elle avait mis la caisse dans le coffre-fort de la mairie.",
+          "en": "Olive revealed that she had put the cash box in the town hall safe.",
+          "note": "u61-l5-n1"
+        },
+        {
+          "id": "u61-l5-s4",
+          "fr": "L'enquêteur a conclu qu'il n'y avait jamais eu de vol.",
+          "en": "The investigator concluded that there had never been a theft.",
+          "note": "u61-l5-n1"
+        },
+        {
+          "id": "u61-l5-s5",
+          "fr": "L'énigme a été élucidée le surlendemain.",
+          "en": "The mystery was cleared up two days later.",
+          "note": "u61-l5-n2"
+        },
+        {
+          "id": "u61-l5-s6",
+          "fr": "Ce n'était qu'un malentendu : personne n'était coupable.",
+          "en": "It was only a misunderstanding: nobody was guilty.",
+          "note": "u61-l5-n2"
+        },
+        {
+          "id": "u61-l5-s7",
+          "fr": "L'enquêteur a classé l'affaire.",
+          "en": "The investigator closed the case.",
+          "note": "u61-l5-n2"
+        },
+        {
+          "id": "u61-l5-s8",
+          "fr": "Les gendarmes ont fouillé la place, sans rien trouver.",
+          "en": "The gendarmes searched the square, without finding anything."
+        },
+        {
+          "id": "u61-l5-s9",
+          "fr": "Léa est revenue récupérer son sac.",
+          "en": "Léa came back to collect her bag."
+        },
+        {
+          "id": "u61-l5-s10",
+          "fr": "Olive a gagné un grand chapeau à la tombola.",
+          "en": "Olive won a big hat in the raffle."
+        },
+        {
+          "id": "u61-l5-s11",
+          "fr": "Les explications d'Olive ont disculpé le musicien, ce qui a rassuré tout le monde.",
+          "en": "Olive's explanations cleared the musician, which reassured everyone.",
+          "note": "u61-l5-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u61-l5-g1",
+          "prompt": "Basile a découvert que la caisse ___ disparu.",
+          "en": "Basile discovered that the cash box had disappeared.",
+          "answer": "avait",
+          "options": [
+            "avait",
+            "ait",
+            "avoir"
+          ],
+          "why": "u61-l5-n1"
+        },
+        {
+          "id": "u61-l5-g2",
+          "prompt": "Elle a expliqué qu'il faisait sombre, mais ___ avait aperçu une silhouette.",
+          "en": "She explained that it was dark, but that she had caught sight of a figure.",
+          "answer": "qu'elle",
+          "options": [
+            "qu'elle",
+            "que elle",
+            "qu'elles"
+          ],
+          "why": "u61-l5-n1"
+        },
+        {
+          "id": "u61-l5-g3",
+          "prompt": "Olive a révélé qu'elle ___ mis la caisse dans le coffre-fort.",
+          "en": "Olive revealed that she had put the cash box in the safe.",
+          "answer": "avait",
+          "options": [
+            "avait",
+            "était",
+            "ait"
+          ],
+          "why": "u61-l5-n1"
+        },
+        {
+          "id": "u61-l5-g4",
+          "prompt": "L'enquêteur a ___ qu'il n'y avait jamais eu de vol.",
+          "en": "The investigator concluded that there had never been a theft.",
+          "answer": "conclu",
+          "options": [
+            "conclu",
+            "conclut",
+            "conclus"
+          ],
+          "why": "u61-l5-n1"
+        },
+        {
+          "id": "u61-l5-g5",
+          "prompt": "L'énigme a été ___ le surlendemain.",
+          "en": "The mystery was cleared up two days later.",
+          "answer": "élucidée",
+          "options": [
+            "élucidée",
+            "élucidé",
+            "élucider"
+          ],
+          "why": "u61-l5-n2"
+        },
+        {
+          "id": "u61-l5-g6",
+          "prompt": "Les gendarmes ont ___ la place.",
+          "en": "The gendarmes searched the square.",
+          "answer": "fouillé",
+          "options": [
+            "fouillé",
+            "fouiller",
+            "fouillée"
+          ],
+          "why": "u61-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u61-l5-v1",
+          "kind": "timeline",
+          "title": "The festival weekend, as reported",
+          "caption": "What really happened, put back in order.",
+          "points": [
+            {
+              "label": "Samedi, minuit",
+              "fr": "Olive emporte la caisse ; Léa aperçoit une silhouette.",
+              "en": "Olive takes the cash box away; Léa glimpses a figure."
+            },
+            {
+              "label": "Dimanche matin",
+              "fr": "Basile découvre que la caisse a disparu.",
+              "en": "Basile finds that the cash box has gone."
+            },
+            {
+              "label": "Dimanche après-midi",
+              "fr": "Léa fait sa déposition à la gendarmerie.",
+              "en": "Léa makes her statement at the police station."
+            },
+            {
+              "label": "Lundi",
+              "fr": "La rumeur se répand dans toute la ville.",
+              "en": "The rumour spreads all over town."
+            },
+            {
+              "label": "Mardi",
+              "fr": "Olive rentre et explique tout.",
+              "en": "Olive comes back and explains everything."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u61-l5-r1",
+          "kind": "story",
+          "title": "Le témoin",
+          "source": "Written for the course",
+          "intro": "On the night of the Vallonsec festival, the cash box from the bar disappeared. A week later, Plume wrote up the whole affair for L'Écho, reporting what everyone had said. Notice how every statement moves into the past.",
+          "lines": [
+            {
+              "fr": "Le dimanche matin, Basile a découvert que la caisse de la buvette avait disparu. Dedans, il y avait toutes les recettes du samedi : près de deux mille euros.",
+              "en": "On Sunday morning, Basile discovered that the bar's cash box had disappeared. Inside it were all Saturday's takings: nearly two thousand euros."
+            },
+            {
+              "fr": "Il a tout de suite appelé la gendarmerie.",
+              "en": "He called the police station straight away."
+            },
+            {
+              "fr": "Le jour même, Léa est allée faire sa déposition. Elle a déclaré que ce soir-là, vers minuit, elle était revenue près de la buvette pour récupérer son sac.",
+              "en": "That same day, Léa went to make her statement. She said that on that evening, around midnight, she had come back near the bar to collect her bag."
+            },
+            {
+              "fr": "Elle a expliqué qu'il faisait sombre, mais qu'elle avait aperçu une petite silhouette avec un grand chapeau, qui portait quelque chose de lourd.",
+              "en": "She explained that it was dark, but that she had caught sight of a small figure in a big hat, carrying something heavy."
+            },
+            {
+              "fr": "L'enquêteur lui a demandé si elle avait reconnu cette personne. Léa a répondu que non, mais elle a ajouté qu'elle avait entendu une voix murmurer : « Là-bas, personne ne la trouvera. »",
+              "en": "The investigator asked her whether she had recognised this person. Léa said no, but she added that she had heard a voice murmur: \"Nobody will find it there.\""
+            },
+            {
+              "fr": "Le lendemain, la rumeur s'est répandue dans toute la ville. Certains insinuaient que c'était un musicien ; d'autres soutenaient qu'un riverain s'était vengé du bruit.",
+              "en": "The next day, the rumour spread all over town. Some hinted that it was a musician; others maintained that a local resident had taken revenge for the noise."
+            },
+            {
+              "fr": "Les gendarmes ont fouillé la place, sans rien trouver.",
+              "en": "The gendarmes searched the square, without finding anything."
+            },
+            {
+              "fr": "Le surlendemain, Olive, la trésorière, est rentrée de chez sa sœur. Quand elle a appris la nouvelle, elle a éclaté de rire.",
+              "en": "Two days later, Olive, the treasurer, came back from her sister's. When she heard the news, she burst out laughing."
+            },
+            {
+              "fr": "Elle a révélé qu'elle avait pris la caisse elle-même le samedi soir, juste après la fermeture de la buvette.",
+              "en": "She revealed that she had taken the cash box herself on Saturday night, just after the bar closed."
+            },
+            {
+              "fr": "Elle a expliqué qu'elle ne voulait pas la laisser dehors pendant la nuit, et qu'elle l'avait mise dans le coffre-fort de la mairie.",
+              "en": "She explained that she didn't want to leave it outside overnight, and that she had put it in the town hall safe."
+            },
+            {
+              "fr": "Elle a assuré qu'elle avait laissé un mot à Basile. Le mot était bien là : sous le comptoir de la buvette… et sous Minou, qui dormait dessus depuis deux jours.",
+              "en": "She assured them that she had left Basile a note. The note was indeed there: under the counter of the bar… and under Minou, who had been sleeping on it for two days."
+            },
+            {
+              "fr": "L'enquêteur a conclu qu'il n'y avait jamais eu de vol, seulement un malentendu, et il a classé l'affaire.",
+              "en": "The investigator concluded that there had never been a theft, only a misunderstanding, and he closed the case."
+            },
+            {
+              "fr": "Quant au grand chapeau, Olive a avoué qu'elle l'avait gagné à la tombola, et qu'elle le trouvait très élégant.",
+              "en": "As for the big hat, Olive admitted that she had won it in the raffle, and that she thought it very elegant."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What was in the cash box?",
+              "options": [
+                "Nearly €2,000 of takings",
+                "Basile's keys",
+                "The festival posters"
+              ],
+              "answer": "Nearly €2,000 of takings"
+            },
+            {
+              "q": "What did Léa see that night?",
+              "options": [
+                "A small figure in a big hat carrying something heavy",
+                "Two musicians running away",
+                "Minou sleeping on the counter"
+              ],
+              "answer": "A small figure in a big hat carrying something heavy"
+            },
+            {
+              "q": "Where was the cash box in the end?",
+              "options": [
+                "In the town hall safe",
+                "At Olive's sister's",
+                "Under the stage"
+              ],
+              "answer": "In the town hall safe"
+            },
+            {
+              "q": "Why had nobody found Olive's note?",
+              "options": [
+                "Minou was sleeping on it",
+                "It was in the safe",
+                "The wind blew it away"
+              ],
+              "answer": "Minou was sleeping on it"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

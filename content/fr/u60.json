@@ -1,0 +1,1786 @@
+{
+  "id": "u60",
+  "number": 60,
+  "title": "Past subjunctive",
+  "summary": "Form the past subjunctive (que j'aie fini, qu'elle soit partie), use it for feelings about what has happened, choose between the subjunctive and the infinitive, and make wishes and toasts, as Basile's friends throw him a surprise party.",
+  "canDo": [
+    "I can form the past subjunctive with avoir or être, and make the past participle agree after être.",
+    "I can say how I feel about something that has already happened: je suis ravi que tu sois venu.",
+    "I can choose between de + infinitive and que + subjunctive, in the present and in the past.",
+    "I can make wishes and toasts with souhaiter que, que + subjunctive and j'aurais aimé que."
+  ],
+  "lessons": [
+    {
+      "id": "u60-l1",
+      "title": "Forms",
+      "goal": "I can form the past subjunctive and use it for something that happened before the moment I'm talking about.",
+      "notes": [
+        {
+          "id": "u60-l1-n1",
+          "title": "Que j'aie fini: avoir + past participle",
+          "body": "The past subjunctive is the subjunctive of **avoir** or **être** + the past participle. With avoir: *que j'aie fini, que tu aies fini, qu'il ait fini, que nous ayons fini, que vous ayez fini, qu'ils aient fini*. Use it after the same words as the present subjunctive (doubt, feelings, *il faut que*…) when the action is already over: *je ne crois pas qu'il ait deviné* (I don't think he has guessed).",
+          "examples": [
+            {
+              "fr": "Je ne crois pas que Basile ait deviné.",
+              "en": "I don't think Basile has guessed."
+            },
+            {
+              "fr": "Il se peut qu'il ait vu les invitations sur la table.",
+              "en": "He may have seen the invitations on the table."
+            },
+            {
+              "fr": "Je doute qu'Olive ait gardé le secret.",
+              "en": "I doubt that Olive has kept the secret."
+            }
+          ]
+        },
+        {
+          "id": "u60-l1-n2",
+          "title": "Que je sois parti(e): être verbs agree",
+          "body": "Verbs that take **être** in the passé composé (*aller, venir, partir, arriver, rester*, and verbs with *se*) take it here too: *que je sois, que tu sois, qu'il soit, que nous soyons, que vous soyez, qu'ils soient* + past participle. The participle agrees with the subject, as in the passé composé: *qu'elle soit partie*, *qu'ils se soient trompés*.",
+          "examples": [
+            {
+              "fr": "Je suis surpris que Léa soit déjà arrivée.",
+              "en": "I am surprised that Léa has already arrived."
+            },
+            {
+              "fr": "Il est dommage que Plume soit partie si tôt.",
+              "en": "It is a pity that Plume left so early."
+            },
+            {
+              "fr": "Il se peut que les musiciens se soient trompés d'adresse.",
+              "en": "The musicians may have gone to the wrong address."
+            }
+          ]
+        },
+        {
+          "id": "u60-l1-n3",
+          "title": "Present or past subjunctive?",
+          "body": "The **present** subjunctive is for the same time or later: *je suis content que tu viennes* (you are coming). The **past** subjunctive is for something earlier: *je suis content que tu sois venu* (you came). The main verb does not decide: only the time of the second action does.",
+          "examples": [
+            {
+              "fr": "Je suis content que tu viennes samedi.",
+              "en": "I'm glad you're coming on Saturday."
+            },
+            {
+              "fr": "Je suis content que tu sois venu samedi.",
+              "en": "I'm glad you came on Saturday."
+            },
+            {
+              "fr": "Il faut que vous ayez fini avant six heures.",
+              "en": "You must have finished before six."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u60-l1-w1",
+          "fr": "il se peut que",
+          "en": "it may be that (+ subjunctive)",
+          "tip": "Il se peut qu'il pleuve = it may rain."
+        },
+        {
+          "id": "u60-l1-w2",
+          "fr": "il est dommage que",
+          "en": "it's a pity that (+ subjunctive)",
+          "tip": "Spoken: c'est dommage que."
+        },
+        {
+          "id": "u60-l1-w3",
+          "fr": "se douter de",
+          "en": "to suspect, to have an idea of",
+          "tip": "Il ne se doute de rien = he has no idea."
+        },
+        {
+          "id": "u60-l1-w4",
+          "fr": "soupçonner",
+          "en": "to suspect (someone)",
+          "tip": "On soupçonne Minou = we suspect Minou."
+        },
+        {
+          "id": "u60-l1-w5",
+          "fr": "s'apercevoir de",
+          "en": "to notice, to realise",
+          "tip": "Il s'est aperçu de son erreur."
+        },
+        {
+          "id": "u60-l1-w6",
+          "fr": "le secret",
+          "en": "secret",
+          "tip": "Garder un secret = to keep a secret."
+        },
+        {
+          "id": "u60-l1-w7",
+          "fr": "dévoiler",
+          "en": "to reveal, to give away",
+          "tip": "Dévoiler un secret = to let a secret out."
+        },
+        {
+          "id": "u60-l1-w8",
+          "fr": "trahir",
+          "en": "to betray, to give away (a secret)",
+          "tip": "Like finir: je trahis, nous trahissons."
+        },
+        {
+          "id": "u60-l1-w9",
+          "fr": "la cachette",
+          "en": "hiding place",
+          "tip": "From cacher, to hide."
+        },
+        {
+          "id": "u60-l1-w10",
+          "fr": "en cachette",
+          "en": "secretly, on the sly",
+          "tip": "Préparer quelque chose en cachette."
+        },
+        {
+          "id": "u60-l1-w11",
+          "fr": "discrètement",
+          "en": "discreetly, quietly",
+          "tip": "From discret, discrète."
+        },
+        {
+          "id": "u60-l1-w12",
+          "fr": "dans la confidence",
+          "en": "in on the secret",
+          "tip": "Mettre quelqu'un dans la confidence = to let someone in on it."
+        },
+        {
+          "id": "u60-l1-w13",
+          "fr": "le / la complice",
+          "en": "accomplice, partner in crime",
+          "tip": "Also friendly: Léa est ma complice."
+        },
+        {
+          "id": "u60-l1-w14",
+          "fr": "la fête surprise",
+          "en": "surprise party",
+          "tip": "Organiser une fête surprise."
+        },
+        {
+          "id": "u60-l1-w15",
+          "fr": "à son insu",
+          "en": "without his or her knowledge",
+          "tip": "À mon insu, à ton insu: without me / you knowing."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u60-l1-s1",
+          "fr": "Je ne crois pas que Basile ait deviné.",
+          "en": "I don't think Basile has guessed.",
+          "note": "u60-l1-n1"
+        },
+        {
+          "id": "u60-l1-s2",
+          "fr": "Il se peut qu'il ait vu les invitations sur la table.",
+          "en": "He may have seen the invitations on the table.",
+          "note": "u60-l1-n1"
+        },
+        {
+          "id": "u60-l1-s3",
+          "fr": "Je doute qu'Olive ait gardé le secret.",
+          "en": "I doubt that Olive has kept the secret.",
+          "note": "u60-l1-n1"
+        },
+        {
+          "id": "u60-l1-s4",
+          "fr": "Je suis surpris que Léa soit déjà arrivée.",
+          "en": "I am surprised that Léa has already arrived.",
+          "note": "u60-l1-n2"
+        },
+        {
+          "id": "u60-l1-s5",
+          "fr": "Il est dommage que Plume soit partie si tôt.",
+          "en": "It is a pity that Plume left so early.",
+          "note": "u60-l1-n2"
+        },
+        {
+          "id": "u60-l1-s6",
+          "fr": "Il se peut que les musiciens se soient trompés d'adresse.",
+          "en": "The musicians may have gone to the wrong address.",
+          "note": "u60-l1-n2"
+        },
+        {
+          "id": "u60-l1-s7",
+          "fr": "Je suis content que tu viennes samedi.",
+          "en": "I'm glad you're coming on Saturday.",
+          "note": "u60-l1-n3"
+        },
+        {
+          "id": "u60-l1-s8",
+          "fr": "Je suis content que tu sois venu samedi.",
+          "en": "I'm glad you came on Saturday.",
+          "note": "u60-l1-n3"
+        },
+        {
+          "id": "u60-l1-s9",
+          "fr": "Basile ne se doute de rien.",
+          "en": "Basile has no idea."
+        },
+        {
+          "id": "u60-l1-s10",
+          "fr": "Hugo a caché le gâteau dans le garage : c'est la meilleure cachette.",
+          "en": "Hugo has hidden the cake in the garage: it's the best hiding place."
+        },
+        {
+          "id": "u60-l1-s11",
+          "fr": "Capucine est dans la confidence, mais elle ne dira rien.",
+          "en": "Capucine is in on the secret, but she won't say a thing."
+        },
+        {
+          "id": "u60-l1-s12",
+          "fr": "Ses amis préparent une fête surprise à son insu.",
+          "en": "His friends are preparing a surprise party without his knowledge."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u60-l1-g1",
+          "prompt": "Je ne crois pas que Basile ___ deviné.",
+          "en": "I don't think Basile has guessed.",
+          "answer": "ait",
+          "options": [
+            "ait",
+            "aie",
+            "est"
+          ],
+          "why": "u60-l1-n1"
+        },
+        {
+          "id": "u60-l1-g2",
+          "prompt": "Je doute qu'Olive ___ gardé le secret.",
+          "en": "I doubt that Olive has kept the secret.",
+          "answer": "ait",
+          "options": [
+            "ait",
+            "a",
+            "soit"
+          ],
+          "why": "u60-l1-n1"
+        },
+        {
+          "id": "u60-l1-g3",
+          "prompt": "Je suis surpris que Léa soit déjà ___.",
+          "en": "I am surprised that Léa has already arrived.",
+          "answer": "arrivée",
+          "options": [
+            "arrivée",
+            "arrivé",
+            "arriver"
+          ],
+          "why": "u60-l1-n2"
+        },
+        {
+          "id": "u60-l1-g4",
+          "prompt": "Il est dommage que Plume ___ partie si tôt.",
+          "en": "It is a pity that Plume left so early.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "ait",
+            "est"
+          ],
+          "why": "u60-l1-n2"
+        },
+        {
+          "id": "u60-l1-g5",
+          "prompt": "Il se peut que les musiciens se ___ trompés d'adresse.",
+          "en": "The musicians may have gone to the wrong address.",
+          "answer": "soient",
+          "options": [
+            "soient",
+            "sont",
+            "soit"
+          ],
+          "why": "u60-l1-n2"
+        },
+        {
+          "id": "u60-l1-g6",
+          "prompt": "Je suis content que tu ___ venu samedi.",
+          "en": "I'm glad you came on Saturday.",
+          "answer": "sois",
+          "options": [
+            "sois",
+            "es",
+            "aies"
+          ],
+          "why": "u60-l1-n3"
+        },
+        {
+          "id": "u60-l1-g7",
+          "prompt": "Basile ne se doute ___ rien.",
+          "en": "Basile has no idea.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "en"
+          ],
+          "why": "u60-l1-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u60-l1-v1",
+          "kind": "table",
+          "title": "The past subjunctive",
+          "caption": "Avoir or être in the subjunctive + the past participle. With être, the participle agrees.",
+          "head": [
+            "",
+            "finir (avoir)",
+            "partir (être)"
+          ],
+          "rows": [
+            [
+              "que je / j'",
+              "aie fini",
+              "sois parti(e)"
+            ],
+            [
+              "que tu",
+              "aies fini",
+              "sois parti(e)"
+            ],
+            [
+              "qu'il / qu'elle",
+              "ait fini",
+              "soit parti / partie"
+            ],
+            [
+              "que nous",
+              "ayons fini",
+              "soyons parti(e)s"
+            ],
+            [
+              "que vous",
+              "ayez fini",
+              "soyez parti(e)(s)"
+            ],
+            [
+              "qu'ils / qu'elles",
+              "aient fini",
+              "soient partis / parties"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u60-l2",
+      "title": "Feelings about the past",
+      "goal": "I can say how I feel about something that has happened, with a feeling + que + past subjunctive.",
+      "notes": [
+        {
+          "id": "u60-l2-n1",
+          "title": "Feeling + que + past subjunctive",
+          "body": "After a feeling (*ravi, triste, touché, navré, vexé*…), use **que** + the past subjunctive for something that has already happened: *Basile est touché que vous soyez tous venus*. The feeling can be in the present or in the past: *Léa était vexée que personne ne l'ait prévenue*.",
+          "examples": [
+            {
+              "fr": "Basile est très touché que vous soyez tous venus.",
+              "en": "Basile is very touched that you all came."
+            },
+            {
+              "fr": "Nous sommes navrés que vous ayez attendu si longtemps.",
+              "en": "We are so sorry that you waited so long."
+            },
+            {
+              "fr": "Léa était vexée que personne ne l'ait prévenue.",
+              "en": "Léa was hurt that nobody had told her."
+            }
+          ]
+        },
+        {
+          "id": "u60-l2-n2",
+          "title": "En vouloir à quelqu'un",
+          "body": "**En vouloir à quelqu'un** means *to be angry with someone, to hold it against them*. Add **de** + past infinitive for the reason: *il en veut à Olive d'avoir oublié son anniversaire*. *Je ne t'en veux pas* = I don't hold it against you.",
+          "examples": [
+            {
+              "fr": "Hugo en veut à Olive d'avoir oublié son anniversaire.",
+              "en": "Hugo is cross with Olive for forgetting his birthday."
+            },
+            {
+              "fr": "Je ne t'en veux pas, je te pardonne.",
+              "en": "I'm not angry with you, I forgive you."
+            },
+            {
+              "fr": "Tu m'en veux encore ?",
+              "en": "Are you still angry with me?"
+            }
+          ]
+        },
+        {
+          "id": "u60-l2-n3",
+          "title": "Il est scandaleux que, il est étonnant que",
+          "body": "Impersonal phrases that judge a fact also take the subjunctive: *il est étonnant que*, *il est normal que*, *il est scandaleux que*, *il est honteux que*. Use the past subjunctive when the fact is already over: *il est scandaleux qu'on ait fermé la piscine*.",
+          "examples": [
+            {
+              "fr": "Il est scandaleux que la mairie ait fermé la piscine.",
+              "en": "It's outrageous that the town hall has closed the swimming pool."
+            },
+            {
+              "fr": "Il est étonnant que Minou n'ait rien mangé.",
+              "en": "It's surprising that Minou hasn't eaten anything."
+            },
+            {
+              "fr": "Il est honteux qu'on ne l'ait pas invitée.",
+              "en": "It's shameful that she wasn't invited."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u60-l2-w1",
+          "fr": "navré(e)",
+          "en": "very sorry (formal)",
+          "tip": "Je suis navré = I am so sorry. Stronger than désolé."
+        },
+        {
+          "id": "u60-l2-w2",
+          "fr": "touché(e)",
+          "en": "touched (by kindness)",
+          "tip": "Je suis touché par ton message."
+        },
+        {
+          "id": "u60-l2-w3",
+          "fr": "bouleversé(e)",
+          "en": "deeply upset, shaken",
+          "tip": "Stronger than triste: something has turned your world upside down."
+        },
+        {
+          "id": "u60-l2-w4",
+          "fr": "vexé(e)",
+          "en": "hurt, offended",
+          "tip": "Your pride is hurt: elle est vexée."
+        },
+        {
+          "id": "u60-l2-w5",
+          "fr": "contrarié(e)",
+          "en": "annoyed, put out",
+          "tip": "A small annoyance: un peu contrarié."
+        },
+        {
+          "id": "u60-l2-w6",
+          "fr": "indigné(e)",
+          "en": "outraged, indignant",
+          "tip": "Indigné par une injustice."
+        },
+        {
+          "id": "u60-l2-w7",
+          "fr": "stupéfait(e)",
+          "en": "astounded, stunned",
+          "tip": "Rester stupéfait = to be left speechless."
+        },
+        {
+          "id": "u60-l2-w8",
+          "fr": "comblé(e)",
+          "en": "overjoyed, fulfilled",
+          "tip": "You have everything you wished for."
+        },
+        {
+          "id": "u60-l2-w9",
+          "fr": "rassuré(e)",
+          "en": "reassured",
+          "tip": "Je suis rassuré = what a relief."
+        },
+        {
+          "id": "u60-l2-w10",
+          "fr": "flatté(e)",
+          "en": "flattered",
+          "tip": "Flatté que le journal parle de lui."
+        },
+        {
+          "id": "u60-l2-w11",
+          "fr": "émerveillé(e)",
+          "en": "filled with wonder, amazed",
+          "tip": "Les enfants sont émerveillés."
+        },
+        {
+          "id": "u60-l2-w12",
+          "fr": "en vouloir à",
+          "en": "to be angry with, to hold it against",
+          "tip": "Je t'en veux = I'm angry with you."
+        },
+        {
+          "id": "u60-l2-w13",
+          "fr": "scandaleux / scandaleuse",
+          "en": "outrageous, scandalous",
+          "tip": "C'est scandaleux !"
+        },
+        {
+          "id": "u60-l2-w14",
+          "fr": "honteux / honteuse",
+          "en": "shameful; ashamed",
+          "tip": "Une décision honteuse."
+        },
+        {
+          "id": "u60-l2-w15",
+          "fr": "pardonner",
+          "en": "to forgive",
+          "tip": "Pardonner à quelqu'un: je lui pardonne."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u60-l2-s1",
+          "fr": "Basile est très touché que vous soyez tous venus.",
+          "en": "Basile is very touched that you all came.",
+          "note": "u60-l2-n1"
+        },
+        {
+          "id": "u60-l2-s2",
+          "fr": "Nous sommes navrés que vous ayez attendu si longtemps.",
+          "en": "We are so sorry that you waited so long.",
+          "note": "u60-l2-n1"
+        },
+        {
+          "id": "u60-l2-s3",
+          "fr": "Léa était vexée que personne ne l'ait prévenue.",
+          "en": "Léa was hurt that nobody had told her.",
+          "note": "u60-l2-n1"
+        },
+        {
+          "id": "u60-l2-s4",
+          "fr": "Je suis rassuré que tu sois bien rentré.",
+          "en": "I'm relieved that you got home safely.",
+          "note": "u60-l2-n1"
+        },
+        {
+          "id": "u60-l2-s5",
+          "fr": "Basile est flatté que le journal ait parlé de son pain.",
+          "en": "Basile is flattered that the paper wrote about his bread.",
+          "note": "u60-l2-n1"
+        },
+        {
+          "id": "u60-l2-s6",
+          "fr": "Capucine était bouleversée qu'on ait vendu la maison de sa grand-mère.",
+          "en": "Capucine was deeply upset that her grandmother's house had been sold.",
+          "note": "u60-l2-n1"
+        },
+        {
+          "id": "u60-l2-s7",
+          "fr": "Hugo en veut à Olive d'avoir oublié son anniversaire.",
+          "en": "Hugo is cross with Olive for forgetting his birthday.",
+          "note": "u60-l2-n2"
+        },
+        {
+          "id": "u60-l2-s8",
+          "fr": "Je ne t'en veux pas, je te pardonne.",
+          "en": "I'm not angry with you, I forgive you.",
+          "note": "u60-l2-n2"
+        },
+        {
+          "id": "u60-l2-s9",
+          "fr": "Il est scandaleux que la mairie ait fermé la piscine.",
+          "en": "It's outrageous that the town hall has closed the swimming pool.",
+          "note": "u60-l2-n3"
+        },
+        {
+          "id": "u60-l2-s10",
+          "fr": "Il est étonnant que Minou n'ait rien mangé.",
+          "en": "It's surprising that Minou hasn't eaten anything.",
+          "note": "u60-l2-n3"
+        },
+        {
+          "id": "u60-l2-s11",
+          "fr": "Les enfants étaient émerveillés par le feu d'artifice.",
+          "en": "The children were filled with wonder by the fireworks."
+        },
+        {
+          "id": "u60-l2-s12",
+          "fr": "Avec trois petits-enfants, ma grand-mère est comblée.",
+          "en": "With three grandchildren, my grandmother is overjoyed."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u60-l2-g1",
+          "prompt": "Basile est très touché que vous ___ tous venus.",
+          "en": "Basile is very touched that you all came.",
+          "answer": "soyez",
+          "options": [
+            "soyez",
+            "êtes",
+            "ayez"
+          ],
+          "why": "u60-l2-n1"
+        },
+        {
+          "id": "u60-l2-g2",
+          "prompt": "Nous sommes navrés que vous ___ attendu si longtemps.",
+          "en": "We are so sorry that you waited so long.",
+          "answer": "ayez",
+          "options": [
+            "ayez",
+            "avez",
+            "soyez"
+          ],
+          "why": "u60-l2-n1"
+        },
+        {
+          "id": "u60-l2-g3",
+          "prompt": "Je suis rassuré que tu ___ bien rentré.",
+          "en": "I'm relieved that you got home safely.",
+          "answer": "sois",
+          "options": [
+            "sois",
+            "es",
+            "aies"
+          ],
+          "why": "u60-l2-n1"
+        },
+        {
+          "id": "u60-l2-g4",
+          "prompt": "Hugo en ___ à Olive d'avoir oublié son anniversaire.",
+          "en": "Hugo is cross with Olive for forgetting his birthday.",
+          "answer": "veut",
+          "options": [
+            "veut",
+            "vaut",
+            "va"
+          ],
+          "why": "u60-l2-n2"
+        },
+        {
+          "id": "u60-l2-g5",
+          "prompt": "Je ne t'en veux pas, je te ___.",
+          "en": "I'm not angry with you, I forgive you.",
+          "answer": "pardonne",
+          "options": [
+            "pardonne",
+            "pardonnes",
+            "pardonner"
+          ],
+          "why": "u60-l2-n2"
+        },
+        {
+          "id": "u60-l2-g6",
+          "prompt": "Il est scandaleux que la mairie ___ fermé la piscine.",
+          "en": "It's outrageous that the town hall has closed the swimming pool.",
+          "answer": "ait",
+          "options": [
+            "ait",
+            "a",
+            "soit"
+          ],
+          "why": "u60-l2-n3"
+        },
+        {
+          "id": "u60-l2-g7",
+          "prompt": "Il est étonnant que Minou n'___ rien mangé.",
+          "en": "It's surprising that Minou hasn't eaten anything.",
+          "answer": "ait",
+          "options": [
+            "ait",
+            "a",
+            "est"
+          ],
+          "why": "u60-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u60-l2-v1",
+          "kind": "scale",
+          "title": "How cross are you?",
+          "from": "A little annoyed",
+          "to": "Outraged",
+          "items": [
+            {
+              "fr": "contrarié(e)",
+              "en": "annoyed, put out"
+            },
+            {
+              "fr": "vexé(e)",
+              "en": "hurt, offended"
+            },
+            {
+              "fr": "fâché(e)",
+              "en": "cross, angry"
+            },
+            {
+              "fr": "indigné(e)",
+              "en": "outraged"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u60-l3",
+      "title": "Subjunctive or infinitive",
+      "goal": "I can choose between de + infinitive for one person and que + subjunctive for two, in the present and in the past.",
+      "notes": [
+        {
+          "id": "u60-l3-n1",
+          "title": "One person: de + infinitive; two people: que + subjunctive",
+          "body": "When the person who feels and the person who acts are the same, French uses **de** + infinitive, never *que*: *je suis désolé d'être en retard*. For something already done, use the **past infinitive**: *avoir* or *être* + past participle: *je suis désolé d'être arrivé en retard*. With two different people, use **que** + subjunctive: *je suis désolé que tu sois arrivé en retard*.",
+          "examples": [
+            {
+              "fr": "Je suis désolé d'être arrivé en retard.",
+              "en": "I'm sorry I arrived late."
+            },
+            {
+              "fr": "Je suis désolé que tu sois arrivé en retard.",
+              "en": "I'm sorry you arrived late."
+            },
+            {
+              "fr": "Hugo est fier d'avoir organisé la fête.",
+              "en": "Hugo is proud of having organised the party."
+            }
+          ]
+        },
+        {
+          "id": "u60-l3-n2",
+          "title": "Avant de, après avoir, sans avoir",
+          "body": "**Avant de** + infinitive for one person (you met *avant que* in the last unit). **Après** is always followed by the past infinitive: *après avoir ouvert*, *après être rentrée*. **Sans avoir** + participle means *without having done*.",
+          "examples": [
+            {
+              "fr": "Après avoir ouvert ses cadeaux, Basile a remercié tout le monde.",
+              "en": "After opening his presents, Basile thanked everyone."
+            },
+            {
+              "fr": "Après être rentrée, Léa a appelé sa mère.",
+              "en": "After getting home, Léa called her mother."
+            },
+            {
+              "fr": "Il est parti sans avoir dit au revoir.",
+              "en": "He left without saying goodbye."
+            }
+          ]
+        },
+        {
+          "id": "u60-l3-n3",
+          "title": "Tenir à ce que, s'attendre à ce que",
+          "body": "Some verbs take **à** before an infinitive: *je tiens à vous remercier*. For a second person, **à** becomes **à ce que** + subjunctive: *Basile tient à ce que tout le monde soit là*. The same goes for *s'attendre à* and *veiller à*.",
+          "examples": [
+            {
+              "fr": "Je tiens à vous remercier.",
+              "en": "I really want to thank you."
+            },
+            {
+              "fr": "Basile tient à ce que tout le monde soit là à huit heures.",
+              "en": "Basile insists that everyone be there at eight."
+            },
+            {
+              "fr": "Je ne m'attendais pas à ce que vous soyez si nombreux.",
+              "en": "I didn't expect there to be so many of you."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u60-l3-w1",
+          "fr": "tenir à ce que",
+          "en": "to insist that, to be keen that",
+          "tip": "Tenir à + infinitive for yourself: je tiens à venir."
+        },
+        {
+          "id": "u60-l3-w2",
+          "fr": "s'attendre à",
+          "en": "to expect",
+          "tip": "Je m'y attendais = I expected it."
+        },
+        {
+          "id": "u60-l3-w3",
+          "fr": "veiller à",
+          "en": "to make sure, to see to it",
+          "tip": "Veiller à ce que tout soit prêt."
+        },
+        {
+          "id": "u60-l3-w4",
+          "fr": "s'opposer à",
+          "en": "to oppose, to object to",
+          "tip": "Je m'oppose à ce projet."
+        },
+        {
+          "id": "u60-l3-w5",
+          "fr": "redouter",
+          "en": "to dread",
+          "tip": "Stronger than craindre."
+        },
+        {
+          "id": "u60-l3-w6",
+          "fr": "appréhender",
+          "en": "to feel apprehensive about",
+          "tip": "J'appréhende ce rendez-vous."
+        },
+        {
+          "id": "u60-l3-w7",
+          "fr": "avoir horreur de",
+          "en": "to hate, to loathe",
+          "tip": "J'ai horreur qu'on me mente."
+        },
+        {
+          "id": "u60-l3-w8",
+          "fr": "supporter",
+          "en": "to stand, to bear",
+          "tip": "Careful: not to support. Je ne supporte pas le bruit."
+        },
+        {
+          "id": "u60-l3-w9",
+          "fr": "avoir hâte de",
+          "en": "to look forward to, to be eager to",
+          "tip": "J'ai hâte de te voir = I can't wait to see you."
+        },
+        {
+          "id": "u60-l3-w10",
+          "fr": "mériter",
+          "en": "to deserve",
+          "tip": "Tu as mérité ce cadeau."
+        },
+        {
+          "id": "u60-l3-w11",
+          "fr": "se contenter de",
+          "en": "to make do with, to be content with",
+          "tip": "Je me contente d'un café."
+        },
+        {
+          "id": "u60-l3-w12",
+          "fr": "consentir à",
+          "en": "to consent to, to agree to (formal)",
+          "tip": "Il a consenti à venir."
+        },
+        {
+          "id": "u60-l3-w13",
+          "fr": "se féliciter de",
+          "en": "to be pleased about (formal)",
+          "tip": "Le maire se félicite du succès de la fête."
+        },
+        {
+          "id": "u60-l3-w14",
+          "fr": "quitte à",
+          "en": "even if it means",
+          "tip": "Quitte à être en retard = even if it means being late."
+        },
+        {
+          "id": "u60-l3-w15",
+          "fr": "insister pour que",
+          "en": "to insist that (+ subjunctive)",
+          "tip": "Insister pour + infinitive for yourself."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u60-l3-s1",
+          "fr": "Je suis désolé d'être arrivé en retard.",
+          "en": "I'm sorry I arrived late.",
+          "note": "u60-l3-n1"
+        },
+        {
+          "id": "u60-l3-s2",
+          "fr": "Je suis désolé que tu sois arrivé en retard.",
+          "en": "I'm sorry you arrived late.",
+          "note": "u60-l3-n1"
+        },
+        {
+          "id": "u60-l3-s3",
+          "fr": "Hugo est fier d'avoir organisé la fête.",
+          "en": "Hugo is proud of having organised the party.",
+          "note": "u60-l3-n1"
+        },
+        {
+          "id": "u60-l3-s4",
+          "fr": "Olive redoute que Basile se soit douté de quelque chose.",
+          "en": "Olive dreads that Basile may have suspected something.",
+          "note": "u60-l3-n1"
+        },
+        {
+          "id": "u60-l3-s5",
+          "fr": "Je ne supporte pas qu'on m'ait menti.",
+          "en": "I can't stand having been lied to."
+        },
+        {
+          "id": "u60-l3-s6",
+          "fr": "Après avoir ouvert ses cadeaux, Basile a remercié tout le monde.",
+          "en": "After opening his presents, Basile thanked everyone.",
+          "note": "u60-l3-n2"
+        },
+        {
+          "id": "u60-l3-s7",
+          "fr": "Après être rentrée, Léa a appelé sa mère.",
+          "en": "After getting home, Léa called her mother.",
+          "note": "u60-l3-n2"
+        },
+        {
+          "id": "u60-l3-s8",
+          "fr": "Il est parti sans avoir dit au revoir.",
+          "en": "He left without saying goodbye.",
+          "note": "u60-l3-n2"
+        },
+        {
+          "id": "u60-l3-s9",
+          "fr": "Basile tient à ce que tout le monde soit là à huit heures.",
+          "en": "Basile insists that everyone be there at eight.",
+          "note": "u60-l3-n3"
+        },
+        {
+          "id": "u60-l3-s10",
+          "fr": "Je ne m'attendais pas à ce que vous soyez si nombreux.",
+          "en": "I didn't expect there to be so many of you.",
+          "note": "u60-l3-n3"
+        },
+        {
+          "id": "u60-l3-s11",
+          "fr": "Le chef veille à ce que la salle soit propre.",
+          "en": "The boss makes sure that the room is clean.",
+          "note": "u60-l3-n3"
+        },
+        {
+          "id": "u60-l3-s12",
+          "fr": "J'ai hâte de vous revoir, quitte à faire deux heures de route.",
+          "en": "I can't wait to see you again, even if it means a two-hour drive."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u60-l3-g1",
+          "prompt": "Je suis désolé ___ arrivé en retard.",
+          "en": "I'm sorry I arrived late.",
+          "answer": "d'être",
+          "options": [
+            "d'être",
+            "que je sois",
+            "d'avoir"
+          ],
+          "why": "u60-l3-n1"
+        },
+        {
+          "id": "u60-l3-g2",
+          "prompt": "Je suis désolé que tu ___ arrivé en retard.",
+          "en": "I'm sorry you arrived late.",
+          "answer": "sois",
+          "options": [
+            "sois",
+            "es",
+            "être"
+          ],
+          "why": "u60-l3-n1"
+        },
+        {
+          "id": "u60-l3-g3",
+          "prompt": "Après ___ ouvert ses cadeaux, Basile a remercié tout le monde.",
+          "en": "After opening his presents, Basile thanked everyone.",
+          "answer": "avoir",
+          "options": [
+            "avoir",
+            "être",
+            "ayant"
+          ],
+          "why": "u60-l3-n2"
+        },
+        {
+          "id": "u60-l3-g4",
+          "prompt": "Après ___ rentrée, Léa a appelé sa mère.",
+          "en": "After getting home, Léa called her mother.",
+          "answer": "être",
+          "options": [
+            "être",
+            "avoir",
+            "étant"
+          ],
+          "why": "u60-l3-n2"
+        },
+        {
+          "id": "u60-l3-g5",
+          "prompt": "Il est parti sans ___ dit au revoir.",
+          "en": "He left without saying goodbye.",
+          "answer": "avoir",
+          "options": [
+            "avoir",
+            "être",
+            "ait"
+          ],
+          "why": "u60-l3-n2"
+        },
+        {
+          "id": "u60-l3-g6",
+          "prompt": "Basile tient à ce que tout le monde ___ là à huit heures.",
+          "en": "Basile insists that everyone be there at eight.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "être"
+          ],
+          "why": "u60-l3-n3"
+        },
+        {
+          "id": "u60-l3-g7",
+          "prompt": "Je ne m'attendais pas ___ ce que vous soyez si nombreux.",
+          "en": "I didn't expect there to be so many of you.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "why": "u60-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u60-l3-v1",
+          "kind": "table",
+          "title": "One person or two?",
+          "caption": "One person: de + infinitive (present or past). Two people: que + subjunctive (present or past).",
+          "head": [
+            "",
+            "One person",
+            "Two people"
+          ],
+          "rows": [
+            [
+              "now or later",
+              "Je suis content de partir.",
+              "Je suis content que tu partes."
+            ],
+            [
+              "before (être)",
+              "Je suis content d'être parti.",
+              "Je suis content que tu sois parti."
+            ],
+            [
+              "before (avoir)",
+              "Je regrette d'avoir dit ça.",
+              "Je regrette que tu aies dit ça."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u60-l4",
+      "title": "Wishes",
+      "goal": "I can make a wish, raise a toast and say what I would have liked, with souhaiter que, que + subjunctive and j'aurais aimé que.",
+      "notes": [
+        {
+          "id": "u60-l4-n1",
+          "title": "Souhaiter que + subjunctive, but espérer que + indicative",
+          "body": "**Souhaiter que** takes the subjunctive: *nous souhaitons que cette année soit excellente*. For the same person, or with a person to whom you wish something: *je te souhaite de réaliser tes rêves*. Careful: **espérer que** takes the **indicative**, because hoping is close to believing: *j'espère que tu as passé une bonne soirée*.",
+          "examples": [
+            {
+              "fr": "Nous souhaitons que cette année soit excellente pour toi.",
+              "en": "We wish you an excellent year."
+            },
+            {
+              "fr": "Je te souhaite de réaliser tous tes rêves.",
+              "en": "I hope you make all your dreams come true."
+            },
+            {
+              "fr": "J'espère que tu as passé une bonne soirée.",
+              "en": "I hope you had a good evening."
+            }
+          ]
+        },
+        {
+          "id": "u60-l4-n2",
+          "title": "Que + subjunctive on its own: a wish",
+          "body": "A sentence can start with **que** + subjunctive to make a wish or a solemn order: *Que la fête commence !* (Let the party begin!). **Vive** is an old subjunctive of *vivre*: *Vive Basile !* (Long live Basile! Three cheers for Basile!).",
+          "examples": [
+            {
+              "fr": "Que la fête commence !",
+              "en": "Let the party begin!"
+            },
+            {
+              "fr": "Que tous tes vœux se réalisent !",
+              "en": "May all your wishes come true!"
+            },
+            {
+              "fr": "Vive Basile !",
+              "en": "Three cheers for Basile!"
+            }
+          ]
+        },
+        {
+          "id": "u60-l4-n3",
+          "title": "J'aurais aimé que + subjunctive",
+          "body": "To say what you would have liked, use the past conditional *j'aurais aimé* or *j'aurais voulu* + **que** + subjunctive: *j'aurais aimé que ma mère soit là*. Use the past subjunctive for something that should have happened earlier: *j'aurais voulu que Plume ait vu ça*.",
+          "examples": [
+            {
+              "fr": "J'aurais aimé que ma mère soit là ce soir.",
+              "en": "I would have liked my mother to be here tonight."
+            },
+            {
+              "fr": "J'aurais voulu que Plume ait vu ça.",
+              "en": "I wish Plume had seen that."
+            },
+            {
+              "fr": "Nous aurions aimé que tu restes plus longtemps.",
+              "en": "We would have liked you to stay longer."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u60-l4-w1",
+          "fr": "le vœu",
+          "en": "wish",
+          "tip": "Meilleurs vœux = best wishes (in January)."
+        },
+        {
+          "id": "u60-l4-w2",
+          "fr": "le souhait",
+          "en": "wish, hope",
+          "tip": "À tes souhaits ! = Bless you! (after a sneeze)."
+        },
+        {
+          "id": "u60-l4-w3",
+          "fr": "exaucer",
+          "en": "to grant (a wish)",
+          "tip": "Mon vœu a été exaucé."
+        },
+        {
+          "id": "u60-l4-w4",
+          "fr": "se réaliser",
+          "en": "to come true",
+          "tip": "Mon rêve se réalise."
+        },
+        {
+          "id": "u60-l4-w5",
+          "fr": "porter un toast",
+          "en": "to raise a toast",
+          "tip": "Porter un toast à quelqu'un."
+        },
+        {
+          "id": "u60-l4-w6",
+          "fr": "trinquer",
+          "en": "to clink glasses",
+          "tip": "On trinque ? = Cheers?"
+        },
+        {
+          "id": "u60-l4-w7",
+          "fr": "à la tienne",
+          "en": "cheers (to you)",
+          "tip": "To several people or politely: à la vôtre."
+        },
+        {
+          "id": "u60-l4-w8",
+          "fr": "le discours",
+          "en": "speech",
+          "tip": "Faire un discours = to give a speech."
+        },
+        {
+          "id": "u60-l4-w9",
+          "fr": "souffler",
+          "en": "to blow (out)",
+          "tip": "Souffler les bougies = to blow out the candles."
+        },
+        {
+          "id": "u60-l4-w10",
+          "fr": "vive",
+          "en": "long live, three cheers for",
+          "tip": "Vive les vacances ! Also vive la France."
+        },
+        {
+          "id": "u60-l4-w11",
+          "fr": "longue vie à",
+          "en": "long life to",
+          "tip": "Longue vie à la boulangerie !"
+        },
+        {
+          "id": "u60-l4-w12",
+          "fr": "de tout cœur",
+          "en": "wholeheartedly, with all my heart",
+          "tip": "Je te remercie de tout cœur."
+        },
+        {
+          "id": "u60-l4-w13",
+          "fr": "chaleureux / chaleureuse",
+          "en": "warm (welcome, words)",
+          "tip": "Un accueil chaleureux = a warm welcome."
+        },
+        {
+          "id": "u60-l4-w14",
+          "fr": "épanoui(e)",
+          "en": "happy, fulfilled",
+          "tip": "Une personne épanouie is happy with life."
+        },
+        {
+          "id": "u60-l4-w15",
+          "fr": "j'aurais aimé que",
+          "en": "I would have liked (+ subjunctive)",
+          "tip": "J'aurais aimé que tu sois là."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u60-l4-s1",
+          "fr": "Nous souhaitons que cette année soit excellente pour toi.",
+          "en": "We wish you an excellent year.",
+          "note": "u60-l4-n1"
+        },
+        {
+          "id": "u60-l4-s2",
+          "fr": "Je te souhaite de réaliser tous tes rêves.",
+          "en": "I hope you make all your dreams come true.",
+          "note": "u60-l4-n1"
+        },
+        {
+          "id": "u60-l4-s3",
+          "fr": "J'espère que tu as passé une bonne soirée.",
+          "en": "I hope you had a good evening.",
+          "note": "u60-l4-n1"
+        },
+        {
+          "id": "u60-l4-s4",
+          "fr": "Que la fête commence !",
+          "en": "Let the party begin!",
+          "note": "u60-l4-n2"
+        },
+        {
+          "id": "u60-l4-s5",
+          "fr": "Que tous tes vœux se réalisent !",
+          "en": "May all your wishes come true!",
+          "note": "u60-l4-n2"
+        },
+        {
+          "id": "u60-l4-s6",
+          "fr": "Vive Basile ! Longue vie à la boulangerie !",
+          "en": "Three cheers for Basile! Long live the bakery!",
+          "note": "u60-l4-n2"
+        },
+        {
+          "id": "u60-l4-s7",
+          "fr": "J'aurais aimé que ma mère soit là ce soir.",
+          "en": "I would have liked my mother to be here tonight.",
+          "note": "u60-l4-n3"
+        },
+        {
+          "id": "u60-l4-s8",
+          "fr": "J'aurais voulu que Plume ait vu ça.",
+          "en": "I wish Plume had seen that.",
+          "note": "u60-l4-n3"
+        },
+        {
+          "id": "u60-l4-s9",
+          "fr": "Levons nos verres et portons un toast à Basile !",
+          "en": "Let's raise our glasses and drink a toast to Basile!"
+        },
+        {
+          "id": "u60-l4-s10",
+          "fr": "À la tienne, Basile ! On trinque ?",
+          "en": "Cheers, Basile! Shall we clink glasses?"
+        },
+        {
+          "id": "u60-l4-s11",
+          "fr": "Basile a soufflé les cinquante bougies d'un seul coup.",
+          "en": "Basile blew out all fifty candles in one go."
+        },
+        {
+          "id": "u60-l4-s12",
+          "fr": "Je te remercie de tout cœur pour ce discours chaleureux.",
+          "en": "I thank you with all my heart for this warm speech."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u60-l4-g1",
+          "prompt": "Nous souhaitons que cette année ___ excellente pour toi.",
+          "en": "We wish you an excellent year.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera"
+          ],
+          "why": "u60-l4-n1"
+        },
+        {
+          "id": "u60-l4-g2",
+          "prompt": "J'espère que tu ___ passé une bonne soirée.",
+          "en": "I hope you had a good evening.",
+          "answer": "as",
+          "options": [
+            "as",
+            "aies",
+            "es"
+          ],
+          "why": "u60-l4-n1"
+        },
+        {
+          "id": "u60-l4-g3",
+          "prompt": "Je te souhaite ___ réaliser tous tes rêves.",
+          "en": "I hope you make all your dreams come true.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "à"
+          ],
+          "why": "u60-l4-n1"
+        },
+        {
+          "id": "u60-l4-g4",
+          "prompt": "Qu'il ___ heureux !",
+          "en": "May he be happy!",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "être"
+          ],
+          "why": "u60-l4-n2"
+        },
+        {
+          "id": "u60-l4-g5",
+          "prompt": "J'aurais aimé que ma mère ___ là ce soir.",
+          "en": "I would have liked my mother to be here tonight.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "était"
+          ],
+          "why": "u60-l4-n3"
+        },
+        {
+          "id": "u60-l4-g6",
+          "prompt": "J'aurais voulu que Plume ___ vu ça.",
+          "en": "I wish Plume had seen that.",
+          "answer": "ait",
+          "options": [
+            "ait",
+            "a",
+            "avait"
+          ],
+          "why": "u60-l4-n3"
+        },
+        {
+          "id": "u60-l4-g7",
+          "prompt": "Levons nos verres et ___ un toast à Basile !",
+          "en": "Let's raise our glasses and drink a toast to Basile!",
+          "answer": "portons",
+          "options": [
+            "portons",
+            "porter",
+            "portant"
+          ],
+          "why": "u60-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u60-l4-v1",
+          "kind": "table",
+          "title": "Wish or hope?",
+          "caption": "Wishing takes the subjunctive; hoping takes the indicative.",
+          "head": [
+            "Phrase",
+            "Mood",
+            "Example"
+          ],
+          "rows": [
+            [
+              "souhaiter que",
+              "subjunctive",
+              "Je souhaite que tu sois heureux."
+            ],
+            [
+              "espérer que",
+              "indicative",
+              "J'espère que tu es heureux."
+            ],
+            [
+              "j'aurais aimé que",
+              "subjunctive",
+              "J'aurais aimé que tu sois là."
+            ],
+            [
+              "que… !",
+              "subjunctive",
+              "Que la fête commence !"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u60-l5",
+      "title": "The surprise party",
+      "goal": "I can follow a story told in the past with feelings in the past subjunctive, and use a few idioms for strong emotions.",
+      "notes": [
+        {
+          "id": "u60-l5-n1",
+          "title": "The past subjunctive in a story",
+          "body": "In a story told in the past, a feeling or a judgment is often followed by the past subjunctive for what happened before it: *il était ému que sa sœur soit venue*, *je trouvais bizarre que Minou ait passé la semaine là*. The main verb can be in the imparfait or the passé composé; the subjunctive does not change.",
+          "examples": [
+            {
+              "fr": "Je n'arrive pas à croire que vous ayez fait tout ça pour moi.",
+              "en": "I can't believe you've done all this for me."
+            },
+            {
+              "fr": "Il était ému que sa sœur soit venue de Marseille.",
+              "en": "He was moved that his sister had come from Marseille."
+            },
+            {
+              "fr": "Je trouvais bizarre que Minou ait passé la semaine devant la salle.",
+              "en": "I thought it strange that Minou had spent the week outside the hall."
+            }
+          ]
+        },
+        {
+          "id": "u60-l5-n2",
+          "title": "Ne pas en revenir, avoir la gorge nouée",
+          "body": "French has short idioms for strong emotion. **Ne pas en revenir** means *to be unable to get over it*, to be amazed: *il n'en revenait pas*. **Avoir la gorge nouée** (a knotted throat) means you are too moved to speak easily. **Le fou rire** is a fit of giggles you can't stop.",
+          "examples": [
+            {
+              "fr": "Basile est resté immobile : il n'en revenait pas.",
+              "en": "Basile stood still: he couldn't believe it."
+            },
+            {
+              "fr": "Il a dit merci, la gorge nouée.",
+              "en": "He said thank you, with a lump in his throat."
+            },
+            {
+              "fr": "Pendant le diaporama, tout le monde a eu le fou rire.",
+              "en": "During the slideshow, everyone got the giggles."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u60-l5-w1",
+          "fr": "la guirlande",
+          "en": "garland, string of decorations",
+          "tip": "Une guirlande lumineuse = fairy lights."
+        },
+        {
+          "id": "u60-l5-w2",
+          "fr": "le diaporama",
+          "en": "slideshow",
+          "tip": "From la diapositive, a slide."
+        },
+        {
+          "id": "u60-l5-w3",
+          "fr": "le jour J",
+          "en": "the big day, D-day",
+          "tip": "Say: le jour ji."
+        },
+        {
+          "id": "u60-l5-w4",
+          "fr": "le prétexte",
+          "en": "excuse, pretext",
+          "tip": "Trouver un prétexte = to find an excuse."
+        },
+        {
+          "id": "u60-l5-w5",
+          "fr": "faire semblant de",
+          "en": "to pretend to",
+          "tip": "Elle fait semblant de dormir."
+        },
+        {
+          "id": "u60-l5-w6",
+          "fr": "la pénombre",
+          "en": "half-light, semi-darkness",
+          "tip": "Dans la pénombre = in the half-dark."
+        },
+        {
+          "id": "u60-l5-w7",
+          "fr": "immobile",
+          "en": "still, motionless",
+          "tip": "Rester immobile = to stand still."
+        },
+        {
+          "id": "u60-l5-w8",
+          "fr": "ne pas en revenir",
+          "en": "to be amazed, to be unable to get over it",
+          "tip": "Je n'en reviens pas ! = I can't believe it!"
+        },
+        {
+          "id": "u60-l5-w9",
+          "fr": "avoir la gorge nouée",
+          "en": "to have a lump in your throat",
+          "tip": "Nouer = to tie a knot."
+        },
+        {
+          "id": "u60-l5-w10",
+          "fr": "le fou rire",
+          "en": "fit of giggles",
+          "tip": "Avoir le fou rire = to get the giggles."
+        },
+        {
+          "id": "u60-l5-w11",
+          "fr": "ridicule",
+          "en": "ridiculous, silly",
+          "tip": "Same form for masculine and feminine."
+        },
+        {
+          "id": "u60-l5-w12",
+          "fr": "les retrouvailles",
+          "en": "reunion (of people)",
+          "tip": "Always plural and feminine."
+        },
+        {
+          "id": "u60-l5-w13",
+          "fr": "le soupçon",
+          "en": "suspicion",
+          "tip": "Avoir des soupçons = to be suspicious."
+        },
+        {
+          "id": "u60-l5-w14",
+          "fr": "tout se sait",
+          "en": "news travels fast, everything gets out",
+          "tip": "Dans un village, tout se sait."
+        },
+        {
+          "id": "u60-l5-w15",
+          "fr": "se précipiter",
+          "en": "to rush, to dash",
+          "tip": "Il se précipite vers la porte."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u60-l5-s1",
+          "fr": "Je n'arrive pas à croire que vous ayez fait tout ça pour moi.",
+          "en": "I can't believe you've done all this for me.",
+          "note": "u60-l5-n1"
+        },
+        {
+          "id": "u60-l5-s2",
+          "fr": "Il était ému que sa sœur soit venue de Marseille.",
+          "en": "He was moved that his sister had come from Marseille.",
+          "note": "u60-l5-n1"
+        },
+        {
+          "id": "u60-l5-s3",
+          "fr": "Je trouvais bizarre que Minou ait passé la semaine devant la salle.",
+          "en": "I thought it strange that Minou had spent the week outside the hall.",
+          "note": "u60-l5-n1"
+        },
+        {
+          "id": "u60-l5-s4",
+          "fr": "Je regrette que mes parents ne soient plus là.",
+          "en": "I am sorry that my parents are no longer here.",
+          "note": "u60-l5-n1"
+        },
+        {
+          "id": "u60-l5-s5",
+          "fr": "Basile est resté immobile : il n'en revenait pas.",
+          "en": "Basile stood still: he couldn't believe it.",
+          "note": "u60-l5-n2"
+        },
+        {
+          "id": "u60-l5-s6",
+          "fr": "Il a dit merci, la gorge nouée.",
+          "en": "He said thank you, with a lump in his throat.",
+          "note": "u60-l5-n2"
+        },
+        {
+          "id": "u60-l5-s7",
+          "fr": "Le jour J, Léa a trouvé un prétexte.",
+          "en": "On the big day, Léa found an excuse."
+        },
+        {
+          "id": "u60-l5-s8",
+          "fr": "Elle a fait semblant d'avoir besoin d'aide.",
+          "en": "She pretended she needed help."
+        },
+        {
+          "id": "u60-l5-s9",
+          "fr": "Capucine a mis des guirlandes partout dans la salle.",
+          "en": "Capucine put garlands all over the hall."
+        },
+        {
+          "id": "u60-l5-s10",
+          "fr": "À Vallonsec, tout se sait !",
+          "en": "In Vallonsec, news travels fast!"
+        },
+        {
+          "id": "u60-l5-s11",
+          "fr": "Les retrouvailles ont été très joyeuses.",
+          "en": "The reunion was very joyful."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u60-l5-g1",
+          "prompt": "Je n'arrive pas à croire que vous ___ fait tout ça pour moi.",
+          "en": "I can't believe you've done all this for me.",
+          "answer": "ayez",
+          "options": [
+            "ayez",
+            "avez",
+            "soyez"
+          ],
+          "why": "u60-l5-n1"
+        },
+        {
+          "id": "u60-l5-g2",
+          "prompt": "Il était ému que sa sœur ___ venue de Marseille.",
+          "en": "He was moved that his sister had come from Marseille.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "ait",
+            "était"
+          ],
+          "why": "u60-l5-n1"
+        },
+        {
+          "id": "u60-l5-g3",
+          "prompt": "Je regrette que mes parents ne ___ plus là.",
+          "en": "I am sorry that my parents are no longer here.",
+          "answer": "soient",
+          "options": [
+            "soient",
+            "sont",
+            "soit"
+          ],
+          "why": "u60-l5-n1"
+        },
+        {
+          "id": "u60-l5-g4",
+          "prompt": "Basile est resté immobile : il n'en ___ pas.",
+          "en": "Basile stood still: he couldn't believe it.",
+          "answer": "revenait",
+          "options": [
+            "revenait",
+            "revenir",
+            "revenu"
+          ],
+          "why": "u60-l5-n2"
+        },
+        {
+          "id": "u60-l5-g5",
+          "prompt": "Elle a fait ___ d'avoir besoin d'aide.",
+          "en": "She pretended she needed help.",
+          "answer": "semblant",
+          "options": [
+            "semblant",
+            "semblable",
+            "sembler"
+          ],
+          "why": "u60-l5-n2"
+        },
+        {
+          "id": "u60-l5-g6",
+          "prompt": "Les retrouvailles ont été très ___.",
+          "en": "The reunion was very joyful.",
+          "answer": "joyeuses",
+          "options": [
+            "joyeuses",
+            "joyeux",
+            "joyeuse"
+          ],
+          "why": "u60-l5-n2"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u60-l5-r1",
+          "kind": "story",
+          "title": "La fête surprise de Basile",
+          "source": "Written for the course",
+          "intro": "Basile has turned fifty, and his bakery is twenty years old. His friends throw him a surprise party, but keeping a secret in a small town is not easy. Plume tells the story.",
+          "lines": [
+            {
+              "fr": "Le mois dernier, Basile a eu cinquante ans, et sa boulangerie a fêté ses vingt ans.",
+              "en": "Last month, Basile turned fifty, and his bakery celebrated its twentieth birthday."
+            },
+            {
+              "fr": "Il fallait que nous organisions quelque chose, mais sans qu'il se doute de rien.",
+              "en": "We had to organise something, but without him suspecting a thing."
+            },
+            {
+              "fr": "Hugo s'est chargé de la salle polyvalente, Capucine des guirlandes, et moi du diaporama.",
+              "en": "Hugo took charge of the community hall, Capucine of the garlands, and I did the slideshow."
+            },
+            {
+              "fr": "Pendant trois semaines, nous avons tout préparé en cachette. Le plus difficile, c'était de garder le secret : à Vallonsec, tout se sait !",
+              "en": "For three weeks, we prepared everything in secret. The hardest part was keeping the secret: in Vallonsec, news travels fast!"
+            },
+            {
+              "fr": "Le jour J, Léa a trouvé un prétexte. Elle a fait semblant d'avoir besoin d'aide pour porter un meuble à la salle polyvalente.",
+              "en": "On the big day, Léa found an excuse. She pretended she needed help to carry a piece of furniture to the community hall."
+            },
+            {
+              "fr": "Basile a accepté sans poser de questions. Nous l'attendions dans la pénombre, à peine cachés derrière les rideaux.",
+              "en": "Basile agreed without asking any questions. We were waiting for him in the half-dark, barely hidden behind the curtains."
+            },
+            {
+              "fr": "Quand il a poussé la porte, nous avons allumé les lumières et crié : « Surprise ! »",
+              "en": "When he pushed the door open, we switched on the lights and shouted: \"Surprise!\""
+            },
+            {
+              "fr": "Basile est resté immobile. Il n'en revenait pas.",
+              "en": "Basile stood still. He couldn't believe it."
+            },
+            {
+              "fr": "« Je n'arrive pas à croire que vous ayez fait tout ça pour moi », a-t-il dit, la gorge nouée.",
+              "en": "\"I can't believe you've done all this for me,\" he said, with a lump in his throat."
+            },
+            {
+              "fr": "Il était surtout ému que sa sœur soit venue de Marseille : il ne l'avait pas vue depuis cinq ans. Les retrouvailles ont été très joyeuses.",
+              "en": "Above all, he was moved that his sister had come from Marseille: he hadn't seen her for five years. The reunion was very joyful."
+            },
+            {
+              "fr": "Pendant le diaporama, tout le monde a eu le fou rire : on le voyait à vingt ans, avec une coiffure ridicule !",
+              "en": "During the slideshow, everyone got the giggles: you could see him at twenty, with a ridiculous haircut!"
+            },
+            {
+              "fr": "Puis Hugo a porté un toast : « Que ta boulangerie vive encore vingt ans ! »",
+              "en": "Then Hugo raised a toast: \"May your bakery live another twenty years!\""
+            },
+            {
+              "fr": "Basile a soufflé ses bougies et il a fait un petit discours : « Je regrette que mes parents ne soient plus là pour voir ça. Mais je suis tellement heureux que vous soyez tous venus ! »",
+              "en": "Basile blew out his candles and gave a short speech: \"I'm sorry my parents are no longer here to see this. But I'm so happy that you all came!\""
+            },
+            {
+              "fr": "Plus tard, il m'a avoué qu'il avait eu un petit soupçon : « Je trouvais bizarre que Minou ait passé toute la semaine devant la salle polyvalente. »",
+              "en": "Later, he admitted to me that he had had a small suspicion: \"I thought it strange that Minou had spent the whole week outside the community hall.\""
+            },
+            {
+              "fr": "Minou, lui, savait tout depuis le début : il avait trouvé la cachette du gâteau. À la fin de la soirée, il s'est précipité sur les restes.",
+              "en": "Minou, for his part, had known everything from the start: he had found the hiding place of the cake. At the end of the evening, he rushed for the leftovers."
+            }
+          ],
+          "questions": [
+            {
+              "q": "How old did Basile turn?",
+              "options": [
+                "Fifty",
+                "Twenty",
+                "Sixty"
+              ],
+              "answer": "Fifty"
+            },
+            {
+              "q": "What excuse did Léa use to bring Basile to the hall?",
+              "options": [
+                "She pretended she needed help carrying furniture",
+                "She said the bakery had a problem",
+                "She invited him to a meeting"
+              ],
+              "answer": "She pretended she needed help carrying furniture"
+            },
+            {
+              "q": "Why was Basile especially moved?",
+              "options": [
+                "His sister had come from Marseille",
+                "The mayor gave a speech",
+                "He got a new oven"
+              ],
+              "answer": "His sister had come from Marseille"
+            },
+            {
+              "q": "What had made Basile a little suspicious?",
+              "options": [
+                "Minou had spent the week outside the hall",
+                "Plume had told him",
+                "He had seen the garlands"
+              ],
+              "answer": "Minou had spent the week outside the hall"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
