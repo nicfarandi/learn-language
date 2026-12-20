@@ -43,9 +43,13 @@ import u40 from './u40.json';
 import u41 from './u41.json';
 import u42 from './u42.json';
 import u43 from './u43.json';
+import u44 from './u44.json';
+import u45 from './u45.json';
+import u46 from './u46.json';
+import u47 from './u47.json';
 
 /** Every unit in course order. Add a new unit's JSON here once it has passed the content tests. */
-export const UNITS: readonly Unit[] = [u00, u01, u02, u03, u04, u05, u06, u07, u08, u09, u10, u11, u12, u13, u14, u15, u16, u17, u18, u19, u20, u21, u22, u23, u24, u25, u26, u27, u28, u29, u30, u31, u32, u33, u34, u35, u36, u37, u38, u39, u40, u41, u42, u43] as Unit[];
+export const UNITS: readonly Unit[] = [u00, u01, u02, u03, u04, u05, u06, u07, u08, u09, u10, u11, u12, u13, u14, u15, u16, u17, u18, u19, u20, u21, u22, u23, u24, u25, u26, u27, u28, u29, u30, u31, u32, u33, u34, u35, u36, u37, u38, u39, u40, u41, u42, u43, u44, u45, u46, u47] as Unit[];
 
 export type LessonRef = { unit: Unit; lesson: Lesson; index: number };
 

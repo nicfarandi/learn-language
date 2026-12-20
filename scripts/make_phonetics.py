@@ -18,7 +18,7 @@ OUT = os.path.join(ROOT, 'content', 'fr', 'phonetics.json')
 OVERRIDES = {'enthousiaste': 'ɑ̃tuzjast', "Elle est enthousiaste, c'est chouette !": 'ɛl ɛ ɑ̃tuzjast sɛ ʃwɛt', 'Au subjonctif, le radical de parler est parl-.': 'o sybʒɔ̃ktif lə ʁadikal də paʁle ɛ paʁl', 'bon week-end': 'bɔ̃ wikɛnd', 'à plus': 'a plys', 'Bon week-end !': 'bɔ̃ wikɛnd', 'avant-hier': 'avɑ̃tjɛʁ'}
 
 # English loanwords espeak reads in English: respelled so it reads them the French way.
-RESPELL = {'hall': 'ôl', 'wifi': 'ouifi', 'camping': 'campigne', 'football': 'foutbol', 'jean': 'djine', 'shampooing': 'champouin', 'dos': 'dô', "qu'hier": 'kièr', 'e-mail': 'imèle', 'week-end': 'ouikènde', 'foot': 'foute', 'pull': 'pule', 'sport': 'spore', 'tennis': 'ténisse', 'sandwich': 'sandouitch'}
+RESPELL = {'parking': 'parkigne', 'hall': 'ôl', 'wifi': 'ouifi', 'camping': 'campigne', 'football': 'foutbol', 'jean': 'djine', 'shampooing': 'champouin', 'dos': 'dô', "qu'hier": 'kièr', 'e-mail': 'imèle', 'week-end': 'ouikènde', 'foot': 'foute', 'pull': 'pule', 'sport': 'spore', 'tennis': 'ténisse', 'sandwich': 'sandouitch'}
 
 
 # Words after which the "z" liaison is required. espeak also links after verbs and plural nouns

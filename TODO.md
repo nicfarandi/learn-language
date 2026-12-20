@@ -15,10 +15,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **B1** (Stage 5)
 
-- [ ] Unit 44: Whose, where
-- [ ] Unit 45: Two pronouns
-- [ ] Unit 46: While doing
-- [ ] Unit 47: Cause and result
 - [ ] Unit 48: But, although
 - [ ] Unit 49: He said that
 - [ ] Unit 50: Made by
@@ -124,6 +120,10 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 47: Cause and result — parce que / puisque / grâce à / donc / si bien que; news article on a transport strike
+- [x] Unit 46: While doing — gérondif, -ment adverbs; swimming dialogue; Basile's apple-tart recipe
+- [x] Unit 45: Two pronouns — double pronouns and commands; favours; dialogue Tu me la prêtes ?
+- [x] Unit 44: Whose, where — dont, où, ce qui / ce que; DIY-shop dialogue; story La ville où j'ai grandi
 - [x] Unit 43: This one, mine — celui / celle, -ci / -là, le mien; phone-shop dialogue and product charts
 - [x] Unit 42: How I feel — feelings and doubt + subjonctif; Verlaine, Il pleure dans mon cœur
 - [x] Unit 41: It's necessary that — subjonctif (regular and irregular), il faut que, vouloir que; flat-share rules dialogue

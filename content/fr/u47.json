@@ -1,0 +1,1743 @@
+{
+  "id": "u47",
+  "number": 47,
+  "title": "Cause and result",
+  "summary": "Learn to say why things happen with parce que, puisque, comme, grâce à and à cause de, and what follows with donc, c'est pourquoi and si bien que. Then read a news article about a transport strike in Minou's town.",
+  "canDo": [
+    "I can explain why something happened, with parce que, car, puisque and comme, and I know where each one goes in a sentence.",
+    "I can say what caused a problem or a success, with à cause de, grâce à and en raison de.",
+    "I can give the result of a situation, with donc, alors, c'est pourquoi, par conséquent and si bien que.",
+    "I can read a short news article about a problem in a town, and say what caused it, what happened and what followed."
+  ],
+  "lessons": [
+    {
+      "id": "u47-l1",
+      "title": "Because, since (puisque, comme)",
+      "goal": "I can give a reason with parce que, car, puisque and comme, and put it in the right place in a sentence.",
+      "notes": [
+        {
+          "id": "u47-l1-n1",
+          "title": "Parce que and car: because",
+          "body": "**Parce que** is the everyday word for *because*. It gives the reason after the result. **Car** means the same, but it is more formal and mostly used in writing. It always comes after a comma, and it is followed by a full clause.",
+          "examples": [
+            {
+              "fr": "Je reste à la maison, parce qu'il pleut.",
+              "en": "I'm staying home, because it's raining."
+            },
+            {
+              "fr": "Je suis en retard parce que le bus est en panne.",
+              "en": "I'm late because the bus has broken down."
+            },
+            {
+              "fr": "Je reste ici, car je suis très fatigué.",
+              "en": "I'm staying here, because I'm very tired."
+            }
+          ]
+        },
+        {
+          "id": "u47-l1-n2",
+          "title": "Puisque and comme: since, as",
+          "body": "Use **puisque** (since, given that) and **comme** (as, since) when the listener already knows the reason. Both start the sentence, and the result comes after the comma. **Puisque** and **comme** are each followed by a clause with a subject and a verb.",
+          "examples": [
+            {
+              "fr": "Puisque tu es là, on peut commencer.",
+              "en": "Since you're here, we can start."
+            },
+            {
+              "fr": "Comme il pleut, nous prenons le bus.",
+              "en": "As it's raining, we take the bus."
+            },
+            {
+              "fr": "Puisque tu n'as pas faim, on mange plus tard.",
+              "en": "Since you're not hungry, we'll eat later."
+            }
+          ]
+        },
+        {
+          "id": "u47-l1-n3",
+          "title": "Where the reason goes, and pour cette raison",
+          "body": "**Parce que** and **car** come after the result. **Puisque** and **comme** usually come first. **Pour cette raison** (for this reason) works the other way round: the reason comes first, then *pour cette raison*, then the result, with no clause after it.",
+          "examples": [
+            {
+              "fr": "Il rentre tôt, parce qu'il est épuisé.",
+              "en": "He goes home early, because he is exhausted."
+            },
+            {
+              "fr": "Comme il est épuisé, il rentre tôt.",
+              "en": "As he is exhausted, he goes home early."
+            },
+            {
+              "fr": "Il est épuisé. Pour cette raison, il rentre tôt.",
+              "en": "He is exhausted. For this reason, he goes home early."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u47-l1-w1",
+          "fr": "puisque",
+          "en": "given that, since",
+          "tip": "Puisque tu es là means since you are here."
+        },
+        {
+          "id": "u47-l1-w2",
+          "fr": "comme",
+          "en": "as, since (because)",
+          "tip": "Comme il pleut means as it is raining. Start the clause with it."
+        },
+        {
+          "id": "u47-l1-w3",
+          "fr": "car",
+          "en": "because (formal)",
+          "tip": "Used in writing and careful speech. Always after a comma."
+        },
+        {
+          "id": "u47-l1-w4",
+          "fr": "la cause",
+          "en": "cause",
+          "tip": "La cause du problème is the cause of the problem."
+        },
+        {
+          "id": "u47-l1-w5",
+          "fr": "expliquer",
+          "en": "to explain",
+          "tip": "Tu peux m'expliquer ? means can you explain to me?"
+        },
+        {
+          "id": "u47-l1-w6",
+          "fr": "l'explication",
+          "en": "explanation",
+          "tip": "Une bonne explication is a clear reason."
+        },
+        {
+          "id": "u47-l1-w7",
+          "fr": "sinon",
+          "en": "otherwise, if not",
+          "tip": "Dépêche-toi, sinon on rate le train means hurry up, or we'll miss the train."
+        },
+        {
+          "id": "u47-l1-w8",
+          "fr": "d'ailleurs",
+          "en": "besides, what's more",
+          "tip": "Used to add another reason or a side point."
+        },
+        {
+          "id": "u47-l1-w9",
+          "fr": "épuisé(e)",
+          "en": "exhausted",
+          "tip": "Stronger than fatigué: very, very tired."
+        },
+        {
+          "id": "u47-l1-w10",
+          "fr": "tant pis",
+          "en": "too bad, never mind",
+          "tip": "Said when you accept something you cannot change."
+        },
+        {
+          "id": "u47-l1-w11",
+          "fr": "en effet",
+          "en": "indeed, in fact (as a reason)",
+          "tip": "Je reste : en effet, il pleut. Used to back up what you just said."
+        },
+        {
+          "id": "u47-l1-w12",
+          "fr": "pour cette raison",
+          "en": "for this reason",
+          "tip": "Introduces the result of what came before."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u47-l1-s1",
+          "fr": "Je suis en retard parce que le bus est en panne.",
+          "en": "I'm late because the bus has broken down.",
+          "note": "u47-l1-n1"
+        },
+        {
+          "id": "u47-l1-s2",
+          "fr": "Pourquoi es-tu fatigué ? Parce que je n'ai pas dormi.",
+          "en": "Why are you tired? Because I didn't sleep.",
+          "note": "u47-l1-n1"
+        },
+        {
+          "id": "u47-l1-s3",
+          "fr": "Je reste à la maison, car il fait très froid.",
+          "en": "I'm staying home, because it is very cold.",
+          "note": "u47-l1-n1"
+        },
+        {
+          "id": "u47-l1-s4",
+          "fr": "Puisque tu es là, on peut commencer.",
+          "en": "Since you're here, we can start.",
+          "note": "u47-l1-n2"
+        },
+        {
+          "id": "u47-l1-s5",
+          "fr": "Comme il pleut, nous prenons le bus.",
+          "en": "As it's raining, we take the bus.",
+          "note": "u47-l1-n2"
+        },
+        {
+          "id": "u47-l1-s6",
+          "fr": "Puisque tu n'as pas faim, on mange plus tard.",
+          "en": "Since you're not hungry, we'll eat later.",
+          "note": "u47-l1-n2"
+        },
+        {
+          "id": "u47-l1-s7",
+          "fr": "Il rentre tôt, parce qu'il est épuisé.",
+          "en": "He goes home early, because he is exhausted.",
+          "note": "u47-l1-n3"
+        },
+        {
+          "id": "u47-l1-s8",
+          "fr": "Dépêche-toi, sinon nous allons rater le train.",
+          "en": "Hurry up, or we're going to miss the train."
+        },
+        {
+          "id": "u47-l1-s9",
+          "fr": "Peux-tu m'expliquer la cause du problème ?",
+          "en": "Can you explain the cause of the problem?"
+        },
+        {
+          "id": "u47-l1-s10",
+          "fr": "Il est épuisé, d'ailleurs il a très peu dormi.",
+          "en": "He is exhausted, besides he has slept very little."
+        },
+        {
+          "id": "u47-l1-s11",
+          "fr": "Tant pis, on rentre à pied.",
+          "en": "Too bad, we walk home."
+        },
+        {
+          "id": "u47-l1-s12",
+          "fr": "Pour cette raison, le cours est annulé.",
+          "en": "For this reason, the class is cancelled.",
+          "note": "u47-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u47-l1-g1",
+          "prompt": "___ il pleut, nous prenons le bus.",
+          "en": "As it's raining, we take the bus.",
+          "answer": "Comme",
+          "options": [
+            "Comme",
+            "Sinon"
+          ],
+          "why": "u47-l1-n2"
+        },
+        {
+          "id": "u47-l1-g2",
+          "prompt": "Je reste ici, ___ je suis très fatigué.",
+          "en": "I'm staying here, because I'm very tired.",
+          "answer": "car",
+          "options": [
+            "car",
+            "sinon"
+          ],
+          "why": "u47-l1-n1"
+        },
+        {
+          "id": "u47-l1-g3",
+          "prompt": "Pourquoi es-tu triste ? — ___ je n'ai pas de nouvelles de Hugo.",
+          "en": "Why are you sad? — Because I have no news from Hugo.",
+          "answer": "Parce que",
+          "options": [
+            "Parce que",
+            "Pourquoi"
+          ],
+          "why": "u47-l1-n1"
+        },
+        {
+          "id": "u47-l1-g4",
+          "prompt": "___ tu es là, on peut commencer.",
+          "en": "Since you're here, we can start.",
+          "answer": "Puisque",
+          "options": [
+            "Puisque",
+            "Sinon"
+          ],
+          "why": "u47-l1-n2"
+        },
+        {
+          "id": "u47-l1-g5",
+          "prompt": "Le bus est en panne. ___, nous rentrons à pied.",
+          "en": "The bus has broken down. For this reason, we walk home.",
+          "answer": "Pour cette raison",
+          "options": [
+            "Pour cette raison",
+            "Comme"
+          ],
+          "why": "u47-l1-n3"
+        },
+        {
+          "id": "u47-l1-g6",
+          "prompt": "Il rentre tôt, ___ est épuisé.",
+          "en": "He goes home early, because he is exhausted.",
+          "answer": "parce qu'il",
+          "options": [
+            "parce qu'il",
+            "pour cette raison il"
+          ],
+          "why": "u47-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u47-l1-v1",
+          "kind": "table",
+          "title": "Four ways to say because",
+          "caption": "Parce que is the everyday word. Car, puisque and comme sound more formal, or give a reason the listener already knows.",
+          "head": [
+            "Word",
+            "Meaning",
+            "Position",
+            "Example"
+          ],
+          "rows": [
+            [
+              "parce que",
+              "because",
+              "after the result",
+              "Je reste, parce que je suis fatigué."
+            ],
+            [
+              "car",
+              "because (formal)",
+              "after the result, after a comma",
+              "Je reste, car je suis fatigué."
+            ],
+            [
+              "puisque",
+              "since, given that",
+              "usually first",
+              "Puisque tu es fatigué, reste."
+            ],
+            [
+              "comme",
+              "as, since",
+              "usually first",
+              "Comme tu es fatigué, reste."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u47-l2",
+      "title": "Thanks to, because of",
+      "goal": "I can say what caused a problem or a success, with à cause de, grâce à and en raison de.",
+      "notes": [
+        {
+          "id": "u47-l2-n1",
+          "title": "À cause de: because of (a problem)",
+          "body": "**À cause de** + a noun means *because of*. It is used for a bad or unwanted thing: a delay, a problem, an accident. With an article, it becomes *à cause du* or *à cause des*. For a full clause, use *parce que* instead.",
+          "examples": [
+            {
+              "fr": "Le train est en retard à cause du brouillard.",
+              "en": "The train is late because of the fog."
+            },
+            {
+              "fr": "Je suis en retard à cause de mon vélo cassé.",
+              "en": "I'm late because of my broken bike."
+            },
+            {
+              "fr": "Il n'y a pas de bus à cause des travaux.",
+              "en": "There's no bus because of the roadworks."
+            }
+          ]
+        },
+        {
+          "id": "u47-l2-n2",
+          "title": "Grâce à: thanks to (a good thing)",
+          "body": "**Grâce à** + a noun means *thanks to*. It is used for a good result, so it is the opposite of *à cause de*. With an article, it becomes *grâce au* or *grâce aux*. You can use it to thank someone: *grâce à toi*.",
+          "examples": [
+            {
+              "fr": "Grâce à Léa, nous avons trouvé le chemin.",
+              "en": "Thanks to Léa, we found the way."
+            },
+            {
+              "fr": "Grâce à mon vélo, j'arrive toujours à l'heure.",
+              "en": "Thanks to my bike, I always arrive on time."
+            },
+            {
+              "fr": "Grâce aux conseils de Basile, le pain est bon.",
+              "en": "Thanks to Basile's advice, the bread is good."
+            }
+          ]
+        },
+        {
+          "id": "u47-l2-n3",
+          "title": "En raison de: due to (formal)",
+          "body": "**En raison de** means *because of* or *due to*. It is more formal than *à cause de*, so you will see it in notices, news and letters. It needs a noun, with *du* or *des*: *en raison du verglas*, *en raison des travaux*.",
+          "examples": [
+            {
+              "fr": "Le bus ne passe pas en raison des travaux.",
+              "en": "The bus does not run because of the roadworks."
+            },
+            {
+              "fr": "Le café est fermé en raison de la tempête.",
+              "en": "The café is closed due to the storm."
+            },
+            {
+              "fr": "En raison du verglas, la route est dangereuse.",
+              "en": "Due to the black ice, the road is dangerous."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u47-l2-w1",
+          "fr": "grâce à",
+          "en": "thanks to",
+          "tip": "Grâce à mon vélo means thanks to my bike."
+        },
+        {
+          "id": "u47-l2-w2",
+          "fr": "à cause de",
+          "en": "because of (something bad)",
+          "tip": "À cause de la pluie means because of the rain."
+        },
+        {
+          "id": "u47-l2-w3",
+          "fr": "en raison de",
+          "en": "due to, because of (formal)",
+          "tip": "Used in notices and in the news."
+        },
+        {
+          "id": "u47-l2-w4",
+          "fr": "le verglas",
+          "en": "black ice",
+          "tip": "A thin layer of ice on the road. Very slippery."
+        },
+        {
+          "id": "u47-l2-w5",
+          "fr": "la tempête",
+          "en": "storm",
+          "tip": "A strong storm brings wind and heavy rain."
+        },
+        {
+          "id": "u47-l2-w6",
+          "fr": "les travaux",
+          "en": "roadworks, building work",
+          "tip": "Always plural: il y a des travaux."
+        },
+        {
+          "id": "u47-l2-w7",
+          "fr": "le chantier",
+          "en": "building site",
+          "tip": "The place where a building is made or repaired."
+        },
+        {
+          "id": "u47-l2-w8",
+          "fr": "la fermeture",
+          "en": "closing time, closure",
+          "tip": "La fermeture est à vingt heures means closing time is 8 p.m."
+        },
+        {
+          "id": "u47-l2-w9",
+          "fr": "glissant(e)",
+          "en": "slippery",
+          "tip": "Une route glissante: be careful when you drive."
+        },
+        {
+          "id": "u47-l2-w10",
+          "fr": "la sécurité",
+          "en": "safety",
+          "tip": "La sécurité routière means road safety."
+        },
+        {
+          "id": "u47-l2-w11",
+          "fr": "le danger",
+          "en": "danger",
+          "tip": "Il y a un danger means there is a danger."
+        },
+        {
+          "id": "u47-l2-w12",
+          "fr": "la visibilité",
+          "en": "visibility",
+          "tip": "Bad visibility means you cannot see far ahead."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u47-l2-s1",
+          "fr": "Le train est en retard à cause du brouillard.",
+          "en": "The train is late because of the fog.",
+          "note": "u47-l2-n1"
+        },
+        {
+          "id": "u47-l2-s2",
+          "fr": "Grâce à Léa, nous avons trouvé le bon chemin.",
+          "en": "Thanks to Léa, we found the right way.",
+          "note": "u47-l2-n2"
+        },
+        {
+          "id": "u47-l2-s3",
+          "fr": "En raison des travaux, le bus ne passe pas ici.",
+          "en": "Because of the roadworks, the bus does not come this way.",
+          "note": "u47-l2-n3"
+        },
+        {
+          "id": "u47-l2-s4",
+          "fr": "Il y a un chantier devant la mairie.",
+          "en": "There is a building site in front of the town hall."
+        },
+        {
+          "id": "u47-l2-s5",
+          "fr": "À cause du verglas, la route est dangereuse.",
+          "en": "Because of the black ice, the road is dangerous.",
+          "note": "u47-l2-n1"
+        },
+        {
+          "id": "u47-l2-s6",
+          "fr": "Grâce à mon vélo, j'arrive toujours à l'heure.",
+          "en": "Thanks to my bike, I always arrive on time.",
+          "note": "u47-l2-n2"
+        },
+        {
+          "id": "u47-l2-s7",
+          "fr": "La route est glissante, sois prudent.",
+          "en": "The road is slippery, be careful."
+        },
+        {
+          "id": "u47-l2-s8",
+          "fr": "Il y a un danger sur la route.",
+          "en": "There is a danger on the road."
+        },
+        {
+          "id": "u47-l2-s9",
+          "fr": "La fermeture du parc est à vingt heures.",
+          "en": "The park closes at eight p.m."
+        },
+        {
+          "id": "u47-l2-s10",
+          "fr": "Le magasin est fermé à cause des travaux.",
+          "en": "The shop is closed because of the roadworks.",
+          "note": "u47-l2-n1"
+        },
+        {
+          "id": "u47-l2-s11",
+          "fr": "Le brouillard réduit la visibilité, alors on marche lentement.",
+          "en": "The fog reduces visibility, so we walk slowly."
+        },
+        {
+          "id": "u47-l2-s12",
+          "fr": "Pour la sécurité, on reste sur le trottoir.",
+          "en": "For safety, we stay on the pavement."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u47-l2-g1",
+          "prompt": "Le bus est en retard à ___ du verglas.",
+          "en": "The bus is late because of the black ice.",
+          "answer": "cause",
+          "options": [
+            "cause",
+            "grâce"
+          ],
+          "why": "u47-l2-n1"
+        },
+        {
+          "id": "u47-l2-g2",
+          "prompt": "___ Léa, nous avons trouvé le chemin.",
+          "en": "Thanks to Léa, we found the way.",
+          "answer": "Grâce à",
+          "options": [
+            "Grâce à",
+            "À cause de"
+          ],
+          "why": "u47-l2-n2"
+        },
+        {
+          "id": "u47-l2-g3",
+          "prompt": "Le bus ne passe pas ___ des travaux.",
+          "en": "The bus does not come because of the roadworks.",
+          "answer": "en raison",
+          "options": [
+            "en raison",
+            "grâce"
+          ],
+          "why": "u47-l2-n3"
+        },
+        {
+          "id": "u47-l2-g4",
+          "prompt": "Tu es arrivé à l'heure ___ ton vélo ?",
+          "en": "Did you arrive on time thanks to your bike?",
+          "answer": "grâce à",
+          "options": [
+            "grâce à",
+            "à cause de"
+          ],
+          "why": "u47-l2-n2"
+        },
+        {
+          "id": "u47-l2-g5",
+          "prompt": "Je suis en retard ___ mon vélo cassé.",
+          "en": "I'm late because of my broken bike.",
+          "answer": "à cause de",
+          "options": [
+            "à cause de",
+            "grâce à"
+          ],
+          "why": "u47-l2-n1"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u47-l2-r1",
+          "kind": "dialogue",
+          "title": "Léa est en retard",
+          "source": "Written for the course",
+          "intro": "Léa is late for breakfast with Hugo and Minou at Basile's bakery. Here is why.",
+          "lines": [
+            {
+              "who": "Léa",
+              "fr": "Désolée, je suis en retard ! Ça fait longtemps que tu m'attends ?",
+              "en": "Sorry, I'm late! Have you been waiting long?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Une bonne vingtaine de minutes. Il y a un problème ?",
+              "en": "About twenty minutes. Is there a problem?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui ! À cause du verglas, le bus n'est pas venu. J'ai dû marcher.",
+              "en": "Yes! Because of the black ice, the bus did not come. I had to walk."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Tu as glissé ? Tu n'as pas mal ?",
+              "en": "Did you slip? Are you hurt?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Non. Grâce à mes bonnes chaussures, je n'ai rien. Mais j'ai marché très lentement.",
+              "en": "No. Thanks to my good shoes, I'm fine. But I walked very slowly."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Tu as pris le chemin du parc ? Pourquoi ?",
+              "en": "You took the path through the park? Why?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Parce qu'il y a des travaux dans la rue, et le chantier ferme le trottoir.",
+              "en": "Because there are roadworks on the street, and the building site closes the pavement."
+            },
+            {
+              "who": "Minou",
+              "fr": "Miaou !",
+              "en": "Meow!"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Minou dit que c'est une bonne excuse, puisqu'il a faim.",
+              "en": "Minou says it's a good excuse, since he is hungry."
+            },
+            {
+              "who": "Léa",
+              "fr": "Ce n'est pas une excuse, c'est la vérité !",
+              "en": "It's not an excuse, it's the truth!"
+            },
+            {
+              "who": "Basile",
+              "fr": "Bonjour, les amis ! Léa, ton croissant est encore chaud, grâce à mon nouveau four !",
+              "en": "Hello, friends! Léa, your croissant is still warm, thanks to my new oven!"
+            },
+            {
+              "who": "Léa",
+              "fr": "Merci, Basile ! Tu es le meilleur boulanger de la ville.",
+              "en": "Thanks, Basile! You're the best baker in town."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Et le train de dix heures ? Il est toujours à l'heure ?",
+              "en": "And the ten o'clock train? Is it still on time?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Non, en raison de la tempête, le train est supprimé.",
+              "en": "No, due to the storm, the train has been cancelled."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Tant pis, alors on reste ici.",
+              "en": "Too bad, then we stay here."
+            },
+            {
+              "who": "Léa",
+              "fr": "Très bien. Minou est content, car il a trouvé un bout de croissant.",
+              "en": "Fine. Minou is happy, because he has found a bit of croissant."
+            },
+            {
+              "who": "Basile",
+              "fr": "Bonne journée à tous, et à bientôt !",
+              "en": "Have a good day, everyone, see you soon!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why did the bus not come?",
+              "options": [
+                "The black ice stopped it",
+                "It was on strike",
+                "It was too early"
+              ],
+              "answer": "The black ice stopped it"
+            },
+            {
+              "q": "Why did Léa walk through the park?",
+              "options": [
+                "There were roadworks on the street",
+                "She wanted to see Minou",
+                "The bakery was closed"
+              ],
+              "answer": "There were roadworks on the street"
+            },
+            {
+              "q": "Why was the train cancelled?",
+              "options": [
+                "Because of the storm",
+                "Because of the roadworks",
+                "Because Hugo was late"
+              ],
+              "answer": "Because of the storm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u47-l3",
+      "title": "So, that's why",
+      "goal": "I can give a result with donc, alors, c'est pourquoi, par conséquent and si bien que.",
+      "notes": [
+        {
+          "id": "u47-l3-n1",
+          "title": "Donc and alors: so (you already know them)",
+          "body": "You already know **donc** and **alors**. Both mean *so* and show a result. **Donc** comes after the cause, often after a comma. **Alors** can also mean *then*, as in *so, what now?*. It sounds a little more relaxed in speech.",
+          "examples": [
+            {
+              "fr": "Il pleut, donc on prend le bus.",
+              "en": "It's raining, so we take the bus."
+            },
+            {
+              "fr": "Il est tard, alors je rentre.",
+              "en": "It's late, so I'm going home."
+            },
+            {
+              "fr": "Tu as faim ? Alors on mange !",
+              "en": "You're hungry? Then let's eat!"
+            }
+          ]
+        },
+        {
+          "id": "u47-l3-n2",
+          "title": "C'est pourquoi and par conséquent: that is why",
+          "body": "**C'est pourquoi** means *that is why*. It comes after a full sentence that gives the cause. **Par conséquent** means *as a result* and is more formal, so it is common in news and notices. Both introduce the result, never the reason.",
+          "examples": [
+            {
+              "fr": "Le pain est fini. C'est pourquoi je vais chez Basile.",
+              "en": "The bread is finished. That's why I'm going to Basile's."
+            },
+            {
+              "fr": "Le train est supprimé ; par conséquent, nous restons ici.",
+              "en": "The train is cancelled; as a result, we stay here."
+            },
+            {
+              "fr": "Il fait froid, c'est pourquoi je prends un pull.",
+              "en": "It's cold, that's why I'm taking a jumper."
+            }
+          ]
+        },
+        {
+          "id": "u47-l3-n3",
+          "title": "Si bien que: with the result that",
+          "body": "**Si bien que** links a cause to a result that follows from it. After it, use a normal verb in the indicative, as in any statement: *si bien que nous sommes arrivés*. Do not mix it up with *parce que*, which gives the reason instead.",
+          "examples": [
+            {
+              "fr": "Il a plu toute la nuit, si bien que la route est glissante.",
+              "en": "It rained all night, so the road is slippery."
+            },
+            {
+              "fr": "Léa a couru, si bien qu'elle est arrivée la première.",
+              "en": "Léa ran, with the result that she arrived first."
+            },
+            {
+              "fr": "Le train était en retard, si bien que nous avons raté le bus.",
+              "en": "The train was late, so we missed the bus."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u47-l3-w1",
+          "fr": "c'est pourquoi",
+          "en": "that is why",
+          "tip": "Put it after the cause, before the result."
+        },
+        {
+          "id": "u47-l3-w2",
+          "fr": "si bien que",
+          "en": "so much that, with the result that",
+          "tip": "Si bien qu'il… before a vowel."
+        },
+        {
+          "id": "u47-l3-w3",
+          "fr": "par conséquent",
+          "en": "as a result, consequently",
+          "tip": "A formal way to say donc."
+        },
+        {
+          "id": "u47-l3-w4",
+          "fr": "en conséquence",
+          "en": "accordingly, as a consequence",
+          "tip": "Mostly used in writing, in notices and letters."
+        },
+        {
+          "id": "u47-l3-w5",
+          "fr": "d'où",
+          "en": "hence, which is why",
+          "tip": "Formal. Il a plu, d'où la route glissante."
+        },
+        {
+          "id": "u47-l3-w6",
+          "fr": "la conséquence",
+          "en": "consequence, result",
+          "tip": "Les conséquences are the effects that follow."
+        },
+        {
+          "id": "u47-l3-w7",
+          "fr": "entraîner",
+          "en": "to lead to, to bring about",
+          "tip": "La pluie entraîne des problèmes: rain leads to problems."
+        },
+        {
+          "id": "u47-l3-w8",
+          "fr": "provoquer",
+          "en": "to provoke, to cause suddenly",
+          "tip": "Le verglas provoque des accidents: the ice causes accidents."
+        },
+        {
+          "id": "u47-l3-w9",
+          "fr": "causer",
+          "en": "to cause (trouble)",
+          "tip": "Le bruit cause des problèmes: noise causes trouble."
+        },
+        {
+          "id": "u47-l3-w10",
+          "fr": "l'effet",
+          "en": "effect",
+          "tip": "Avoir un effet sur means to have an effect on."
+        },
+        {
+          "id": "u47-l3-w11",
+          "fr": "du coup",
+          "en": "so, as a result (informal)",
+          "tip": "Informal. Il a froid, du coup il prend un pull."
+        },
+        {
+          "id": "u47-l3-w12",
+          "fr": "de ce fait",
+          "en": "as a result of this (formal)",
+          "tip": "De ce fait, on arrive plus tôt means as a result, we arrive earlier."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u47-l3-s1",
+          "fr": "Il pleut, donc on prend le bus.",
+          "en": "It's raining, so we take the bus.",
+          "note": "u47-l3-n1"
+        },
+        {
+          "id": "u47-l3-s2",
+          "fr": "Il est tard, alors je rentre à la maison.",
+          "en": "It's late, so I'm going home.",
+          "note": "u47-l3-n1"
+        },
+        {
+          "id": "u47-l3-s3",
+          "fr": "Le pain est fini. C'est pourquoi je vais chez Basile.",
+          "en": "The bread is finished. That's why I'm going to Basile's.",
+          "note": "u47-l3-n2"
+        },
+        {
+          "id": "u47-l3-s4",
+          "fr": "Le train est supprimé ; par conséquent, nous restons ici.",
+          "en": "The train is cancelled; as a result, we stay here.",
+          "note": "u47-l3-n2"
+        },
+        {
+          "id": "u47-l3-s5",
+          "fr": "Il a plu toute la nuit, si bien que la route est glissante.",
+          "en": "It rained all night, so the road is slippery.",
+          "note": "u47-l3-n3"
+        },
+        {
+          "id": "u47-l3-s6",
+          "fr": "Léa a couru, si bien qu'elle est arrivée la première.",
+          "en": "Léa ran, with the result that she arrived first.",
+          "note": "u47-l3-n3"
+        },
+        {
+          "id": "u47-l3-s7",
+          "fr": "La conséquence est simple : on marche.",
+          "en": "The consequence is simple: we walk."
+        },
+        {
+          "id": "u47-l3-s8",
+          "fr": "Le verglas a provoqué un accident sur la route.",
+          "en": "The black ice caused an accident on the road."
+        },
+        {
+          "id": "u47-l3-s9",
+          "fr": "Le froid entraîne des problèmes pour les voitures.",
+          "en": "The cold leads to problems for cars."
+        },
+        {
+          "id": "u47-l3-s10",
+          "fr": "Il a oublié son parapluie ; du coup, il a froid.",
+          "en": "He forgot his umbrella; so now he is cold."
+        },
+        {
+          "id": "u47-l3-s11",
+          "fr": "De ce fait, on arrive plus tôt à la gare.",
+          "en": "As a result, we arrive earlier at the station."
+        },
+        {
+          "id": "u47-l3-s12",
+          "fr": "En conséquence, le magasin est fermé ce lundi.",
+          "en": "As a result, the shop is closed this Monday."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u47-l3-g1",
+          "prompt": "Il pleut, ___ on prend le bus.",
+          "en": "It's raining, so we take the bus.",
+          "answer": "donc",
+          "options": [
+            "donc",
+            "parce que"
+          ],
+          "why": "u47-l3-n1"
+        },
+        {
+          "id": "u47-l3-g2",
+          "prompt": "Le pain est fini. ___ je vais chez Basile.",
+          "en": "The bread is finished. That's why I'm going to Basile's.",
+          "answer": "C'est pourquoi",
+          "options": [
+            "C'est pourquoi",
+            "Parce que"
+          ],
+          "why": "u47-l3-n2"
+        },
+        {
+          "id": "u47-l3-g3",
+          "prompt": "Il a plu toute la nuit, ___ la route est glissante.",
+          "en": "It rained all night, so the road is slippery.",
+          "answer": "si bien que",
+          "options": [
+            "si bien que",
+            "grâce à"
+          ],
+          "why": "u47-l3-n3"
+        },
+        {
+          "id": "u47-l3-g4",
+          "prompt": "Le train est supprimé ; ___, nous restons ici.",
+          "en": "The train is cancelled; as a result, we stay here.",
+          "answer": "par conséquent",
+          "options": [
+            "par conséquent",
+            "grâce à"
+          ],
+          "why": "u47-l3-n2"
+        },
+        {
+          "id": "u47-l3-g5",
+          "prompt": "Il est tard, ___ je rentre à la maison.",
+          "en": "It's late, so I'm going home.",
+          "answer": "alors",
+          "options": [
+            "alors",
+            "à cause de"
+          ],
+          "why": "u47-l3-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u47-l3-v1",
+          "kind": "table",
+          "title": "Cause words and result words",
+          "caption": "Cause words answer why? Result words answer so what? Use one from each column in the same sentence.",
+          "head": [
+            "Cause (why?)",
+            "Result (so what?)",
+            "Example"
+          ],
+          "rows": [
+            [
+              "parce que, car",
+              "donc, alors",
+              "Il pleut, donc je reste à la maison."
+            ],
+            [
+              "grâce à, à cause de, en raison de",
+              "par conséquent, en conséquence",
+              "En raison du verglas, le bus est annulé ; par conséquent, nous marchons."
+            ],
+            [
+              "puisque, comme",
+              "donc, alors, du coup",
+              "Comme il fait froid, je prends un pull."
+            ],
+            [
+              "le verglas, la pluie (as subject)",
+              "entraîner, provoquer, causer",
+              "Le verglas provoque des accidents."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u47-l4",
+      "title": "News and problems",
+      "goal": "I can read the news about a problem, and say its cause and its effect.",
+      "notes": [
+        {
+          "id": "u47-l4-n1",
+          "title": "L'actualité: the news of the day",
+          "body": "**L'actualité** is the news of the day: what is happening now. You already know **les infos** and **la une**. A news story gives the facts first, then the cause (*à cause de*, *en raison de*), then the result (*par conséquent*, *donc*). **Annoncer** means to announce.",
+          "examples": [
+            {
+              "fr": "L'actualité de ce matin : le train est en retard.",
+              "en": "This morning's news: the train is late."
+            },
+            {
+              "fr": "La radio annonce un ralentissement ce soir.",
+              "en": "The radio announces a slowdown this evening."
+            },
+            {
+              "fr": "Le journal parle de l'actualité de la ville.",
+              "en": "The paper talks about the news of the town."
+            }
+          ]
+        },
+        {
+          "id": "u47-l4-n2",
+          "title": "La grève, les grévistes and manifester",
+          "body": "**La grève** is a strike: people stop working to make a point. A striker is **un gréviste** (a man) or **une gréviste** (a woman). People **manifestent** when they march in the street, and that march is **la manifestation**. **Le syndicat** is the union that organises the strike.",
+          "examples": [
+            {
+              "fr": "Il y a une grève des bus demain.",
+              "en": "There is a bus strike tomorrow."
+            },
+            {
+              "fr": "Les grévistes arrivent devant la gare à huit heures.",
+              "en": "The strikers arrive in front of the station at eight."
+            },
+            {
+              "fr": "Le syndicat organise une manifestation devant la mairie.",
+              "en": "The union is organising a march in front of the town hall."
+            }
+          ]
+        },
+        {
+          "id": "u47-l4-n3",
+          "title": "Transport problems: traffic, slowdowns and delays",
+          "body": "**Les transports** are buses, trains and metros. **La circulation** is the traffic on the roads, and **un ralentissement** is a place where the cars move slowly. When a service is not running normally, it is **perturbé**. **Ralentir** means to slow down.",
+          "examples": [
+            {
+              "fr": "Les transports sont perturbés ce matin.",
+              "en": "Transport is disrupted this morning."
+            },
+            {
+              "fr": "La circulation est difficile : il y a un ralentissement.",
+              "en": "Traffic is difficult: there is a slowdown."
+            },
+            {
+              "fr": "Le bus ralentit au carrefour.",
+              "en": "The bus slows down at the crossroads."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u47-l4-w1",
+          "fr": "l'actualité",
+          "en": "the news (of the day)",
+          "tip": "Les nouvelles de maintenant: what is happening now."
+        },
+        {
+          "id": "u47-l4-w2",
+          "fr": "la grève",
+          "en": "strike",
+          "tip": "Faire la grève means to be on strike."
+        },
+        {
+          "id": "u47-l4-w3",
+          "fr": "le gréviste / la gréviste",
+          "en": "striker",
+          "tip": "A worker who has stopped work to protest."
+        },
+        {
+          "id": "u47-l4-w4",
+          "fr": "manifester",
+          "en": "to march, to protest",
+          "tip": "Les gens manifestent dans la rue."
+        },
+        {
+          "id": "u47-l4-w5",
+          "fr": "la manifestation",
+          "en": "march, demonstration",
+          "tip": "A large group walking together to protest."
+        },
+        {
+          "id": "u47-l4-w6",
+          "fr": "les transports",
+          "en": "public transport",
+          "tip": "Buses, trains and metros, all together."
+        },
+        {
+          "id": "u47-l4-w7",
+          "fr": "la circulation",
+          "en": "traffic (on the roads)",
+          "tip": "La circulation est dense: there are many cars."
+        },
+        {
+          "id": "u47-l4-w8",
+          "fr": "le ralentissement",
+          "en": "slowdown (of traffic)",
+          "tip": "Il y a un ralentissement means the traffic is moving slowly."
+        },
+        {
+          "id": "u47-l4-w9",
+          "fr": "perturbé(e)",
+          "en": "disrupted",
+          "tip": "Un service perturbé does not run normally."
+        },
+        {
+          "id": "u47-l4-w10",
+          "fr": "le syndicat",
+          "en": "trade union",
+          "tip": "A union defends the workers."
+        },
+        {
+          "id": "u47-l4-w11",
+          "fr": "ralentir",
+          "en": "to slow down",
+          "tip": "Ralentissez means slow down, said politely."
+        },
+        {
+          "id": "u47-l4-w12",
+          "fr": "annoncer",
+          "en": "to announce",
+          "tip": "Le journal annonce une grève: the paper announces a strike."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u47-l4-s1",
+          "fr": "L'actualité de ce matin : les transports sont perturbés.",
+          "en": "This morning's news: transport is disrupted.",
+          "note": "u47-l4-n1"
+        },
+        {
+          "id": "u47-l4-s2",
+          "fr": "Le syndicat annonce une grève pour jeudi.",
+          "en": "The union announces a strike for Thursday.",
+          "note": "u47-l4-n2"
+        },
+        {
+          "id": "u47-l4-s3",
+          "fr": "Demain, il y a une manifestation devant la mairie.",
+          "en": "Tomorrow there is a march in front of the town hall.",
+          "note": "u47-l4-n2"
+        },
+        {
+          "id": "u47-l4-s4",
+          "fr": "Les grévistes arrivent devant la gare à huit heures.",
+          "en": "The strikers arrive in front of the station at eight.",
+          "note": "u47-l4-n2"
+        },
+        {
+          "id": "u47-l4-s5",
+          "fr": "Il y a un ralentissement à l'entrée de la ville.",
+          "en": "There is a slowdown at the entrance to the town.",
+          "note": "u47-l4-n3"
+        },
+        {
+          "id": "u47-l4-s6",
+          "fr": "La circulation est difficile ce matin.",
+          "en": "Traffic is difficult this morning.",
+          "note": "u47-l4-n3"
+        },
+        {
+          "id": "u47-l4-s7",
+          "fr": "Le bus ralentit, car il y a trop de voitures.",
+          "en": "The bus slows down, because there are too many cars.",
+          "note": "u47-l4-n3"
+        },
+        {
+          "id": "u47-l4-s8",
+          "fr": "Les gens attendent le métro depuis une heure.",
+          "en": "People have been waiting for the metro for an hour."
+        },
+        {
+          "id": "u47-l4-s9",
+          "fr": "Beaucoup de personnes marchent à pied.",
+          "en": "Many people are walking."
+        },
+        {
+          "id": "u47-l4-s10",
+          "fr": "Les gens sont en colère contre le syndicat.",
+          "en": "People are angry with the union.",
+          "note": "u47-l4-n2"
+        },
+        {
+          "id": "u47-l4-s11",
+          "fr": "Une grève, c'est difficile pour tout le monde.",
+          "en": "A strike is hard for everyone."
+        },
+        {
+          "id": "u47-l4-s12",
+          "fr": "Ce matin, la radio annonce une journée difficile.",
+          "en": "This morning, the radio announces a hard day.",
+          "note": "u47-l4-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u47-l4-g1",
+          "prompt": "Le journal ___ une grève pour demain.",
+          "en": "The paper announces a strike for tomorrow.",
+          "answer": "annonce",
+          "options": [
+            "annonce",
+            "manifeste"
+          ],
+          "why": "u47-l4-n1"
+        },
+        {
+          "id": "u47-l4-g2",
+          "prompt": "Les ___ arrêtent le travail pour protester.",
+          "en": "The strikers stop work to protest.",
+          "answer": "grévistes",
+          "options": [
+            "grévistes",
+            "manifestations"
+          ],
+          "why": "u47-l4-n2"
+        },
+        {
+          "id": "u47-l4-g3",
+          "prompt": "Le ___ organise la grève des bus.",
+          "en": "The union organises the bus strike.",
+          "answer": "syndicat",
+          "options": [
+            "syndicat",
+            "ralentissement"
+          ],
+          "why": "u47-l4-n2"
+        },
+        {
+          "id": "u47-l4-g4",
+          "prompt": "Il y a un grand ___ sur la route.",
+          "en": "There is a big slowdown on the road.",
+          "answer": "ralentissement",
+          "options": [
+            "ralentissement",
+            "gréviste"
+          ],
+          "why": "u47-l4-n3"
+        },
+        {
+          "id": "u47-l4-g5",
+          "prompt": "Les ___ sont perturbés ce matin.",
+          "en": "Transport is disrupted this morning.",
+          "answer": "transports",
+          "options": [
+            "transports",
+            "grévistes"
+          ],
+          "why": "u47-l4-n3"
+        },
+        {
+          "id": "u47-l4-g6",
+          "prompt": "Les gens font une ___ devant la mairie.",
+          "en": "People march in front of the town hall.",
+          "answer": "manifestation",
+          "options": [
+            "manifestation",
+            "circulation"
+          ],
+          "why": "u47-l4-n2"
+        },
+        {
+          "id": "u47-l4-g7",
+          "prompt": "Lis l'___ de ce matin pour comprendre.",
+          "en": "Read this morning's news to understand.",
+          "answer": "actualité",
+          "options": [
+            "actualité",
+            "fermeture"
+          ],
+          "why": "u47-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u47-l4-v1",
+          "kind": "timeline",
+          "title": "From cause to consequence: a news story",
+          "caption": "Read a news story in this order: the cause, what happened, and what followed.",
+          "points": [
+            {
+              "label": "Cause",
+              "fr": "Le syndicat annonce une grève.",
+              "en": "The union announces a strike."
+            },
+            {
+              "label": "Event",
+              "fr": "Les bus s'arrêtent.",
+              "en": "The buses stop."
+            },
+            {
+              "label": "Consequence",
+              "fr": "Les gens marchent, donc il y a un ralentissement.",
+              "en": "People walk, so there is a slowdown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u47-l5",
+      "title": "A strike in the city",
+      "goal": "I can read a news article about a strike, and say what caused it, what happened and what followed.",
+      "notes": [
+        {
+          "id": "u47-l5-n1",
+          "title": "How a news article links cause and result",
+          "body": "A news article usually follows three steps: the **cause**, often given with **à cause de** or **en raison de**; the **event**; and the **result**, with **donc**, **par conséquent** or **si bien que**. Look for these three steps in the article below.",
+          "examples": [
+            {
+              "fr": "À cause de la grève, les bus ne passent plus.",
+              "en": "Because of the strike, the buses no longer run."
+            },
+            {
+              "fr": "Les usagers ont dû marcher, donc les rues étaient pleines.",
+              "en": "The commuters had to walk, so the streets were full."
+            },
+            {
+              "fr": "La grève coûte cher à la ville, si bien que la mairie agit vite.",
+              "en": "The strike costs the town a lot, so the town hall acts quickly."
+            }
+          ]
+        },
+        {
+          "id": "u47-l5-n2",
+          "title": "Talks: résoudre, obtenir and une négociation",
+          "body": "**Résoudre** a problem means to solve it. **Obtenir** means to get what you asked for. In a dispute, a union asks for **une hausse de salaire** (a pay rise). A **négociation** is a set of talks between the union and the bosses to find an agreement.",
+          "examples": [
+            {
+              "fr": "Il faut résoudre le problème vite.",
+              "en": "The problem must be solved quickly."
+            },
+            {
+              "fr": "Après la négociation, le syndicat obtient une hausse de salaire.",
+              "en": "After the talks, the union gets a pay rise."
+            },
+            {
+              "fr": "La mairie a annoncé une négociation pour jeudi.",
+              "en": "The town hall has announced talks for Thursday."
+            }
+          ]
+        },
+        {
+          "id": "u47-l5-n3",
+          "title": "People in the story: usager, conducteur, témoin",
+          "body": "**Un usager** is a person who uses a service, such as the bus. **Un conducteur** drives a bus or a car. **Un témoin** is a witness, someone who saw what happened. **Au ralenti** means slowed down, as if a film were in slow motion. **Une trottinette** is an electric scooter, and **le covoiturage** is sharing a car with other people.",
+          "examples": [
+            {
+              "fr": "Les usagers attendent le bus depuis une heure.",
+              "en": "Commuters have been waiting for the bus for an hour."
+            },
+            {
+              "fr": "Le conducteur du bus est désolé.",
+              "en": "The bus driver is sorry."
+            },
+            {
+              "fr": "La ville est au ralenti aujourd'hui.",
+              "en": "The town is slowed down today."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u47-l5-w1",
+          "fr": "au ralenti",
+          "en": "slowed down, in slow motion",
+          "tip": "Être au ralenti means to move or work slowly."
+        },
+        {
+          "id": "u47-l5-w2",
+          "fr": "le salarié / la salariée",
+          "en": "employee, worker",
+          "tip": "A person who works for a company. In a strike, les salariés stop work."
+        },
+        {
+          "id": "u47-l5-w3",
+          "fr": "l'usager",
+          "en": "user, commuter",
+          "tip": "A person who uses a service every day."
+        },
+        {
+          "id": "u47-l5-w4",
+          "fr": "bloquer",
+          "en": "to block",
+          "tip": "La grève bloque la gare: the strike blocks the station."
+        },
+        {
+          "id": "u47-l5-w5",
+          "fr": "résoudre",
+          "en": "to solve, to resolve",
+          "tip": "Résoudre un problème means to fix a problem."
+        },
+        {
+          "id": "u47-l5-w6",
+          "fr": "le témoin",
+          "en": "witness",
+          "tip": "Someone who saw what happened."
+        },
+        {
+          "id": "u47-l5-w7",
+          "fr": "la hausse",
+          "en": "rise, increase",
+          "tip": "Une hausse de salaire is a pay rise."
+        },
+        {
+          "id": "u47-l5-w8",
+          "fr": "la négociation",
+          "en": "negotiation, talks",
+          "tip": "Usually between a union and the bosses."
+        },
+        {
+          "id": "u47-l5-w9",
+          "fr": "obtenir",
+          "en": "to get, to obtain",
+          "tip": "Obtenir ce qu'on demande: to get what you ask for."
+        },
+        {
+          "id": "u47-l5-w10",
+          "fr": "le covoiturage",
+          "en": "car-sharing",
+          "tip": "Sharing a car with other people for a trip."
+        },
+        {
+          "id": "u47-l5-w11",
+          "fr": "la trottinette",
+          "en": "electric scooter",
+          "tip": "A small scooter you can ride in town."
+        },
+        {
+          "id": "u47-l5-w12",
+          "fr": "la pénurie",
+          "en": "shortage",
+          "tip": "Il y a une pénurie de bus: there are not enough buses."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u47-l5-s1",
+          "fr": "À cause de la grève, les bus ne passent plus.",
+          "en": "Because of the strike, the buses no longer run.",
+          "note": "u47-l5-n1"
+        },
+        {
+          "id": "u47-l5-s2",
+          "fr": "En raison de la grève, la gare est bloquée.",
+          "en": "Because of the strike, the station is blocked.",
+          "note": "u47-l5-n1"
+        },
+        {
+          "id": "u47-l5-s3",
+          "fr": "Les usagers ont dû marcher, donc les rues étaient pleines.",
+          "en": "The commuters had to walk, so the streets were full.",
+          "note": "u47-l5-n1"
+        },
+        {
+          "id": "u47-l5-s4",
+          "fr": "Le conducteur du bus dit qu'il est désolé.",
+          "en": "The bus driver says he is sorry.",
+          "note": "u47-l5-n3"
+        },
+        {
+          "id": "u47-l5-s5",
+          "fr": "La ville est au ralenti depuis le matin.",
+          "en": "The town has been slowed down since the morning.",
+          "note": "u47-l5-n3"
+        },
+        {
+          "id": "u47-l5-s6",
+          "fr": "Un témoin dit que beaucoup de gens ont marché.",
+          "en": "A witness says that many people walked.",
+          "note": "u47-l5-n3"
+        },
+        {
+          "id": "u47-l5-s7",
+          "fr": "Beaucoup de gens ont fait du covoiturage.",
+          "en": "Many people carpooled.",
+          "note": "u47-l5-n3"
+        },
+        {
+          "id": "u47-l5-s8",
+          "fr": "Certains ont pris une trottinette pour aller au travail.",
+          "en": "Some took an electric scooter to get to work.",
+          "note": "u47-l5-n3"
+        },
+        {
+          "id": "u47-l5-s9",
+          "fr": "Une négociation commence demain à la mairie.",
+          "en": "Talks start tomorrow at the town hall.",
+          "note": "u47-l5-n2"
+        },
+        {
+          "id": "u47-l5-s10",
+          "fr": "Le syndicat veut obtenir une hausse de salaire.",
+          "en": "The union wants to get a pay rise.",
+          "note": "u47-l5-n2"
+        },
+        {
+          "id": "u47-l5-s11",
+          "fr": "Il faut résoudre ce problème avant la fin de la semaine.",
+          "en": "This problem must be solved before the end of the week.",
+          "note": "u47-l5-n2"
+        },
+        {
+          "id": "u47-l5-s12",
+          "fr": "Il y a une pénurie de bus ce matin.",
+          "en": "There is a shortage of buses this morning."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u47-l5-g1",
+          "prompt": "Les bus sont arrêtés ___ la grève.",
+          "en": "The buses have stopped because of the strike.",
+          "answer": "à cause de",
+          "options": [
+            "à cause de",
+            "grâce à"
+          ],
+          "why": "u47-l5-n1"
+        },
+        {
+          "id": "u47-l5-g2",
+          "prompt": "La grève dure ; ___, les gens marchent.",
+          "en": "The strike goes on; so people walk.",
+          "answer": "donc",
+          "options": [
+            "donc",
+            "grâce à"
+          ],
+          "why": "u47-l5-n1"
+        },
+        {
+          "id": "u47-l5-g3",
+          "prompt": "Le syndicat veut ___ une hausse de salaire.",
+          "en": "The union wants to get a pay rise.",
+          "answer": "obtenir",
+          "options": [
+            "obtenir",
+            "bloquer"
+          ],
+          "why": "u47-l5-n2"
+        },
+        {
+          "id": "u47-l5-g4",
+          "prompt": "Il faut ___ le problème vite.",
+          "en": "The problem must be solved quickly.",
+          "answer": "résoudre",
+          "options": [
+            "résoudre",
+            "annoncer"
+          ],
+          "why": "u47-l5-n2"
+        },
+        {
+          "id": "u47-l5-g5",
+          "prompt": "Le ___ du bus est désolé.",
+          "en": "The bus driver is sorry.",
+          "answer": "conducteur",
+          "options": [
+            "conducteur",
+            "covoiturage"
+          ],
+          "why": "u47-l5-n3"
+        },
+        {
+          "id": "u47-l5-g6",
+          "prompt": "La ville est ___ depuis ce matin.",
+          "en": "The town has been slowed down since this morning.",
+          "answer": "au ralenti",
+          "options": [
+            "au ralenti",
+            "au revoir"
+          ],
+          "why": "u47-l5-n3"
+        },
+        {
+          "id": "u47-l5-g7",
+          "prompt": "Beaucoup de gens prennent une ___ pour aller au travail.",
+          "en": "Many people take an electric scooter to get to work.",
+          "answer": "trottinette",
+          "options": [
+            "trottinette",
+            "pénurie"
+          ],
+          "why": "u47-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u47-l5-v1",
+          "kind": "bars",
+          "title": "Minutes late on strike day, by way of travel",
+          "caption": "Made-up figures for this story only: average minutes late on the day of the strike.",
+          "unit": "min",
+          "items": [
+            {
+              "label": "Bus",
+              "value": 45
+            },
+            {
+              "label": "Voiture",
+              "value": 25
+            },
+            {
+              "label": "Trottinette",
+              "value": 15
+            },
+            {
+              "label": "Vélo",
+              "value": 10
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u47-l5-r1",
+          "kind": "article",
+          "title": "Grève des transports : la ville au ralenti",
+          "source": "Written for the course",
+          "intro": "The local paper reports on a transport strike that slows down Minou's town. Read the report, then answer the questions.",
+          "lines": [
+            {
+              "fr": "Mardi matin, les habitants de notre petite ville se sont réveillés dans une ville au ralenti. Depuis six heures, les bus sont à l'arrêt.",
+              "en": "On Tuesday morning, the people of our small town woke up to a city in slow motion. Since six o'clock, the buses have been stopped."
+            },
+            {
+              "fr": "La cause est simple : le syndicat a décidé de faire une grève de vingt-quatre heures. À cause de cette grève, les conducteurs ne travaillent pas et les bus sont restés au garage.",
+              "en": "The cause is simple: the union decided to hold a 24-hour strike. Because of this strike, the drivers are not working and the buses have stayed in the garage."
+            },
+            {
+              "fr": "Les habitants trouvent d'autres solutions. Le covoiturage a beaucoup de succès, et les trottinettes sont louées en quelques minutes.",
+              "en": "People are finding other solutions. Car-sharing is very popular, and the scooters are rented within minutes."
+            },
+            {
+              "fr": "Les usagers ont dû s'organiser. Grâce aux voisins et aux amis, beaucoup de personnes ont trouvé une voiture pour aller au travail.",
+              "en": "Commuters had to make other plans. Thanks to neighbours and friends, many people found a car to get to work."
+            },
+            {
+              "fr": "Témoin de la matinée, Basile le boulanger raconte : « Mes clients sont arrivés à pied. Ils étaient fatigués, donc ils ont pris un café, et j'ai vendu beaucoup de croissants ! »",
+              "en": "The witness that morning, Basile the baker, says: \"My customers arrived on foot. They were tired, so they had a coffee, and I sold lots of croissants!\""
+            },
+            {
+              "fr": "Dans le centre-ville, la circulation est au ralenti. Il y a des ralentissements partout, car les voitures sont plus nombreuses que d'habitude.",
+              "en": "In the town centre, traffic is slowed right down. There are slowdowns everywhere, because there are more cars than usual."
+            },
+            {
+              "fr": "Un conducteur de bus explique la position de son équipe : « Nous voulons une hausse de salaire. Nous avons fait une proposition, mais la direction n'a pas répondu. »",
+              "en": "A bus driver explains the team's position: \"We want a pay rise. We made a proposal, but management has not replied.\""
+            },
+            {
+              "fr": "La mairie a annoncé une négociation pour jeudi. Elle espère résoudre le problème avant la fin de la semaine.",
+              "en": "The town hall has announced talks for Thursday. It hopes to solve the problem before the end of the week."
+            },
+            {
+              "fr": "En attendant, les habitants sont invités à partager leur voiture. La grève coûte cher à la ville, si bien que la mairie cherche une solution rapide.",
+              "en": "In the meantime, residents are asked to share their cars. The strike costs the town a lot, so the town hall is looking for a quick solution."
+            },
+            {
+              "fr": "Il y a une pénurie de bus ce matin, et la situation pourrait durer.",
+              "en": "There is a shortage of buses this morning, and the situation could last."
+            },
+            {
+              "fr": "Pour la sécurité, la mairie conseille de marcher sur le trottoir et de faire attention aux voitures.",
+              "en": "For safety, the town hall advises people to walk on the pavement and to watch out for cars."
+            },
+            {
+              "fr": "Le bilan de la journée sera publié demain. En attendant, Minou, le chat de la place, se repose au soleil : il n'a pas besoin de bus.",
+              "en": "The report on the day will be published tomorrow. In the meantime, Minou, the cat on the square, is resting in the sun: he does not need a bus."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why did the buses and the tram stop?",
+              "options": [
+                "Because of a strike called by the union",
+                "Because of snow on the road",
+                "Because the town hall closed them"
+              ],
+              "answer": "Because of a strike called by the union"
+            },
+            {
+              "q": "What happened at Basile's bakery that morning?",
+              "options": [
+                "He sold a lot of croissants to tired customers",
+                "He closed the bakery all day",
+                "He drove a bus to the station"
+              ],
+              "answer": "He sold a lot of croissants to tired customers"
+            },
+            {
+              "q": "What does the town hall hope to do?",
+              "options": [
+                "Solve the problem before the end of the week",
+                "Ban all cars from the town centre",
+                "Stop the bus drivers from talking"
+              ],
+              "answer": "Solve the problem before the end of the week"
+            },
+            {
+              "q": "What is Minou doing at the end of the article?",
+              "options": [
+                "Resting in the sun on the square",
+                "Driving a scooter to work",
+                "Waiting at the bus stop"
+              ],
+              "answer": "Resting in the sun on the square"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -3,6 +3,16 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.17.0',
+    released: '2026-12-21 07:00',
+    title: 'B1: units 44–47',
+    notes: [
+      'Four more B1 units: dont and où, two pronouns together (je te la prête), the gérondif and adverbs, and cause and result.',
+      'Go back with Hugo to the town where he grew up, borrow Basile’s car for the weekend, bake Basile’s apple tart from his own recipe, and read the news on the day of the transport strike.',
+      'New pictures: relative pronoun and pronoun-order tables, adverb tables, a recipe timeline, cause-and-consequence timelines and charts.',
+    ],
+  },
+  {
     version: '0.16.0',
     released: '2026-12-21 05:00',
     title: 'B1: units 40–43',

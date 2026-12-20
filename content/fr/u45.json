@@ -1,0 +1,1743 @@
+{
+  "id": "u45",
+  "number": 45,
+  "title": "Two pronouns",
+  "summary": "Put two little pronouns in front of the verb, as in je te la prête (I lend it to you), and learn their order. Then use them in commands, with lui and en, to talk about favours, lending a car and giving things back.",
+  "canDo": [
+    "I can put two object pronouns before a verb in the right order, as in tu me la prêtes ? and je te les rends.",
+    "I can give orders and requests with two pronouns, such as donne-le-moi, and say the negative too, such as ne me le donne pas.",
+    "I can say that I lend, give or talk to someone about something, using lui, leur and en: je lui en prête un.",
+    "I can ask for a favour, accept or refuse it kindly, and agree to lend a car on conditions."
+  ],
+  "lessons": [
+    {
+      "id": "u45-l1",
+      "title": "Me, it (me le)",
+      "goal": "I can put two object pronouns in front of a verb, such as tu me la prêtes ?, using me, te, nous and vous with le, la and les.",
+      "notes": [
+        {
+          "id": "u45-l1-n1",
+          "title": "Two pronouns: who first, then what",
+          "body": "When a sentence has two object pronouns, both go **before the verb**, in a fixed order: first the **person** (**me, te, nous, vous**), then the **thing** (**le, la, les**). Think of it as *who first, then what*. So *je te la prête* means *I lend it to you*: **te** (to you) comes first, **la** (the car) second.",
+          "examples": [
+            {
+              "fr": "Tu me prêtes ta voiture ? — Oui, je te la prête.",
+              "en": "Can you lend me your car? — Yes, I'll lend it to you."
+            },
+            {
+              "fr": "Il me le donne demain.",
+              "en": "He's giving it to me tomorrow."
+            },
+            {
+              "fr": "Nous vous les rendons dimanche.",
+              "en": "We'll give them back to you on Sunday."
+            }
+          ]
+        },
+        {
+          "id": "u45-l1-n2",
+          "title": "Me le, te la, te les: the pairs",
+          "body": "Use **me, te, nous, vous** with **le, la, les** as a pair. The pair does not change with the tense of the verb. Choose **le** for a masculine thing, **la** for a feminine one and **les** for plurals, the same as with a single pronoun. The verb always comes after the pair.",
+          "examples": [
+            {
+              "fr": "Tu me rends le vélo ? — Oui, je te le rends.",
+              "en": "Will you give me back the bike? — Yes, I'll give it back to you."
+            },
+            {
+              "fr": "Il vous montre la voiture ? — Oui, il vous la montre.",
+              "en": "Is he showing you the car? — Yes, he's showing it to you."
+            },
+            {
+              "fr": "Tu nous prêtes les clés ? — Oui, je vous les prête.",
+              "en": "Will you lend us the keys? — Yes, I'll lend them to you."
+            }
+          ]
+        },
+        {
+          "id": "u45-l1-n3",
+          "title": "M', T' and L': before a vowel",
+          "body": "When the thing starts with a vowel, *le* and *la* shorten to **l'**. The pair then reads **me l', te l', nous l', vous l'**. The plural **les** never shortens, so it stays **les**. Write the apostrophe even when the pair is in front of the verb.",
+          "examples": [
+            {
+              "fr": "Il te l'a dit ?",
+              "en": "Did he tell you it?"
+            },
+            {
+              "fr": "Je te l'envoie ce soir.",
+              "en": "I'm sending it to you tonight."
+            },
+            {
+              "fr": "Tu me l'apportes demain ?",
+              "en": "Will you bring it to me tomorrow?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u45-l1-w1",
+          "fr": "le volant",
+          "en": "steering wheel",
+          "tip": "Il tient le volant à deux mains. He holds the steering wheel with both hands."
+        },
+        {
+          "id": "u45-l1-w2",
+          "fr": "l'essence",
+          "en": "petrol, gas",
+          "tip": "Feminine in French: l'essence est chère (petrol is expensive)."
+        },
+        {
+          "id": "u45-l1-w3",
+          "fr": "faire le plein",
+          "en": "to fill up the tank",
+          "tip": "Plein means full, so faire le plein is to make the tank full."
+        },
+        {
+          "id": "u45-l1-w4",
+          "fr": "se garer",
+          "en": "to park (a car)",
+          "tip": "Je me gare ici. I park here. Garer alone also means to park a vehicle."
+        },
+        {
+          "id": "u45-l1-w5",
+          "fr": "le parking",
+          "en": "car park",
+          "tip": "Un parking gratuit is a free car park."
+        },
+        {
+          "id": "u45-l1-w6",
+          "fr": "la ceinture de sécurité",
+          "en": "seatbelt",
+          "tip": "Mettre la ceinture means to put your seatbelt on."
+        },
+        {
+          "id": "u45-l1-w7",
+          "fr": "le moteur",
+          "en": "engine",
+          "tip": "Le moteur fait un bruit : the engine makes a noise."
+        },
+        {
+          "id": "u45-l1-w8",
+          "fr": "le rétroviseur",
+          "en": "rear-view mirror",
+          "tip": "Regarde dans le rétroviseur ! Look in the mirror!"
+        },
+        {
+          "id": "u45-l1-w9",
+          "fr": "le klaxon",
+          "en": "car horn",
+          "tip": "Appuyer sur le klaxon means to press the horn."
+        },
+        {
+          "id": "u45-l1-w10",
+          "fr": "la vitesse",
+          "en": "speed",
+          "tip": "Rouler à grande vitesse means to drive fast."
+        },
+        {
+          "id": "u45-l1-w11",
+          "fr": "la portière",
+          "en": "car door",
+          "tip": "Ferme la portière, s'il te plaît. Close the door, please."
+        },
+        {
+          "id": "u45-l1-w12",
+          "fr": "l'amende",
+          "en": "traffic fine",
+          "tip": "Une amende coûte cher: a fine costs a lot."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u45-l1-s1",
+          "fr": "Tu me prêtes ta voiture ce week-end ?",
+          "en": "Can you lend me your car this weekend?",
+          "note": "u45-l1-n1"
+        },
+        {
+          "id": "u45-l1-s2",
+          "fr": "Oui, je te la prête.",
+          "en": "Yes, I'll lend it to you.",
+          "note": "u45-l1-n1"
+        },
+        {
+          "id": "u45-l1-s3",
+          "fr": "J'ai fait le plein, je te la rends demain.",
+          "en": "I filled the tank, I'll give it back to you tomorrow.",
+          "note": "u45-l1-n1"
+        },
+        {
+          "id": "u45-l1-s4",
+          "fr": "Il me la prête, mais le moteur fait un drôle de bruit.",
+          "en": "He lends it (the car) to me, but the engine makes a funny noise.",
+          "note": "u45-l1-n2"
+        },
+        {
+          "id": "u45-l1-s5",
+          "fr": "Tu me les donnes, les clés ?",
+          "en": "Are you giving me the keys?",
+          "note": "u45-l1-n2"
+        },
+        {
+          "id": "u45-l1-s6",
+          "fr": "Je ne te le prête pas, il est trop tard.",
+          "en": "I'm not lending it to you, it's too late.",
+          "note": "u45-l1-n2"
+        },
+        {
+          "id": "u45-l1-s7",
+          "fr": "Le parking est plein, je me gare dans la rue.",
+          "en": "The car park is full, I'll park in the street."
+        },
+        {
+          "id": "u45-l1-s8",
+          "fr": "N'oublie pas ta ceinture de sécurité !",
+          "en": "Don't forget your seatbelt!"
+        },
+        {
+          "id": "u45-l1-s9",
+          "fr": "Attention à la vitesse, l'amende coûte cher !",
+          "en": "Watch your speed, a fine costs a lot!"
+        },
+        {
+          "id": "u45-l1-s10",
+          "fr": "Je te l'envoie ce soir.",
+          "en": "I'm sending it to you tonight.",
+          "note": "u45-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u45-l1-g1",
+          "prompt": "Tu me prêtes ta voiture ? — Oui, je te ___ prête.",
+          "en": "Can you lend me your car? — Yes, I'll lend it to you.",
+          "answer": "la",
+          "options": [
+            "la",
+            "le"
+          ],
+          "why": "u45-l1-n2"
+        },
+        {
+          "id": "u45-l1-g2",
+          "prompt": "Tu me prêtes les clés ? — Oui, je te ___ prête.",
+          "en": "Can you lend me the keys? — Yes, I'll lend them to you.",
+          "answer": "les",
+          "options": [
+            "les",
+            "le"
+          ],
+          "why": "u45-l1-n2"
+        },
+        {
+          "id": "u45-l1-g3",
+          "prompt": "Je ___ la donne demain.",
+          "en": "I'm giving it to you tomorrow.",
+          "answer": "te",
+          "options": [
+            "te",
+            "me"
+          ],
+          "why": "u45-l1-n1"
+        },
+        {
+          "id": "u45-l1-g4",
+          "prompt": "Il ___ le prête ce soir.",
+          "en": "He's lending it to me tonight.",
+          "answer": "me",
+          "options": [
+            "me",
+            "te"
+          ],
+          "why": "u45-l1-n1"
+        },
+        {
+          "id": "u45-l1-g5",
+          "prompt": "Le plein ? Je ___ fais ce matin.",
+          "en": "Filling the tank? I'll do it this morning.",
+          "answer": "le",
+          "options": [
+            "le",
+            "la"
+          ],
+          "why": "u45-l1-n2"
+        },
+        {
+          "id": "u45-l1-g6",
+          "prompt": "Je ___ l'envoie ce soir.",
+          "en": "I'm sending it to you tonight.",
+          "answer": "te",
+          "options": [
+            "te",
+            "me"
+          ],
+          "why": "u45-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u45-l1-v1",
+          "kind": "table",
+          "title": "Me, te, nous, vous with le, la, les",
+          "caption": "Read each row as one pair: the person first, then the thing. The verb comes after the pair.",
+          "head": [
+            "Person (first)",
+            "le (masculine)",
+            "la (feminine)",
+            "les (plural)"
+          ],
+          "rows": [
+            [
+              "me (to me)",
+              "me le",
+              "me la",
+              "me les"
+            ],
+            [
+              "te (to you)",
+              "te le",
+              "te la",
+              "te les"
+            ],
+            [
+              "nous (to us)",
+              "nous le",
+              "nous la",
+              "nous les"
+            ],
+            [
+              "vous (to you, polite or plural)",
+              "vous le",
+              "vous la",
+              "vous les"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u45-l2",
+      "title": "To him, some (lui en)",
+      "goal": "I can say I lend, give or talk to someone about something, using lui, leur and en in the right order.",
+      "notes": [
+        {
+          "id": "u45-l2-n1",
+          "title": "Lui en, leur en: to him, some of it",
+          "body": "**Lui** (to him or to her) and **leur** (to them) name the person. **En** (some, of it, about it) stands for an amount or a topic. Put **lui / leur** before **en**, and both before the verb: *il lui en parle* (he talks to her about it). Use **en** when you mean *some* or *about it*, not when you name the thing again.",
+          "examples": [
+            {
+              "fr": "Je lui en prête un.",
+              "en": "I'll lend him one."
+            },
+            {
+              "fr": "Hugo lui en parle demain.",
+              "en": "Hugo is talking to her about it tomorrow."
+            },
+            {
+              "fr": "Basile leur en donne deux.",
+              "en": "Basile gives them two."
+            }
+          ]
+        },
+        {
+          "id": "u45-l2-n2",
+          "title": "La lui, le lui: a thing and a person",
+          "body": "When a sentence has a thing (**le, la, les**) and a person (**lui, leur**), the thing comes first: *je la lui prête* (I lend it to him). The order is always thing, then person, then the verb. With *leur* the sentence means *to them*: *je les leur prête*.",
+          "examples": [
+            {
+              "fr": "Tu prêtes la voiture à Basile ? — Oui, je la lui prête.",
+              "en": "Are you lending the car to Basile? — Yes, I'm lending it to him."
+            },
+            {
+              "fr": "Je le lui donne demain.",
+              "en": "I'll give it to him tomorrow."
+            },
+            {
+              "fr": "Il les leur rend lundi.",
+              "en": "He gives them back to them on Monday."
+            }
+          ]
+        },
+        {
+          "id": "u45-l2-n3",
+          "title": "M'en, t'en: me and you with en",
+          "body": "With **en**, the pronouns **me, te** become **m', t'**, and **nous, vous** stay the same. They still come before **en**: *il m'en prête un* (he lends me one). Use this when someone gives or lends you some, or talks to you about something.",
+          "examples": [
+            {
+              "fr": "Tu m'en prêtes un ?",
+              "en": "Will you lend me one?"
+            },
+            {
+              "fr": "Léa t'en parle ce soir.",
+              "en": "Léa is talking to you about it tonight."
+            },
+            {
+              "fr": "Il nous en donne trois.",
+              "en": "He gives us three of them."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u45-l2-w1",
+          "fr": "une faveur",
+          "en": "favour",
+          "tip": "Tu me fais une faveur ? means can you do me a favour?"
+        },
+        {
+          "id": "u45-l2-w2",
+          "fr": "le coup de main",
+          "en": "helping hand",
+          "tip": "Donner un coup de main means to give someone a hand."
+        },
+        {
+          "id": "u45-l2-w3",
+          "fr": "la vidange",
+          "en": "oil change",
+          "tip": "Il faut faire la vidange tous les ans. The oil needs changing every year."
+        },
+        {
+          "id": "u45-l2-w4",
+          "fr": "l'assurance",
+          "en": "insurance",
+          "tip": "L'assurance auto is car insurance."
+        },
+        {
+          "id": "u45-l2-w5",
+          "fr": "le réservoir",
+          "en": "tank",
+          "tip": "Le réservoir est vide means the tank is empty."
+        },
+        {
+          "id": "u45-l2-w6",
+          "fr": "la carte grise",
+          "en": "car registration document",
+          "tip": "The official papers that show who owns the car."
+        },
+        {
+          "id": "u45-l2-w10",
+          "fr": "la tondeuse",
+          "en": "lawnmower",
+          "tip": "Une tondeuse coupe l'herbe du jardin."
+        },
+        {
+          "id": "u45-l2-w11",
+          "fr": "la clé de rechange",
+          "en": "spare key",
+          "tip": "Keep one in a safe place, in case you lose the other."
+        },
+        {
+          "id": "u45-l2-w12",
+          "fr": "la station-service",
+          "en": "petrol station",
+          "tip": "On fait le plein à la station-service."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u45-l2-s1",
+          "fr": "Tu peux me donner un coup de main ?",
+          "en": "Can you give me a hand?"
+        },
+        {
+          "id": "u45-l2-s2",
+          "fr": "Léa a un marteau, elle m'en prête un.",
+          "en": "Léa has a hammer, she lends me one.",
+          "note": "u45-l2-n3"
+        },
+        {
+          "id": "u45-l2-s3",
+          "fr": "Je lui en demande un, à Basile.",
+          "en": "I'll ask Basile for one.",
+          "note": "u45-l2-n1"
+        },
+        {
+          "id": "u45-l2-s4",
+          "fr": "Hugo lui en parle ce soir.",
+          "en": "Hugo is talking to her about it tonight.",
+          "note": "u45-l2-n1"
+        },
+        {
+          "id": "u45-l2-s5",
+          "fr": "Je la lui prête, la tondeuse, pour le week-end.",
+          "en": "I'll lend it to him, the lawnmower, for the weekend.",
+          "note": "u45-l2-n2"
+        },
+        {
+          "id": "u45-l2-s6",
+          "fr": "Il faut faire la vidange avant l'été.",
+          "en": "The oil needs changing before summer."
+        },
+        {
+          "id": "u45-l2-s7",
+          "fr": "Le réservoir est presque vide, on passe à la station-service.",
+          "en": "The tank is almost empty, let's go to the petrol station."
+        },
+        {
+          "id": "u45-l2-s8",
+          "fr": "La carte grise est dans la voiture, sous le siège.",
+          "en": "The registration document is in the car, under the seat."
+        },
+        {
+          "id": "u45-l2-s9",
+          "fr": "L'assurance de la voiture coûte cher cette année.",
+          "en": "The car insurance is expensive this year."
+        },
+        {
+          "id": "u45-l2-s10",
+          "fr": "Basile lui donne un coup de main, il est très gentil.",
+          "en": "Basile gives him a hand, he is very kind."
+        },
+        {
+          "id": "u45-l2-s11",
+          "fr": "Tu as une clé de rechange ? Oui, je t'en donne une.",
+          "en": "Do you have a spare key? Yes, I'll give you one.",
+          "note": "u45-l2-n3"
+        },
+        {
+          "id": "u45-l2-s12",
+          "fr": "Ces outils sont à moi, je les leur prête.",
+          "en": "These tools are mine, I lend them to them.",
+          "note": "u45-l2-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u45-l2-g1",
+          "prompt": "Tu veux un marteau ? Je ___ prête un.",
+          "en": "Do you want a hammer? I lend him one.",
+          "answer": "lui en",
+          "options": [
+            "lui en",
+            "leur en"
+          ],
+          "why": "u45-l2-n1"
+        },
+        {
+          "id": "u45-l2-g2",
+          "prompt": "Tu prêtes la voiture à Basile ? — Oui, je ___ prête.",
+          "en": "Are you lending the car to Basile? — Yes, I'm lending it to him.",
+          "answer": "la lui",
+          "options": [
+            "la lui",
+            "lui la"
+          ],
+          "why": "u45-l2-n2"
+        },
+        {
+          "id": "u45-l2-g3",
+          "prompt": "Léa a deux perceuses. Elle ___ prête une à Hugo.",
+          "en": "Léa has two drills. She lends Hugo one.",
+          "answer": "lui en",
+          "options": [
+            "lui en",
+            "en lui"
+          ],
+          "why": "u45-l2-n1"
+        },
+        {
+          "id": "u45-l2-g4",
+          "prompt": "Tu as une clé de rechange ? — Oui, je ___ donne une.",
+          "en": "Do you have a spare key? — Yes, I'll give you one.",
+          "answer": "t'en",
+          "options": [
+            "t'en",
+            "lui en"
+          ],
+          "why": "u45-l2-n3"
+        },
+        {
+          "id": "u45-l2-g5",
+          "prompt": "Je ___ demain.",
+          "en": "I'll give him the hammer tomorrow.",
+          "answer": "le lui donne",
+          "options": [
+            "le lui donne",
+            "lui le donne"
+          ],
+          "why": "u45-l2-n2"
+        },
+        {
+          "id": "u45-l2-g6",
+          "prompt": "La vidange ? Basile ___ parle ce soir.",
+          "en": "The oil change? Basile talks to him about it tonight.",
+          "answer": "lui en",
+          "options": [
+            "lui en",
+            "leur en"
+          ],
+          "why": "u45-l2-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u45-l2-v1",
+          "kind": "table",
+          "title": "Pronoun order before the verb",
+          "caption": "Read left to right. Each group goes before the verb, in this order. Not every sentence has all five.",
+          "head": [
+            "Position",
+            "Pronouns",
+            "Example"
+          ],
+          "rows": [
+            [
+              "1st: person",
+              "me, te, se, nous, vous",
+              "Tu me le donnes ?"
+            ],
+            [
+              "2nd: thing",
+              "le, la, les",
+              "Je la prête."
+            ],
+            [
+              "3rd: to a person",
+              "lui, leur",
+              "Je la lui prête."
+            ],
+            [
+              "4th: place",
+              "y",
+              "J'y vais."
+            ],
+            [
+              "5th: some, about it",
+              "en",
+              "Je lui en prête."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u45-l3",
+      "title": "Order in commands",
+      "goal": "I can give orders, requests and advice with two pronouns, such as donne-le-moi, and say the negative form, such as ne me le donne pas.",
+      "notes": [
+        {
+          "id": "u45-l3-n1",
+          "title": "Positive commands: pronouns after the verb",
+          "body": "In a **positive** command (*do it!*), the pronouns go **after** the verb, joined by hyphens. The thing (**le, la, les**) comes first, then the person. After the verb, **me** becomes **moi** and **te** becomes **toi**. So *donne-le-moi* means *give it to me*.",
+          "examples": [
+            {
+              "fr": "Prête-moi ta voiture !",
+              "en": "Lend me your car!"
+            },
+            {
+              "fr": "Donne-la-lui !",
+              "en": "Give it to him!"
+            },
+            {
+              "fr": "Ramène-les-nous demain !",
+              "en": "Bring them back to us tomorrow!"
+            }
+          ]
+        },
+        {
+          "id": "u45-l3-n2",
+          "title": "Negative commands: pronouns before the verb",
+          "body": "In a **negative** command, the pronouns go **before** the verb again, in the normal order, and **me, te** stay **me, te**. The rule is simple: positive means after the verb, negative means before it. *Ne me le donne pas* means *don't give it to me*.",
+          "examples": [
+            {
+              "fr": "Ne me le prête pas !",
+              "en": "Don't lend it to me!"
+            },
+            {
+              "fr": "Ne le lui donne pas.",
+              "en": "Don't give it to him."
+            },
+            {
+              "fr": "Ne nous les rends pas trop tard.",
+              "en": "Don't give them back to us too late."
+            }
+          ]
+        },
+        {
+          "id": "u45-l3-n3",
+          "title": "En at the end: donne-m'en, ne t'en fais pas",
+          "body": "**En** always goes last. In a positive command it comes after the other pronouns, with a hyphen: *donne-m'en* (give me some). In a negative command it goes before the verb: *ne m'en donne pas*. The idiom *ne t'en fais pas* means *don't worry*.",
+          "examples": [
+            {
+              "fr": "Prends-en une, il y en a beaucoup !",
+              "en": "Take one, there are plenty!"
+            },
+            {
+              "fr": "Donne-m'en deux !",
+              "en": "Give me two of them!"
+            },
+            {
+              "fr": "Ne t'en fais pas, je ramène la voiture demain.",
+              "en": "Don't worry, I'll bring the car back tomorrow."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u45-l3-w1",
+          "fr": "ramener",
+          "en": "to bring back (to a place)",
+          "tip": "Ramène la voiture au garage. Bring the car back to the garage."
+        },
+        {
+          "id": "u45-l3-w2",
+          "fr": "rapporter",
+          "en": "to return (an object to its owner)",
+          "tip": "Rapporter is for giving back something you borrowed."
+        },
+        {
+          "id": "u45-l3-w3",
+          "fr": "prévenir",
+          "en": "to warn, to let someone know",
+          "tip": "Prévenez-moi means let me know."
+        },
+        {
+          "id": "u45-l3-w4",
+          "fr": "remettre",
+          "en": "to hand back, to put back",
+          "tip": "Remettre les clés: to hand the keys back."
+        },
+        {
+          "id": "u45-l3-w5",
+          "fr": "nourrir",
+          "en": "to feed",
+          "tip": "Nourrir le chat means to feed the cat."
+        },
+        {
+          "id": "u45-l3-w6",
+          "fr": "promener",
+          "en": "to walk (a dog), to take out",
+          "tip": "Promener le chien means to take the dog for a walk."
+        },
+        {
+          "id": "u45-l3-w7",
+          "fr": "dépanner",
+          "en": "to help out, to fix a breakdown",
+          "tip": "Quelqu'un dépanne someone when they help them out of trouble."
+        },
+        {
+          "id": "u45-l3-w8",
+          "fr": "emmener",
+          "en": "to take (someone) along",
+          "tip": "Emmène Léa au parc means take Léa to the park."
+        },
+        {
+          "id": "u45-l3-w9",
+          "fr": "attacher",
+          "en": "to fasten, to tie",
+          "tip": "Attacher la ceinture: to fasten the seatbelt."
+        },
+        {
+          "id": "u45-l3-w10",
+          "fr": "poser",
+          "en": "to put down",
+          "tip": "Pose les clés sur la table. Put the keys on the table."
+        },
+        {
+          "id": "u45-l3-w11",
+          "fr": "conserver",
+          "en": "to keep, to store safely",
+          "tip": "Conserver un document means to keep a paper safe."
+        },
+        {
+          "id": "u45-l3-w12",
+          "fr": "le conducteur / la conductrice",
+          "en": "driver",
+          "tip": "Le conducteur tient le volant."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u45-l3-s1",
+          "fr": "Ramène-la-moi demain avant midi !",
+          "en": "Bring it back to me tomorrow before noon!",
+          "note": "u45-l3-n1"
+        },
+        {
+          "id": "u45-l3-s2",
+          "fr": "Prête-moi ta voiture, s'il te plaît.",
+          "en": "Lend me your car, please.",
+          "note": "u45-l3-n1"
+        },
+        {
+          "id": "u45-l3-s3",
+          "fr": "Ne me la prête pas, je conduis mal.",
+          "en": "Don't lend it to me, I drive badly.",
+          "note": "u45-l3-n2"
+        },
+        {
+          "id": "u45-l3-s4",
+          "fr": "Prévenez-moi si vous avez un problème.",
+          "en": "Let me know if you have a problem.",
+          "note": "u45-l3-n1"
+        },
+        {
+          "id": "u45-l3-s5",
+          "fr": "Remets les clés sur la table, s'il te plaît.",
+          "en": "Put the keys back on the table, please."
+        },
+        {
+          "id": "u45-l3-s6",
+          "fr": "Nourris le chat pendant mes vacances.",
+          "en": "Feed the cat during my holidays."
+        },
+        {
+          "id": "u45-l3-s7",
+          "fr": "Promène le chien le soir, il adore ça.",
+          "en": "Walk the dog in the evening, he loves it."
+        },
+        {
+          "id": "u45-l3-s8",
+          "fr": "Attache ta ceinture avant de partir !",
+          "en": "Fasten your seatbelt before leaving!"
+        },
+        {
+          "id": "u45-l3-s9",
+          "fr": "Donne-m'en deux, s'il te plaît.",
+          "en": "Give me two of them, please.",
+          "note": "u45-l3-n3"
+        },
+        {
+          "id": "u45-l3-s10",
+          "fr": "Ne t'en fais pas, je ramène la voiture demain.",
+          "en": "Don't worry, I'll bring the car back tomorrow.",
+          "note": "u45-l3-n3"
+        },
+        {
+          "id": "u45-l3-s11",
+          "fr": "Emmène Léa au parc, elle veut jouer.",
+          "en": "Take Léa to the park, she wants to play."
+        },
+        {
+          "id": "u45-l3-s12",
+          "fr": "Conserve la carte grise dans la voiture.",
+          "en": "Keep the registration document in the car."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u45-l3-g1",
+          "prompt": "Prête-___ ta voiture, s'il te plaît.",
+          "en": "Lend me your car, please.",
+          "answer": "moi",
+          "options": [
+            "moi",
+            "me"
+          ],
+          "why": "u45-l3-n1"
+        },
+        {
+          "id": "u45-l3-g2",
+          "prompt": "Ne ___ la prête pas !",
+          "en": "Don't lend it to me!",
+          "answer": "me",
+          "options": [
+            "me",
+            "moi"
+          ],
+          "why": "u45-l3-n2"
+        },
+        {
+          "id": "u45-l3-g3",
+          "prompt": "Donne-___ !",
+          "en": "Give them to me!",
+          "answer": "les-moi",
+          "options": [
+            "les-moi",
+            "me-les"
+          ],
+          "why": "u45-l3-n1"
+        },
+        {
+          "id": "u45-l3-g4",
+          "prompt": "Ramène-___ demain, s'il te plaît.",
+          "en": "Bring it back to me tomorrow, please.",
+          "answer": "la-moi",
+          "options": [
+            "la-moi",
+            "moi-la"
+          ],
+          "why": "u45-l3-n1"
+        },
+        {
+          "id": "u45-l3-g5",
+          "prompt": "Ne ___ donne pas !",
+          "en": "Don't give it to him!",
+          "answer": "le lui",
+          "options": [
+            "le lui",
+            "lui le"
+          ],
+          "why": "u45-l3-n2"
+        },
+        {
+          "id": "u45-l3-g6",
+          "prompt": "Tu veux des clés ? Prends-___ une.",
+          "en": "Do you want keys? Take one.",
+          "answer": "en",
+          "options": [
+            "en",
+            "y"
+          ],
+          "why": "u45-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u45-l3-v1",
+          "kind": "table",
+          "title": "Commands with two pronouns",
+          "caption": "Positive: the verb, then the pronouns with hyphens. Negative: ne, the pronouns, the verb, pas.",
+          "head": [
+            "Meaning",
+            "Positive command (after the verb)",
+            "Negative command (before the verb)"
+          ],
+          "rows": [
+            [
+              "give it to me",
+              "Donne-le-moi !",
+              "Ne me le donne pas."
+            ],
+            [
+              "lend it to him",
+              "Prête-la-lui !",
+              "Ne la lui prête pas."
+            ],
+            [
+              "give me some",
+              "Donne-m'en !",
+              "Ne m'en donne pas."
+            ],
+            [
+              "bring them back to us",
+              "Ramène-les-nous !",
+              "Ne nous les ramène pas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u45-l4",
+      "title": "Favours and lending",
+      "goal": "I can ask for a favour politely, accept or refuse it kindly, and offer to give something back.",
+      "notes": [
+        {
+          "id": "u45-l4-n1",
+          "title": "Asking for a favour: pourrais-tu, tu peux",
+          "body": "To ask a favour of a friend, say **Tu peux…?** (can you…?). For a more polite request, use **Pourrais-tu…?** (could you…?) or, with someone you do not know well, **Pourriez-vous…?**. Put the verb in its basic form after it, and say what you need first.",
+          "examples": [
+            {
+              "fr": "Pourrais-tu arroser mes plantes pendant mes vacances ?",
+              "en": "Could you water my plants during my holidays?"
+            },
+            {
+              "fr": "Tu peux me donner un coup de main ?",
+              "en": "Can you give me a hand?"
+            },
+            {
+              "fr": "Pourriez-vous garder un double des clés ?",
+              "en": "Could you keep a spare copy of the keys?"
+            }
+          ]
+        },
+        {
+          "id": "u45-l4-n2",
+          "title": "Saying yes and no kindly",
+          "body": "To accept, say **Avec plaisir** (with pleasure), **Je veux bien** (I'm willing) or **Pas de problème**. To refuse softly, say **Désolé, je ne peux pas** (sorry, I can't) and give a reason. **S'occuper de** means to look after something, and **veiller sur** means to keep an eye on it.",
+          "examples": [
+            {
+              "fr": "Avec plaisir, je m'occupe de ton chat.",
+              "en": "With pleasure, I'll look after your cat."
+            },
+            {
+              "fr": "Je veux bien, mais je pars demain.",
+              "en": "I'm willing, but I'm leaving tomorrow."
+            },
+            {
+              "fr": "Désolé, je ne peux pas, ma voiture est au garage.",
+              "en": "Sorry, I can't, my car is at the garage."
+            }
+          ]
+        },
+        {
+          "id": "u45-l4-n3",
+          "title": "Giving it back: je te rends la pareille",
+          "body": "To return a favour, say **Je te rends la pareille** (I'll return the favour). With **rendre**, the pronouns come before the verb: *je te la rends* (I'll give it back to you). **En échange** means *in return*, and it can follow the favour you offer.",
+          "examples": [
+            {
+              "fr": "Tu m'aides ? Je te rends la pareille la semaine prochaine.",
+              "en": "You're helping me? I'll return the favour next week."
+            },
+            {
+              "fr": "Je te les rends dimanche.",
+              "en": "I'll give them back to you on Sunday."
+            },
+            {
+              "fr": "En échange, je m'occupe de ta plante.",
+              "en": "In return, I'll look after your plant."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u45-l4-w1",
+          "fr": "le gardien / la gardienne",
+          "en": "caretaker, concierge",
+          "tip": "Le gardien de l'immeuble looks after a block of flats."
+        },
+        {
+          "id": "u45-l4-w2",
+          "fr": "l'arrosoir",
+          "en": "watering can",
+          "tip": "Remplir l'arrosoir means to fill the watering can."
+        },
+        {
+          "id": "u45-l4-w3",
+          "fr": "la plante",
+          "en": "plant",
+          "tip": "Une plante verte is a green houseplant."
+        },
+        {
+          "id": "u45-l4-w4",
+          "fr": "le double",
+          "en": "spare copy",
+          "tip": "Un double des clés is a second set of keys."
+        },
+        {
+          "id": "u45-l4-w5",
+          "fr": "une aide",
+          "en": "help",
+          "tip": "Merci pour ton aide ! Thanks for your help!"
+        },
+        {
+          "id": "u45-l4-w6",
+          "fr": "la gentillesse",
+          "en": "kindness",
+          "tip": "Avoir de la gentillesse means to be kind."
+        },
+        {
+          "id": "u45-l4-w7",
+          "fr": "serviable",
+          "en": "helpful",
+          "tip": "Une personne serviable aide volontiers. The same form for masculine and feminine."
+        },
+        {
+          "id": "u45-l4-w8",
+          "fr": "s'occuper de",
+          "en": "to look after",
+          "tip": "Je m'occupe du chat means I'm looking after the cat."
+        },
+        {
+          "id": "u45-l4-w9",
+          "fr": "veiller sur",
+          "en": "to keep an eye on, to watch over",
+          "tip": "Veiller sur la maison means to look after the house while someone is away."
+        },
+        {
+          "id": "u45-l4-w10",
+          "fr": "rendre la pareille",
+          "en": "to return the favour",
+          "tip": "Pour rendre la pareille, you do a favour back."
+        },
+        {
+          "id": "u45-l4-w11",
+          "fr": "la boîte à outils",
+          "en": "toolbox",
+          "tip": "Une boîte à outils contient un marteau et des vis."
+        },
+        {
+          "id": "u45-l4-w12",
+          "fr": "en échange",
+          "en": "in return, in exchange",
+          "tip": "En échange de means in exchange for."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u45-l4-s1",
+          "fr": "Tu peux t'occuper de mes plantes pendant mes vacances ?",
+          "en": "Can you look after my plants during my holidays?",
+          "note": "u45-l4-n1"
+        },
+        {
+          "id": "u45-l4-s2",
+          "fr": "Merci pour ton aide, tu es très serviable !",
+          "en": "Thanks for your help, you are very helpful!"
+        },
+        {
+          "id": "u45-l4-s3",
+          "fr": "Le gardien garde un double des clés.",
+          "en": "The caretaker keeps a spare copy of the keys."
+        },
+        {
+          "id": "u45-l4-s4",
+          "fr": "Pourrais-tu arroser la plante avec l'arrosoir ?",
+          "en": "Could you water the plant with the watering can?",
+          "note": "u45-l4-n1"
+        },
+        {
+          "id": "u45-l4-s5",
+          "fr": "Avec plaisir, je veille sur la maison.",
+          "en": "With pleasure, I'll keep an eye on the house.",
+          "note": "u45-l4-n2"
+        },
+        {
+          "id": "u45-l4-s6",
+          "fr": "Je veux bien, mais je n'ai pas de boîte à outils.",
+          "en": "I'm willing, but I don't have a toolbox.",
+          "note": "u45-l4-n2"
+        },
+        {
+          "id": "u45-l4-s7",
+          "fr": "Je te rends la pareille la semaine prochaine.",
+          "en": "I'll return the favour next week.",
+          "note": "u45-l4-n3"
+        },
+        {
+          "id": "u45-l4-s8",
+          "fr": "Elle montre beaucoup de gentillesse à ses voisins.",
+          "en": "She shows a lot of kindness to her neighbours."
+        },
+        {
+          "id": "u45-l4-s9",
+          "fr": "En échange, je m'occupe du chat de Léa.",
+          "en": "In return, I look after Léa's cat.",
+          "note": "u45-l4-n3"
+        },
+        {
+          "id": "u45-l4-s10",
+          "fr": "Désolé, je ne peux pas aider ce matin.",
+          "en": "Sorry, I can't help this morning.",
+          "note": "u45-l4-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u45-l4-g1",
+          "prompt": "Merci pour ton ___ !",
+          "en": "Thanks for your help!",
+          "answer": "aide",
+          "options": [
+            "aide",
+            "arrosoir"
+          ],
+          "why": "u45-l4-n2"
+        },
+        {
+          "id": "u45-l4-g2",
+          "prompt": "Je m'___ de ton chat pendant le week-end.",
+          "en": "I'll look after your cat during the weekend.",
+          "answer": "occupe",
+          "options": [
+            "occupe",
+            "occupes"
+          ],
+          "why": "u45-l4-n2"
+        },
+        {
+          "id": "u45-l4-g3",
+          "prompt": "Je te ___ la pareille la semaine prochaine.",
+          "en": "I'll return the favour next week.",
+          "answer": "rends",
+          "options": [
+            "rends",
+            "rendre"
+          ],
+          "why": "u45-l4-n3"
+        },
+        {
+          "id": "u45-l4-g4",
+          "prompt": "___-tu arroser mes plantes ?",
+          "en": "Could you water my plants?",
+          "answer": "Pourrais",
+          "options": [
+            "Pourrais",
+            "Pourrait"
+          ],
+          "why": "u45-l4-n1"
+        },
+        {
+          "id": "u45-l4-g5",
+          "prompt": "___ plaisir, je viens t'aider !",
+          "en": "With pleasure, I'll come and help you!",
+          "answer": "Avec",
+          "options": [
+            "Avec",
+            "Pour"
+          ],
+          "why": "u45-l4-n2"
+        },
+        {
+          "id": "u45-l4-g6",
+          "prompt": "Tu peux veiller ___ ma maison ?",
+          "en": "Can you keep an eye on my house?",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "pour"
+          ],
+          "why": "u45-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u45-l4-v1",
+          "kind": "scale",
+          "title": "Asking for a favour: from polite to casual",
+          "caption": "Choose the level that matches the person you are asking.",
+          "from": "very polite",
+          "to": "very casual",
+          "items": [
+            {
+              "fr": "Pourriez-vous me rendre un service ?",
+              "en": "Could you do me a favour? (to someone you do not know)"
+            },
+            {
+              "fr": "Pourrais-tu m'aider ?",
+              "en": "Could you help me? (to a friend, polite)"
+            },
+            {
+              "fr": "Tu peux m'aider ?",
+              "en": "Can you help me? (to a friend)"
+            },
+            {
+              "fr": "Un coup de main ?",
+              "en": "A hand? (very casual)"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u45-l4-r1",
+          "kind": "dialogue",
+          "title": "Tu peux arroser mes plantes ?",
+          "source": "Written for the course",
+          "intro": "Léa is going to Lyon for a week. She asks her neighbour Hugo for a favour. Minou is listening from the window.",
+          "lines": [
+            {
+              "who": "Léa",
+              "fr": "Hugo, tu as une minute ? Je pars une semaine à Lyon.",
+              "en": "Hugo, have you got a minute? I'm going to Lyon for a week."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Bien sûr. Tu pars quand ?",
+              "en": "Of course. When are you leaving?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Demain matin. Pourrais-tu arroser mes plantes, s'il te plaît ?",
+              "en": "Tomorrow morning. Could you water my plants, please?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Avec plaisir. Tu as un arrosoir ?",
+              "en": "With pleasure. Do you have a watering can?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui, il est dans la cuisine. Tu peux le prendre.",
+              "en": "Yes, it's in the kitchen. You can take it."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Et je peux avoir un double des clés ?",
+              "en": "And can I have a spare copy of the keys?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Bien sûr, je te le donne ce soir.",
+              "en": "Of course, I'll give it to you tonight."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Merci. Je te rends la pareille, c'est promis.",
+              "en": "Thanks. I'll return the favour, I promise."
+            },
+            {
+              "who": "Léa",
+              "fr": "Tu veux bien garder Minou aussi ?",
+              "en": "Would you look after Minou as well?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je m'en occupe avec plaisir !",
+              "en": "I'll look after him with pleasure!"
+            },
+            {
+              "who": "Minou",
+              "fr": "Miaou !",
+              "en": "Meow!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "How long is Léa going away?",
+              "options": [
+                "One week",
+                "One month",
+                "One weekend"
+              ],
+              "answer": "One week"
+            },
+            {
+              "q": "What does Hugo promise to do in return?",
+              "options": [
+                "Return the favour",
+                "Pay for the trip",
+                "Buy a new watering can"
+              ],
+              "answer": "Return the favour"
+            },
+            {
+              "q": "Which animal does Hugo also look after?",
+              "options": [
+                "Minou the cat",
+                "A dog",
+                "A bird"
+              ],
+              "answer": "Minou the cat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u45-l5",
+      "title": "Lending a car",
+      "goal": "I can ask to borrow a car, agree on conditions, and say when and how something will be given back.",
+      "notes": [
+        {
+          "id": "u45-l5-n1",
+          "title": "Tu me la prêtes ? Requests with two pronouns",
+          "body": "A request or a promise often uses two pronouns: *tu me la prêtes ?* (will you lend it to me?) and *je te la rends* (I'll give it back to you). Keep the order: person first, thing second, then the verb. With a third person, use *la lui*: *je la lui prête* (I lend it to him).",
+          "examples": [
+            {
+              "fr": "Tu me la prêtes ce week-end ?",
+              "en": "Will you lend it to me this weekend?"
+            },
+            {
+              "fr": "Je te la rends dimanche.",
+              "en": "I'll give it back to you on Sunday."
+            },
+            {
+              "fr": "Je la lui prête, à Léa.",
+              "en": "I'm lending it to Léa."
+            }
+          ]
+        },
+        {
+          "id": "u45-l5-n2",
+          "title": "À condition de: on one condition",
+          "body": "**À condition de** + infinitive means *on condition that* or *as long as*. Use it to set a rule when you agree: *je te la prête, à condition de faire le plein*. It is followed by an infinitive, not by a full sentence, so you say *à condition de* and not *à condition que* here.",
+          "examples": [
+            {
+              "fr": "Je te la prête à condition de faire le plein.",
+              "en": "I'll lend it to you on condition that you fill the tank."
+            },
+            {
+              "fr": "Tu peux venir à condition d'être à l'heure.",
+              "en": "You can come as long as you are on time."
+            },
+            {
+              "fr": "Elle accepte, à condition de rentrer avant dix heures.",
+              "en": "She agrees, as long as she is back before ten."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u45-l5-w1",
+          "fr": "la carrosserie",
+          "en": "bodywork",
+          "tip": "La carrosserie is the outside shell of a car."
+        },
+        {
+          "id": "u45-l5-w2",
+          "fr": "le kilométrage",
+          "en": "mileage",
+          "tip": "Un kilométrage élevé means the car has done many kilometres."
+        },
+        {
+          "id": "u45-l5-w3",
+          "fr": "le retard",
+          "en": "delay, lateness",
+          "tip": "Être en retard means to be late."
+        },
+        {
+          "id": "u45-l5-w4",
+          "fr": "le contrôle technique",
+          "en": "roadworthiness check",
+          "tip": "A regular safety check that a car must pass."
+        },
+        {
+          "id": "u45-l5-w5",
+          "fr": "le garagiste",
+          "en": "mechanic, garage owner",
+          "tip": "Le garagiste répare la voiture."
+        },
+        {
+          "id": "u45-l5-w6",
+          "fr": "l'entretien",
+          "en": "servicing, upkeep",
+          "tip": "Un entretien régulier means a regular service."
+        },
+        {
+          "id": "u45-l5-w7",
+          "fr": "louer",
+          "en": "to rent",
+          "tip": "Louer une voiture: to rent a car."
+        },
+        {
+          "id": "u45-l5-w8",
+          "fr": "la condition",
+          "en": "condition, requirement",
+          "tip": "À une condition means on one condition."
+        },
+        {
+          "id": "u45-l5-w9",
+          "fr": "dommage",
+          "en": "too bad, what a shame",
+          "tip": "C'est dommage ! means what a shame!"
+        },
+        {
+          "id": "u45-l5-w10",
+          "fr": "le bouchon",
+          "en": "traffic jam",
+          "tip": "Il y a un bouchon sur la route means there is a jam on the road."
+        },
+        {
+          "id": "u45-l5-w11",
+          "fr": "le radar",
+          "en": "speed camera",
+          "tip": "Attention au radar ! Watch out for the speed camera!"
+        },
+        {
+          "id": "u45-l5-w12",
+          "fr": "prudent(e)",
+          "en": "careful, cautious",
+          "tip": "Conduire prudemment means to drive carefully."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u45-l5-s1",
+          "fr": "Ma voiture est au garage pour l'entretien.",
+          "en": "My car is at the garage for servicing."
+        },
+        {
+          "id": "u45-l5-s2",
+          "fr": "Le garagiste dit que la carrosserie est vieille.",
+          "en": "The mechanic says the bodywork is old."
+        },
+        {
+          "id": "u45-l5-s3",
+          "fr": "Son kilométrage est élevé, mais le moteur est bon.",
+          "en": "Its mileage is high, but the engine is good."
+        },
+        {
+          "id": "u45-l5-s4",
+          "fr": "Je te la rends dimanche à midi, promis.",
+          "en": "I'll give it back to you on Sunday at noon, I promise.",
+          "note": "u45-l5-n1"
+        },
+        {
+          "id": "u45-l5-s5",
+          "fr": "Je te la prête, à condition de faire le plein.",
+          "en": "I'll lend it to you on condition that you fill the tank.",
+          "note": "u45-l5-n2"
+        },
+        {
+          "id": "u45-l5-s6",
+          "fr": "Conduis prudemment, il y a souvent des bouchons le samedi.",
+          "en": "Drive carefully, there are often traffic jams on Saturdays."
+        },
+        {
+          "id": "u45-l5-s7",
+          "fr": "Attention, il y a un radar à l'entrée de la ville.",
+          "en": "Careful, there is a speed camera at the entrance to the town."
+        },
+        {
+          "id": "u45-l5-s8",
+          "fr": "Dommage, je ne peux pas louer une voiture cette semaine.",
+          "en": "What a shame, I can't rent a car this week."
+        },
+        {
+          "id": "u45-l5-s9",
+          "fr": "Ça ne me dérange pas si tu arrives avec un petit retard.",
+          "en": "It doesn't bother me if you arrive a little late."
+        },
+        {
+          "id": "u45-l5-s10",
+          "fr": "Rends-la-moi dimanche, j'en ai besoin lundi.",
+          "en": "Give it back to me on Sunday, I need it on Monday.",
+          "note": "u45-l5-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u45-l5-g1",
+          "prompt": "Tu me ___ prêtes ce week-end ?",
+          "en": "Will you lend it to me this weekend?",
+          "answer": "la",
+          "options": [
+            "la",
+            "le"
+          ],
+          "why": "u45-l5-n1"
+        },
+        {
+          "id": "u45-l5-g2",
+          "prompt": "Je te ___ rends dimanche.",
+          "en": "I'll give it back to you on Sunday.",
+          "answer": "la",
+          "options": [
+            "la",
+            "le"
+          ],
+          "why": "u45-l5-n1"
+        },
+        {
+          "id": "u45-l5-g3",
+          "prompt": "Je ___ prête, à condition de faire le plein.",
+          "en": "I'll lend it to you on condition that you fill the tank.",
+          "answer": "te la",
+          "options": [
+            "te la",
+            "la te"
+          ],
+          "why": "u45-l5-n2"
+        },
+        {
+          "id": "u45-l5-g4",
+          "prompt": "Je la ___ prête.",
+          "en": "I'll lend it to her.",
+          "answer": "lui",
+          "options": [
+            "lui",
+            "leur"
+          ],
+          "why": "u45-l5-n1"
+        },
+        {
+          "id": "u45-l5-g5",
+          "prompt": "Tu peux venir ___ être à l'heure.",
+          "en": "You can come as long as you are on time.",
+          "answer": "à condition d'",
+          "options": [
+            "à condition d'",
+            "à condition que"
+          ],
+          "why": "u45-l5-n2"
+        },
+        {
+          "id": "u45-l5-g6",
+          "prompt": "Rends-___ dimanche, j'en ai besoin lundi.",
+          "en": "Give it back to me on Sunday, I need it on Monday.",
+          "answer": "la-moi",
+          "options": [
+            "la-moi",
+            "moi-la"
+          ],
+          "why": "u45-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u45-l5-v1",
+          "kind": "timeline",
+          "title": "The borrowed car: one weekend",
+          "caption": "From Hugo's request on Friday to the return on Sunday.",
+          "points": [
+            {
+              "label": "Friday evening",
+              "fr": "Hugo demande la voiture.",
+              "en": "Hugo asks for the car."
+            },
+            {
+              "label": "Saturday, 8 a.m.",
+              "fr": "Basile donne les clés.",
+              "en": "Basile hands over the keys."
+            },
+            {
+              "label": "Saturday, noon",
+              "fr": "Hugo fait le plein à la station-service.",
+              "en": "Hugo fills the tank at the petrol station."
+            },
+            {
+              "label": "Saturday, afternoon",
+              "fr": "Un bouchon sur la route.",
+              "en": "A traffic jam on the road."
+            },
+            {
+              "label": "Sunday, noon",
+              "fr": "Hugo rend la voiture.",
+              "en": "Hugo gives the car back."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u45-l5-r1",
+          "kind": "dialogue",
+          "title": "Tu me la prêtes ?",
+          "source": "Written for the course",
+          "intro": "Hugo's car is at the garage, so he asks Basile, the baker, to lend him his car for the weekend. Basile agrees, but on conditions.",
+          "lines": [
+            {
+              "who": "Hugo",
+              "fr": "Basile, tu as une minute ? J'ai un service à te demander.",
+              "en": "Basile, have you got a minute? I have a favour to ask you."
+            },
+            {
+              "who": "Basile",
+              "fr": "Bien sûr, Hugo. Qu'est-ce qu'il y a ?",
+              "en": "Of course, Hugo. What is it?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Ma voiture est au garage pour l'entretien. Tu me prêtes ta voiture ce week-end ?",
+              "en": "My car is at the garage for servicing. Will you lend me your car this weekend?"
+            },
+            {
+              "who": "Basile",
+              "fr": "Ma voiture ? Pourquoi pas ! Mais elle a beaucoup de kilomètres.",
+              "en": "My car? Why not! But it has a lot of kilometres."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Ça ne me dérange pas. Tu me la prêtes, alors ? Je conduis prudemment, promis.",
+              "en": "I don't mind. So will you lend it to me? I drive carefully, I promise."
+            },
+            {
+              "who": "Basile",
+              "fr": "Très bien. Je te la prête, mais à une condition : tu fais le plein avant de la rendre.",
+              "en": "Fine. I'll lend it to you, but on one condition: you fill the tank before giving it back."
+            },
+            {
+              "who": "Hugo",
+              "fr": "D'accord. Et quand est-ce que je te la rends ?",
+              "en": "Agreed. And when do I give it back to you?"
+            },
+            {
+              "who": "Basile",
+              "fr": "Dimanche à midi, s'il te plaît. Rends-la-moi avant le déjeuner, j'en ai besoin lundi matin.",
+              "en": "Sunday at noon, please. Give it back to me before lunch, I need it on Monday morning."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Pas de problème. Tu me donnes les clés à quelle heure ?",
+              "en": "No problem. What time will you give me the keys?"
+            },
+            {
+              "who": "Basile",
+              "fr": "Samedi matin, à huit heures. Je te les donne à la boulangerie.",
+              "en": "Saturday morning, at eight. I'll give them to you at the bakery."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Parfait. Et la carte grise, elle est où ?",
+              "en": "Perfect. And where is the registration document?"
+            },
+            {
+              "who": "Basile",
+              "fr": "Elle est dans la voiture, sous le siège. Ne la perds pas !",
+              "en": "It's in the car, under the seat. Don't lose it!"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Promis. Je fais le plein et je vérifie les pneus.",
+              "en": "I promise. I'll fill the tank and check the tyres."
+            },
+            {
+              "who": "Basile",
+              "fr": "Fais attention aux bouchons du samedi, il y a du monde sur la route.",
+              "en": "Watch out for the Saturday traffic jams, the roads are busy."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Dommage que je ne puisse pas partir plus tôt !",
+              "en": "What a shame I can't leave earlier!"
+            },
+            {
+              "who": "Basile",
+              "fr": "Ne t'inquiète pas, tu as le temps.",
+              "en": "Don't worry, you have time."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Merci, Basile. Je vais en parler à Léa, elle veut aller à la mer.",
+              "en": "Thanks, Basile. I'll tell Léa about it, she wants to go to the sea."
+            },
+            {
+              "who": "Basile",
+              "fr": "Bonne idée ! Et si Léa veut la voiture la semaine suivante, je la lui prête.",
+              "en": "Good idea! And if Léa wants the car the following week, I'll lend it to her."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je lui en parle ce soir. Merci encore !",
+              "en": "I'll talk to her about it tonight. Thanks again!"
+            },
+            {
+              "who": "Minou",
+              "fr": "Miaou !",
+              "en": "Meow!"
+            },
+            {
+              "who": "Basile",
+              "fr": "Minou, toi, tu restes à la boulangerie. Bon week-end, Hugo !",
+              "en": "Minou, you stay at the bakery. Have a good weekend, Hugo!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why does Hugo need a car?",
+              "options": [
+                "His car is at the garage",
+                "He is moving house",
+                "He lost his keys"
+              ],
+              "answer": "His car is at the garage"
+            },
+            {
+              "q": "What is Basile's condition?",
+              "options": [
+                "Hugo must fill the tank before giving the car back",
+                "Hugo must drive only at night",
+                "Hugo must pay for a car wash"
+              ],
+              "answer": "Hugo must fill the tank before giving the car back"
+            },
+            {
+              "q": "When must Hugo give the car back?",
+              "options": [
+                "Sunday at noon",
+                "Sunday evening",
+                "Monday morning"
+              ],
+              "answer": "Sunday at noon"
+            },
+            {
+              "q": "Where does Léa want to go?",
+              "options": [
+                "To the sea",
+                "To the mountains",
+                "To the town hall"
+              ],
+              "answer": "To the sea"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

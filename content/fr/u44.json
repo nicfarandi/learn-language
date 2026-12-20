@@ -1,0 +1,1775 @@
+{
+  "id": "u44",
+  "number": 44,
+  "title": "Whose, where",
+  "summary": "Join two sentences about a place or a thing with dont, où, ce qui and ce que. Say whose a thing is, when and where something happened, what you need and how big it is. Then read a story about going back to the small town where you grew up.",
+  "canDo": [
+    "I can join two sentences about a place or a thing with dont, saying whose it is or what I am talking about.",
+    "I can say where and when something happened, using où, d'où and là où.",
+    "I can say what I need and what I want, with ce qui and ce que, and give the size of an object.",
+    "I can follow a story about going back to a place from my past, and say what has changed there."
+  ],
+  "lessons": [
+    {
+      "id": "u44-l1",
+      "title": "Dont",
+      "goal": "I can join two sentences about a place or a thing with dont, saying whose it is or what I talk about.",
+      "notes": [
+        {
+          "id": "u44-l1-n1",
+          "title": "Dont: whose, of which",
+          "body": "**Dont** joins two sentences. It replaces **de** + a noun, so it means *whose* (for a thing that belongs to someone) or *of which* (for a part of a thing). It never changes for gender or number, and no other preposition comes before it. The noun after **dont** stays in its place: *la maison dont le toit est rouge* means *the house whose roof is red*.",
+          "examples": [
+            {
+              "fr": "Voici le clocher dont la cloche sonne à midi.",
+              "en": "Here is the church tower whose bell rings at noon."
+            },
+            {
+              "fr": "Hugo a une grange dont le toit est vert.",
+              "en": "Hugo has a barn whose roof is green."
+            },
+            {
+              "fr": "Le lavoir, dont les murs sont vieux, est très joli.",
+              "en": "The wash-house, whose walls are old, is very pretty."
+            }
+          ]
+        },
+        {
+          "id": "u44-l1-n2",
+          "title": "Dont after a verb with de",
+          "body": "**Dont** also replaces a noun after **de**. Look at the verb: **parler de** (to talk about), **se souvenir de** (to remember) and **avoir besoin de** (to need) all take **de**. So *je parle de la ferme* becomes *la ferme dont je parle* (the farm I am talking about).",
+          "examples": [
+            {
+              "fr": "La ferme dont je parle est à dix minutes d'ici.",
+              "en": "The farm I am talking about is ten minutes from here."
+            },
+            {
+              "fr": "Le verger dont je me souviens était immense.",
+              "en": "The orchard I remember was huge."
+            },
+            {
+              "fr": "C'est le pinceau dont j'ai besoin.",
+              "en": "It is the paintbrush I need."
+            }
+          ]
+        },
+        {
+          "id": "u44-l1-n3",
+          "title": "Qui, que or dont?",
+          "body": "Choose the pronoun by the next verb. Use **qui** when the next verb needs a subject. Use **que** when the noun is the object of the next verb. Use **dont** when the verb takes **de**, or when you mean *whose*.",
+          "examples": [
+            {
+              "fr": "La falaise qui domine la mer est célèbre.",
+              "en": "The cliff that overlooks the sea is famous."
+            },
+            {
+              "fr": "La falaise que je vois de ma fenêtre est grise.",
+              "en": "The cliff I see from my window is grey."
+            },
+            {
+              "fr": "La falaise dont tout le monde parle est à côté.",
+              "en": "The cliff everybody talks about is next door."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u44-l1-w1",
+          "fr": "le clocher",
+          "en": "church tower",
+          "tip": "Le clocher is the tall part of a church, where the bell hangs."
+        },
+        {
+          "id": "u44-l1-w2",
+          "fr": "le lavoir",
+          "en": "old public wash-house",
+          "tip": "A covered place by a stream, where people washed the linen."
+        },
+        {
+          "id": "u44-l1-w3",
+          "fr": "le verger",
+          "en": "orchard",
+          "tip": "A field of apple or pear trees."
+        },
+        {
+          "id": "u44-l1-w4",
+          "fr": "la prairie",
+          "en": "meadow",
+          "tip": "A large green field where cows can graze."
+        },
+        {
+          "id": "u44-l1-w5",
+          "fr": "le bosquet",
+          "en": "small grove, clump of trees",
+          "tip": "Smaller than a forest, and easy to walk through."
+        },
+        {
+          "id": "u44-l1-w6",
+          "fr": "le paysage",
+          "en": "landscape, view",
+          "tip": "Ce paysage est magnifique means this landscape is stunning."
+        },
+        {
+          "id": "u44-l1-w7",
+          "fr": "l'étang",
+          "en": "pond",
+          "tip": "Smaller than un lac, and often calm."
+        },
+        {
+          "id": "u44-l1-w8",
+          "fr": "la falaise",
+          "en": "cliff",
+          "tip": "A high rock by the sea or a river."
+        },
+        {
+          "id": "u44-l1-w9",
+          "fr": "la grange",
+          "en": "barn",
+          "tip": "On a farm, hay and tools are kept in la grange."
+        },
+        {
+          "id": "u44-l1-w10",
+          "fr": "le rivage",
+          "en": "shore, bank",
+          "tip": "The edge of the sea, a lake or a river."
+        },
+        {
+          "id": "u44-l1-w11",
+          "fr": "la source",
+          "en": "spring (of water)",
+          "tip": "The place where water comes out of the ground."
+        },
+        {
+          "id": "u44-l1-w12",
+          "fr": "la ruelle",
+          "en": "narrow lane, alley",
+          "tip": "A small street between old houses."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u44-l1-s1",
+          "fr": "Voici le clocher dont la cloche sonne à midi.",
+          "en": "Here is the church tower whose bell rings at noon.",
+          "note": "u44-l1-n1"
+        },
+        {
+          "id": "u44-l1-s2",
+          "fr": "Le lavoir, dont les murs sont vieux, est très joli.",
+          "en": "The wash-house, whose walls are old, is very pretty.",
+          "note": "u44-l1-n1"
+        },
+        {
+          "id": "u44-l1-s3",
+          "fr": "La ferme dont je parle est à dix minutes d'ici.",
+          "en": "The farm I am talking about is ten minutes from here.",
+          "note": "u44-l1-n2"
+        },
+        {
+          "id": "u44-l1-s4",
+          "fr": "Le verger dont je me souviens était immense.",
+          "en": "The orchard I remember was huge.",
+          "note": "u44-l1-n2"
+        },
+        {
+          "id": "u44-l1-s5",
+          "fr": "La falaise qui domine la mer est célèbre.",
+          "en": "The cliff that overlooks the sea is famous.",
+          "note": "u44-l1-n3"
+        },
+        {
+          "id": "u44-l1-s6",
+          "fr": "Le rivage que je vois de là est très calme.",
+          "en": "The shore I can see from here is very calm.",
+          "note": "u44-l1-n3"
+        },
+        {
+          "id": "u44-l1-s7",
+          "fr": "Je connais la prairie dont parle Basile.",
+          "en": "I know the meadow Basile talks about.",
+          "note": "u44-l1-n2"
+        },
+        {
+          "id": "u44-l1-s8",
+          "fr": "Le paysage dont on parle est magnifique.",
+          "en": "The landscape everyone talks about is magnificent.",
+          "note": "u44-l1-n2"
+        },
+        {
+          "id": "u44-l1-s9",
+          "fr": "Il y a une ruelle dont le nom est drôle.",
+          "en": "There is a lane whose name is funny.",
+          "note": "u44-l1-n1"
+        },
+        {
+          "id": "u44-l1-s10",
+          "fr": "L'étang dont l'eau est claire est près du bosquet.",
+          "en": "The pond whose water is clear is near the grove.",
+          "note": "u44-l1-n1"
+        },
+        {
+          "id": "u44-l1-s11",
+          "fr": "La source se trouve près de la grange.",
+          "en": "The spring is near the barn."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u44-l1-g1",
+          "prompt": "Voici la grange ___ le toit est rouge.",
+          "en": "Here is the barn whose roof is red.",
+          "answer": "dont",
+          "options": [
+            "dont",
+            "que"
+          ],
+          "why": "u44-l1-n1"
+        },
+        {
+          "id": "u44-l1-g2",
+          "prompt": "La falaise ___ je parle est loin d'ici.",
+          "en": "The cliff I am talking about is far from here.",
+          "answer": "dont",
+          "options": [
+            "dont",
+            "que"
+          ],
+          "why": "u44-l1-n2"
+        },
+        {
+          "id": "u44-l1-g3",
+          "prompt": "Le paysage ___ je vois depuis la fenêtre est magnifique.",
+          "en": "The landscape I see from the window is magnificent.",
+          "answer": "que",
+          "options": [
+            "que",
+            "dont"
+          ],
+          "why": "u44-l1-n3"
+        },
+        {
+          "id": "u44-l1-g4",
+          "prompt": "Le clocher ___ sonne à midi est sur la place.",
+          "en": "The church tower that rings at noon is on the square.",
+          "answer": "qui",
+          "options": [
+            "qui",
+            "que"
+          ],
+          "why": "u44-l1-n3"
+        },
+        {
+          "id": "u44-l1-g5",
+          "prompt": "L'étang ___ l'eau est claire est près du verger.",
+          "en": "The pond whose water is clear is near the orchard.",
+          "answer": "dont",
+          "options": [
+            "dont",
+            "qui"
+          ],
+          "why": "u44-l1-n1"
+        },
+        {
+          "id": "u44-l1-g6",
+          "prompt": "La prairie ___ je traverse chaque matin est verte.",
+          "en": "The meadow I cross every morning is green.",
+          "answer": "que",
+          "options": [
+            "que",
+            "dont"
+          ],
+          "why": "u44-l1-n3"
+        },
+        {
+          "id": "u44-l1-g7",
+          "prompt": "La source ___ l'eau est fraîche est au bout de la rue.",
+          "en": "The spring whose water is cool is at the end of the street.",
+          "answer": "dont",
+          "options": [
+            "dont",
+            "qui"
+          ],
+          "why": "u44-l1-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u44-l1-v1",
+          "kind": "table",
+          "title": "Relative pronouns: qui, que, dont, où",
+          "caption": "The same frame, four pronouns. Each one depends on the word that comes after it.",
+          "head": [
+            "Pronoun",
+            "Use it when",
+            "Example"
+          ],
+          "rows": [
+            [
+              "qui",
+              "the next verb needs a subject",
+              "Le clocher qui sonne est vieux."
+            ],
+            [
+              "que",
+              "the noun is the object of the next verb",
+              "Le clocher que je vois est vieux."
+            ],
+            [
+              "dont",
+              "the verb takes de, or you mean whose",
+              "Le clocher dont la cloche sonne est vieux."
+            ],
+            [
+              "où",
+              "the noun is a place or a time",
+              "Le village où je vis est petit."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u44-l2",
+      "title": "Où for time and place",
+      "goal": "I can say where and when something happened, using où, d'où and là où.",
+      "notes": [
+        {
+          "id": "u44-l2-n1",
+          "title": "Où for place: where, in which",
+          "body": "**Où** means *where* or *in which*. After a place noun (*la ville, la maison, le bourg*), use **où** to add a sentence about that place, without starting a new sentence. It replaces *dans lequel* or *dans laquelle* in a written text.",
+          "examples": [
+            {
+              "fr": "Voici la ville où j'ai grandi.",
+              "en": "Here is the town where I grew up."
+            },
+            {
+              "fr": "La maison où vit Basile est près de la mairie.",
+              "en": "The house where Basile lives is near the town hall."
+            },
+            {
+              "fr": "Le bourg où nous jouions était très calme.",
+              "en": "The village centre where we used to play was very quiet."
+            }
+          ]
+        },
+        {
+          "id": "u44-l2-n2",
+          "title": "Où for time: when, in which",
+          "body": "After a time noun (*le jour, le moment, l'époque, l'année*), **où** means *when* or *in which*. *Le jour où* is *the day when*, and *à l'époque où* is *at the time when*. Use it for a moment you remember.",
+          "examples": [
+            {
+              "fr": "C'était le jour où le train est arrivé.",
+              "en": "It was the day the train arrived."
+            },
+            {
+              "fr": "C'était l'époque où tout le monde se connaissait.",
+              "en": "It was the time when everybody knew each other."
+            },
+            {
+              "fr": "Le moment où je suis parti reste gravé dans ma mémoire.",
+              "en": "The moment I left is still fixed in my memory."
+            }
+          ]
+        },
+        {
+          "id": "u44-l2-n3",
+          "title": "D'où and là où: from where, the place where",
+          "body": "**D'où** means *from where*, and it is used in questions and in sentences about origin. **Là où** means *the place where* and is used when you say where you feel at home or where something happens.",
+          "examples": [
+            {
+              "fr": "D'où viens-tu ? Du bourg voisin ?",
+              "en": "Where do you come from? From the neighbouring village?"
+            },
+            {
+              "fr": "Je reste là où je me sens chez moi.",
+              "en": "I stay where I feel at home."
+            },
+            {
+              "fr": "Hugo revient là où il a commencé.",
+              "en": "Hugo comes back to where he started."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u44-l2-w1",
+          "fr": "l'adolescence",
+          "en": "teenage years, adolescence",
+          "tip": "The years between childhood and being an adult."
+        },
+        {
+          "id": "u44-l2-w2",
+          "fr": "naguère",
+          "en": "formerly, a while ago",
+          "tip": "A literary word. Naguère, ce hameau était plein d'enfants."
+        },
+        {
+          "id": "u44-l2-w3",
+          "fr": "l'endroit",
+          "en": "place, spot",
+          "tip": "Any place you can point to: un bel endroit."
+        },
+        {
+          "id": "u44-l2-w4",
+          "fr": "reconnaître",
+          "en": "to recognise",
+          "tip": "Je te reconnais means I recognise you."
+        },
+        {
+          "id": "u44-l2-w5",
+          "fr": "disparaître",
+          "en": "to disappear",
+          "tip": "Something that is no longer there has disappeared."
+        },
+        {
+          "id": "u44-l2-w6",
+          "fr": "changer",
+          "en": "to change",
+          "tip": "Tout a changé means everything has changed."
+        },
+        {
+          "id": "u44-l2-w7",
+          "fr": "lointain(e)",
+          "en": "distant, far away",
+          "tip": "Une ville lointaine is a town far away, in space or in time."
+        },
+        {
+          "id": "u44-l2-w8",
+          "fr": "le hameau",
+          "en": "hamlet",
+          "tip": "A group of a few houses, smaller than a village."
+        },
+        {
+          "id": "u44-l2-w9",
+          "fr": "le bourg",
+          "en": "village centre, small market town",
+          "tip": "The old centre of a village, around the church."
+        },
+        {
+          "id": "u44-l2-w10",
+          "fr": "le lotissement",
+          "en": "housing estate",
+          "tip": "A group of new houses built at the same time."
+        },
+        {
+          "id": "u44-l2-w11",
+          "fr": "le pavillon",
+          "en": "detached house",
+          "tip": "A house with a garden, not joined to the next one."
+        },
+        {
+          "id": "u44-l2-w12",
+          "fr": "la banlieue",
+          "en": "suburbs",
+          "tip": "The area around a big city, outside the centre."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u44-l2-s1",
+          "fr": "Voici la maison où j'ai passé mon adolescence.",
+          "en": "Here is the house where I spent my teenage years.",
+          "note": "u44-l2-n1"
+        },
+        {
+          "id": "u44-l2-s2",
+          "fr": "Naguère, ce hameau comptait cent habitants.",
+          "en": "Formerly, this hamlet had a hundred inhabitants."
+        },
+        {
+          "id": "u44-l2-s3",
+          "fr": "C'était l'époque où tout le monde se connaissait.",
+          "en": "It was the time when everybody knew each other.",
+          "note": "u44-l2-n2"
+        },
+        {
+          "id": "u44-l2-s4",
+          "fr": "Je reconnais l'endroit, mais tout a changé.",
+          "en": "I recognise the place, but everything has changed."
+        },
+        {
+          "id": "u44-l2-s5",
+          "fr": "Le pavillon où vivait Léa a disparu.",
+          "en": "The detached house where Léa lived has disappeared.",
+          "note": "u44-l2-n1"
+        },
+        {
+          "id": "u44-l2-s6",
+          "fr": "La banlieue s'est agrandie depuis dix ans.",
+          "en": "The suburbs have grown over the last ten years."
+        },
+        {
+          "id": "u44-l2-s7",
+          "fr": "D'où viens-tu ? Du bourg voisin ?",
+          "en": "Where do you come from? From the neighbouring village?",
+          "note": "u44-l2-n3"
+        },
+        {
+          "id": "u44-l2-s8",
+          "fr": "Je reste là où je me sens chez moi.",
+          "en": "I stay where I feel at home.",
+          "note": "u44-l2-n3"
+        },
+        {
+          "id": "u44-l2-s9",
+          "fr": "Le jour où je suis parti, il pleuvait.",
+          "en": "The day I left, it was raining.",
+          "note": "u44-l2-n2"
+        },
+        {
+          "id": "u44-l2-s10",
+          "fr": "Le lotissement est loin, mais le hameau est tout près.",
+          "en": "The housing estate is far, but the hamlet is very close."
+        },
+        {
+          "id": "u44-l2-s11",
+          "fr": "Cette ville lointaine me rappelle mon enfance.",
+          "en": "That distant town reminds me of my childhood."
+        },
+        {
+          "id": "u44-l2-s12",
+          "fr": "Tu reconnais le pavillon de tes grands-parents ?",
+          "en": "Do you recognise your grandparents' detached house?"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u44-l2-g1",
+          "prompt": "C'est la ville ___ j'ai vécu pendant dix ans.",
+          "en": "It is the town where I lived for ten years.",
+          "answer": "où",
+          "options": [
+            "où",
+            "dont"
+          ],
+          "why": "u44-l2-n1"
+        },
+        {
+          "id": "u44-l2-g2",
+          "prompt": "Le jour ___ nous sommes partis, il faisait froid.",
+          "en": "The day we left, it was cold.",
+          "answer": "où",
+          "options": [
+            "où",
+            "que"
+          ],
+          "why": "u44-l2-n2"
+        },
+        {
+          "id": "u44-l2-g3",
+          "prompt": "Je n'arrive pas à ___ la rue : tout a changé.",
+          "en": "I can't recognise the street: everything has changed.",
+          "answer": "reconnaître",
+          "options": [
+            "reconnaître",
+            "disparaître"
+          ],
+          "why": "u44-l2-n1"
+        },
+        {
+          "id": "u44-l2-g4",
+          "prompt": "Je reste ___ je me sens bien, loin du bruit.",
+          "en": "I stay where I feel good, far from the noise.",
+          "answer": "là où",
+          "options": [
+            "là où",
+            "dont"
+          ],
+          "why": "u44-l2-n3"
+        },
+        {
+          "id": "u44-l2-g5",
+          "prompt": "Le café a ___ : il n'y a plus que des pavillons.",
+          "en": "The café has disappeared: there are only detached houses left.",
+          "answer": "disparu",
+          "options": [
+            "disparu",
+            "naguère"
+          ],
+          "why": "u44-l2-n1"
+        },
+        {
+          "id": "u44-l2-g6",
+          "prompt": "C'était l'___ où les enfants jouaient dans la rue.",
+          "en": "It was the time when the children played in the street.",
+          "answer": "époque",
+          "options": [
+            "époque",
+            "lotissement"
+          ],
+          "why": "u44-l2-n2"
+        },
+        {
+          "id": "u44-l2-g7",
+          "prompt": "Je retourne dans un ___ calme, loin de la ville.",
+          "en": "I am going back to a quiet hamlet, far from the city.",
+          "answer": "hameau",
+          "options": [
+            "hameau",
+            "jour"
+          ],
+          "why": "u44-l2-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u44-l2-v1",
+          "kind": "timeline",
+          "title": "Hugo's town, through the years",
+          "caption": "A made-up life for this lesson. Each step uses où for a place or a time.",
+          "points": [
+            {
+              "label": "Childhood",
+              "fr": "Hugo joue dans la cour du bourg.",
+              "en": "Hugo plays in the courtyard of the village centre."
+            },
+            {
+              "label": "Adolescence",
+              "fr": "L'époque où il pédale jusqu'au lac.",
+              "en": "The years when he cycles to the lake."
+            },
+            {
+              "label": "Eighteen",
+              "fr": "Le jour où il quitte la ville.",
+              "en": "The day he leaves town."
+            },
+            {
+              "label": "Today",
+              "fr": "Le hameau a changé, mais le lavoir est toujours là.",
+              "en": "The hamlet has changed, but the wash-house is still there."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u44-l3",
+      "title": "Ce qui, ce que",
+      "goal": "I can say what I want, what I need and what matters, using ce qui and ce que.",
+      "notes": [
+        {
+          "id": "u44-l3-n1",
+          "title": "Ce qui: what (the subject)",
+          "body": "**Ce qui** means *what* or *the thing that* when it is the subject of the next verb: *ce qui marche* (what works). Use it to say what happens, what is true or what pleases you. Think: the verb after it needs a subject, so it is **qui**.",
+          "examples": [
+            {
+              "fr": "Ce qui me plaît, c'est la prairie.",
+              "en": "What I like is the meadow."
+            },
+            {
+              "fr": "Ce qui compte, c'est la qualité.",
+              "en": "What matters is the quality."
+            },
+            {
+              "fr": "Ce qui dépasse du mur, c'est un clou.",
+              "en": "What sticks out of the wall is a nail."
+            }
+          ]
+        },
+        {
+          "id": "u44-l3-n2",
+          "title": "Ce que: what (the object)",
+          "body": "**Ce que** means *what* or *the thing that* when it is the object of the next verb: *ce que je veux* (what I want). After **ce que** there is a subject and a verb, such as *ce que tu as choisi* (what you chose). Use it for what someone wants, sees, buys or looks for.",
+          "examples": [
+            {
+              "fr": "Je comprends ce que tu veux.",
+              "en": "I understand what you want."
+            },
+            {
+              "fr": "Montre-moi ce que tu as choisi.",
+              "en": "Show me what you have chosen."
+            },
+            {
+              "fr": "Ce que je cherche, c'est une scie.",
+              "en": "What I'm looking for is a saw."
+            }
+          ]
+        },
+        {
+          "id": "u44-l3-n3",
+          "title": "Tout ce qui, tout ce que: everything that",
+          "body": "Put **tout** in front to mean *everything that*. Use **tout ce qui** when the verb after it needs a subject, and **tout ce que** when there is a subject after it. Both are very common in speech.",
+          "examples": [
+            {
+              "fr": "Tout ce qui est rouge est à côté de la scie.",
+              "en": "Everything that is red is next to the saw."
+            },
+            {
+              "fr": "Tout ce que tu proposes me plaît.",
+              "en": "I like everything you suggest."
+            },
+            {
+              "fr": "Tout ce que j'ai acheté est dans le coffre.",
+              "en": "Everything I bought is in the boot."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u44-l3-w1",
+          "fr": "l'outil",
+          "en": "tool",
+          "tip": "Un outil is anything you use to make or repair something."
+        },
+        {
+          "id": "u44-l3-w2",
+          "fr": "la perceuse",
+          "en": "drill",
+          "tip": "The electric tool that makes holes in a wall."
+        },
+        {
+          "id": "u44-l3-w3",
+          "fr": "le marteau",
+          "en": "hammer",
+          "tip": "Used to knock in a nail."
+        },
+        {
+          "id": "u44-l3-w4",
+          "fr": "la scie",
+          "en": "saw",
+          "tip": "Used to cut wood or metal."
+        },
+        {
+          "id": "u44-l3-w5",
+          "fr": "le tournevis",
+          "en": "screwdriver",
+          "tip": "Used to turn a screw."
+        },
+        {
+          "id": "u44-l3-w6",
+          "fr": "la vis",
+          "en": "screw",
+          "tip": "Une vis goes in with a screwdriver or a drill."
+        },
+        {
+          "id": "u44-l3-w7",
+          "fr": "le clou",
+          "en": "nail",
+          "tip": "A screw holds better, but a nail is quicker to put in."
+        },
+        {
+          "id": "u44-l3-w8",
+          "fr": "le pinceau",
+          "en": "paintbrush",
+          "tip": "Used to paint walls, doors and small details."
+        },
+        {
+          "id": "u44-l3-w9",
+          "fr": "l'échelle",
+          "en": "ladder",
+          "tip": "Used to reach the ceiling or a high shelf."
+        },
+        {
+          "id": "u44-l3-w10",
+          "fr": "la colle",
+          "en": "glue",
+          "tip": "Used to stick two things together."
+        },
+        {
+          "id": "u44-l3-w11",
+          "fr": "la quincaillerie",
+          "en": "hardware shop",
+          "tip": "The shop where you buy tools, screws and nails."
+        },
+        {
+          "id": "u44-l3-w12",
+          "fr": "visser",
+          "en": "to screw in",
+          "tip": "Visser une vis: to put a screw in."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u44-l3-s1",
+          "fr": "Ce qui me plaît, c'est le marteau.",
+          "en": "What I like is the hammer.",
+          "note": "u44-l3-n1"
+        },
+        {
+          "id": "u44-l3-s2",
+          "fr": "Je cherche ce que la quincaillerie vend.",
+          "en": "I am looking for what the hardware shop sells.",
+          "note": "u44-l3-n2"
+        },
+        {
+          "id": "u44-l3-s3",
+          "fr": "Tout ce qui est rouge est à côté de la scie.",
+          "en": "Everything that is red is next to the saw.",
+          "note": "u44-l3-n3"
+        },
+        {
+          "id": "u44-l3-s4",
+          "fr": "Ce qu'il faut, c'est une perceuse et des vis.",
+          "en": "What is needed is a drill and some screws.",
+          "note": "u44-l3-n2"
+        },
+        {
+          "id": "u44-l3-s5",
+          "fr": "Ce qui dépasse du mur, c'est un clou.",
+          "en": "What sticks out of the wall is a nail.",
+          "note": "u44-l3-n1"
+        },
+        {
+          "id": "u44-l3-s6",
+          "fr": "Tu peux me montrer ce que tu as choisi ?",
+          "en": "Can you show me what you have chosen?",
+          "note": "u44-l3-n2"
+        },
+        {
+          "id": "u44-l3-s7",
+          "fr": "Avec l'échelle, je peux peindre le plafond.",
+          "en": "With the ladder, I can paint the ceiling."
+        },
+        {
+          "id": "u44-l3-s8",
+          "fr": "Le pinceau fin sert à peindre les détails.",
+          "en": "The fine paintbrush is used to paint the details."
+        },
+        {
+          "id": "u44-l3-s9",
+          "fr": "Ce que je veux, c'est visser la planche au mur.",
+          "en": "What I want is to screw the board to the wall.",
+          "note": "u44-l3-n2"
+        },
+        {
+          "id": "u44-l3-s10",
+          "fr": "Ce qui compte, c'est de bien tenir l'outil.",
+          "en": "What matters is holding the tool properly.",
+          "note": "u44-l3-n1"
+        },
+        {
+          "id": "u44-l3-s11",
+          "fr": "La colle tient bien, ce qui est rassurant.",
+          "en": "The glue holds well, which is reassuring."
+        },
+        {
+          "id": "u44-l3-s12",
+          "fr": "Tout ce que tu proposes me plaît beaucoup.",
+          "en": "I like everything you suggest a lot.",
+          "note": "u44-l3-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u44-l3-g1",
+          "prompt": "___ me plaît, c'est la scie : elle coupe vite.",
+          "en": "What I like is the saw: it cuts fast.",
+          "answer": "Ce qui",
+          "options": [
+            "Ce qui",
+            "Ce que"
+          ],
+          "why": "u44-l3-n1"
+        },
+        {
+          "id": "u44-l3-g2",
+          "prompt": "Je ne sais pas ___ tu veux, dis-moi !",
+          "en": "I don't know what you want, tell me!",
+          "answer": "ce que",
+          "options": [
+            "ce que",
+            "ce qui"
+          ],
+          "why": "u44-l3-n2"
+        },
+        {
+          "id": "u44-l3-g3",
+          "prompt": "C'est le vieux tournevis ___ je cherche depuis ce matin.",
+          "en": "It is the old screwdriver that I have been looking for since this morning.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qui"
+          ],
+          "why": "u44-l3-n2"
+        },
+        {
+          "id": "u44-l3-g4",
+          "prompt": "Tout ___ tu as acheté est dans le coffre.",
+          "en": "Everything you bought is in the boot.",
+          "answer": "ce que",
+          "options": [
+            "ce que",
+            "ce qui"
+          ],
+          "why": "u44-l3-n3"
+        },
+        {
+          "id": "u44-l3-g5",
+          "prompt": "Passe-moi le tournevis : c'est ___ je te demande.",
+          "en": "Pass me the screwdriver: that is what I am asking you for.",
+          "answer": "ce que",
+          "options": [
+            "ce que",
+            "ce qui"
+          ],
+          "why": "u44-l3-n2"
+        },
+        {
+          "id": "u44-l3-g6",
+          "prompt": "Il faut une ___ pour atteindre le plafond.",
+          "en": "You need a ladder to reach the ceiling.",
+          "answer": "échelle",
+          "options": [
+            "échelle",
+            "colle"
+          ],
+          "why": "u44-l3-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u44-l3-v1",
+          "kind": "table",
+          "title": "Ce qui and ce que side by side",
+          "caption": "Ask yourself: after this word, is there a subject and a verb? If yes, use ce que. If the next verb is the subject, use ce qui.",
+          "head": [
+            "",
+            "ce qui (subject)",
+            "ce que (object)"
+          ],
+          "rows": [
+            [
+              "Example",
+              "Ce qui marche, c'est la perceuse.",
+              "Ce que je veux, c'est la perceuse."
+            ],
+            [
+              "English",
+              "What works is the drill.",
+              "What I want is the drill."
+            ],
+            [
+              "Test",
+              "The next verb is the subject: qui marche.",
+              "A new subject follows: que je veux."
+            ],
+            [
+              "With tout",
+              "Tout ce qui brille… (everything that shines)",
+              "Tout ce que je fais… (everything I do)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u44-l4",
+      "title": "Describing what you need",
+      "goal": "I can say what I need, give the size of an object, and say whether something is enough.",
+      "notes": [
+        {
+          "id": "u44-l4-n1",
+          "title": "Il me faut and il me manque",
+          "body": "To say what you need, use **il me faut** + a noun. It is short and firm, like *I need*. **Il me manque** means *I am missing* something, so it is the opposite of having it. You already know **avoir besoin de**, which is more polite.",
+          "examples": [
+            {
+              "fr": "Il me faut une échelle pour le plafond.",
+              "en": "I need a ladder for the ceiling."
+            },
+            {
+              "fr": "Il me manque deux vis pour la planche.",
+              "en": "I am missing two screws for the board."
+            },
+            {
+              "fr": "Il faut un marteau et des clous.",
+              "en": "You need a hammer and some nails."
+            }
+          ]
+        },
+        {
+          "id": "u44-l4-n2",
+          "title": "Giving a size: mesurer and de",
+          "body": "To give a size, use **mesurer** (to measure) or the nouns **la longueur** (length), **la largeur** (width), **la hauteur** (height) and **la profondeur** (depth). Give the measure after **de**: *une planche de deux mètres de long*. You can also say *ça mesure* + measure.",
+          "examples": [
+            {
+              "fr": "La hauteur de l'étagère est de deux mètres.",
+              "en": "The height of the shelf is two metres."
+            },
+            {
+              "fr": "Il faut mesurer la longueur avant de couper.",
+              "en": "You must measure the length before cutting."
+            },
+            {
+              "fr": "L'étagère mesure un mètre de haut.",
+              "en": "The shelf is one metre high."
+            }
+          ]
+        },
+        {
+          "id": "u44-l4-n3",
+          "title": "Indispensable, suffisant, utile",
+          "body": "**Indispensable** means *essential*: you cannot do without it. **Suffisant(e)** means *enough*. Say **c'est suffisant** when something is enough, and **ce n'est pas suffisant** when it is not. **Utile** means useful.",
+          "examples": [
+            {
+              "fr": "Une perceuse est indispensable pour ce travail.",
+              "en": "A drill is essential for this job."
+            },
+            {
+              "fr": "La quantité de colle est suffisante pour la pièce.",
+              "en": "The amount of glue is enough for the room."
+            },
+            {
+              "fr": "Ce n'est pas suffisant : il me faut un deuxième pinceau.",
+              "en": "It is not enough: I need a second paintbrush."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u44-l4-w1",
+          "fr": "indispensable",
+          "en": "essential, indispensable",
+          "tip": "Invariable: the same form for masculine and feminine."
+        },
+        {
+          "id": "u44-l4-w2",
+          "fr": "suffisant(e)",
+          "en": "enough, sufficient",
+          "tip": "C'est suffisant means that is enough."
+        },
+        {
+          "id": "u44-l4-w3",
+          "fr": "le matériel",
+          "en": "equipment, gear",
+          "tip": "All the tools needed for a job."
+        },
+        {
+          "id": "u44-l4-w4",
+          "fr": "la longueur",
+          "en": "length",
+          "tip": "La longueur d'une planche is how long it is."
+        },
+        {
+          "id": "u44-l4-w5",
+          "fr": "la largeur",
+          "en": "width",
+          "tip": "How wide something is, from side to side."
+        },
+        {
+          "id": "u44-l4-w6",
+          "fr": "la hauteur",
+          "en": "height",
+          "tip": "How high something is, from bottom to top."
+        },
+        {
+          "id": "u44-l4-w7",
+          "fr": "la profondeur",
+          "en": "depth",
+          "tip": "How deep something is, from front to back."
+        },
+        {
+          "id": "u44-l4-w8",
+          "fr": "mesurer",
+          "en": "to measure",
+          "tip": "Mesurer avant de couper: measure before you cut."
+        },
+        {
+          "id": "u44-l4-w9",
+          "fr": "manquer",
+          "en": "to be missing, to lack",
+          "tip": "Il me manque… means I am missing…"
+        },
+        {
+          "id": "u44-l4-w10",
+          "fr": "la quantité",
+          "en": "amount, quantity",
+          "tip": "Une petite quantité, une grande quantité."
+        },
+        {
+          "id": "u44-l4-w11",
+          "fr": "le format",
+          "en": "size, format",
+          "tip": "Quel format ? means which size?"
+        },
+        {
+          "id": "u44-l4-w12",
+          "fr": "percer",
+          "en": "to drill, to make a hole",
+          "tip": "Percer un mur: to drill into a wall."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u44-l4-s1",
+          "fr": "Il me faut une échelle pour le plafond.",
+          "en": "I need a ladder for the ceiling.",
+          "note": "u44-l4-n1"
+        },
+        {
+          "id": "u44-l4-s2",
+          "fr": "Il me manque deux vis pour la planche.",
+          "en": "I am missing two screws for the board.",
+          "note": "u44-l4-n1"
+        },
+        {
+          "id": "u44-l4-s3",
+          "fr": "Quelle est la hauteur de l'étagère ?",
+          "en": "What is the height of the shelf?"
+        },
+        {
+          "id": "u44-l4-s4",
+          "fr": "La largeur du tiroir est de quarante centimètres.",
+          "en": "The width of the drawer is forty centimetres."
+        },
+        {
+          "id": "u44-l4-s5",
+          "fr": "Il faut mesurer la longueur avant de couper.",
+          "en": "You must measure the length before cutting.",
+          "note": "u44-l4-n2"
+        },
+        {
+          "id": "u44-l4-s6",
+          "fr": "La profondeur de l'armoire est trop petite.",
+          "en": "The depth of the wardrobe is too small.",
+          "note": "u44-l4-n2"
+        },
+        {
+          "id": "u44-l4-s7",
+          "fr": "Cette perceuse est indispensable pour percer le mur.",
+          "en": "This drill is essential for drilling into the wall.",
+          "note": "u44-l4-n3"
+        },
+        {
+          "id": "u44-l4-s8",
+          "fr": "La quantité de colle est suffisante pour la pièce.",
+          "en": "The amount of glue is enough for the room.",
+          "note": "u44-l4-n3"
+        },
+        {
+          "id": "u44-l4-s9",
+          "fr": "Quel format de vis faut-il prendre ?",
+          "en": "Which size of screw do you need to take?"
+        },
+        {
+          "id": "u44-l4-s10",
+          "fr": "Le matériel coûte cher, mais il est solide.",
+          "en": "The equipment is expensive, but it is sturdy."
+        },
+        {
+          "id": "u44-l4-s11",
+          "fr": "Ce n'est pas suffisant : il me faut un deuxième pinceau.",
+          "en": "It is not enough: I need a second paintbrush.",
+          "note": "u44-l4-n3"
+        },
+        {
+          "id": "u44-l4-s12",
+          "fr": "Je mesure la hauteur du mur avec le mètre.",
+          "en": "I measure the height of the wall with the tape measure.",
+          "note": "u44-l4-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u44-l4-g1",
+          "prompt": "Il me ___ une échelle pour atteindre le plafond.",
+          "en": "I need a ladder to reach the ceiling.",
+          "answer": "faut",
+          "options": [
+            "faut",
+            "fait"
+          ],
+          "why": "u44-l4-n1"
+        },
+        {
+          "id": "u44-l4-g2",
+          "prompt": "La ___ de l'étagère est de deux mètres.",
+          "en": "The height of the shelf is two metres.",
+          "answer": "hauteur",
+          "options": [
+            "hauteur",
+            "largeur"
+          ],
+          "why": "u44-l4-n2"
+        },
+        {
+          "id": "u44-l4-g3",
+          "prompt": "Il faut ___ la longueur de la planche avant de couper.",
+          "en": "You must measure the length of the board before cutting.",
+          "answer": "mesurer",
+          "options": [
+            "mesurer",
+            "percer"
+          ],
+          "why": "u44-l4-n2"
+        },
+        {
+          "id": "u44-l4-g4",
+          "prompt": "Cette perceuse est ___ : sans elle, c'est impossible de percer.",
+          "en": "This drill is essential: without it, drilling is impossible.",
+          "answer": "indispensable",
+          "options": [
+            "indispensable",
+            "suffisante"
+          ],
+          "why": "u44-l4-n3"
+        },
+        {
+          "id": "u44-l4-g5",
+          "prompt": "Deux litres de peinture, c'est ___ pour une petite pièce.",
+          "en": "Two litres of paint is enough for a small room.",
+          "answer": "suffisant",
+          "options": [
+            "suffisant",
+            "suffisante"
+          ],
+          "why": "u44-l4-n3"
+        },
+        {
+          "id": "u44-l4-g6",
+          "prompt": "Quel ___ de vis faut-il pour ce mur ?",
+          "en": "Which size of screw do you need for this wall?",
+          "answer": "format",
+          "options": [
+            "format",
+            "perceuse"
+          ],
+          "why": "u44-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u44-l4-v1",
+          "kind": "bars",
+          "title": "Length of three planks for one shelf",
+          "caption": "Made-up lengths for this lesson only. Centimetres.",
+          "unit": "cm",
+          "items": [
+            {
+              "label": "Planche A",
+              "value": 120
+            },
+            {
+              "label": "Planche B",
+              "value": 80
+            },
+            {
+              "label": "Planche C",
+              "value": 200
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u44-l4-r1",
+          "kind": "dialogue",
+          "title": "Le truc dont j'ai besoin",
+          "source": "Written for the course",
+          "intro": "Hugo wants to hang a shelf in his flat. At the DIY shop, the adviser, Monsieur Roux, helps him find what he needs.",
+          "lines": [
+            {
+              "who": "Monsieur Roux",
+              "fr": "Bonjour ! Vous cherchez quelque chose ?",
+              "en": "Hello! Are you looking for something?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui, le truc dont j'ai besoin, c'est une équerre pour une étagère. Je ne sais pas comment ça s'appelle.",
+              "en": "Yes, the thing I need is a bracket for a shelf. I don't know what it's called."
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Pas de souci. Décrivez-moi ce que vous voulez fixer au mur.",
+              "en": "No problem. Describe to me what you want to fix to the wall."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Une étagère qui mesure un mètre vingt de long, pour des livres lourds.",
+              "en": "A shelf that measures one metre twenty long, for heavy books."
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Alors il vous faut des équerres solides. Ce qui compte, c'est la nature du mur : plâtre ou brique ?",
+              "en": "Then you need strong brackets. What matters is the type of wall: plaster or brick?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Du plâtre, je crois. Et le mur fait au moins dix centimètres d'épaisseur.",
+              "en": "Plaster, I think. And the wall is at least ten centimetres thick."
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Parfait. Ces équerres-ci sont assez grandes. Celles-là sont trop légères pour des livres.",
+              "en": "Perfect. These brackets are big enough. Those ones are too light for books."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Et une perceuse ? Je n'en ai pas.",
+              "en": "And a drill? I don't have one."
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Pour percer le plâtre, elle est indispensable. Vous pouvez en louer une, ici, pour la journée.",
+              "en": "To drill into plaster, it is essential. You can rent one here, for the day."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Ce que je ne veux pas, c'est acheter un outil que je n'utiliserai qu'une fois.",
+              "en": "What I don't want is to buy a tool I will only use once."
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Alors louez-la ! Pour un petit travail, la location est suffisante.",
+              "en": "Then rent it! For a small job, renting is enough."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Bonne idée. Il me manque encore les vis, non ?",
+              "en": "Good idea. I'm still missing the screws, aren't I?"
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Oui, prenez-en quatre. Tout ce qui est dans ce rayon convient au plâtre.",
+              "en": "Yes, take four. Everything in this aisle is suitable for plaster."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Parfait. Je prends les équerres et les vis, et je reviens pour la perceuse.",
+              "en": "Perfect. I'll take the brackets and the screws, and come back for the drill."
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Très bien. Et prenez ce mètre, je vous le prête.",
+              "en": "Very good. And take this tape measure, I'll lend it to you."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Merci ! Je vous le rapporte demain.",
+              "en": "Thanks! I'll bring it back tomorrow."
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Pas de problème. Et mesurez deux fois avant de percer !",
+              "en": "No problem. And measure twice before drilling!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does Hugo need in order to hang the shelf?",
+              "options": [
+                "Strong brackets, screws and a drill",
+                "Only a hammer and a saw",
+                "A new flat"
+              ],
+              "answer": "Strong brackets, screws and a drill"
+            },
+            {
+              "q": "Why does Hugo not want to buy a drill?",
+              "options": [
+                "He would use it only once",
+                "It is too heavy",
+                "The shop is closed"
+              ],
+              "answer": "He would use it only once"
+            },
+            {
+              "q": "What does the adviser ask Hugo to check first?",
+              "options": [
+                "The type of wall",
+                "The colour of the shelf",
+                "The price of the screws"
+              ],
+              "answer": "The type of wall"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u44-l5",
+      "title": "The town I grew up in",
+      "goal": "I can follow a story about going back to a place from my past, and say what has changed and what has stayed the same.",
+      "notes": [
+        {
+          "id": "u44-l5-n1",
+          "title": "Où and dont in a story",
+          "body": "In a story, **où** links a sentence to a place or a time, and **dont** links it to a person or thing that belongs to the noun, or that someone talks about. Both let you join two short sentences into one longer one, and they are very common in descriptions.",
+          "examples": [
+            {
+              "fr": "C'est le bourg où Hugo a grandi.",
+              "en": "It is the village centre where Hugo grew up."
+            },
+            {
+              "fr": "Le tilleul dont il se souvient est toujours là.",
+              "en": "The lime tree he remembers is still there."
+            },
+            {
+              "fr": "La maison dont sa grand-mère parlait est bleue.",
+              "en": "The house his grandmother talked about is blue."
+            }
+          ]
+        },
+        {
+          "id": "u44-l5-n2",
+          "title": "Ce qui and ce que in feelings and wants",
+          "body": "In a story, use **ce qui** for what touches or moves someone, because it is the subject of the verb. Use **ce que** for what a person wants, looks for or knows. Both mean *what*.",
+          "examples": [
+            {
+              "fr": "Ce qui le touche, c'est le silence.",
+              "en": "What touches him is the silence."
+            },
+            {
+              "fr": "Ce que Hugo cherche, c'est un vieux souvenir.",
+              "en": "What Hugo is looking for is an old memory."
+            },
+            {
+              "fr": "Il sait ce qu'il veut.",
+              "en": "He knows what he wants."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u44-l5-w1",
+          "fr": "le tilleul",
+          "en": "lime tree",
+          "tip": "A tree with heart-shaped leaves and a sweet smell in summer."
+        },
+        {
+          "id": "u44-l5-w2",
+          "fr": "le platane",
+          "en": "plane tree",
+          "tip": "A tall tree with patches of bark, often on a square."
+        },
+        {
+          "id": "u44-l5-w3",
+          "fr": "le volet",
+          "en": "shutter",
+          "tip": "The wooden or metal cover on the outside of a window."
+        },
+        {
+          "id": "u44-l5-w4",
+          "fr": "la façade",
+          "en": "front (of a building)",
+          "tip": "The side of a house you see from the street."
+        },
+        {
+          "id": "u44-l5-w5",
+          "fr": "étroit(e)",
+          "en": "narrow",
+          "tip": "The opposite of large. Une rue étroite is a narrow street."
+        },
+        {
+          "id": "u44-l5-w6",
+          "fr": "la cloche",
+          "en": "bell",
+          "tip": "The bell of a church rings at noon."
+        },
+        {
+          "id": "u44-l5-w7",
+          "fr": "le kiosque",
+          "en": "bandstand, kiosk",
+          "tip": "A small round building in a square, where a band plays in summer."
+        },
+        {
+          "id": "u44-l5-w8",
+          "fr": "le passage",
+          "en": "passage, covered alley",
+          "tip": "A narrow way between two buildings."
+        },
+        {
+          "id": "u44-l5-w9",
+          "fr": "le caillou",
+          "en": "pebble, stone",
+          "tip": "A small stone, often on a path or in a river."
+        },
+        {
+          "id": "u44-l5-w10",
+          "fr": "le pavé",
+          "en": "cobblestone, paving stone",
+          "tip": "The stone blocks of an old street."
+        },
+        {
+          "id": "u44-l5-w11",
+          "fr": "la vitre",
+          "en": "window pane, glass",
+          "tip": "The glass part of a window or a door."
+        },
+        {
+          "id": "u44-l5-w12",
+          "fr": "la cheminée",
+          "en": "chimney, fireplace",
+          "tip": "Smoke comes out of the chimney in winter."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u44-l5-s1",
+          "fr": "Hugo revient dans la ville où il a grandi.",
+          "en": "Hugo comes back to the town where he grew up.",
+          "note": "u44-l5-n1"
+        },
+        {
+          "id": "u44-l5-s2",
+          "fr": "Le tilleul est toujours là, mais il est plus haut.",
+          "en": "The lime tree is still there, but it is taller."
+        },
+        {
+          "id": "u44-l5-s3",
+          "fr": "La façade est repeinte, et les volets sont bleus.",
+          "en": "The front has been repainted, and the shutters are blue."
+        },
+        {
+          "id": "u44-l5-s4",
+          "fr": "Il reconnaît la ruelle, qui est toujours étroite.",
+          "en": "He recognises the lane, which is still narrow."
+        },
+        {
+          "id": "u44-l5-s5",
+          "fr": "La cloche sonne à midi, comme autrefois.",
+          "en": "The bell rings at noon, as it did long ago."
+        },
+        {
+          "id": "u44-l5-s6",
+          "fr": "Ce qui le touche, c'est le calme du village.",
+          "en": "What touches him is the calm of the village.",
+          "note": "u44-l5-n2"
+        },
+        {
+          "id": "u44-l5-s7",
+          "fr": "Ce que Hugo cherche, c'est un vieux souvenir.",
+          "en": "What Hugo is looking for is an old memory.",
+          "note": "u44-l5-n2"
+        },
+        {
+          "id": "u44-l5-s8",
+          "fr": "Les enfants construisaient des cabanes dans le bosquet.",
+          "en": "The children used to build huts in the grove."
+        },
+        {
+          "id": "u44-l5-s9",
+          "fr": "Il marche sur les pavés du passage.",
+          "en": "He walks on the cobblestones of the passage."
+        },
+        {
+          "id": "u44-l5-s10",
+          "fr": "Un caillou roule sur la place vide.",
+          "en": "A pebble rolls across the empty square."
+        },
+        {
+          "id": "u44-l5-s11",
+          "fr": "Le kiosque où jouait la fanfare est peint en vert.",
+          "en": "The bandstand where the band used to play is painted green.",
+          "note": "u44-l5-n1"
+        },
+        {
+          "id": "u44-l5-s12",
+          "fr": "La maison dont il rêvait a une cheminée.",
+          "en": "The house he dreamed of has a chimney.",
+          "note": "u44-l5-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u44-l5-g1",
+          "prompt": "C'est le bourg ___ Hugo a grandi.",
+          "en": "It is the village centre where Hugo grew up.",
+          "answer": "où",
+          "options": [
+            "où",
+            "dont"
+          ],
+          "why": "u44-l5-n1"
+        },
+        {
+          "id": "u44-l5-g2",
+          "prompt": "La maison ___ le toit est bleu appartient à Madame Morin.",
+          "en": "The house whose roof is blue belongs to Madame Morin.",
+          "answer": "dont",
+          "options": [
+            "dont",
+            "où"
+          ],
+          "why": "u44-l5-n1"
+        },
+        {
+          "id": "u44-l5-g3",
+          "prompt": "Ce ___ le touche, c'est le silence de la place.",
+          "en": "What touches him is the silence of the square.",
+          "answer": "qui",
+          "options": [
+            "qui",
+            "que"
+          ],
+          "why": "u44-l5-n2"
+        },
+        {
+          "id": "u44-l5-g4",
+          "prompt": "Le tilleul ___ il se souvient est toujours là.",
+          "en": "The lime tree he remembers is still there.",
+          "answer": "dont",
+          "options": [
+            "dont",
+            "que"
+          ],
+          "why": "u44-l5-n1"
+        },
+        {
+          "id": "u44-l5-g5",
+          "prompt": "La ___ de la maison est très haute, avec trois étages.",
+          "en": "The front of the house is very tall, with three floors.",
+          "answer": "façade",
+          "options": [
+            "façade",
+            "volet"
+          ],
+          "why": "u44-l5-n1"
+        },
+        {
+          "id": "u44-l5-g6",
+          "prompt": "Il marche sur les ___ du passage, usés par le temps.",
+          "en": "He walks on the cobblestones of the passage, worn by time.",
+          "answer": "pavés",
+          "options": [
+            "pavés",
+            "vitres"
+          ],
+          "why": "u44-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u44-l5-v1",
+          "kind": "table",
+          "title": "Places in the story: then and now",
+          "caption": "What Hugo remembers, and what he finds when he comes back.",
+          "head": [
+            "Place",
+            "What Hugo remembers",
+            "What he finds now"
+          ],
+          "rows": [
+            [
+              "la place",
+              "where he played with his friends",
+              "the same square, but quieter"
+            ],
+            [
+              "le platane",
+              "the tree he climbed as a boy",
+              "much taller than before"
+            ],
+            [
+              "le lavoir",
+              "women washing linen on Saturdays",
+              "only in an old photo"
+            ],
+            [
+              "la ruelle étroite",
+              "the way to his grandmother's house",
+              "still narrow, the walls freshly painted"
+            ],
+            [
+              "le kiosque",
+              "the brass band in summer",
+              "painted green"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u44-l5-r1",
+          "kind": "story",
+          "title": "La ville où j'ai grandi",
+          "source": "Written for the course",
+          "intro": "Hugo goes back to Vallonsec, the small town where he grew up. He walks through the places he remembers, and Minou comes along.",
+          "lines": [
+            {
+              "fr": "Hugo descend du train à Vallonsec, un matin de septembre. La gare est petite, et le quai est vide. Il reconnaît tout, mais rien n'est tout à fait pareil.",
+              "en": "Hugo gets off the train at Vallonsec on a September morning. The station is small and the platform is empty. He recognises everything, but nothing is quite the same."
+            },
+            {
+              "fr": "Il marche jusqu'à la place, là où il jouait avec ses amis quand il avait dix ans. Le tilleul est toujours là, mais il est beaucoup plus haut.",
+              "en": "He walks to the square, where he played with his friends when he was ten. The lime tree is still there, but it is much taller."
+            },
+            {
+              "fr": "Le kiosque où la fanfare jouait chaque été est repeint en vert. À midi, la cloche de l'église sonne, comme autrefois.",
+              "en": "The bandstand where the brass band played every summer has been painted green. At noon, the church bell rings, as it did long ago."
+            },
+            {
+              "fr": "Au bout de la ruelle étroite, il voit la maison dont sa grand-mère parlait toujours. Les volets sont bleus, et la façade a été repeinte.",
+              "en": "At the end of the narrow lane, he sees the house his grandmother always talked about. The shutters are blue, and the front has been repainted."
+            },
+            {
+              "fr": "Il frappe. Une dame âgée ouvre la porte : c'est Madame Morin, la boulangère d'autrefois. Elle le reconnaît tout de suite.",
+              "en": "He knocks. An elderly woman opens the door: it is Madame Morin, the baker from long ago. She recognises him straight away."
+            },
+            {
+              "fr": "« Hugo ! Tu as tellement changé ! — Vous aussi, madame Morin ! Vous avez gardé la même vitre sur la porte ! »",
+              "en": "'Hugo! You have changed so much!' 'So have you, Madame Morin. You have kept the same window pane in the door!'"
+            },
+            {
+              "fr": "Elle lui montre ce qu'elle a gardé : une vieille photo du lavoir, où les femmes lavaient le linge le samedi.",
+              "en": "She shows him what she has kept: an old photo of the wash-house, where the women washed the linen on Saturdays."
+            },
+            {
+              "fr": "Ce qui le touche le plus, c'est le silence. Il n'y a plus de voitures sur les pavés, seulement le vent dans le tilleul.",
+              "en": "What touches him most is the silence. There are no more cars on the cobblestones, only the wind in the lime tree."
+            },
+            {
+              "fr": "« Qu'est-ce que tu es venu chercher ? » demande-t-elle. « Ce que je cherche, c'est le bosquet où nous construisions des cabanes. »",
+              "en": "'What have you come to look for?' she asks. 'What I am looking for is the grove where we built huts.'"
+            },
+            {
+              "fr": "Ils marchent ensemble jusqu'au passage qui mène à la rivière. Le paysage n'a pas changé : les prairies sont vertes, et l'étang brille au soleil.",
+              "en": "They walk together to the passage that leads to the river. The landscape has not changed: the meadows are green, and the pond shines in the sun."
+            },
+            {
+              "fr": "Hugo comprend enfin ce qui lui manquait depuis des années : le temps de regarder les choses.",
+              "en": "Hugo finally understands what he has been missing for years: the time to look at things."
+            },
+            {
+              "fr": "Minou saute sur le muret et s'éloigne vers la place. La ville où il a grandi n'a pas disparu : elle vit encore dans sa mémoire.",
+              "en": "Minou jumps onto the low wall and wanders off towards the square. The town where he grew up has not disappeared: it still lives in his memory."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why does Hugo come back to Vallonsec?",
+              "options": [
+                "To see the town where he grew up",
+                "To buy a house",
+                "To work at the station"
+              ],
+              "answer": "To see the town where he grew up"
+            },
+            {
+              "q": "What does Madame Morin show Hugo?",
+              "options": [
+                "An old photo of the wash-house",
+                "A map of the forest",
+                "His school report"
+              ],
+              "answer": "An old photo of the wash-house"
+            },
+            {
+              "q": "What touches Hugo most when he arrives in the square?",
+              "options": [
+                "The silence",
+                "The noise of the trains",
+                "The new shops"
+              ],
+              "answer": "The silence"
+            },
+            {
+              "q": "Where did Hugo and his friends build huts?",
+              "options": [
+                "In the small grove",
+                "In the square",
+                "At the station"
+              ],
+              "answer": "In the small grove"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

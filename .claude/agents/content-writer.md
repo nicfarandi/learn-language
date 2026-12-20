@@ -45,7 +45,9 @@ Only the file you were told to write:
 - Every noun has its article. Feminine forms as `content(e)` in word lists.
 - Explanations: English up to B2 (short, plain, example right after any grammar word); from C1 explanations
   in simple French with a one-line English summary at the end.
-- Gap options are plausible mistakes, only one correct. Sentences and gap prompts never have a space before
+- Gap options are plausible mistakes, only one correct. The `___` never touches a letter ("vient ___ à la maison" with answer "d'arriver", never "___arriver"), and never sits after a word that would elide before the answer (not "Je ___" when the answer is "irais").
+- Minou the cat is male (il). Léa, Capucine, Olive, Plume and Noisette are female; Hugo and Basile male.
+- Sentences and gap prompts never have a space before
   `,` or `.`; French punctuation spacing before `? ! : ;` is fine.
 - Standard French spelling with all accents. Natural French a native speaker would say.
 - Add 3–4 "I can…" statements (`canDo`) for a unit.
