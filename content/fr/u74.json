@@ -1,0 +1,1824 @@
+{
+  "id": "u74",
+  "number": 74,
+  "title": "Science and technology",
+  "summary": "Explain how research works and talk about the internet, artificial intelligence and health science, with the precise language of cause and effect: être dû à, découler de, engendrer, susciter, étant donné que.",
+  "canDo": [
+    "I can explain the steps of a scientific study with consister à, il s'agit de and au fur et à mesure que.",
+    "I can give the cause of a problem with être dû à, résulter de and découler de.",
+    "I can describe effects precisely with engendrer, susciter, favoriser and se traduire par, and say how strong a link is.",
+    "I can follow an article on artificial intelligence and discuss its promises and risks."
+  ],
+  "lessons": [
+    {
+      "id": "u74-l1",
+      "title": "Research",
+      "goal": "I can explain how a scientific study works, step by step.",
+      "notes": [
+        {
+          "id": "u74-l1-n1",
+          "title": "Describing a method: consister à, il s'agit de",
+          "body": "To say what a method or a job is made of, use **consister à** + infinitive: *la méthode consiste à comparer deux groupes*. **Il s'agit de** says what something is about, or what has to be done. Its subject is always *il*: so say *dans cette étude, il s'agit de…*, never \"cette étude s'agit de\".",
+          "examples": [
+            {
+              "fr": "La méthode consiste à comparer deux groupes de patients.",
+              "en": "The method consists of comparing two groups of patients."
+            },
+            {
+              "fr": "Dans cet article, il s'agit d'une étude sur le sommeil des adolescents.",
+              "en": "This article is about a study on teenagers' sleep."
+            },
+            {
+              "fr": "Il s'agit maintenant de reproduire l'expérience dans un autre laboratoire.",
+              "en": "What we need to do now is repeat the experiment in another lab."
+            }
+          ],
+          "more": "Il s'agit de + noun = it's about; il s'agit de + infinitive = what matters is to, we need to. It works in every tense: il s'agissait, il s'agira."
+        },
+        {
+          "id": "u74-l1-n2",
+          "title": "Au fur et à mesure que: as, step by step",
+          "body": "**Au fur et à mesure que** + indicative says that two things move forward together: *au fur et à mesure que les résultats arrivent, l'équipe les vérifie*. **Au fur et à mesure** on its own means *as you go, gradually*. **À mesure que** is a shorter, slightly more formal version.",
+          "examples": [
+            {
+              "fr": "Au fur et à mesure que les résultats arrivent, l'équipe les vérifie.",
+              "en": "As the results come in, the team checks them."
+            },
+            {
+              "fr": "Noisette note ses observations au fur et à mesure.",
+              "en": "Noisette writes down her observations as she goes."
+            },
+            {
+              "fr": "À mesure que la théorie se confirme, les critiques se font plus rares.",
+              "en": "As the theory is confirmed, criticism becomes rarer."
+            }
+          ],
+          "more": "Pendant que only says that two things happen at the same time. Au fur et à mesure que adds that one grows with the other."
+        },
+        {
+          "id": "u74-l1-n3",
+          "title": "The steps of a study",
+          "body": "A scientist first **émet une hypothèse** (puts forward a hypothesis), then **mène une étude** (carries out a study) following a strict **protocole**. Solid results are published in a **revue scientifique**, and other teams try to **reproduire** them. A result that nobody can reproduce is not accepted.",
+          "examples": [
+            {
+              "fr": "L'équipe mène une étude sur un échantillon de mille personnes.",
+              "en": "The team is carrying out a study on a sample of a thousand people."
+            },
+            {
+              "fr": "Les chercheurs ont émis une hypothèse pour expliquer ce phénomène.",
+              "en": "The researchers put forward a hypothesis to explain this phenomenon."
+            },
+            {
+              "fr": "Leur article a été publié dans une grande revue scientifique.",
+              "en": "Their article was published in a major scientific journal."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u74-l1-w1",
+          "fr": "la recherche",
+          "en": "research",
+          "tip": "Faire de la recherche = to do research. Un moteur de recherche comes in the next lesson."
+        },
+        {
+          "id": "u74-l1-w2",
+          "fr": "scientifique",
+          "en": "scientific; scientist",
+          "tip": "Une étude scientifique; une scientifique = a (woman) scientist."
+        },
+        {
+          "id": "u74-l1-w3",
+          "fr": "le financement",
+          "en": "funding",
+          "tip": "Financer = to fund. La recherche manque de financement."
+        },
+        {
+          "id": "u74-l1-w4",
+          "fr": "émettre une hypothèse",
+          "en": "to put forward a hypothesis",
+          "tip": "Émettre goes like mettre: ils ont émis une hypothèse."
+        },
+        {
+          "id": "u74-l1-w5",
+          "fr": "le protocole",
+          "en": "protocol, procedure",
+          "tip": "The exact steps of an experiment, written in advance."
+        },
+        {
+          "id": "u74-l1-w6",
+          "fr": "l'échantillon",
+          "en": "sample",
+          "tip": "Masculine: un échantillon représentatif."
+        },
+        {
+          "id": "u74-l1-w7",
+          "fr": "l'observation",
+          "en": "observation",
+          "tip": "Feminine: noter ses observations."
+        },
+        {
+          "id": "u74-l1-w8",
+          "fr": "le phénomène",
+          "en": "phenomenon",
+          "tip": "Two accents: phénomène. Plural: les phénomènes."
+        },
+        {
+          "id": "u74-l1-w9",
+          "fr": "la théorie",
+          "en": "theory",
+          "tip": "Une théorie se confirme ou s'effondre."
+        },
+        {
+          "id": "u74-l1-w10",
+          "fr": "démontrer",
+          "en": "to demonstrate, to prove",
+          "tip": "Stronger and more formal than montrer."
+        },
+        {
+          "id": "u74-l1-w11",
+          "fr": "reproduire",
+          "en": "to reproduce, to repeat",
+          "tip": "Like produire: il reproduit, ils reproduisent."
+        },
+        {
+          "id": "u74-l1-w12",
+          "fr": "la revue scientifique",
+          "en": "scientific journal",
+          "tip": "Une revue = a journal or a magazine."
+        },
+        {
+          "id": "u74-l1-w13",
+          "fr": "consister à",
+          "en": "to consist of (+ infinitive)",
+          "tip": "Le travail consiste à observer."
+        },
+        {
+          "id": "u74-l1-w14",
+          "fr": "il s'agit de",
+          "en": "it is about; it's a matter of",
+          "tip": "Always with il: il s'agissait d'un virus."
+        },
+        {
+          "id": "u74-l1-w15",
+          "fr": "au fur et à mesure que",
+          "en": "as (step by step)",
+          "tip": "Followed by the indicative. Say fur like 'fure'."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u74-l1-s1",
+          "fr": "La méthode consiste à comparer deux groupes de patients.",
+          "en": "The method consists of comparing two groups of patients.",
+          "note": "u74-l1-n1"
+        },
+        {
+          "id": "u74-l1-s2",
+          "fr": "Dans cet article, il s'agit d'une étude sur le sommeil des adolescents.",
+          "en": "This article is about a study on teenagers' sleep.",
+          "note": "u74-l1-n1"
+        },
+        {
+          "id": "u74-l1-s3",
+          "fr": "Il s'agit maintenant de reproduire l'expérience dans un autre laboratoire.",
+          "en": "What we need to do now is repeat the experiment in another lab.",
+          "note": "u74-l1-n1"
+        },
+        {
+          "id": "u74-l1-s4",
+          "fr": "Le travail du chercheur consiste surtout à observer et à mesurer.",
+          "en": "A researcher's work mainly consists of observing and measuring.",
+          "note": "u74-l1-n1"
+        },
+        {
+          "id": "u74-l1-s5",
+          "fr": "Au fur et à mesure que les résultats arrivent, l'équipe les vérifie.",
+          "en": "As the results come in, the team checks them.",
+          "note": "u74-l1-n2"
+        },
+        {
+          "id": "u74-l1-s6",
+          "fr": "Noisette note ses observations au fur et à mesure.",
+          "en": "Noisette writes down her observations as she goes.",
+          "note": "u74-l1-n2"
+        },
+        {
+          "id": "u74-l1-s7",
+          "fr": "À mesure que la théorie se confirme, les critiques se font plus rares.",
+          "en": "As the theory is confirmed, criticism becomes rarer.",
+          "note": "u74-l1-n2"
+        },
+        {
+          "id": "u74-l1-s8",
+          "fr": "Noisette prépare une thèse de biologie à Lyon, mais son laboratoire manque de financement.",
+          "en": "Noisette is doing a PhD in biology in Lyon, but her lab is short of funding."
+        },
+        {
+          "id": "u74-l1-s9",
+          "fr": "L'équipe mène une étude sur un échantillon de mille personnes.",
+          "en": "The team is carrying out a study on a sample of a thousand people.",
+          "note": "u74-l1-n3"
+        },
+        {
+          "id": "u74-l1-s10",
+          "fr": "Les chercheurs ont émis une hypothèse pour expliquer ce phénomène.",
+          "en": "The researchers put forward a hypothesis to explain this phenomenon.",
+          "note": "u74-l1-n3"
+        },
+        {
+          "id": "u74-l1-s11",
+          "fr": "Leur article a été publié dans une grande revue scientifique.",
+          "en": "Their article was published in a major scientific journal.",
+          "note": "u74-l1-n3"
+        },
+        {
+          "id": "u74-l1-s12",
+          "fr": "Pour l'instant, aucune étude n'a démontré le danger de ce produit.",
+          "en": "So far, no study has proved that this product is dangerous.",
+          "note": "u74-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u74-l1-g1",
+          "prompt": "La méthode ___ à comparer deux groupes.",
+          "en": "The method consists of comparing two groups.",
+          "answer": "consiste",
+          "options": [
+            "consiste",
+            "s'agit",
+            "consistent"
+          ],
+          "why": "u74-l1-n1"
+        },
+        {
+          "id": "u74-l1-g2",
+          "prompt": "Dans ce livre, ___ d'une découverte importante.",
+          "en": "This book is about an important discovery.",
+          "answer": "il s'agit",
+          "options": [
+            "il s'agit",
+            "il consiste",
+            "elle s'agit"
+          ],
+          "why": "u74-l1-n1"
+        },
+        {
+          "id": "u74-l1-g3",
+          "prompt": "___ que les données arrivent, on les analyse.",
+          "en": "As the data come in, we analyse them.",
+          "answer": "Au fur et à mesure",
+          "options": [
+            "Au fur et à mesure",
+            "Au fur et à mesure de",
+            "À la mesure"
+          ],
+          "why": "u74-l1-n2"
+        },
+        {
+          "id": "u74-l1-g4",
+          "prompt": "Noisette note ses observations au fur et à ___.",
+          "en": "Noisette writes down her observations as she goes.",
+          "answer": "mesure",
+          "options": [
+            "mesure",
+            "mesurer",
+            "mesures"
+          ],
+          "why": "u74-l1-n2"
+        },
+        {
+          "id": "u74-l1-g5",
+          "prompt": "L'équipe ___ une étude sur le sommeil.",
+          "en": "The team is carrying out a study on sleep.",
+          "answer": "mène",
+          "options": [
+            "mène",
+            "mene",
+            "mènne"
+          ],
+          "why": "u74-l1-n3"
+        },
+        {
+          "id": "u74-l1-g6",
+          "prompt": "Les chercheurs ont ___ une hypothèse.",
+          "en": "The researchers put forward a hypothesis.",
+          "answer": "émis",
+          "options": [
+            "émis",
+            "émit",
+            "émettu"
+          ],
+          "why": "u74-l1-n3"
+        },
+        {
+          "id": "u74-l1-g7",
+          "prompt": "D'autres équipes doivent ___ l'expérience pour la confirmer.",
+          "en": "Other teams must repeat the experiment to confirm it.",
+          "answer": "reproduire",
+          "options": [
+            "reproduire",
+            "reproduit",
+            "reproduisent"
+          ],
+          "why": "u74-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u74-l1-v1",
+          "kind": "timeline",
+          "title": "Les étapes d'une étude",
+          "caption": "How a result becomes accepted science.",
+          "points": [
+            {
+              "label": "1. Observer",
+              "fr": "On observe un phénomène.",
+              "en": "You observe a phenomenon."
+            },
+            {
+              "label": "2. Supposer",
+              "fr": "On émet une hypothèse pour l'expliquer.",
+              "en": "You put forward a hypothesis to explain it."
+            },
+            {
+              "label": "3. Tester",
+              "fr": "On mène une étude en suivant un protocole.",
+              "en": "You carry out a study following a protocol."
+            },
+            {
+              "label": "4. Analyser",
+              "fr": "On analyse les résultats au fur et à mesure.",
+              "en": "You analyse the results as they come in."
+            },
+            {
+              "label": "5. Publier",
+              "fr": "On publie l'article dans une revue scientifique.",
+              "en": "You publish the article in a scientific journal."
+            },
+            {
+              "label": "6. Vérifier",
+              "fr": "D'autres équipes reproduisent l'expérience.",
+              "en": "Other teams repeat the experiment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u74-l2",
+      "title": "The internet",
+      "goal": "I can talk about the internet and its problems, and say where a problem comes from.",
+      "notes": [
+        {
+          "id": "u74-l2-n1",
+          "title": "Être dû à: giving the cause",
+          "body": "**Être dû à** + noun gives the cause of a problem: *la coupure est due à un orage*. **Dû** agrees like an adjective: *dû, due, dus, dues*. Only the masculine singular keeps the accent, so you don't mix it up with *du* (some). It sounds more formal than *à cause de* and is common in news and reports.",
+          "examples": [
+            {
+              "fr": "La coupure d'internet est due à un orage.",
+              "en": "The internet outage is due to a storm."
+            },
+            {
+              "fr": "Les retards sont dus à un problème de serveur.",
+              "en": "The delays are due to a server problem."
+            },
+            {
+              "fr": "Ce piratage serait dû à un mot de passe trop simple.",
+              "en": "This hack is apparently due to a password that was too simple."
+            }
+          ],
+          "more": "With the conditional, serait dû à means the cause is not confirmed yet: journalists use it a lot."
+        },
+        {
+          "id": "u74-l2-n2",
+          "title": "Résulter de, découler de: where it comes from",
+          "body": "**Résulter de** and **découler de** say that a situation comes from a cause: *ce problème résulte d'une erreur*. Turn them round with **il en résulte que** or **il en découle que**, *as a result*: *il en résulte que des comptes ont été piratés*. Both are formal, perfect for an essay or a report.",
+          "examples": [
+            {
+              "fr": "La fracture numérique résulte souvent d'un manque de moyens.",
+              "en": "The digital divide often results from a lack of means."
+            },
+            {
+              "fr": "Il en résulte que des milliers de comptes ont été piratés.",
+              "en": "As a result, thousands of accounts were hacked."
+            },
+            {
+              "fr": "Tous ces problèmes découlent d'une seule erreur.",
+              "en": "All these problems stem from a single mistake."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u74-l2-w1",
+          "fr": "être dû à",
+          "en": "to be due to",
+          "tip": "Dû, due, dus, dues: la coupure est due à un orage."
+        },
+        {
+          "id": "u74-l2-w2",
+          "fr": "résulter de",
+          "en": "to result from",
+          "tip": "Il en résulte que = as a result."
+        },
+        {
+          "id": "u74-l2-w3",
+          "fr": "découler de",
+          "en": "to stem from, to follow from",
+          "tip": "Formal: tout découle de ce choix."
+        },
+        {
+          "id": "u74-l2-w4",
+          "fr": "la toile",
+          "en": "the web",
+          "tip": "Literally 'the canvas': another name for the internet."
+        },
+        {
+          "id": "u74-l2-w5",
+          "fr": "le navigateur",
+          "en": "browser",
+          "tip": "Also 'navigator, sailor'."
+        },
+        {
+          "id": "u74-l2-w6",
+          "fr": "le moteur de recherche",
+          "en": "search engine",
+          "tip": "Literally 'research engine'."
+        },
+        {
+          "id": "u74-l2-w7",
+          "fr": "les données personnelles",
+          "en": "personal data",
+          "tip": "Les données = data, usually plural."
+        },
+        {
+          "id": "u74-l2-w8",
+          "fr": "héberger",
+          "en": "to host",
+          "tip": "Héberger un site; also to put someone up for the night."
+        },
+        {
+          "id": "u74-l2-w9",
+          "fr": "le piratage",
+          "en": "hacking",
+          "tip": "Un pirate informatique = a hacker; pirater = to hack."
+        },
+        {
+          "id": "u74-l2-w10",
+          "fr": "la cybersécurité",
+          "en": "cybersecurity",
+          "tip": "One word, with an accent on the é."
+        },
+        {
+          "id": "u74-l2-w11",
+          "fr": "le numérique",
+          "en": "digital technology",
+          "tip": "Also an adjective: l'école numérique."
+        },
+        {
+          "id": "u74-l2-w12",
+          "fr": "la fibre optique",
+          "en": "fibre broadband, optical fibre",
+          "tip": "People often just say la fibre."
+        },
+        {
+          "id": "u74-l2-w13",
+          "fr": "le débit",
+          "en": "speed (of a connection)",
+          "tip": "Le haut débit = broadband."
+        },
+        {
+          "id": "u74-l2-w14",
+          "fr": "stocker",
+          "en": "to store",
+          "tip": "Stocker ses photos en ligne."
+        },
+        {
+          "id": "u74-l2-w15",
+          "fr": "la fracture numérique",
+          "en": "the digital divide",
+          "tip": "The gap between people who can use the internet and those who can't."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u74-l2-s1",
+          "fr": "La coupure d'internet est due à un orage.",
+          "en": "The internet outage is due to a storm.",
+          "note": "u74-l2-n1"
+        },
+        {
+          "id": "u74-l2-s2",
+          "fr": "Les retards sont dus à un problème de serveur.",
+          "en": "The delays are due to a server problem.",
+          "note": "u74-l2-n1"
+        },
+        {
+          "id": "u74-l2-s3",
+          "fr": "Ce piratage serait dû à un mot de passe trop simple.",
+          "en": "This hack is apparently due to a password that was too simple.",
+          "note": "u74-l2-n1"
+        },
+        {
+          "id": "u74-l2-s4",
+          "fr": "La fracture numérique résulte souvent d'un manque de moyens.",
+          "en": "The digital divide often results from a lack of means.",
+          "note": "u74-l2-n2"
+        },
+        {
+          "id": "u74-l2-s5",
+          "fr": "Il en résulte que des milliers de comptes ont été piratés.",
+          "en": "As a result, thousands of accounts were hacked.",
+          "note": "u74-l2-n2"
+        },
+        {
+          "id": "u74-l2-s6",
+          "fr": "Tous ces problèmes découlent d'une seule erreur.",
+          "en": "All these problems stem from a single mistake.",
+          "note": "u74-l2-n2"
+        },
+        {
+          "id": "u74-l2-s7",
+          "fr": "Chez nous, on a enfin la fibre : le débit est dix fois plus élevé.",
+          "en": "We finally have fibre at home: the speed is ten times higher."
+        },
+        {
+          "id": "u74-l2-s8",
+          "fr": "Le site de la médiathèque est hébergé par une entreprise de Lyon.",
+          "en": "The library's website is hosted by a company in Lyon."
+        },
+        {
+          "id": "u74-l2-s9",
+          "fr": "Quel navigateur utilises-tu pour aller sur la toile ?",
+          "en": "Which browser do you use to go on the web?"
+        },
+        {
+          "id": "u74-l2-s10",
+          "fr": "Les moteurs de recherche collectent beaucoup de données personnelles.",
+          "en": "Search engines collect a lot of personal data."
+        },
+        {
+          "id": "u74-l2-s11",
+          "fr": "Hugo stocke toutes ses photos en ligne, au cas où son téléphone tomberait en panne.",
+          "en": "Hugo stores all his photos online, in case his phone breaks down."
+        },
+        {
+          "id": "u74-l2-s12",
+          "fr": "Les entreprises dépensent de plus en plus pour leur cybersécurité.",
+          "en": "Companies spend more and more on their cybersecurity."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u74-l2-g1",
+          "prompt": "La coupure est ___ à un orage.",
+          "en": "The outage is due to a storm.",
+          "answer": "due",
+          "options": [
+            "due",
+            "dû",
+            "dues"
+          ],
+          "why": "u74-l2-n1"
+        },
+        {
+          "id": "u74-l2-g2",
+          "prompt": "Les retards sont ___ à un problème technique.",
+          "en": "The delays are due to a technical problem.",
+          "answer": "dus",
+          "options": [
+            "dus",
+            "dû",
+            "due"
+          ],
+          "why": "u74-l2-n1"
+        },
+        {
+          "id": "u74-l2-g3",
+          "prompt": "Ce piratage serait ___ à un mot de passe trop simple.",
+          "en": "This hack is apparently due to a password that was too simple.",
+          "answer": "dû",
+          "options": [
+            "dû",
+            "du",
+            "due"
+          ],
+          "why": "u74-l2-n1"
+        },
+        {
+          "id": "u74-l2-g4",
+          "prompt": "La fracture numérique résulte ___ manque de moyens.",
+          "en": "The digital divide results from a lack of means.",
+          "answer": "d'un",
+          "options": [
+            "d'un",
+            "à un",
+            "par un"
+          ],
+          "why": "u74-l2-n2"
+        },
+        {
+          "id": "u74-l2-g5",
+          "prompt": "Il en ___ que des milliers de comptes ont été piratés.",
+          "en": "As a result, thousands of accounts were hacked.",
+          "answer": "résulte",
+          "options": [
+            "résulte",
+            "résultat",
+            "s'agit"
+          ],
+          "why": "u74-l2-n2"
+        },
+        {
+          "id": "u74-l2-g6",
+          "prompt": "Tous ces problèmes ___ d'une seule erreur.",
+          "en": "All these problems stem from a single mistake.",
+          "answer": "découlent",
+          "options": [
+            "découlent",
+            "découle",
+            "découlant"
+          ],
+          "why": "u74-l2-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u74-l2-v1",
+          "kind": "table",
+          "title": "Cause and effect: which structure?",
+          "caption": "The cause can come first or second: pick the structure that fits your sentence.",
+          "head": [
+            "Expression",
+            "Followed by",
+            "Example"
+          ],
+          "rows": [
+            [
+              "être dû à",
+              "a noun (the cause)",
+              "La coupure est due à un orage."
+            ],
+            [
+              "résulter de / découler de",
+              "a noun (the cause)",
+              "Le retard résulte d'une erreur."
+            ],
+            [
+              "il en résulte que",
+              "a clause (the effect)",
+              "Il en résulte que le site est fermé."
+            ],
+            [
+              "d'où",
+              "a noun (the effect)",
+              "Il y a eu un orage, d'où la coupure."
+            ],
+            [
+              "si bien que",
+              "a clause (the effect)",
+              "Il y a eu un orage, si bien que le site est fermé."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u74-l3",
+      "title": "Artificial intelligence",
+      "goal": "I can talk about artificial intelligence and describe its effects with precise verbs.",
+      "notes": [
+        {
+          "id": "u74-l3-n1",
+          "title": "Verbs that produce effects",
+          "body": "Instead of the all-purpose *causer*, choose a precise verb. **Engendrer** = to give rise to (problems, costs, inequalities). **Susciter** = to arouse a reaction or a feeling (*l'intérêt, la peur, un débat*). **Favoriser** = to make something more likely, to encourage it. **Se traduire par** = to show up as, to result in.",
+          "examples": [
+            {
+              "fr": "L'intelligence artificielle suscite autant d'espoirs que de craintes.",
+              "en": "Artificial intelligence arouses as much hope as fear."
+            },
+            {
+              "fr": "Les algorithmes des réseaux sociaux favorisent les contenus choquants.",
+              "en": "Social media algorithms favour shocking content."
+            },
+            {
+              "fr": "Ces progrès se traduisent déjà par de nouveaux métiers.",
+              "en": "This progress is already resulting in new jobs."
+            }
+          ]
+        },
+        {
+          "id": "u74-l3-n2",
+          "title": "How strong is the link?",
+          "body": "When you discuss evidence, say how strong a link is. **Être lié à** only says that two things go together. **Favoriser** and **contribuer à** say that one helps the other happen. **Entraîner** and **provoquer** say that one directly causes the other. Scientists use the weaker verbs until a cause is proven.",
+          "examples": [
+            {
+              "fr": "Le manque de sommeil est lié à l'usage des écrans le soir.",
+              "en": "Lack of sleep is linked to screen use in the evening."
+            },
+            {
+              "fr": "L'usage des écrans le soir favoriserait le manque de sommeil.",
+              "en": "Screen use in the evening apparently encourages lack of sleep."
+            },
+            {
+              "fr": "Une seule erreur de l'algorithme peut entraîner une décision injuste.",
+              "en": "A single mistake in the algorithm can lead to an unfair decision."
+            }
+          ],
+          "more": "Être lié à agrees with its subject: la fatigue est liée au stress, les problèmes sont liés au stress."
+        }
+      ],
+      "words": [
+        {
+          "id": "u74-l3-w1",
+          "fr": "l'intelligence artificielle",
+          "en": "artificial intelligence (AI)",
+          "tip": "Feminine. Shortened to l'IA, said 'i-a'."
+        },
+        {
+          "id": "u74-l3-w2",
+          "fr": "l'algorithme",
+          "en": "algorithm",
+          "tip": "Masculine. No y in French: algorithme."
+        },
+        {
+          "id": "u74-l3-w3",
+          "fr": "l'apprentissage automatique",
+          "en": "machine learning",
+          "tip": "Apprendre → l'apprentissage, learning."
+        },
+        {
+          "id": "u74-l3-w4",
+          "fr": "générer",
+          "en": "to generate",
+          "tip": "Générer du texte, des images. Je génère, nous générons."
+        },
+        {
+          "id": "u74-l3-w5",
+          "fr": "la reconnaissance faciale",
+          "en": "facial recognition",
+          "tip": "Faciale, from la face, the face."
+        },
+        {
+          "id": "u74-l3-w6",
+          "fr": "le biais",
+          "en": "bias",
+          "tip": "Say 'bee-eh'. A built-in distortion in data or thinking."
+        },
+        {
+          "id": "u74-l3-w7",
+          "fr": "automatiser",
+          "en": "to automate",
+          "tip": "L'automatisation = automation."
+        },
+        {
+          "id": "u74-l3-w8",
+          "fr": "éthique",
+          "en": "ethical",
+          "tip": "Also a noun: l'éthique (feminine), ethics."
+        },
+        {
+          "id": "u74-l3-w9",
+          "fr": "la puissance de calcul",
+          "en": "computing power",
+          "tip": "Le calcul = calculation."
+        },
+        {
+          "id": "u74-l3-w10",
+          "fr": "l'agent conversationnel",
+          "en": "chatbot",
+          "tip": "Masculine. People also say un chatbot."
+        },
+        {
+          "id": "u74-l3-w11",
+          "fr": "engendrer",
+          "en": "to give rise to, to generate",
+          "tip": "Engendrer des coûts, des inégalités."
+        },
+        {
+          "id": "u74-l3-w12",
+          "fr": "susciter",
+          "en": "to arouse, to spark (a reaction)",
+          "tip": "Susciter l'intérêt, la curiosité, un débat."
+        },
+        {
+          "id": "u74-l3-w13",
+          "fr": "favoriser",
+          "en": "to encourage, to make more likely",
+          "tip": "Also: to favour someone."
+        },
+        {
+          "id": "u74-l3-w14",
+          "fr": "se traduire par",
+          "en": "to result in, to show up as",
+          "tip": "Literally 'to translate itself into'."
+        },
+        {
+          "id": "u74-l3-w15",
+          "fr": "être lié à",
+          "en": "to be linked to",
+          "tip": "Lié agrees: liée, liés, liées."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u74-l3-s1",
+          "fr": "L'intelligence artificielle suscite autant d'espoirs que de craintes.",
+          "en": "Artificial intelligence arouses as much hope as fear.",
+          "note": "u74-l3-n1"
+        },
+        {
+          "id": "u74-l3-s2",
+          "fr": "Les algorithmes des réseaux sociaux favorisent les contenus choquants.",
+          "en": "Social media algorithms favour shocking content.",
+          "note": "u74-l3-n1"
+        },
+        {
+          "id": "u74-l3-s3",
+          "fr": "Ces progrès se traduisent déjà par de nouveaux métiers.",
+          "en": "This progress is already resulting in new jobs.",
+          "note": "u74-l3-n1"
+        },
+        {
+          "id": "u74-l3-s4",
+          "fr": "Mal utilisés, ces outils pourraient engendrer de nouvelles inégalités.",
+          "en": "Badly used, these tools could give rise to new inequalities.",
+          "note": "u74-l3-n1"
+        },
+        {
+          "id": "u74-l3-s5",
+          "fr": "Le manque de sommeil est lié à l'usage des écrans le soir.",
+          "en": "Lack of sleep is linked to screen use in the evening.",
+          "note": "u74-l3-n2"
+        },
+        {
+          "id": "u74-l3-s6",
+          "fr": "L'usage des écrans le soir favoriserait le manque de sommeil.",
+          "en": "Screen use in the evening apparently encourages lack of sleep.",
+          "note": "u74-l3-n2"
+        },
+        {
+          "id": "u74-l3-s7",
+          "fr": "Une seule erreur de l'algorithme peut entraîner une décision injuste.",
+          "en": "A single mistake in the algorithm can lead to an unfair decision.",
+          "note": "u74-l3-n2"
+        },
+        {
+          "id": "u74-l3-s8",
+          "fr": "Ces agents conversationnels génèrent un texte en quelques secondes.",
+          "en": "These chatbots generate a text in a few seconds."
+        },
+        {
+          "id": "u74-l3-s9",
+          "fr": "L'apprentissage automatique demande une énorme puissance de calcul.",
+          "en": "Machine learning needs enormous computing power."
+        },
+        {
+          "id": "u74-l3-s10",
+          "fr": "La reconnaissance faciale pose de vraies questions éthiques.",
+          "en": "Facial recognition raises real ethical questions."
+        },
+        {
+          "id": "u74-l3-s11",
+          "fr": "Si les données sont incomplètes, le modèle reproduit les biais de la société.",
+          "en": "If the data are incomplete, the model reproduces society's biases.",
+          "note": "u74-l3-n2"
+        },
+        {
+          "id": "u74-l3-s12",
+          "fr": "Théo, qui est ingénieur, automatise les tâches répétitives de son entreprise.",
+          "en": "Théo, who is an engineer, automates the repetitive tasks in his company."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u74-l3-g1",
+          "prompt": "L'intelligence artificielle ___ beaucoup de débats.",
+          "en": "Artificial intelligence sparks a lot of debate.",
+          "answer": "suscite",
+          "options": [
+            "suscite",
+            "se traduit",
+            "consiste"
+          ],
+          "why": "u74-l3-n1"
+        },
+        {
+          "id": "u74-l3-g2",
+          "prompt": "Ces progrès se traduisent ___ de nouveaux métiers.",
+          "en": "This progress results in new jobs.",
+          "answer": "par",
+          "options": [
+            "par",
+            "à",
+            "de"
+          ],
+          "why": "u74-l3-n1"
+        },
+        {
+          "id": "u74-l3-g3",
+          "prompt": "Les algorithmes ___ les contenus choquants.",
+          "en": "Algorithms favour shocking content.",
+          "answer": "favorisent",
+          "options": [
+            "favorisent",
+            "favorisant",
+            "favorise"
+          ],
+          "why": "u74-l3-n1"
+        },
+        {
+          "id": "u74-l3-g4",
+          "prompt": "Ces outils pourraient ___ de nouvelles inégalités.",
+          "en": "These tools could give rise to new inequalities.",
+          "answer": "engendrer",
+          "options": [
+            "engendrer",
+            "engendré",
+            "engendrent"
+          ],
+          "why": "u74-l3-n1"
+        },
+        {
+          "id": "u74-l3-g5",
+          "prompt": "Le manque de sommeil est ___ à l'usage des écrans.",
+          "en": "Lack of sleep is linked to screen use.",
+          "answer": "lié",
+          "options": [
+            "lié",
+            "liée",
+            "lier"
+          ],
+          "why": "u74-l3-n2"
+        },
+        {
+          "id": "u74-l3-g6",
+          "prompt": "Une seule erreur peut ___ une décision injuste.",
+          "en": "A single mistake can lead to an unfair decision.",
+          "answer": "entraîner",
+          "options": [
+            "entraîner",
+            "entraîné",
+            "s'entraîner"
+          ],
+          "why": "u74-l3-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u74-l3-v1",
+          "kind": "scale",
+          "title": "How strong is the link?",
+          "from": "Things go together",
+          "to": "Direct cause",
+          "items": [
+            {
+              "fr": "être lié à",
+              "en": "is linked to"
+            },
+            {
+              "fr": "favoriser",
+              "en": "makes more likely"
+            },
+            {
+              "fr": "contribuer à",
+              "en": "contributes to"
+            },
+            {
+              "fr": "entraîner",
+              "en": "leads to"
+            },
+            {
+              "fr": "provoquer",
+              "en": "causes, triggers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u74-l4",
+      "title": "Health science",
+      "goal": "I can talk about medical research and explain a chain of causes and effects.",
+      "notes": [
+        {
+          "id": "u74-l4-n1",
+          "title": "Étant donné que, dans la mesure où: giving the reason",
+          "body": "**Étant donné que** (*given that*) gives a reason everybody accepts: *étant donné que le virus change, il faut un nouveau vaccin chaque année*. **Dans la mesure où** (*insofar as, since*) gives a reason and limits it at the same time. Both take the indicative and sound more formal than *parce que* or *puisque*.",
+          "examples": [
+            {
+              "fr": "Étant donné que le virus de la grippe change, on se fait vacciner chaque année.",
+              "en": "Given that the flu virus changes, people get vaccinated every year."
+            },
+            {
+              "fr": "Ce traitement est intéressant, dans la mesure où il ne s'attaque qu'aux cellules malades.",
+              "en": "This treatment is interesting, insofar as it only attacks diseased cells."
+            },
+            {
+              "fr": "Étant donné que l'essai clinique est en cours, on ne connaît pas encore les résultats.",
+              "en": "Given that the clinical trial is under way, the results aren't known yet."
+            }
+          ]
+        },
+        {
+          "id": "u74-l4-n2",
+          "title": "A chain of causes with ce qui",
+          "body": "To link a cause and its effect in one sentence, add **, ce qui** + verb after a whole idea. *Ce qui* sums up everything before it: *les bactéries deviennent résistantes, ce qui rend les antibiotiques moins utiles*. You can chain two, but more becomes hard to follow.",
+          "examples": [
+            {
+              "fr": "Les bactéries deviennent résistantes, ce qui rend les antibiotiques moins utiles.",
+              "en": "Bacteria are becoming resistant, which makes antibiotics less useful."
+            },
+            {
+              "fr": "Le virus se transmet très vite, ce qui explique le nombre de malades.",
+              "en": "The virus spreads very fast, which explains the number of sick people."
+            },
+            {
+              "fr": "Le donneur était compatible, ce qui a permis la greffe.",
+              "en": "The donor was a match, which made the transplant possible."
+            }
+          ],
+          "more": "Use ce qui when the idea is the subject of the next verb, ce que when it is the object: …, ce que les chercheurs n'avaient pas prévu."
+        }
+      ],
+      "words": [
+        {
+          "id": "u74-l4-w1",
+          "fr": "la cellule",
+          "en": "cell",
+          "tip": "A cell in the body (and a prison cell)."
+        },
+        {
+          "id": "u74-l4-w2",
+          "fr": "le gène",
+          "en": "gene",
+          "tip": "Grave accent. Don't confuse with la gêne, embarrassment."
+        },
+        {
+          "id": "u74-l4-w3",
+          "fr": "l'ADN",
+          "en": "DNA",
+          "tip": "Masculine. Say 'a-dé-enne'."
+        },
+        {
+          "id": "u74-l4-w4",
+          "fr": "le virus",
+          "en": "virus",
+          "tip": "Say the s: 'vee-russ'. Plural: les virus."
+        },
+        {
+          "id": "u74-l4-w5",
+          "fr": "la bactérie",
+          "en": "bacterium",
+          "tip": "Usually plural: les bactéries."
+        },
+        {
+          "id": "u74-l4-w6",
+          "fr": "l'antibiotique",
+          "en": "antibiotic",
+          "tip": "Masculine. A famous French health slogan: « Les antibiotiques, c'est pas automatique ! »"
+        },
+        {
+          "id": "u74-l4-w7",
+          "fr": "résistant(e)",
+          "en": "resistant",
+          "tip": "Résistant aux antibiotiques."
+        },
+        {
+          "id": "u74-l4-w8",
+          "fr": "l'essai clinique",
+          "en": "clinical trial",
+          "tip": "Masculine: un essai clinique."
+        },
+        {
+          "id": "u74-l4-w9",
+          "fr": "le placebo",
+          "en": "placebo",
+          "tip": "A pill with nothing active in it."
+        },
+        {
+          "id": "u74-l4-w10",
+          "fr": "le système immunitaire",
+          "en": "immune system",
+          "tip": "Immunitaire, from l'immunité."
+        },
+        {
+          "id": "u74-l4-w11",
+          "fr": "le dépistage",
+          "en": "screening",
+          "tip": "Dépister = to screen for (a disease)."
+        },
+        {
+          "id": "u74-l4-w12",
+          "fr": "l'organe",
+          "en": "organ (of the body)",
+          "tip": "Masculine: le cœur est un organe."
+        },
+        {
+          "id": "u74-l4-w13",
+          "fr": "la greffe",
+          "en": "transplant, graft",
+          "tip": "Une greffe de rein = a kidney transplant."
+        },
+        {
+          "id": "u74-l4-w14",
+          "fr": "étant donné que",
+          "en": "given that",
+          "tip": "Followed by the indicative."
+        },
+        {
+          "id": "u74-l4-w15",
+          "fr": "dans la mesure où",
+          "en": "insofar as; since",
+          "tip": "Formal. Followed by the indicative."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u74-l4-s1",
+          "fr": "Étant donné que le virus de la grippe change, on se fait vacciner chaque année.",
+          "en": "Given that the flu virus changes, people get vaccinated every year.",
+          "note": "u74-l4-n1"
+        },
+        {
+          "id": "u74-l4-s2",
+          "fr": "Ce traitement est intéressant, dans la mesure où il ne s'attaque qu'aux cellules malades.",
+          "en": "This treatment is interesting, insofar as it only attacks diseased cells.",
+          "note": "u74-l4-n1"
+        },
+        {
+          "id": "u74-l4-s3",
+          "fr": "Étant donné que l'essai clinique est en cours, on ne connaît pas encore les résultats.",
+          "en": "Given that the clinical trial is under way, the results aren't known yet.",
+          "note": "u74-l4-n1"
+        },
+        {
+          "id": "u74-l4-s4",
+          "fr": "Les bactéries deviennent résistantes, ce qui rend les antibiotiques moins utiles.",
+          "en": "Bacteria are becoming resistant, which makes antibiotics less useful.",
+          "note": "u74-l4-n2"
+        },
+        {
+          "id": "u74-l4-s5",
+          "fr": "Le virus se transmet très vite, ce qui explique le nombre de malades.",
+          "en": "The virus spreads very fast, which explains the number of sick people.",
+          "note": "u74-l4-n2"
+        },
+        {
+          "id": "u74-l4-s6",
+          "fr": "Le donneur était compatible, ce qui a permis la greffe.",
+          "en": "The donor was a match, which made the transplant possible.",
+          "note": "u74-l4-n2"
+        },
+        {
+          "id": "u74-l4-s7",
+          "fr": "Dans un essai clinique, la moitié des patients reçoit un placebo.",
+          "en": "In a clinical trial, half the patients receive a placebo."
+        },
+        {
+          "id": "u74-l4-s8",
+          "fr": "Chaque cellule de notre corps contient de l'ADN.",
+          "en": "Every cell in our body contains DNA."
+        },
+        {
+          "id": "u74-l4-s9",
+          "fr": "Certains gènes augmentent le risque de développer un cancer.",
+          "en": "Some genes increase the risk of developing cancer."
+        },
+        {
+          "id": "u74-l4-s10",
+          "fr": "Le système immunitaire nous défend contre les virus et les bactéries.",
+          "en": "The immune system defends us against viruses and bacteria."
+        },
+        {
+          "id": "u74-l4-s11",
+          "fr": "Grâce au dépistage, beaucoup de patients sont soignés à temps.",
+          "en": "Thanks to screening, many patients are treated in time."
+        },
+        {
+          "id": "u74-l4-s12",
+          "fr": "Une greffe d'organe n'est possible que si le donneur est compatible.",
+          "en": "An organ transplant is only possible if the donor is a match."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u74-l4-g1",
+          "prompt": "___ le virus change, il faut un nouveau vaccin chaque année.",
+          "en": "Given that the virus changes, a new vaccine is needed every year.",
+          "answer": "Étant donné que",
+          "options": [
+            "Étant donné que",
+            "Étant donné",
+            "Donné que"
+          ],
+          "why": "u74-l4-n1"
+        },
+        {
+          "id": "u74-l4-g2",
+          "prompt": "Ce traitement est utile, dans la mesure ___ il protège les autres cellules.",
+          "en": "This treatment is useful, insofar as it protects the other cells.",
+          "answer": "où",
+          "options": [
+            "où",
+            "que",
+            "dont"
+          ],
+          "why": "u74-l4-n1"
+        },
+        {
+          "id": "u74-l4-g3",
+          "prompt": "Étant donné que l'essai ___ en cours, on attend les résultats.",
+          "en": "Given that the trial is under way, we're waiting for the results.",
+          "answer": "est",
+          "options": [
+            "est",
+            "soit",
+            "être"
+          ],
+          "why": "u74-l4-n1"
+        },
+        {
+          "id": "u74-l4-g4",
+          "prompt": "Les bactéries deviennent résistantes, ___ rend les antibiotiques moins utiles.",
+          "en": "Bacteria are becoming resistant, which makes antibiotics less useful.",
+          "answer": "ce qui",
+          "options": [
+            "ce qui",
+            "ce que",
+            "qui"
+          ],
+          "why": "u74-l4-n2"
+        },
+        {
+          "id": "u74-l4-g5",
+          "prompt": "Le virus se transmet très vite, ce ___ explique le nombre de malades.",
+          "en": "The virus spreads very fast, which explains the number of sick people.",
+          "answer": "qui",
+          "options": [
+            "qui",
+            "que",
+            "dont"
+          ],
+          "why": "u74-l4-n2"
+        },
+        {
+          "id": "u74-l4-g6",
+          "prompt": "Les bactéries deviennent ___ aux antibiotiques.",
+          "en": "Bacteria are becoming resistant to antibiotics.",
+          "answer": "résistantes",
+          "options": [
+            "résistantes",
+            "résistants",
+            "résistante"
+          ],
+          "why": "u74-l4-n2"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u74-l4-r1",
+          "kind": "culture",
+          "title": "Louis Pasteur et l'Institut Pasteur",
+          "source": "Written for the course",
+          "intro": "Louis Pasteur is one of France's most famous scientists. Read how one risky experiment led to a research institute that still exists.",
+          "lines": [
+            {
+              "fr": "Louis Pasteur (1822-1895) n'était pas médecin, mais chimiste.",
+              "en": "Louis Pasteur (1822–1895) was not a doctor but a chemist."
+            },
+            {
+              "fr": "Il a démontré que de nombreuses maladies étaient dues à des microbes, invisibles à l'œil nu.",
+              "en": "He proved that many diseases were caused by microbes, invisible to the naked eye."
+            },
+            {
+              "fr": "Il a aussi mis au point la pasteurisation : on chauffe un liquide, comme le vin ou le lait, pour détruire les microbes.",
+              "en": "He also developed pasteurisation: you heat a liquid, such as wine or milk, to kill the microbes."
+            },
+            {
+              "fr": "En juillet 1885, il a tenté une expérience risquée sur Joseph Meister, un garçon de neuf ans mordu par un chien enragé.",
+              "en": "In July 1885, he tried a risky experiment on Joseph Meister, a nine-year-old boy bitten by a rabid dog."
+            },
+            {
+              "fr": "Le vaccin contre la rage a fonctionné : l'enfant a survécu.",
+              "en": "The rabies vaccine worked: the child survived."
+            },
+            {
+              "fr": "Ce succès a suscité un immense enthousiasme, et l'Institut Pasteur a ouvert ses portes à Paris en 1888.",
+              "en": "This success aroused huge enthusiasm, and the Institut Pasteur opened in Paris in 1888."
+            },
+            {
+              "fr": "Aujourd'hui, ses chercheurs étudient toujours les virus, les bactéries et le système immunitaire.",
+              "en": "Today its researchers still study viruses, bacteria and the immune system."
+            },
+            {
+              "fr": "Une anecdote : devenu adulte, Joseph Meister a travaillé comme gardien de l'Institut.",
+              "en": "An anecdote: as an adult, Joseph Meister worked as the Institute's caretaker."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What was Pasteur's profession?",
+              "options": [
+                "A chemist",
+                "A doctor",
+                "A vet"
+              ],
+              "answer": "A chemist"
+            },
+            {
+              "q": "Who was Joseph Meister?",
+              "options": [
+                "A boy bitten by a rabid dog",
+                "Pasteur's assistant",
+                "A doctor at the Institute"
+              ],
+              "answer": "A boy bitten by a rabid dog"
+            },
+            {
+              "q": "When did the Institut Pasteur open?",
+              "options": [
+                "1888",
+                "1885",
+                "1895"
+              ],
+              "answer": "1888"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u74-l5",
+      "title": "Artificial intelligence: an article",
+      "goal": "I can follow a press article on artificial intelligence and weigh its promises and risks.",
+      "notes": [
+        {
+          "id": "u74-l5-n1",
+          "title": "Weighing promises and risks",
+          "body": "An article on a debate often moves from the **avancées** (advances) and promises to the **menaces** (threats), then to the **enjeu** (what's at stake) and a way forward, often **encadrer** (to regulate, to set limits on). **D'ores et déjà** is a formal *already*; **prometteur** describes something that looks set to succeed.",
+          "examples": [
+            {
+              "fr": "Les avancées sont d'ores et déjà spectaculaires.",
+              "en": "The advances are already spectacular."
+            },
+            {
+              "fr": "Ces résultats sont prometteurs, mais ils suscitent aussi des inquiétudes.",
+              "en": "These results are promising, but they also raise concerns."
+            },
+            {
+              "fr": "L'enjeu est aussi écologique.",
+              "en": "What's at stake is also environmental."
+            }
+          ]
+        },
+        {
+          "id": "u74-l5-n2",
+          "title": "Moving a debate on",
+          "body": "**La question n'est pas de savoir si…, mais…** sets one question aside to ask a better one. In the same family: **reste à savoir si…** (it remains to be seen whether…) and **faut-il pour autant… ?** (does that mean we should…?). All three are typical of articles and essays.",
+          "examples": [
+            {
+              "fr": "La question n'est pas de savoir s'il faut utiliser l'IA, mais comment l'encadrer.",
+              "en": "The question isn't whether we should use AI, but how to regulate it."
+            },
+            {
+              "fr": "Reste à savoir si cette loi sera respectée.",
+              "en": "It remains to be seen whether this law will be respected."
+            },
+            {
+              "fr": "Faut-il pour autant avoir peur ?",
+              "en": "Does that mean we should be afraid?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u74-l5-w1",
+          "fr": "l'essor",
+          "en": "rise, boom",
+          "tip": "Masculine: l'essor du numérique."
+        },
+        {
+          "id": "u74-l5-w2",
+          "fr": "bouleverser",
+          "en": "to turn upside down, to transform",
+          "tip": "Also: to move deeply (bouleversé = deeply moved)."
+        },
+        {
+          "id": "u74-l5-w3",
+          "fr": "d'ores et déjà",
+          "en": "already (formal)",
+          "tip": "Don't pronounce the s of ores before et: 'dor-é-déjà'."
+        },
+        {
+          "id": "u74-l5-w4",
+          "fr": "l'avancée",
+          "en": "advance, breakthrough",
+          "tip": "Feminine: une avancée majeure."
+        },
+        {
+          "id": "u74-l5-w5",
+          "fr": "rédiger",
+          "en": "to write, to draft",
+          "tip": "Rédiger un rapport, un résumé. Nous rédigeons."
+        },
+        {
+          "id": "u74-l5-w6",
+          "fr": "prometteur / prometteuse",
+          "en": "promising",
+          "tip": "From promettre, to promise."
+        },
+        {
+          "id": "u74-l5-w7",
+          "fr": "la menace",
+          "en": "threat",
+          "tip": "Menacer = to threaten."
+        },
+        {
+          "id": "u74-l5-w8",
+          "fr": "l'enjeu",
+          "en": "what's at stake, issue",
+          "tip": "Masculine. Plural: les enjeux."
+        },
+        {
+          "id": "u74-l5-w9",
+          "fr": "la désinformation",
+          "en": "disinformation",
+          "tip": "False information spread on purpose."
+        },
+        {
+          "id": "u74-l5-w10",
+          "fr": "le droit d'auteur",
+          "en": "copyright",
+          "tip": "Literally 'the author's right'."
+        },
+        {
+          "id": "u74-l5-w11",
+          "fr": "le centre de données",
+          "en": "data centre",
+          "tip": "Huge buildings full of servers."
+        },
+        {
+          "id": "u74-l5-w12",
+          "fr": "encadrer",
+          "en": "to regulate, to set limits on",
+          "tip": "Also: to frame a picture, to supervise a team."
+        },
+        {
+          "id": "u74-l5-w13",
+          "fr": "la transparence",
+          "en": "transparency, openness",
+          "tip": "Exiger plus de transparence."
+        },
+        {
+          "id": "u74-l5-w14",
+          "fr": "l'esprit critique",
+          "en": "critical thinking",
+          "tip": "Masculine. Garder son esprit critique."
+        },
+        {
+          "id": "u74-l5-w15",
+          "fr": "la vigilance",
+          "en": "vigilance, watchfulness",
+          "tip": "Rester vigilant(e) = to stay alert."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u74-l5-s1",
+          "fr": "Aujourd'hui, l'essor de l'IA bouleverse notre façon de travailler.",
+          "en": "Today the rise of AI is transforming the way we work.",
+          "note": "u74-l5-n1"
+        },
+        {
+          "id": "u74-l5-s2",
+          "fr": "Les avancées sont d'ores et déjà spectaculaires.",
+          "en": "The advances are already spectacular.",
+          "note": "u74-l5-n1"
+        },
+        {
+          "id": "u74-l5-s3",
+          "fr": "Capucine utilise un agent conversationnel pour rédiger des résumés de livres.",
+          "en": "Capucine uses a chatbot to write book summaries."
+        },
+        {
+          "id": "u74-l5-s4",
+          "fr": "Ces résultats sont prometteurs, mais ils suscitent aussi des inquiétudes.",
+          "en": "These results are promising, but they also raise concerns.",
+          "note": "u74-l5-n1"
+        },
+        {
+          "id": "u74-l5-s5",
+          "fr": "La première menace concerne l'emploi.",
+          "en": "The first threat concerns jobs.",
+          "note": "u74-l5-n1"
+        },
+        {
+          "id": "u74-l5-s6",
+          "fr": "Les images générées par l'IA favorisent la désinformation.",
+          "en": "Images generated by AI encourage disinformation."
+        },
+        {
+          "id": "u74-l5-s7",
+          "fr": "Les artistes défendent leur droit d'auteur.",
+          "en": "Artists are defending their copyright."
+        },
+        {
+          "id": "u74-l5-s8",
+          "fr": "Les centres de données consomment énormément d'électricité et d'eau.",
+          "en": "Data centres use huge amounts of electricity and water.",
+          "note": "u74-l5-n1"
+        },
+        {
+          "id": "u74-l5-s9",
+          "fr": "La question n'est pas de savoir s'il faut utiliser l'IA, mais comment l'encadrer.",
+          "en": "The question isn't whether we should use AI, but how to regulate it.",
+          "note": "u74-l5-n2"
+        },
+        {
+          "id": "u74-l5-s10",
+          "fr": "L'Union européenne impose davantage de transparence aux entreprises.",
+          "en": "The European Union requires more transparency from companies."
+        },
+        {
+          "id": "u74-l5-s11",
+          "fr": "Reste à savoir si cette loi sera respectée.",
+          "en": "It remains to be seen whether this law will be respected.",
+          "note": "u74-l5-n2"
+        },
+        {
+          "id": "u74-l5-s12",
+          "fr": "Face à une réponse trop parfaite, la vigilance et l'esprit critique restent nos meilleurs outils.",
+          "en": "Faced with an answer that's too perfect, vigilance and critical thinking remain our best tools."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u74-l5-g1",
+          "prompt": "Les avancées sont d'ores et ___ spectaculaires.",
+          "en": "The advances are already spectacular.",
+          "answer": "déjà",
+          "options": [
+            "déjà",
+            "encore",
+            "toujours"
+          ],
+          "why": "u74-l5-n1"
+        },
+        {
+          "id": "u74-l5-g2",
+          "prompt": "Ces résultats sont très ___.",
+          "en": "These results are very promising.",
+          "answer": "prometteurs",
+          "options": [
+            "prometteurs",
+            "prometteuses",
+            "prometteur"
+          ],
+          "why": "u74-l5-n1"
+        },
+        {
+          "id": "u74-l5-g3",
+          "prompt": "Il faut ___ l'usage de l'IA par une loi.",
+          "en": "The use of AI must be regulated by law.",
+          "answer": "encadrer",
+          "options": [
+            "encadrer",
+            "encadré",
+            "encadrez"
+          ],
+          "why": "u74-l5-n1"
+        },
+        {
+          "id": "u74-l5-g4",
+          "prompt": "La question n'est pas ___ savoir s'il faut l'utiliser, mais comment.",
+          "en": "The question isn't whether to use it, but how.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "why": "u74-l5-n2"
+        },
+        {
+          "id": "u74-l5-g5",
+          "prompt": "___ à savoir si cette loi sera respectée.",
+          "en": "It remains to be seen whether this law will be respected.",
+          "answer": "Reste",
+          "options": [
+            "Reste",
+            "Restent",
+            "Rester"
+          ],
+          "why": "u74-l5-n2"
+        },
+        {
+          "id": "u74-l5-g6",
+          "prompt": "Faut-il pour ___ avoir peur ?",
+          "en": "Does that mean we should be afraid?",
+          "answer": "autant",
+          "options": [
+            "autant",
+            "tant",
+            "aussi"
+          ],
+          "why": "u74-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u74-l5-v1",
+          "kind": "timeline",
+          "title": "Une brève histoire de l'informatique",
+          "caption": "From calculating machines to chatbots.",
+          "points": [
+            {
+              "label": "1642",
+              "fr": "Blaise Pascal invente la Pascaline, une machine à calculer.",
+              "en": "Blaise Pascal invents the Pascaline, a calculating machine."
+            },
+            {
+              "label": "1936",
+              "fr": "Alan Turing décrit une machine théorique capable d'exécuter n'importe quel algorithme.",
+              "en": "Alan Turing describes a theoretical machine that can run any algorithm."
+            },
+            {
+              "label": "1946",
+              "fr": "L'ENIAC, l'un des premiers ordinateurs, est présenté aux États-Unis.",
+              "en": "ENIAC, one of the first computers, is unveiled in the United States."
+            },
+            {
+              "label": "1956",
+              "fr": "L'expression « intelligence artificielle » s'impose lors d'une conférence à Dartmouth, aux États-Unis.",
+              "en": "The term 'artificial intelligence' takes hold at a conference at Dartmouth, in the United States."
+            },
+            {
+              "label": "1962",
+              "fr": "L'ingénieur Philippe Dreyfus crée le mot « informatique ».",
+              "en": "The engineer Philippe Dreyfus coins the word 'informatique'."
+            },
+            {
+              "label": "1982",
+              "fr": "Le Minitel commence à se répandre dans les foyers français.",
+              "en": "The Minitel starts to spread into French homes."
+            },
+            {
+              "label": "1991",
+              "fr": "Tim Berners-Lee, au CERN, rend le Web accessible au public.",
+              "en": "Tim Berners-Lee, at CERN, opens the Web to the public."
+            },
+            {
+              "label": "1997",
+              "fr": "L'ordinateur Deep Blue bat le champion du monde d'échecs Garry Kasparov.",
+              "en": "The computer Deep Blue beats world chess champion Garry Kasparov."
+            },
+            {
+              "label": "2022",
+              "fr": "Les agents conversationnels arrivent dans le grand public.",
+              "en": "Chatbots reach the general public."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u74-l5-r1",
+          "kind": "article",
+          "title": "L'intelligence artificielle : promesse ou menace ?",
+          "source": "Written for the course",
+          "intro": "Plume writes an article on artificial intelligence for L'Écho de Vallonsec. Notice how she explains causes and effects, and how she weighs both sides before concluding.",
+          "lines": [
+            {
+              "fr": "Il y a quelques années, l'intelligence artificielle semblait réservée aux films de science-fiction.",
+              "en": "A few years ago, artificial intelligence seemed to belong only in science-fiction films."
+            },
+            {
+              "fr": "Aujourd'hui, elle fait partie de notre quotidien, et son essor bouleverse déjà notre façon de travailler.",
+              "en": "Today it is part of our daily lives, and its rise is already transforming the way we work."
+            },
+            {
+              "fr": "Comment fonctionne-t-elle ? Il s'agit de programmes qui apprennent à partir d'énormes quantités de données.",
+              "en": "How does it work? These are programs that learn from enormous amounts of data."
+            },
+            {
+              "fr": "Au fur et à mesure qu'ils analysent des textes ou des images, ils deviennent capables d'en générer à leur tour.",
+              "en": "As they analyse texts or images, they become able to generate them in turn."
+            },
+            {
+              "fr": "Les avancées sont d'ores et déjà spectaculaires.",
+              "en": "The advances are already spectacular."
+            },
+            {
+              "fr": "À l'hôpital, des logiciels aident les médecins à détecter une tumeur sur une radiographie.",
+              "en": "In hospitals, software helps doctors detect a tumour on an X-ray."
+            },
+            {
+              "fr": "À la médiathèque de Vallonsec, Capucine utilise un agent conversationnel pour rédiger les résumés des nouveaux livres.",
+              "en": "At the Vallonsec library, Capucine uses a chatbot to write the summaries of new books."
+            },
+            {
+              "fr": "Théo, ingénieur dans une entreprise lyonnaise, s'en sert pour traduire des documents techniques : « Ce qui me prenait une journée me prend une heure », explique-t-il.",
+              "en": "Théo, an engineer at a company in Lyon, uses it to translate technical documents: 'What used to take me a day takes me an hour,' he explains."
+            },
+            {
+              "fr": "Ces résultats sont prometteurs, mais ils suscitent aussi des inquiétudes.",
+              "en": "These results are promising, but they also raise concerns."
+            },
+            {
+              "fr": "La première menace concerne l'emploi : étant donné que l'IA automatise de nombreuses tâches, certains métiers pourraient disparaître.",
+              "en": "The first threat concerns jobs: given that AI automates many tasks, some occupations could disappear."
+            },
+            {
+              "fr": "D'autres risques sont plus discrets.",
+              "en": "Other risks are less obvious."
+            },
+            {
+              "fr": "Les algorithmes reproduisent les biais présents dans les données, ce qui peut engendrer des discriminations.",
+              "en": "Algorithms reproduce the biases present in the data, which can give rise to discrimination."
+            },
+            {
+              "fr": "Les images générées favorisent la désinformation, puisqu'il devient difficile de distinguer le vrai du faux.",
+              "en": "Generated images encourage disinformation, since it becomes hard to tell true from false."
+            },
+            {
+              "fr": "Les artistes, eux, défendent leur droit d'auteur : leurs œuvres ont souvent servi à entraîner ces modèles sans leur accord.",
+              "en": "Artists, for their part, are defending their copyright: their works have often been used to train these models without their consent."
+            },
+            {
+              "fr": "Enfin, l'enjeu est aussi écologique : les centres de données consomment énormément d'électricité et d'eau.",
+              "en": "Finally, what's at stake is also environmental: data centres use huge amounts of electricity and water."
+            },
+            {
+              "fr": "Faut-il pour autant avoir peur ?",
+              "en": "Does that mean we should be afraid?"
+            },
+            {
+              "fr": "Pour la plupart des spécialistes, la question n'est pas de savoir s'il faut utiliser l'IA, mais comment l'encadrer.",
+              "en": "For most experts, the question isn't whether we should use AI, but how to regulate it."
+            },
+            {
+              "fr": "En 2024, l'Union européenne a adopté une loi sur l'intelligence artificielle, qui impose davantage de transparence aux entreprises.",
+              "en": "In 2024, the European Union adopted a law on artificial intelligence, which requires more transparency from companies."
+            },
+            {
+              "fr": "Reste à savoir si elle sera respectée.",
+              "en": "It remains to be seen whether it will be respected."
+            },
+            {
+              "fr": "Mais aucune loi ne remplacera l'esprit critique de chacun : face à une réponse trop parfaite, la vigilance reste notre meilleur outil.",
+              "en": "But no law will replace each person's critical thinking: faced with an answer that's too perfect, vigilance remains our best tool."
+            },
+            {
+              "fr": "« L'IA est un outil, pas un oracle », résume Théo.",
+              "en": "'AI is a tool, not an oracle,' Théo sums up."
+            }
+          ],
+          "questions": [
+            {
+              "q": "How do these AI programs learn, according to the article?",
+              "options": [
+                "From huge amounts of data",
+                "From fixed rules written by engineers",
+                "By copying the human brain cell by cell"
+              ],
+              "answer": "From huge amounts of data"
+            },
+            {
+              "q": "What does Théo use an AI tool for?",
+              "options": [
+                "Translating technical documents",
+                "Writing summaries of new books",
+                "Spotting tumours on X-rays"
+              ],
+              "answer": "Translating technical documents"
+            },
+            {
+              "q": "Why is AI also an environmental issue?",
+              "options": [
+                "Data centres use a lot of electricity and water",
+                "Computers are hard to recycle",
+                "It replaces public transport"
+              ],
+              "answer": "Data centres use a lot of electricity and water"
+            },
+            {
+              "q": "What does Plume say no law will replace?",
+              "options": [
+                "Everyone's critical thinking",
+                "The work of artists",
+                "Doctors"
+              ],
+              "answer": "Everyone's critical thinking"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

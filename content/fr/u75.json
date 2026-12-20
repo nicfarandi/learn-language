@@ -1,0 +1,1709 @@
+{
+  "id": "u75",
+  "number": 75,
+  "title": "Society",
+  "summary": "Discuss social issues with evidence: school, equality, housing and city life. Quote studies and figures, nuance a claim, propose solutions, and read an article on finding a flat in Paris.",
+  "canDo": [
+    "I can back up a point on a social issue with a source and a figure: selon, il ressort de… que, une personne sur cinq.",
+    "I can describe the French school system and talk about inequality and discrimination.",
+    "I can nuance a claim with certes, force est de constater que and il n'en reste pas moins que, and talk about the glass ceiling and equal pay.",
+    "I can discuss housing and city life and propose solutions with il faudrait que, il serait souhaitable que and remédier à."
+  ],
+  "lessons": [
+    {
+      "id": "u75-l1",
+      "title": "Education",
+      "goal": "I can talk about the French school system and quote a study to back up a point.",
+      "notes": [
+        {
+          "id": "u75-l1-n1",
+          "title": "Quoting a source: selon, d'après, il ressort de",
+          "body": "To back up a point, name your source. **Selon** or **d'après** + source: *selon une enquête, d'après le ministère*. If you want to keep your distance from a figure, put the verb in the conditional: *selon ce rapport, le redoublement serait peu utile*. **Il ressort de** + source + **que** means *it emerges from… that*: *il ressort de l'enquête que…*.",
+          "examples": [
+            {
+              "fr": "Selon une enquête récente, l'échec scolaire touche surtout les familles modestes.",
+              "en": "According to a recent survey, school failure mainly affects low-income families."
+            },
+            {
+              "fr": "D'après le ministère, la scolarité est obligatoire de trois à seize ans.",
+              "en": "According to the ministry, schooling is compulsory from three to sixteen."
+            },
+            {
+              "fr": "Il ressort de cette étude que le soutien scolaire améliore les résultats.",
+              "en": "It emerges from this study that tutoring improves results."
+            }
+          ]
+        },
+        {
+          "id": "u75-l1-n2",
+          "title": "The French school system",
+          "body": "Children go to **l'école maternelle** (3–6), **l'école élémentaire** (6–11), **le collège** (11–15), then **le lycée** (15–18), which ends with the *bac*. School has been compulsory from age three since 2019. After the collège, pupils follow a **filière** (general, technological or vocational), chosen with help from **l'orientation**, careers guidance. Careful: *le collège* is not a college; it's a school for 11- to 15-year-olds.",
+          "examples": [
+            {
+              "fr": "En France, les enfants entrent à l'école maternelle à trois ans.",
+              "en": "In France, children start nursery school at three."
+            },
+            {
+              "fr": "Au collège, Léa avait des difficultés en maths, mais elle n'a jamais redoublé.",
+              "en": "At secondary school, Léa had trouble with maths, but she never repeated a year."
+            },
+            {
+              "fr": "À la fin de la seconde, les lycéens choisissent leurs spécialités.",
+              "en": "At the end of the first year of lycée, pupils choose their specialist subjects."
+            }
+          ],
+          "more": "The years are counted down at the collège: la sixième, la cinquième, la quatrième, la troisième. At the lycée: la seconde, la première, la terminale."
+        }
+      ],
+      "words": [
+        {
+          "id": "u75-l1-w1",
+          "fr": "l'enseignement",
+          "en": "teaching, education (system)",
+          "tip": "Masculine. L'enseignement public = state education."
+        },
+        {
+          "id": "u75-l1-w2",
+          "fr": "l'école maternelle",
+          "en": "nursery school (ages 3–6)",
+          "tip": "Often just la maternelle."
+        },
+        {
+          "id": "u75-l1-w3",
+          "fr": "le collège",
+          "en": "secondary school (ages 11–15)",
+          "tip": "False friend: not a university college."
+        },
+        {
+          "id": "u75-l1-w4",
+          "fr": "le lycée",
+          "en": "upper secondary school (ages 15–18)",
+          "tip": "Un lycéen, une lycéenne = a pupil there."
+        },
+        {
+          "id": "u75-l1-w5",
+          "fr": "la scolarité",
+          "en": "schooling",
+          "tip": "La scolarité obligatoire = compulsory schooling."
+        },
+        {
+          "id": "u75-l1-w6",
+          "fr": "l'établissement scolaire",
+          "en": "school (any kind)",
+          "tip": "The official word for a school, from maternelle to lycée."
+        },
+        {
+          "id": "u75-l1-w7",
+          "fr": "l'échec scolaire",
+          "en": "school failure",
+          "tip": "Masculine: l'échec."
+        },
+        {
+          "id": "u75-l1-w8",
+          "fr": "le décrochage scolaire",
+          "en": "dropping out of school",
+          "tip": "Décrocher = to drop out (literally 'to unhook')."
+        },
+        {
+          "id": "u75-l1-w9",
+          "fr": "redoubler",
+          "en": "to repeat a year",
+          "tip": "Le redoublement = repeating a year."
+        },
+        {
+          "id": "u75-l1-w10",
+          "fr": "l'égalité des chances",
+          "en": "equal opportunities",
+          "tip": "Feminine: l'égalité."
+        },
+        {
+          "id": "u75-l1-w11",
+          "fr": "le soutien scolaire",
+          "en": "tutoring, extra help at school",
+          "tip": "Donner du soutien scolaire."
+        },
+        {
+          "id": "u75-l1-w12",
+          "fr": "l'orientation",
+          "en": "careers guidance",
+          "tip": "Feminine. Le conseiller d'orientation helps pupils choose."
+        },
+        {
+          "id": "u75-l1-w13",
+          "fr": "la filière",
+          "en": "track, stream (of studies)",
+          "tip": "La filière générale, technologique ou professionnelle."
+        },
+        {
+          "id": "u75-l1-w14",
+          "fr": "l'enquête",
+          "en": "survey; investigation",
+          "tip": "Feminine. Mener une enquête."
+        },
+        {
+          "id": "u75-l1-w15",
+          "fr": "il ressort de",
+          "en": "it emerges from",
+          "tip": "Il ressort de l'étude que… = the study shows that…"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u75-l1-s1",
+          "fr": "Selon une enquête récente, l'échec scolaire touche surtout les familles modestes.",
+          "en": "According to a recent survey, school failure mainly affects low-income families.",
+          "note": "u75-l1-n1"
+        },
+        {
+          "id": "u75-l1-s2",
+          "fr": "D'après le ministère, la scolarité est obligatoire de trois à seize ans.",
+          "en": "According to the ministry, schooling is compulsory from three to sixteen.",
+          "note": "u75-l1-n1"
+        },
+        {
+          "id": "u75-l1-s3",
+          "fr": "Il ressort de cette étude que le soutien scolaire améliore les résultats.",
+          "en": "It emerges from this study that tutoring improves results.",
+          "note": "u75-l1-n1"
+        },
+        {
+          "id": "u75-l1-s4",
+          "fr": "Selon certains chercheurs, le redoublement serait peu utile.",
+          "en": "According to some researchers, repeating a year is not very useful.",
+          "note": "u75-l1-n1"
+        },
+        {
+          "id": "u75-l1-s5",
+          "fr": "En France, les enfants entrent à l'école maternelle à trois ans.",
+          "en": "In France, children start nursery school at three.",
+          "note": "u75-l1-n2"
+        },
+        {
+          "id": "u75-l1-s6",
+          "fr": "Au collège, Léa avait des difficultés en maths, mais elle n'a jamais redoublé.",
+          "en": "At secondary school, Léa had trouble with maths, but she never repeated a year.",
+          "note": "u75-l1-n2"
+        },
+        {
+          "id": "u75-l1-s7",
+          "fr": "À la fin de la seconde, les lycéens choisissent leurs spécialités.",
+          "en": "At the end of the first year of lycée, pupils choose their specialist subjects.",
+          "note": "u75-l1-n2"
+        },
+        {
+          "id": "u75-l1-s8",
+          "fr": "Hugo regrette de ne pas avoir eu de vrais conseils d'orientation.",
+          "en": "Hugo regrets not having had proper careers advice.",
+          "note": "u75-l1-n2"
+        },
+        {
+          "id": "u75-l1-s9",
+          "fr": "Le décrochage scolaire concerne les jeunes qui quittent l'école sans diplôme.",
+          "en": "Dropping out concerns young people who leave school without a qualification."
+        },
+        {
+          "id": "u75-l1-s10",
+          "fr": "L'égalité des chances reste un objectif difficile à atteindre.",
+          "en": "Equal opportunities remain a hard goal to reach."
+        },
+        {
+          "id": "u75-l1-s11",
+          "fr": "Le mercredi, Capucine donne du soutien scolaire bénévole à la médiathèque.",
+          "en": "On Wednesdays, Capucine gives free tutoring at the library."
+        },
+        {
+          "id": "u75-l1-s12",
+          "fr": "Dans l'enseignement public, beaucoup d'établissements manquent de professeurs.",
+          "en": "In state education, many schools are short of teachers."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u75-l1-g1",
+          "prompt": "___ cette enquête, un élève sur dix redouble.",
+          "en": "According to this survey, one pupil in ten repeats a year.",
+          "answer": "Selon",
+          "options": [
+            "Selon",
+            "Il ressort",
+            "Grâce"
+          ],
+          "why": "u75-l1-n1"
+        },
+        {
+          "id": "u75-l1-g2",
+          "prompt": "Il ressort de l'étude ___ le soutien scolaire est utile.",
+          "en": "The study shows that tutoring is useful.",
+          "answer": "que",
+          "options": [
+            "que",
+            "de",
+            "qui"
+          ],
+          "why": "u75-l1-n1"
+        },
+        {
+          "id": "u75-l1-g3",
+          "prompt": "Selon ce rapport, le redoublement ___ peu utile.",
+          "en": "According to this report, repeating a year is apparently not very useful.",
+          "answer": "serait",
+          "options": [
+            "serait",
+            "soit",
+            "être"
+          ],
+          "why": "u75-l1-n1"
+        },
+        {
+          "id": "u75-l1-g4",
+          "prompt": "Les enfants de onze à quinze ans vont ___ collège.",
+          "en": "Children aged eleven to fifteen go to the collège.",
+          "answer": "au",
+          "options": [
+            "au",
+            "à la",
+            "en"
+          ],
+          "why": "u75-l1-n2"
+        },
+        {
+          "id": "u75-l1-g5",
+          "prompt": "À trois ans, les enfants entrent à l'école ___.",
+          "en": "At three, children start nursery school.",
+          "answer": "maternelle",
+          "options": [
+            "maternelle",
+            "maternel",
+            "maternelles"
+          ],
+          "why": "u75-l1-n2"
+        },
+        {
+          "id": "u75-l1-g6",
+          "prompt": "Elle n'a jamais ___ : elle a toujours eu de bonnes notes.",
+          "en": "She never repeated a year: she always got good marks.",
+          "answer": "redoublé",
+          "options": [
+            "redoublé",
+            "redoubler",
+            "redoublait"
+          ],
+          "why": "u75-l1-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u75-l1-v1",
+          "kind": "table",
+          "title": "L'école en France",
+          "caption": "From nursery school to the bac. School is compulsory from 3 to 16.",
+          "head": [
+            "École",
+            "Âge",
+            "Classes"
+          ],
+          "rows": [
+            [
+              "l'école maternelle",
+              "3–6 ans",
+              "petite, moyenne, grande section"
+            ],
+            [
+              "l'école élémentaire",
+              "6–11 ans",
+              "CP, CE1, CE2, CM1, CM2"
+            ],
+            [
+              "le collège",
+              "11–15 ans",
+              "sixième → troisième (le brevet)"
+            ],
+            [
+              "le lycée",
+              "15–18 ans",
+              "seconde, première, terminale (le bac)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u75-l2",
+      "title": "Equality",
+      "goal": "I can talk about inequality and discrimination, and nuance a claim with evidence.",
+      "notes": [
+        {
+          "id": "u75-l2-n1",
+          "title": "Nuancing a claim",
+          "body": "**Force est de constater que** (*one has to admit that*) introduces a fact nobody can deny, often an uncomfortable one. **Il n'en reste pas moins que** (*the fact remains that*) keeps your point even after you have admitted something. They work well after **certes**: *Certes, la loi a progressé. Il n'en reste pas moins que…*",
+          "examples": [
+            {
+              "fr": "Force est de constater que les femmes restent moins bien payées que les hommes.",
+              "en": "One has to admit that women are still paid less than men."
+            },
+            {
+              "fr": "Certes, la loi a progressé. Il n'en reste pas moins que les discriminations persistent.",
+              "en": "Admittedly, the law has moved forward. The fact remains that discrimination persists."
+            },
+            {
+              "fr": "Force est de constater que beaucoup de gares restent difficiles d'accès en fauteuil roulant.",
+              "en": "One has to admit that many stations are still hard to get into in a wheelchair."
+            }
+          ]
+        },
+        {
+          "id": "u75-l2-n2",
+          "title": "Figures as evidence",
+          "body": "Give a proportion with **un sur** + number: *un élève sur dix*, *une personne sur cinq* (the article agrees with the noun). Compare with **l'écart entre… et…** (the gap between… and…). Always say where a figure comes from, and round it honestly with **environ** (about).",
+          "examples": [
+            {
+              "fr": "Selon l'INSEE, à temps de travail égal, l'écart de salaire est d'environ 15 %.",
+              "en": "According to INSEE, for the same working time, the pay gap is about 15%."
+            },
+            {
+              "fr": "L'écart entre les quartiers riches et les quartiers défavorisés ne cesse de grandir.",
+              "en": "The gap between rich and poor neighbourhoods keeps growing."
+            },
+            {
+              "fr": "Dans ce lycée, un élève sur dix vient d'un quartier défavorisé.",
+              "en": "In this lycée, one pupil in ten comes from a poor neighbourhood."
+            }
+          ],
+          "more": "L'INSEE is France's national statistics office: most figures in French newspapers come from it."
+        },
+        {
+          "id": "u75-l2-n3",
+          "title": "Fighting inequality",
+          "body": "**Lutter contre** + noun = to fight against: *lutter contre l'exclusion*. **Revendiquer** = to demand, to claim (a right): *revendiquer l'égalité salariale*. **Être victime de** = to suffer from, to be the victim of. *Une victime* is always feminine, even for a man.",
+          "examples": [
+            {
+              "fr": "Les associations revendiquent l'égalité salariale entre les femmes et les hommes.",
+              "en": "Associations are demanding equal pay for women and men."
+            },
+            {
+              "fr": "La mairie lutte contre l'exclusion des personnes âgées isolées.",
+              "en": "The town hall is fighting the exclusion of isolated elderly people."
+            },
+            {
+              "fr": "Ce candidat a été victime de discrimination à cause de son nom.",
+              "en": "This candidate suffered discrimination because of his name."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u75-l2-w1",
+          "fr": "le sexisme",
+          "en": "sexism",
+          "tip": "Sexiste = sexist."
+        },
+        {
+          "id": "u75-l2-w2",
+          "fr": "l'inégalité",
+          "en": "inequality",
+          "tip": "Feminine. Les inégalités sociales."
+        },
+        {
+          "id": "u75-l2-w3",
+          "fr": "la discrimination à l'embauche",
+          "en": "discrimination in hiring",
+          "tip": "L'embauche = hiring; embaucher = to hire."
+        },
+        {
+          "id": "u75-l2-w4",
+          "fr": "l'écart",
+          "en": "gap, difference",
+          "tip": "Masculine. L'écart de salaire = the pay gap."
+        },
+        {
+          "id": "u75-l2-w5",
+          "fr": "la parité",
+          "en": "parity, equal numbers of women and men",
+          "tip": "Since 2000, a French law requires parity on many election lists."
+        },
+        {
+          "id": "u75-l2-w6",
+          "fr": "le préjugé",
+          "en": "prejudice, preconception",
+          "tip": "Avoir des préjugés sur quelqu'un."
+        },
+        {
+          "id": "u75-l2-w7",
+          "fr": "le stéréotype",
+          "en": "stereotype",
+          "tip": "Two accents: stéréotype."
+        },
+        {
+          "id": "u75-l2-w8",
+          "fr": "le handicap",
+          "en": "disability",
+          "tip": "No elision: le handicap. Une personne en situation de handicap."
+        },
+        {
+          "id": "u75-l2-w9",
+          "fr": "l'accessibilité",
+          "en": "accessibility",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u75-l2-w10",
+          "fr": "défavorisé(e)",
+          "en": "disadvantaged, poor",
+          "tip": "Un quartier défavorisé."
+        },
+        {
+          "id": "u75-l2-w11",
+          "fr": "l'exclusion",
+          "en": "exclusion, social exclusion",
+          "tip": "Feminine. Lutter contre l'exclusion."
+        },
+        {
+          "id": "u75-l2-w12",
+          "fr": "revendiquer",
+          "en": "to demand, to claim",
+          "tip": "Une revendication = a demand."
+        },
+        {
+          "id": "u75-l2-w13",
+          "fr": "lutter contre",
+          "en": "to fight against",
+          "tip": "La lutte contre les discriminations."
+        },
+        {
+          "id": "u75-l2-w14",
+          "fr": "le plafond de verre",
+          "en": "glass ceiling",
+          "tip": "The invisible barrier that keeps women out of top jobs."
+        },
+        {
+          "id": "u75-l2-w15",
+          "fr": "l'égalité salariale",
+          "en": "equal pay",
+          "tip": "Feminine. Le salaire → salarial(e)."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u75-l2-s1",
+          "fr": "Force est de constater que les femmes restent moins bien payées que les hommes.",
+          "en": "One has to admit that women are still paid less than men.",
+          "note": "u75-l2-n1"
+        },
+        {
+          "id": "u75-l2-s2",
+          "fr": "Certes, la loi a progressé. Il n'en reste pas moins que les discriminations persistent.",
+          "en": "Admittedly, the law has moved forward. The fact remains that discrimination persists.",
+          "note": "u75-l2-n1"
+        },
+        {
+          "id": "u75-l2-s3",
+          "fr": "Force est de constater que peu de femmes dirigent de grandes entreprises : c'est le plafond de verre.",
+          "en": "One has to admit that few women run big companies: that's the glass ceiling.",
+          "note": "u75-l2-n1"
+        },
+        {
+          "id": "u75-l2-s4",
+          "fr": "Selon l'INSEE, à temps de travail égal, l'écart de salaire est d'environ 15 %.",
+          "en": "According to INSEE, for the same working time, the pay gap is about 15%.",
+          "note": "u75-l2-n2"
+        },
+        {
+          "id": "u75-l2-s5",
+          "fr": "L'écart entre les quartiers riches et les quartiers défavorisés ne cesse de grandir.",
+          "en": "The gap between rich and poor neighbourhoods keeps growing.",
+          "note": "u75-l2-n2"
+        },
+        {
+          "id": "u75-l2-s6",
+          "fr": "Au conseil municipal de Vallonsec, la parité est respectée.",
+          "en": "On the Vallonsec town council, there are as many women as men."
+        },
+        {
+          "id": "u75-l2-s7",
+          "fr": "Les préjugés sur les jeunes des banlieues ont la vie dure.",
+          "en": "Prejudices about young people from the suburbs die hard."
+        },
+        {
+          "id": "u75-l2-s8",
+          "fr": "Le stéréotype selon lequel les filles seraient nulles en maths relève du sexisme.",
+          "en": "The stereotype that girls are bad at maths is a form of sexism."
+        },
+        {
+          "id": "u75-l2-s9",
+          "fr": "Une loi de 2005 a fait de l'accessibilité des lieux publics une obligation.",
+          "en": "A 2005 law made the accessibility of public places compulsory."
+        },
+        {
+          "id": "u75-l2-s10",
+          "fr": "Les associations revendiquent l'égalité salariale entre les femmes et les hommes.",
+          "en": "Associations are demanding equal pay for women and men.",
+          "note": "u75-l2-n3"
+        },
+        {
+          "id": "u75-l2-s11",
+          "fr": "La mairie lutte contre l'exclusion des personnes âgées isolées.",
+          "en": "The town hall is fighting the exclusion of isolated elderly people.",
+          "note": "u75-l2-n3"
+        },
+        {
+          "id": "u75-l2-s12",
+          "fr": "Refuser un candidat à cause de son nom, c'est de la discrimination à l'embauche.",
+          "en": "Turning down a candidate because of their name is discrimination in hiring.",
+          "note": "u75-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u75-l2-g1",
+          "prompt": "___ de constater que l'écart reste important.",
+          "en": "One has to admit that the gap is still large.",
+          "answer": "Force est",
+          "options": [
+            "Force est",
+            "Il force",
+            "La force"
+          ],
+          "why": "u75-l2-n1"
+        },
+        {
+          "id": "u75-l2-g2",
+          "prompt": "Il n'en reste pas ___ que les discriminations persistent.",
+          "en": "The fact remains that discrimination persists.",
+          "answer": "moins",
+          "options": [
+            "moins",
+            "plus",
+            "mois"
+          ],
+          "why": "u75-l2-n1"
+        },
+        {
+          "id": "u75-l2-g3",
+          "prompt": "Certes, la situation s'améliore. Il n'en ___ pas moins que l'écart existe.",
+          "en": "Admittedly, things are improving. The fact remains that the gap exists.",
+          "answer": "reste",
+          "options": [
+            "reste",
+            "restent",
+            "rester"
+          ],
+          "why": "u75-l2-n1"
+        },
+        {
+          "id": "u75-l2-g4",
+          "prompt": "Dans ce lycée, un élève ___ dix vient d'un quartier défavorisé.",
+          "en": "In this lycée, one pupil in ten comes from a poor neighbourhood.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "de",
+            "pour"
+          ],
+          "why": "u75-l2-n2"
+        },
+        {
+          "id": "u75-l2-g5",
+          "prompt": "La mairie lutte ___ l'exclusion.",
+          "en": "The town hall is fighting exclusion.",
+          "answer": "contre",
+          "options": [
+            "contre",
+            "à",
+            "de"
+          ],
+          "why": "u75-l2-n3"
+        },
+        {
+          "id": "u75-l2-g6",
+          "prompt": "Il a été ___ de préjugés à cause de son accent.",
+          "en": "He suffered prejudice because of his accent.",
+          "answer": "victime",
+          "options": [
+            "victime",
+            "victimes",
+            "victimé"
+          ],
+          "why": "u75-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u75-l2-v1",
+          "kind": "bars",
+          "title": "Women's pay gap in France",
+          "unit": "% less than men",
+          "caption": "Real figures from INSEE for the private sector in 2022, rounded. The gap shrinks as you compare like with like, but it doesn't disappear.",
+          "items": [
+            {
+              "label": "Overall (all working times)",
+              "value": 24
+            },
+            {
+              "label": "Same working time",
+              "value": 15
+            },
+            {
+              "label": "Comparable job",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u75-l3",
+      "title": "Housing",
+      "goal": "I can describe housing problems with figures and propose solutions formally.",
+      "notes": [
+        {
+          "id": "u75-l3-n1",
+          "title": "Proposing solutions",
+          "body": "Make a proposal with weight. **Il faudrait que** + subjunctive: *il faudrait que l'État construise davantage*. **Il serait souhaitable que** + subjunctive, or **de** + infinitive: a formal *it would be desirable*. **Il conviendrait de** + infinitive (the conditional of *il convient de*): a very formal *it would be advisable to*, typical of reports. To say what the solution fixes, use **remédier à**: *remédier au mal-logement*.",
+          "examples": [
+            {
+              "fr": "Il faudrait que l'État construise davantage de logements sociaux.",
+              "en": "The state ought to build more social housing."
+            },
+            {
+              "fr": "Il serait souhaitable que les loyers soient mieux encadrés.",
+              "en": "It would be desirable for rents to be better regulated."
+            },
+            {
+              "fr": "Il conviendrait de remédier d'abord au problème des logements insalubres.",
+              "en": "It would be advisable to deal first with the problem of substandard housing."
+            }
+          ]
+        },
+        {
+          "id": "u75-l3-n2",
+          "title": "A problem in figures: toucher, concerner",
+          "body": "**Toucher** and **concerner** say who a problem affects: *le mal-logement touche environ quatre millions de personnes*. Keep your figures honest with **près de** (nearly), **plus de** (more than) and **environ** (about). Say *plus de la moitié*, never \"plus que la moitié\".",
+          "examples": [
+            {
+              "fr": "Selon les associations, le mal-logement touche environ quatre millions de personnes en France.",
+              "en": "According to charities, poor housing affects about four million people in France."
+            },
+            {
+              "fr": "À Vallonsec, plus de la moitié des habitants sont locataires.",
+              "en": "In Vallonsec, more than half the inhabitants are tenants."
+            },
+            {
+              "fr": "La précarité concerne aussi des personnes qui ont un travail.",
+              "en": "Insecurity also affects people who have a job."
+            }
+          ],
+          "more": "La trêve hivernale, the winter truce, runs from 1 November to 31 March: in principle, no tenant can be evicted during that time."
+        }
+      ],
+      "words": [
+        {
+          "id": "u75-l3-w1",
+          "fr": "se loger",
+          "en": "to find somewhere to live",
+          "tip": "Se loger à Paris coûte cher."
+        },
+        {
+          "id": "u75-l3-w2",
+          "fr": "le locataire / la locataire",
+          "en": "tenant",
+          "tip": "The owner is le or la propriétaire."
+        },
+        {
+          "id": "u75-l3-w3",
+          "fr": "le logement social",
+          "en": "social housing",
+          "tip": "Often called un HLM (habitation à loyer modéré)."
+        },
+        {
+          "id": "u75-l3-w4",
+          "fr": "le sans-abri / la sans-abri",
+          "en": "homeless person",
+          "tip": "Invariable: des sans-abri."
+        },
+        {
+          "id": "u75-l3-w5",
+          "fr": "le mal-logement",
+          "en": "poor housing, inadequate housing",
+          "tip": "Être mal logé = to live in poor housing."
+        },
+        {
+          "id": "u75-l3-w6",
+          "fr": "insalubre",
+          "en": "unfit to live in, substandard",
+          "tip": "Un logement insalubre: damp, unsafe, unhealthy."
+        },
+        {
+          "id": "u75-l3-w7",
+          "fr": "l'expulsion",
+          "en": "eviction",
+          "tip": "Feminine. Expulser un locataire."
+        },
+        {
+          "id": "u75-l3-w8",
+          "fr": "la trêve hivernale",
+          "en": "winter truce (no evictions)",
+          "tip": "From 1 November to 31 March."
+        },
+        {
+          "id": "u75-l3-w9",
+          "fr": "le marché immobilier",
+          "en": "housing market, property market",
+          "tip": "Immobilier = property, real estate."
+        },
+        {
+          "id": "u75-l3-w10",
+          "fr": "la flambée des prix",
+          "en": "soaring prices",
+          "tip": "Flamber = to blaze."
+        },
+        {
+          "id": "u75-l3-w11",
+          "fr": "accéder à la propriété",
+          "en": "to become a home owner",
+          "tip": "Formal: accéder à = to gain access to."
+        },
+        {
+          "id": "u75-l3-w12",
+          "fr": "l'emprunt",
+          "en": "loan",
+          "tip": "Masculine. Faire un emprunt; emprunter = to borrow."
+        },
+        {
+          "id": "u75-l3-w13",
+          "fr": "la précarité",
+          "en": "insecurity, precariousness",
+          "tip": "Précaire = insecure, unstable."
+        },
+        {
+          "id": "u75-l3-w14",
+          "fr": "il serait souhaitable que",
+          "en": "it would be desirable that",
+          "tip": "Followed by the subjunctive."
+        },
+        {
+          "id": "u75-l3-w15",
+          "fr": "remédier à",
+          "en": "to remedy, to put right",
+          "tip": "Remédier à un problème = to fix it."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u75-l3-s1",
+          "fr": "Il faudrait que l'État construise davantage de logements sociaux.",
+          "en": "The state ought to build more social housing.",
+          "note": "u75-l3-n1"
+        },
+        {
+          "id": "u75-l3-s2",
+          "fr": "Il serait souhaitable que les loyers soient mieux encadrés.",
+          "en": "It would be desirable for rents to be better regulated.",
+          "note": "u75-l3-n1"
+        },
+        {
+          "id": "u75-l3-s3",
+          "fr": "Il conviendrait de remédier d'abord au problème des logements insalubres.",
+          "en": "It would be advisable to deal first with the problem of substandard housing.",
+          "note": "u75-l3-n1"
+        },
+        {
+          "id": "u75-l3-s4",
+          "fr": "Selon les associations, le mal-logement touche environ quatre millions de personnes en France.",
+          "en": "According to charities, poor housing affects about four million people in France.",
+          "note": "u75-l3-n2"
+        },
+        {
+          "id": "u75-l3-s5",
+          "fr": "À Vallonsec, plus de la moitié des habitants sont locataires.",
+          "en": "In Vallonsec, more than half the inhabitants are tenants.",
+          "note": "u75-l3-n2"
+        },
+        {
+          "id": "u75-l3-s6",
+          "fr": "La précarité concerne aussi des personnes qui ont un travail.",
+          "en": "Insecurity also affects people who have a job.",
+          "note": "u75-l3-n2"
+        },
+        {
+          "id": "u75-l3-s7",
+          "fr": "Pendant la trêve hivernale, en principe, aucun locataire ne peut être expulsé.",
+          "en": "During the winter truce, in principle, no tenant can be evicted.",
+          "note": "u75-l3-n2"
+        },
+        {
+          "id": "u75-l3-s8",
+          "fr": "Avec la flambée des prix, beaucoup de jeunes n'arrivent plus à se loger.",
+          "en": "With soaring prices, many young people can no longer find somewhere to live."
+        },
+        {
+          "id": "u75-l3-s9",
+          "fr": "Le marché immobilier est très tendu dans les grandes villes.",
+          "en": "The housing market is very tight in big cities."
+        },
+        {
+          "id": "u75-l3-s10",
+          "fr": "Léa et Hugo ont fait un emprunt pour accéder à la propriété.",
+          "en": "Léa and Hugo took out a loan to buy their own home."
+        },
+        {
+          "id": "u75-l3-s11",
+          "fr": "Le nombre de sans-abri a augmenté, ce qui inquiète les associations.",
+          "en": "The number of homeless people has risen, which worries charities."
+        },
+        {
+          "id": "u75-l3-s12",
+          "fr": "Une expulsion sans solution de relogement est un drame pour une famille.",
+          "en": "An eviction with no rehousing is a tragedy for a family."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u75-l3-g1",
+          "prompt": "Il faudrait que l'État ___ plus de logements.",
+          "en": "The state ought to build more housing.",
+          "answer": "construise",
+          "options": [
+            "construise",
+            "construit",
+            "construire"
+          ],
+          "why": "u75-l3-n1"
+        },
+        {
+          "id": "u75-l3-g2",
+          "prompt": "Il serait souhaitable que les loyers ___ mieux encadrés.",
+          "en": "It would be desirable for rents to be better regulated.",
+          "answer": "soient",
+          "options": [
+            "soient",
+            "sont",
+            "seront"
+          ],
+          "why": "u75-l3-n1"
+        },
+        {
+          "id": "u75-l3-g3",
+          "prompt": "Il conviendrait ___ rénover ces logements.",
+          "en": "It would be advisable to renovate this housing.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "à"
+          ],
+          "why": "u75-l3-n1"
+        },
+        {
+          "id": "u75-l3-g4",
+          "prompt": "Le mal-logement ___ environ quatre millions de personnes.",
+          "en": "Poor housing affects about four million people.",
+          "answer": "touche",
+          "options": [
+            "touche",
+            "touchent",
+            "concerné"
+          ],
+          "why": "u75-l3-n2"
+        },
+        {
+          "id": "u75-l3-g5",
+          "prompt": "Plus ___ la moitié des habitants sont locataires.",
+          "en": "More than half the inhabitants are tenants.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "du"
+          ],
+          "why": "u75-l3-n2"
+        },
+        {
+          "id": "u75-l3-g6",
+          "prompt": "Pendant la trêve ___, on ne peut pas expulser un locataire.",
+          "en": "During the winter truce, you can't evict a tenant.",
+          "answer": "hivernale",
+          "options": [
+            "hivernale",
+            "hivernal",
+            "hivernales"
+          ],
+          "why": "u75-l3-n2"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u75-l3-r1",
+          "kind": "culture",
+          "title": "La trêve hivernale",
+          "source": "Written for the course",
+          "intro": "Every winter, French tenants who can't pay their rent get a few months' protection. Where does this rule come from?",
+          "lines": [
+            {
+              "fr": "En France, du 1er novembre au 31 mars, un propriétaire ne peut pas, en principe, faire expulser son locataire, même si celui-ci ne paie plus son loyer.",
+              "en": "In France, from 1 November to 31 March, a landlord cannot, in principle, have a tenant evicted, even if the tenant has stopped paying the rent."
+            },
+            {
+              "fr": "C'est ce qu'on appelle la trêve hivernale.",
+              "en": "This is what is called the winter truce."
+            },
+            {
+              "fr": "Elle a été créée par une loi de 1956, après l'hiver 1954, particulièrement rigoureux, pendant lequel des sans-abri sont morts de froid dans les rues de Paris.",
+              "en": "It was created by a 1956 law, after the winter of 1954, which was especially harsh and during which homeless people froze to death in the streets of Paris."
+            },
+            {
+              "fr": "Pendant cette période, les fournisseurs n'ont pas non plus le droit de couper le gaz ou le chauffage d'un logement pour une facture impayée.",
+              "en": "During this period, suppliers are not allowed to cut off a home's gas or heating over an unpaid bill either."
+            },
+            {
+              "fr": "Mais la trêve ne règle pas tout : au printemps, les expulsions reprennent.",
+              "en": "But the truce doesn't solve everything: in spring, evictions start again."
+            },
+            {
+              "fr": "C'est pourquoi les associations demandent des solutions durables plutôt qu'une simple pause.",
+              "en": "That's why charities are asking for lasting solutions rather than a mere pause."
+            }
+          ],
+          "questions": [
+            {
+              "q": "When does the winter truce run?",
+              "options": [
+                "From 1 November to 31 March",
+                "From 1 December to 28 February",
+                "All year round for families"
+              ],
+              "answer": "From 1 November to 31 March"
+            },
+            {
+              "q": "What led to the 1956 law?",
+              "options": [
+                "A very harsh winter in 1954",
+                "A strike by tenants",
+                "A European directive"
+              ],
+              "answer": "A very harsh winter in 1954"
+            },
+            {
+              "q": "What do charities ask for?",
+              "options": [
+                "Lasting solutions, not just a pause",
+                "A longer winter holiday",
+                "Cheaper gas"
+              ],
+              "answer": "Lasting solutions, not just a pause"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u75-l4",
+      "title": "Cities",
+      "goal": "I can compare life in the city and in the country and make a stronger point with d'autant plus que.",
+      "notes": [
+        {
+          "id": "u75-l4-n1",
+          "title": "Plus…, plus…: the more…, the more…",
+          "body": "**Plus** + clause, **plus** + clause: *plus une ville est grande, plus les loyers sont chers*. Mix with **moins**: *plus on s'éloigne du centre, moins il y a de commerces*. There is no *le* and no *que*: never \"le plus… le plus\".",
+          "examples": [
+            {
+              "fr": "Plus une ville est grande, plus les loyers sont chers.",
+              "en": "The bigger a city is, the more expensive the rents are."
+            },
+            {
+              "fr": "Plus on s'éloigne du centre, moins il y a de transports en commun.",
+              "en": "The further you get from the centre, the less public transport there is."
+            },
+            {
+              "fr": "Moins il y a d'espaces verts, plus il fait chaud en été.",
+              "en": "The fewer green spaces there are, the hotter it gets in summer."
+            }
+          ]
+        },
+        {
+          "id": "u75-l4-n2",
+          "title": "D'autant plus que: all the more since",
+          "body": "**D'autant plus que** adds a reason that makes your point stronger: *les jeunes partent, d'autant plus qu'il n'y a plus d'école*. You can also put an adjective inside: **d'autant plus** + adjective + **que** (*c'est d'autant plus grave que…* = it's all the more serious since…).",
+          "examples": [
+            {
+              "fr": "Les jeunes quittent le village, d'autant plus qu'il n'y a plus d'école.",
+              "en": "Young people are leaving the village, all the more since there's no school any more."
+            },
+            {
+              "fr": "La zone piétonne est appréciée, d'autant plus que les commerces y sont nombreux.",
+              "en": "The pedestrian area is popular, all the more since there are lots of shops there."
+            },
+            {
+              "fr": "La situation est d'autant plus grave que la population vieillit.",
+              "en": "The situation is all the more serious since the population is ageing."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u75-l4-w1",
+          "fr": "la métropole",
+          "en": "big city, metropolis",
+          "tip": "Also the official name of large city groups: la Métropole de Lyon."
+        },
+        {
+          "id": "u75-l4-w2",
+          "fr": "l'urbanisme",
+          "en": "town planning",
+          "tip": "Masculine. Un urbaniste = a town planner."
+        },
+        {
+          "id": "u75-l4-w3",
+          "fr": "l'étalement urbain",
+          "en": "urban sprawl",
+          "tip": "S'étaler = to spread out."
+        },
+        {
+          "id": "u75-l4-w4",
+          "fr": "la périphérie",
+          "en": "outskirts",
+          "tip": "À la périphérie de la ville."
+        },
+        {
+          "id": "u75-l4-w5",
+          "fr": "l'espace vert",
+          "en": "green space, park",
+          "tip": "Masculine: un espace vert."
+        },
+        {
+          "id": "u75-l4-w6",
+          "fr": "la zone piétonne",
+          "en": "pedestrian area",
+          "tip": "Piéton, piétonne = pedestrian."
+        },
+        {
+          "id": "u75-l4-w7",
+          "fr": "la mixité sociale",
+          "en": "social mix",
+          "tip": "People of all backgrounds living side by side."
+        },
+        {
+          "id": "u75-l4-w8",
+          "fr": "l'embourgeoisement",
+          "en": "gentrification",
+          "tip": "Masculine. From le bourgeois. Also: la gentrification."
+        },
+        {
+          "id": "u75-l4-w9",
+          "fr": "l'exode rural",
+          "en": "rural exodus",
+          "tip": "Masculine: people leaving the countryside for towns."
+        },
+        {
+          "id": "u75-l4-w10",
+          "fr": "la désertification",
+          "en": "emptying (of a region), depopulation",
+          "tip": "Also: desertification, in the climate sense."
+        },
+        {
+          "id": "u75-l4-w11",
+          "fr": "densément peuplé(e)",
+          "en": "densely populated",
+          "tip": "Peuplé, from le peuple."
+        },
+        {
+          "id": "u75-l4-w12",
+          "fr": "réaménager",
+          "en": "to redevelop, to redesign",
+          "tip": "Réaménager une place, un quartier."
+        },
+        {
+          "id": "u75-l4-w13",
+          "fr": "le cadre de vie",
+          "en": "living environment, surroundings",
+          "tip": "Améliorer le cadre de vie."
+        },
+        {
+          "id": "u75-l4-w14",
+          "fr": "la population",
+          "en": "population",
+          "tip": "La population vieillit = the population is ageing."
+        },
+        {
+          "id": "u75-l4-w15",
+          "fr": "d'autant plus que",
+          "en": "all the more since",
+          "tip": "Adds a reason that strengthens your point."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u75-l4-s1",
+          "fr": "Plus une ville est grande, plus les loyers sont chers.",
+          "en": "The bigger a city is, the more expensive the rents are.",
+          "note": "u75-l4-n1"
+        },
+        {
+          "id": "u75-l4-s2",
+          "fr": "Plus on s'éloigne du centre, moins il y a de transports en commun.",
+          "en": "The further you get from the centre, the less public transport there is.",
+          "note": "u75-l4-n1"
+        },
+        {
+          "id": "u75-l4-s3",
+          "fr": "Moins il y a d'espaces verts, plus il fait chaud en été.",
+          "en": "The fewer green spaces there are, the hotter it gets in summer.",
+          "note": "u75-l4-n1"
+        },
+        {
+          "id": "u75-l4-s4",
+          "fr": "Les jeunes quittent le village, d'autant plus qu'il n'y a plus d'école.",
+          "en": "Young people are leaving the village, all the more since there's no school any more.",
+          "note": "u75-l4-n2"
+        },
+        {
+          "id": "u75-l4-s5",
+          "fr": "La zone piétonne est appréciée, d'autant plus que les commerces y sont nombreux.",
+          "en": "The pedestrian area is popular, all the more since there are lots of shops there.",
+          "note": "u75-l4-n2"
+        },
+        {
+          "id": "u75-l4-s6",
+          "fr": "La situation est d'autant plus grave que la population vieillit.",
+          "en": "The situation is all the more serious since the population is ageing.",
+          "note": "u75-l4-n2"
+        },
+        {
+          "id": "u75-l4-s7",
+          "fr": "L'étalement urbain grignote les terres agricoles à la périphérie des métropoles.",
+          "en": "Urban sprawl is eating into farmland on the outskirts of big cities."
+        },
+        {
+          "id": "u75-l4-s8",
+          "fr": "Au XIXe siècle, l'exode rural a vidé les campagnes au profit des villes.",
+          "en": "In the 19th century, the rural exodus emptied the countryside in favour of the towns."
+        },
+        {
+          "id": "u75-l4-s9",
+          "fr": "Dans certaines régions, la désertification touche aussi les commerces et les services publics.",
+          "en": "In some regions, depopulation also affects shops and public services."
+        },
+        {
+          "id": "u75-l4-s10",
+          "fr": "L'embourgeoisement de ce quartier menace la mixité sociale.",
+          "en": "The gentrification of this neighbourhood threatens its social mix."
+        },
+        {
+          "id": "u75-l4-s11",
+          "fr": "Le service d'urbanisme veut réaménager la place pour améliorer le cadre de vie.",
+          "en": "The town planning department wants to redesign the square to improve the living environment."
+        },
+        {
+          "id": "u75-l4-s12",
+          "fr": "Paris est l'une des villes les plus densément peuplées d'Europe.",
+          "en": "Paris is one of the most densely populated cities in Europe."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u75-l4-g1",
+          "prompt": "___ une ville est grande, plus les loyers sont chers.",
+          "en": "The bigger a city is, the more expensive the rents are.",
+          "answer": "Plus",
+          "options": [
+            "Plus",
+            "Le plus",
+            "Plus que"
+          ],
+          "why": "u75-l4-n1"
+        },
+        {
+          "id": "u75-l4-g2",
+          "prompt": "Plus on s'éloigne du centre, ___ il y a de commerces.",
+          "en": "The further you get from the centre, the fewer shops there are.",
+          "answer": "moins",
+          "options": [
+            "moins",
+            "le moins",
+            "moins que"
+          ],
+          "why": "u75-l4-n1"
+        },
+        {
+          "id": "u75-l4-g3",
+          "prompt": "Plus il y a d'espaces verts, ___ il fait chaud en été.",
+          "en": "The more green spaces there are, the cooler it is in summer.",
+          "answer": "moins",
+          "options": [
+            "moins",
+            "le moins",
+            "moins que"
+          ],
+          "why": "u75-l4-n1"
+        },
+        {
+          "id": "u75-l4-g4",
+          "prompt": "Ils partent, d'autant ___ qu'il n'y a plus d'école.",
+          "en": "They're leaving, all the more since there's no school any more.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "autant",
+            "que"
+          ],
+          "why": "u75-l4-n2"
+        },
+        {
+          "id": "u75-l4-g5",
+          "prompt": "La situation est d'autant plus grave ___ la population vieillit.",
+          "en": "The situation is all the more serious since the population is ageing.",
+          "answer": "que",
+          "options": [
+            "que",
+            "car",
+            "parce que"
+          ],
+          "why": "u75-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u75-l4-v1",
+          "kind": "bars",
+          "title": "The five largest cities in France",
+          "unit": "thousand inhabitants",
+          "caption": "Population of the city itself (the commune), rounded, from INSEE figures of the early 2020s. Whole urban areas are far bigger: about 13 million people live in and around Paris.",
+          "items": [
+            {
+              "label": "Paris",
+              "value": 2100
+            },
+            {
+              "label": "Marseille",
+              "value": 870
+            },
+            {
+              "label": "Lyon",
+              "value": 520
+            },
+            {
+              "label": "Toulouse",
+              "value": 500
+            },
+            {
+              "label": "Nice",
+              "value": 350
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u75-l5",
+      "title": "Housing in Paris",
+      "goal": "I can follow a press article on housing in Paris, with its figures, causes and measures.",
+      "notes": [
+        {
+          "id": "u75-l5-n1",
+          "title": "Figures in an article",
+          "body": "Journalists give figures without false precision: **autour de** (around), **plus de / moins de** (more / less than), **une vingtaine** (about twenty), **une dizaine** (about ten). **Il faut compter** + amount = you need to allow, it costs about.",
+          "examples": [
+            {
+              "fr": "À Paris, il faut compter autour de 10 000 euros le mètre carré pour acheter.",
+              "en": "In Paris, you need to allow around 10,000 euros a square metre to buy."
+            },
+            {
+              "fr": "J'ai visité une vingtaine d'appartements en un mois.",
+              "en": "I visited about twenty flats in a month."
+            },
+            {
+              "fr": "Paris a perdu plus de 100 000 habitants en une dizaine d'années.",
+              "en": "Paris has lost more than 100,000 inhabitants in about ten years."
+            }
+          ]
+        },
+        {
+          "id": "u75-l5-n2",
+          "title": "Causes, effects and measures",
+          "body": "An article on a social problem often follows a plan: a story, then **les causes sont multiples**, then the effect, introduced by a punchy **Résultat :**, then **les pouvoirs publics tentent de réagir** (the authorities try to respond), and finally **les avis sont partagés** (opinions are divided).",
+          "examples": [
+            {
+              "fr": "Les causes sont multiples.",
+              "en": "There are many causes."
+            },
+            {
+              "fr": "Résultat : de nombreuses familles quittent la ville.",
+              "en": "The result: many families are leaving the city."
+            },
+            {
+              "fr": "Ces mesures suffiront-elles ? Les avis sont partagés.",
+              "en": "Will these measures be enough? Opinions are divided."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u75-l5-w1",
+          "fr": "le parcours du combattant",
+          "en": "an uphill struggle, an obstacle course",
+          "tip": "Literally 'the soldier's assault course'."
+        },
+        {
+          "id": "u75-l5-w2",
+          "fr": "le mètre carré",
+          "en": "square metre",
+          "tip": "Written m². 10 000 euros le mètre carré."
+        },
+        {
+          "id": "u75-l5-w3",
+          "fr": "le garant / la garante",
+          "en": "guarantor",
+          "tip": "Se porter garant = to act as guarantor."
+        },
+        {
+          "id": "u75-l5-w4",
+          "fr": "rester sur le carreau",
+          "en": "to be left out, to miss out",
+          "tip": "Familiar. Literally 'to stay on the tiles'."
+        },
+        {
+          "id": "u75-l5-w5",
+          "fr": "la chambre de bonne",
+          "en": "maid's room, tiny top-floor room",
+          "tip": "Old servants' rooms under the roofs of Paris buildings."
+        },
+        {
+          "id": "u75-l5-w6",
+          "fr": "la location touristique",
+          "en": "holiday let",
+          "tip": "Une location = a rental."
+        },
+        {
+          "id": "u75-l5-w7",
+          "fr": "rentable",
+          "en": "profitable",
+          "tip": "La rentabilité = profitability."
+        },
+        {
+          "id": "u75-l5-w8",
+          "fr": "l'offre",
+          "en": "supply",
+          "tip": "Feminine. L'offre et la demande = supply and demand."
+        },
+        {
+          "id": "u75-l5-w9",
+          "fr": "les pouvoirs publics",
+          "en": "the authorities",
+          "tip": "Always plural."
+        },
+        {
+          "id": "u75-l5-w10",
+          "fr": "l'encadrement des loyers",
+          "en": "rent control",
+          "tip": "Masculine. Encadrer = to regulate."
+        },
+        {
+          "id": "u75-l5-w11",
+          "fr": "la mesure",
+          "en": "measure, step",
+          "tip": "Prendre des mesures = to take steps."
+        },
+        {
+          "id": "u75-l5-w12",
+          "fr": "partagé(e)",
+          "en": "divided (opinions)",
+          "tip": "Les avis sont partagés = opinions are divided."
+        },
+        {
+          "id": "u75-l5-w13",
+          "fr": "décourager",
+          "en": "to discourage",
+          "tip": "Décourager quelqu'un de faire quelque chose."
+        },
+        {
+          "id": "u75-l5-w14",
+          "fr": "la province",
+          "en": "the provinces (France outside Paris)",
+          "tip": "Vivre en province."
+        },
+        {
+          "id": "u75-l5-w15",
+          "fr": "une vingtaine",
+          "en": "about twenty",
+          "tip": "Also une dizaine (about ten), une trentaine (about thirty)."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u75-l5-s1",
+          "fr": "Pour Inès, trouver un logement à Paris a été un véritable parcours du combattant.",
+          "en": "For Inès, finding a flat in Paris was a real uphill struggle.",
+          "note": "u75-l5-n2"
+        },
+        {
+          "id": "u75-l5-s2",
+          "fr": "À Paris, il faut compter autour de 10 000 euros le mètre carré pour acheter.",
+          "en": "In Paris, you need to allow around 10,000 euros a square metre to buy.",
+          "note": "u75-l5-n1"
+        },
+        {
+          "id": "u75-l5-s3",
+          "fr": "J'ai visité une vingtaine d'appartements en un mois.",
+          "en": "I visited about twenty flats in a month.",
+          "note": "u75-l5-n1"
+        },
+        {
+          "id": "u75-l5-s4",
+          "fr": "La plupart des propriétaires exigent un garant.",
+          "en": "Most landlords demand a guarantor."
+        },
+        {
+          "id": "u75-l5-s5",
+          "fr": "Sans parents capables de se porter garants, beaucoup de jeunes restent sur le carreau.",
+          "en": "Without parents able to act as guarantors, many young people miss out."
+        },
+        {
+          "id": "u75-l5-s6",
+          "fr": "Elle a fini par trouver une chambre de bonne de douze mètres carrés.",
+          "en": "She ended up finding a maid's room of twelve square metres."
+        },
+        {
+          "id": "u75-l5-s7",
+          "fr": "La demande dépasse largement l'offre.",
+          "en": "Demand far exceeds supply.",
+          "note": "u75-l5-n2"
+        },
+        {
+          "id": "u75-l5-s8",
+          "fr": "La location touristique est plus rentable pour les propriétaires.",
+          "en": "Holiday lets are more profitable for landlords.",
+          "note": "u75-l5-n2"
+        },
+        {
+          "id": "u75-l5-s9",
+          "fr": "Résultat : de nombreuses familles partent en banlieue ou en province.",
+          "en": "The result: many families are moving to the suburbs or the provinces.",
+          "note": "u75-l5-n2"
+        },
+        {
+          "id": "u75-l5-s10",
+          "fr": "Depuis 2019, Paris pratique l'encadrement des loyers.",
+          "en": "Since 2019, Paris has had rent control.",
+          "note": "u75-l5-n2"
+        },
+        {
+          "id": "u75-l5-s11",
+          "fr": "Pour certains, cette mesure décourage les propriétaires de louer.",
+          "en": "For some, this measure discourages landlords from renting out.",
+          "note": "u75-l5-n2"
+        },
+        {
+          "id": "u75-l5-s12",
+          "fr": "Ces mesures suffiront-elles ? Les avis sont partagés.",
+          "en": "Will these measures be enough? Opinions are divided.",
+          "note": "u75-l5-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u75-l5-g1",
+          "prompt": "Il faut compter ___ de 10 000 euros le mètre carré.",
+          "en": "You need to allow around 10,000 euros a square metre.",
+          "answer": "autour",
+          "options": [
+            "autour",
+            "environ",
+            "vers"
+          ],
+          "why": "u75-l5-n1"
+        },
+        {
+          "id": "u75-l5-g2",
+          "prompt": "J'ai visité une ___ d'appartements.",
+          "en": "I visited about twenty flats.",
+          "answer": "vingtaine",
+          "options": [
+            "vingtaine",
+            "vingt",
+            "vingtième"
+          ],
+          "why": "u75-l5-n1"
+        },
+        {
+          "id": "u75-l5-g3",
+          "prompt": "Paris a perdu plus ___ 100 000 habitants.",
+          "en": "Paris has lost more than 100,000 inhabitants.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "des"
+          ],
+          "why": "u75-l5-n1"
+        },
+        {
+          "id": "u75-l5-g4",
+          "prompt": "___ : de nombreuses familles quittent la ville.",
+          "en": "The result: many families are leaving the city.",
+          "answer": "Résultat",
+          "options": [
+            "Résultat",
+            "Résulter",
+            "Résulté"
+          ],
+          "why": "u75-l5-n2"
+        },
+        {
+          "id": "u75-l5-g5",
+          "prompt": "Ces mesures suffiront-elles ? Les avis sont ___.",
+          "en": "Will these measures be enough? Opinions are divided.",
+          "answer": "partagés",
+          "options": [
+            "partagés",
+            "partagées",
+            "partager"
+          ],
+          "why": "u75-l5-n2"
+        },
+        {
+          "id": "u75-l5-g6",
+          "prompt": "Cette mesure décourage les propriétaires ___ louer.",
+          "en": "This measure discourages landlords from renting out.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "why": "u75-l5-n2"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u75-l5-r1",
+          "kind": "article",
+          "title": "Se loger à Paris : le parcours du combattant",
+          "source": "Written for the course",
+          "intro": "Inès, who grew up in Vallonsec, has just moved to Paris for her first job. In L'Écho de Vallonsec, Plume tells her story and looks at the causes behind it. Notice the plan: a story, the causes, the effects, the measures, the debate.",
+          "lines": [
+            {
+              "fr": "Inès a vingt-quatre ans et un premier emploi dans une agence de communication parisienne.",
+              "en": "Inès is twenty-four and has her first job in a communications agency in Paris."
+            },
+            {
+              "fr": "Pour la jeune femme, originaire de Vallonsec, trouver un logement a été un véritable parcours du combattant.",
+              "en": "For the young woman, who comes from Vallonsec, finding somewhere to live was a real uphill struggle."
+            },
+            {
+              "fr": "« J'ai visité une vingtaine d'appartements en un mois. À chaque visite, il y avait trente candidats devant la porte ! »",
+              "en": "'I visited about twenty flats in a month. At every viewing, there were thirty applicants at the door!'"
+            },
+            {
+              "fr": "Son cas n'a rien d'exceptionnel.",
+              "en": "Her case is nothing unusual."
+            },
+            {
+              "fr": "À Paris, il faut compter autour de 10 000 euros le mètre carré pour acheter, et les loyers sont les plus élevés de France.",
+              "en": "In Paris, you need to allow around 10,000 euros a square metre to buy, and rents are the highest in France."
+            },
+            {
+              "fr": "La plupart des propriétaires exigent des revenus égaux à trois fois le loyer, ainsi qu'un garant.",
+              "en": "Most landlords demand an income of three times the rent, as well as a guarantor."
+            },
+            {
+              "fr": "Sans parents capables de se porter garants, beaucoup de jeunes restent sur le carreau.",
+              "en": "Without parents able to act as guarantors, many young people miss out."
+            },
+            {
+              "fr": "Inès a fini par trouver une chambre de bonne de douze mètres carrés, au sixième étage sans ascenseur.",
+              "en": "Inès ended up finding a maid's room of twelve square metres, on the sixth floor with no lift."
+            },
+            {
+              "fr": "« Les toilettes sont sur le palier, mais la vue sur les toits est magnifique », dit-elle en riant.",
+              "en": "'The toilet is on the landing, but the view over the rooftops is wonderful,' she says, laughing."
+            },
+            {
+              "fr": "Comment en est-on arrivé là ? Les causes sont multiples.",
+              "en": "How did things get to this point? There are many causes."
+            },
+            {
+              "fr": "D'abord, la demande dépasse largement l'offre : la capitale attire étudiants et jeunes actifs, alors que les terrains à bâtir sont rares.",
+              "en": "First, demand far exceeds supply: the capital attracts students and young workers, while building land is scarce."
+            },
+            {
+              "fr": "Ensuite, une partie des appartements est réservée à la location touristique, plus rentable pour les propriétaires.",
+              "en": "Next, some of the flats are kept for holiday lets, which are more profitable for landlords."
+            },
+            {
+              "fr": "Résultat : de nombreuses familles partent en banlieue ou en province, et Paris a perdu plus de 100 000 habitants en une dizaine d'années.",
+              "en": "The result: many families are moving to the suburbs or the provinces, and Paris has lost more than 100,000 inhabitants in about ten years."
+            },
+            {
+              "fr": "Les pouvoirs publics tentent de réagir.",
+              "en": "The authorities are trying to respond."
+            },
+            {
+              "fr": "Depuis 2019, la ville pratique l'encadrement des loyers : selon le quartier et la taille du logement, un propriétaire ne peut pas dépasser un certain plafond.",
+              "en": "Since 2019, the city has had rent control: depending on the area and the size of the flat, a landlord cannot go above a certain ceiling."
+            },
+            {
+              "fr": "La location touristique est limitée à un certain nombre de nuits par an, et la mairie rachète des immeubles pour créer des logements sociaux.",
+              "en": "Holiday lets are limited to a certain number of nights a year, and the city buys up buildings to create social housing."
+            },
+            {
+              "fr": "Par ailleurs, la loi interdit de louer comme logement une pièce de moins de neuf mètres carrés.",
+              "en": "Moreover, the law forbids renting out a room of less than nine square metres as a home."
+            },
+            {
+              "fr": "Ces mesures suffiront-elles ? Les avis sont partagés.",
+              "en": "Will these measures be enough? Opinions are divided."
+            },
+            {
+              "fr": "Pour certains, l'encadrement des loyers décourage les propriétaires de louer ; pour d'autres, il faudrait au contraire construire et rénover bien davantage.",
+              "en": "For some, rent control discourages landlords from renting out; for others, on the contrary, far more should be built and renovated."
+            },
+            {
+              "fr": "Inès, elle, ne regrette rien, même si elle avoue rêver parfois du jardin de ses parents.",
+              "en": "Inès, for her part, has no regrets, even if she admits she sometimes dreams of her parents' garden."
+            }
+          ],
+          "questions": [
+            {
+              "q": "How many flats did Inès visit?",
+              "options": [
+                "About twenty",
+                "About thirty",
+                "Twelve"
+              ],
+              "answer": "About twenty"
+            },
+            {
+              "q": "What do most landlords demand?",
+              "options": [
+                "An income of three times the rent and a guarantor",
+                "Six months' rent in advance",
+                "A job in Paris for at least a year"
+              ],
+              "answer": "An income of three times the rent and a guarantor"
+            },
+            {
+              "q": "Which cause of the crisis does the article give?",
+              "options": [
+                "Demand far exceeds supply",
+                "Too many new buildings",
+                "Rents have gone down"
+              ],
+              "answer": "Demand far exceeds supply"
+            },
+            {
+              "q": "What has Paris had since 2019?",
+              "options": [
+                "Rent control",
+                "A ban on holiday lets",
+                "Free social housing for under-30s"
+              ],
+              "answer": "Rent control"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

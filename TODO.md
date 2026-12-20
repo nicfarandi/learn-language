@@ -18,9 +18,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **B2** (Stage 6)
 
-- [ ] Unit 74: Science and technology
-- [ ] Unit 75: Society
-- [ ] Unit 76: Culture
 - [ ] Unit 77: Politics and citizenship
 - [ ] Unit 78: Health and lifestyle
 - [ ] Unit 79: The francophone world
@@ -94,6 +91,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 76: Culture — cinema, books, painting; La chanson du cinéma and the Nouvelle Vague
+- [x] Unit 75: Society — education, equality, housing, cities; housing in Paris
+- [x] Unit 74: Science and technology — research, cause and effect, AI; computing timeline
 - [x] Unit 73: Work and economy — companies, trends, negotiating, unemployment; salary negotiation
 - [x] Unit 72: Environment — climate, energy, waste, solutions; France's electricity mix
 - [x] Unit 71: Idioms I — body, food, animal and money idioms; where idioms come from
