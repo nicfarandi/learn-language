@@ -834,6 +834,473 @@
           "why": "u15-l4-n2"
         }
       ]
+    },
+    {
+      "id": "u15-l5",
+      "title": "More words: Fabric, fit and returns",
+      "goal": "Say what clothes are made of, talk about their size and fit, and ask to return or exchange something.",
+      "notes": [
+        {
+          "id": "u15-l5-n1",
+          "title": "Made of: en and a material",
+          "body": "To say what something is made of, use **en** and the material, with **no article**: *en coton*, *en laine*, *en cuir*. Say the item first, then **en** and the material: *un pull en laine* (a wool jumper). The word *en* stays the same for every material.",
+          "examples": [
+            {
+              "fr": "Ce pull est en laine.",
+              "en": "This jumper is made of wool."
+            },
+            {
+              "fr": "Cette chemise est en coton, madame.",
+              "en": "This shirt is made of cotton, madam."
+            },
+            {
+              "fr": "Vous avez des chaussures en cuir ?",
+              "en": "Do you have leather shoes?"
+            }
+          ]
+        },
+        {
+          "id": "u15-l5-n2",
+          "title": "Size and fit: taille, pointure, trop",
+          "body": "For clothes, say **la taille** (size). For shoes, say **la pointure** (shoe size). To say that something is too much, put **trop** before the adjective, as in *trop cher*: *trop grand* (too big), *trop petit* (too small), *trop serré* (too tight). Adjectives change for the feminine, so *trop court* becomes *trop courte* with *une jupe*.",
+          "examples": [
+            {
+              "fr": "Quelle pointure, monsieur ?",
+              "en": "What shoe size, sir?"
+            },
+            {
+              "fr": "Ce pantalon est trop serré.",
+              "en": "This pair of trousers is too tight."
+            },
+            {
+              "fr": "Cette veste est trop large.",
+              "en": "This jacket is too loose."
+            }
+          ]
+        },
+        {
+          "id": "u15-l5-n3",
+          "title": "Je veux + infinitive: rendre, échanger, porter",
+          "body": "After **je veux** (I want), use the infinitive, the form of the verb that stops at -er, -re or -ir: *je veux rendre*, *je veux échanger*, *je veux essayer*. To say what you are wearing, use **porter** (to wear), a regular -er verb: *je porte*, *tu portes*, *il porte*.",
+          "examples": [
+            {
+              "fr": "Je veux rendre ce pull, madame.",
+              "en": "I want to return this jumper, madam."
+            },
+            {
+              "fr": "Je veux échanger ce pantalon.",
+              "en": "I want to exchange these trousers."
+            },
+            {
+              "fr": "Je porte un jean bleu.",
+              "en": "I'm wearing blue jeans."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u15-l5-w1",
+          "fr": "la pointure",
+          "en": "shoe size",
+          "tip": "Quelle pointure ? = What shoe size? For clothes, use la taille."
+        },
+        {
+          "id": "u15-l5-w2",
+          "fr": "le coton",
+          "en": "cotton",
+          "tip": "Une chemise en coton = a cotton shirt."
+        },
+        {
+          "id": "u15-l5-w3",
+          "fr": "la laine",
+          "en": "wool",
+          "tip": "Un pull en laine = a wool jumper."
+        },
+        {
+          "id": "u15-l5-w4",
+          "fr": "le cuir",
+          "en": "leather",
+          "tip": "Des chaussures en cuir = leather shoes."
+        },
+        {
+          "id": "u15-l5-w5",
+          "fr": "la cabine",
+          "en": "fitting room",
+          "tip": "Je peux essayer dans la cabine ? = Can I try it on in the fitting room?"
+        },
+        {
+          "id": "u15-l5-w6",
+          "fr": "serré(e)",
+          "en": "tight",
+          "tip": "Feminine: serrée. Trop serré = too tight."
+        },
+        {
+          "id": "u15-l5-w7",
+          "fr": "large",
+          "en": "loose, too wide",
+          "tip": "The same for masculine and feminine."
+        },
+        {
+          "id": "u15-l5-w8",
+          "fr": "long(ue)",
+          "en": "long",
+          "tip": "Une jupe longue = a long skirt."
+        },
+        {
+          "id": "u15-l5-w9",
+          "fr": "court(e)",
+          "en": "short (in length)",
+          "tip": "Un pantalon court = short trousers. Feminine: courte."
+        },
+        {
+          "id": "u15-l5-w10",
+          "fr": "la manche",
+          "en": "sleeve",
+          "tip": "Des manches longues = long sleeves."
+        },
+        {
+          "id": "u15-l5-w11",
+          "fr": "porter",
+          "en": "to wear",
+          "tip": "Je porte un jean = I'm wearing jeans."
+        },
+        {
+          "id": "u15-l5-w12",
+          "fr": "rendre",
+          "en": "to give back, to return",
+          "tip": "Je veux rendre ce pull = I want to return this jumper."
+        },
+        {
+          "id": "u15-l5-w13",
+          "fr": "échanger",
+          "en": "to exchange",
+          "tip": "Je veux échanger ce pantalon = I want to exchange these trousers."
+        },
+        {
+          "id": "u15-l5-w14",
+          "fr": "à la mode",
+          "en": "fashionable",
+          "tip": "Ce chapeau est à la mode = This hat is fashionable."
+        },
+        {
+          "id": "u15-l5-w15",
+          "fr": "la jupe",
+          "en": "skirt"
+        },
+        {
+          "id": "u15-l5-w16",
+          "fr": "le jean",
+          "en": "jeans",
+          "tip": "Un jean = one pair of jeans. Plural: des jeans."
+        },
+        {
+          "id": "u15-l5-w17",
+          "fr": "la veste",
+          "en": "jacket"
+        },
+        {
+          "id": "u15-l5-w18",
+          "fr": "le chapeau",
+          "en": "hat",
+          "tip": "Plural: des chapeaux."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u15-l5-s1",
+          "fr": "Ce pull est en laine.",
+          "en": "This jumper is made of wool.",
+          "note": "u15-l5-n1"
+        },
+        {
+          "id": "u15-l5-s2",
+          "fr": "Cette chemise est en coton, madame.",
+          "en": "This shirt is made of cotton, madam.",
+          "note": "u15-l5-n1"
+        },
+        {
+          "id": "u15-l5-s3",
+          "fr": "Vous avez des chaussures en cuir ?",
+          "en": "Do you have leather shoes?",
+          "note": "u15-l5-n1"
+        },
+        {
+          "id": "u15-l5-s4",
+          "fr": "Quelle pointure, monsieur ?",
+          "en": "What shoe size, sir?",
+          "note": "u15-l5-n2"
+        },
+        {
+          "id": "u15-l5-s5",
+          "fr": "Ce pantalon est trop serré.",
+          "en": "This pair of trousers is too tight.",
+          "note": "u15-l5-n2"
+        },
+        {
+          "id": "u15-l5-s6",
+          "fr": "Cette veste est trop large.",
+          "en": "This jacket is too loose.",
+          "note": "u15-l5-n2"
+        },
+        {
+          "id": "u15-l5-s7",
+          "fr": "Je peux essayer dans la cabine ?",
+          "en": "Can I try it on in the fitting room?"
+        },
+        {
+          "id": "u15-l5-s8",
+          "fr": "Je veux rendre ce pull, madame.",
+          "en": "I want to return this jumper, madam.",
+          "note": "u15-l5-n3"
+        },
+        {
+          "id": "u15-l5-s9",
+          "fr": "Je veux échanger ce pantalon.",
+          "en": "I want to exchange these trousers.",
+          "note": "u15-l5-n3"
+        },
+        {
+          "id": "u15-l5-s10",
+          "fr": "Je porte un jean bleu.",
+          "en": "I'm wearing blue jeans.",
+          "note": "u15-l5-n3"
+        },
+        {
+          "id": "u15-l5-s11",
+          "fr": "Cette jupe est trop longue.",
+          "en": "This skirt is too long.",
+          "note": "u15-l5-n2"
+        },
+        {
+          "id": "u15-l5-s12",
+          "fr": "Ce chapeau est à la mode.",
+          "en": "This hat is fashionable."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u15-l5-g1",
+          "prompt": "Ce pull est ___ laine.",
+          "en": "This jumper is made of wool.",
+          "answer": "en",
+          "options": [
+            "en",
+            "à"
+          ],
+          "why": "u15-l5-n1"
+        },
+        {
+          "id": "u15-l5-g2",
+          "prompt": "Ce pantalon est ___ serré.",
+          "en": "These trousers are too tight.",
+          "answer": "trop",
+          "options": [
+            "trop",
+            "moins"
+          ],
+          "why": "u15-l5-n2"
+        },
+        {
+          "id": "u15-l5-g3",
+          "prompt": "Je veux ___ ce pull, madame.",
+          "en": "I want to return this jumper, madam.",
+          "answer": "rendre",
+          "options": [
+            "rendre",
+            "essayer"
+          ],
+          "why": "u15-l5-n3"
+        },
+        {
+          "id": "u15-l5-g4",
+          "prompt": "Je ___ un jean bleu.",
+          "en": "I'm wearing blue jeans.",
+          "answer": "porte",
+          "options": [
+            "porte",
+            "portes"
+          ],
+          "why": "u15-l5-n3"
+        },
+        {
+          "id": "u15-l5-g5",
+          "prompt": "Quelle ___, monsieur ?",
+          "en": "What shoe size, sir?",
+          "answer": "pointure",
+          "options": [
+            "pointure",
+            "taille"
+          ],
+          "why": "u15-l5-n2"
+        },
+        {
+          "id": "u15-l5-g6",
+          "prompt": "Ce pantalon est trop ___.",
+          "en": "These trousers are too short.",
+          "answer": "court",
+          "options": [
+            "court",
+            "courte"
+          ],
+          "why": "u15-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u15-l5-v1",
+          "kind": "scale",
+          "title": "From too small to too big",
+          "caption": "Read the scale from left to right. Good fit is in the middle.",
+          "from": "trop petit",
+          "to": "trop grand",
+          "items": [
+            {
+              "fr": "trop petit",
+              "en": "too small"
+            },
+            {
+              "fr": "petit",
+              "en": "small"
+            },
+            {
+              "fr": "bien",
+              "en": "a good fit"
+            },
+            {
+              "fr": "grand",
+              "en": "big"
+            },
+            {
+              "fr": "trop grand",
+              "en": "too big"
+            }
+          ]
+        },
+        {
+          "id": "u15-l5-v2",
+          "kind": "table",
+          "title": "Materials: en + material",
+          "caption": "No article after en.",
+          "head": [
+            "English",
+            "French",
+            "Example"
+          ],
+          "rows": [
+            [
+              "cotton",
+              "le coton",
+              "une chemise en coton"
+            ],
+            [
+              "wool",
+              "la laine",
+              "un pull en laine"
+            ],
+            [
+              "leather",
+              "le cuir",
+              "des chaussures en cuir"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u15-l5-r1",
+          "kind": "dialogue",
+          "title": "Returning a jumper",
+          "source": "Written for the course",
+          "intro": "Léa goes back to Capucine's clothes shop with a jumper that does not fit. Read the dialogue, then answer the questions.",
+          "lines": [
+            {
+              "who": "Léa",
+              "fr": "Bonjour, Capucine. Je veux rendre ce pull.",
+              "en": "Hello, Capucine. I want to return this jumper."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Bonjour, Léa ! Il est trop grand ?",
+              "en": "Hello, Léa! Is it too big?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui, il est trop grand. Je veux une petite taille.",
+              "en": "Yes, it's too big. I want a small size."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Voici une petite taille. Tu peux essayer.",
+              "en": "Here is a small size. You can try it on."
+            },
+            {
+              "who": "Léa",
+              "fr": "Je peux essayer dans la cabine ?",
+              "en": "Can I try it on in the fitting room?"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Oui. La cabine est là-bas.",
+              "en": "Yes. The fitting room is over there."
+            },
+            {
+              "who": "Léa",
+              "fr": "Ce pull est trop serré. Je veux une veste bleue, s'il te plaît.",
+              "en": "This jumper is too tight. I want a blue jacket, please."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Voici une veste bleue. Elle est à la mode !",
+              "en": "Here is a blue jacket. It's fashionable!"
+            },
+            {
+              "who": "Léa",
+              "fr": "Elle est très belle. Je peux payer avec la carte ?",
+              "en": "It's very nice. Can I pay by card?"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Oui, avec la carte. Merci, Léa, au revoir !",
+              "en": "Yes, by card. Thank you, Léa, goodbye!"
+            },
+            {
+              "who": "Léa",
+              "fr": "Merci, Capucine ! Au revoir !",
+              "en": "Thank you, Capucine! Goodbye!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why does Léa want to return the jumper?",
+              "options": [
+                "It is too big.",
+                "It is the wrong colour.",
+                "It is too expensive."
+              ],
+              "answer": "It is too big."
+            },
+            {
+              "q": "What does Léa take in the end?",
+              "options": [
+                "A blue jacket.",
+                "A small jumper.",
+                "Nothing."
+              ],
+              "answer": "A blue jacket."
+            },
+            {
+              "q": "How does Léa pay?",
+              "options": [
+                "In cash.",
+                "By card.",
+                "She doesn't pay."
+              ],
+              "answer": "By card."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

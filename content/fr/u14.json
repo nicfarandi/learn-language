@@ -848,6 +848,451 @@
           "why": "u14-l4-n2"
         }
       ]
+    },
+    {
+      "id": "u14-l5",
+      "title": "More words: Making plans",
+      "goal": "Say if you are free or busy, invite a friend, and agree on a time and place to meet.",
+      "notes": [
+        {
+          "id": "u14-l5-n1",
+          "title": "Libre and occupé: free or busy",
+          "body": "**Libre** means *free*, meaning not busy. **Occupé** means *busy*. For a woman, add an *e*: *occupée*. Use *être* (to be) with both: *je suis libre*, *il est occupé*.",
+          "examples": [
+            {
+              "fr": "Samedi, je suis libre.",
+              "en": "On Saturday, I am free."
+            },
+            {
+              "fr": "Mardi, je suis occupé.",
+              "en": "On Tuesday, I am busy."
+            },
+            {
+              "fr": "Léa est occupée le matin.",
+              "en": "Léa is busy in the morning."
+            }
+          ]
+        },
+        {
+          "id": "u14-l5-n2",
+          "title": "Sortir: to go out",
+          "body": "**Sortir** means *to go out*. It is irregular: *je sors*, *tu sors*, *il sort*, *nous sortons*, *vous sortez*, *ils sortent*. The *s* in *sors* is silent. Put a second verb after *vouloir* to say what you want to do: *je veux sortir*.",
+          "examples": [
+            {
+              "fr": "Je veux sortir ce soir.",
+              "en": "I want to go out tonight."
+            },
+            {
+              "fr": "Nous sortons demain.",
+              "en": "We go out tomorrow."
+            },
+            {
+              "fr": "Tu sors avec Hugo, Léa ?",
+              "en": "Are you going out with Hugo, Léa?"
+            }
+          ]
+        },
+        {
+          "id": "u14-l5-n3",
+          "title": "Invite, accept and meet",
+          "body": "To invite someone, say **Ça te dit de + verb ?** (Would you like to…?). Say yes with **avec plaisir** (with pleasure). To agree on a meeting, say **on se retrouve** (we'll meet) with a place and a time.",
+          "examples": [
+            {
+              "fr": "Ça te dit de jouer au football ?",
+              "en": "Would you like to play football?"
+            },
+            {
+              "fr": "Oui, avec plaisir !",
+              "en": "Yes, with pleasure!"
+            },
+            {
+              "fr": "On se retrouve au parc, à deux heures.",
+              "en": "We'll meet at the park, at two o'clock."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u14-l5-w1",
+          "fr": "libre",
+          "en": "free (not busy)",
+          "tip": "Je suis libre = I am free."
+        },
+        {
+          "id": "u14-l5-w2",
+          "fr": "occupé(e)",
+          "en": "busy",
+          "tip": "Occupé for a man, occupée for a woman."
+        },
+        {
+          "id": "u14-l5-w3",
+          "fr": "sortir",
+          "en": "to go out",
+          "tip": "Je sors, nous sortons."
+        },
+        {
+          "id": "u14-l5-w4",
+          "fr": "retrouver",
+          "en": "to meet (at a set place)",
+          "tip": "On se retrouve = we'll meet."
+        },
+        {
+          "id": "u14-l5-w5",
+          "fr": "proposer",
+          "en": "to suggest",
+          "tip": "Je propose … = I suggest …"
+        },
+        {
+          "id": "u14-l5-w6",
+          "fr": "disponible",
+          "en": "available",
+          "tip": "Used for a person who has time. The same for both genders."
+        },
+        {
+          "id": "u14-l5-w7",
+          "fr": "les loisirs",
+          "en": "free-time activities, hobbies",
+          "tip": "Plural only: les loisirs."
+        },
+        {
+          "id": "u14-l5-w8",
+          "fr": "une balade",
+          "en": "a short walk",
+          "tip": "Faire une balade = to go for a walk."
+        },
+        {
+          "id": "u14-l5-w9",
+          "fr": "un match",
+          "en": "a match (sport)",
+          "tip": "Un match de football = a football match."
+        },
+        {
+          "id": "u14-l5-w10",
+          "fr": "dehors",
+          "en": "outside",
+          "tip": "Not inside: on reste dehors."
+        },
+        {
+          "id": "u14-l5-w11",
+          "fr": "une invitation",
+          "en": "an invitation",
+          "tip": "From inviter (to invite)."
+        },
+        {
+          "id": "u14-l5-w12",
+          "fr": "prévoir",
+          "en": "to plan ahead",
+          "tip": "Je prévois, nous prévoyons."
+        },
+        {
+          "id": "u14-l5-w13",
+          "fr": "avec plaisir",
+          "en": "with pleasure",
+          "tip": "Say it to accept an invitation."
+        },
+        {
+          "id": "u14-l5-w14",
+          "fr": "quel jour ?",
+          "en": "which day?",
+          "tip": "Quel jour ? = which day? Quelle heure ? = what time?"
+        },
+        {
+          "id": "u14-l5-w15",
+          "fr": "ça te dit ?",
+          "en": "would you like to…?",
+          "tip": "Informal, to a friend. Followed by de + verb."
+        },
+        {
+          "id": "u14-l5-w16",
+          "fr": "à samedi !",
+          "en": "see you on Saturday!",
+          "tip": "Like à demain = see you tomorrow."
+        },
+        {
+          "id": "u14-l5-w17",
+          "fr": "ce samedi",
+          "en": "this Saturday",
+          "tip": "Ce samedi, je suis libre."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u14-l5-s1",
+          "fr": "Samedi, je suis libre.",
+          "en": "On Saturday, I am free.",
+          "note": "u14-l5-n1"
+        },
+        {
+          "id": "u14-l5-s2",
+          "fr": "Mardi, je suis occupé.",
+          "en": "On Tuesday, I am busy.",
+          "note": "u14-l5-n1"
+        },
+        {
+          "id": "u14-l5-s3",
+          "fr": "Léa est occupée le matin.",
+          "en": "Léa is busy in the morning.",
+          "note": "u14-l5-n1"
+        },
+        {
+          "id": "u14-l5-s4",
+          "fr": "Je veux sortir ce soir.",
+          "en": "I want to go out tonight.",
+          "note": "u14-l5-n2"
+        },
+        {
+          "id": "u14-l5-s5",
+          "fr": "Nous sortons demain.",
+          "en": "We go out tomorrow.",
+          "note": "u14-l5-n2"
+        },
+        {
+          "id": "u14-l5-s6",
+          "fr": "Tu sors avec Hugo, Léa ?",
+          "en": "Are you going out with Hugo, Léa?",
+          "note": "u14-l5-n2"
+        },
+        {
+          "id": "u14-l5-s7",
+          "fr": "Ça te dit de jouer au football ?",
+          "en": "Would you like to play football?",
+          "note": "u14-l5-n3"
+        },
+        {
+          "id": "u14-l5-s8",
+          "fr": "Oui, avec plaisir !",
+          "en": "Yes, with pleasure!",
+          "note": "u14-l5-n3"
+        },
+        {
+          "id": "u14-l5-s9",
+          "fr": "On se retrouve au parc, à deux heures.",
+          "en": "We'll meet at the park, at two o'clock.",
+          "note": "u14-l5-n3"
+        },
+        {
+          "id": "u14-l5-s10",
+          "fr": "Je reste dehors avec Minou.",
+          "en": "I am staying outside with Minou."
+        },
+        {
+          "id": "u14-l5-s11",
+          "fr": "À samedi, Léa !",
+          "en": "See you on Saturday, Léa!"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u14-l5-g1",
+          "prompt": "Samedi, je ___ libre.",
+          "en": "On Saturday, I am free.",
+          "answer": "suis",
+          "options": [
+            "suis",
+            "es"
+          ],
+          "why": "u14-l5-n1"
+        },
+        {
+          "id": "u14-l5-g2",
+          "prompt": "Mardi, Léa est ___.",
+          "en": "On Tuesday, Léa is busy.",
+          "answer": "occupée",
+          "options": [
+            "occupée",
+            "occupé"
+          ],
+          "why": "u14-l5-n1"
+        },
+        {
+          "id": "u14-l5-g3",
+          "prompt": "Nous ___ au parc, ce soir ?",
+          "en": "Shall we go out to the park tonight?",
+          "answer": "sortons",
+          "options": [
+            "sortons",
+            "sortez"
+          ],
+          "why": "u14-l5-n2"
+        },
+        {
+          "id": "u14-l5-g4",
+          "prompt": "Ça te ___ de jouer au football ?",
+          "en": "Would you like to play football?",
+          "answer": "dit",
+          "options": [
+            "dit",
+            "veux"
+          ],
+          "why": "u14-l5-n3"
+        },
+        {
+          "id": "u14-l5-g5",
+          "prompt": "Oui, ___ plaisir !",
+          "en": "Yes, with pleasure!",
+          "answer": "avec",
+          "options": [
+            "avec",
+            "de"
+          ],
+          "why": "u14-l5-n3"
+        },
+        {
+          "id": "u14-l5-g6",
+          "prompt": "On se ___ au parc, à deux heures.",
+          "en": "We'll meet at the park, at two o'clock.",
+          "answer": "retrouve",
+          "options": [
+            "retrouve",
+            "retrouves"
+          ],
+          "why": "u14-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u14-l5-v1",
+          "kind": "table",
+          "title": "Plans for Saturday: want, can, must",
+          "caption": "Put a verb after je veux, je peux or je dois. The second verb stays in its basic form.",
+          "head": [
+            "Idea",
+            "French",
+            "English"
+          ],
+          "rows": [
+            [
+              "I want",
+              "Je veux sortir samedi.",
+              "I want to go out on Saturday."
+            ],
+            [
+              "I can",
+              "Je peux aller au parc.",
+              "I can go to the park."
+            ],
+            [
+              "I have to",
+              "Je dois aider à la maison.",
+              "I have to help at home."
+            ],
+            [
+              "I am free",
+              "Je suis libre samedi.",
+              "I am free on Saturday."
+            ],
+            [
+              "I can't",
+              "Je ne peux pas.",
+              "I can't."
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u14-l5-r1",
+          "kind": "dialogue",
+          "title": "Text messages about Saturday",
+          "source": "Written for the course",
+          "intro": "Hugo and Léa are making plans by text message. Read it once, then answer the questions.",
+          "lines": [
+            {
+              "who": "Hugo",
+              "fr": "Salut Léa ! Ça te dit, samedi ?",
+              "en": "Hi Léa! Would you like to do something on Saturday?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui, avec plaisir ! Qu'est-ce que tu veux faire ?",
+              "en": "Yes, with pleasure! What do you want to do?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je veux sortir. On peut aller au parc ?",
+              "en": "I want to go out. Can we go to the park?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui, je peux. Le matin, je dois aider à la maison.",
+              "en": "Yes, I can. In the morning, I have to help at home."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Pas de problème. Et l'après-midi ?",
+              "en": "No problem. And in the afternoon?"
+            },
+            {
+              "who": "Léa",
+              "fr": "L'après-midi, je suis libre.",
+              "en": "In the afternoon, I am free."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Très bien ! Je propose un match de football.",
+              "en": "Great! I suggest a football match."
+            },
+            {
+              "who": "Léa",
+              "fr": "Je ne sais pas jouer au football.",
+              "en": "I don't know how to play football."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Pas de problème. Tu peux regarder.",
+              "en": "No problem. You can watch."
+            },
+            {
+              "who": "Léa",
+              "fr": "Bon ! On se retrouve où ?",
+              "en": "Good! Where shall we meet?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Au parc, à deux heures.",
+              "en": "At the park, at two o'clock."
+            },
+            {
+              "who": "Léa",
+              "fr": "À samedi, Hugo !",
+              "en": "See you on Saturday, Hugo!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does Hugo suggest doing?",
+              "options": [
+                "A football match",
+                "A meal at a restaurant",
+                "A film at the cinema",
+                "A coffee at home"
+              ],
+              "answer": "A football match"
+            },
+            {
+              "q": "Why can't Léa come in the morning?",
+              "options": [
+                "She has to help at home",
+                "She is busy at school",
+                "She has a football match",
+                "She is ill"
+              ],
+              "answer": "She has to help at home"
+            },
+            {
+              "q": "Where and when do they agree to meet?",
+              "options": [
+                "At the park, at two o'clock",
+                "At home, at eight o'clock",
+                "At school, at noon",
+                "At the café, at six o'clock"
+              ],
+              "answer": "At the park, at two o'clock"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

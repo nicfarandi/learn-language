@@ -3,6 +3,16 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.11.0',
+    released: '2026-12-20 22:00',
+    title: 'More words, units 13–18',
+    notes: [
+      'Units 13 to 18 each get a new fifth lesson: money and the bank, making plans, fabric and fit, travel things, feelings and health, and getting ready in the morning.',
+      'Dance to Sur le pont d’Avignon, take money out with Olive at the bank, text Hugo about Saturday, return a jumper at Capucine’s shop, nurse Minou’s cold and live through Hugo’s crazy Monday.',
+      'New pictures: what everyday things cost, plans for Saturday, a size scale, a train journey, a how-I-feel scale and Léa’s day.',
+    ],
+  },
+  {
     version: '0.10.0',
     released: '2026-12-20 21:00',
     title: 'More words, units 7–12',

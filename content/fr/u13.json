@@ -840,6 +840,446 @@
           "why": "u13-l4-n1"
         }
       ]
+    },
+    {
+      "id": "u13-l5",
+      "title": "More words: money and the bank",
+      "goal": "Talk about money at the cash machine: take money out, put it in, and understand a receipt and a balance.",
+      "notes": [
+        {
+          "id": "u13-l5-n1",
+          "title": "Money verbs follow the -er pattern",
+          "body": "The verbs for money are **-er verbs**, so you already know their endings: *je retire*, *je dépose*, *je dépense*, *j'économise*. After the verb, add **de l'argent** (some money): *retirer de l'argent* means *to take money out*. In front of a vowel the **je** becomes **j'**.",
+          "examples": [
+            {
+              "fr": "Je retire de l'argent.",
+              "en": "I take money out."
+            },
+            {
+              "fr": "Je dépose de l'argent, madame.",
+              "en": "I'm putting money in, madam."
+            },
+            {
+              "fr": "J'économise de l'argent.",
+              "en": "I'm saving money."
+            }
+          ]
+        },
+        {
+          "id": "u13-l5-n2",
+          "title": "Every money word has its article",
+          "body": "Most nouns ending in **-tion** are **feminine**: *la réduction*. Other money words have no pattern, so learn the article with each one. *Le reçu*, *le code* and *le compte* are masculine. *La pièce* and *la facture* are feminine.",
+          "examples": [
+            {
+              "fr": "Voici le reçu, madame.",
+              "en": "Here is the receipt, madam."
+            },
+            {
+              "fr": "Voici la facture, monsieur.",
+              "en": "Here is the bill, sir."
+            },
+            {
+              "fr": "Il y a une réduction, madame.",
+              "en": "There is a discount, madam."
+            }
+          ]
+        },
+        {
+          "id": "u13-l5-n3",
+          "title": "gratuit, riche and pauvre",
+          "body": "**Gratuit** (free, costs nothing) adds an **-e** for a feminine noun: *un café gratuit*, *une entrée gratuite*. **Riche** (rich) and **pauvre** (poor) do not change for a woman: *un homme riche*, *une femme riche*. Adjectives like these usually come after the noun.",
+          "examples": [
+            {
+              "fr": "Le café est gratuit.",
+              "en": "The coffee is free."
+            },
+            {
+              "fr": "Il est riche, monsieur ?",
+              "en": "Is he rich, sir?"
+            },
+            {
+              "fr": "Elle est pauvre ?",
+              "en": "Is she poor?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u13-l5-w1",
+          "fr": "l'argent",
+          "en": "money",
+          "tip": "Masculine. Use de l'argent for 'some money'."
+        },
+        {
+          "id": "u13-l5-w2",
+          "fr": "le distributeur",
+          "en": "cash machine",
+          "tip": "Short for distributeur automatique de billets (DAB)."
+        },
+        {
+          "id": "u13-l5-w3",
+          "fr": "retirer",
+          "en": "to withdraw (money), to take out",
+          "tip": "Je retire de l'argent = I take money out."
+        },
+        {
+          "id": "u13-l5-w4",
+          "fr": "déposer",
+          "en": "to deposit (money), to put in",
+          "tip": "Je dépose de l'argent = I put money in."
+        },
+        {
+          "id": "u13-l5-w5",
+          "fr": "le compte",
+          "en": "account",
+          "tip": "Also means 'bank account' when you say compte bancaire."
+        },
+        {
+          "id": "u13-l5-w6",
+          "fr": "le code",
+          "en": "PIN code",
+          "tip": "The secret number you type on the machine."
+        },
+        {
+          "id": "u13-l5-w7",
+          "fr": "la pièce",
+          "en": "coin",
+          "tip": "Une pièce d'un euro = a one-euro coin."
+        },
+        {
+          "id": "u13-l5-w8",
+          "fr": "le reçu",
+          "en": "receipt",
+          "tip": "Keep it after you take out or pay."
+        },
+        {
+          "id": "u13-l5-w9",
+          "fr": "la facture",
+          "en": "bill (for services)",
+          "tip": "Electricity and phone companies send a facture every month."
+        },
+        {
+          "id": "u13-l5-w10",
+          "fr": "gratuit(e)",
+          "en": "free (costs nothing)",
+          "tip": "Un café gratuit = a free coffee."
+        },
+        {
+          "id": "u13-l5-w11",
+          "fr": "économiser",
+          "en": "to save (money)",
+          "tip": "J'économise = I'm saving."
+        },
+        {
+          "id": "u13-l5-w12",
+          "fr": "dépenser",
+          "en": "to spend (money)",
+          "tip": "Je dépense cinquante euros = I spend fifty euros."
+        },
+        {
+          "id": "u13-l5-w13",
+          "fr": "riche",
+          "en": "rich",
+          "tip": "The same for a man or a woman."
+        },
+        {
+          "id": "u13-l5-w14",
+          "fr": "pauvre",
+          "en": "poor",
+          "tip": "The same for a man or a woman."
+        },
+        {
+          "id": "u13-l5-w15",
+          "fr": "le chèque",
+          "en": "cheque",
+          "tip": "Used less in France than it was before."
+        },
+        {
+          "id": "u13-l5-w16",
+          "fr": "le porte-monnaie",
+          "en": "purse (for coins)",
+          "tip": "Literally 'carry-money'."
+        },
+        {
+          "id": "u13-l5-w17",
+          "fr": "le solde",
+          "en": "balance (money in an account)",
+          "tip": "Le solde = how much money is left."
+        },
+        {
+          "id": "u13-l5-w18",
+          "fr": "la réduction",
+          "en": "discount",
+          "tip": "A lower price: il y a une réduction."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u13-l5-s1",
+          "fr": "Je retire de l'argent.",
+          "en": "I take money out.",
+          "note": "u13-l5-n1"
+        },
+        {
+          "id": "u13-l5-s2",
+          "fr": "Je dépose de l'argent, madame.",
+          "en": "I'm putting money in, madam.",
+          "note": "u13-l5-n1"
+        },
+        {
+          "id": "u13-l5-s3",
+          "fr": "Où est le distributeur, monsieur ?",
+          "en": "Where is the cash machine, sir?"
+        },
+        {
+          "id": "u13-l5-s4",
+          "fr": "Il est ici, près de la porte.",
+          "en": "It's here, near the door."
+        },
+        {
+          "id": "u13-l5-s5",
+          "fr": "Voici le reçu, madame.",
+          "en": "Here is the receipt, madam.",
+          "note": "u13-l5-n2"
+        },
+        {
+          "id": "u13-l5-s6",
+          "fr": "Voici la facture, monsieur.",
+          "en": "Here is the bill, sir.",
+          "note": "u13-l5-n2"
+        },
+        {
+          "id": "u13-l5-s7",
+          "fr": "Le café est gratuit.",
+          "en": "The coffee is free.",
+          "note": "u13-l5-n3"
+        },
+        {
+          "id": "u13-l5-s8",
+          "fr": "Il y a une réduction, madame.",
+          "en": "There is a discount, madam.",
+          "note": "u13-l5-n2"
+        },
+        {
+          "id": "u13-l5-s9",
+          "fr": "Le solde est de cent euros.",
+          "en": "The balance is one hundred euros."
+        },
+        {
+          "id": "u13-l5-s10",
+          "fr": "Je n'ai pas de chèque.",
+          "en": "I don't have a cheque."
+        },
+        {
+          "id": "u13-l5-s11",
+          "fr": "Il est riche, monsieur ?",
+          "en": "Is he rich, sir?",
+          "note": "u13-l5-n3"
+        },
+        {
+          "id": "u13-l5-s12",
+          "fr": "J'économise de l'argent.",
+          "en": "I'm saving money.",
+          "note": "u13-l5-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u13-l5-g1",
+          "prompt": "Je ___ de l'argent.",
+          "en": "I take money out.",
+          "answer": "retire",
+          "options": [
+            "retire",
+            "retires"
+          ],
+          "why": "u13-l5-n1"
+        },
+        {
+          "id": "u13-l5-g2",
+          "prompt": "Voici le ___, madame.",
+          "en": "Here is the receipt, madam.",
+          "answer": "reçu",
+          "options": [
+            "reçu",
+            "reçue"
+          ],
+          "why": "u13-l5-n2"
+        },
+        {
+          "id": "u13-l5-g3",
+          "prompt": "Voici ___ facture, monsieur.",
+          "en": "Here is the bill, sir.",
+          "answer": "la",
+          "options": [
+            "la",
+            "le"
+          ],
+          "why": "u13-l5-n2"
+        },
+        {
+          "id": "u13-l5-g4",
+          "prompt": "Il y a une ___, madame.",
+          "en": "There is a discount, madam.",
+          "answer": "réduction",
+          "options": [
+            "réduction",
+            "réductions"
+          ],
+          "why": "u13-l5-n2"
+        },
+        {
+          "id": "u13-l5-g5",
+          "prompt": "Le café est ___.",
+          "en": "The coffee is free.",
+          "answer": "gratuit",
+          "options": [
+            "gratuit",
+            "gratuite"
+          ],
+          "why": "u13-l5-n3"
+        },
+        {
+          "id": "u13-l5-g6",
+          "prompt": "Il est ___, monsieur.",
+          "en": "He is rich, sir.",
+          "answer": "riche",
+          "options": [
+            "riche",
+            "richesse"
+          ],
+          "why": "u13-l5-n3"
+        },
+        {
+          "id": "u13-l5-g7",
+          "prompt": "Je ___ cinquante euros.",
+          "en": "I spend fifty euros.",
+          "answer": "dépense",
+          "options": [
+            "dépense",
+            "dépenses"
+          ],
+          "why": "u13-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u13-l5-v1",
+          "kind": "bars",
+          "title": "What some everyday things cost",
+          "caption": "Typical prices in France, rounded to whole euros. Prices change from shop to shop, so always check the sign.",
+          "unit": "euros",
+          "items": [
+            {
+              "label": "une baguette (a baguette)",
+              "value": 1
+            },
+            {
+              "label": "un café (a coffee)",
+              "value": 3
+            },
+            {
+              "label": "un sandwich (a sandwich)",
+              "value": 6
+            },
+            {
+              "label": "un ticket de cinéma (a cinema ticket)",
+              "value": 10
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u13-l5-r1",
+          "kind": "dialogue",
+          "title": "At the cash machine",
+          "source": "Written for the course",
+          "intro": "Léa needs some money. Olive the owl works at the bank, and she comes to help Léa at the cash machine.",
+          "lines": [
+            {
+              "who": "Léa",
+              "fr": "Bonjour, madame. Où est le distributeur ?",
+              "en": "Hello, madam. Where is the cash machine?"
+            },
+            {
+              "who": "Olive",
+              "fr": "Il est ici, près de la porte. Vous avez le code ?",
+              "en": "It's here, near the door. Do you have the code?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui, j'ai le code. Je retire cinquante euros.",
+              "en": "Yes, I have the code. I'm taking out fifty euros."
+            },
+            {
+              "who": "Olive",
+              "fr": "Très bien. Voici le reçu, madame.",
+              "en": "Very good. Here is your receipt, madam."
+            },
+            {
+              "who": "Léa",
+              "fr": "Merci. Et le solde ?",
+              "en": "Thanks. And the balance?"
+            },
+            {
+              "who": "Olive",
+              "fr": "Le solde est de cent euros.",
+              "en": "The balance is one hundred euros."
+            },
+            {
+              "who": "Léa",
+              "fr": "Ah, bien. Je dépose vingt euros aussi.",
+              "en": "Ah, good. I'm putting in twenty euros too."
+            },
+            {
+              "who": "Olive",
+              "fr": "Très bien. Au revoir, madame !",
+              "en": "Very good. Goodbye, madam!"
+            },
+            {
+              "who": "Léa",
+              "fr": "Merci. Bonne journée !",
+              "en": "Thanks. Have a good day!"
+            },
+            {
+              "who": "Olive",
+              "fr": "Bonne journée, madame !",
+              "en": "Have a good day, madam!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where is the cash machine?",
+              "options": [
+                "Near the door",
+                "Upstairs",
+                "Behind the counter"
+              ],
+              "answer": "Near the door"
+            },
+            {
+              "q": "How much money does Léa take out?",
+              "options": [
+                "Fifteen euros",
+                "Fifty euros",
+                "A hundred euros"
+              ],
+              "answer": "Fifty euros"
+            },
+            {
+              "q": "How much does Léa put back in?",
+              "options": [
+                "Twenty euros",
+                "A cheque",
+                "Fifty euros"
+              ],
+              "answer": "Twenty euros"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

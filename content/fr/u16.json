@@ -853,6 +853,446 @@
           "why": "u16-l4-n2"
         }
       ]
+    },
+    {
+      "id": "u16-l5",
+      "title": "More words: Travel things",
+      "goal": "Name the parts of a train journey, from the ticket office to the arrival.",
+      "notes": [
+        {
+          "id": "u16-l5-n1",
+          "title": "Gender of travel words, and au or à la",
+          "body": "Every travel noun has a gender, so learn it with its article: *le guichet* and *le quai* are masculine, *la sortie* and *la douane* are feminine. After **à**, the article joins up: **à + le = au**, as in *au guichet*. With feminine nouns it stays: *à la douane*.",
+          "examples": [
+            {
+              "fr": "Au guichet, je prends un billet.",
+              "en": "At the ticket office, I buy a ticket."
+            },
+            {
+              "fr": "La sortie est à gauche.",
+              "en": "The exit is on the left."
+            },
+            {
+              "fr": "Une correspondance à Paris, madame ?",
+              "en": "A connection in Paris, madam?"
+            }
+          ]
+        },
+        {
+          "id": "u16-l5-n2",
+          "title": "Early, on time and late",
+          "body": "**En avance** means early, **à l'heure** means on time and **en retard** means late. You met *à l'heure* in Unit 1 and *en retard* in Unit 22. Use **être** (to be) with them, as in *Le train est en avance.*",
+          "examples": [
+            {
+              "fr": "Le train est en avance.",
+              "en": "The train is early."
+            },
+            {
+              "fr": "Nous sommes à l'heure, Léa.",
+              "en": "We are on time, Léa."
+            },
+            {
+              "fr": "Je suis en retard, pardon.",
+              "en": "I am late, sorry."
+            }
+          ]
+        },
+        {
+          "id": "u16-l5-n3",
+          "title": "Prendre and annuler in travel talk",
+          "body": "**Prendre** (to take) is irregular: *je prends, il prend, ils prennent*, as you learned in Unit 16. **Annuler** (to cancel) is a regular -er verb: *j'annule, tu annules, il annule*. Use it when you will not make a trip after all.",
+          "examples": [
+            {
+              "fr": "Je prends le train, madame.",
+              "en": "I take the train, madam."
+            },
+            {
+              "fr": "Le contrôleur prend mon billet.",
+              "en": "The ticket inspector takes my ticket."
+            },
+            {
+              "fr": "Je veux annuler le vol.",
+              "en": "I want to cancel the flight."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u16-l5-w1",
+          "fr": "le départ",
+          "en": "departure",
+          "tip": "The opposite of l'arrivée."
+        },
+        {
+          "id": "u16-l5-w2",
+          "fr": "le guichet",
+          "en": "ticket office",
+          "tip": "Au guichet means at the ticket office."
+        },
+        {
+          "id": "u16-l5-w3",
+          "fr": "le bagage",
+          "en": "piece of luggage",
+          "tip": "Usually plural: les bagages."
+        },
+        {
+          "id": "u16-l5-w4",
+          "fr": "la sortie",
+          "en": "exit"
+        },
+        {
+          "id": "u16-l5-w5",
+          "fr": "le siège",
+          "en": "seat"
+        },
+        {
+          "id": "u16-l5-w6",
+          "fr": "le wagon",
+          "en": "carriage",
+          "tip": "A part of the train you sit in."
+        },
+        {
+          "id": "u16-l5-w7",
+          "fr": "la voie",
+          "en": "track",
+          "tip": "The track number is on the departures board."
+        },
+        {
+          "id": "u16-l5-w8",
+          "fr": "le trajet",
+          "en": "journey",
+          "tip": "The trip from one place to another."
+        },
+        {
+          "id": "u16-l5-w9",
+          "fr": "annuler",
+          "en": "to cancel",
+          "tip": "Regular: j'annule, il annule."
+        },
+        {
+          "id": "u16-l5-w10",
+          "fr": "la correspondance",
+          "en": "connection",
+          "tip": "Changing from one train to another."
+        },
+        {
+          "id": "u16-l5-w11",
+          "fr": "le contrôleur",
+          "en": "ticket inspector",
+          "tip": "Feminine: la contrôleuse."
+        },
+        {
+          "id": "u16-l5-w12",
+          "fr": "la douane",
+          "en": "customs",
+          "tip": "The place where you show your papers when you cross a border."
+        },
+        {
+          "id": "u16-l5-w13",
+          "fr": "la carte d'identité",
+          "en": "identity card"
+        },
+        {
+          "id": "u16-l5-w14",
+          "fr": "le passager",
+          "en": "passenger",
+          "tip": "Feminine: la passagère."
+        },
+        {
+          "id": "u16-l5-w15",
+          "fr": "le couloir",
+          "en": "corridor",
+          "tip": "The walkway between the seats in a train."
+        },
+        {
+          "id": "u16-l5-w16",
+          "fr": "la salle d'attente",
+          "en": "waiting room"
+        },
+        {
+          "id": "u16-l5-w17",
+          "fr": "le vol",
+          "en": "flight",
+          "tip": "Un vol pour Londres: a flight to London."
+        },
+        {
+          "id": "u16-l5-w18",
+          "fr": "en avance",
+          "en": "early",
+          "tip": "The opposite of en retard."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u16-l5-s1",
+          "fr": "Le départ est à neuf heures.",
+          "en": "Departure is at nine o'clock."
+        },
+        {
+          "id": "u16-l5-s2",
+          "fr": "Le guichet est là-bas, monsieur.",
+          "en": "The ticket office is over there, sir.",
+          "note": "u16-l5-n1"
+        },
+        {
+          "id": "u16-l5-s3",
+          "fr": "Le train est en avance.",
+          "en": "The train is early.",
+          "note": "u16-l5-n2"
+        },
+        {
+          "id": "u16-l5-s4",
+          "fr": "Le wagon est près du quai.",
+          "en": "The carriage is near the platform.",
+          "note": "u16-l5-n1"
+        },
+        {
+          "id": "u16-l5-s5",
+          "fr": "La sortie est à gauche.",
+          "en": "The exit is on the left.",
+          "note": "u16-l5-n1"
+        },
+        {
+          "id": "u16-l5-s6",
+          "fr": "Mon bagage est là-bas.",
+          "en": "My luggage is over there."
+        },
+        {
+          "id": "u16-l5-s7",
+          "fr": "Une correspondance à Paris, madame ?",
+          "en": "A connection in Paris, madam?",
+          "note": "u16-l5-n1"
+        },
+        {
+          "id": "u16-l5-s8",
+          "fr": "Ma carte d'identité, s'il vous plaît.",
+          "en": "My identity card, please."
+        },
+        {
+          "id": "u16-l5-s9",
+          "fr": "Le contrôleur prend mon billet.",
+          "en": "The ticket inspector takes my ticket.",
+          "note": "u16-l5-n3"
+        },
+        {
+          "id": "u16-l5-s10",
+          "fr": "Je veux annuler le vol.",
+          "en": "I want to cancel the flight.",
+          "note": "u16-l5-n3"
+        },
+        {
+          "id": "u16-l5-s11",
+          "fr": "La douane est à l'entrée.",
+          "en": "Customs is at the entrance."
+        },
+        {
+          "id": "u16-l5-s12",
+          "fr": "Le passager prend le train.",
+          "en": "The passenger takes the train."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u16-l5-g1",
+          "prompt": "Au ___, je prends un billet.",
+          "en": "At the ticket office, I buy a ticket.",
+          "answer": "guichet",
+          "options": [
+            "guichet",
+            "gare"
+          ],
+          "why": "u16-l5-n1"
+        },
+        {
+          "id": "u16-l5-g2",
+          "prompt": "Je ___ le train, madame.",
+          "en": "I take the train, madam.",
+          "answer": "prends",
+          "options": [
+            "prends",
+            "prend"
+          ],
+          "why": "u16-l5-n3"
+        },
+        {
+          "id": "u16-l5-g3",
+          "prompt": "Le train est ___ avance.",
+          "en": "The train is early.",
+          "answer": "en",
+          "options": [
+            "en",
+            "à"
+          ],
+          "why": "u16-l5-n2"
+        },
+        {
+          "id": "u16-l5-g4",
+          "prompt": "Une ___ à Paris, madame ?",
+          "en": "A connection in Paris, madam?",
+          "answer": "correspondance",
+          "options": [
+            "correspondance",
+            "bagage"
+          ],
+          "why": "u16-l5-n1"
+        },
+        {
+          "id": "u16-l5-g5",
+          "prompt": "La ___ est à gauche.",
+          "en": "The exit is on the left.",
+          "answer": "sortie",
+          "options": [
+            "sortie",
+            "sorti"
+          ],
+          "why": "u16-l5-n1"
+        },
+        {
+          "id": "u16-l5-g6",
+          "prompt": "Je veux ___ le vol.",
+          "en": "I want to cancel the flight.",
+          "answer": "annuler",
+          "options": [
+            "annuler",
+            "annulé"
+          ],
+          "why": "u16-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u16-l5-v1",
+          "kind": "timeline",
+          "title": "A train journey, step by step",
+          "caption": "From the ticket office to the arrival.",
+          "points": [
+            {
+              "label": "First",
+              "fr": "Au guichet, je prends un billet.",
+              "en": "At the ticket office, I buy a ticket."
+            },
+            {
+              "label": "Then",
+              "fr": "Sur le quai, le train arrive.",
+              "en": "On the platform, the train arrives."
+            },
+            {
+              "label": "Departure",
+              "fr": "Le départ est à neuf heures.",
+              "en": "Departure is at nine o'clock."
+            },
+            {
+              "label": "Arrival",
+              "fr": "L'arrivée est à dix heures.",
+              "en": "Arrival is at ten o'clock."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u16-l5-r1",
+          "kind": "song",
+          "title": "Sur le pont d'Avignon",
+          "source": "Traditional French song",
+          "intro": "Avignon is a town in southern France, on the river Rhône. Its old bridge, the Pont Saint-Bénézet, was built in the 12th century, and only four of its arches are left. This traditional song is about people dancing on the bridge, in a ring.",
+          "lines": [
+            {
+              "fr": "Sur le pont d'Avignon,",
+              "en": "On the bridge of Avignon,"
+            },
+            {
+              "fr": "On y danse, on y danse,",
+              "en": "We dance there, we dance there,"
+            },
+            {
+              "fr": "Sur le pont d'Avignon,",
+              "en": "On the bridge of Avignon,"
+            },
+            {
+              "fr": "On y danse tous en rond.",
+              "en": "We all dance there in a ring."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Les beaux messieurs font comme ça,",
+              "en": "The handsome gentlemen do like this,"
+            },
+            {
+              "fr": "Et puis encore comme ça.",
+              "en": "And then again like that."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Les belles dames font comme ça,",
+              "en": "The fair ladies do like this,"
+            },
+            {
+              "fr": "Et puis encore comme ça.",
+              "en": "And then again like that."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Sur le pont d'Avignon,",
+              "en": "On the bridge of Avignon,"
+            },
+            {
+              "fr": "On y danse, on y danse,",
+              "en": "We dance there, we dance there,"
+            },
+            {
+              "fr": "Sur le pont d'Avignon,",
+              "en": "On the bridge of Avignon,"
+            },
+            {
+              "fr": "On y danse tous en rond.",
+              "en": "We all dance there in a ring."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What do the people do on the bridge in the song?",
+              "options": [
+                "They dance in a ring.",
+                "They sail boats.",
+                "They sing an opera.",
+                "They cross by train."
+              ],
+              "answer": "They dance in a ring."
+            },
+            {
+              "q": "Which town is the bridge in?",
+              "options": [
+                "Lyon",
+                "Avignon",
+                "Paris",
+                "Marseille"
+              ],
+              "answer": "Avignon"
+            },
+            {
+              "q": "What does \"en rond\" mean?",
+              "options": [
+                "in a ring",
+                "in a hurry",
+                "in the rain",
+                "in a line"
+              ],
+              "answer": "in a ring"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

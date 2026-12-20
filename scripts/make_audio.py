@@ -56,6 +56,15 @@ def spoken(text):
     return re.sub(r'\s+', ' ', text).strip()
 
 
+# Loanwords the voice would say the English or spelled-out way: respelled before recording. A text whose
+# respelling changes must have its clip deleted (assets/audio/<key>.m4a) to be recorded again.
+SAY = {'jean': 'djine', 'shampooing': 'champouin'}
+
+
+def say(text):
+    return re.sub(r"\b(" + '|'.join(SAY) + r")\b", lambda m: SAY[m[1]], spoken(text))
+
+
 def key(text):
     return hashlib.sha1(text.encode('utf-8')).hexdigest()[:12]
 
@@ -71,7 +80,7 @@ def main(model_dir):
         dest = os.path.join(OUT, key(t) + '.m4a')
         if os.path.exists(dest):
             continue
-        samples, rate = kokoro.create(spoken(t), voice=VOICE, speed=SPEED, lang='fr-fr')
+        samples, rate = kokoro.create(say(t), voice=VOICE, speed=SPEED, lang='fr-fr')
         with tempfile.NamedTemporaryFile(suffix='.wav') as wav:
             sf.write(wav.name, samples, rate)
             # Trim silence at both ends, keep 80 ms of air, level the loudness, mono AAC.

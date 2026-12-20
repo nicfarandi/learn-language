@@ -838,6 +838,476 @@
           "why": "u18-l4-n1"
         }
       ]
+    },
+    {
+      "id": "u18-l5",
+      "title": "More words: getting ready",
+      "goal": "Name the things you use to get ready in the morning, and say that you are in a hurry or early.",
+      "notes": [
+        {
+          "id": "u18-l5-n1",
+          "title": "Bathroom words are mostly masculine",
+          "body": "Most words for things in the bathroom are **masculine**: *le savon*, *le dentifrice*, *le peigne*, *le rasoir*. The toothbrush is the exception: it is **la brosse à dents**. Before a vowel, *le* and *la* become **l'**, as in *l'oreiller*.",
+          "examples": [
+            {
+              "fr": "Je me lave avec le savon.",
+              "en": "I wash with the soap."
+            },
+            {
+              "fr": "Voilà la brosse à dents, madame.",
+              "en": "Here is the toothbrush, madam."
+            },
+            {
+              "fr": "Le réveil est sur la table.",
+              "en": "The alarm clock is on the table."
+            }
+          ]
+        },
+        {
+          "id": "u18-l5-n2",
+          "title": "Reflexive verbs for getting ready",
+          "body": "Most of these verbs follow the pattern of *se lever*: **je me**, **tu te**, **il se**. Two of them change their ending. *S'endormir* (to fall asleep) becomes *je m'endors*, *il s'endort*, and *se détendre* (to relax) follows *attendre*: *je me détends*, *nous nous détendons*.",
+          "examples": [
+            {
+              "fr": "Je m'endors vite, madame.",
+              "en": "I fall asleep quickly, madam."
+            },
+            {
+              "fr": "Tu te peignes avec le peigne, Léa ?",
+              "en": "Do you comb your hair with the comb, Léa?"
+            },
+            {
+              "fr": "Le week-end, je me détends.",
+              "en": "At weekends, I relax."
+            }
+          ]
+        },
+        {
+          "id": "u18-l5-n3",
+          "title": "Être with pressé and en avance",
+          "body": "*Pressé* (in a hurry) and *en avance* (early) go with **être**. Add **-e** to *pressé* when the person is a woman: *Hugo est pressé*, but *Léa est pressée*. *En avance* never changes.",
+          "examples": [
+            {
+              "fr": "Hugo est très pressé.",
+              "en": "Hugo is in a real hurry."
+            },
+            {
+              "fr": "Nous sommes en avance, Paul.",
+              "en": "We are early, Paul."
+            },
+            {
+              "fr": "Léa est pressée, madame !",
+              "en": "Léa is in a hurry, madam!"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u18-l5-w1",
+          "fr": "le réveil",
+          "en": "alarm clock",
+          "tip": "Le réveil = the alarm clock. It wakes you up."
+        },
+        {
+          "id": "u18-l5-w2",
+          "fr": "le savon",
+          "en": "soap",
+          "tip": "You use it to wash your hands."
+        },
+        {
+          "id": "u18-l5-w3",
+          "fr": "le dentifrice",
+          "en": "toothpaste",
+          "tip": "Pronounced dahn-tee-FREESS."
+        },
+        {
+          "id": "u18-l5-w4",
+          "fr": "la brosse à dents",
+          "en": "toothbrush",
+          "tip": "Literally: the brush for teeth."
+        },
+        {
+          "id": "u18-l5-w5",
+          "fr": "le peigne",
+          "en": "comb",
+          "tip": "Tu te peignes = you comb your hair."
+        },
+        {
+          "id": "u18-l5-w6",
+          "fr": "le shampooing",
+          "en": "shampoo",
+          "tip": "Pronounced shahm-PWAN."
+        },
+        {
+          "id": "u18-l5-w7",
+          "fr": "le sèche-cheveux",
+          "en": "hairdryer",
+          "tip": "Literally: the hair-drier."
+        },
+        {
+          "id": "u18-l5-w8",
+          "fr": "le rasoir",
+          "en": "razor",
+          "tip": "You use it to shave."
+        },
+        {
+          "id": "u18-l5-w9",
+          "fr": "se raser",
+          "en": "to shave",
+          "tip": "Il se rase = he shaves."
+        },
+        {
+          "id": "u18-l5-w10",
+          "fr": "se maquiller",
+          "en": "to put on make-up",
+          "tip": "Elle se maquille = she puts on make-up."
+        },
+        {
+          "id": "u18-l5-w11",
+          "fr": "se peigner",
+          "en": "to comb your hair",
+          "tip": "Je me peigne = I comb my hair."
+        },
+        {
+          "id": "u18-l5-w12",
+          "fr": "s'endormir",
+          "en": "to fall asleep",
+          "tip": "Je m'endors = I fall asleep."
+        },
+        {
+          "id": "u18-l5-w13",
+          "fr": "le sommeil",
+          "en": "sleep",
+          "tip": "Avoir sommeil = to be sleepy."
+        },
+        {
+          "id": "u18-l5-w14",
+          "fr": "l'oreiller",
+          "en": "pillow",
+          "tip": "Your head rests on it at night."
+        },
+        {
+          "id": "u18-l5-w15",
+          "fr": "le pyjama",
+          "en": "pyjamas",
+          "tip": "Un pyjama = one set of pyjamas."
+        },
+        {
+          "id": "u18-l5-w17",
+          "fr": "se détendre",
+          "en": "to relax",
+          "tip": "Je me détends = I relax."
+        },
+        {
+          "id": "u18-l5-w18",
+          "fr": "pressé(e)",
+          "en": "in a hurry",
+          "tip": "Je suis pressé = I'm in a hurry."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u18-l5-s1",
+          "fr": "Je me lave avec le savon.",
+          "en": "I wash with the soap.",
+          "note": "u18-l5-n1"
+        },
+        {
+          "id": "u18-l5-s2",
+          "fr": "Le dentifrice est sur le lavabo.",
+          "en": "The toothpaste is on the sink.",
+          "note": "u18-l5-n1"
+        },
+        {
+          "id": "u18-l5-s3",
+          "fr": "Voilà la brosse à dents, madame.",
+          "en": "Here is the toothbrush, madam.",
+          "note": "u18-l5-n1"
+        },
+        {
+          "id": "u18-l5-s4",
+          "fr": "Tu te peignes avec le peigne, Léa ?",
+          "en": "Do you comb your hair with the comb, Léa?",
+          "note": "u18-l5-n2"
+        },
+        {
+          "id": "u18-l5-s5",
+          "fr": "Elle se maquille le matin.",
+          "en": "She puts on make-up in the morning.",
+          "note": "u18-l5-n2"
+        },
+        {
+          "id": "u18-l5-s6",
+          "fr": "Je m'endors vite, madame.",
+          "en": "I fall asleep quickly, madam.",
+          "note": "u18-l5-n2"
+        },
+        {
+          "id": "u18-l5-s7",
+          "fr": "Tu as sommeil, Paul ?",
+          "en": "Are you sleepy, Paul?"
+        },
+        {
+          "id": "u18-l5-s8",
+          "fr": "L'oreiller est sur le lit.",
+          "en": "The pillow is on the bed.",
+          "note": "u18-l5-n1"
+        },
+        {
+          "id": "u18-l5-s9",
+          "fr": "Hugo est très pressé.",
+          "en": "Hugo is in a real hurry.",
+          "note": "u18-l5-n3"
+        },
+        {
+          "id": "u18-l5-s10",
+          "fr": "Nous sommes en avance, Paul.",
+          "en": "We are early, Paul.",
+          "note": "u18-l5-n3"
+        },
+        {
+          "id": "u18-l5-s11",
+          "fr": "Le week-end, je me détends.",
+          "en": "At weekends, I relax.",
+          "note": "u18-l5-n2"
+        },
+        {
+          "id": "u18-l5-s12",
+          "fr": "Le réveil est sur la table.",
+          "en": "The alarm clock is on the table.",
+          "note": "u18-l5-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u18-l5-g1",
+          "prompt": "Je me lave avec ___ savon.",
+          "en": "I wash with the soap.",
+          "answer": "le",
+          "options": [
+            "le",
+            "la"
+          ],
+          "why": "u18-l5-n1"
+        },
+        {
+          "id": "u18-l5-g2",
+          "prompt": "Voilà ___ brosse à dents, madame.",
+          "en": "Here is the toothbrush, madam.",
+          "answer": "la",
+          "options": [
+            "la",
+            "le"
+          ],
+          "why": "u18-l5-n1"
+        },
+        {
+          "id": "u18-l5-g3",
+          "prompt": "Je ___ vite, madame.",
+          "en": "I fall asleep quickly, madam.",
+          "answer": "m'endors",
+          "options": [
+            "m'endors",
+            "me endors"
+          ],
+          "why": "u18-l5-n2"
+        },
+        {
+          "id": "u18-l5-g4",
+          "prompt": "Elle se ___ le matin.",
+          "en": "She puts on make-up in the morning.",
+          "answer": "maquille",
+          "options": [
+            "maquille",
+            "maquilles"
+          ],
+          "why": "u18-l5-n2"
+        },
+        {
+          "id": "u18-l5-g5",
+          "prompt": "Tu te ___ avec le peigne ?",
+          "en": "Do you comb your hair with the comb?",
+          "answer": "peignes",
+          "options": [
+            "peignes",
+            "peigne"
+          ],
+          "why": "u18-l5-n2"
+        },
+        {
+          "id": "u18-l5-g6",
+          "prompt": "Hugo est très ___.",
+          "en": "Hugo is in a real hurry.",
+          "answer": "pressé",
+          "options": [
+            "pressé",
+            "pressée"
+          ],
+          "why": "u18-l5-n3"
+        },
+        {
+          "id": "u18-l5-g7",
+          "prompt": "Le week-end, je me ___.",
+          "en": "At weekends, I relax.",
+          "answer": "détends",
+          "options": [
+            "détends",
+            "détend"
+          ],
+          "why": "u18-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u18-l5-v1",
+          "kind": "timeline",
+          "title": "Léa's day, from morning to night",
+          "caption": "Read the French lines from top to bottom. Times are on the left.",
+          "points": [
+            {
+              "label": "7 h",
+              "fr": "Léa se réveille à sept heures.",
+              "en": "Léa wakes up at seven."
+            },
+            {
+              "label": "7 h 10",
+              "fr": "Elle se lave avec le savon.",
+              "en": "She washes with the soap."
+            },
+            {
+              "label": "7 h 20",
+              "fr": "Elle se brosse les dents.",
+              "en": "She brushes her teeth."
+            },
+            {
+              "label": "8 h",
+              "fr": "Elle prend le petit-déjeuner.",
+              "en": "She has breakfast."
+            },
+            {
+              "label": "8 h 30",
+              "fr": "Elle est pressée et elle prend le bus.",
+              "en": "She is in a hurry and she takes the bus."
+            },
+            {
+              "label": "12 h",
+              "fr": "Elle déjeune à midi.",
+              "en": "She has lunch at noon."
+            },
+            {
+              "label": "19 h",
+              "fr": "Elle dîne à sept heures.",
+              "en": "She has dinner at seven."
+            },
+            {
+              "label": "23 h",
+              "fr": "Elle s'endort.",
+              "en": "She falls asleep."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u18-l5-r1",
+          "kind": "story",
+          "title": "Hugo's crazy Monday",
+          "source": "Written for the course",
+          "intro": "Monday is a busy morning for Hugo. Read how he gets ready in a hurry.",
+          "lines": [
+            {
+              "fr": "Lundi matin, Hugo se réveille à huit heures et demie.",
+              "en": "On Monday morning, Hugo wakes up at half past eight."
+            },
+            {
+              "fr": "Il regarde son réveil : il est tard !",
+              "en": "He looks at his alarm clock: it's late!"
+            },
+            {
+              "fr": "Hugo se lève très vite.",
+              "en": "Hugo gets up very quickly."
+            },
+            {
+              "fr": "Il se lave avec le savon et il se brosse les dents.",
+              "en": "He washes with the soap and brushes his teeth."
+            },
+            {
+              "fr": "Il ne se peigne pas, il est pressé !",
+              "en": "He doesn't comb his hair, he is in a hurry!"
+            },
+            {
+              "fr": "Il s'habille vite : une chemise, un pantalon et des chaussures.",
+              "en": "He gets dressed fast: a shirt, trousers and shoes."
+            },
+            {
+              "fr": "Où est son pull bleu ?",
+              "en": "Where is his blue jumper?"
+            },
+            {
+              "fr": "Il est sur le lit.",
+              "en": "It is on the bed."
+            },
+            {
+              "fr": "Minou regarde Hugo, très calme.",
+              "en": "Minou watches Hugo, very calm."
+            },
+            {
+              "fr": "Il prend une tasse de café et il boit très vite.",
+              "en": "He takes a cup of coffee and drinks very fast."
+            },
+            {
+              "fr": "Il prend le bus. Le bus est là !",
+              "en": "He takes the bus. The bus is there!"
+            },
+            {
+              "fr": "Hugo est content.",
+              "en": "Hugo is happy."
+            },
+            {
+              "fr": "Il est au travail à neuf heures.",
+              "en": "He is at work at nine o'clock."
+            },
+            {
+              "fr": "Le soir, il est très fatigué.",
+              "en": "In the evening, he is very tired."
+            },
+            {
+              "fr": "Il se couche tôt. Bonne nuit, Minou !",
+              "en": "He goes to bed early. Good night, Minou!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What time does Hugo wake up?",
+              "options": [
+                "At 7:30",
+                "At 8:30",
+                "At 9:00"
+              ],
+              "answer": "At 8:30"
+            },
+            {
+              "q": "Why does Hugo rush?",
+              "options": [
+                "He wants to see Minou.",
+                "He is late.",
+                "He has to go to the shop."
+              ],
+              "answer": "He is late."
+            },
+            {
+              "q": "What is Minou doing while Hugo gets ready?",
+              "options": [
+                "Watching him calmly",
+                "Sleeping on the bus",
+                "Making a coffee"
+              ],
+              "answer": "Watching him calmly"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -840,6 +840,486 @@
           "why": "u17-l4-n1"
         }
       ]
+    },
+    {
+      "id": "u17-l5",
+      "title": "More words: Feelings and health",
+      "goal": "Say how you feel, name your nose, mouth, ear and knee, and say that you cough or sneeze.",
+      "notes": [
+        {
+          "id": "u17-l5-n1",
+          "title": "Feelings with être",
+          "body": "Use **être** to say how you are: *je suis inquiet*. Most feeling words add an **-e** for a woman: *inquiète*, *énervée*, *joyeuse*. Some feelings use **en** or **de** instead of an adjective: *en colère* (angry), *en forme* (fit) and *de bonne humeur* (in a good mood). Do not add an **-e** to these.",
+          "examples": [
+            {
+              "fr": "Tu es inquiet, Minou ?",
+              "en": "Are you worried, Minou?"
+            },
+            {
+              "fr": "Olive est de bonne humeur.",
+              "en": "Olive is in a good mood."
+            },
+            {
+              "fr": "Léa est en colère, Paul ?",
+              "en": "Is Léa angry, Paul?"
+            }
+          ]
+        },
+        {
+          "id": "u17-l5-n2",
+          "title": "Verbs: tousser, éternuer and se sentir",
+          "body": "*Tousser* (to cough) and *éternuer* (to sneeze) are regular **-er** verbs: *je tousse*, *tu tousses*, *il tousse*, and *j'éternue*, *tu éternues*, *elle éternue*. *Se sentir* (to feel) has **me** or **te** in front: *je me sens*, *tu te sens*. Add *bien* (well) or *mal* (unwell) after it.",
+          "examples": [
+            {
+              "fr": "Je tousse et j'éternue, madame.",
+              "en": "I cough and sneeze, madam."
+            },
+            {
+              "fr": "Minou éternue, Paul !",
+              "en": "Minou sneezes, Paul!"
+            },
+            {
+              "fr": "Tu te sens bien, Léa ?",
+              "en": "Do you feel well, Léa?"
+            }
+          ]
+        },
+        {
+          "id": "u17-l5-n3",
+          "title": "Body words and mal au",
+          "body": "Body words are nouns, so each one has its article: *le nez*, *la bouche*, *l'oreille*, *le genou*. *Les yeux* is always plural. With **avoir mal à**, join **à** to the article as you did before: *mal au genou* (knee), and *mal aux genoux* for more than one knee.",
+          "examples": [
+            {
+              "fr": "J'ai mal au genou, Paul.",
+              "en": "My knee hurts, Paul."
+            },
+            {
+              "fr": "Voici le mouchoir, madame.",
+              "en": "Here is the tissue, madam."
+            },
+            {
+              "fr": "L'oreille de Minou est grande.",
+              "en": "Minou's ear is big."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u17-l5-w1",
+          "fr": "inquiet(ète)",
+          "en": "worried / anxious",
+          "tip": "Feminine: inquiète."
+        },
+        {
+          "id": "u17-l5-w2",
+          "fr": "en colère",
+          "en": "angry",
+          "tip": "Use en, not de."
+        },
+        {
+          "id": "u17-l5-w3",
+          "fr": "énervé(e)",
+          "en": "annoyed / irritated",
+          "tip": "Feminine: énervée."
+        },
+        {
+          "id": "u17-l5-w4",
+          "fr": "joyeux(se)",
+          "en": "cheerful",
+          "tip": "Feminine: joyeuse."
+        },
+        {
+          "id": "u17-l5-w5",
+          "fr": "nerveux(se)",
+          "en": "nervous",
+          "tip": "Feminine: nerveuse."
+        },
+        {
+          "id": "u17-l5-w6",
+          "fr": "étonné(e)",
+          "en": "surprised",
+          "tip": "Feminine: étonnée."
+        },
+        {
+          "id": "u17-l5-w7",
+          "fr": "de bonne humeur",
+          "en": "in a good mood",
+          "tip": "The opposite is de mauvaise humeur."
+        },
+        {
+          "id": "u17-l5-w8",
+          "fr": "en forme",
+          "en": "fit / on form",
+          "tip": "Je suis en forme ! = I feel great!"
+        },
+        {
+          "id": "u17-l5-w9",
+          "fr": "soulagé(e)",
+          "en": "relieved",
+          "tip": "Feminine: soulagée."
+        },
+        {
+          "id": "u17-l5-w10",
+          "fr": "se sentir",
+          "en": "to feel",
+          "tip": "Je me sens bien / mal."
+        },
+        {
+          "id": "u17-l5-w11",
+          "fr": "le nez",
+          "en": "nose"
+        },
+        {
+          "id": "u17-l5-w12",
+          "fr": "les yeux",
+          "en": "eyes",
+          "tip": "Singular: l'œil."
+        },
+        {
+          "id": "u17-l5-w13",
+          "fr": "la bouche",
+          "en": "mouth"
+        },
+        {
+          "id": "u17-l5-w14",
+          "fr": "l'oreille",
+          "en": "ear",
+          "tip": "Feminine. Plural: les oreilles."
+        },
+        {
+          "id": "u17-l5-w15",
+          "fr": "le genou",
+          "en": "knee",
+          "tip": "Plural: les genoux."
+        },
+        {
+          "id": "u17-l5-w16",
+          "fr": "le mouchoir",
+          "en": "tissue / handkerchief"
+        },
+        {
+          "id": "u17-l5-w17",
+          "fr": "tousser",
+          "en": "to cough",
+          "tip": "Je tousse."
+        },
+        {
+          "id": "u17-l5-w18",
+          "fr": "éternuer",
+          "en": "to sneeze",
+          "tip": "J'éternue."
+        },
+        {
+          "id": "u17-l5-w19",
+          "fr": "le thermomètre",
+          "en": "thermometer"
+        },
+        {
+          "id": "u17-l5-w20",
+          "fr": "le sirop",
+          "en": "syrup",
+          "tip": "Le sirop pour la toux = cough syrup."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u17-l5-s1",
+          "fr": "Tu es inquiet, Minou ?",
+          "en": "Are you worried, Minou?",
+          "note": "u17-l5-n1"
+        },
+        {
+          "id": "u17-l5-s2",
+          "fr": "Olive est de bonne humeur.",
+          "en": "Olive is in a good mood.",
+          "note": "u17-l5-n1"
+        },
+        {
+          "id": "u17-l5-s3",
+          "fr": "Léa est en colère, Paul ?",
+          "en": "Is Léa angry, Paul?",
+          "note": "u17-l5-n1"
+        },
+        {
+          "id": "u17-l5-s4",
+          "fr": "Je tousse et j'éternue, madame.",
+          "en": "I cough and sneeze, madam.",
+          "note": "u17-l5-n2"
+        },
+        {
+          "id": "u17-l5-s5",
+          "fr": "Je me sens mal, monsieur.",
+          "en": "I feel unwell, sir.",
+          "note": "u17-l5-n2"
+        },
+        {
+          "id": "u17-l5-s6",
+          "fr": "Tu te sens bien, Léa ?",
+          "en": "Do you feel well, Léa?",
+          "note": "u17-l5-n2"
+        },
+        {
+          "id": "u17-l5-s7",
+          "fr": "J'ai mal au genou, Paul.",
+          "en": "My knee hurts, Paul.",
+          "note": "u17-l5-n3"
+        },
+        {
+          "id": "u17-l5-s8",
+          "fr": "Voici le mouchoir, madame.",
+          "en": "Here is the tissue, madam.",
+          "note": "u17-l5-n3"
+        },
+        {
+          "id": "u17-l5-s9",
+          "fr": "Je suis en forme, merci !",
+          "en": "I'm fit, thanks!",
+          "note": "u17-l5-n1"
+        },
+        {
+          "id": "u17-l5-s10",
+          "fr": "Il est étonné, Paul.",
+          "en": "He is surprised, Paul.",
+          "note": "u17-l5-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u17-l5-g1",
+          "prompt": "Olive est de ___ humeur.",
+          "en": "Olive is in a good mood.",
+          "answer": "bonne",
+          "options": [
+            "bonne",
+            "bon"
+          ],
+          "why": "u17-l5-n1"
+        },
+        {
+          "id": "u17-l5-g2",
+          "prompt": "Léa est ___, Paul ?",
+          "en": "Is Léa worried, Paul?",
+          "answer": "inquiète",
+          "options": [
+            "inquiète",
+            "inquiet"
+          ],
+          "why": "u17-l5-n1"
+        },
+        {
+          "id": "u17-l5-g3",
+          "prompt": "Je ___ beaucoup, monsieur.",
+          "en": "I cough a lot, sir.",
+          "answer": "tousse",
+          "options": [
+            "tousse",
+            "tousses"
+          ],
+          "why": "u17-l5-n2"
+        },
+        {
+          "id": "u17-l5-g4",
+          "prompt": "Tu te ___ bien, Léa ?",
+          "en": "Do you feel well, Léa?",
+          "answer": "sens",
+          "options": [
+            "sens",
+            "sent"
+          ],
+          "why": "u17-l5-n2"
+        },
+        {
+          "id": "u17-l5-g5",
+          "prompt": "Minou ___, madame.",
+          "en": "Minou sneezes, madam.",
+          "answer": "éternue",
+          "options": [
+            "éternue",
+            "éternuer"
+          ],
+          "why": "u17-l5-n2"
+        },
+        {
+          "id": "u17-l5-g6",
+          "prompt": "Je suis ___, merci !",
+          "en": "I'm fit, thanks!",
+          "answer": "en forme",
+          "options": [
+            "en forme",
+            "en colère"
+          ],
+          "why": "u17-l5-n1"
+        },
+        {
+          "id": "u17-l5-g7",
+          "prompt": "J'ai mal au ___, Paul.",
+          "en": "My knee hurts, Paul.",
+          "answer": "genou",
+          "options": [
+            "genou",
+            "genoux"
+          ],
+          "why": "u17-l5-n3"
+        },
+        {
+          "id": "u17-l5-g8",
+          "prompt": "Voici le ___, madame.",
+          "en": "Here is the tissue, madam.",
+          "answer": "mouchoir",
+          "options": [
+            "mouchoir",
+            "mouchoirs"
+          ],
+          "why": "u17-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u17-l5-v1",
+          "kind": "scale",
+          "title": "How I feel",
+          "caption": "From very bad to very good. Find the line that fits you today.",
+          "from": "très mal",
+          "to": "très bien",
+          "items": [
+            {
+              "fr": "Je me sens très mal.",
+              "en": "I feel very bad."
+            },
+            {
+              "fr": "Je ne vais pas bien.",
+              "en": "I'm not well."
+            },
+            {
+              "fr": "Ça va, merci.",
+              "en": "I'm OK, thanks."
+            },
+            {
+              "fr": "Je vais bien.",
+              "en": "I'm well."
+            },
+            {
+              "fr": "Je me sens bien.",
+              "en": "I feel good."
+            },
+            {
+              "fr": "Je me sens en forme !",
+              "en": "I feel great!"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u17-l5-r1",
+          "kind": "dialogue",
+          "title": "Minou has a cold",
+          "source": "Written for the course",
+          "intro": "Minou the cat has a cold. Olive the owl is a doctor, and she looks after him.",
+          "lines": [
+            {
+              "who": "Minou",
+              "fr": "Bonjour, Olive. Je suis malade.",
+              "en": "Hello, Olive. I am ill."
+            },
+            {
+              "who": "Olive",
+              "fr": "Oh, Minou ! Tu tousses beaucoup.",
+              "en": "Oh, Minou! You cough a lot."
+            },
+            {
+              "who": "Minou",
+              "fr": "Oui. J'éternue aussi. J'ai mal à la gorge.",
+              "en": "Yes. I sneeze too. My throat hurts."
+            },
+            {
+              "who": "Olive",
+              "fr": "Tu as de la fièvre ?",
+              "en": "Do you have a fever?"
+            },
+            {
+              "who": "Minou",
+              "fr": "Je ne sais pas. Je me sens très mal.",
+              "en": "I don't know. I feel very bad."
+            },
+            {
+              "who": "Olive",
+              "fr": "Voici le thermomètre. Un moment, Minou.",
+              "en": "Here is the thermometer. One moment, Minou."
+            },
+            {
+              "who": "Minou",
+              "fr": "Je n'aime pas le thermomètre !",
+              "en": "I don't like the thermometer!"
+            },
+            {
+              "who": "Olive",
+              "fr": "Tu as un peu de fièvre. Reste au lit.",
+              "en": "You have a little fever. Stay in bed."
+            },
+            {
+              "who": "Minou",
+              "fr": "D'accord. Et le sirop ?",
+              "en": "Okay. And the syrup?"
+            },
+            {
+              "who": "Olive",
+              "fr": "Voici le sirop et un mouchoir.",
+              "en": "Here is the syrup and a tissue."
+            },
+            {
+              "who": "Minou",
+              "fr": "Merci beaucoup, Olive. Je suis soulagé.",
+              "en": "Thank you so much, Olive. I'm relieved."
+            },
+            {
+              "who": "Olive",
+              "fr": "Tu te sens bien maintenant ?",
+              "en": "Do you feel well now?"
+            },
+            {
+              "who": "Minou",
+              "fr": "Oui ! Je me sens bien. Je suis joyeux !",
+              "en": "Yes! I feel well. I'm cheerful!"
+            },
+            {
+              "who": "Olive",
+              "fr": "Très bien. Au revoir, Minou !",
+              "en": "Very good. Goodbye, Minou!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is wrong with Minou?",
+              "options": [
+                "He has a broken leg.",
+                "He has a cold and a sore throat.",
+                "He is very hungry."
+              ],
+              "answer": "He has a cold and a sore throat."
+            },
+            {
+              "q": "What does Olive give him?",
+              "options": [
+                "A cake and a cup of tea.",
+                "A new jumper.",
+                "A syrup and a tissue."
+              ],
+              "answer": "A syrup and a tissue."
+            },
+            {
+              "q": "How does Minou feel at the end?",
+              "options": [
+                "Angry and tired.",
+                "Relieved and cheerful.",
+                "Worried and cold."
+              ],
+              "answer": "Relieved and cheerful."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
