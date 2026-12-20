@@ -21,9 +21,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **C1** (Stage 7)
 
-- [ ] Unit 93: Debating
-- [ ] Unit 94: Word building
-- [ ] Unit 95: Collocations
 - [ ] Unit 96: Economy and finance
 - [ ] Unit 97: Law and justice
 - [ ] Unit 98: Medicine and ethics
@@ -75,6 +72,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 95: Collocations — verb + noun, adjective + noun, natural phrasing
+- [x] Unit 94: Word building — prefixes, suffixes, word families, roots
+- [x] Unit 93: Debating — taking the floor, interrupting politely, countering, conceding; a heated meeting
 - [x] Unit 92: Presenting — announcing a plan, transitions, concluding, questions
 - [x] Unit 91: The argued essay — thesis, antithesis, synthesis; model essay
 - [x] Unit 90: Summarising — key ideas, rewording, staying neutral, linking sources

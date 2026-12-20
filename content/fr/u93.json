@@ -1,0 +1,2163 @@
+{
+  "id": "u93",
+  "number": 93,
+  "title": "Debating",
+  "summary": "Take part in a real debate: ask for the floor, interrupt politely, counter a misleading argument and concede a point without giving up your position. Then follow a stormy session of Vallonsec's town council.",
+  "canDo": [
+    "I can ask for the floor, link what I say to the previous speaker and chair a discussion.",
+    "I can interrupt politely, keep the floor and calm a debate that is getting heated.",
+    "I can reject a claim firmly and name a misleading argument such as an oversimplification or a lumping together.",
+    "I can concede a point, limit my concession and back down gracefully when I need to."
+  ],
+  "lessons": [
+    {
+      "id": "u93-l1",
+      "title": "Taking the floor",
+      "goal": "I can ask for the floor in a debate, link what I say to the previous speaker and frame a discussion as its chair.",
+      "notes": [
+        {
+          "id": "u93-l1-n1",
+          "title": "Demander la parole, avoir la parole",
+          "body": "Dans un débat organisé, on ne parle pas n'importe quand : on **demande la parole**, puis on **a la parole** quand l'animateur nous la donne. Pour entrer poliment dans la discussion : *si vous le permettez*, *permettez-moi de…*, *j'aimerais intervenir sur ce point*. Celui qui parle trop longtemps **monopolise la parole** et prend le **temps de parole** des autres.\n\nIn short: ask for the floor before you speak, and step in politely with si vous le permettez.",
+          "examples": [
+            {
+              "fr": "Je demande la parole, madame la présidente !",
+              "en": "I ask for the floor, Madam Chair!"
+            },
+            {
+              "fr": "Si vous le permettez, j'aimerais intervenir sur ce point.",
+              "en": "If you'll allow me, I'd like to speak on this point."
+            },
+            {
+              "fr": "Vous avez la parole, madame Ravel : trois minutes, pas plus.",
+              "en": "You have the floor, Ms Ravel: three minutes, no more."
+            }
+          ]
+        },
+        {
+          "id": "u93-l1-n2",
+          "title": "Rebondir, abonder, aller dans le sens de",
+          "body": "Une bonne intervention part de ce que l'autre vient de dire : *je voudrais **rebondir sur** ce que vient de dire Basile*. Pour montrer ton accord : *je **vais dans le sens de** Léa* (je la soutiens) ou, plus soutenu et plus fort, *j'**abonde dans votre sens*** (je suis tout à fait d'accord). Ensuite, donne ton avis : **pour ma part**, **à mon sens**.\n\nIn short: link your point to the previous speaker, then give your own view.",
+          "examples": [
+            {
+              "fr": "Je voudrais rebondir sur ce que vient de dire Basile.",
+              "en": "I'd like to pick up on what Basile has just said."
+            },
+            {
+              "fr": "J'abonde dans votre sens : le centre-ville est devenu trop bruyant.",
+              "en": "I agree with you entirely: the town centre has become too noisy."
+            },
+            {
+              "fr": "À mon sens, la vraie question est celle du stationnement.",
+              "en": "In my view, the real question is parking."
+            }
+          ],
+          "more": "*Rebondir* seul veut dire « repartir après une chute » (l'économie rebondit). *Rebondir sur* une idée, c'est la reprendre pour aller plus loin."
+        },
+        {
+          "id": "u93-l1-n3",
+          "title": "Animer un débat",
+          "body": "Celui qui **anime un débat** l'ouvre en rappelant **les termes du débat** (la question posée et les positions en présence). Souvent, il fait ensuite **un tour de table** : chacun parle à son tour, brièvement. **En préambule** et **d'entrée de jeu** annoncent ce qu'on dit en tout premier.\n\nIn short: the chair frames the question, then goes round the table.",
+          "examples": [
+            {
+              "fr": "En préambule, rappelons les termes du débat.",
+              "en": "To begin with, let's recall what the debate is about."
+            },
+            {
+              "fr": "Commençons par un tour de table : chacun dispose de deux minutes.",
+              "en": "Let's start by going round the table: everyone has two minutes."
+            },
+            {
+              "fr": "D'entrée de jeu, je vous le dis : je suis contre ce projet.",
+              "en": "I'll tell you from the outset: I'm against this project."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u93-l1-w1",
+          "fr": "demander la parole",
+          "en": "to ask for the floor, to ask to speak",
+          "tip": "Dans une réunion, on lève souvent la main pour demander la parole."
+        },
+        {
+          "id": "u93-l1-w2",
+          "fr": "avoir la parole",
+          "en": "to have the floor",
+          "tip": "Vous avez la parole : c'est à vous de parler."
+        },
+        {
+          "id": "u93-l1-w3",
+          "fr": "le temps de parole",
+          "en": "speaking time",
+          "tip": "À la télévision, le temps de parole des candidats est chronométré."
+        },
+        {
+          "id": "u93-l1-w4",
+          "fr": "monopoliser la parole",
+          "en": "to hog the floor",
+          "tip": "Monopoliser = garder pour soi seul."
+        },
+        {
+          "id": "u93-l1-w5",
+          "fr": "intervenir",
+          "en": "to speak (in a debate), to step in",
+          "tip": "Conjugué comme venir : je suis intervenu(e)."
+        },
+        {
+          "id": "u93-l1-w6",
+          "fr": "rebondir sur",
+          "en": "to pick up on (an idea, a remark)",
+          "tip": "Je rebondis sur votre remarque."
+        },
+        {
+          "id": "u93-l1-w7",
+          "fr": "abonder dans le sens de",
+          "en": "to agree entirely with",
+          "tip": "Soutenu. J'abonde dans votre sens."
+        },
+        {
+          "id": "u93-l1-w8",
+          "fr": "aller dans le sens de",
+          "en": "to support, to back up (an idea, a person)",
+          "tip": "Ces chiffres vont dans le sens de votre hypothèse."
+        },
+        {
+          "id": "u93-l1-w9",
+          "fr": "pour ma part",
+          "en": "for my part, as for me",
+          "tip": "Pour sa part, pour notre part…"
+        },
+        {
+          "id": "u93-l1-w10",
+          "fr": "à mon sens",
+          "en": "in my view",
+          "tip": "Un peu plus soutenu que « à mon avis »."
+        },
+        {
+          "id": "u93-l1-w11",
+          "fr": "en préambule",
+          "en": "by way of introduction, to begin with",
+          "tip": "Un préambule = une introduction."
+        },
+        {
+          "id": "u93-l1-w12",
+          "fr": "d'entrée de jeu",
+          "en": "from the outset, right away",
+          "tip": "Comme d'emblée, mais un peu plus familier."
+        },
+        {
+          "id": "u93-l1-w13",
+          "fr": "au cœur du débat",
+          "en": "at the heart of the debate",
+          "tip": "La sécurité est au cœur du débat."
+        },
+        {
+          "id": "u93-l1-w14",
+          "fr": "les termes du débat",
+          "en": "what the debate is about, the terms of the debate",
+          "tip": "Poser les termes du débat = présenter la question."
+        },
+        {
+          "id": "u93-l1-w15",
+          "fr": "le contradicteur / la contradictrice",
+          "en": "opponent (in a debate)",
+          "tip": "Celui ou celle qui défend l'avis contraire."
+        },
+        {
+          "id": "u93-l1-w16",
+          "fr": "l'assistance",
+          "en": "audience, those present",
+          "tip": "Féminin. Les personnes présentes dans la salle."
+        },
+        {
+          "id": "u93-l1-w17",
+          "fr": "faire un tour de table",
+          "en": "to go round the table",
+          "tip": "Chacun parle à son tour."
+        },
+        {
+          "id": "u93-l1-w18",
+          "fr": "la table ronde",
+          "en": "round table, panel discussion",
+          "tip": "Un débat entre plusieurs invités."
+        },
+        {
+          "id": "u93-l1-w19",
+          "fr": "animer un débat",
+          "en": "to chair a debate, to host a discussion",
+          "tip": "L'animateur, l'animatrice anime le débat."
+        },
+        {
+          "id": "u93-l1-w20",
+          "fr": "si vous le permettez",
+          "en": "if you'll allow me",
+          "tip": "Avec un ami : si tu permets."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u93-l1-s1",
+          "fr": "Je demande la parole, madame la présidente !",
+          "en": "I ask for the floor, Madam Chair!",
+          "note": "u93-l1-n1"
+        },
+        {
+          "id": "u93-l1-s2",
+          "fr": "Si vous le permettez, j'aimerais intervenir sur ce point.",
+          "en": "If you'll allow me, I'd like to speak on this point.",
+          "note": "u93-l1-n1"
+        },
+        {
+          "id": "u93-l1-s3",
+          "fr": "Vous avez la parole, madame Ravel : trois minutes, pas plus.",
+          "en": "You have the floor, Ms Ravel: three minutes, no more.",
+          "note": "u93-l1-n1"
+        },
+        {
+          "id": "u93-l1-s4",
+          "fr": "Hugo monopolise la parole depuis dix minutes : laissons parler les autres.",
+          "en": "Hugo has been hogging the floor for ten minutes: let's let the others speak.",
+          "note": "u93-l1-n1"
+        },
+        {
+          "id": "u93-l1-s5",
+          "fr": "Je voudrais rebondir sur ce que vient de dire Basile.",
+          "en": "I'd like to pick up on what Basile has just said.",
+          "note": "u93-l1-n2"
+        },
+        {
+          "id": "u93-l1-s6",
+          "fr": "J'abonde dans votre sens : le centre-ville est devenu trop bruyant.",
+          "en": "I agree with you entirely: the town centre has become too noisy.",
+          "note": "u93-l1-n2"
+        },
+        {
+          "id": "u93-l1-s7",
+          "fr": "Pour ma part, je comprends que les commerçants s'inquiètent.",
+          "en": "For my part, I understand that the shopkeepers are worried.",
+          "note": "u93-l1-n2"
+        },
+        {
+          "id": "u93-l1-s8",
+          "fr": "À mon sens, la vraie question est celle du stationnement.",
+          "en": "In my view, the real question is parking.",
+          "note": "u93-l1-n2"
+        },
+        {
+          "id": "u93-l1-s9",
+          "fr": "En préambule, rappelons les termes du débat.",
+          "en": "To begin with, let's recall what the debate is about.",
+          "note": "u93-l1-n3"
+        },
+        {
+          "id": "u93-l1-s10",
+          "fr": "Commençons par un tour de table : chacun dispose de deux minutes.",
+          "en": "Let's start by going round the table: everyone has two minutes.",
+          "note": "u93-l1-n3"
+        },
+        {
+          "id": "u93-l1-s11",
+          "fr": "Plume anime la table ronde organisée par L'Écho de Vallonsec.",
+          "en": "Plume is chairing the panel discussion organised by L'Écho de Vallonsec.",
+          "note": "u93-l1-n3"
+        },
+        {
+          "id": "u93-l1-s12",
+          "fr": "Dans l'assistance, plusieurs habitants ont applaudi mon contradicteur.",
+          "en": "In the audience, several residents applauded my opponent."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u93-l1-g1",
+          "prompt": "Je ___ la parole, madame la présidente !",
+          "en": "I ask for the floor, Madam Chair!",
+          "answer": "demande",
+          "options": [
+            "demande",
+            "demandes",
+            "demander"
+          ],
+          "why": "u93-l1-n1"
+        },
+        {
+          "id": "u93-l1-g2",
+          "prompt": "Si vous le ___, j'aimerais intervenir sur ce point.",
+          "en": "If you'll allow me, I'd like to speak on this point.",
+          "answer": "permettez",
+          "options": [
+            "permettez",
+            "permet",
+            "permis"
+          ],
+          "why": "u93-l1-n1"
+        },
+        {
+          "id": "u93-l1-g3",
+          "prompt": "Vous ___ la parole, madame Ravel.",
+          "en": "You have the floor, Ms Ravel.",
+          "answer": "avez",
+          "options": [
+            "avez",
+            "êtes",
+            "faites"
+          ],
+          "why": "u93-l1-n1"
+        },
+        {
+          "id": "u93-l1-g4",
+          "prompt": "Hugo ___ la parole depuis dix minutes.",
+          "en": "Hugo has been hogging the floor for ten minutes.",
+          "answer": "monopolise",
+          "options": [
+            "monopolise",
+            "monopolisé",
+            "monopoliser"
+          ],
+          "why": "u93-l1-n1"
+        },
+        {
+          "id": "u93-l1-g5",
+          "prompt": "Je voudrais rebondir ___ ce que vient de dire Basile.",
+          "en": "I'd like to pick up on what Basile has just said.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "à",
+            "de"
+          ],
+          "why": "u93-l1-n2"
+        },
+        {
+          "id": "u93-l1-g6",
+          "prompt": "J'abonde ___ votre sens.",
+          "en": "I agree with you entirely.",
+          "answer": "dans",
+          "options": [
+            "dans",
+            "en",
+            "à"
+          ],
+          "why": "u93-l1-n2"
+        },
+        {
+          "id": "u93-l1-g7",
+          "prompt": "___ mon sens, la vraie question est celle du stationnement.",
+          "en": "In my view, the real question is parking.",
+          "answer": "À",
+          "options": [
+            "À",
+            "En",
+            "Par"
+          ],
+          "why": "u93-l1-n2"
+        },
+        {
+          "id": "u93-l1-g8",
+          "prompt": "Commençons par un tour ___ table.",
+          "en": "Let's start by going round the table.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "en"
+          ],
+          "why": "u93-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u93-l1-v1",
+          "kind": "scale",
+          "title": "Prendre la parole : du soutenu au familier",
+          "caption": "Choisis la formule selon la situation : un conseil municipal n'est pas un dîner entre amis.",
+          "from": "Soutenu",
+          "to": "Familier",
+          "items": [
+            {
+              "fr": "Si vous le permettez, j'aimerais intervenir sur ce point.",
+              "en": "If you'll allow me, I'd like to speak on this point."
+            },
+            {
+              "fr": "Permettez-moi d'ajouter un mot.",
+              "en": "Allow me to add a word."
+            },
+            {
+              "fr": "Je voudrais rebondir sur ce que vous venez de dire.",
+              "en": "I'd like to pick up on what you've just said."
+            },
+            {
+              "fr": "Je peux dire quelque chose ?",
+              "en": "Can I say something?"
+            },
+            {
+              "fr": "Attends, moi aussi, j'ai un truc à dire !",
+              "en": "Hang on, I've got something to say too!"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u93-l1-r1",
+          "kind": "culture",
+          "title": "Le débat de l'entre-deux-tours",
+          "source": "Written for the course",
+          "intro": "A French political tradition: the televised debate between the two final candidates in a presidential election. The quotations are the famous lines as they are usually reported.",
+          "lines": [
+            {
+              "fr": "Depuis 1974, la France a une tradition : entre les deux tours de l'élection présidentielle, les deux finalistes débattent en direct à la télévision.",
+              "en": "Since 1974, France has had a tradition: between the two rounds of the presidential election, the two finalists debate live on television."
+            },
+            {
+              "fr": "Deux journalistes animent le débat, et des chronomètres mesurent le temps de parole de chaque candidat : à la fin, il doit être à peu près le même pour les deux.",
+              "en": "Two journalists chair the debate, and clocks measure each candidate's speaking time: at the end, it must be roughly the same for both."
+            },
+            {
+              "fr": "Certaines répliques sont restées célèbres. En 1974, Valéry Giscard d'Estaing lance à François Mitterrand : « Vous n'avez pas, monsieur Mitterrand, le monopole du cœur. »",
+              "en": "Some lines have become famous. In 1974, Valéry Giscard d'Estaing told François Mitterrand: \"You do not have, Mr Mitterrand, a monopoly on compassion.\""
+            },
+            {
+              "fr": "Ce soir-là, il le traite aussi d'« homme du passé ». Sept ans plus tard, lors de leur second débat, Mitterrand lui répond qu'il est devenu « l'homme du passif », c'est-à-dire d'un mauvais bilan.",
+              "en": "That evening he also called him \"a man of the past\". Seven years later, in their second debate, Mitterrand replied that Giscard had become \"the man of the liabilities\", in other words of a poor record."
+            },
+            {
+              "fr": "Il y a eu un débat à chaque élection depuis, sauf en 2002 : cette année-là, Jacques Chirac a refusé de débattre avec Jean-Marie Le Pen.",
+              "en": "There has been a debate at every election since, except in 2002: that year, Jacques Chirac refused to debate Jean-Marie Le Pen."
+            },
+            {
+              "fr": "Pour les candidats, l'exercice est redoutable : il faut savoir prendre la parole au bon moment, ne pas laisser l'adversaire la monopoliser et garder son calme pendant toute une soirée.",
+              "en": "For the candidates, it is a daunting exercise: you have to know when to take the floor, not let your opponent hog it, and keep calm for a whole evening."
+            }
+          ],
+          "questions": [
+            {
+              "q": "When did this tradition begin?",
+              "options": [
+                "In 1974",
+                "In 1981",
+                "In 2002"
+              ],
+              "answer": "In 1974"
+            },
+            {
+              "q": "What is measured during the debate?",
+              "options": [
+                "Each candidate's speaking time",
+                "The audience's reactions",
+                "The number of questions"
+              ],
+              "answer": "Each candidate's speaking time"
+            },
+            {
+              "q": "What happened in 2002?",
+              "options": [
+                "There was no debate",
+                "There were two debates",
+                "The debate was on the radio"
+              ],
+              "answer": "There was no debate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u93-l2",
+      "title": "Interrupting politely",
+      "goal": "I can interrupt politely, keep the floor when someone cuts me off, digress and come back, and calm a debate down.",
+      "notes": [
+        {
+          "id": "u93-l2-n1",
+          "title": "Couper la parole avec courtoisie",
+          "body": "*Couper la parole* n'est pas forcément impoli si on le fait avec **courtoisie**. Commence par t'excuser : **pardon de vous interrompre**, *excusez-moi, juste un mot*. Pour arrêter tout de suite une affirmation fausse, c'est plus direct : **je vous arrête tout de suite**. Et si on te coupe la parole, défends ton tour : **laissez-moi finir**.\n\nIn short: apologise when you interrupt, and claim your turn back with laissez-moi finir.",
+          "examples": [
+            {
+              "fr": "Pardon de vous interrompre, mais le chiffre que vous citez est faux.",
+              "en": "Sorry to interrupt, but the figure you're quoting is wrong."
+            },
+            {
+              "fr": "Je vous arrête tout de suite : personne n'a parlé de fermer les commerces.",
+              "en": "Let me stop you right there: nobody has talked about closing the shops."
+            },
+            {
+              "fr": "Laissez-moi finir, s'il vous plaît, je ne vous ai pas coupé la parole.",
+              "en": "Let me finish, please, I didn't cut you off."
+            }
+          ]
+        },
+        {
+          "id": "u93-l2-n2",
+          "title": "Ouvrir une parenthèse, reprendre le fil",
+          "body": "Pour sortir un instant du sujet, annonce-le : **j'ouvre une parenthèse**… puis **je referme la parenthèse**. Une digression trop longue fait **perdre le fil** (on ne sait plus où on en est). Pour revenir au sujet : **où en étais-je ?**, *je reprends le fil*.\n\nIn short: announce a digression, close it, and pick up the thread again.",
+          "examples": [
+            {
+              "fr": "J'ouvre une petite parenthèse : mon grand-père tenait déjà un café sur cette place.",
+              "en": "A quick aside: my grandfather already ran a café on this square."
+            },
+            {
+              "fr": "Je referme la parenthèse et je reviens au stationnement.",
+              "en": "I'll close the aside and come back to parking."
+            },
+            {
+              "fr": "Pardon, j'ai perdu le fil. Où en étais-je ?",
+              "en": "Sorry, I've lost the thread. Where was I?"
+            }
+          ]
+        },
+        {
+          "id": "u93-l2-n3",
+          "title": "Quand le ton monte",
+          "body": "Quand le débat s'échauffe, l'animateur doit **recadrer le débat** (le ramener au sujet) ou **rappeler à l'ordre** un participant. **Hausser le ton** et **s'emporter**, c'est perdre son calme ; **garder son sang-froid** et **calmer le jeu**, c'est l'inverse. Attention au pronom : *la présidente **l'**a rappelé à l'ordre*.\n\nIn short: the chair brings people back to order; keep your cool and calm things down.",
+          "examples": [
+            {
+              "fr": "La présidente l'a rappelé à l'ordre deux fois.",
+              "en": "The chair called him to order twice."
+            },
+            {
+              "fr": "Inutile de hausser le ton : nous vous écoutons.",
+              "en": "There's no need to raise your voice: we're listening."
+            },
+            {
+              "fr": "Basile a gardé son sang-froid et a calmé le jeu.",
+              "en": "Basile kept his cool and calmed things down."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u93-l2-w1",
+          "fr": "pardon de vous interrompre",
+          "en": "sorry to interrupt",
+          "tip": "Avec un ami : pardon de te couper."
+        },
+        {
+          "id": "u93-l2-w2",
+          "fr": "je vous arrête tout de suite",
+          "en": "let me stop you right there",
+          "tip": "Direct, presque sec : pour corriger une erreur."
+        },
+        {
+          "id": "u93-l2-w3",
+          "fr": "laissez-moi finir",
+          "en": "let me finish",
+          "tip": "Avec un ami : laisse-moi finir !"
+        },
+        {
+          "id": "u93-l2-w4",
+          "fr": "ouvrir une parenthèse",
+          "en": "to make an aside, to digress briefly",
+          "tip": "J'ouvre une parenthèse…"
+        },
+        {
+          "id": "u93-l2-w5",
+          "fr": "refermer la parenthèse",
+          "en": "to close the aside, to get back to the point",
+          "tip": "Je referme la parenthèse."
+        },
+        {
+          "id": "u93-l2-w6",
+          "fr": "perdre le fil",
+          "en": "to lose the thread",
+          "tip": "Le fil = la suite logique de ce qu'on dit."
+        },
+        {
+          "id": "u93-l2-w7",
+          "fr": "reprendre le fil",
+          "en": "to pick up the thread again",
+          "tip": "Reprendre le fil de la discussion."
+        },
+        {
+          "id": "u93-l2-w8",
+          "fr": "où en étais-je ?",
+          "en": "where was I?",
+          "tip": "Plus courant à l'oral : où j'en étais ?"
+        },
+        {
+          "id": "u93-l2-w9",
+          "fr": "empiéter sur",
+          "en": "to encroach on, to eat into (time, space)",
+          "tip": "Empiéter sur le temps de parole de quelqu'un."
+        },
+        {
+          "id": "u93-l2-w10",
+          "fr": "déborder",
+          "en": "to run over (time), to go beyond (a subject)",
+          "tip": "Nous avons débordé de dix minutes."
+        },
+        {
+          "id": "u93-l2-w11",
+          "fr": "recadrer",
+          "en": "to refocus, to bring back on track",
+          "tip": "Recadrer le débat ; aussi : recadrer un employé (le remettre à sa place)."
+        },
+        {
+          "id": "u93-l2-w12",
+          "fr": "rappeler à l'ordre",
+          "en": "to call to order",
+          "tip": "Le rappel à l'ordre."
+        },
+        {
+          "id": "u93-l2-w13",
+          "fr": "la cacophonie",
+          "en": "cacophony, everyone talking at once",
+          "tip": "Quand tout le monde parle en même temps."
+        },
+        {
+          "id": "u93-l2-w14",
+          "fr": "le tumulte",
+          "en": "uproar, commotion",
+          "tip": "Dans le tumulte = au milieu du bruit et de l'agitation."
+        },
+        {
+          "id": "u93-l2-w15",
+          "fr": "chahuter",
+          "en": "to heckle, to barrack",
+          "tip": "Le chahut = le bruit et le désordre d'un groupe."
+        },
+        {
+          "id": "u93-l2-w16",
+          "fr": "s'emporter",
+          "en": "to lose your temper",
+          "tip": "Il s'est emporté contre le maire."
+        },
+        {
+          "id": "u93-l2-w17",
+          "fr": "hausser le ton",
+          "en": "to raise your voice",
+          "tip": "Hausser = rendre plus haut."
+        },
+        {
+          "id": "u93-l2-w18",
+          "fr": "garder son sang-froid",
+          "en": "to keep your cool",
+          "tip": "Le sang-froid : littéralement, le sang froid."
+        },
+        {
+          "id": "u93-l2-w19",
+          "fr": "calmer le jeu",
+          "en": "to calm things down",
+          "tip": "Une image du sport : ralentir le jeu."
+        },
+        {
+          "id": "u93-l2-w20",
+          "fr": "la courtoisie",
+          "en": "courtesy",
+          "tip": "Courtois(e) = poli et aimable."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u93-l2-s1",
+          "fr": "Pardon de vous interrompre, mais le chiffre que vous citez est faux.",
+          "en": "Sorry to interrupt, but the figure you're quoting is wrong.",
+          "note": "u93-l2-n1"
+        },
+        {
+          "id": "u93-l2-s2",
+          "fr": "Je vous arrête tout de suite : personne n'a parlé de fermer les commerces.",
+          "en": "Let me stop you right there: nobody has talked about closing the shops.",
+          "note": "u93-l2-n1"
+        },
+        {
+          "id": "u93-l2-s3",
+          "fr": "Laissez-moi finir, s'il vous plaît, je ne vous ai pas coupé la parole.",
+          "en": "Let me finish, please, I didn't cut you off.",
+          "note": "u93-l2-n1"
+        },
+        {
+          "id": "u93-l2-s4",
+          "fr": "J'ouvre une petite parenthèse : mon grand-père tenait déjà un café sur cette place.",
+          "en": "A quick aside: my grandfather already ran a café on this square.",
+          "note": "u93-l2-n2"
+        },
+        {
+          "id": "u93-l2-s5",
+          "fr": "Je referme la parenthèse et je reviens au stationnement.",
+          "en": "I'll close the aside and come back to parking.",
+          "note": "u93-l2-n2"
+        },
+        {
+          "id": "u93-l2-s6",
+          "fr": "Pardon, j'ai perdu le fil. Où en étais-je ?",
+          "en": "Sorry, I've lost the thread. Where was I?",
+          "note": "u93-l2-n2"
+        },
+        {
+          "id": "u93-l2-s7",
+          "fr": "La présidente l'a rappelé à l'ordre deux fois.",
+          "en": "The chair called him to order twice.",
+          "note": "u93-l2-n3"
+        },
+        {
+          "id": "u93-l2-s8",
+          "fr": "Inutile de hausser le ton : nous vous écoutons.",
+          "en": "There's no need to raise your voice: we're listening.",
+          "note": "u93-l2-n3"
+        },
+        {
+          "id": "u93-l2-s9",
+          "fr": "Basile a gardé son sang-froid et a calmé le jeu.",
+          "en": "Basile kept his cool and calmed things down.",
+          "note": "u93-l2-n3"
+        },
+        {
+          "id": "u93-l2-s10",
+          "fr": "Dans le tumulte, personne n'entendait l'animatrice, qui a dû recadrer le débat.",
+          "en": "In the uproar, nobody could hear the chair, who had to bring the debate back on track.",
+          "note": "u93-l2-n3"
+        },
+        {
+          "id": "u93-l2-s11",
+          "fr": "Vous empiétez sur le temps de parole de votre voisine.",
+          "en": "You're eating into your neighbour's speaking time."
+        },
+        {
+          "id": "u93-l2-s12",
+          "fr": "Quand quelques jeunes ont chahuté le maire, ça a été la cacophonie.",
+          "en": "When a few young people heckled the mayor, it was chaos."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u93-l2-g1",
+          "prompt": "Pardon ___ vous interrompre, mais le chiffre est faux.",
+          "en": "Sorry to interrupt, but the figure is wrong.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "que"
+          ],
+          "why": "u93-l2-n1"
+        },
+        {
+          "id": "u93-l2-g2",
+          "prompt": "Je vous ___ tout de suite : personne n'a parlé de ça.",
+          "en": "Let me stop you right there: nobody has talked about that.",
+          "answer": "arrête",
+          "options": [
+            "arrête",
+            "arrêtes",
+            "arrêter"
+          ],
+          "why": "u93-l2-n1"
+        },
+        {
+          "id": "u93-l2-g3",
+          "prompt": "Laissez-moi ___, s'il vous plaît.",
+          "en": "Let me finish, please.",
+          "answer": "finir",
+          "options": [
+            "finir",
+            "fini",
+            "finis"
+          ],
+          "why": "u93-l2-n1"
+        },
+        {
+          "id": "u93-l2-g4",
+          "prompt": "Je ___ la parenthèse et je reviens au sujet.",
+          "en": "I'll close the aside and come back to the subject.",
+          "answer": "referme",
+          "options": [
+            "referme",
+            "refermes",
+            "refermé"
+          ],
+          "why": "u93-l2-n2"
+        },
+        {
+          "id": "u93-l2-g5",
+          "prompt": "Pardon, j'ai perdu le ___. Où en étais-je ?",
+          "en": "Sorry, I've lost the thread. Where was I?",
+          "answer": "fil",
+          "options": [
+            "fil",
+            "fille",
+            "file"
+          ],
+          "why": "u93-l2-n2"
+        },
+        {
+          "id": "u93-l2-g6",
+          "prompt": "La présidente l'a rappelé ___ l'ordre.",
+          "en": "The chair called him to order.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "en"
+          ],
+          "why": "u93-l2-n3"
+        },
+        {
+          "id": "u93-l2-g7",
+          "prompt": "Inutile de ___ le ton : nous vous écoutons.",
+          "en": "There's no need to raise your voice: we're listening.",
+          "answer": "hausser",
+          "options": [
+            "hausser",
+            "haussez",
+            "haussé"
+          ],
+          "why": "u93-l2-n3"
+        },
+        {
+          "id": "u93-l2-g8",
+          "prompt": "Vous empiétez ___ le temps de parole de votre voisine.",
+          "en": "You're eating into your neighbour's speaking time.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "dans",
+            "à"
+          ],
+          "why": "u93-l2-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u93-l2-v1",
+          "kind": "table",
+          "title": "Interrompre, se défendre, recadrer",
+          "caption": "Une formule pour chaque moment délicat d'un débat.",
+          "head": [
+            "Situation",
+            "Ce qu'on dit"
+          ],
+          "rows": [
+            [
+              "couper la parole poliment",
+              "Pardon de vous interrompre, mais…"
+            ],
+            [
+              "corriger une erreur",
+              "Je vous arrête tout de suite."
+            ],
+            [
+              "garder la parole",
+              "Laissez-moi finir, s'il vous plaît."
+            ],
+            [
+              "faire une digression",
+              "J'ouvre une parenthèse…"
+            ],
+            [
+              "revenir au sujet",
+              "Je referme la parenthèse. Où en étais-je ?"
+            ],
+            [
+              "recadrer (l'animateur)",
+              "Revenons au sujet, s'il vous plaît."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u93-l3",
+      "title": "Countering",
+      "goal": "I can reject a claim firmly, name a misleading argument and point out the weak spot in my opponent's reasoning.",
+      "notes": [
+        {
+          "id": "u93-l3-n1",
+          "title": "Contester fermement",
+          "body": "Pour rejeter une affirmation avec force, sans être impoli : **je m'inscris en faux contre** cette idée (soutenu), *c'est une **contrevérité*** (une affirmation fausse). Pour détruire un argument : **battre en brèche**, **tordre le cou à** une idée reçue. À l'oral, plus familier : **ça ne tient pas la route**.\n\nIn short: reject a claim firmly but politely; ça ne tient pas la route is the informal version.",
+          "examples": [
+            {
+              "fr": "Je m'inscris en faux contre cette affirmation : les ventes n'ont pas baissé.",
+              "en": "I strongly dispute that claim: sales have not fallen."
+            },
+            {
+              "fr": "Cette étude bat en brèche l'idée que les piétons achètent moins.",
+              "en": "This study demolishes the idea that pedestrians buy less."
+            },
+            {
+              "fr": "Franchement, votre raisonnement ne tient pas la route.",
+              "en": "Frankly, your reasoning doesn't hold up."
+            }
+          ]
+        },
+        {
+          "id": "u93-l3-n2",
+          "title": "Démasquer un argument fallacieux",
+          "body": "Un argument **fallacieux** a l'air logique, mais il trompe. Nomme le problème : *vous **faites l'amalgame*** (vous mélangez deux choses différentes) ; *c'est un **raccourci*** (une simplification abusive) ; *vous me faites un **procès d'intention*** (vous m'attribuez des intentions que je n'ai pas) ; *vous **sortez** mes propos **de leur contexte*** ; *vous **jouez sur les mots***.\n\nIn short: name the trick hidden in your opponent's argument.",
+          "examples": [
+            {
+              "fr": "Ne faites pas l'amalgame entre les cyclistes et les chauffards.",
+              "en": "Don't lump cyclists together with reckless drivers."
+            },
+            {
+              "fr": "Vous me faites un procès d'intention : je n'ai jamais voulu fermer les commerces.",
+              "en": "You're attributing intentions to me: I never wanted to close the shops."
+            },
+            {
+              "fr": "« Moins de voitures, donc moins de clients » : c'est un raccourci.",
+              "en": "\"Fewer cars, so fewer customers\": that's an oversimplification."
+            }
+          ]
+        },
+        {
+          "id": "u93-l3-n3",
+          "title": "Encore faut-il que, reste à savoir si",
+          "body": "Pour montrer la faille d'un argument, ajoute une condition : tu connais déjà **encore faut-il que** + subjonctif (= mais il faut d'abord que…). **Reste à savoir si** + indicatif exprime un doute sur la suite, et **ça reste à prouver** met en doute une affirmation. Tu peux aussi **prendre** l'adversaire **au mot** (accepter sa proposition pour le mettre à l'épreuve) ou **retourner l'argument** contre lui.\n\nIn short: encore faut-il que + subjunctive adds a condition; reste à savoir si + indicative raises a doubt.",
+          "examples": [
+            {
+              "fr": "Les clients viendront à pied ? Encore faut-il qu'ils habitent près du centre.",
+              "en": "Customers will come on foot? Only if they live near the centre."
+            },
+            {
+              "fr": "Reste à savoir si les commerçants accepteront ce projet.",
+              "en": "It remains to be seen whether the shopkeepers will accept this project."
+            },
+            {
+              "fr": "Je vous prends au mot : organisons un essai d'un mois.",
+              "en": "I'll take you at your word: let's organise a one-month trial."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u93-l3-w1",
+          "fr": "s'inscrire en faux contre",
+          "en": "to strongly dispute, to deny firmly",
+          "tip": "Soutenu. Je m'inscris en faux contre cette affirmation."
+        },
+        {
+          "id": "u93-l3-w2",
+          "fr": "battre en brèche",
+          "en": "to demolish, to undermine (an argument, an idea)",
+          "tip": "Une brèche = une ouverture dans un mur."
+        },
+        {
+          "id": "u93-l3-w3",
+          "fr": "tordre le cou à",
+          "en": "to put an end to, to debunk (an idea)",
+          "tip": "Tordre le cou à une idée reçue."
+        },
+        {
+          "id": "u93-l3-w4",
+          "fr": "ça ne tient pas la route",
+          "en": "that doesn't hold up, it makes no sense",
+          "tip": "Familier. Aussi : ça ne tient pas debout."
+        },
+        {
+          "id": "u93-l3-w5",
+          "fr": "faire l'amalgame",
+          "en": "to lump together (different things)",
+          "tip": "Faire l'amalgame entre deux choses."
+        },
+        {
+          "id": "u93-l3-w6",
+          "fr": "le raccourci",
+          "en": "oversimplification; also shortcut (on a road)",
+          "tip": "Un raccourci facile."
+        },
+        {
+          "id": "u93-l3-w7",
+          "fr": "le procès d'intention",
+          "en": "attributing (bad) intentions to someone without proof",
+          "tip": "Faire un procès d'intention à quelqu'un."
+        },
+        {
+          "id": "u93-l3-w8",
+          "fr": "fallacieux / fallacieuse",
+          "en": "fallacious, misleading",
+          "tip": "Un argument fallacieux, une promesse fallacieuse."
+        },
+        {
+          "id": "u93-l3-w9",
+          "fr": "la contrevérité",
+          "en": "untruth, falsehood",
+          "tip": "Plus poli que « mensonge »."
+        },
+        {
+          "id": "u93-l3-w10",
+          "fr": "sortir de son contexte",
+          "en": "to take out of context",
+          "tip": "Une phrase sortie de son contexte."
+        },
+        {
+          "id": "u93-l3-w11",
+          "fr": "prendre au mot",
+          "en": "to take (someone) at their word",
+          "tip": "Je vous prends au mot."
+        },
+        {
+          "id": "u93-l3-w12",
+          "fr": "retourner l'argument",
+          "en": "to turn the argument around",
+          "tip": "Retourner l'argument contre quelqu'un."
+        },
+        {
+          "id": "u93-l3-w13",
+          "fr": "l'incohérence",
+          "en": "inconsistency",
+          "tip": "Féminin. Contraire : la cohérence."
+        },
+        {
+          "id": "u93-l3-w14",
+          "fr": "loin de là",
+          "en": "far from it",
+          "tip": "C'est parfait ? Loin de là !"
+        },
+        {
+          "id": "u93-l3-w15",
+          "fr": "ça reste à prouver",
+          "en": "that remains to be proven",
+          "tip": "Plus soutenu : cela reste à démontrer."
+        },
+        {
+          "id": "u93-l3-w16",
+          "fr": "reste à savoir si",
+          "en": "it remains to be seen whether",
+          "tip": "Sans article ni « il » au début."
+        },
+        {
+          "id": "u93-l3-w17",
+          "fr": "l'argument massue",
+          "en": "knockout argument, clincher",
+          "tip": "Une massue = un gros bâton."
+        },
+        {
+          "id": "u93-l3-w18",
+          "fr": "irréfutable",
+          "en": "irrefutable",
+          "tip": "Une preuve irréfutable."
+        },
+        {
+          "id": "u93-l3-w19",
+          "fr": "les chiffres parlent d'eux-mêmes",
+          "en": "the figures speak for themselves",
+          "tip": "Les faits parlent d'eux-mêmes."
+        },
+        {
+          "id": "u93-l3-w20",
+          "fr": "jouer sur les mots",
+          "en": "to quibble, to play with words",
+          "tip": "Ne jouons pas sur les mots."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u93-l3-s1",
+          "fr": "Je m'inscris en faux contre cette affirmation : les ventes n'ont pas baissé.",
+          "en": "I strongly dispute that claim: sales have not fallen.",
+          "note": "u93-l3-n1"
+        },
+        {
+          "id": "u93-l3-s2",
+          "fr": "Cette étude bat en brèche l'idée que les piétons achètent moins.",
+          "en": "This study demolishes the idea that pedestrians buy less.",
+          "note": "u93-l3-n1"
+        },
+        {
+          "id": "u93-l3-s3",
+          "fr": "Franchement, votre raisonnement ne tient pas la route.",
+          "en": "Frankly, your reasoning doesn't hold up.",
+          "note": "u93-l3-n1"
+        },
+        {
+          "id": "u93-l3-s4",
+          "fr": "Ne faites pas l'amalgame entre les cyclistes et les chauffards.",
+          "en": "Don't lump cyclists together with reckless drivers.",
+          "note": "u93-l3-n2"
+        },
+        {
+          "id": "u93-l3-s5",
+          "fr": "Vous me faites un procès d'intention : je n'ai jamais voulu fermer les commerces.",
+          "en": "You're attributing intentions to me: I never wanted to close the shops.",
+          "note": "u93-l3-n2"
+        },
+        {
+          "id": "u93-l3-s6",
+          "fr": "« Moins de voitures, donc moins de clients » : c'est un raccourci.",
+          "en": "\"Fewer cars, so fewer customers\": that's an oversimplification.",
+          "note": "u93-l3-n2"
+        },
+        {
+          "id": "u93-l3-s7",
+          "fr": "Les clients viendront à pied ? Encore faut-il qu'ils habitent près du centre.",
+          "en": "Customers will come on foot? Only if they live near the centre.",
+          "note": "u93-l3-n3"
+        },
+        {
+          "id": "u93-l3-s8",
+          "fr": "Reste à savoir si les commerçants accepteront ce projet.",
+          "en": "It remains to be seen whether the shopkeepers will accept this project.",
+          "note": "u93-l3-n3"
+        },
+        {
+          "id": "u93-l3-s9",
+          "fr": "Une rue sans voitures attire plus de touristes ? Ça reste à prouver.",
+          "en": "A car-free street attracts more tourists? That remains to be proven.",
+          "note": "u93-l3-n3"
+        },
+        {
+          "id": "u93-l3-s10",
+          "fr": "Je vous prends au mot : organisons un essai d'un mois.",
+          "en": "I'll take you at your word: let's organise a one-month trial.",
+          "note": "u93-l3-n3"
+        },
+        {
+          "id": "u93-l3-s11",
+          "fr": "Il y a une incohérence dans votre discours : hier, vous disiez le contraire.",
+          "en": "There's an inconsistency in what you're saying: yesterday you said the opposite."
+        },
+        {
+          "id": "u93-l3-s12",
+          "fr": "Les chiffres parlent d'eux-mêmes : c'est un argument irréfutable.",
+          "en": "The figures speak for themselves: it's an irrefutable argument."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u93-l3-g1",
+          "prompt": "Je m'inscris en ___ contre cette affirmation.",
+          "en": "I strongly dispute that claim.",
+          "answer": "faux",
+          "options": [
+            "faux",
+            "fausse",
+            "faute"
+          ],
+          "why": "u93-l3-n1"
+        },
+        {
+          "id": "u93-l3-g2",
+          "prompt": "Cette étude bat en ___ l'idée que les piétons achètent moins.",
+          "en": "This study demolishes the idea that pedestrians buy less.",
+          "answer": "brèche",
+          "options": [
+            "brèche",
+            "brèches",
+            "briche"
+          ],
+          "why": "u93-l3-n1"
+        },
+        {
+          "id": "u93-l3-g3",
+          "prompt": "Ne faites pas l'amalgame ___ les cyclistes et les chauffards.",
+          "en": "Don't lump cyclists together with reckless drivers.",
+          "answer": "entre",
+          "options": [
+            "entre",
+            "parmi",
+            "chez"
+          ],
+          "why": "u93-l3-n2"
+        },
+        {
+          "id": "u93-l3-g4",
+          "prompt": "Vous me faites un procès ___ intention.",
+          "en": "You're attributing intentions to me.",
+          "answer": "d'",
+          "options": [
+            "d'",
+            "de",
+            "en"
+          ],
+          "why": "u93-l3-n2"
+        },
+        {
+          "id": "u93-l3-g5",
+          "prompt": "Ma phrase a été sortie de son ___.",
+          "en": "My sentence was taken out of context.",
+          "answer": "contexte",
+          "options": [
+            "contexte",
+            "context",
+            "contextes"
+          ],
+          "why": "u93-l3-n2"
+        },
+        {
+          "id": "u93-l3-g6",
+          "prompt": "Encore faut-il qu'ils ___ près du centre.",
+          "en": "Only if they live near the centre.",
+          "answer": "habitent",
+          "options": [
+            "habitent",
+            "habiteront",
+            "habiter"
+          ],
+          "why": "u93-l3-n3"
+        },
+        {
+          "id": "u93-l3-g7",
+          "prompt": "Reste à savoir ___ les commerçants accepteront.",
+          "en": "It remains to be seen whether the shopkeepers will accept.",
+          "answer": "si",
+          "options": [
+            "si",
+            "que",
+            "quoi"
+          ],
+          "why": "u93-l3-n3"
+        },
+        {
+          "id": "u93-l3-g8",
+          "prompt": "Je vous prends ___ mot : organisons un essai.",
+          "en": "I'll take you at your word: let's organise a trial.",
+          "answer": "au",
+          "options": [
+            "au",
+            "à",
+            "du"
+          ],
+          "why": "u93-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u93-l3-v1",
+          "kind": "table",
+          "title": "Cinq pièges et comment y répondre",
+          "caption": "Nommer le piège, c'est déjà le désamorcer.",
+          "head": [
+            "Le piège",
+            "Exemple",
+            "Pour répondre"
+          ],
+          "rows": [
+            [
+              "le raccourci",
+              "« Moins de voitures, donc moins de clients. »",
+              "C'est un raccourci : beaucoup de clients viennent à pied."
+            ],
+            [
+              "l'amalgame",
+              "« Cyclistes ou chauffards, c'est pareil. »",
+              "Ne faites pas l'amalgame."
+            ],
+            [
+              "le procès d'intention",
+              "« Vous voulez tuer le commerce ! »",
+              "Vous me faites un procès d'intention."
+            ],
+            [
+              "la citation hors contexte",
+              "« Vous avez dit : “fermer la rue”. »",
+              "Vous sortez mes propos de leur contexte."
+            ],
+            [
+              "le jeu sur les mots",
+              "« Je n'ai pas dit “interdire”, j'ai dit “limiter”. »",
+              "Ne jouons pas sur les mots."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u93-l4",
+      "title": "Conceding",
+      "goal": "I can grant a point without giving up my position, limit what I concede, and back down or admit a mistake gracefully.",
+      "notes": [
+        {
+          "id": "u93-l4-n1",
+          "title": "Concéder pour mieux répondre",
+          "body": "Dans un débat, reconnaître un point rend plus crédible. La formule : **concession + mais / cependant + contre-argument**. *Je vous l'accorde, …, mais…* ; *Vous marquez un point. Cependant…* Quand l'adversaire utilise une tactique habile mais loyale, on dit : **c'est de bonne guerre**.\n\nIn short: grant a point first, then come back with mais or cependant.",
+          "examples": [
+            {
+              "fr": "Je vous l'accorde, la rue est plus calme, mais les clients âgés ne viennent plus.",
+              "en": "I grant you the street is calmer, but elderly customers no longer come."
+            },
+            {
+              "fr": "Vous marquez un point. Cependant, vos chiffres datent de l'an dernier.",
+              "en": "You've got a point. However, your figures are from last year."
+            },
+            {
+              "fr": "Il me renvoie mes propres arguments : c'est de bonne guerre.",
+              "en": "He's throwing my own arguments back at me: fair enough."
+            }
+          ]
+        },
+        {
+          "id": "u93-l4-n2",
+          "title": "Admettons, soit, à la limite",
+          "body": "Ces mots acceptent une idée à moitié, sans enthousiasme. **Admettons** (que + subjonctif) = supposons que ce soit vrai. **Soit** (on prononce le *t*) = d'accord, je l'accepte. **À la limite** = si vraiment il le faut. Pour limiter ta concession : **jusqu'à un certain point**, **dans une certaine mesure**. **J'en conviens** = je le reconnais (soutenu).\n\nIn short: admettons, soit and à la limite grant a point half-heartedly.",
+          "examples": [
+            {
+              "fr": "Admettons que les livraisons se fassent le matin : qui contrôlera les horaires ?",
+              "en": "Let's say deliveries are made in the morning: who will check the times?"
+            },
+            {
+              "fr": "Soit. Mais alors, il faut un bilan au bout de trois mois.",
+              "en": "Very well. But then we need a review after three months."
+            },
+            {
+              "fr": "À la limite, une fermeture le dimanche, je pourrais l'accepter.",
+              "en": "At a pinch, closing on Sundays, I could accept that."
+            }
+          ]
+        },
+        {
+          "id": "u93-l4-n3",
+          "title": "Reculer avec élégance",
+          "body": "Pour céder sans perdre la face : **mettre de l'eau dans son vin** (devenir moins exigeant), **lâcher du lest** (faire une concession), **faire un pas vers** l'autre, **revoir sa copie** (refaire sa proposition). Pour adopter l'avis de l'autre : **se ranger à l'avis de**, **se rallier à**. Pour reconnaître une erreur : **reconnaître ses torts**, **faire son mea culpa**, **faire amende honorable**.\n\nIn short: idioms for backing down gracefully or admitting you were wrong.",
+          "examples": [
+            {
+              "fr": "Basile a mis de l'eau dans son vin : il accepte un essai.",
+              "en": "Basile has toned down his demands: he accepts a trial."
+            },
+            {
+              "fr": "Après la réunion, la mairie a revu sa copie.",
+              "en": "After the meeting, the town hall went back to the drawing board."
+            },
+            {
+              "fr": "Je me range à l'avis de Capucine.",
+              "en": "I'll go along with Capucine's view."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u93-l4-w1",
+          "fr": "je vous l'accorde",
+          "en": "I grant you that",
+          "tip": "Avec un ami : je te l'accorde."
+        },
+        {
+          "id": "u93-l4-w2",
+          "fr": "admettons",
+          "en": "let's say, let's suppose, all right",
+          "tip": "Admettons que + subjonctif."
+        },
+        {
+          "id": "u93-l4-w3",
+          "fr": "soit",
+          "en": "very well, granted",
+          "tip": "Dans ce sens, on prononce le t : [swat]."
+        },
+        {
+          "id": "u93-l4-w4",
+          "fr": "vous marquez un point",
+          "en": "you've got a point",
+          "tip": "Une image du sport."
+        },
+        {
+          "id": "u93-l4-w5",
+          "fr": "c'est de bonne guerre",
+          "en": "fair enough, that's fair play",
+          "tip": "Pour une tactique habile mais loyale."
+        },
+        {
+          "id": "u93-l4-w6",
+          "fr": "à la limite",
+          "en": "at a pinch, if need be",
+          "tip": "Courant à l'oral."
+        },
+        {
+          "id": "u93-l4-w7",
+          "fr": "jusqu'à un certain point",
+          "en": "up to a point",
+          "tip": "Je suis d'accord jusqu'à un certain point."
+        },
+        {
+          "id": "u93-l4-w8",
+          "fr": "dans une certaine mesure",
+          "en": "to some extent",
+          "tip": "Plus soutenu que « un peu »."
+        },
+        {
+          "id": "u93-l4-w9",
+          "fr": "j'en conviens",
+          "en": "I admit it, I agree",
+          "tip": "Soutenu. Du verbe convenir de : je conviens que…"
+        },
+        {
+          "id": "u93-l4-w10",
+          "fr": "mettre de l'eau dans son vin",
+          "en": "to tone down your demands, to soften your position",
+          "tip": "Le vin devient moins fort."
+        },
+        {
+          "id": "u93-l4-w11",
+          "fr": "faire un pas vers",
+          "en": "to take a step towards, to meet halfway",
+          "tip": "Chacun a fait un pas vers l'autre."
+        },
+        {
+          "id": "u93-l4-w12",
+          "fr": "lâcher du lest",
+          "en": "to make concessions, to give some ground",
+          "tip": "Le lest = le poids qu'on jette d'un ballon pour monter."
+        },
+        {
+          "id": "u93-l4-w13",
+          "fr": "revoir sa copie",
+          "en": "to go back to the drawing board, to rework a proposal",
+          "tip": "Image de l'élève qui doit refaire son devoir."
+        },
+        {
+          "id": "u93-l4-w14",
+          "fr": "se ranger à l'avis de",
+          "en": "to come round to someone's view",
+          "tip": "Je me range à votre avis."
+        },
+        {
+          "id": "u93-l4-w15",
+          "fr": "se rallier à",
+          "en": "to rally to, to come round to",
+          "tip": "Se rallier à une proposition."
+        },
+        {
+          "id": "u93-l4-w16",
+          "fr": "faire amende honorable",
+          "en": "to make amends, to admit you were wrong",
+          "tip": "Expression ancienne, aujourd'hui soutenue."
+        },
+        {
+          "id": "u93-l4-w17",
+          "fr": "reconnaître ses torts",
+          "en": "to admit you were wrong",
+          "tip": "Avoir des torts = être en faute."
+        },
+        {
+          "id": "u93-l4-w18",
+          "fr": "faire son mea culpa",
+          "en": "to admit your fault, to say mea culpa",
+          "tip": "Du latin : « c'est ma faute »."
+        },
+        {
+          "id": "u93-l4-w19",
+          "fr": "changer son fusil d'épaule",
+          "en": "to change tack, to change your approach",
+          "tip": "On garde le même fusil, mais on change de méthode."
+        },
+        {
+          "id": "u93-l4-w20",
+          "fr": "accorder ses violons",
+          "en": "to agree on a common line",
+          "tip": "Des musiciens qui jouent ensemble doivent accorder leurs violons."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u93-l4-s1",
+          "fr": "Je vous l'accorde, la rue est plus calme, mais les clients âgés ne viennent plus.",
+          "en": "I grant you the street is calmer, but elderly customers no longer come.",
+          "note": "u93-l4-n1"
+        },
+        {
+          "id": "u93-l4-s2",
+          "fr": "Vous marquez un point. Cependant, vos chiffres datent de l'an dernier.",
+          "en": "You've got a point. However, your figures are from last year.",
+          "note": "u93-l4-n1"
+        },
+        {
+          "id": "u93-l4-s3",
+          "fr": "Il me renvoie mes propres arguments : c'est de bonne guerre.",
+          "en": "He's throwing my own arguments back at me: fair enough.",
+          "note": "u93-l4-n1"
+        },
+        {
+          "id": "u93-l4-s4",
+          "fr": "Admettons que les livraisons se fassent le matin : qui contrôlera les horaires ?",
+          "en": "Let's say deliveries are made in the morning: who will check the times?",
+          "note": "u93-l4-n2"
+        },
+        {
+          "id": "u93-l4-s5",
+          "fr": "Soit. Mais alors, il faut un bilan au bout de trois mois.",
+          "en": "Very well. But then we need a review after three months.",
+          "note": "u93-l4-n2"
+        },
+        {
+          "id": "u93-l4-s6",
+          "fr": "À la limite, une fermeture le dimanche, je pourrais l'accepter.",
+          "en": "At a pinch, closing on Sundays, I could accept that.",
+          "note": "u93-l4-n2"
+        },
+        {
+          "id": "u93-l4-s7",
+          "fr": "Dans une certaine mesure, vous avez raison.",
+          "en": "To some extent, you're right.",
+          "note": "u93-l4-n2"
+        },
+        {
+          "id": "u93-l4-s8",
+          "fr": "Basile a mis de l'eau dans son vin : il accepte un essai.",
+          "en": "Basile has toned down his demands: he accepts a trial.",
+          "note": "u93-l4-n3"
+        },
+        {
+          "id": "u93-l4-s9",
+          "fr": "Après la réunion, la mairie a revu sa copie.",
+          "en": "After the meeting, the town hall went back to the drawing board.",
+          "note": "u93-l4-n3"
+        },
+        {
+          "id": "u93-l4-s10",
+          "fr": "Je me range à l'avis de Capucine.",
+          "en": "I'll go along with Capucine's view.",
+          "note": "u93-l4-n3"
+        },
+        {
+          "id": "u93-l4-s11",
+          "fr": "Le maire a reconnu ses torts et a fait son mea culpa devant le conseil.",
+          "en": "The mayor admitted he was wrong and said mea culpa before the council.",
+          "note": "u93-l4-n3"
+        },
+        {
+          "id": "u93-l4-s12",
+          "fr": "Avant la réunion, les deux associations doivent accorder leurs violons.",
+          "en": "Before the meeting, the two associations need to agree on a common line.",
+          "note": "u93-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u93-l4-g1",
+          "prompt": "Je vous l'___, la rue est plus calme, mais les clients ne viennent plus.",
+          "en": "I grant you the street is calmer, but customers no longer come.",
+          "answer": "accorde",
+          "options": [
+            "accorde",
+            "accordes",
+            "accorder"
+          ],
+          "why": "u93-l4-n1"
+        },
+        {
+          "id": "u93-l4-g2",
+          "prompt": "Vous ___ un point.",
+          "en": "You've got a point.",
+          "answer": "marquez",
+          "options": [
+            "marquez",
+            "marqué",
+            "marquer"
+          ],
+          "why": "u93-l4-n1"
+        },
+        {
+          "id": "u93-l4-g3",
+          "prompt": "Admettons que les livraisons se ___ le matin.",
+          "en": "Let's say deliveries are made in the morning.",
+          "answer": "fassent",
+          "options": [
+            "fassent",
+            "font",
+            "feront"
+          ],
+          "why": "u93-l4-n2"
+        },
+        {
+          "id": "u93-l4-g4",
+          "prompt": "À la ___, une fermeture le dimanche, je pourrais l'accepter.",
+          "en": "At a pinch, closing on Sundays, I could accept that.",
+          "answer": "limite",
+          "options": [
+            "limite",
+            "limites",
+            "limitée"
+          ],
+          "why": "u93-l4-n2"
+        },
+        {
+          "id": "u93-l4-g5",
+          "prompt": "Dans une certaine ___, vous avez raison.",
+          "en": "To some extent, you're right.",
+          "answer": "mesure",
+          "options": [
+            "mesure",
+            "mesures",
+            "mésure"
+          ],
+          "why": "u93-l4-n2"
+        },
+        {
+          "id": "u93-l4-g6",
+          "prompt": "Basile a mis de l'eau dans ___ vin.",
+          "en": "Basile has toned down his demands.",
+          "answer": "son",
+          "options": [
+            "son",
+            "sa",
+            "ses"
+          ],
+          "why": "u93-l4-n3"
+        },
+        {
+          "id": "u93-l4-g7",
+          "prompt": "Je me range ___ l'avis de Capucine.",
+          "en": "I'll go along with Capucine's view.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "sur"
+          ],
+          "why": "u93-l4-n3"
+        },
+        {
+          "id": "u93-l4-g8",
+          "prompt": "Le maire a reconnu ___ torts.",
+          "en": "The mayor admitted he was wrong.",
+          "answer": "ses",
+          "options": [
+            "ses",
+            "son",
+            "sa"
+          ],
+          "why": "u93-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u93-l4-v1",
+          "kind": "scale",
+          "title": "Concéder : de la réticence à l'accord total",
+          "caption": "Plus on va vers la droite, plus on donne raison à l'autre.",
+          "from": "Concession minimale",
+          "to": "Accord total",
+          "items": [
+            {
+              "fr": "À la limite…",
+              "en": "At a pinch…"
+            },
+            {
+              "fr": "Admettons.",
+              "en": "Let's say so."
+            },
+            {
+              "fr": "Soit.",
+              "en": "Very well."
+            },
+            {
+              "fr": "Jusqu'à un certain point.",
+              "en": "Up to a point."
+            },
+            {
+              "fr": "Je vous l'accorde.",
+              "en": "I grant you that."
+            },
+            {
+              "fr": "Vous marquez un point.",
+              "en": "You've got a point."
+            },
+            {
+              "fr": "Je me range à votre avis.",
+              "en": "I've come round to your view."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u93-l5",
+      "title": "A heated meeting",
+      "goal": "I can follow a heated council meeting, recognise the debating moves of the unit and understand how a vote works.",
+      "notes": [
+        {
+          "id": "u93-l5-n1",
+          "title": "Le langage d'une séance",
+          "body": "Une séance du conseil municipal suit des règles. Le maire **ouvre**, **suspend** et **lève la séance**. Une **délibération** est un projet de décision que le conseil vote ; un élu peut déposer un **amendement** pour la modifier. Le maire **met aux voix** chaque texte : on vote souvent **à main levée**, et ceux qui ne votent ni pour ni contre s'abstiennent (une **abstention**). Le public, lui, n'a pas la parole pendant la séance : pour l'écouter, le maire peut la suspendre.\n\nIn short: the vocabulary of a council session, from opening it to the vote.",
+          "examples": [
+            {
+              "fr": "Je mets aux voix l'amendement de M. Dumas.",
+              "en": "I'm putting M. Dumas's amendment to the vote."
+            },
+            {
+              "fr": "Le vote a lieu à main levée.",
+              "en": "The vote is by show of hands."
+            },
+            {
+              "fr": "L'amendement est adopté, avec deux abstentions.",
+              "en": "The amendment is passed, with two abstentions."
+            }
+          ]
+        },
+        {
+          "id": "u93-l5-n2",
+          "title": "Les reproches d'un débat local",
+          "body": "Dans le dialogue, repère les outils de l'unité : demander la parole, interrompre (*je vous arrête tout de suite*), contester (*je m'inscris en faux*), concéder (*je vous l'accorde*, *admettons*). Note aussi les reproches typiques d'un débat local : agir **en catimini** (en secret), **passer en force** (imposer sans accord), sans **concertation** (sans consulter les gens). Pour protester vivement : **s'insurger contre**.\n\nIn short: spot the unit's debating moves, and the classic complaints of local politics.",
+          "examples": [
+            {
+              "fr": "Ce projet a été préparé en catimini, sans aucune concertation !",
+              "en": "This project was prepared on the quiet, without any consultation!"
+            },
+            {
+              "fr": "Personne ne veut passer en force.",
+              "en": "Nobody wants to force it through."
+            },
+            {
+              "fr": "Je m'insurge contre cette méthode.",
+              "en": "I protest strongly against this approach."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u93-l5-w1",
+          "fr": "l'adjoint au maire / l'adjointe au maire",
+          "en": "deputy mayor",
+          "tip": "On dit aussi : le maire adjoint."
+        },
+        {
+          "id": "u93-l5-w2",
+          "fr": "la délibération",
+          "en": "decision put to the vote (in a council), deliberation",
+          "tip": "Le conseil vote une délibération."
+        },
+        {
+          "id": "u93-l5-w3",
+          "fr": "l'amendement",
+          "en": "amendment",
+          "tip": "Masculin. Déposer un amendement."
+        },
+        {
+          "id": "u93-l5-w4",
+          "fr": "mettre aux voix",
+          "en": "to put to the vote",
+          "tip": "Le maire met le texte aux voix."
+        },
+        {
+          "id": "u93-l5-w5",
+          "fr": "à main levée",
+          "en": "by show of hands",
+          "tip": "Contraire : à bulletin secret."
+        },
+        {
+          "id": "u93-l5-w6",
+          "fr": "l'abstention",
+          "en": "abstention",
+          "tip": "Féminin. Du verbe s'abstenir."
+        },
+        {
+          "id": "u93-l5-w7",
+          "fr": "la levée de boucliers",
+          "en": "outcry, general protest",
+          "tip": "Image des soldats qui lèvent leur bouclier."
+        },
+        {
+          "id": "u93-l5-w8",
+          "fr": "les doléances",
+          "en": "grievances, complaints",
+          "tip": "Féminin pluriel. Les cahiers de doléances de 1789."
+        },
+        {
+          "id": "u93-l5-w9",
+          "fr": "piétonniser",
+          "en": "to pedestrianise",
+          "tip": "La piétonnisation d'une rue."
+        },
+        {
+          "id": "u93-l5-w10",
+          "fr": "le commerçant / la commerçante",
+          "en": "shopkeeper, trader",
+          "tip": "Les commerçants du centre-ville."
+        },
+        {
+          "id": "u93-l5-w11",
+          "fr": "à titre expérimental",
+          "en": "on a trial basis",
+          "tip": "Une mesure prise à titre expérimental."
+        },
+        {
+          "id": "u93-l5-w12",
+          "fr": "suspendre la séance",
+          "en": "to adjourn the session (for a while)",
+          "tip": "La séance reprend après la suspension."
+        },
+        {
+          "id": "u93-l5-w13",
+          "fr": "le bien commun",
+          "en": "the common good",
+          "tip": "Ce qui profite à tous."
+        },
+        {
+          "id": "u93-l5-w14",
+          "fr": "tendu(e)",
+          "en": "tense",
+          "tip": "Une ambiance tendue."
+        },
+        {
+          "id": "u93-l5-w15",
+          "fr": "s'insurger contre",
+          "en": "to protest strongly against, to rise up against",
+          "tip": "Soutenu. Elle s'est insurgée contre la décision."
+        },
+        {
+          "id": "u93-l5-w16",
+          "fr": "la concertation",
+          "en": "consultation, dialogue",
+          "tip": "Se concerter = discuter pour décider ensemble."
+        },
+        {
+          "id": "u93-l5-w17",
+          "fr": "l'immobilisme",
+          "en": "inertia, refusal to change",
+          "tip": "Masculin. Immobile = qui ne bouge pas."
+        },
+        {
+          "id": "u93-l5-w18",
+          "fr": "passer en force",
+          "en": "to force (something) through",
+          "tip": "Sans l'accord des autres."
+        },
+        {
+          "id": "u93-l5-w19",
+          "fr": "en catimini",
+          "en": "on the quiet, secretly",
+          "tip": "Synonyme : en cachette."
+        },
+        {
+          "id": "u93-l5-w20",
+          "fr": "le vacarme",
+          "en": "racket, din",
+          "tip": "Un bruit très fort et désagréable."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u93-l5-s1",
+          "fr": "L'adjointe au maire présente la délibération sur la piétonnisation de la Grand-Rue.",
+          "en": "The deputy mayor presents the proposal to pedestrianise the Grand-Rue.",
+          "note": "u93-l5-n1"
+        },
+        {
+          "id": "u93-l5-s2",
+          "fr": "La mairie propose de piétonniser la rue tous les jours, à titre expérimental.",
+          "en": "The town hall is proposing to pedestrianise the street every day, on a trial basis."
+        },
+        {
+          "id": "u93-l5-s3",
+          "fr": "Ce projet a été préparé en catimini, sans aucune concertation !",
+          "en": "This project was prepared on the quiet, without any consultation!",
+          "note": "u93-l5-n2"
+        },
+        {
+          "id": "u93-l5-s4",
+          "fr": "Je m'insurge contre cette méthode.",
+          "en": "I protest strongly against this approach.",
+          "note": "u93-l5-n2"
+        },
+        {
+          "id": "u93-l5-s5",
+          "fr": "Dans la salle, le vacarme empêche le maire de parler.",
+          "en": "In the room, the din stops the mayor from speaking."
+        },
+        {
+          "id": "u93-l5-s6",
+          "fr": "Le maire décide de suspendre la séance pour donner la parole au public.",
+          "en": "The mayor decides to adjourn the session to let the public speak.",
+          "note": "u93-l5-n1"
+        },
+        {
+          "id": "u93-l5-s7",
+          "fr": "Si la rue est fermée tous les jours, ce sera la levée de boucliers chez les commerçants.",
+          "en": "If the street is closed every day, there will be an outcry among the shopkeepers."
+        },
+        {
+          "id": "u93-l5-s8",
+          "fr": "Personne ne veut passer en force, mais l'immobilisme n'est pas une solution.",
+          "en": "Nobody wants to force it through, but doing nothing is not a solution.",
+          "note": "u93-l5-n2"
+        },
+        {
+          "id": "u93-l5-s9",
+          "fr": "M. Dumas dépose un amendement sur les horaires de livraison.",
+          "en": "M. Dumas tables an amendment on delivery times.",
+          "note": "u93-l5-n1"
+        },
+        {
+          "id": "u93-l5-s10",
+          "fr": "Je mets aux voix l'amendement : le vote a lieu à main levée.",
+          "en": "I'm putting the amendment to the vote: it is by show of hands.",
+          "note": "u93-l5-n1"
+        },
+        {
+          "id": "u93-l5-s11",
+          "fr": "L'amendement est adopté, avec deux abstentions.",
+          "en": "The amendment is passed, with two abstentions.",
+          "note": "u93-l5-n1"
+        },
+        {
+          "id": "u93-l5-s12",
+          "fr": "La séance a été tendue, mais les doléances des commerçants ont été entendues.",
+          "en": "The session was tense, but the shopkeepers' grievances were heard."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u93-l5-g1",
+          "prompt": "Le maire ___ aux voix l'amendement.",
+          "en": "The mayor puts the amendment to the vote.",
+          "answer": "met",
+          "options": [
+            "met",
+            "mets",
+            "mis"
+          ],
+          "why": "u93-l5-n1"
+        },
+        {
+          "id": "u93-l5-g2",
+          "prompt": "Le vote a lieu à main ___.",
+          "en": "The vote is by show of hands.",
+          "answer": "levée",
+          "options": [
+            "levée",
+            "levé",
+            "lever"
+          ],
+          "why": "u93-l5-n1"
+        },
+        {
+          "id": "u93-l5-g3",
+          "prompt": "L'amendement est adopté, avec deux ___.",
+          "en": "The amendment is passed, with two abstentions.",
+          "answer": "abstentions",
+          "options": [
+            "abstentions",
+            "abstention",
+            "abstenions"
+          ],
+          "why": "u93-l5-n1"
+        },
+        {
+          "id": "u93-l5-g4",
+          "prompt": "Le maire décide de ___ la séance.",
+          "en": "The mayor decides to adjourn the session.",
+          "answer": "suspendre",
+          "options": [
+            "suspendre",
+            "suspend",
+            "suspendu"
+          ],
+          "why": "u93-l5-n1"
+        },
+        {
+          "id": "u93-l5-g5",
+          "prompt": "Ce projet a été préparé en ___, sans concertation.",
+          "en": "This project was prepared on the quiet, without consultation.",
+          "answer": "catimini",
+          "options": [
+            "catimini",
+            "catiminie",
+            "catiminis"
+          ],
+          "why": "u93-l5-n2"
+        },
+        {
+          "id": "u93-l5-g6",
+          "prompt": "Je m'insurge ___ cette méthode.",
+          "en": "I protest strongly against this approach.",
+          "answer": "contre",
+          "options": [
+            "contre",
+            "à",
+            "de"
+          ],
+          "why": "u93-l5-n2"
+        },
+        {
+          "id": "u93-l5-g7",
+          "prompt": "Personne ne veut passer en ___.",
+          "en": "Nobody wants to force it through.",
+          "answer": "force",
+          "options": [
+            "force",
+            "forces",
+            "forcé"
+          ],
+          "why": "u93-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u93-l5-v1",
+          "kind": "timeline",
+          "title": "Le déroulement d'une séance",
+          "caption": "Une séance du conseil municipal, de l'ouverture à la levée.",
+          "points": [
+            {
+              "label": "1",
+              "fr": "Le maire ouvre la séance.",
+              "en": "The mayor opens the session."
+            },
+            {
+              "label": "2",
+              "fr": "Un adjoint présente la délibération.",
+              "en": "A deputy presents the proposal."
+            },
+            {
+              "label": "3",
+              "fr": "Les élus débattent.",
+              "en": "The councillors debate."
+            },
+            {
+              "label": "4",
+              "fr": "Un élu dépose un amendement.",
+              "en": "A councillor tables an amendment."
+            },
+            {
+              "label": "5",
+              "fr": "Le maire met les textes aux voix.",
+              "en": "The mayor puts the texts to the vote."
+            },
+            {
+              "label": "6",
+              "fr": "Le maire lève la séance.",
+              "en": "The mayor closes the session."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u93-l5-r1",
+          "kind": "dialogue",
+          "title": "Une séance houleuse",
+          "source": "Written for the course",
+          "intro": "Two years after the stormy public meeting about a pedestrian street (unit 68), the project is back before Vallonsec's town council. After a year of closing the Grand-Rue to cars at weekends, the town hall wants to go further. Madame Lefort is the deputy mayor in charge of town planning; Monsieur Dumas leads the opposition. The figures are invented.",
+          "lines": [
+            {
+              "fr": "La séance est ouverte. Point numéro quatre de l'ordre du jour : la délibération sur la piétonnisation de la Grand-Rue. Madame Lefort, vous avez la parole.",
+              "en": "The session is open. Item four on the agenda: the proposal to pedestrianise the Grand-Rue. Madame Lefort, you have the floor.",
+              "who": "Le maire"
+            },
+            {
+              "fr": "Merci, monsieur le maire. Depuis un an, la Grand-Rue est fermée aux voitures le week-end, et les chiffres parlent d'eux-mêmes : le samedi, la fréquentation a augmenté de quinze pour cent. Nous proposons donc de piétonniser la rue tous les jours, à titre expérimental, pendant six mois.",
+              "en": "Thank you, Mr Mayor. For a year now the Grand-Rue has been closed to cars at weekends, and the figures speak for themselves: on Saturdays, the number of visitors has risen by fifteen per cent. So we propose to pedestrianise the street every day, on a trial basis, for six months.",
+              "who": "Mme Lefort"
+            },
+            {
+              "fr": "Je demande la parole !",
+              "en": "I ask for the floor!",
+              "who": "M. Dumas"
+            },
+            {
+              "fr": "Allez-y, monsieur Dumas, mais soyez bref.",
+              "en": "Go ahead, Monsieur Dumas, but be brief.",
+              "who": "Le maire"
+            },
+            {
+              "fr": "Je m'inscris en faux contre ces chiffres : vous avez compté les passants, pas les clients. Et surtout, je m'insurge contre la méthode. Ce projet a été préparé en catimini, sans aucune concertation !",
+              "en": "I strongly dispute these figures: you counted passers-by, not customers. And above all, I protest against the approach. This project was prepared on the quiet, without any consultation!",
+              "who": "M. Dumas"
+            },
+            {
+              "fr": "Je vous arrête tout de suite : nous avons organisé trois réunions publiques.",
+              "en": "Let me stop you right there: we held three public meetings.",
+              "who": "Mme Lefort"
+            },
+            {
+              "fr": "Laissez-moi finir ! Trois réunions en plein mois d'août, quand la moitié de la ville est en vacances : vous appelez ça de la concertation ?",
+              "en": "Let me finish! Three meetings in the middle of August, when half the town is on holiday: you call that consultation?",
+              "who": "M. Dumas"
+            },
+            {
+              "fr": "Il a raison ! On veut être entendus !",
+              "en": "He's right! We want to be heard!",
+              "who": "Une voix dans le public"
+            },
+            {
+              "fr": "Un peu de calme, s'il vous plaît ! Monsieur Dumas, inutile de hausser le ton. Puisque l'ambiance est tendue, je suspends la séance dix minutes pour donner la parole au public.",
+              "en": "A little calm, please! Monsieur Dumas, there's no need to raise your voice. Since the atmosphere is tense, I'm adjourning the session for ten minutes to let the public speak.",
+              "who": "Le maire"
+            },
+            {
+              "fr": "Merci, monsieur le maire. Je suis commerçant dans la Grand-Rue depuis vingt ans. Je vous l'accorde, madame Lefort : le samedi, il y a plus de monde qu'avant. Mais en semaine, ce sont mes livraisons qui m'inquiètent. Si la rue est fermée tous les jours sans exception, ce sera la levée de boucliers chez les commerçants.",
+              "en": "Thank you, Mr Mayor. I've been a shopkeeper in the Grand-Rue for twenty years. I grant you, Madame Lefort: on Saturdays there are more people than before. But during the week, it's my deliveries that worry me. If the street is closed every day without exception, there will be an outcry among the shopkeepers.",
+              "who": "Basile"
+            },
+            {
+              "fr": "Je voudrais rebondir sur ce que vient de dire Basile. Personne ne veut passer en force. Mais l'immobilisme n'est pas une solution non plus : moins de voitures, c'est plus de sécurité pour les enfants. C'est une question de bien commun.",
+              "en": "I'd like to pick up on what Basile has just said. Nobody wants to force it through. But doing nothing is no solution either: fewer cars means more safety for children. It's a question of the common good.",
+              "who": "Capucine"
+            },
+            {
+              "fr": "Admettons. Alors, pourquoi ne pas autoriser les livraisons le matin, avant dix heures ?",
+              "en": "All right. Then why not allow deliveries in the morning, before ten o'clock?",
+              "who": "Basile"
+            },
+            {
+              "fr": "Voilà une proposition concrète. La séance reprend.",
+              "en": "Now that's a concrete proposal. The session resumes.",
+              "who": "Le maire"
+            },
+            {
+              "fr": "Sur la fréquentation, madame Lefort, vous marquez un point. Je dépose donc un amendement : livraisons autorisées jusqu'à dix heures, et un bilan avec les commerçants au bout de trois mois.",
+              "en": "On visitor numbers, Madame Lefort, you've got a point. So I'm tabling an amendment: deliveries allowed until ten o'clock, and a review with the shopkeepers after three months.",
+              "who": "M. Dumas"
+            },
+            {
+              "fr": "La majorité se rallie à cet amendement. Les doléances des commerçants sont légitimes.",
+              "en": "The majority supports this amendment. The shopkeepers' grievances are legitimate.",
+              "who": "Mme Lefort"
+            },
+            {
+              "fr": "Je mets aux voix l'amendement, à main levée. Qui est pour ? Qui est contre ? L'amendement est adopté, avec deux abstentions. Je mets maintenant aux voix la délibération ainsi modifiée… Elle est adoptée.",
+              "en": "I'm putting the amendment to the vote, by show of hands. Who is in favour? Who is against? The amendment is passed, with two abstentions. I now put the amended proposal to the vote… It is passed.",
+              "who": "Le maire"
+            },
+            {
+              "fr": "Tu vois, Capucine, il suffisait que chacun mette un peu d'eau dans son vin.",
+              "en": "You see, Capucine, all it took was for everyone to tone things down a little.",
+              "who": "Basile"
+            },
+            {
+              "fr": "Et que tu lâches un peu de lest, toi aussi !",
+              "en": "And for you to give a bit of ground too!",
+              "who": "Capucine"
+            },
+            {
+              "fr": "Merci à tous. Nous passons au point numéro cinq : les illuminations de Noël.",
+              "en": "Thank you all. We now move on to item five: the Christmas lights.",
+              "who": "Le maire"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does the town hall propose?",
+              "options": [
+                "Closing the Grand-Rue to cars every day for a six-month trial",
+                "Closing the Grand-Rue only at weekends",
+                "Building a car park behind the Grand-Rue"
+              ],
+              "answer": "Closing the Grand-Rue to cars every day for a six-month trial"
+            },
+            {
+              "q": "What does M. Dumas criticise about the public meetings?",
+              "options": [
+                "They were held in August, when many people were away",
+                "There was only one meeting",
+                "The public was not allowed to speak"
+              ],
+              "answer": "They were held in August, when many people were away"
+            },
+            {
+              "q": "Why does the mayor adjourn the session?",
+              "options": [
+                "To let the public speak",
+                "To count the votes",
+                "Because M. Dumas has left"
+              ],
+              "answer": "To let the public speak"
+            },
+            {
+              "q": "What does the amendment add?",
+              "options": [
+                "Deliveries until 10 a.m. and a review with the shopkeepers after three months",
+                "A free shuttle bus from the station",
+                "Closing the street on Sundays only"
+              ],
+              "answer": "Deliveries until 10 a.m. and a review with the shopkeepers after three months"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
