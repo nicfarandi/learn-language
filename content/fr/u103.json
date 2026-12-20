@@ -823,7 +823,7 @@
         {
           "id": "u103-l3-n3",
           "title": "Le cinéma français en quelques dates",
-          "body": "Le 28 décembre 1895, les frères Lumière organisent à Paris la première projection publique et payante : le **septième art** est né. Le Festival de Cannes ouvre en 1946 ; la **Palme d'or** y est décernée depuis 1955. À la fin des années 1950, la Nouvelle Vague (Truffaut, Godard) impose le **film d'auteur** : petits budgets, tournage dans la rue, liberté de ton. In short: the Lumière brothers' first paid screening was in 1895; Cannes opened in 1946 and has awarded the Palme d'or since 1955; the New Wave of the late 1950s championed the art-house film.",
+          "body": "Le 28 décembre 1895, les frères Lumière organisent à Paris la première projection publique et payante : le **septième art** est né. Le Festival de Cannes ouvre en 1946 ; la **Palme d'or** y est décernée pour la première fois en 1955. À la fin des années 1950, la Nouvelle Vague (Truffaut, Godard) impose le **film d'auteur** : petits budgets, tournage dans la rue, liberté de ton. In short: the Lumière brothers' first paid screening was in 1895; Cannes opened in 1946 and first awarded the Palme d'or in 1955; the New Wave of the late 1950s championed the art-house film.",
           "examples": [
             {
               "fr": "En 1959, Truffaut présente Les Quatre Cents Coups au Festival de Cannes.",
@@ -1101,8 +1101,8 @@
         },
         {
           "id": "u103-l3-g7",
-          "prompt": "La Palme d'or est ___ à Cannes depuis 1955.",
-          "en": "The Palme d'or has been awarded at Cannes since 1955.",
+          "prompt": "La Palme d'or a été ___ pour la première fois en 1955.",
+          "en": "The Palme d'or was first awarded in 1955.",
           "answer": "décernée",
           "options": [
             "décernée",
@@ -1763,7 +1763,7 @@
           "options": [
             "avait",
             "avais",
-            "aura"
+            "avaient"
           ],
           "why": "u103-l5-n1"
         },

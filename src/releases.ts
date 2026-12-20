@@ -3,6 +3,17 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.37.0',
+    released: '2026-12-21 06:30',
+    title: "C1 complete, C2 begins: units 108–110",
+    notes: [
+      "C1 is complete with more idioms and a full DALF C1 practice unit: listening, reading, synthesis, essay and presentation.",
+      "C2 begins with every tense, including the imperfect and pluperfect subjunctive. From here the rules are explained in French.",
+      "Sing Auprès de ma blonde and read the end of Maupassant's La Parure.",
+      "Many small fixes in the C1 units.",
+    ],
+  },
+  {
     version: '0.36.0',
     released: '2026-12-21 05:10',
     title: "C1: units 105–107",

@@ -1,0 +1,2207 @@
+{
+  "id": "u110",
+  "number": 110,
+  "title": "All the tenses",
+  "summary": "The whole literary tense system: the imperfect and pluperfect subjunctive, the second form of the past conditional, what every tense does in a classic narrative, and the opening and famous last line of Maupassant's La Parure.",
+  "canDo": [
+    "I can form and recognise the imperfect subjunctive (qu'il fût, qu'elle partît) and understand its classical use.",
+    "I can understand the pluperfect subjunctive and the second form of the past conditional (il eût fallu, on eût dit) in literary texts.",
+    "I can explain what each tense does in a classic narrative.",
+    "I can read and discuss the opening and the ending of Maupassant's La Parure."
+  ],
+  "lessons": [
+    {
+      "id": "u110-l1",
+      "title": "Subjunctive imperfect",
+      "goal": "I can form and recognise the imperfect subjunctive at every person, and understand when classical French uses it.",
+      "notes": [
+        {
+          "id": "u110-l1-n1",
+          "title": "Former l'imparfait du subjonctif",
+          "body": "On part du **passé simple** à la 2e personne du singulier, on enlève le *-s* final et on ajoute **-sse, -sses, -t, -ssions, -ssiez, -ssent**, avec un accent circonflexe sur la voyelle à la 3e personne du singulier. *Tu parlas* donne *que je parlasse, qu'il parlât* ; *tu finis*, *que je finisse, qu'il finît* ; *tu fus*, *que je fusse, qu'il fût* ; *tu vins*, *que je vinsse, qu'il vînt*. Cet accent est précieux : c'est lui qui distingue cette forme de la 3e personne du passé simple (*il parla / qu'il parlât*, *il fut / qu'il fût*).",
+          "examples": [
+            {
+              "fr": "Il fallait qu'elle partît avant l'aube.",
+              "en": "She had to leave before dawn."
+            },
+            {
+              "fr": "Je craignais que vous ne fussiez souffrant.",
+              "en": "I was afraid you might be unwell."
+            },
+            {
+              "fr": "Le maître exigea que les élèves se tussent.",
+              "en": "The schoolmaster demanded that the pupils be silent."
+            }
+          ],
+          "more": "Chanter : que je chantasse, que tu chantasses, qu'il chantât, que nous chantassions, que vous chantassiez, qu'ils chantassent. Avoir : que j'eusse, qu'il eût, que nous eussions. Être : que je fusse, qu'il fût, que nous fussions. Pour finir, seule la forme qu'il finît se distingue du présent du subjonctif."
+        },
+        {
+          "id": "u110-l1-n2",
+          "title": "Quand l'employer : la concordance classique",
+          "body": "Dans la langue classique, quand le verbe principal est au passé ou au conditionnel, le subjonctif de la subordonnée se met à l'**imparfait** pour un fait simultané ou postérieur : *je voulais qu'il vînt*. Aujourd'hui, la langue courante emploie le présent du subjonctif (*je voulais qu'il vienne*), même à l'écrit. Dans un texte soigné, on rencontre encore surtout la 3e personne du singulier (*qu'il fût, qu'il eût, qu'il fît*) ; les autres personnes (*que nous chantassions*) paraissent vieillies, voire comiques, et l'on évite de les employer soi-même.",
+          "examples": [
+            {
+              "fr": "Elle voulait que son mari l'emmenât au bal du ministère.",
+              "en": "She wanted her husband to take her to the ministry ball."
+            },
+            {
+              "fr": "Il aurait aimé que sa femme fût heureuse.",
+              "en": "He would have liked his wife to be happy."
+            },
+            {
+              "fr": "Bien qu'elle fût jolie, elle se sentait déclassée.",
+              "en": "Although she was pretty, she felt she had come down in the world."
+            }
+          ]
+        },
+        {
+          "id": "u110-l1-n3",
+          "title": "Formes figées et tournures littéraires",
+          "body": "Quelques formes vivent encore dans des tournures figées. **Dussé-je** (*même si je devais*) : l'accent aigu facilite la prononciation de l'inversion. **Plût au ciel que…** exprime un souhait qui ne peut plus se réaliser : *plût au ciel qu'elle n'eût jamais emprunté ce collier !* **Fût-ce** (*même si c'était*) s'emploie aussi seul : *il l'aurait suivie partout, fût-ce au bout du monde*, comme dans *ne fût-ce que* (unité 88).",
+          "examples": [
+            {
+              "fr": "Je finirai ce roman, dussé-je y passer la nuit.",
+              "en": "I will finish this novel, even if it takes me all night."
+            },
+            {
+              "fr": "Plût au ciel qu'elle n'eût jamais emprunté ce collier !",
+              "en": "Would to heaven she had never borrowed that necklace!"
+            },
+            {
+              "fr": "Il l'aurait suivie partout, fût-ce au bout du monde.",
+              "en": "He would have followed her anywhere, even to the ends of the earth."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u110-l1-w1",
+          "fr": "convoiter",
+          "en": "to covet"
+        },
+        {
+          "id": "u110-l1-w2",
+          "fr": "la convoitise",
+          "en": "covetousness, greed"
+        },
+        {
+          "id": "u110-l1-w3",
+          "fr": "envier",
+          "en": "to envy",
+          "tip": "Envier quelqu'un, envier quelque chose à quelqu'un."
+        },
+        {
+          "id": "u110-l1-w4",
+          "fr": "languir",
+          "en": "to languish, to pine",
+          "tip": "Literary. Like finir: elle languit."
+        },
+        {
+          "id": "u110-l1-w5",
+          "fr": "dépérir",
+          "en": "to waste away, to wither"
+        },
+        {
+          "id": "u110-l1-w6",
+          "fr": "le dépit",
+          "en": "vexation, spite",
+          "tip": "En dépit de: in spite of."
+        },
+        {
+          "id": "u110-l1-w7",
+          "fr": "la rancœur",
+          "en": "rancour, resentment"
+        },
+        {
+          "id": "u110-l1-w8",
+          "fr": "l'amertume",
+          "en": "bitterness",
+          "tip": "Feminine. From amer, bitter."
+        },
+        {
+          "id": "u110-l1-w9",
+          "fr": "l'aigreur",
+          "en": "sourness, acrimony",
+          "tip": "Feminine. From aigre, sour."
+        },
+        {
+          "id": "u110-l1-w10",
+          "fr": "la résignation",
+          "en": "resignation, acceptance"
+        },
+        {
+          "id": "u110-l1-w11",
+          "fr": "l'humiliation",
+          "en": "humiliation",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u110-l1-w12",
+          "fr": "humilier",
+          "en": "to humiliate"
+        },
+        {
+          "id": "u110-l1-w13",
+          "fr": "mortifié(e)",
+          "en": "mortified, deeply humiliated"
+        },
+        {
+          "id": "u110-l1-w14",
+          "fr": "ravaler sa fierté",
+          "en": "to swallow one's pride"
+        },
+        {
+          "id": "u110-l1-w15",
+          "fr": "chimérique",
+          "en": "fanciful, impossible (dream, plan)"
+        },
+        {
+          "id": "u110-l1-w16",
+          "fr": "le songe",
+          "en": "dream (literary)",
+          "tip": "Le Songe d'une nuit d'été: A Midsummer Night's Dream."
+        },
+        {
+          "id": "u110-l1-w17",
+          "fr": "inassouvi(e)",
+          "en": "unsatisfied, unfulfilled"
+        },
+        {
+          "id": "u110-l1-w18",
+          "fr": "déclassé(e)",
+          "en": "come down in the world, out of one's class"
+        },
+        {
+          "id": "u110-l1-w19",
+          "fr": "soupirer après",
+          "en": "to long for, to yearn for (literary)"
+        },
+        {
+          "id": "u110-l1-w20",
+          "fr": "le tourment",
+          "en": "torment"
+        },
+        {
+          "id": "u110-l1-w21",
+          "fr": "tourmenter",
+          "en": "to torment, to worry"
+        },
+        {
+          "id": "u110-l1-w22",
+          "fr": "la frustration",
+          "en": "frustration"
+        },
+        {
+          "id": "u110-l1-w23",
+          "fr": "rongé(e) par",
+          "en": "eaten up with, consumed by (worry, envy)"
+        },
+        {
+          "id": "u110-l1-w24",
+          "fr": "dussé-je",
+          "en": "even if I had to",
+          "tip": "Imperfect subjunctive of devoir, inverted."
+        },
+        {
+          "id": "u110-l1-w25",
+          "fr": "plût au ciel que",
+          "en": "would to heaven that, if only",
+          "tip": "Followed by the imperfect or pluperfect subjunctive."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u110-l1-s1",
+          "fr": "Il fallait qu'elle partît avant l'aube.",
+          "en": "She had to leave before dawn.",
+          "note": "u110-l1-n1"
+        },
+        {
+          "id": "u110-l1-s2",
+          "fr": "Je craignais que vous ne fussiez souffrant.",
+          "en": "I was afraid you might be unwell.",
+          "note": "u110-l1-n1"
+        },
+        {
+          "id": "u110-l1-s3",
+          "fr": "Le maître exigea que les élèves se tussent.",
+          "en": "The schoolmaster demanded that the pupils be silent.",
+          "note": "u110-l1-n1"
+        },
+        {
+          "id": "u110-l1-s4",
+          "fr": "Elle voulait que son mari l'emmenât au bal du ministère.",
+          "en": "She wanted her husband to take her to the ministry ball.",
+          "note": "u110-l1-n2"
+        },
+        {
+          "id": "u110-l1-s5",
+          "fr": "Il aurait aimé que sa femme fût heureuse.",
+          "en": "He would have liked his wife to be happy.",
+          "note": "u110-l1-n2"
+        },
+        {
+          "id": "u110-l1-s6",
+          "fr": "Bien qu'elle fût jolie, elle se sentait déclassée.",
+          "en": "Although she was pretty, she felt she had come down in the world.",
+          "note": "u110-l1-n2"
+        },
+        {
+          "id": "u110-l1-s7",
+          "fr": "Je finirai ce roman, dussé-je y passer la nuit.",
+          "en": "I will finish this novel, even if it takes me all night.",
+          "note": "u110-l1-n3"
+        },
+        {
+          "id": "u110-l1-s8",
+          "fr": "Il l'aurait suivie partout, fût-ce au bout du monde.",
+          "en": "He would have followed her anywhere, even to the ends of the earth.",
+          "note": "u110-l1-n3"
+        },
+        {
+          "id": "u110-l1-s9",
+          "fr": "Elle convoitait les bijoux de son amie et souffrait de ne pas en avoir.",
+          "en": "She coveted her friend's jewels and suffered from having none."
+        },
+        {
+          "id": "u110-l1-s10",
+          "fr": "Rongée par l'amertume, elle languissait dans son petit appartement.",
+          "en": "Eaten up with bitterness, she pined away in her little flat."
+        },
+        {
+          "id": "u110-l1-s11",
+          "fr": "Il dut ravaler sa fierté et demander de l'aide à son frère.",
+          "en": "He had to swallow his pride and ask his brother for help."
+        },
+        {
+          "id": "u110-l1-s12",
+          "fr": "Ses rêves inassouvis la tourmentaient jour et nuit.",
+          "en": "Her unfulfilled dreams tormented her day and night."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u110-l1-g1",
+          "prompt": "Il fallait qu'elle ___ avant l'aube.",
+          "en": "She had to leave before dawn.",
+          "answer": "partît",
+          "options": [
+            "partît",
+            "partit",
+            "part"
+          ],
+          "why": "u110-l1-n1"
+        },
+        {
+          "id": "u110-l1-g2",
+          "prompt": "Je craignais que vous ne ___ souffrant.",
+          "en": "I was afraid you might be unwell.",
+          "answer": "fussiez",
+          "options": [
+            "fussiez",
+            "fûtes",
+            "fussez"
+          ],
+          "why": "u110-l1-n1"
+        },
+        {
+          "id": "u110-l1-g3",
+          "prompt": "Bien qu'elle ___ jolie, elle se sentait déclassée.",
+          "en": "Although she was pretty, she felt she had come down in the world.",
+          "answer": "fût",
+          "options": [
+            "fût",
+            "fut",
+            "était"
+          ],
+          "why": "u110-l1-n2"
+        },
+        {
+          "id": "u110-l1-g4",
+          "prompt": "Elle voulait que son mari l'___ au bal.",
+          "en": "She wanted her husband to take her to the ball.",
+          "answer": "emmenât",
+          "options": [
+            "emmenât",
+            "emmena",
+            "emmènerait"
+          ],
+          "why": "u110-l1-n2"
+        },
+        {
+          "id": "u110-l1-g5",
+          "prompt": "Je finirai ce roman, ___-je y passer la nuit.",
+          "en": "I will finish this novel, even if it takes me all night.",
+          "answer": "dussé",
+          "options": [
+            "dussé",
+            "dusse",
+            "dû"
+          ],
+          "why": "u110-l1-n3"
+        },
+        {
+          "id": "u110-l1-g6",
+          "prompt": "Il l'aurait suivie partout, ___-ce au bout du monde.",
+          "en": "He would have followed her anywhere, even to the ends of the earth.",
+          "answer": "fût",
+          "options": [
+            "fût",
+            "fut",
+            "fusse"
+          ],
+          "why": "u110-l1-n3"
+        },
+        {
+          "id": "u110-l1-g7",
+          "prompt": "Plût au ciel qu'elle n'___ jamais emprunté ce collier !",
+          "en": "Would to heaven she had never borrowed that necklace!",
+          "answer": "eût",
+          "options": [
+            "eût",
+            "eut",
+            "avait"
+          ],
+          "why": "u110-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u110-l1-v1",
+          "kind": "table",
+          "title": "The imperfect subjunctive: four verbs",
+          "caption": "Only the il / elle form has a circumflex. For finir, only qu'il finît differs from the present subjunctive.",
+          "head": [
+            "Personne",
+            "chanter",
+            "finir",
+            "être",
+            "avoir"
+          ],
+          "rows": [
+            [
+              "je",
+              "que je chantasse",
+              "que je finisse",
+              "que je fusse",
+              "que j'eusse"
+            ],
+            [
+              "tu",
+              "que tu chantasses",
+              "que tu finisses",
+              "que tu fusses",
+              "que tu eusses"
+            ],
+            [
+              "il, elle",
+              "qu'il chantât",
+              "qu'il finît",
+              "qu'il fût",
+              "qu'il eût"
+            ],
+            [
+              "nous",
+              "que nous chantassions",
+              "que nous finissions",
+              "que nous fussions",
+              "que nous eussions"
+            ],
+            [
+              "vous",
+              "que vous chantassiez",
+              "que vous finissiez",
+              "que vous fussiez",
+              "que vous eussiez"
+            ],
+            [
+              "ils, elles",
+              "qu'ils chantassent",
+              "qu'ils finissent",
+              "qu'ils fussent",
+              "qu'ils eussent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u110-l2",
+      "title": "Subjunctive pluperfect",
+      "goal": "I can recognise the pluperfect subjunctive, tell its two uses apart, and read a classic description of a ball.",
+      "notes": [
+        {
+          "id": "u110-l2-n1",
+          "title": "Former le plus-que-parfait du subjonctif",
+          "body": "C'est le temps composé de l'imparfait du subjonctif : l'auxiliaire **avoir** ou **être** à l'imparfait du subjonctif, suivi du participe passé. *Qu'il eût aimé, qu'elle fût partie, qu'ils se fussent aperçus.* Les accords sont les mêmes qu'au passé composé. Dans la concordance classique, il marque un fait **antérieur** à celui de la principale, quand celle-ci est au passé : *je doutais qu'il eût compris*. Aujourd'hui, on dirait *je doutais qu'il ait compris*.",
+          "examples": [
+            {
+              "fr": "Elle doutait que son mari eût compris son chagrin.",
+              "en": "She doubted that her husband had understood her sorrow."
+            },
+            {
+              "fr": "Bien qu'elle eût dansé toute la nuit, elle n'était pas fatiguée.",
+              "en": "Although she had danced all night, she wasn't tired."
+            },
+            {
+              "fr": "Il attendit qu'elles fussent sorties du vestiaire.",
+              "en": "He waited until they had come out of the cloakroom."
+            }
+          ]
+        },
+        {
+          "id": "u110-l2-n2",
+          "title": "Une forme, deux valeurs",
+          "body": "La même forme a aussi une **valeur de conditionnel** : *il eût fallu* veut dire *il aurait fallu*. Pour savoir laquelle des deux valeurs est en jeu, regardez la construction. Après *que* (*bien qu'elle eût dansé*), c'est un subjonctif. Dans une proposition principale ou après *si*, c'est un conditionnel passé, dit **deuxième forme** (leçon 3). Une tournure reste très vivante : *qui l'eût cru ?*, c'est-à-dire *qui l'aurait cru ?*",
+          "examples": [
+            {
+              "fr": "Qui l'eût cru ? Elle fut la plus élégante de la soirée.",
+              "en": "Who would have thought it? She was the most elegant woman at the party."
+            },
+            {
+              "fr": "Il eût fallu partir plus tôt.",
+              "en": "We should have left earlier."
+            },
+            {
+              "fr": "Si elle l'eût su, elle n'eût pas emprunté ce collier.",
+              "en": "Had she known, she would not have borrowed that necklace."
+            }
+          ]
+        },
+        {
+          "id": "u110-l2-n3",
+          "title": "Lire une scène de bal",
+          "body": "Les romans et les nouvelles du XIXe siècle décrivent volontiers la vie **mondaine** : le **carton d'invitation**, la **robe de bal**, les **lustres** de l'**hôtel particulier**, les **valses** et le **cotillon**, une danse à figures qui terminait souvent le bal. Une héroïne y **fait sensation**, **grisée** par les regards ; au **petit matin**, il faut quitter le **vestiaire** et retrouver la réalité. Ces scènes opposent souvent l'éclat d'une nuit à la médiocrité du quotidien.",
+          "examples": [
+            {
+              "fr": "Un matin, le commis rapporta un carton d'invitation pour une soirée au ministère.",
+              "en": "One morning the clerk brought home an invitation card for a party at the ministry."
+            },
+            {
+              "fr": "Sous les lustres de l'hôtel particulier, le beau monde valsait jusqu'au petit matin.",
+              "en": "Beneath the chandeliers of the town house, high society waltzed until the early hours."
+            },
+            {
+              "fr": "Grisée par les compliments, elle fit sensation toute la soirée.",
+              "en": "Intoxicated by the compliments, she caused a sensation all evening."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u110-l2-w1",
+          "fr": "la soirée mondaine",
+          "en": "society party, high-society evening"
+        },
+        {
+          "id": "u110-l2-w2",
+          "fr": "l'hôtel particulier",
+          "en": "private mansion, town house",
+          "tip": "Masculine. Not a hotel."
+        },
+        {
+          "id": "u110-l2-w3",
+          "fr": "l'antichambre",
+          "en": "anteroom, waiting room",
+          "tip": "Feminine. Faire antichambre: to wait to be received."
+        },
+        {
+          "id": "u110-l2-w4",
+          "fr": "la toilette",
+          "en": "outfit, dress (literary); getting dressed",
+          "tip": "Une toilette de bal: a ball gown."
+        },
+        {
+          "id": "u110-l2-w5",
+          "fr": "le carton d'invitation",
+          "en": "invitation card"
+        },
+        {
+          "id": "u110-l2-w6",
+          "fr": "valser",
+          "en": "to waltz"
+        },
+        {
+          "id": "u110-l2-w7",
+          "fr": "la valse",
+          "en": "waltz"
+        },
+        {
+          "id": "u110-l2-w8",
+          "fr": "le cotillon",
+          "en": "cotillion (a dance with set figures, ending a ball)"
+        },
+        {
+          "id": "u110-l2-w9",
+          "fr": "la robe de bal",
+          "en": "ball gown"
+        },
+        {
+          "id": "u110-l2-w10",
+          "fr": "l'éventail",
+          "en": "fan",
+          "tip": "Masculine. Also: range (un large éventail de choix)."
+        },
+        {
+          "id": "u110-l2-w11",
+          "fr": "le lustre",
+          "en": "chandelier",
+          "tip": "Also: lustre, shine."
+        },
+        {
+          "id": "u110-l2-w12",
+          "fr": "le ministère",
+          "en": "ministry"
+        },
+        {
+          "id": "u110-l2-w13",
+          "fr": "le commis",
+          "en": "clerk, junior employee",
+          "tip": "Old-fashioned. The s is silent."
+        },
+        {
+          "id": "u110-l2-w14",
+          "fr": "le gratte-papier",
+          "en": "pen-pusher (pejorative)",
+          "tip": "Invariable: des gratte-papier."
+        },
+        {
+          "id": "u110-l2-w15",
+          "fr": "la domestique",
+          "en": "servant, maid",
+          "tip": "Also masculine: un domestique."
+        },
+        {
+          "id": "u110-l2-w16",
+          "fr": "le pardessus",
+          "en": "overcoat"
+        },
+        {
+          "id": "u110-l2-w17",
+          "fr": "la fourrure",
+          "en": "fur; fur coat"
+        },
+        {
+          "id": "u110-l2-w18",
+          "fr": "le vestiaire",
+          "en": "cloakroom"
+        },
+        {
+          "id": "u110-l2-w19",
+          "fr": "le petit matin",
+          "en": "early morning, the small hours"
+        },
+        {
+          "id": "u110-l2-w20",
+          "fr": "la mondanité",
+          "en": "society life; worldliness",
+          "tip": "Usually plural: les mondanités, social events."
+        },
+        {
+          "id": "u110-l2-w21",
+          "fr": "le beau monde",
+          "en": "high society"
+        },
+        {
+          "id": "u110-l2-w22",
+          "fr": "le tout-Paris",
+          "en": "Parisian high society, everyone who is anyone in Paris"
+        },
+        {
+          "id": "u110-l2-w23",
+          "fr": "éblouir",
+          "en": "to dazzle"
+        },
+        {
+          "id": "u110-l2-w24",
+          "fr": "faire sensation",
+          "en": "to cause a sensation"
+        },
+        {
+          "id": "u110-l2-w25",
+          "fr": "griser",
+          "en": "to intoxicate, to go to someone's head",
+          "tip": "Le succès l'a grisé."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u110-l2-s1",
+          "fr": "Elle doutait que son mari eût compris son chagrin.",
+          "en": "She doubted that her husband had understood her sorrow.",
+          "note": "u110-l2-n1"
+        },
+        {
+          "id": "u110-l2-s2",
+          "fr": "Bien qu'elle eût dansé toute la nuit, elle n'était pas fatiguée.",
+          "en": "Although she had danced all night, she wasn't tired.",
+          "note": "u110-l2-n1"
+        },
+        {
+          "id": "u110-l2-s3",
+          "fr": "Il attendit qu'elles fussent sorties du vestiaire.",
+          "en": "He waited until they had come out of the cloakroom.",
+          "note": "u110-l2-n1"
+        },
+        {
+          "id": "u110-l2-s4",
+          "fr": "Qui l'eût cru ? Elle fut la plus élégante de la soirée.",
+          "en": "Who would have thought it? She was the most elegant woman at the party.",
+          "note": "u110-l2-n2"
+        },
+        {
+          "id": "u110-l2-s5",
+          "fr": "Il eût fallu partir plus tôt.",
+          "en": "We should have left earlier.",
+          "note": "u110-l2-n2"
+        },
+        {
+          "id": "u110-l2-s6",
+          "fr": "Si elle l'eût su, elle n'eût pas emprunté ce collier.",
+          "en": "Had she known, she would not have borrowed that necklace.",
+          "note": "u110-l2-n2"
+        },
+        {
+          "id": "u110-l2-s7",
+          "fr": "Un matin, le commis rapporta un carton d'invitation pour une soirée au ministère.",
+          "en": "One morning the clerk brought home an invitation card for a party at the ministry.",
+          "note": "u110-l2-n3"
+        },
+        {
+          "id": "u110-l2-s8",
+          "fr": "Elle n'avait rien à se mettre : pas une robe de bal, pas une fourrure.",
+          "en": "She had nothing to wear: not one ball gown, not one fur.",
+          "note": "u110-l2-n3"
+        },
+        {
+          "id": "u110-l2-s9",
+          "fr": "Sous les lustres de l'hôtel particulier, le beau monde valsait jusqu'au petit matin.",
+          "en": "Beneath the chandeliers of the town house, high society waltzed until the early hours.",
+          "note": "u110-l2-n3"
+        },
+        {
+          "id": "u110-l2-s10",
+          "fr": "Grisée par les compliments, elle fit sensation toute la soirée.",
+          "en": "Intoxicated by the compliments, she caused a sensation all evening.",
+          "note": "u110-l2-n3"
+        },
+        {
+          "id": "u110-l2-s11",
+          "fr": "Tous les hommes du ministère voulaient valser avec elle.",
+          "en": "All the men from the ministry wanted to waltz with her."
+        },
+        {
+          "id": "u110-l2-s12",
+          "fr": "Au petit matin, elle jeta sur ses épaules un modeste pardessus.",
+          "en": "In the early hours, she threw a modest overcoat over her shoulders."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u110-l2-g1",
+          "prompt": "Elle doutait que son mari ___ compris son chagrin.",
+          "en": "She doubted that her husband had understood her sorrow.",
+          "answer": "eût",
+          "options": [
+            "eût",
+            "eut",
+            "fût"
+          ],
+          "why": "u110-l2-n1"
+        },
+        {
+          "id": "u110-l2-g2",
+          "prompt": "Bien qu'elle ___ dansé toute la nuit, elle n'était pas fatiguée.",
+          "en": "Although she had danced all night, she wasn't tired.",
+          "answer": "eût",
+          "options": [
+            "eût",
+            "avait",
+            "eut"
+          ],
+          "why": "u110-l2-n1"
+        },
+        {
+          "id": "u110-l2-g3",
+          "prompt": "Il attendit qu'elles fussent ___ du vestiaire.",
+          "en": "He waited until they had come out of the cloakroom.",
+          "answer": "sorties",
+          "options": [
+            "sorties",
+            "sorti",
+            "sortis"
+          ],
+          "why": "u110-l2-n1"
+        },
+        {
+          "id": "u110-l2-g4",
+          "prompt": "Qui l'___ cru ?",
+          "en": "Who would have thought it?",
+          "answer": "eût",
+          "options": [
+            "eût",
+            "eut",
+            "eu"
+          ],
+          "why": "u110-l2-n2"
+        },
+        {
+          "id": "u110-l2-g5",
+          "prompt": "Il eût ___ partir plus tôt.",
+          "en": "We should have left earlier.",
+          "answer": "fallu",
+          "options": [
+            "fallu",
+            "fallut",
+            "falloir"
+          ],
+          "why": "u110-l2-n2"
+        },
+        {
+          "id": "u110-l2-g6",
+          "prompt": "Grisée par les compliments, elle fit ___ toute la soirée.",
+          "en": "Intoxicated by the compliments, she caused a sensation all evening.",
+          "answer": "sensation",
+          "options": [
+            "sensation",
+            "sensations",
+            "sensationnel"
+          ],
+          "why": "u110-l2-n3"
+        },
+        {
+          "id": "u110-l2-g7",
+          "prompt": "Sous les lustres, le beau monde ___ jusqu'au petit matin.",
+          "en": "Beneath the chandeliers, high society waltzed until the early hours.",
+          "answer": "valsait",
+          "options": [
+            "valsait",
+            "valsaient",
+            "valsé"
+          ],
+          "why": "u110-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u110-l2-v1",
+          "kind": "table",
+          "title": "Imperfect or pluperfect subjunctive?",
+          "caption": "Classical written French. Today the present and past subjunctive do both jobs.",
+          "head": [
+            "Principale au passé",
+            "Fait simultané ou postérieur",
+            "Fait antérieur"
+          ],
+          "rows": [
+            [
+              "Je doutais…",
+              "qu'il vînt (aujourd'hui : qu'il vienne)",
+              "qu'il fût venu (aujourd'hui : qu'il soit venu)"
+            ],
+            [
+              "Bien qu'elle…",
+              "fût lasse",
+              "eût dansé toute la nuit"
+            ],
+            [
+              "Il attendit…",
+              "qu'elles sortissent",
+              "qu'elles fussent sorties"
+            ],
+            [
+              "Elle craignait…",
+              "qu'on ne la remarquât pas",
+              "qu'on ne l'eût pas remarquée"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u110-l3",
+      "title": "Conditional, second form",
+      "goal": "I can recognise the second form of the past conditional (il eût fallu, on eût dit) and understand the literary past unreal condition.",
+      "notes": [
+        {
+          "id": "u110-l3-n1",
+          "title": "Le conditionnel passé deuxième forme",
+          "body": "Le **conditionnel passé deuxième forme** a exactement la forme du plus-que-parfait du subjonctif : *j'eusse aimé, il eût fallu, elle fût venue*. Il a le même sens que le conditionnel passé ordinaire (*j'aurais aimé, il aurait fallu*), mais il appartient à la langue littéraire. Quelques tournures restent courantes à l'écrit soigné : **on eût dit** (*on aurait dit*), **il eût mieux valu**, **j'eusse préféré**.",
+          "examples": [
+            {
+              "fr": "J'eusse aimé la connaître.",
+              "en": "I should have liked to know her."
+            },
+            {
+              "fr": "On eût dit une princesse.",
+              "en": "You would have thought she was a princess."
+            },
+            {
+              "fr": "Il eût mieux valu lui dire la vérité.",
+              "en": "It would have been better to tell her the truth."
+            }
+          ]
+        },
+        {
+          "id": "u110-l3-n2",
+          "title": "L'irréel du passé dans la langue classique",
+          "body": "Pour dire ce qui ne s'est pas produit, la langue courante emploie *si* + plus-que-parfait, puis le conditionnel passé : *si elle avait avoué la perte, son amie lui aurait pardonné*. La langue classique peut mettre le plus-que-parfait du subjonctif dans l'une des deux propositions, ou dans les deux : *si elle eût avoué la perte, son amie lui eût pardonné*. Elle peut aussi supprimer *si* et inverser le sujet : *eût-elle avoué la perte, son amie lui eût pardonné*.",
+          "examples": [
+            {
+              "fr": "Si elle eût avoué la perte, son amie lui eût pardonné.",
+              "en": "Had she confessed the loss, her friend would have forgiven her."
+            },
+            {
+              "fr": "Eût-elle avoué la vérité, dix ans de misère lui eussent été épargnés.",
+              "en": "Had she told the truth, she would have been spared ten years of poverty."
+            },
+            {
+              "fr": "S'ils avaient avoué la perte, ils n'auraient pas été ruinés.",
+              "en": "If they had confessed the loss, they would not have been ruined."
+            }
+          ]
+        },
+        {
+          "id": "u110-l3-n3",
+          "title": "Reconnaître sans imiter",
+          "body": "Il faut savoir lire ces formes, mais il est rarement utile de les produire : mal employées, elles sonnent faux. Retenez surtout l'accent : **il eut fini** (sans accent) est un passé antérieur, qui suit souvent *quand* ou *dès que* (unité 84) ; **il eût fini** (avec un accent circonflexe) est un plus-que-parfait du subjonctif ou un conditionnel deuxième forme. Dans un texte moderne, le conditionnel passé ordinaire convient toujours.",
+          "examples": [
+            {
+              "fr": "Quand il eut fini, il sortit.",
+              "en": "When he had finished, he went out."
+            },
+            {
+              "fr": "S'il eût fini plus tôt, il serait sorti.",
+              "en": "Had he finished earlier, he would have gone out."
+            },
+            {
+              "fr": "Aujourd'hui, on écrirait simplement : s'il avait fini plus tôt, il serait sorti.",
+              "en": "Today you would simply write: if he had finished earlier, he would have gone out."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u110-l3-w1",
+          "fr": "la ruine",
+          "en": "ruin"
+        },
+        {
+          "id": "u110-l3-w2",
+          "fr": "l'usurier",
+          "en": "usurer, loan shark",
+          "tip": "Masculine. Feminine: l'usurière."
+        },
+        {
+          "id": "u110-l3-w3",
+          "fr": "l'usure",
+          "en": "usury; wear and tear",
+          "tip": "Feminine. Prêter à usure: to lend at extortionate interest."
+        },
+        {
+          "id": "u110-l3-w4",
+          "fr": "la reconnaissance de dette",
+          "en": "IOU"
+        },
+        {
+          "id": "u110-l3-w5",
+          "fr": "la lettre de change",
+          "en": "bill of exchange"
+        },
+        {
+          "id": "u110-l3-w6",
+          "fr": "hypothéquer",
+          "en": "to mortgage; to jeopardise",
+          "tip": "Hypothéquer son avenir: to mortgage one's future."
+        },
+        {
+          "id": "u110-l3-w7",
+          "fr": "l'héritage",
+          "en": "inheritance",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u110-l3-w8",
+          "fr": "être criblé(e) de dettes",
+          "en": "to be up to one's eyes in debt",
+          "tip": "Cribler: to riddle (with holes)."
+        },
+        {
+          "id": "u110-l3-w9",
+          "fr": "éponger une dette",
+          "en": "to pay off a debt, to mop up a debt"
+        },
+        {
+          "id": "u110-l3-w10",
+          "fr": "solder",
+          "en": "to settle (an account), to pay off",
+          "tip": "Also: to sell off cheaply (les soldes: the sales)."
+        },
+        {
+          "id": "u110-l3-w11",
+          "fr": "se saigner aux quatre veines",
+          "en": "to bleed oneself dry, to make huge sacrifices"
+        },
+        {
+          "id": "u110-l3-w12",
+          "fr": "s'échiner",
+          "en": "to wear oneself out, to slog away",
+          "tip": "S'échiner à faire quelque chose."
+        },
+        {
+          "id": "u110-l3-w13",
+          "fr": "la besogne",
+          "en": "work, task, chore"
+        },
+        {
+          "id": "u110-l3-w14",
+          "fr": "le fardeau",
+          "en": "burden"
+        },
+        {
+          "id": "u110-l3-w15",
+          "fr": "flétri(e)",
+          "en": "faded, withered",
+          "tip": "Of a flower, a face, a beauty."
+        },
+        {
+          "id": "u110-l3-w16",
+          "fr": "la ménagère",
+          "en": "housewife",
+          "tip": "Old-fashioned; also: a canteen of cutlery."
+        },
+        {
+          "id": "u110-l3-w17",
+          "fr": "la privation",
+          "en": "deprivation, hardship",
+          "tip": "Usually plural: une vie de privations."
+        },
+        {
+          "id": "u110-l3-w18",
+          "fr": "la mansarde",
+          "en": "attic room, garret"
+        },
+        {
+          "id": "u110-l3-w19",
+          "fr": "le revers de fortune",
+          "en": "reversal of fortune, setback"
+        },
+        {
+          "id": "u110-l3-w20",
+          "fr": "la fatalité",
+          "en": "fate, destiny; inevitability"
+        },
+        {
+          "id": "u110-l3-w21",
+          "fr": "l'ironie du sort",
+          "en": "the irony of fate",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u110-l3-w22",
+          "fr": "compter ses sous",
+          "en": "to count every penny"
+        },
+        {
+          "id": "u110-l3-w23",
+          "fr": "besogneux / besogneuse",
+          "en": "needy, hard-up; plodding"
+        },
+        {
+          "id": "u110-l3-w24",
+          "fr": "le mont-de-piété",
+          "en": "pawnshop (public)",
+          "tip": "Plural: les monts-de-piété. Today: le crédit municipal."
+        },
+        {
+          "id": "u110-l3-w25",
+          "fr": "mettre au clou",
+          "en": "to pawn (familiar, old-fashioned)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u110-l3-s1",
+          "fr": "J'eusse aimé la connaître.",
+          "en": "I should have liked to know her.",
+          "note": "u110-l3-n1"
+        },
+        {
+          "id": "u110-l3-s2",
+          "fr": "On eût dit une princesse.",
+          "en": "You would have thought she was a princess.",
+          "note": "u110-l3-n1"
+        },
+        {
+          "id": "u110-l3-s3",
+          "fr": "Il eût mieux valu lui dire la vérité.",
+          "en": "It would have been better to tell her the truth.",
+          "note": "u110-l3-n1"
+        },
+        {
+          "id": "u110-l3-s4",
+          "fr": "Si elle eût avoué la perte, son amie lui eût pardonné.",
+          "en": "Had she confessed the loss, her friend would have forgiven her.",
+          "note": "u110-l3-n2"
+        },
+        {
+          "id": "u110-l3-s5",
+          "fr": "Eût-elle avoué la vérité, dix ans de misère lui eussent été épargnés.",
+          "en": "Had she told the truth, she would have been spared ten years of poverty.",
+          "note": "u110-l3-n2"
+        },
+        {
+          "id": "u110-l3-s6",
+          "fr": "Quand il eut fini, il sortit.",
+          "en": "When he had finished, he went out.",
+          "note": "u110-l3-n3"
+        },
+        {
+          "id": "u110-l3-s7",
+          "fr": "Aujourd'hui, on écrirait simplement : s'il avait fini plus tôt, il serait sorti.",
+          "en": "Today you would simply write: if he had finished earlier, he would have gone out.",
+          "note": "u110-l3-n3"
+        },
+        {
+          "id": "u110-l3-s8",
+          "fr": "Il engagea l'héritage de son père et emprunta le reste à des usuriers.",
+          "en": "He pledged his father's inheritance and borrowed the rest from loan sharks."
+        },
+        {
+          "id": "u110-l3-s9",
+          "fr": "Criblés de dettes, ils quittèrent leur appartement pour une mansarde.",
+          "en": "Up to their eyes in debt, they left their flat for an attic room."
+        },
+        {
+          "id": "u110-l3-s10",
+          "fr": "Pendant dix ans, elle connut la besogne et les privations des ménagères pauvres.",
+          "en": "For ten years she knew the toil and hardship of poor housewives."
+        },
+        {
+          "id": "u110-l3-s11",
+          "fr": "Un simple revers de fortune peut ruiner une famille en quelques semaines.",
+          "en": "A single reversal of fortune can ruin a family within a few weeks."
+        },
+        {
+          "id": "u110-l3-s12",
+          "fr": "Pour éponger leurs dettes, ils durent compter leurs sous pendant des années.",
+          "en": "To pay off their debts, they had to count every penny for years."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u110-l3-g1",
+          "prompt": "J'___ aimé la connaître.",
+          "en": "I should have liked to know her.",
+          "answer": "eusse",
+          "options": [
+            "eusse",
+            "eus",
+            "eût"
+          ],
+          "why": "u110-l3-n1"
+        },
+        {
+          "id": "u110-l3-g2",
+          "prompt": "On ___ dit une princesse.",
+          "en": "You would have thought she was a princess.",
+          "answer": "eût",
+          "options": [
+            "eût",
+            "eut",
+            "eu"
+          ],
+          "why": "u110-l3-n1"
+        },
+        {
+          "id": "u110-l3-g3",
+          "prompt": "Il eût mieux ___ lui dire la vérité.",
+          "en": "It would have been better to tell her the truth.",
+          "answer": "valu",
+          "options": [
+            "valu",
+            "valut",
+            "valoir"
+          ],
+          "why": "u110-l3-n1"
+        },
+        {
+          "id": "u110-l3-g4",
+          "prompt": "Si elle eût avoué la perte, son amie lui ___ pardonné.",
+          "en": "Had she confessed the loss, her friend would have forgiven her.",
+          "answer": "eût",
+          "options": [
+            "eût",
+            "eut",
+            "eu"
+          ],
+          "why": "u110-l3-n2"
+        },
+        {
+          "id": "u110-l3-g5",
+          "prompt": "___-elle avoué la vérité, tout eût été différent.",
+          "en": "Had she told the truth, everything would have been different.",
+          "answer": "Eût",
+          "options": [
+            "Eût",
+            "Eut",
+            "Ait"
+          ],
+          "why": "u110-l3-n2"
+        },
+        {
+          "id": "u110-l3-g6",
+          "prompt": "Quand il ___ fini, il sortit.",
+          "en": "When he had finished, he went out.",
+          "answer": "eut",
+          "options": [
+            "eut",
+            "eût",
+            "eu"
+          ],
+          "why": "u110-l3-n3"
+        },
+        {
+          "id": "u110-l3-g7",
+          "prompt": "S'il ___ fini plus tôt, il serait sorti.",
+          "en": "Had he finished earlier, he would have gone out.",
+          "answer": "eût",
+          "options": [
+            "eût",
+            "eut",
+            "aurait"
+          ],
+          "why": "u110-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u110-l3-v1",
+          "kind": "table",
+          "title": "One regret, three registers",
+          "caption": "The meaning never changes; only the register does.",
+          "head": [
+            "Registre",
+            "La condition",
+            "La conséquence"
+          ],
+          "rows": [
+            [
+              "Courant",
+              "Si elle avait avoué la perte,",
+              "son amie lui aurait pardonné."
+            ],
+            [
+              "Littéraire",
+              "Si elle eût avoué la perte,",
+              "son amie lui eût pardonné."
+            ],
+            [
+              "Littéraire, avec inversion",
+              "Eût-elle avoué la perte,",
+              "son amie lui eût pardonné."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u110-l4",
+      "title": "Reading classics",
+      "goal": "I can explain what each tense does in a classic narrative and name the main techniques of a short story.",
+      "notes": [
+        {
+          "id": "u110-l4-n1",
+          "title": "Le système des temps du récit",
+          "body": "Dans un récit classique, chaque temps a sa fonction. Le **passé simple** fait avancer l'action et la présente comme un tout ; l'**imparfait** peint l'arrière-plan, dans sa durée (c'est l'**inaccompli**). Les **temps composés** expriment l'**accompli** et l'**antériorité** : le plus-que-parfait (*elle avait emprunté*), le passé antérieur (*quand elle eut fini*). Le conditionnel sert de **futur dans le passé** (*il promit qu'il rapporterait*). Enfin, le **présent de vérité générale** fait entendre la voix du narrateur, qui commente.",
+          "examples": [
+            {
+              "fr": "Elle avait toujours rêvé d'une vie luxueuse.",
+              "en": "She had always dreamt of a life of luxury."
+            },
+            {
+              "fr": "Il promit qu'il rapporterait le collier le lendemain.",
+              "en": "He promised he would bring the necklace back the next day."
+            },
+            {
+              "fr": "Elle ignorait encore que l'argent ne fait pas le bonheur.",
+              "en": "She did not yet know that money doesn't buy happiness."
+            }
+          ]
+        },
+        {
+          "id": "u110-l4-n2",
+          "title": "Ellipses, retours en arrière et chute",
+          "body": "Le **rythme du récit** varie : une scène peut occuper des pages, tandis qu'une **ellipse** fait disparaître des années en une phrase. L'**analepse** revient en arrière, la **prolepse** annonce ce qui arrivera. La nouvelle, genre bref, se termine souvent par une **chute**, une fin inattendue qui oblige à relire l'histoire autrement. Maupassant, **nouvelliste** de génie, a écrit environ trois cents nouvelles et en a fait un art.",
+          "examples": [
+            {
+              "fr": "Dix ans passèrent : en trois mots, le narrateur fait une ellipse.",
+              "en": "Ten years went by: in three words the narrator makes an ellipsis."
+            },
+            {
+              "fr": "La chute de la nouvelle renverse tout ce que le lecteur croyait savoir.",
+              "en": "The story's twist ending overturns everything the reader thought they knew."
+            },
+            {
+              "fr": "Dès l'incipit, le lecteur devine que l'héroïne ne se résignera pas à sa condition.",
+              "en": "From the very first lines, the reader guesses that the heroine will not resign herself to her lot."
+            }
+          ]
+        },
+        {
+          "id": "u110-l4-n3",
+          "title": "Point de vue et discours indirect libre",
+          "body": "Le **narrateur omniscient** sait tout de tous les personnages ; avec la **focalisation interne**, on voit le monde à travers les yeux d'un seul. Le **discours indirect libre** fait entendre les pensées d'un personnage sans *il pensa que* : *elle pleura tout le jour ; pourquoi n'avait-elle pas de bijoux, elle aussi ?* Quant à l'**effet de réel**, Roland Barthes a nommé ainsi, en 1968, ces détails sans utilité apparente (le baromètre d'*Un cœur simple*, chez Flaubert) qui disent seulement au lecteur : ceci est vrai.",
+          "examples": [
+            {
+              "fr": "Elle pleura tout le jour. Pourquoi n'avait-elle pas de bijoux, elle aussi ?",
+              "en": "She cried all day. Why didn't she have any jewels too?"
+            },
+            {
+              "fr": "Le narrateur omniscient connaît les pensées de tous les personnages.",
+              "en": "The omniscient narrator knows the thoughts of every character."
+            },
+            {
+              "fr": "Ce détail inutile à l'intrigue crée un effet de réel.",
+              "en": "This detail, useless to the plot, creates a reality effect."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u110-l4-w1",
+          "fr": "la concordance des temps",
+          "en": "sequence of tenses"
+        },
+        {
+          "id": "u110-l4-w2",
+          "fr": "le temps simple",
+          "en": "simple tense (one word)"
+        },
+        {
+          "id": "u110-l4-w3",
+          "fr": "le temps composé",
+          "en": "compound tense (auxiliary and participle)"
+        },
+        {
+          "id": "u110-l4-w4",
+          "fr": "l'auxiliaire",
+          "en": "auxiliary verb",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u110-l4-w5",
+          "fr": "l'antériorité",
+          "en": "anteriority, happening before",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u110-l4-w6",
+          "fr": "la postériorité",
+          "en": "posteriority, happening after"
+        },
+        {
+          "id": "u110-l4-w7",
+          "fr": "la simultanéité",
+          "en": "simultaneity"
+        },
+        {
+          "id": "u110-l4-w8",
+          "fr": "l'accompli",
+          "en": "completed aspect",
+          "tip": "Masculine. Shown by compound tenses."
+        },
+        {
+          "id": "u110-l4-w9",
+          "fr": "l'inaccompli",
+          "en": "uncompleted aspect",
+          "tip": "Masculine. The imparfait shows an action in progress."
+        },
+        {
+          "id": "u110-l4-w10",
+          "fr": "le futur dans le passé",
+          "en": "future in the past",
+          "tip": "Il promit qu'il viendrait."
+        },
+        {
+          "id": "u110-l4-w11",
+          "fr": "le présent de vérité générale",
+          "en": "gnomic present, present of general truth"
+        },
+        {
+          "id": "u110-l4-w12",
+          "fr": "l'imparfait de narration",
+          "en": "narrative imperfect (a single event told in the imparfait)",
+          "tip": "Masculine. Le lendemain, il mourait."
+        },
+        {
+          "id": "u110-l4-w13",
+          "fr": "le présent historique",
+          "en": "historic present"
+        },
+        {
+          "id": "u110-l4-w14",
+          "fr": "l'incipit",
+          "en": "opening (first lines of a work)",
+          "tip": "Masculine. Say in-si-pit."
+        },
+        {
+          "id": "u110-l4-w15",
+          "fr": "le nouvelliste / la nouvelliste",
+          "en": "short-story writer"
+        },
+        {
+          "id": "u110-l4-w16",
+          "fr": "la chute de la nouvelle",
+          "en": "twist ending of a short story"
+        },
+        {
+          "id": "u110-l4-w17",
+          "fr": "l'ellipse",
+          "en": "ellipsis (time skipped in a story)",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u110-l4-w18",
+          "fr": "l'analepse",
+          "en": "flashback (analepsis)",
+          "tip": "Feminine. In everyday words: un retour en arrière."
+        },
+        {
+          "id": "u110-l4-w19",
+          "fr": "la prolepse",
+          "en": "flash-forward (prolepsis)"
+        },
+        {
+          "id": "u110-l4-w20",
+          "fr": "le discours indirect libre",
+          "en": "free indirect speech"
+        },
+        {
+          "id": "u110-l4-w21",
+          "fr": "la focalisation",
+          "en": "point of view, focalisation",
+          "tip": "La focalisation interne: through one character's eyes."
+        },
+        {
+          "id": "u110-l4-w22",
+          "fr": "le point de vue omniscient",
+          "en": "omniscient point of view"
+        },
+        {
+          "id": "u110-l4-w23",
+          "fr": "l'effet de réel",
+          "en": "reality effect",
+          "tip": "Masculine. Roland Barthes's term (1968)."
+        },
+        {
+          "id": "u110-l4-w24",
+          "fr": "l'ironie dramatique",
+          "en": "dramatic irony",
+          "tip": "Feminine. The reader knows what the character doesn't."
+        },
+        {
+          "id": "u110-l4-w25",
+          "fr": "le rythme du récit",
+          "en": "pace of the narrative"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u110-l4-s1",
+          "fr": "Elle avait toujours rêvé d'une vie luxueuse.",
+          "en": "She had always dreamt of a life of luxury.",
+          "note": "u110-l4-n1"
+        },
+        {
+          "id": "u110-l4-s2",
+          "fr": "Il promit qu'il rapporterait le collier le lendemain.",
+          "en": "He promised he would bring the necklace back the next day.",
+          "note": "u110-l4-n1"
+        },
+        {
+          "id": "u110-l4-s3",
+          "fr": "Elle ignorait encore que l'argent ne fait pas le bonheur.",
+          "en": "She did not yet know that money doesn't buy happiness.",
+          "note": "u110-l4-n1"
+        },
+        {
+          "id": "u110-l4-s4",
+          "fr": "Dans les temps composés, l'auxiliaire porte la marque du temps.",
+          "en": "In compound tenses, the auxiliary carries the tense.",
+          "note": "u110-l4-n1"
+        },
+        {
+          "id": "u110-l4-s5",
+          "fr": "L'imparfait exprime l'inaccompli, alors que le passé simple présente l'action comme un tout.",
+          "en": "The imparfait expresses the uncompleted aspect, whereas the passé simple presents the action as a whole.",
+          "note": "u110-l4-n1"
+        },
+        {
+          "id": "u110-l4-s6",
+          "fr": "Le plus-que-parfait marque l'antériorité par rapport à un autre fait passé.",
+          "en": "The pluperfect marks something that happened before another past event.",
+          "note": "u110-l4-n1"
+        },
+        {
+          "id": "u110-l4-s7",
+          "fr": "Dix ans passèrent : en trois mots, le narrateur fait une ellipse.",
+          "en": "Ten years went by: in three words the narrator makes an ellipsis.",
+          "note": "u110-l4-n2"
+        },
+        {
+          "id": "u110-l4-s8",
+          "fr": "La chute de la nouvelle renverse tout ce que le lecteur croyait savoir.",
+          "en": "The story's twist ending overturns everything the reader thought they knew.",
+          "note": "u110-l4-n2"
+        },
+        {
+          "id": "u110-l4-s9",
+          "fr": "Maupassant a écrit environ trois cents nouvelles.",
+          "en": "Maupassant wrote about three hundred short stories.",
+          "note": "u110-l4-n2"
+        },
+        {
+          "id": "u110-l4-s10",
+          "fr": "Dès l'incipit, le lecteur devine que l'héroïne ne se résignera pas à sa condition.",
+          "en": "From the very first lines, the reader guesses that the heroine will not resign herself to her lot.",
+          "note": "u110-l4-n2"
+        },
+        {
+          "id": "u110-l4-s11",
+          "fr": "Elle pleura tout le jour. Pourquoi n'avait-elle pas de bijoux, elle aussi ?",
+          "en": "She cried all day. Why didn't she have any jewels too?",
+          "note": "u110-l4-n3"
+        },
+        {
+          "id": "u110-l4-s12",
+          "fr": "Le narrateur omniscient connaît les pensées de tous les personnages.",
+          "en": "The omniscient narrator knows the thoughts of every character.",
+          "note": "u110-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u110-l4-g1",
+          "prompt": "Elle ___ toujours rêvé d'une vie luxueuse.",
+          "en": "She had always dreamt of a life of luxury.",
+          "answer": "avait",
+          "options": [
+            "avait",
+            "eut",
+            "a eu"
+          ],
+          "why": "u110-l4-n1"
+        },
+        {
+          "id": "u110-l4-g2",
+          "prompt": "Il promit qu'il ___ le collier le lendemain.",
+          "en": "He promised he would bring the necklace back the next day.",
+          "answer": "rapporterait",
+          "options": [
+            "rapporterait",
+            "rapporterais",
+            "rapporteraient"
+          ],
+          "why": "u110-l4-n1"
+        },
+        {
+          "id": "u110-l4-g3",
+          "prompt": "Elle ignorait encore que l'argent ne ___ pas le bonheur.",
+          "en": "She did not yet know that money doesn't buy happiness.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "font",
+            "faire"
+          ],
+          "why": "u110-l4-n1"
+        },
+        {
+          "id": "u110-l4-g4",
+          "prompt": "Dans les temps composés, l'auxiliaire ___ la marque du temps.",
+          "en": "In compound tenses, the auxiliary carries the tense.",
+          "answer": "porte",
+          "options": [
+            "porte",
+            "portent",
+            "porté"
+          ],
+          "why": "u110-l4-n1"
+        },
+        {
+          "id": "u110-l4-g5",
+          "prompt": "Dix ans ___ : le narrateur fait une ellipse.",
+          "en": "Ten years went by: the narrator makes an ellipsis.",
+          "answer": "passèrent",
+          "options": [
+            "passèrent",
+            "passa",
+            "passâmes"
+          ],
+          "why": "u110-l4-n2"
+        },
+        {
+          "id": "u110-l4-g6",
+          "prompt": "La chute de la nouvelle ___ tout ce que le lecteur croyait savoir.",
+          "en": "The story's twist ending overturns everything the reader thought they knew.",
+          "answer": "renverse",
+          "options": [
+            "renverse",
+            "renversent",
+            "renversé"
+          ],
+          "why": "u110-l4-n2"
+        },
+        {
+          "id": "u110-l4-g7",
+          "prompt": "Le narrateur omniscient connaît les pensées de ___ les personnages.",
+          "en": "The omniscient narrator knows the thoughts of every character.",
+          "answer": "tous",
+          "options": [
+            "tous",
+            "toutes",
+            "tout"
+          ],
+          "why": "u110-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u110-l4-v1",
+          "kind": "table",
+          "title": "All the tenses of a classic narrative",
+          "caption": "The first six are still used in modern novels; the three subjunctive and conditional forms below them belong to classical literature.",
+          "head": [
+            "Temps",
+            "Exemple",
+            "Ce qu'il fait dans le récit"
+          ],
+          "rows": [
+            [
+              "Passé simple",
+              "elle partit",
+              "un événement de premier plan"
+            ],
+            [
+              "Imparfait",
+              "elle rêvait",
+              "le décor, l'habitude, l'arrière-plan"
+            ],
+            [
+              "Plus-que-parfait",
+              "elle avait emprunté",
+              "un fait antérieur"
+            ],
+            [
+              "Passé antérieur",
+              "quand elle eut fini",
+              "un fait juste antérieur (après quand, dès que)"
+            ],
+            [
+              "Conditionnel présent",
+              "il rapporterait",
+              "le futur vu du passé"
+            ],
+            [
+              "Présent de vérité générale",
+              "l'argent ne fait pas le bonheur",
+              "le commentaire du narrateur"
+            ],
+            [
+              "Subjonctif imparfait",
+              "qu'elle partît",
+              "simultanéité ou postériorité (langue classique)"
+            ],
+            [
+              "Subjonctif plus-que-parfait",
+              "qu'elle fût partie",
+              "antériorité (langue classique)"
+            ],
+            [
+              "Conditionnel passé 2e forme",
+              "elle eût préféré",
+              "l'irréel du passé (langue littéraire)"
+            ]
+          ]
+        },
+        {
+          "id": "u110-l4-v2",
+          "kind": "timeline",
+          "title": "Mathilde's story, tense by tense",
+          "points": [
+            {
+              "label": "Avant",
+              "fr": "Elle avait toujours rêvé d'une vie luxueuse.",
+              "en": "She had always dreamt of a life of luxury."
+            },
+            {
+              "label": "Le bal",
+              "fr": "Elle dansa toute la nuit ; tous les regards la suivaient.",
+              "en": "She danced all night; every eye followed her."
+            },
+            {
+              "label": "Juste après",
+              "fr": "Dès qu'ils furent rentrés, elle s'aperçut que le collier avait disparu.",
+              "en": "As soon as they had got home, she realised the necklace had gone."
+            },
+            {
+              "label": "Dix ans",
+              "fr": "Ils remboursèrent tout, sou par sou.",
+              "en": "They paid everything back, penny by penny."
+            },
+            {
+              "label": "La fin",
+              "fr": "Elle apprit que la parure était fausse.",
+              "en": "She learnt that the necklace was fake."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u110-l5",
+      "title": "Maupassant: La Parure",
+      "goal": "I can read and discuss the opening and the ending of Maupassant's La Parure and explain how its last line overturns the whole story.",
+      "notes": [
+        {
+          "id": "u110-l5-n1",
+          "title": "Maupassant et La Parure",
+          "body": "Guy de Maupassant (1850-1893), disciple de Flaubert, publie « La Parure » en 1884 dans le quotidien *Le Gaulois*, avant de la reprendre l'année suivante dans le recueil *Contes du jour et de la nuit*. Mathilde Loisel, épouse d'un petit **commis** du ministère de l'**Instruction publique**, rêve de luxe. Invitée à une soirée au ministère, elle emprunte une **rivière de diamants** à une amie riche, Mme Forestier, et la perd. Pour la remplacer, le couple achète à crédit une **parure** semblable, qui coûte trente-six mille francs, et vit dix ans dans la misère pour rembourser.",
+          "examples": [
+            {
+              "fr": "La Parure a paru en 1884 dans un quotidien, Le Gaulois.",
+              "en": "La Parure appeared in 1884 in a daily newspaper, Le Gaulois."
+            },
+            {
+              "fr": "Mathilde emprunte une rivière de diamants à son amie Mme Forestier.",
+              "en": "Mathilde borrows a diamond necklace from her friend Madame Forestier."
+            },
+            {
+              "fr": "Pour remplacer la parure perdue, les Loisel s'endettent pendant dix ans.",
+              "en": "To replace the lost necklace, the Loisels get into debt for ten years."
+            }
+          ]
+        },
+        {
+          "id": "u110-l5-n2",
+          "title": "L'incipit : une vie qui ne lui ressemble pas",
+          "body": "Dès la première phrase, le narrateur adopte le regard de Mathilde : elle est née « comme par une **erreur du destin** » dans une famille d'employés, comme si sa vraie place était ailleurs. L'accumulation des participes (*connue, comprise, aimée, épousée*) monte comme une gradation de rêves. Sans **dot** ni **espérances** (l'héritage qu'on attend d'un parent), elle « **se laissa marier** » : la tournure montre qu'elle subit sa vie plus qu'elle ne la choisit.",
+          "examples": [
+            {
+              "fr": "Elle n'avait pas de dot, pas d'espérances.",
+              "en": "She had no dowry, no expectations of an inheritance."
+            },
+            {
+              "fr": "Elle se laissa marier avec un petit commis du ministère de l'Instruction publique.",
+              "en": "She let herself be married off to a lowly clerk at the Ministry of Education."
+            },
+            {
+              "fr": "Ce soir-là, parée de diamants, elle se sentit enfin à sa place.",
+              "en": "That evening, adorned with diamonds, she felt at last that she was where she belonged."
+            }
+          ]
+        },
+        {
+          "id": "u110-l5-n3",
+          "title": "La chute : tout bascule en une réplique",
+          "body": "La nouvelle se termine sur une **chute** célèbre. Mathilde, fière d'avoir tout remboursé, révèle la vérité à Mme Forestier, qui répond que sa rivière était **fausse** et valait « au plus cinq cents francs ». Tout est dit en une réplique : dix ans de **privations** pour un bijou sans valeur. C'est l'**ironie du sort**, et Maupassant s'arrête là, sans décrire la réaction de son héroïne : au lecteur d'imaginer la suite. Notez le plus-que-parfait (*tu ne t'en étais pas aperçue*) et l'imparfait (*la mienne était fausse*), qui révèlent après coup ce qui était vrai depuis le début.",
+          "examples": [
+            {
+              "fr": "Mme Forestier, fort émue, lui prit les deux mains.",
+              "en": "Madame Forestier, deeply moved, took both her hands."
+            },
+            {
+              "fr": "Oh ! ma pauvre Mathilde ! Mais la mienne était fausse.",
+              "en": "Oh, my poor Mathilde! But mine was fake."
+            },
+            {
+              "fr": "La nouvelle s'arrête sur cette réplique : au lecteur d'imaginer la suite.",
+              "en": "The story stops on this line: it's up to the reader to imagine what happens next."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u110-l5-w1",
+          "fr": "la parure",
+          "en": "set of jewels, necklace; finery",
+          "tip": "Le titre de la nouvelle."
+        },
+        {
+          "id": "u110-l5-w2",
+          "fr": "la rivière de diamants",
+          "en": "diamond necklace (a row of diamonds)"
+        },
+        {
+          "id": "u110-l5-w3",
+          "fr": "l'écrin",
+          "en": "jewel case",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u110-l5-w4",
+          "fr": "le joaillier / la joaillière",
+          "en": "jeweller (precious stones)"
+        },
+        {
+          "id": "u110-l5-w5",
+          "fr": "le bijoutier / la bijoutière",
+          "en": "jeweller (jewellery shop)"
+        },
+        {
+          "id": "u110-l5-w6",
+          "fr": "le toc",
+          "en": "fake jewellery, imitation (familiar)",
+          "tip": "C'est du toc: it's fake."
+        },
+        {
+          "id": "u110-l5-w7",
+          "fr": "le strass",
+          "en": "paste, rhinestone"
+        },
+        {
+          "id": "u110-l5-w8",
+          "fr": "la pierre précieuse",
+          "en": "precious stone, gem"
+        },
+        {
+          "id": "u110-l5-w9",
+          "fr": "le carat",
+          "en": "carat"
+        },
+        {
+          "id": "u110-l5-w10",
+          "fr": "faux / fausse",
+          "en": "fake, imitation (jewel); false"
+        },
+        {
+          "id": "u110-l5-w11",
+          "fr": "les espérances",
+          "en": "expectations (of an inheritance)",
+          "tip": "Old meaning, as in Dickens's Great Expectations."
+        },
+        {
+          "id": "u110-l5-w12",
+          "fr": "l'Instruction publique",
+          "en": "public education (old name of the Ministry of Education)",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u110-l5-w13",
+          "fr": "se laisser marier",
+          "en": "to let oneself be married off"
+        },
+        {
+          "id": "u110-l5-w14",
+          "fr": "être paré(e)",
+          "en": "to be adorned, to be dressed up"
+        },
+        {
+          "id": "u110-l5-w15",
+          "fr": "orgueilleux / orgueilleuse",
+          "en": "proud, haughty"
+        },
+        {
+          "id": "u110-l5-w16",
+          "fr": "l'orgueil",
+          "en": "pride",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u110-l5-w17",
+          "fr": "fort ému(e)",
+          "en": "deeply moved",
+          "tip": "Fort here is a literary adverb: very."
+        },
+        {
+          "id": "u110-l5-w18",
+          "fr": "le soupirant",
+          "en": "suitor, admirer"
+        },
+        {
+          "id": "u110-l5-w19",
+          "fr": "la camarade de couvent",
+          "en": "convent-school friend",
+          "tip": "Girls from good families were often educated by nuns."
+        },
+        {
+          "id": "u110-l5-w20",
+          "fr": "l'amie d'enfance",
+          "en": "childhood friend (female)",
+          "tip": "Feminine. Masculine: l'ami d'enfance."
+        },
+        {
+          "id": "u110-l5-w21",
+          "fr": "méconnaissable",
+          "en": "unrecognisable"
+        },
+        {
+          "id": "u110-l5-w22",
+          "fr": "la méprise",
+          "en": "mistake, misunderstanding (taking one thing for another)"
+        },
+        {
+          "id": "u110-l5-w23",
+          "fr": "le malentendu",
+          "en": "misunderstanding"
+        },
+        {
+          "id": "u110-l5-w24",
+          "fr": "l'apparence",
+          "en": "appearance",
+          "tip": "Feminine. Se fier aux apparences: to judge by appearances."
+        },
+        {
+          "id": "u110-l5-w25",
+          "fr": "l'erreur du destin",
+          "en": "a mistake of fate",
+          "tip": "From the first sentence of La Parure."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u110-l5-s1",
+          "fr": "La Parure a paru en 1884 dans un quotidien, Le Gaulois.",
+          "en": "La Parure appeared in 1884 in a daily newspaper, Le Gaulois.",
+          "note": "u110-l5-n1"
+        },
+        {
+          "id": "u110-l5-s2",
+          "fr": "Mathilde emprunte une rivière de diamants à son amie Mme Forestier.",
+          "en": "Mathilde borrows a diamond necklace from her friend Madame Forestier.",
+          "note": "u110-l5-n1"
+        },
+        {
+          "id": "u110-l5-s3",
+          "fr": "Pour remplacer la parure perdue, les Loisel s'endettent pendant dix ans.",
+          "en": "To replace the lost necklace, the Loisels get into debt for ten years.",
+          "note": "u110-l5-n1"
+        },
+        {
+          "id": "u110-l5-s4",
+          "fr": "Elle n'avait pas de dot, pas d'espérances.",
+          "en": "She had no dowry, no expectations of an inheritance.",
+          "note": "u110-l5-n2"
+        },
+        {
+          "id": "u110-l5-s5",
+          "fr": "Elle se laissa marier avec un petit commis du ministère de l'Instruction publique.",
+          "en": "She let herself be married off to a lowly clerk at the Ministry of Education.",
+          "note": "u110-l5-n2"
+        },
+        {
+          "id": "u110-l5-s6",
+          "fr": "Ce soir-là, parée de diamants, elle se sentit enfin à sa place.",
+          "en": "That evening, adorned with diamonds, she felt at last that she was where she belonged.",
+          "note": "u110-l5-n2"
+        },
+        {
+          "id": "u110-l5-s7",
+          "fr": "Mme Forestier, fort émue, lui prit les deux mains.",
+          "en": "Madame Forestier, deeply moved, took both her hands.",
+          "note": "u110-l5-n3"
+        },
+        {
+          "id": "u110-l5-s8",
+          "fr": "Oh ! ma pauvre Mathilde ! Mais la mienne était fausse.",
+          "en": "Oh, my poor Mathilde! But mine was fake.",
+          "note": "u110-l5-n3"
+        },
+        {
+          "id": "u110-l5-s9",
+          "fr": "La nouvelle s'arrête sur cette réplique : au lecteur d'imaginer la suite.",
+          "en": "The story stops on this line: it's up to the reader to imagine what happens next.",
+          "note": "u110-l5-n3"
+        },
+        {
+          "id": "u110-l5-s10",
+          "fr": "Dans un écrin de satin noir, elle découvrit une superbe rivière de diamants.",
+          "en": "In a black satin case, she found a superb diamond necklace."
+        },
+        {
+          "id": "u110-l5-s11",
+          "fr": "Pour un œil non averti, le strass ressemble au diamant à s'y méprendre.",
+          "en": "To an untrained eye, paste looks just like diamond."
+        },
+        {
+          "id": "u110-l5-s12",
+          "fr": "Quand elles se revirent, dix ans plus tard, son amie la trouva méconnaissable.",
+          "en": "When they met again ten years later, her friend found her unrecognisable."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u110-l5-g1",
+          "prompt": "Mathilde ___ une rivière de diamants à son amie.",
+          "en": "Mathilde borrows a diamond necklace from her friend.",
+          "answer": "emprunte",
+          "options": [
+            "emprunte",
+            "emprunté",
+            "empruntes"
+          ],
+          "why": "u110-l5-n1"
+        },
+        {
+          "id": "u110-l5-g2",
+          "prompt": "Elle n'avait pas de dot, pas ___ espérances.",
+          "en": "She had no dowry, no expectations of an inheritance.",
+          "answer": "d'",
+          "options": [
+            "d'",
+            "des",
+            "de"
+          ],
+          "why": "u110-l5-n2"
+        },
+        {
+          "id": "u110-l5-g3",
+          "prompt": "Elle se laissa ___ avec un petit commis.",
+          "en": "She let herself be married off to a lowly clerk.",
+          "answer": "marier",
+          "options": [
+            "marier",
+            "mariée",
+            "marié"
+          ],
+          "why": "u110-l5-n2"
+        },
+        {
+          "id": "u110-l5-g4",
+          "prompt": "Mme Forestier, fort ___, lui prit les deux mains.",
+          "en": "Madame Forestier, deeply moved, took both her hands.",
+          "answer": "émue",
+          "options": [
+            "émue",
+            "ému",
+            "émus"
+          ],
+          "why": "u110-l5-n3"
+        },
+        {
+          "id": "u110-l5-g5",
+          "prompt": "Oh ! ma pauvre Mathilde ! Mais la mienne était ___.",
+          "en": "Oh, my poor Mathilde! But mine was fake.",
+          "answer": "fausse",
+          "options": [
+            "fausse",
+            "faux",
+            "fausses"
+          ],
+          "why": "u110-l5-n3"
+        },
+        {
+          "id": "u110-l5-g6",
+          "prompt": "Elle valait au plus cinq cents ___ !",
+          "en": "It was worth five hundred francs at most!",
+          "answer": "francs",
+          "options": [
+            "francs",
+            "franc",
+            "francos"
+          ],
+          "why": "u110-l5-n3"
+        },
+        {
+          "id": "u110-l5-g7",
+          "prompt": "Tu ne t'en étais pas ___, hein ?",
+          "en": "You hadn't noticed, had you? (said to Madame Forestier)",
+          "answer": "aperçue",
+          "options": [
+            "aperçue",
+            "aperçu",
+            "aperçus"
+          ],
+          "why": "u110-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u110-l5-v1",
+          "kind": "bars",
+          "title": "What was at stake, in francs",
+          "unit": "francs",
+          "caption": "The figures given in the story (fiction, 1880s francs): the real value of the borrowed necklace against what the Loisels paid for its replacement.",
+          "items": [
+            {
+              "label": "La robe de bal",
+              "value": 400
+            },
+            {
+              "label": "La parure prêtée (valeur réelle, au plus)",
+              "value": 500
+            },
+            {
+              "label": "L'héritage de Loisel",
+              "value": 18000
+            },
+            {
+              "label": "La parure de remplacement",
+              "value": 36000
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u110-l5-r1",
+          "kind": "story",
+          "title": "La Parure, en résumé",
+          "source": "Written for the course",
+          "intro": "A summary of the story between its first and last lines, written in the literary tenses of this unit. Spot the imperfect subjunctive and the conditional's second form.",
+          "lines": [
+            {
+              "fr": "Mathilde avait tout pour plaire, sauf la fortune. Mariée à un petit commis du ministère de l'Instruction publique, elle souffrait de sa médiocre condition : il eût fallu, pensait-elle, qu'elle fût née ailleurs.",
+              "en": "Mathilde had everything to please, except money. Married to a lowly clerk at the Ministry of Education, she suffered from her humble lot: she ought, she thought, to have been born elsewhere."
+            },
+            {
+              "fr": "Un soir, son mari rentra, triomphant, avec un carton d'invitation : le ministre donnait une soirée. Loin de s'en réjouir, Mathilde fondit en larmes : elle n'avait rien à se mettre.",
+              "en": "One evening her husband came home in triumph with an invitation card: the minister was giving a party. Far from being delighted, Mathilde burst into tears: she had nothing to wear."
+            },
+            {
+              "fr": "Il lui donna les quatre cents francs qu'il mettait de côté pour s'acheter un fusil, et elle se fit faire une robe.",
+              "en": "He gave her the four hundred francs he had been putting aside to buy himself a gun, and she had a dress made."
+            },
+            {
+              "fr": "Il manquait encore un bijou. Elle alla trouver Mme Forestier, une ancienne camarade de couvent devenue riche, qui lui prêta une rivière de diamants.",
+              "en": "A jewel was still missing. She went to see Madame Forestier, an old convent-school friend who had become rich, and who lent her a diamond necklace."
+            },
+            {
+              "fr": "Au bal, elle fit sensation. Grisée par son succès, elle valsa jusqu'au petit matin.",
+              "en": "At the ball she caused a sensation. Intoxicated by her success, she waltzed until the early hours."
+            },
+            {
+              "fr": "Mais dès qu'ils furent rentrés, elle s'aperçut que la rivière n'était plus à son cou. Ils la cherchèrent en vain.",
+              "en": "But as soon as they had got home, she realised the necklace was no longer round her neck. They searched for it in vain."
+            },
+            {
+              "fr": "Il fallait qu'ils la remplaçassent avant que Mme Forestier ne s'aperçût de rien. Chez un joaillier, ils trouvèrent une parure semblable, qu'ils payèrent trente-six mille francs.",
+              "en": "They had to replace it before Madame Forestier noticed anything. At a jeweller's they found a similar necklace, for which they paid thirty-six thousand francs."
+            },
+            {
+              "fr": "Loisel engagea les dix-huit mille francs que lui avait laissés son père et emprunta le reste, à des usuriers comme à des amis.",
+              "en": "Loisel pledged the eighteen thousand francs his father had left him and borrowed the rest, from loan sharks as well as friends."
+            },
+            {
+              "fr": "Commença alors une vie de privations. On renvoya la bonne, on quitta l'appartement pour une mansarde, et Mathilde fit elle-même les gros travaux du ménage.",
+              "en": "Then began a life of hardship. They dismissed the maid, moved from the flat to an attic room, and Mathilde did the heavy housework herself."
+            },
+            {
+              "fr": "Au bout de dix ans, tout était remboursé. Mais Mathilde avait vieilli : on eût dit une autre femme, forte et rude, aux mains rouges.",
+              "en": "After ten years, everything had been paid back. But Mathilde had aged: you would have thought she was another woman, strong and rough, with red hands."
+            },
+            {
+              "fr": "Un dimanche, sur les Champs-Élysées, elle aperçut Mme Forestier, toujours jeune et belle, qui ne la reconnut pas. Mathilde, émue, décida de tout lui raconter…",
+              "en": "One Sunday, on the Champs-Élysées, she caught sight of Madame Forestier, still young and beautiful, who did not recognise her. Mathilde, moved, decided to tell her everything..."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why did Mathilde cry when the invitation arrived?",
+              "options": [
+                "She had nothing to wear",
+                "She didn't want to go",
+                "Her husband refused to go"
+              ],
+              "answer": "She had nothing to wear"
+            },
+            {
+              "q": "What did the Loisels do after losing the necklace?",
+              "options": [
+                "Bought a similar one on credit and paid for it for ten years",
+                "Told Madame Forestier the truth at once",
+                "Went to the police"
+              ],
+              "answer": "Bought a similar one on credit and paid for it for ten years"
+            },
+            {
+              "q": "How had Mathilde changed after ten years?",
+              "options": [
+                "She looked older, strong and rough",
+                "She had become rich",
+                "She had become a jeweller"
+              ],
+              "answer": "She looked older, strong and rough"
+            }
+          ]
+        },
+        {
+          "id": "u110-l5-r2",
+          "kind": "story",
+          "title": "La Parure (le début et la fin)",
+          "source": "Guy de Maupassant, La Parure (1884)",
+          "intro": "The first two sentences and the last lines of the story, as Maupassant wrote them; the four or so pages in between are summarised in the reading above. Editions differ slightly in punctuation (some print \"hein !\").",
+          "lines": [
+            {
+              "fr": "C'était une de ces jolies et charmantes filles, nées, comme par une erreur du destin, dans une famille d'employés.",
+              "en": "She was one of those pretty and charming girls, born, as if by a mistake of fate, into a family of clerks."
+            },
+            {
+              "fr": "Elle n'avait pas de dot, pas d'espérances, aucun moyen d'être connue, comprise, aimée, épousée par un homme riche et distingué ; et elle se laissa marier avec un petit commis du ministère de l'Instruction publique.",
+              "en": "She had no dowry, no expectations, no way of being known, understood, loved and married by a rich and distinguished man; and she let herself be married off to a lowly clerk at the Ministry of Public Instruction."
+            },
+            {
+              "fr": "[…]",
+              "en": "[…]"
+            },
+            {
+              "fr": "— Tu dis que tu as acheté une rivière de diamants pour remplacer la mienne ?",
+              "en": "\"You say you bought a diamond necklace to replace mine?\""
+            },
+            {
+              "fr": "— Oui. Tu ne t'en étais pas aperçue, hein ? Elles étaient bien pareilles.",
+              "en": "\"Yes. You hadn't noticed, had you? They were very alike.\""
+            },
+            {
+              "fr": "Et elle souriait d'une joie orgueilleuse et naïve.",
+              "en": "And she smiled with proud and innocent joy."
+            },
+            {
+              "fr": "Mme Forestier, fort émue, lui prit les deux mains.",
+              "en": "Madame Forestier, deeply moved, took both her hands."
+            },
+            {
+              "fr": "— Oh ! ma pauvre Mathilde ! Mais la mienne était fausse. Elle valait au plus cinq cents francs !…",
+              "en": "\"Oh, my poor Mathilde! But mine was fake. It was worth five hundred francs at most!...\""
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does Madame Forestier reveal at the end?",
+              "options": [
+                "Her necklace was fake, worth five hundred francs at most",
+                "She had known about the loss all along",
+                "She wants the necklace back"
+              ],
+              "answer": "Her necklace was fake, worth five hundred francs at most"
+            },
+            {
+              "q": "How does Mathilde feel just before the revelation?",
+              "options": [
+                "Proud and innocently happy",
+                "Angry",
+                "Ashamed"
+              ],
+              "answer": "Proud and innocently happy"
+            },
+            {
+              "q": "Why is the ending ironic?",
+              "options": [
+                "Ten years of hardship were spent on replacing a worthless necklace",
+                "Mathilde becomes rich",
+                "Madame Forestier turns out to be poor"
+              ],
+              "answer": "Ten years of hardship were spent on replacing a worthless necklace"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -21,12 +21,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **C1** (Stage 7)
 
-- [ ] Unit 108: Idioms III
-- [ ] Unit 109: DALF C1
 
 **C2** (Stage 8)
 
-- [ ] Unit 110: All the tenses
 - [ ] Unit 111: Fine synonyms
 - [ ] Unit 112: Shades of meaning
 - [ ] Unit 113: Rewriting
@@ -60,6 +57,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 110: All the tenses — imperfect and pluperfect subjunctive, conditional 2nd form; Maupassant, La Parure
+- [x] Unit 109: DALF C1 — the four papers, synthesis and essay method, a mock exam
+- [x] Unit 108: Idioms III — advanced idioms, proverbs, origins; Auprès de ma blonde
 - [x] Unit 107: Humour and implicit meaning — irony, understatement, puns; a comic story
 - [x] Unit 106: Spoken French — slang, verlan, youth language, informal grammar
 - [x] Unit 105: French society today — laïcité, immigration, the regions, the welfare state

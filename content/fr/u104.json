@@ -414,7 +414,7 @@
         {
           "id": "u104-l2-n2",
           "title": "Épicure et les stoïciens",
-          "body": "Pour Épicure, philosophe grec des IVe et IIIe siècles avant notre ère, le bonheur est l'**ataraxie**, l'absence de trouble : il faut **assouvir** les désirs naturels et simples, et renoncer aux autres. Aujourd'hui, *épicurien* veut dire « bon vivant », ce qui trahit un peu sa pensée. Les stoïciens, comme Épictète ou Marc Aurèle, distinguent ce qui dépend de nous (nos jugements) et ce qui n'en dépend pas : la **sagesse** consiste à ne vouloir que le premier. In short: for Epicurus, happiness is ataraxia, satisfying only simple natural desires; the Stoics separate what depends on us from what doesn't.",
+          "body": "Pour Épicure, philosophe grec des IVe et IIIe siècles avant notre ère, le bonheur est l'**ataraxie**, l'absence de trouble : il faut **assouvir** les désirs naturels et nécessaires, et renoncer aux autres. Aujourd'hui, *épicurien* veut dire « bon vivant », ce qui trahit un peu sa pensée. Les stoïciens, comme Épictète ou Marc Aurèle, distinguent ce qui dépend de nous (nos jugements) et ce qui n'en dépend pas : la **sagesse** consiste à ne vouloir que le premier. In short: for Epicurus, happiness is ataraxia, satisfying only natural and necessary desires; the Stoics separate what depends on us from what doesn't.",
           "examples": [
             {
               "fr": "L'épicurisme n'est pas l'hédonisme : Épicure prônait des plaisirs simples.",
@@ -676,8 +676,8 @@
         },
         {
           "id": "u104-l2-g4",
-          "prompt": "Pour Épicure, il faut ___ les désirs naturels et simples.",
-          "en": "For Epicurus, one must satisfy natural, simple desires.",
+          "prompt": "Pour Épicure, il faut ___ les désirs naturels et nécessaires.",
+          "en": "For Epicurus, one must satisfy natural and necessary desires.",
           "answer": "assouvir",
           "options": [
             "assouvir",
@@ -1040,7 +1040,7 @@
           "answer": "perfectible",
           "options": [
             "perfectible",
-            "perfection",
+            "perfectibles",
             "parfaitement"
           ],
           "why": "u104-l3-n2"
