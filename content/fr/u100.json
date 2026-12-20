@@ -1,0 +1,1951 @@
+{
+  "id": "u100",
+  "number": 100,
+  "title": "Education and work",
+  "summary": "Discuss French universities and grandes écoles, career paths and skills, remote and hybrid work, and management styles, then sit in on Léa's first annual review at Cycles Ravel.",
+  "canDo": [
+    "I can describe French higher education and discuss who gets access to it.",
+    "I can talk about my career path and skills, using feminine job titles correctly.",
+    "I can weigh the pros and cons of remote work and explain causes with si…, c'est que….",
+    "I can take part in an annual review: assess with nuance, take criticism and make proposals."
+  ],
+  "lessons": [
+    {
+      "id": "u100-l1",
+      "title": "Universities",
+      "goal": "I can describe French higher education, from the prépa to the PhD, and discuss who gets access to it.",
+      "notes": [
+        {
+          "id": "u100-l1-n1",
+          "title": "Là où, alors que : opposer deux systèmes",
+          "body": "Pour comparer deux réalités qui s'opposent, on peut employer **alors que** ou **tandis que** + indicatif. **Là où**, en tête de phrase, est plus soutenu : il présente le premier élément comme un point de comparaison. *In short: alors que, tandis que and (more formal) là où contrast two facts; all take the indicative.*",
+          "examples": [
+            {
+              "fr": "Là où l'université est en principe ouverte à tous les bacheliers, les grandes écoles pratiquent une forte sélection.",
+              "en": "Whereas university is in principle open to anyone with the bac, the grandes écoles are highly selective."
+            },
+            {
+              "fr": "Alors que les frais de scolarité sont très élevés aux États-Unis, ils restent modestes dans les universités publiques françaises.",
+              "en": "While tuition fees are very high in the United States, they remain modest in French public universities."
+            },
+            {
+              "fr": "La licence dure trois ans, tandis que le master en ajoute deux.",
+              "en": "The licence lasts three years, while the master's adds two more."
+            }
+          ]
+        },
+        {
+          "id": "u100-l1-n2",
+          "title": "Dire son niveau : bac + 3, bac + 5, la mention",
+          "body": "En France, on décrit un diplôme par le nombre d'années d'études après le baccalauréat : **bac + 3** pour une licence, **bac + 5** pour un master, **bac + 8** pour un doctorat. On lit « bac plus cinq ». Une licence vaut 180 **crédits ECTS**. Un diplôme peut être obtenu **avec mention** (*assez bien, bien, très bien*). *In short: French degrees are described as bac + number of years; a degree can be obtained “avec mention”, with honours.*",
+          "examples": [
+            {
+              "fr": "Le poste est ouvert aux candidats de niveau bac + 5.",
+              "en": "The job is open to candidates with five years of higher education."
+            },
+            {
+              "fr": "Avec son doctorat, Noisette aura un niveau bac plus huit.",
+              "en": "With her PhD, Noisette will have eight years of higher education."
+            },
+            {
+              "fr": "Elle a obtenu son master avec mention très bien.",
+              "en": "She got her master's with the highest honours."
+            }
+          ]
+        },
+        {
+          "id": "u100-l1-n3",
+          "title": "Les mots de la sociologie : reproduction sociale, démocratisation",
+          "body": "Dans les années 1960, les sociologues Pierre Bourdieu et Jean-Claude Passeron ont montré que l'école tend à reproduire les inégalités entre milieux sociaux : c'est la **reproduction sociale**. La **démocratisation** désigne l'ouverture des études à des jeunes de tous les milieux. On **accuse** une institution **d'élitisme** quand elle semble réservée aux privilégiés. *In short: reproduction sociale = schools reproducing inequality; démocratisation = opening up; accuser de = to accuse of.*",
+          "examples": [
+            {
+              "fr": "Les grandes écoles sont souvent accusées d'élitisme.",
+              "en": "The grandes écoles are often accused of elitism."
+            },
+            {
+              "fr": "La démocratisation de l'université a commencé dans les années 1960.",
+              "en": "The opening up of universities began in the 1960s."
+            },
+            {
+              "fr": "Pour Bourdieu, l'école contribue à la reproduction sociale.",
+              "en": "For Bourdieu, school contributes to social reproduction."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u100-l1-w1",
+          "fr": "l'enseignement supérieur",
+          "en": "higher education"
+        },
+        {
+          "id": "u100-l1-w2",
+          "fr": "la grande école",
+          "en": "grande école (selective higher-education school)"
+        },
+        {
+          "id": "u100-l1-w3",
+          "fr": "la classe préparatoire",
+          "en": "preparatory class (for the grandes écoles)",
+          "tip": "Familiar: la prépa."
+        },
+        {
+          "id": "u100-l1-w4",
+          "fr": "la sélection",
+          "en": "selection (at entry)"
+        },
+        {
+          "id": "u100-l1-w5",
+          "fr": "les frais de scolarité",
+          "en": "tuition fees"
+        },
+        {
+          "id": "u100-l1-w6",
+          "fr": "l'enseignant-chercheur / l'enseignante-chercheuse",
+          "en": "lecturer-researcher"
+        },
+        {
+          "id": "u100-l1-w7",
+          "fr": "le maître de conférences",
+          "en": "senior lecturer, associate professor",
+          "tip": "Used for women too; some now write maîtresse de conférences."
+        },
+        {
+          "id": "u100-l1-w8",
+          "fr": "le / la doctorant(e)",
+          "en": "PhD student"
+        },
+        {
+          "id": "u100-l1-w9",
+          "fr": "le directeur / la directrice de thèse",
+          "en": "thesis supervisor"
+        },
+        {
+          "id": "u100-l1-w10",
+          "fr": "le colloque",
+          "en": "(academic) conference, symposium"
+        },
+        {
+          "id": "u100-l1-w11",
+          "fr": "le crédit ECTS",
+          "en": "ECTS credit"
+        },
+        {
+          "id": "u100-l1-w12",
+          "fr": "l'année de césure",
+          "en": "gap year"
+        },
+        {
+          "id": "u100-l1-w13",
+          "fr": "la mobilité internationale",
+          "en": "study abroad, international mobility"
+        },
+        {
+          "id": "u100-l1-w14",
+          "fr": "le classement",
+          "en": "ranking"
+        },
+        {
+          "id": "u100-l1-w15",
+          "fr": "l'élitisme",
+          "en": "elitism"
+        },
+        {
+          "id": "u100-l1-w16",
+          "fr": "la démocratisation",
+          "en": "opening up, democratisation"
+        },
+        {
+          "id": "u100-l1-w17",
+          "fr": "le taux de réussite",
+          "en": "success rate, pass rate"
+        },
+        {
+          "id": "u100-l1-w18",
+          "fr": "la reproduction sociale",
+          "en": "social reproduction"
+        },
+        {
+          "id": "u100-l1-w19",
+          "fr": "la mention",
+          "en": "honours, distinction (on a diploma)",
+          "tip": "mention très bien = highest honours"
+        },
+        {
+          "id": "u100-l1-w20",
+          "fr": "le bachelier / la bachelière",
+          "en": "holder of the baccalauréat"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u100-l1-s1",
+          "fr": "En France, l'enseignement supérieur repose sur deux systèmes : les universités et les grandes écoles.",
+          "en": "In France, higher education rests on two systems: universities and grandes écoles."
+        },
+        {
+          "id": "u100-l1-s2",
+          "fr": "Après deux ans de classe préparatoire, les élèves passent les concours des grandes écoles.",
+          "en": "After two years of preparatory classes, students sit the entrance exams for the grandes écoles."
+        },
+        {
+          "id": "u100-l1-s3",
+          "fr": "Là où l'université est en principe ouverte à tous les bacheliers, les grandes écoles pratiquent une forte sélection.",
+          "en": "Whereas university is in principle open to anyone with the bac, the grandes écoles are highly selective.",
+          "note": "u100-l1-n1"
+        },
+        {
+          "id": "u100-l1-s4",
+          "fr": "Noisette, doctorante en biologie, voit sa directrice de thèse une fois par semaine.",
+          "en": "Noisette, a PhD student in biology, sees her supervisor once a week."
+        },
+        {
+          "id": "u100-l1-s5",
+          "fr": "La semaine prochaine, elle présentera ses premiers résultats lors d'un colloque.",
+          "en": "Next week, she will present her first results at a conference."
+        },
+        {
+          "id": "u100-l1-s6",
+          "fr": "Sa directrice est enseignante-chercheuse : elle donne des cours et dirige un laboratoire.",
+          "en": "Her supervisor is a lecturer-researcher: she teaches and runs a lab."
+        },
+        {
+          "id": "u100-l1-s7",
+          "fr": "Après sa thèse, Noisette espère obtenir un poste de maître de conférences.",
+          "en": "After her thesis, Noisette hopes to get a post as a senior lecturer."
+        },
+        {
+          "id": "u100-l1-s8",
+          "fr": "Une licence vaut 180 crédits ECTS.",
+          "en": "A licence is worth 180 ECTS credits.",
+          "note": "u100-l1-n2"
+        },
+        {
+          "id": "u100-l1-s9",
+          "fr": "Avant son master, le cousin de Capucine a pris une année de césure pour voyager.",
+          "en": "Before his master's, Capucine's cousin took a gap year to travel."
+        },
+        {
+          "id": "u100-l1-s10",
+          "fr": "Grâce au programme Erasmus, la mobilité internationale est devenue courante chez les étudiants européens.",
+          "en": "Thanks to the Erasmus programme, studying abroad has become common among European students."
+        },
+        {
+          "id": "u100-l1-s11",
+          "fr": "Le classement de Shanghai, publié chaque année depuis 2003, fait toujours débat.",
+          "en": "The Shanghai ranking, published every year since 2003, is still controversial."
+        },
+        {
+          "id": "u100-l1-s12",
+          "fr": "Le taux de réussite en licence est un sujet sensible : moins d'un étudiant sur deux l'obtient en trois ans.",
+          "en": "The pass rate for the licence is a sensitive subject: fewer than one student in two gets it in three years."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u100-l1-g1",
+          "prompt": "___ l'université est en principe ouverte à tous, les grandes écoles sélectionnent.",
+          "en": "Whereas university is in principle open to all, the grandes écoles select.",
+          "answer": "Là où",
+          "options": [
+            "Là où",
+            "Où",
+            "Là que"
+          ],
+          "why": "u100-l1-n1"
+        },
+        {
+          "id": "u100-l1-g2",
+          "prompt": "___ les frais sont très élevés aux États-Unis, ils restent modestes en France.",
+          "en": "While fees are very high in the US, they remain modest in France.",
+          "answer": "Alors que",
+          "options": [
+            "Alors que",
+            "Alors",
+            "Pendant"
+          ],
+          "why": "u100-l1-n1"
+        },
+        {
+          "id": "u100-l1-g3",
+          "prompt": "Une licence vaut 180 ___ ECTS.",
+          "en": "A licence is worth 180 ECTS credits.",
+          "answer": "crédits",
+          "options": [
+            "crédits",
+            "crédit",
+            "créditées"
+          ],
+          "why": "u100-l1-n2"
+        },
+        {
+          "id": "u100-l1-g4",
+          "prompt": "Avec un doctorat, on a un niveau bac ___ huit.",
+          "en": "With a PhD, you have eight years of higher education.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "et",
+            "sur"
+          ],
+          "why": "u100-l1-n2"
+        },
+        {
+          "id": "u100-l1-g5",
+          "prompt": "Elle a obtenu son master ___ mention très bien.",
+          "en": "She got her master's with the highest honours.",
+          "answer": "avec",
+          "options": [
+            "avec",
+            "en",
+            "par"
+          ],
+          "why": "u100-l1-n2"
+        },
+        {
+          "id": "u100-l1-g6",
+          "prompt": "Les grandes écoles sont souvent accusées ___.",
+          "en": "The grandes écoles are often accused of elitism.",
+          "answer": "d'élitisme",
+          "options": [
+            "d'élitisme",
+            "de élitisme",
+            "pour élitisme"
+          ],
+          "why": "u100-l1-n3"
+        },
+        {
+          "id": "u100-l1-g7",
+          "prompt": "La ___ de l'université a commencé dans les années 1960.",
+          "en": "The opening up of universities began in the 1960s.",
+          "answer": "démocratisation",
+          "options": [
+            "démocratisation",
+            "démocratie",
+            "démocratisement"
+          ],
+          "why": "u100-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u100-l1-v1",
+          "kind": "table",
+          "title": "The LMD system: licence, master, doctorat",
+          "caption": "Used across Europe since the Bologna reforms; the doctorate has no fixed number of credits.",
+          "head": [
+            "Diplôme",
+            "Niveau",
+            "Durée",
+            "Crédits ECTS"
+          ],
+          "rows": [
+            [
+              "la licence",
+              "bac + 3",
+              "3 ans",
+              "180"
+            ],
+            [
+              "le master",
+              "bac + 5",
+              "2 ans de plus",
+              "120 de plus"
+            ],
+            [
+              "le doctorat",
+              "bac + 8",
+              "environ 3 ans de plus, avec une thèse",
+              "—"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u100-l2",
+      "title": "Careers",
+      "goal": "I can talk about career paths, skills and training, using the feminine forms of job titles.",
+      "notes": [
+        {
+          "id": "u100-l2-n1",
+          "title": "Ayant + participe passé : résumer un parcours",
+          "body": "Le participe présent composé, **ayant** ou **étant** + participe passé, exprime une action terminée avant une autre ; il donne souvent une cause. Il est très fréquent dans les CV, les lettres et les portraits. Avec **étant**, le participe s'accorde avec le sujet. *In short: ayant / étant + past participle = having done; with étant, the participle agrees.*",
+          "examples": [
+            {
+              "fr": "Ayant travaillé cinq ans dans une banque, Léa connaît bien les entreprises de la région.",
+              "en": "Having worked for five years in a bank, Léa knows the region's companies well."
+            },
+            {
+              "fr": "Étant partie un an en congé sabbatique, Olive a dû se remettre à niveau.",
+              "en": "Having been away on sabbatical for a year, Olive had to catch up."
+            },
+            {
+              "fr": "N'ayant jamais été formé au management, il a demandé un mentor.",
+              "en": "Never having been trained in management, he asked for a mentor."
+            }
+          ]
+        },
+        {
+          "id": "u100-l2-n2",
+          "title": "La féminisation des noms de métiers",
+          "body": "Depuis 2019, l'Académie française admet la féminisation des noms de métiers, déjà courante au Québec, en Belgique et en Suisse. On dit aujourd'hui **la cheffe**, **l'autrice**, **la professeure**, **l'ingénieure**. D'autres noms ont la même forme aux deux genres : **le / la cadre**, **le / la mentor**, **le / la juge**. *In short: job titles now have feminine forms (la cheffe, l'autrice); some are the same for both genders.*",
+          "examples": [
+            {
+              "fr": "Agnès Ravel est cheffe d'entreprise depuis plusieurs années.",
+              "en": "Agnès Ravel has been running a business for several years."
+            },
+            {
+              "fr": "Cette autrice a quitté la finance pour écrire.",
+              "en": "This author left finance to write."
+            },
+            {
+              "fr": "Notre nouvelle cadre commerciale arrive lundi.",
+              "en": "Our new sales executive starts on Monday."
+            }
+          ]
+        },
+        {
+          "id": "u100-l2-n3",
+          "title": "Évoluer, monter en compétences, bifurquer",
+          "body": "Le vocabulaire de la carrière aime les images de mouvement. **Évoluer** = progresser dans son métier. **Monter en compétences** = acquérir de nouvelles compétences (jargon d'entreprise ; en langue courante, *se former, progresser*). **Bifurquer** = changer de direction, parfois radicalement. *In short: évoluer = to progress; monter en compétences = to upskill (jargon); bifurquer = to change course.*",
+          "examples": [
+            {
+              "fr": "Dans une PME, on peut évoluer vite si on prend des initiatives.",
+              "en": "In a small company, you can move up quickly if you take the initiative."
+            },
+            {
+              "fr": "Grâce à la formation continue, Capucine est montée en compétences sur le numérique.",
+              "en": "Thanks to in-service training, Capucine has upskilled in digital tools."
+            },
+            {
+              "fr": "À quarante ans, il a bifurqué vers l'enseignement.",
+              "en": "At forty, he changed course and went into teaching."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u100-l2-w1",
+          "fr": "le plan de carrière",
+          "en": "career plan"
+        },
+        {
+          "id": "u100-l2-w2",
+          "fr": "évoluer",
+          "en": "to progress, to move up (in a job)"
+        },
+        {
+          "id": "u100-l2-w3",
+          "fr": "la mobilité interne",
+          "en": "internal mobility (changing jobs within a company)"
+        },
+        {
+          "id": "u100-l2-w4",
+          "fr": "le poste à responsabilités",
+          "en": "senior position, position of responsibility"
+        },
+        {
+          "id": "u100-l2-w5",
+          "fr": "la formation continue",
+          "en": "continuing education, in-service training"
+        },
+        {
+          "id": "u100-l2-w6",
+          "fr": "monter en compétences",
+          "en": "to upskill"
+        },
+        {
+          "id": "u100-l2-w7",
+          "fr": "le savoir-être",
+          "en": "soft skills, interpersonal skills"
+        },
+        {
+          "id": "u100-l2-w8",
+          "fr": "les compétences transversales",
+          "en": "transferable skills"
+        },
+        {
+          "id": "u100-l2-w9",
+          "fr": "le chasseur / la chasseuse de têtes",
+          "en": "headhunter"
+        },
+        {
+          "id": "u100-l2-w10",
+          "fr": "la cooptation",
+          "en": "referral hiring, co-option"
+        },
+        {
+          "id": "u100-l2-w11",
+          "fr": "l'employabilité",
+          "en": "employability"
+        },
+        {
+          "id": "u100-l2-w12",
+          "fr": "le congé sabbatique",
+          "en": "sabbatical (leave)"
+        },
+        {
+          "id": "u100-l2-w13",
+          "fr": "le mentorat",
+          "en": "mentoring"
+        },
+        {
+          "id": "u100-l2-w14",
+          "fr": "le / la mentor",
+          "en": "mentor"
+        },
+        {
+          "id": "u100-l2-w15",
+          "fr": "la quête de sens",
+          "en": "search for meaning"
+        },
+        {
+          "id": "u100-l2-w16",
+          "fr": "le / la cadre",
+          "en": "executive, salaried professional"
+        },
+        {
+          "id": "u100-l2-w17",
+          "fr": "la féminisation",
+          "en": "feminisation"
+        },
+        {
+          "id": "u100-l2-w18",
+          "fr": "la cheffe",
+          "en": "(female) boss, chief"
+        },
+        {
+          "id": "u100-l2-w19",
+          "fr": "l'autrice",
+          "en": "(female) author, writer"
+        },
+        {
+          "id": "u100-l2-w20",
+          "fr": "bifurquer",
+          "en": "to change course, to branch off"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u100-l2-s1",
+          "fr": "Ayant travaillé cinq ans dans une banque, Léa connaît bien les entreprises de la région.",
+          "en": "Having worked for five years in a bank, Léa knows the region's companies well.",
+          "note": "u100-l2-n1"
+        },
+        {
+          "id": "u100-l2-s2",
+          "fr": "Elle n'a pas de plan de carrière précis, mais elle veut évoluer.",
+          "en": "She has no precise career plan, but she wants to move up.",
+          "note": "u100-l2-n3"
+        },
+        {
+          "id": "u100-l2-s3",
+          "fr": "Chez Cycles Ravel, la mobilité interne est encouragée : on peut passer d'un service à l'autre.",
+          "en": "At Cycles Ravel, internal mobility is encouraged: you can move from one department to another."
+        },
+        {
+          "id": "u100-l2-s4",
+          "fr": "Un poste à responsabilités demande autant de savoir-être que de savoir-faire.",
+          "en": "A senior position requires as many soft skills as technical ones."
+        },
+        {
+          "id": "u100-l2-s5",
+          "fr": "La formation continue améliore l'employabilité des salariés.",
+          "en": "Continuing education improves employees' employability."
+        },
+        {
+          "id": "u100-l2-s6",
+          "fr": "Les compétences transversales, comme l'organisation ou la communication, servent dans tous les métiers.",
+          "en": "Transferable skills, such as organisation or communication, are useful in every job."
+        },
+        {
+          "id": "u100-l2-s7",
+          "fr": "Un chasseur de têtes a contacté Olive pour un poste à Lyon.",
+          "en": "A headhunter contacted Olive about a job in Lyon."
+        },
+        {
+          "id": "u100-l2-s8",
+          "fr": "Dans beaucoup d'entreprises, la cooptation permet de recruter grâce aux recommandations des salariés.",
+          "en": "In many companies, referral hiring means recruiting through employees' recommendations."
+        },
+        {
+          "id": "u100-l2-s9",
+          "fr": "Après dix ans de carrière, il a pris un congé sabbatique de six mois.",
+          "en": "After ten years in his career, he took a six-month sabbatical."
+        },
+        {
+          "id": "u100-l2-s10",
+          "fr": "Chaque nouveau salarié bénéficie d'un mentorat pendant ses six premiers mois.",
+          "en": "Every new employee gets mentoring for their first six months."
+        },
+        {
+          "id": "u100-l2-s11",
+          "fr": "De plus en plus de jeunes cadres partent en quête de sens.",
+          "en": "More and more young professionals are setting off in search of meaning."
+        },
+        {
+          "id": "u100-l2-s12",
+          "fr": "Agnès Ravel est cheffe d'entreprise depuis plusieurs années.",
+          "en": "Agnès Ravel has been running a business for several years.",
+          "note": "u100-l2-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u100-l2-g1",
+          "prompt": "___ travaillé cinq ans dans une banque, Léa connaît bien les entreprises.",
+          "en": "Having worked for five years in a bank, Léa knows the companies well.",
+          "answer": "Ayant",
+          "options": [
+            "Ayant",
+            "Étant",
+            "Avoir"
+          ],
+          "why": "u100-l2-n1"
+        },
+        {
+          "id": "u100-l2-g2",
+          "prompt": "___ partie un an en congé sabbatique, Olive a dû se remettre à niveau.",
+          "en": "Having been away on sabbatical for a year, Olive had to catch up.",
+          "answer": "Étant",
+          "options": [
+            "Étant",
+            "Ayant",
+            "Été"
+          ],
+          "why": "u100-l2-n1"
+        },
+        {
+          "id": "u100-l2-g3",
+          "prompt": "Agnès Ravel est ___ d'entreprise depuis plusieurs années.",
+          "en": "Agnès Ravel has been running a business for several years.",
+          "answer": "cheffe",
+          "options": [
+            "cheffe",
+            "chefe",
+            "chèfe"
+          ],
+          "why": "u100-l2-n2"
+        },
+        {
+          "id": "u100-l2-g4",
+          "prompt": "Cette ___ a quitté la finance pour écrire.",
+          "en": "This author left finance to write.",
+          "answer": "autrice",
+          "options": [
+            "autrice",
+            "autrise",
+            "auteuse"
+          ],
+          "why": "u100-l2-n2"
+        },
+        {
+          "id": "u100-l2-g5",
+          "prompt": "Grâce à la formation continue, Capucine est ___ en compétences.",
+          "en": "Thanks to in-service training, Capucine has upskilled.",
+          "answer": "montée",
+          "options": [
+            "montée",
+            "monté",
+            "montés"
+          ],
+          "why": "u100-l2-n3"
+        },
+        {
+          "id": "u100-l2-g6",
+          "prompt": "Dans une PME, on peut ___ vite si on prend des initiatives.",
+          "en": "In a small company, you can move up quickly if you take the initiative.",
+          "answer": "évoluer",
+          "options": [
+            "évoluer",
+            "évolué",
+            "évolution"
+          ],
+          "why": "u100-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u100-l2-v1",
+          "kind": "table",
+          "title": "Job titles: masculine and feminine",
+          "caption": "Some change their ending, some stay the same.",
+          "head": [
+            "Masculin",
+            "Féminin"
+          ],
+          "rows": [
+            [
+              "le chef",
+              "la cheffe"
+            ],
+            [
+              "l'auteur",
+              "l'autrice"
+            ],
+            [
+              "le directeur",
+              "la directrice"
+            ],
+            [
+              "le professeur",
+              "la professeure"
+            ],
+            [
+              "l'ingénieur",
+              "l'ingénieure"
+            ],
+            [
+              "le cadre",
+              "la cadre"
+            ],
+            [
+              "le mentor",
+              "la mentor"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u100-l2-r1",
+          "kind": "culture",
+          "title": "Bifurquer",
+          "source": "Written for the course",
+          "intro": "A short piece on a word that has become a symbol for some young graduates.",
+          "lines": [
+            {
+              "fr": "Il y a quelques années, le mot « bifurquer » est sorti des cours de géographie pour entrer dans le vocabulaire du travail.",
+              "en": "A few years ago, the word “bifurquer” left geography lessons and entered the vocabulary of work."
+            },
+            {
+              "fr": "En 2022, lors d'une remise de diplômes très commentée, des élèves d'une grande école d'agronomie ont annoncé qu'ils refusaient les carrières qu'on leur proposait.",
+              "en": "In 2022, at a much-discussed graduation ceremony, students from a top agronomy school announced that they were turning down the careers on offer to them."
+            },
+            {
+              "fr": "Ils appelaient leurs camarades à bifurquer : quitter les voies toutes tracées pour des métiers qui ont du sens à leurs yeux.",
+              "en": "They called on their classmates to change course: to leave the ready-made paths for jobs that make sense to them."
+            },
+            {
+              "fr": "Pour les uns, c'est le signe d'une génération en quête de sens. Pour les autres, c'est un luxe réservé aux diplômés qui ne risquent pas grand-chose.",
+              "en": "For some, it is the sign of a generation in search of meaning. For others, it is a luxury for graduates who have little to lose."
+            },
+            {
+              "fr": "Une chose est sûre : la carrière linéaire, où l'on gravit les échelons dans la même entreprise, n'est plus le seul modèle.",
+              "en": "One thing is certain: the linear career, climbing the ladder in the same company, is no longer the only model."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What did the students announce in 2022?",
+              "options": [
+                "They were turning down the careers on offer",
+                "They were going to study abroad",
+                "They wanted higher salaries"
+              ],
+              "answer": "They were turning down the careers on offer"
+            },
+            {
+              "q": "What criticism is mentioned?",
+              "options": [
+                "Changing course is a luxury for those with little to lose",
+                "It is illegal",
+                "It harms the economy"
+              ],
+              "answer": "Changing course is a luxury for those with little to lose"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u100-l3",
+      "title": "Remote work",
+      "goal": "I can discuss remote and hybrid work, weighing its advantages and drawbacks.",
+      "notes": [
+        {
+          "id": "u100-l3-n1",
+          "title": "En présentiel, à distance : dire comment on travaille",
+          "body": "Pour le lieu de travail, on oppose **sur site** ou **en présentiel** à **à distance** ou **en distanciel**. *Présentiel* et *distanciel* sont des mots récents, devenus très courants depuis 2020, mais certains les trouvent lourds : **sur place** et **à distance** restent plus neutres. Attention aux prépositions : *en présentiel*, mais *à distance*. *In short: en présentiel / sur site = in person; en distanciel / à distance = remotely; note en vs à.*",
+          "examples": [
+            {
+              "fr": "Les réunions importantes ont lieu en présentiel.",
+              "en": "Important meetings are held in person."
+            },
+            {
+              "fr": "La formation se fera entièrement à distance.",
+              "en": "The training will be entirely remote."
+            },
+            {
+              "fr": "Léa télétravaille le vendredi et vient au bureau les autres jours.",
+              "en": "Léa works from home on Fridays and comes to the office the other days."
+            }
+          ]
+        },
+        {
+          "id": "u100-l3-n2",
+          "title": "Si…, c'est que… : mettre une cause en avant",
+          "body": "Pour expliquer un fait déjà connu, on le place après **si**, puis on donne la cause avec **c'est que** ou **c'est parce que**. Ici, *si* n'exprime pas une condition : il présente le fait comme acquis. *In short: si X, c'est que Y = if X (is true), it's because Y.*",
+          "examples": [
+            {
+              "fr": "Si le télétravail plaît autant, c'est qu'il supprime les trajets domicile-travail.",
+              "en": "If working from home is so popular, it's because it does away with commuting."
+            },
+            {
+              "fr": "Si Léa vient au bureau le lundi, c'est parce que toute l'équipe est là.",
+              "en": "If Léa comes into the office on Mondays, it's because the whole team is there."
+            },
+            {
+              "fr": "Si certains refusent le flex office, c'est qu'ils tiennent à leur bureau.",
+              "en": "If some people reject hot-desking, it's because they're attached to their desk."
+            }
+          ]
+        },
+        {
+          "id": "u100-l3-n3",
+          "title": "Les anglicismes du bureau",
+          "body": "Le monde du travail emprunte beaucoup à l'anglais : *flex office*, *coworking*, *feedback*. Pour certains, les autorités françaises proposent un équivalent : **cotravail** pour *coworking* (*un espace de cotravail*). À l'oral, l'anglicisme domine souvent ; à l'écrit formel, l'équivalent français est apprécié. *In short: office English is everywhere; official French alternatives exist, e.g. cotravail for coworking.*",
+          "examples": [
+            {
+              "fr": "Faute de place chez lui, Hugo loue un bureau dans un espace de coworking.",
+              "en": "Short of space at home, Hugo rents a desk in a coworking space."
+            },
+            {
+              "fr": "On dit aussi « espace de cotravail » au lieu de « coworking ».",
+              "en": "People also say “espace de cotravail” instead of “coworking”."
+            },
+            {
+              "fr": "Avec le flex office, personne n'a de bureau attitré.",
+              "en": "With hot-desking, nobody has their own desk."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u100-l3-w1",
+          "fr": "télétravailler",
+          "en": "to work from home, to telework"
+        },
+        {
+          "id": "u100-l3-w2",
+          "fr": "le présentiel",
+          "en": "on-site work",
+          "tip": "en présentiel = in person"
+        },
+        {
+          "id": "u100-l3-w3",
+          "fr": "le distanciel",
+          "en": "remote mode",
+          "tip": "en distanciel = remotely"
+        },
+        {
+          "id": "u100-l3-w4",
+          "fr": "hybride",
+          "en": "hybrid"
+        },
+        {
+          "id": "u100-l3-w5",
+          "fr": "le flex office",
+          "en": "hot-desking"
+        },
+        {
+          "id": "u100-l3-w6",
+          "fr": "l'espace de coworking",
+          "en": "coworking space",
+          "tip": "Official alternative: l'espace de cotravail."
+        },
+        {
+          "id": "u100-l3-w7",
+          "fr": "le / la nomade numérique",
+          "en": "digital nomad"
+        },
+        {
+          "id": "u100-l3-w8",
+          "fr": "la porosité",
+          "en": "blurring (of boundaries); porosity"
+        },
+        {
+          "id": "u100-l3-w9",
+          "fr": "les trajets domicile-travail",
+          "en": "commuting"
+        },
+        {
+          "id": "u100-l3-w10",
+          "fr": "l'ergonomie",
+          "en": "ergonomics"
+        },
+        {
+          "id": "u100-l3-w11",
+          "fr": "l'indemnité",
+          "en": "allowance, compensation"
+        },
+        {
+          "id": "u100-l3-w12",
+          "fr": "l'accord d'entreprise",
+          "en": "company agreement"
+        },
+        {
+          "id": "u100-l3-w13",
+          "fr": "la fatigue numérique",
+          "en": "screen fatigue, digital fatigue"
+        },
+        {
+          "id": "u100-l3-w14",
+          "fr": "joignable",
+          "en": "reachable, contactable"
+        },
+        {
+          "id": "u100-l3-w15",
+          "fr": "la productivité",
+          "en": "productivity"
+        },
+        {
+          "id": "u100-l3-w16",
+          "fr": "la surveillance",
+          "en": "monitoring, surveillance"
+        },
+        {
+          "id": "u100-l3-w17",
+          "fr": "le fuseau horaire",
+          "en": "time zone"
+        },
+        {
+          "id": "u100-l3-w18",
+          "fr": "à distance",
+          "en": "remotely, at a distance"
+        },
+        {
+          "id": "u100-l3-w19",
+          "fr": "la culture d'entreprise",
+          "en": "company culture"
+        },
+        {
+          "id": "u100-l3-w20",
+          "fr": "le sentiment d'appartenance",
+          "en": "sense of belonging"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u100-l3-s1",
+          "fr": "Léa télétravaille le vendredi et vient au bureau les autres jours.",
+          "en": "Léa works from home on Fridays and comes to the office the other days.",
+          "note": "u100-l3-n1"
+        },
+        {
+          "id": "u100-l3-s2",
+          "fr": "Depuis 2020, le travail hybride s'est répandu dans beaucoup d'entreprises.",
+          "en": "Since 2020, hybrid work has spread to many companies."
+        },
+        {
+          "id": "u100-l3-s3",
+          "fr": "Si le télétravail plaît autant, c'est qu'il supprime les trajets domicile-travail.",
+          "en": "If working from home is so popular, it's because it does away with commuting.",
+          "note": "u100-l3-n2"
+        },
+        {
+          "id": "u100-l3-s4",
+          "fr": "Le télétravail crée une porosité entre vie professionnelle et vie privée.",
+          "en": "Working from home blurs the line between work and private life."
+        },
+        {
+          "id": "u100-l3-s5",
+          "fr": "Après six heures d'écran, la fatigue numérique se fait sentir.",
+          "en": "After six hours in front of a screen, digital fatigue sets in."
+        },
+        {
+          "id": "u100-l3-s6",
+          "fr": "En dehors de ses horaires, un salarié n'a pas à rester joignable.",
+          "en": "Outside working hours, an employee doesn't have to stay reachable."
+        },
+        {
+          "id": "u100-l3-s7",
+          "fr": "L'accord d'entreprise prévoit une indemnité pour les frais de télétravail.",
+          "en": "The company agreement provides an allowance for home-working costs."
+        },
+        {
+          "id": "u100-l3-s8",
+          "fr": "Une chaise réglable, un écran à bonne hauteur : l'ergonomie compte aussi à la maison.",
+          "en": "An adjustable chair, a screen at the right height: ergonomics matter at home too."
+        },
+        {
+          "id": "u100-l3-s9",
+          "fr": "Certains managers craignent une baisse de la productivité ; les études sont partagées.",
+          "en": "Some managers fear a drop in productivity; the studies are divided."
+        },
+        {
+          "id": "u100-l3-s10",
+          "fr": "Le logiciel de surveillance des salariés a fait scandale dans l'entreprise.",
+          "en": "The employee-monitoring software caused a scandal in the company."
+        },
+        {
+          "id": "u100-l3-s11",
+          "fr": "Ce nomade numérique travaille depuis Lisbonne, avec une équipe sur trois fuseaux horaires.",
+          "en": "This digital nomad works from Lisbon, with a team spread over three time zones."
+        },
+        {
+          "id": "u100-l3-s12",
+          "fr": "Sans rencontres régulières, la culture d'entreprise et le sentiment d'appartenance s'affaiblissent.",
+          "en": "Without regular meetings, company culture and the sense of belonging weaken."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u100-l3-g1",
+          "prompt": "Si le télétravail plaît autant, c'est ___ supprime les trajets.",
+          "en": "If working from home is so popular, it's because it does away with commuting.",
+          "answer": "qu'il",
+          "options": [
+            "qu'il",
+            "car il",
+            "parce il"
+          ],
+          "why": "u100-l3-n2"
+        },
+        {
+          "id": "u100-l3-g2",
+          "prompt": "Si Léa vient le lundi, c'est ___ toute l'équipe est là.",
+          "en": "If Léa comes in on Mondays, it's because the whole team is there.",
+          "answer": "parce que",
+          "options": [
+            "parce que",
+            "pour que",
+            "afin que"
+          ],
+          "why": "u100-l3-n2"
+        },
+        {
+          "id": "u100-l3-g3",
+          "prompt": "Les réunions importantes ont lieu ___ présentiel.",
+          "en": "Important meetings are held in person.",
+          "answer": "en",
+          "options": [
+            "en",
+            "au",
+            "à"
+          ],
+          "why": "u100-l3-n1"
+        },
+        {
+          "id": "u100-l3-g4",
+          "prompt": "La formation se fera entièrement ___ distance.",
+          "en": "The training will be entirely remote.",
+          "answer": "à",
+          "options": [
+            "à",
+            "en",
+            "de"
+          ],
+          "why": "u100-l3-n1"
+        },
+        {
+          "id": "u100-l3-g5",
+          "prompt": "Hugo loue un bureau dans un espace ___ coworking.",
+          "en": "Hugo rents a desk in a coworking space.",
+          "answer": "de",
+          "options": [
+            "de",
+            "du",
+            "en"
+          ],
+          "why": "u100-l3-n3"
+        },
+        {
+          "id": "u100-l3-g6",
+          "prompt": "On dit aussi « espace de ___ » au lieu de « coworking ».",
+          "en": "People also say “espace de cotravail”.",
+          "answer": "cotravail",
+          "options": [
+            "cotravail",
+            "cotravaille",
+            "co-travaux"
+          ],
+          "why": "u100-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u100-l3-v1",
+          "kind": "table",
+          "title": "Working from home: pros and cons",
+          "caption": "The main arguments heard in the debate.",
+          "head": [
+            "",
+            "Avantages",
+            "Inconvénients"
+          ],
+          "rows": [
+            [
+              "Pour le salarié",
+              "moins de trajets, plus de concentration",
+              "isolement, porosité entre vie pro et vie perso"
+            ],
+            [
+              "Pour l'entreprise",
+              "bureaux plus petits, recrutement plus large",
+              "cohésion plus difficile, culture d'entreprise fragilisée"
+            ],
+            [
+              "Pour la planète",
+              "moins de déplacements en voiture",
+              "plus d'écrans et de chauffage à la maison"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u100-l4",
+      "title": "Management",
+      "goal": "I can describe management styles and make requests or criticism tactfully.",
+      "notes": [
+        {
+          "id": "u100-l4-n1",
+          "title": "Ce qui…, c'est… : mettre en relief",
+          "body": "Pour mettre une idée en valeur, on l'annonce avec **ce qui** (sujet du verbe) ou **ce que** (complément), puis on la donne après **c'est**. Ce tour est précieux pour critiquer avec tact : on parle d'un problème précis, pas de la personne. *In short: ce qui / ce que… c'est… highlights one idea; ce qui is the subject, ce que the object.*",
+          "examples": [
+            {
+              "fr": "Ce qui me pose problème, c'est le retard sur ce dossier, pas ton travail en général.",
+              "en": "What bothers me is the delay on this file, not your work in general."
+            },
+            {
+              "fr": "Ce que j'attends d'un manager, c'est de la reconnaissance.",
+              "en": "What I expect from a manager is recognition."
+            },
+            {
+              "fr": "Ce qui fédère une équipe, c'est un objectif commun.",
+              "en": "What brings a team together is a shared goal."
+            }
+          ]
+        },
+        {
+          "id": "u100-l4-n2",
+          "title": "Demander avec tact : conditionnel, question, nous",
+          "body": "Un bon manager adoucit ses demandes : le **conditionnel** (*tu pourrais…*), la **question** (*est-ce que ce serait possible de…*), et **on** ou **nous**, qui associent l'équipe (*on se fixe vendredi ?*). L'impératif sec passe mal, surtout par écrit. *In short: soften requests with the conditional, a question, or on/nous.*",
+          "examples": [
+            {
+              "fr": "Tu pourrais piloter ce projet à partir de lundi ?",
+              "en": "Could you run this project from Monday?"
+            },
+            {
+              "fr": "Est-ce que ce serait possible d'avoir les chiffres avant jeudi ?",
+              "en": "Would it be possible to have the figures before Thursday?"
+            },
+            {
+              "fr": "On se fixe un point d'étape dans quinze jours ?",
+              "en": "Shall we set a progress meeting in two weeks?"
+            }
+          ]
+        },
+        {
+          "id": "u100-l4-n3",
+          "title": "Piloter, fédérer, arbitrer : les verbes du manager",
+          "body": "**Piloter** un projet, c'est le diriger au quotidien. **Fédérer** une équipe, c'est l'unir autour d'un but. **Arbitrer**, c'est choisir entre plusieurs options ou personnes en désaccord. **Responsabiliser** quelqu'un, c'est lui confier des responsabilités pour qu'il s'en sente porteur. *In short: piloter = to run, fédérer = to unite, arbitrer = to make the call, responsabiliser = to empower.*",
+          "examples": [
+            {
+              "fr": "Léa pilote un nouveau projet de location pour les entreprises.",
+              "en": "Léa is running a new rental project for businesses."
+            },
+            {
+              "fr": "Quand deux services ne sont pas d'accord, c'est à la directrice d'arbitrer.",
+              "en": "When two departments disagree, it's up to the director to make the call."
+            },
+            {
+              "fr": "Agnès cherche à responsabiliser chaque membre de l'équipe.",
+              "en": "Agnès tries to give every team member real responsibility."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u100-l4-w1",
+          "fr": "le management",
+          "en": "management (style)"
+        },
+        {
+          "id": "u100-l4-w2",
+          "fr": "le / la manager",
+          "en": "manager"
+        },
+        {
+          "id": "u100-l4-w3",
+          "fr": "la délégation",
+          "en": "delegation"
+        },
+        {
+          "id": "u100-l4-w4",
+          "fr": "responsabiliser",
+          "en": "to give responsibility to, to empower"
+        },
+        {
+          "id": "u100-l4-w5",
+          "fr": "la bienveillance",
+          "en": "kindness, caring attitude"
+        },
+        {
+          "id": "u100-l4-w6",
+          "fr": "le leadership",
+          "en": "leadership"
+        },
+        {
+          "id": "u100-l4-w7",
+          "fr": "fédérer",
+          "en": "to unite, to bring together"
+        },
+        {
+          "id": "u100-l4-w8",
+          "fr": "arbitrer",
+          "en": "to make the call, to arbitrate"
+        },
+        {
+          "id": "u100-l4-w9",
+          "fr": "le micromanagement",
+          "en": "micromanagement"
+        },
+        {
+          "id": "u100-l4-w10",
+          "fr": "la reconnaissance",
+          "en": "recognition, appreciation"
+        },
+        {
+          "id": "u100-l4-w11",
+          "fr": "le / la N+1",
+          "en": "line manager, boss (one level up)",
+          "tip": "Said “N plus un”."
+        },
+        {
+          "id": "u100-l4-w12",
+          "fr": "piloter",
+          "en": "to run, to steer (a project)"
+        },
+        {
+          "id": "u100-l4-w13",
+          "fr": "la prise d'initiative",
+          "en": "taking the initiative"
+        },
+        {
+          "id": "u100-l4-w14",
+          "fr": "la posture",
+          "en": "stance, attitude"
+        },
+        {
+          "id": "u100-l4-w15",
+          "fr": "la feuille de route",
+          "en": "roadmap"
+        },
+        {
+          "id": "u100-l4-w16",
+          "fr": "la mission",
+          "en": "assignment, task"
+        },
+        {
+          "id": "u100-l4-w17",
+          "fr": "le périmètre",
+          "en": "scope (of a job or project)"
+        },
+        {
+          "id": "u100-l4-w18",
+          "fr": "le / la référent(e)",
+          "en": "point person, go-to person"
+        },
+        {
+          "id": "u100-l4-w19",
+          "fr": "tenir le cap",
+          "en": "to stay the course"
+        },
+        {
+          "id": "u100-l4-w20",
+          "fr": "la cohésion",
+          "en": "cohesion, team spirit"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u100-l4-s1",
+          "fr": "Agnès pratique un management fondé sur la confiance plutôt que sur le contrôle.",
+          "en": "Agnès practises a management style based on trust rather than control."
+        },
+        {
+          "id": "u100-l4-s2",
+          "fr": "Le micromanagement décourage la prise d'initiative.",
+          "en": "Micromanagement discourages people from taking the initiative."
+        },
+        {
+          "id": "u100-l4-s3",
+          "fr": "Déléguer n'est pas se débarrasser d'une tâche : une bonne délégation suppose un suivi.",
+          "en": "Delegating isn't getting rid of a task: good delegation means following up."
+        },
+        {
+          "id": "u100-l4-s4",
+          "fr": "Agnès cherche à responsabiliser chaque membre de l'équipe.",
+          "en": "Agnès tries to give every team member real responsibility.",
+          "note": "u100-l4-n3"
+        },
+        {
+          "id": "u100-l4-s5",
+          "fr": "La bienveillance n'empêche pas d'être exigeant.",
+          "en": "Being kind doesn't stop you from being demanding."
+        },
+        {
+          "id": "u100-l4-s6",
+          "fr": "Ce qui fédère une équipe, c'est un objectif commun.",
+          "en": "What brings a team together is a shared goal.",
+          "note": "u100-l4-n1"
+        },
+        {
+          "id": "u100-l4-s7",
+          "fr": "Quand deux services ne sont pas d'accord, c'est à la directrice d'arbitrer.",
+          "en": "When two departments disagree, it's up to the director to make the call.",
+          "note": "u100-l4-n3"
+        },
+        {
+          "id": "u100-l4-s8",
+          "fr": "Mon N+1 m'a confié une nouvelle mission, mais le périmètre reste flou.",
+          "en": "My line manager has given me a new assignment, but the scope is still vague."
+        },
+        {
+          "id": "u100-l4-s9",
+          "fr": "La feuille de route fixe les priorités de l'année.",
+          "en": "The roadmap sets the year's priorities."
+        },
+        {
+          "id": "u100-l4-s10",
+          "fr": "Léa est devenue la référente de l'équipe pour les grandes entreprises.",
+          "en": "Léa has become the team's go-to person for large companies."
+        },
+        {
+          "id": "u100-l4-s11",
+          "fr": "Le leadership ne dépend pas du titre : c'est d'abord une posture.",
+          "en": "Leadership doesn't depend on your title: it's above all an attitude."
+        },
+        {
+          "id": "u100-l4-s12",
+          "fr": "Malgré la crise, la directrice a su tenir le cap et préserver la cohésion de l'équipe.",
+          "en": "Despite the crisis, the director managed to stay the course and keep the team together."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u100-l4-g1",
+          "prompt": "___ me pose problème, c'est le retard sur ce dossier.",
+          "en": "What bothers me is the delay on this file.",
+          "answer": "Ce qui",
+          "options": [
+            "Ce qui",
+            "Ce que",
+            "Qu'est-ce qui"
+          ],
+          "why": "u100-l4-n1"
+        },
+        {
+          "id": "u100-l4-g2",
+          "prompt": "___ j'attends d'un manager, c'est de la reconnaissance.",
+          "en": "What I expect from a manager is recognition.",
+          "answer": "Ce que",
+          "options": [
+            "Ce que",
+            "Ce qui",
+            "Ce dont"
+          ],
+          "why": "u100-l4-n1"
+        },
+        {
+          "id": "u100-l4-g3",
+          "prompt": "Tu ___ piloter ce projet à partir de lundi ?",
+          "en": "Could you run this project from Monday?",
+          "answer": "pourrais",
+          "options": [
+            "pourrais",
+            "pourrait",
+            "puisses"
+          ],
+          "why": "u100-l4-n2"
+        },
+        {
+          "id": "u100-l4-g4",
+          "prompt": "Est-ce que ce ___ possible d'avoir les chiffres avant jeudi ?",
+          "en": "Would it be possible to have the figures before Thursday?",
+          "answer": "serait",
+          "options": [
+            "serait",
+            "soit",
+            "serais"
+          ],
+          "why": "u100-l4-n2"
+        },
+        {
+          "id": "u100-l4-g5",
+          "prompt": "Quand deux services ne sont pas d'accord, c'est à la directrice ___.",
+          "en": "When two departments disagree, it's up to the director to make the call.",
+          "answer": "d'arbitrer",
+          "options": [
+            "d'arbitrer",
+            "arbitrer",
+            "qu'arbitre"
+          ],
+          "why": "u100-l4-n3"
+        },
+        {
+          "id": "u100-l4-g6",
+          "prompt": "Agnès cherche à ___ chaque membre de l'équipe.",
+          "en": "Agnès tries to give every team member responsibility.",
+          "answer": "responsabiliser",
+          "options": [
+            "responsabiliser",
+            "responsabilisé",
+            "responsabilité"
+          ],
+          "why": "u100-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u100-l4-v1",
+          "kind": "scale",
+          "title": "Who decides? From directive to delegating",
+          "caption": "Management styles, from the boss deciding alone to the team deciding.",
+          "from": "directive",
+          "to": "delegating",
+          "items": [
+            {
+              "fr": "Je décide seul et j'annonce.",
+              "en": "I decide alone and announce it."
+            },
+            {
+              "fr": "Je décide, puis j'explique.",
+              "en": "I decide, then explain."
+            },
+            {
+              "fr": "Je consulte l'équipe, puis je décide.",
+              "en": "I consult the team, then decide."
+            },
+            {
+              "fr": "Nous décidons ensemble.",
+              "en": "We decide together."
+            },
+            {
+              "fr": "Je délègue la décision à l'équipe.",
+              "en": "I delegate the decision to the team."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u100-l5",
+      "title": "A performance review",
+      "goal": "I can take part in an annual review: assess results with nuance, accept criticism and make proposals.",
+      "notes": [
+        {
+          "id": "u100-l5-n1",
+          "title": "Évaluer avec nuance : pleinement, largement, globalement, partiellement",
+          "body": "Pour évaluer un travail sans excès, on dispose d'une gamme d'adverbes : **pleinement** (tout à fait), **largement** (bien au-delà), **globalement** (dans l'ensemble), **partiellement** (en partie). Aux temps composés, ils se placent en général entre l'auxiliaire et le participe : *l'objectif a été largement dépassé*. *In short: these adverbs grade an assessment; in compound tenses they usually go between the auxiliary and the participle.*",
+          "examples": [
+            {
+              "fr": "L'objectif a été largement dépassé.",
+              "en": "The goal was far exceeded."
+            },
+            {
+              "fr": "Le reporting est globalement correct, mais souvent en retard.",
+              "en": "The reporting is fine on the whole, but often late."
+            },
+            {
+              "fr": "Le deuxième objectif n'a été que partiellement atteint.",
+              "en": "The second goal was only partly met."
+            }
+          ]
+        },
+        {
+          "id": "u100-l5-n2",
+          "title": "Proposer sans imposer : il serait bon que, l'idée serait de",
+          "body": "Pour faire une proposition sans l'imposer : **il serait bon que** + subjonctif, **l'idée serait de** + infinitif, **je vous propose de** + infinitif. Le conditionnel laisse la porte ouverte à la discussion. *In short: il serait bon que + subjunctive and l'idée serait de + infinitive make polite proposals.*",
+          "examples": [
+            {
+              "fr": "Il serait bon que vous vous occupiez de son intégration.",
+              "en": "It would be good if you looked after her onboarding."
+            },
+            {
+              "fr": "L'idée serait d'essayer pendant trois mois, puis de faire le point.",
+              "en": "The idea would be to try it for three months, then review it."
+            },
+            {
+              "fr": "Je vous propose de bloquer une heure chaque lundi matin.",
+              "en": "I suggest you block out an hour every Monday morning."
+            }
+          ]
+        },
+        {
+          "id": "u100-l5-n3",
+          "title": "Les expressions figées de l'évaluation",
+          "body": "Les entretiens utilisent des expressions toutes faites. **Être force de proposition** = proposer des idées, prendre des initiatives. **Prendre du recul** = regarder une situation avec distance. **Se remettre en question** = s'interroger sur sa façon de faire. **Savoir dire non** = être capable de refuser. *In short: set phrases of appraisals: être force de proposition, prendre du recul, se remettre en question.*",
+          "examples": [
+            {
+              "fr": "Vous avez été force de proposition toute l'année.",
+              "en": "You've come up with ideas all year."
+            },
+            {
+              "fr": "Prenez du recul avant de répondre au client.",
+              "en": "Take a step back before answering the client."
+            },
+            {
+              "fr": "Un bon professionnel sait se remettre en question.",
+              "en": "A good professional knows how to question themselves."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u100-l5-w1",
+          "fr": "l'entretien annuel",
+          "en": "annual review"
+        },
+        {
+          "id": "u100-l5-w2",
+          "fr": "l'auto-évaluation",
+          "en": "self-assessment"
+        },
+        {
+          "id": "u100-l5-w3",
+          "fr": "fixer des objectifs",
+          "en": "to set goals"
+        },
+        {
+          "id": "u100-l5-w4",
+          "fr": "le point fort",
+          "en": "strength, strong point"
+        },
+        {
+          "id": "u100-l5-w5",
+          "fr": "l'axe d'amélioration",
+          "en": "area for improvement"
+        },
+        {
+          "id": "u100-l5-w6",
+          "fr": "la marge de progression",
+          "en": "room to grow, room for improvement"
+        },
+        {
+          "id": "u100-l5-w7",
+          "fr": "le feedback",
+          "en": "feedback"
+        },
+        {
+          "id": "u100-l5-w8",
+          "fr": "le plan de formation",
+          "en": "training plan"
+        },
+        {
+          "id": "u100-l5-w9",
+          "fr": "la revalorisation",
+          "en": "raise, upward revision (of pay)"
+        },
+        {
+          "id": "u100-l5-w10",
+          "fr": "prendre du recul",
+          "en": "to take a step back"
+        },
+        {
+          "id": "u100-l5-w11",
+          "fr": "se remettre en question",
+          "en": "to question oneself, to take a hard look at oneself"
+        },
+        {
+          "id": "u100-l5-w12",
+          "fr": "le reporting",
+          "en": "reporting"
+        },
+        {
+          "id": "u100-l5-w13",
+          "fr": "savoir dire non",
+          "en": "to be able to say no"
+        },
+        {
+          "id": "u100-l5-w14",
+          "fr": "le nouvel arrivant / la nouvelle arrivante",
+          "en": "newcomer"
+        },
+        {
+          "id": "u100-l5-w15",
+          "fr": "le parrainage",
+          "en": "buddy system (an experienced colleague guides a newcomer)",
+          "tip": "le parrain / la marraine = the buddy"
+        },
+        {
+          "id": "u100-l5-w16",
+          "fr": "tenir les délais",
+          "en": "to meet deadlines"
+        },
+        {
+          "id": "u100-l5-w17",
+          "fr": "être force de proposition",
+          "en": "to come up with ideas, to be proactive"
+        },
+        {
+          "id": "u100-l5-w18",
+          "fr": "fidéliser",
+          "en": "to retain, to build loyalty (customers)"
+        },
+        {
+          "id": "u100-l5-w19",
+          "fr": "largement",
+          "en": "far, by a wide margin"
+        },
+        {
+          "id": "u100-l5-w20",
+          "fr": "globalement",
+          "en": "on the whole, overall"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u100-l5-s1",
+          "fr": "Avant l'entretien annuel, chaque salarié remplit une auto-évaluation.",
+          "en": "Before the annual review, each employee fills in a self-assessment."
+        },
+        {
+          "id": "u100-l5-s2",
+          "fr": "Il y a un an, Agnès et Léa avaient fixé trois objectifs.",
+          "en": "A year ago, Agnès and Léa had set three goals."
+        },
+        {
+          "id": "u100-l5-s3",
+          "fr": "L'objectif a été largement dépassé.",
+          "en": "The goal was far exceeded.",
+          "note": "u100-l5-n1"
+        },
+        {
+          "id": "u100-l5-s4",
+          "fr": "Le reporting est globalement correct, mais souvent en retard.",
+          "en": "The reporting is fine on the whole, but often late.",
+          "note": "u100-l5-n1"
+        },
+        {
+          "id": "u100-l5-s5",
+          "fr": "Fidéliser les clients, c'est son point fort.",
+          "en": "Keeping clients loyal is her strength."
+        },
+        {
+          "id": "u100-l5-s6",
+          "fr": "Tenir les délais reste son principal axe d'amélioration.",
+          "en": "Meeting deadlines is still her main area for improvement."
+        },
+        {
+          "id": "u100-l5-s7",
+          "fr": "Léa a du mal à savoir dire non à un client.",
+          "en": "Léa finds it hard to say no to a client.",
+          "note": "u100-l5-n3"
+        },
+        {
+          "id": "u100-l5-s8",
+          "fr": "Il serait bon que vous vous occupiez de l'intégration de la nouvelle arrivante.",
+          "en": "It would be good if you looked after the newcomer's onboarding.",
+          "note": "u100-l5-n2"
+        },
+        {
+          "id": "u100-l5-s9",
+          "fr": "Son plan de formation comprend un module de management.",
+          "en": "Her training plan includes a management module."
+        },
+        {
+          "id": "u100-l5-s10",
+          "fr": "Grâce au parrainage, Inès aura une collègue à qui poser ses questions.",
+          "en": "Thanks to the buddy system, Inès will have a colleague to ask her questions."
+        },
+        {
+          "id": "u100-l5-s11",
+          "fr": "En plus du treizième mois, Agnès lui accorde une revalorisation de trois pour cent.",
+          "en": "On top of the thirteenth month, Agnès gives her a three per cent raise."
+        },
+        {
+          "id": "u100-l5-s12",
+          "fr": "À la fin, Léa donne elle aussi un feedback sur les réunions.",
+          "en": "At the end, Léa gives some feedback on the meetings too."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u100-l5-g1",
+          "prompt": "L'objectif a été ___ dépassé.",
+          "en": "The goal was far exceeded.",
+          "answer": "largement",
+          "options": [
+            "largement",
+            "large",
+            "largeur"
+          ],
+          "why": "u100-l5-n1"
+        },
+        {
+          "id": "u100-l5-g2",
+          "prompt": "Le deuxième objectif n'a été que ___ atteint.",
+          "en": "The second goal was only partly met.",
+          "answer": "partiellement",
+          "options": [
+            "partiellement",
+            "partiel",
+            "partielle"
+          ],
+          "why": "u100-l5-n1"
+        },
+        {
+          "id": "u100-l5-g3",
+          "prompt": "Il serait bon que vous vous ___ de son intégration.",
+          "en": "It would be good if you looked after her onboarding.",
+          "answer": "occupiez",
+          "options": [
+            "occupiez",
+            "occupez",
+            "occuperez"
+          ],
+          "why": "u100-l5-n2"
+        },
+        {
+          "id": "u100-l5-g4",
+          "prompt": "L'idée serait ___ pendant trois mois.",
+          "en": "The idea would be to try it for three months.",
+          "answer": "d'essayer",
+          "options": [
+            "d'essayer",
+            "qu'essayer",
+            "essayer"
+          ],
+          "why": "u100-l5-n2"
+        },
+        {
+          "id": "u100-l5-g5",
+          "prompt": "Vous avez été ___ de proposition toute l'année.",
+          "en": "You've come up with ideas all year.",
+          "answer": "force",
+          "options": [
+            "force",
+            "forte",
+            "forcé"
+          ],
+          "why": "u100-l5-n3"
+        },
+        {
+          "id": "u100-l5-g6",
+          "prompt": "Prenez ___ recul avant de répondre au client.",
+          "en": "Take a step back before answering the client.",
+          "answer": "du",
+          "options": [
+            "du",
+            "le",
+            "de"
+          ],
+          "why": "u100-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u100-l5-v1",
+          "kind": "table",
+          "title": "Léa's year at a glance",
+          "caption": "The three goals discussed in the review (a story, not real figures).",
+          "head": [
+            "Objectif",
+            "Résultat",
+            "Bilan"
+          ],
+          "rows": [
+            [
+              "passer de 30 à 45 clients",
+              "52 clients, aucun départ",
+              "largement dépassé"
+            ],
+            [
+              "rendre le reporting chaque semaine",
+              "souvent en retard",
+              "axe d'amélioration"
+            ],
+            [
+              "préparer la suite",
+              "intégration d'Inès, formation au management",
+              "à venir"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u100-l5-r1",
+          "kind": "dialogue",
+          "title": "L'entretien annuel de Léa",
+          "source": "Written for the course",
+          "intro": "A year after joining Cycles Ravel, Léa has her first annual review with Agnès Ravel, the company director.",
+          "lines": [
+            {
+              "fr": "Bonjour Léa, installez-vous. C'est votre premier entretien annuel. Vous avez rempli votre auto-évaluation ?",
+              "en": "Hello Léa, have a seat. It's your first annual review. Have you filled in your self-assessment?",
+              "who": "Agnès"
+            },
+            {
+              "fr": "Oui, je vous l'ai envoyée hier. J'ai essayé d'être honnête, y compris sur mes points faibles.",
+              "en": "Yes, I sent it to you yesterday. I tried to be honest, including about my weak points.",
+              "who": "Léa"
+            },
+            {
+              "fr": "Commençons par les objectifs. Il y a un an, nous en avions fixé trois. Le premier : passer de trente à quarante-cinq clients. Où en êtes-vous ?",
+              "en": "Let's start with the goals. A year ago, we set three. The first: going from thirty to forty-five clients. Where are you now?",
+              "who": "Agnès"
+            },
+            {
+              "fr": "Cinquante-deux. Et aucun des anciens clients n'est parti.",
+              "en": "Fifty-two. And none of the existing clients has left.",
+              "who": "Léa"
+            },
+            {
+              "fr": "Bravo. L'objectif est largement dépassé, et vous avez su fidéliser les clients historiques. C'est clairement votre point fort.",
+              "en": "Well done. You've far exceeded the goal, and you've managed to keep our long-standing clients. That's clearly your strength.",
+              "who": "Agnès"
+            },
+            {
+              "fr": "Merci. J'ai eu de la chance : avec les nouvelles pistes cyclables, beaucoup d'entreprises cherchaient des vélos.",
+              "en": "Thank you. I was lucky: with the new cycle lanes, lots of companies were looking for bikes.",
+              "who": "Léa"
+            },
+            {
+              "fr": "La chance ne fait pas tout. Vous avez aussi été force de proposition : l'offre de location pour les petites entreprises, c'était votre idée.",
+              "en": "Luck isn't everything. You also came up with ideas: the rental offer for small businesses was your idea.",
+              "who": "Agnès"
+            },
+            {
+              "fr": "C'est vrai que j'en suis assez fière.",
+              "en": "It's true I'm rather proud of it.",
+              "who": "Léa"
+            },
+            {
+              "fr": "Deuxième objectif, le reporting. C'est globalement correct, mais vos comptes rendus arrivent souvent en retard. C'est un axe d'amélioration.",
+              "en": "Second goal, reporting. It's fine on the whole, but your reports often come in late. That's an area for improvement.",
+              "who": "Agnès"
+            },
+            {
+              "fr": "Je sais. Quand je suis chez les clients toute la semaine, je repousse toujours le reporting au vendredi soir.",
+              "en": "I know. When I'm at clients' all week, I always put off the reporting until Friday evening.",
+              "who": "Léa"
+            },
+            {
+              "fr": "Je vous propose de bloquer une heure chaque lundi matin. Autre point : vous acceptez parfois des délais impossibles.",
+              "en": "I suggest you block out an hour every Monday morning. Another point: you sometimes agree to impossible deadlines.",
+              "who": "Agnès"
+            },
+            {
+              "fr": "Vous avez raison. J'ai du mal à savoir dire non à un client.",
+              "en": "You're right. I find it hard to say no to a client.",
+              "who": "Léa"
+            },
+            {
+              "fr": "Prenez du recul : promettre un peu moins et tenir les délais, c'est mieux que promettre trop.",
+              "en": "Take a step back: promising a little less and meeting deadlines is better than promising too much.",
+              "who": "Agnès"
+            },
+            {
+              "fr": "C'est noté. Je vais me remettre en question là-dessus.",
+              "en": "Noted. I'll take a hard look at myself on that.",
+              "who": "Léa"
+            },
+            {
+              "fr": "Troisième point, l'avenir. Une nouvelle commerciale, Inès, arrive en avril. Il serait bon que vous vous occupiez de son intégration.",
+              "en": "Third point, the future. A new salesperson, Inès, starts in April. It would be good if you looked after her onboarding.",
+              "who": "Agnès"
+            },
+            {
+              "fr": "Avec plaisir, mais je n'ai jamais encadré personne.",
+              "en": "Gladly, but I've never managed anyone.",
+              "who": "Léa"
+            },
+            {
+              "fr": "C'est prévu : votre plan de formation comprend un module de management. Vous avez encore une belle marge de progression, et c'est une bonne nouvelle.",
+              "en": "That's planned: your training plan includes a management module. You still have plenty of room to grow, and that's good news.",
+              "who": "Agnès"
+            },
+            {
+              "fr": "Justement, puisqu'on parle de l'avenir… Serait-il possible de passer à deux jours de télétravail ?",
+              "en": "Speaking of the future… Would it be possible to move to two days of working from home?",
+              "who": "Léa"
+            },
+            {
+              "fr": "L'idée serait d'essayer pendant trois mois, puis de faire le point. D'accord ?",
+              "en": "The idea would be to try it for three months, then review it. All right?",
+              "who": "Agnès"
+            },
+            {
+              "fr": "Parfait. Et pour la rémunération ?",
+              "en": "Perfect. And what about pay?",
+              "who": "Léa"
+            },
+            {
+              "fr": "Comme prévu dans votre contrat, le treizième mois commence cette année. J'y ajoute une revalorisation de trois pour cent, et la prime sur objectifs, bien sûr.",
+              "en": "As set out in your contract, the thirteenth month starts this year. I'm adding a three per cent raise, plus the bonus for meeting your goals, of course.",
+              "who": "Agnès"
+            },
+            {
+              "fr": "Merci, Agnès. Un petit feedback de ma part, si je peux me permettre ?",
+              "en": "Thank you, Agnès. A little feedback from me, if I may?",
+              "who": "Léa"
+            },
+            {
+              "fr": "Je vous en prie, l'entretien est fait pour ça.",
+              "en": "Please do, that's what the review is for.",
+              "who": "Agnès"
+            },
+            {
+              "fr": "Nos réunions du lundi sont un peu longues. On pourrait les limiter à trente minutes ?",
+              "en": "Our Monday meetings are a bit long. Could we limit them to thirty minutes?",
+              "who": "Léa"
+            },
+            {
+              "fr": "Message reçu ! Voilà un entretien efficace.",
+              "en": "Message received! Now that's an efficient review.",
+              "who": "Agnès"
+            }
+          ],
+          "questions": [
+            {
+              "q": "How many clients does Léa have now?",
+              "options": [
+                "Thirty",
+                "Forty-five",
+                "Fifty-two"
+              ],
+              "answer": "Fifty-two"
+            },
+            {
+              "q": "What is her area for improvement?",
+              "options": [
+                "Her reports are often late",
+                "She has lost clients",
+                "She works too slowly with clients"
+              ],
+              "answer": "Her reports are often late"
+            },
+            {
+              "q": "What does Agnès propose about working from home?",
+              "options": [
+                "A three-month trial of two days a week",
+                "No change",
+                "Working from home every day"
+              ],
+              "answer": "A three-month trial of two days a week"
+            },
+            {
+              "q": "What feedback does Léa give Agnès?",
+              "options": [
+                "Monday meetings are too long",
+                "Her salary is too low",
+                "She wants a new manager"
+              ],
+              "answer": "Monday meetings are too long"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

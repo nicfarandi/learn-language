@@ -1,0 +1,2018 @@
+{
+  "id": "u101",
+  "number": 101,
+  "title": "Science and environment",
+  "summary": "Explain what climate science says and how sure it is, talk about biodiversity loss, energy choices and the solutions under debate, then read the opening of Baudelaire's L'Invitation au voyage and its dream of an ideal elsewhere.",
+  "canDo": [
+    "I can explain climate science with the right degree of certainty and correct figures.",
+    "I can discuss biodiversity loss and its main causes.",
+    "I can weigh energy choices and present the solutions debate fairly.",
+    "I can read the opening of a classic poem and count the syllables of its lines."
+  ],
+  "lessons": [
+    {
+      "id": "u101-l1",
+      "title": "Climate science",
+      "goal": "I can explain what climate science says, with the right degree of certainty and the right figures.",
+      "notes": [
+        {
+          "id": "u101-l1-n1",
+          "title": "Le degré de certitude : indicatif ou subjonctif ?",
+          "body": "Les scientifiques graduent leurs affirmations. Avec la certitude ou une forte probabilité (**il est certain que**, **il est sans équivoque que**, **il est probable que**), on emploie l'**indicatif**. Avec la possibilité ou le doute (**il est possible que**, **il est peu probable que**), on emploie le **subjonctif**. *In short: certain or probable + indicative; possible or unlikely + subjunctive.*",
+          "examples": [
+            {
+              "fr": "Selon le GIEC, il est sans équivoque que l'influence humaine a réchauffé l'atmosphère, l'océan et les terres.",
+              "en": "According to the IPCC, it is unequivocal that human influence has warmed the atmosphere, ocean and land."
+            },
+            {
+              "fr": "Il est très probable que les canicules deviendront plus fréquentes.",
+              "en": "It is very likely that heatwaves will become more frequent."
+            },
+            {
+              "fr": "Il est possible que certains effets soient irréversibles.",
+              "en": "Some effects may be irreversible."
+            }
+          ]
+        },
+        {
+          "id": "u101-l1-n2",
+          "title": "Relier un effet à sa cause : imputer à, être dû à",
+          "body": "**Être dû à** + nom indique une cause (attention : *dû* n'a d'accent circonflexe qu'au masculin singulier : *due, dus, dues*). **Imputer quelque chose à** une cause est plus formel et sert souvent pour un effet négatif. **Attribuer à** est plus neutre. *In short: être dû à, attribuer à, imputer à = to be due to, to attribute to; dû keeps its circumflex only in the masculine singular.*",
+          "examples": [
+            {
+              "fr": "Cette canicule est en partie due au changement climatique.",
+              "en": "This heatwave is partly due to climate change."
+            },
+            {
+              "fr": "Les chercheurs attribuent la hausse des températures aux gaz à effet de serre.",
+              "en": "Researchers attribute the rise in temperatures to greenhouse gases."
+            },
+            {
+              "fr": "On ne peut pas imputer chaque tempête au climat.",
+              "en": "You can't blame every storm on the climate."
+            }
+          ]
+        },
+        {
+          "id": "u101-l1-n3",
+          "title": "Les chiffres de la science",
+          "body": "En français, on écrit **1,1 °C** avec une virgule et une espace avant le symbole ; on lit « un virgule un degré ». La concentration de CO2 se mesure en **ppm**, *parties par million*. Pour un ordre de grandeur, on dit **de l'ordre de**, **environ**, **près de**. *In short: French uses a decimal comma (1,1 °C); ppm = parties par million; de l'ordre de = in the region of.*",
+          "examples": [
+            {
+              "fr": "Le climat s'est réchauffé d'environ 1,1 °C depuis l'ère préindustrielle.",
+              "en": "The climate has warmed by about 1.1 °C since the pre-industrial era."
+            },
+            {
+              "fr": "La concentration de CO2 a dépassé 420 ppm en 2023.",
+              "en": "The concentration of CO2 passed 420 ppm in 2023."
+            },
+            {
+              "fr": "Sur vingt ans, le méthane réchauffe de l'ordre de quatre-vingts fois plus que le CO2.",
+              "en": "Over twenty years, methane warms in the region of eighty times more than CO2."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u101-l1-w1",
+          "fr": "le GIEC",
+          "en": "the IPCC (UN climate panel)",
+          "tip": "Said as a word: [ʒjɛk]."
+        },
+        {
+          "id": "u101-l1-w2",
+          "fr": "le consensus scientifique",
+          "en": "scientific consensus"
+        },
+        {
+          "id": "u101-l1-w3",
+          "fr": "le / la climatosceptique",
+          "en": "climate sceptic"
+        },
+        {
+          "id": "u101-l1-w4",
+          "fr": "l'ère préindustrielle",
+          "en": "the pre-industrial era"
+        },
+        {
+          "id": "u101-l1-w5",
+          "fr": "le dioxyde de carbone",
+          "en": "carbon dioxide, CO2"
+        },
+        {
+          "id": "u101-l1-w6",
+          "fr": "le méthane",
+          "en": "methane"
+        },
+        {
+          "id": "u101-l1-w7",
+          "fr": "la concentration",
+          "en": "concentration (in the air)"
+        },
+        {
+          "id": "u101-l1-w8",
+          "fr": "la modélisation",
+          "en": "modelling"
+        },
+        {
+          "id": "u101-l1-w9",
+          "fr": "le modèle climatique",
+          "en": "climate model"
+        },
+        {
+          "id": "u101-l1-w10",
+          "fr": "la rétroaction",
+          "en": "feedback (loop)"
+        },
+        {
+          "id": "u101-l1-w11",
+          "fr": "le point de bascule",
+          "en": "tipping point"
+        },
+        {
+          "id": "u101-l1-w12",
+          "fr": "le puits de carbone",
+          "en": "carbon sink"
+        },
+        {
+          "id": "u101-l1-w13",
+          "fr": "l'acidification",
+          "en": "acidification"
+        },
+        {
+          "id": "u101-l1-w14",
+          "fr": "l'événement extrême",
+          "en": "extreme (weather) event"
+        },
+        {
+          "id": "u101-l1-w15",
+          "fr": "l'incertitude",
+          "en": "uncertainty"
+        },
+        {
+          "id": "u101-l1-w16",
+          "fr": "la marge d'erreur",
+          "en": "margin of error"
+        },
+        {
+          "id": "u101-l1-w17",
+          "fr": "imputer à",
+          "en": "to attribute to, to blame on"
+        },
+        {
+          "id": "u101-l1-w18",
+          "fr": "de l'ordre de",
+          "en": "in the region of, of the order of"
+        },
+        {
+          "id": "u101-l1-w19",
+          "fr": "sans équivoque",
+          "en": "unequivocal(ly)"
+        },
+        {
+          "id": "u101-l1-w20",
+          "fr": "l'atmosphère",
+          "en": "atmosphere"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u101-l1-s1",
+          "fr": "Créé en 1988, le GIEC fait la synthèse des travaux scientifiques sur le climat.",
+          "en": "Set up in 1988, the IPCC summarises scientific work on the climate."
+        },
+        {
+          "id": "u101-l1-s2",
+          "fr": "Le consensus scientifique est clair : les activités humaines réchauffent la planète.",
+          "en": "The scientific consensus is clear: human activity is warming the planet."
+        },
+        {
+          "id": "u101-l1-s3",
+          "fr": "Malgré ce consensus, les climatosceptiques restent présents sur les réseaux sociaux.",
+          "en": "Despite this consensus, climate sceptics are still present on social media."
+        },
+        {
+          "id": "u101-l1-s4",
+          "fr": "Depuis l'ère préindustrielle, la concentration de dioxyde de carbone a augmenté d'environ 50 pour cent.",
+          "en": "Since the pre-industrial era, the concentration of carbon dioxide has risen by about 50%.",
+          "note": "u101-l1-n3"
+        },
+        {
+          "id": "u101-l1-s5",
+          "fr": "Grâce à la modélisation, les chercheurs comparent plusieurs scénarios d'émissions.",
+          "en": "Thanks to modelling, researchers compare several emissions scenarios."
+        },
+        {
+          "id": "u101-l1-s6",
+          "fr": "Aucun modèle climatique n'est parfait, mais tous indiquent la même tendance.",
+          "en": "No climate model is perfect, but they all point to the same trend."
+        },
+        {
+          "id": "u101-l1-s7",
+          "fr": "Quand la banquise fond, la mer absorbe plus de chaleur : c'est une rétroaction qui accélère le réchauffement.",
+          "en": "When sea ice melts, the sea absorbs more heat: it's a feedback loop that speeds up warming."
+        },
+        {
+          "id": "u101-l1-s8",
+          "fr": "Au-delà d'un point de bascule, certains changements deviennent irréversibles.",
+          "en": "Beyond a tipping point, some changes become irreversible."
+        },
+        {
+          "id": "u101-l1-s9",
+          "fr": "Les océans sont un puits de carbone : ils absorbent environ un quart de nos émissions de CO2.",
+          "en": "The oceans are a carbon sink: they absorb about a quarter of our CO2 emissions."
+        },
+        {
+          "id": "u101-l1-s10",
+          "fr": "L'acidification des océans menace les coraux et les coquillages.",
+          "en": "Ocean acidification threatens corals and shellfish."
+        },
+        {
+          "id": "u101-l1-s11",
+          "fr": "Les chercheurs attribuent la hausse des températures aux gaz à effet de serre.",
+          "en": "Researchers attribute the rise in temperatures to greenhouse gases.",
+          "note": "u101-l1-n2"
+        },
+        {
+          "id": "u101-l1-s12",
+          "fr": "Chaque projection est donnée avec sa marge d'erreur : l'incertitude fait partie de la science.",
+          "en": "Every projection comes with its margin of error: uncertainty is part of science."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u101-l1-g1",
+          "prompt": "Il est possible que certains effets ___ irréversibles.",
+          "en": "Some effects may be irreversible.",
+          "answer": "soient",
+          "options": [
+            "soient",
+            "sont",
+            "seront"
+          ],
+          "why": "u101-l1-n1"
+        },
+        {
+          "id": "u101-l1-g2",
+          "prompt": "Il est peu probable que le climat ___ revenir rapidement à son état d'avant.",
+          "en": "It is unlikely that the climate can quickly return to its former state.",
+          "answer": "puisse",
+          "options": [
+            "puisse",
+            "peut",
+            "pourra"
+          ],
+          "why": "u101-l1-n1"
+        },
+        {
+          "id": "u101-l1-g3",
+          "prompt": "Il est certain que l'influence humaine ___ réchauffé le climat.",
+          "en": "It is certain that human influence has warmed the climate.",
+          "answer": "a",
+          "options": [
+            "a",
+            "ait",
+            "avoir"
+          ],
+          "why": "u101-l1-n1"
+        },
+        {
+          "id": "u101-l1-g4",
+          "prompt": "Cette canicule est en partie ___ au changement climatique.",
+          "en": "This heatwave is partly due to climate change.",
+          "answer": "due",
+          "options": [
+            "due",
+            "dû",
+            "dus"
+          ],
+          "why": "u101-l1-n2"
+        },
+        {
+          "id": "u101-l1-g5",
+          "prompt": "On ne peut pas imputer chaque tempête ___ climat.",
+          "en": "You can't blame every storm on the climate.",
+          "answer": "au",
+          "options": [
+            "au",
+            "du",
+            "par le"
+          ],
+          "why": "u101-l1-n2"
+        },
+        {
+          "id": "u101-l1-g6",
+          "prompt": "Le climat s'est réchauffé d'environ ___ °C depuis l'ère préindustrielle.",
+          "en": "The climate has warmed by about 1.1 °C.",
+          "answer": "1,1",
+          "options": [
+            "1,1",
+            "1.1"
+          ],
+          "why": "u101-l1-n3"
+        },
+        {
+          "id": "u101-l1-g7",
+          "prompt": "La concentration de CO2 se mesure en parties ___ million.",
+          "en": "CO2 concentration is measured in parts per million.",
+          "answer": "par",
+          "options": [
+            "par",
+            "pour",
+            "sur"
+          ],
+          "why": "u101-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u101-l1-v1",
+          "kind": "bars",
+          "title": "CO2 in the air (ppm)",
+          "unit": "ppm",
+          "caption": "Real figures, rounded: about 280 ppm before the industrial era (from polar ice), then annual averages measured at Mauna Loa, Hawaii.",
+          "items": [
+            {
+              "label": "vers 1750",
+              "value": 280
+            },
+            {
+              "label": "1960",
+              "value": 317
+            },
+            {
+              "label": "1980",
+              "value": 339
+            },
+            {
+              "label": "2000",
+              "value": 370
+            },
+            {
+              "label": "2023",
+              "value": 421
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u101-l2",
+      "title": "Biodiversity",
+      "goal": "I can talk about the loss of biodiversity, its causes and what nature does for us.",
+      "notes": [
+        {
+          "id": "u101-l2-n1",
+          "title": "Au point de, au point que : une conséquence extrême",
+          "body": "Pour une conséquence très forte, on emploie **au point de** + infinitif (même sujet) ou **au point que** + indicatif (sujet différent). *In short: au point de + infinitive / au point que + indicative = to the point of, so much that.*",
+          "examples": [
+            {
+              "fr": "La forêt a reculé au point que certaines espèces n'ont plus d'habitat.",
+              "en": "The forest has shrunk so much that some species no longer have a habitat."
+            },
+            {
+              "fr": "Les pesticides ont réduit les insectes au point de menacer la pollinisation.",
+              "en": "Pesticides have reduced insects to the point of threatening pollination."
+            },
+            {
+              "fr": "La surpêche a vidé certaines zones au point que les pêcheurs ont dû partir.",
+              "en": "Overfishing has emptied some areas so badly that the fishermen had to leave."
+            }
+          ]
+        },
+        {
+          "id": "u101-l2-n2",
+          "title": "En voie de, menacé de, victime de : des prépositions figées",
+          "body": "Une espèce **en voie de** disparition est en train de disparaître. Elle peut être **menacée d'**extinction, **victime de** la déforestation ou de la surpêche. La Liste rouge de l'UICN classe les espèces de *préoccupation mineure* à *en danger critique*. *In short: en voie de, menacé de, victime de are fixed phrases.*",
+          "examples": [
+            {
+              "fr": "L'ours polaire est souvent présenté comme une espèce en voie de disparition.",
+              "en": "The polar bear is often presented as an endangered species."
+            },
+            {
+              "fr": "Selon l'IPBES, environ un million d'espèces sont menacées d'extinction.",
+              "en": "According to IPBES, about a million species are threatened with extinction."
+            },
+            {
+              "fr": "Ce récif corallien est victime du réchauffement de l'eau.",
+              "en": "This coral reef is a victim of warming water."
+            }
+          ]
+        },
+        {
+          "id": "u101-l2-n3",
+          "title": "Les services écosystémiques : un concept qui fait débat",
+          "body": "Les **services écosystémiques** sont les bienfaits que la nature fournit gratuitement : la pollinisation, l'eau filtrée par les zones humides, les côtes protégées par les récifs. Le concept aide à mesurer ce que l'on perd ; ses critiques craignent qu'il finisse par donner un prix à la nature, comme à une marchandise. *In short: ecosystem services are nature's free benefits; useful, but criticised for putting a price on nature.*",
+          "examples": [
+            {
+              "fr": "Les zones humides filtrent l'eau et limitent les inondations.",
+              "en": "Wetlands filter water and limit flooding."
+            },
+            {
+              "fr": "Sans pollinisateurs, une grande partie de nos fruits disparaîtrait.",
+              "en": "Without pollinators, many of our fruits would disappear."
+            },
+            {
+              "fr": "Peut-on vraiment chiffrer les services écosystémiques ?",
+              "en": "Can ecosystem services really be put into figures?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u101-l2-w1",
+          "fr": "l'espèce",
+          "en": "species",
+          "tip": "Same in the plural: des espèces."
+        },
+        {
+          "id": "u101-l2-w2",
+          "fr": "l'extinction",
+          "en": "extinction"
+        },
+        {
+          "id": "u101-l2-w3",
+          "fr": "en voie de disparition",
+          "en": "endangered, dying out"
+        },
+        {
+          "id": "u101-l2-w4",
+          "fr": "l'écosystème",
+          "en": "ecosystem"
+        },
+        {
+          "id": "u101-l2-w5",
+          "fr": "l'habitat",
+          "en": "habitat"
+        },
+        {
+          "id": "u101-l2-w6",
+          "fr": "la déforestation",
+          "en": "deforestation"
+        },
+        {
+          "id": "u101-l2-w7",
+          "fr": "les pesticides",
+          "en": "pesticides"
+        },
+        {
+          "id": "u101-l2-w8",
+          "fr": "l'espèce invasive",
+          "en": "invasive species"
+        },
+        {
+          "id": "u101-l2-w9",
+          "fr": "la faune",
+          "en": "fauna, wildlife"
+        },
+        {
+          "id": "u101-l2-w10",
+          "fr": "la flore",
+          "en": "flora, plant life"
+        },
+        {
+          "id": "u101-l2-w11",
+          "fr": "la zone humide",
+          "en": "wetland"
+        },
+        {
+          "id": "u101-l2-w12",
+          "fr": "l'artificialisation des sols",
+          "en": "land take (covering soil with concrete)"
+        },
+        {
+          "id": "u101-l2-w13",
+          "fr": "la monoculture",
+          "en": "monoculture"
+        },
+        {
+          "id": "u101-l2-w14",
+          "fr": "la chaîne alimentaire",
+          "en": "food chain"
+        },
+        {
+          "id": "u101-l2-w15",
+          "fr": "le corridor écologique",
+          "en": "wildlife corridor"
+        },
+        {
+          "id": "u101-l2-w16",
+          "fr": "l'aire protégée",
+          "en": "protected area"
+        },
+        {
+          "id": "u101-l2-w17",
+          "fr": "la surpêche",
+          "en": "overfishing"
+        },
+        {
+          "id": "u101-l2-w18",
+          "fr": "le récif corallien",
+          "en": "coral reef"
+        },
+        {
+          "id": "u101-l2-w19",
+          "fr": "les services écosystémiques",
+          "en": "ecosystem services"
+        },
+        {
+          "id": "u101-l2-w20",
+          "fr": "l'effondrement",
+          "en": "collapse"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u101-l2-s1",
+          "fr": "Selon l'IPBES, environ un million d'espèces sont menacées d'extinction.",
+          "en": "According to IPBES, about a million species are threatened with extinction.",
+          "note": "u101-l2-n2"
+        },
+        {
+          "id": "u101-l2-s2",
+          "fr": "Quand une espèce disparaît, c'est tout l'écosystème qui se fragilise.",
+          "en": "When a species disappears, the whole ecosystem becomes more fragile."
+        },
+        {
+          "id": "u101-l2-s3",
+          "fr": "La destruction de leur habitat est la première menace pour les espèces sauvages.",
+          "en": "The destruction of their habitat is the main threat to wild species."
+        },
+        {
+          "id": "u101-l2-s4",
+          "fr": "La déforestation touche surtout les forêts tropicales.",
+          "en": "Deforestation mainly affects tropical forests."
+        },
+        {
+          "id": "u101-l2-s5",
+          "fr": "Arrivé en France en 2004, le frelon asiatique est une espèce invasive.",
+          "en": "Having arrived in France in 2004, the Asian hornet is an invasive species."
+        },
+        {
+          "id": "u101-l2-s6",
+          "fr": "La faune et la flore des zones humides sont particulièrement riches.",
+          "en": "The wildlife and plant life of wetlands are particularly rich."
+        },
+        {
+          "id": "u101-l2-s7",
+          "fr": "Pour limiter l'artificialisation des sols, la France vise le « zéro artificialisation nette » en 2050.",
+          "en": "To limit land take, France is aiming for “zero net land take” by 2050."
+        },
+        {
+          "id": "u101-l2-s8",
+          "fr": "La monoculture appauvrit les sols et favorise les parasites.",
+          "en": "Monoculture impoverishes soils and encourages pests."
+        },
+        {
+          "id": "u101-l2-s9",
+          "fr": "La forêt a reculé au point que certaines espèces n'ont plus d'habitat.",
+          "en": "The forest has shrunk so much that some species no longer have a habitat.",
+          "note": "u101-l2-n1"
+        },
+        {
+          "id": "u101-l2-s10",
+          "fr": "Un corridor écologique permet aux animaux de passer d'une forêt à l'autre.",
+          "en": "A wildlife corridor lets animals move from one forest to another."
+        },
+        {
+          "id": "u101-l2-s11",
+          "fr": "La surpêche menace toute la chaîne alimentaire marine.",
+          "en": "Overfishing threatens the whole marine food chain."
+        },
+        {
+          "id": "u101-l2-s12",
+          "fr": "Ce récif corallien est victime du réchauffement de l'eau.",
+          "en": "This coral reef is a victim of warming water.",
+          "note": "u101-l2-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u101-l2-g1",
+          "prompt": "La forêt a reculé au point ___ certaines espèces n'ont plus d'habitat.",
+          "en": "The forest has shrunk so much that some species no longer have a habitat.",
+          "answer": "que",
+          "options": [
+            "que",
+            "de",
+            "où"
+          ],
+          "why": "u101-l2-n1"
+        },
+        {
+          "id": "u101-l2-g2",
+          "prompt": "Les pesticides ont réduit les insectes au point ___ menacer la pollinisation.",
+          "en": "Pesticides have reduced insects to the point of threatening pollination.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "à"
+          ],
+          "why": "u101-l2-n1"
+        },
+        {
+          "id": "u101-l2-g3",
+          "prompt": "L'ours polaire est souvent présenté comme une espèce en voie ___ disparition.",
+          "en": "The polar bear is often presented as an endangered species.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "en"
+          ],
+          "why": "u101-l2-n2"
+        },
+        {
+          "id": "u101-l2-g4",
+          "prompt": "Environ un million d'espèces sont menacées ___.",
+          "en": "About a million species are threatened with extinction.",
+          "answer": "d'extinction",
+          "options": [
+            "d'extinction",
+            "de extinction",
+            "à l'extinction"
+          ],
+          "why": "u101-l2-n2"
+        },
+        {
+          "id": "u101-l2-g5",
+          "prompt": "Ce récif corallien est victime ___ réchauffement de l'eau.",
+          "en": "This coral reef is a victim of warming water.",
+          "answer": "du",
+          "options": [
+            "du",
+            "au",
+            "par le"
+          ],
+          "why": "u101-l2-n2"
+        },
+        {
+          "id": "u101-l2-g6",
+          "prompt": "Les zones humides ___ l'eau et limitent les inondations.",
+          "en": "Wetlands filter water and limit flooding.",
+          "answer": "filtrent",
+          "options": [
+            "filtrent",
+            "filtre",
+            "filtrant"
+          ],
+          "why": "u101-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u101-l2-v1",
+          "kind": "table",
+          "title": "The five main drivers of biodiversity loss",
+          "caption": "In order of impact, according to the IPBES global assessment (2019).",
+          "head": [
+            "Cause",
+            "Exemple"
+          ],
+          "rows": [
+            [
+              "le changement d'usage des terres et des mers",
+              "la déforestation, l'artificialisation des sols"
+            ],
+            [
+              "l'exploitation directe des espèces",
+              "la surpêche, la chasse"
+            ],
+            [
+              "le changement climatique",
+              "le blanchissement des coraux"
+            ],
+            [
+              "les pollutions",
+              "les pesticides, les plastiques"
+            ],
+            [
+              "les espèces invasives",
+              "le frelon asiatique"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u101-l3",
+      "title": "Energy transition",
+      "goal": "I can discuss energy choices, weigh their strengths and limits, and describe changes in figures.",
+      "notes": [
+        {
+          "id": "u101-l3-n1",
+          "title": "Or : faire avancer un raisonnement",
+          "body": "En tête de phrase, **or** introduit un fait nouveau qui fait avancer le raisonnement, ou qui crée une difficulté. Il est fréquent dans les textes argumentatifs. Ne le confondez pas avec *alors* ni avec *mais* : *or* ajoute une donnée, la conclusion vient après. *In short: or (= now, yet) brings in a new fact that moves the argument on.*",
+          "examples": [
+            {
+              "fr": "Le solaire ne produit pas la nuit. Or, la consommation est maximale le soir.",
+              "en": "Solar power doesn't produce at night. Yet consumption peaks in the evening."
+            },
+            {
+              "fr": "Il faut électrifier les transports. Or, cela demandera beaucoup plus d'électricité.",
+              "en": "Transport must be electrified. Now, that will require much more electricity."
+            },
+            {
+              "fr": "L'hydrogène ne rejette pas de CO2 à l'usage. Or, sa production en rejette souvent.",
+              "en": "Hydrogen emits no CO2 when used. Yet producing it often does."
+            }
+          ]
+        },
+        {
+          "id": "u101-l3-n2",
+          "title": "Le pluriel des noms composés",
+          "body": "Dans un nom composé, seuls les **noms** et les **adjectifs** prennent la marque du pluriel ; les prépositions et les verbes restent invariables : *une passoire thermique → des passoires thermiques*, *une pompe à chaleur → des pompes à chaleur*, *un pic de consommation → des pics de consommation*. *In short: in compound nouns, only nouns and adjectives take the plural.*",
+          "examples": [
+            {
+              "fr": "Peu à peu, les passoires thermiques ne pourront plus être louées.",
+              "en": "Gradually, poorly insulated homes will no longer be allowed to be rented out."
+            },
+            {
+              "fr": "On installe de plus en plus de pompes à chaleur.",
+              "en": "More and more heat pumps are being installed."
+            },
+            {
+              "fr": "Les pics de consommation ont lieu en hiver, vers dix-neuf heures.",
+              "en": "Consumption peaks happen in winter, around 7 pm."
+            }
+          ]
+        },
+        {
+          "id": "u101-l3-n3",
+          "title": "Décrire une évolution : passer de… à…, être multiplié par",
+          "body": "Pour décrire un changement chiffré : **passer de… à…**, **augmenter / baisser de** (l'écart), **être multiplié / divisé par**. Attention : *baisser de 10 %* donne l'écart, *baisser à 10 %* donne le résultat. *In short: passer de X à Y; augmenter de = by; à = to; multiplié par = times.*",
+          "examples": [
+            {
+              "fr": "La part du solaire est passée de presque rien à plusieurs pour cent en quinze ans.",
+              "en": "Solar's share went from almost nothing to several per cent in fifteen years."
+            },
+            {
+              "fr": "En dix ans, le prix des panneaux photovoltaïques a été divisé par plus de cinq.",
+              "en": "In ten years, the price of solar panels has been divided by more than five."
+            },
+            {
+              "fr": "La consommation a baissé de 5 % cet hiver.",
+              "en": "Consumption fell by 5% this winter."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u101-l3-w1",
+          "fr": "le mix énergétique",
+          "en": "energy mix"
+        },
+        {
+          "id": "u101-l3-w2",
+          "fr": "l'hydroélectricité",
+          "en": "hydroelectricity"
+        },
+        {
+          "id": "u101-l3-w3",
+          "fr": "le photovoltaïque",
+          "en": "solar photovoltaics, solar power"
+        },
+        {
+          "id": "u101-l3-w4",
+          "fr": "l'éolien en mer",
+          "en": "offshore wind (power)"
+        },
+        {
+          "id": "u101-l3-w5",
+          "fr": "le réacteur",
+          "en": "reactor"
+        },
+        {
+          "id": "u101-l3-w6",
+          "fr": "les déchets radioactifs",
+          "en": "radioactive waste"
+        },
+        {
+          "id": "u101-l3-w7",
+          "fr": "l'hydrogène",
+          "en": "hydrogen"
+        },
+        {
+          "id": "u101-l3-w8",
+          "fr": "l'intermittence",
+          "en": "intermittency"
+        },
+        {
+          "id": "u101-l3-w9",
+          "fr": "le réseau électrique",
+          "en": "power grid"
+        },
+        {
+          "id": "u101-l3-w10",
+          "fr": "le pic de consommation",
+          "en": "consumption peak"
+        },
+        {
+          "id": "u101-l3-w11",
+          "fr": "décarboner",
+          "en": "to decarbonise"
+        },
+        {
+          "id": "u101-l3-w12",
+          "fr": "la décarbonation",
+          "en": "decarbonisation"
+        },
+        {
+          "id": "u101-l3-w13",
+          "fr": "l'électrification",
+          "en": "electrification"
+        },
+        {
+          "id": "u101-l3-w14",
+          "fr": "l'efficacité énergétique",
+          "en": "energy efficiency"
+        },
+        {
+          "id": "u101-l3-w15",
+          "fr": "la rénovation énergétique",
+          "en": "energy-efficiency renovation"
+        },
+        {
+          "id": "u101-l3-w16",
+          "fr": "la passoire thermique",
+          "en": "poorly insulated home (“energy sieve”)"
+        },
+        {
+          "id": "u101-l3-w17",
+          "fr": "l'isolation",
+          "en": "insulation"
+        },
+        {
+          "id": "u101-l3-w18",
+          "fr": "la précarité énergétique",
+          "en": "fuel poverty"
+        },
+        {
+          "id": "u101-l3-w19",
+          "fr": "la dépendance énergétique",
+          "en": "energy dependence"
+        },
+        {
+          "id": "u101-l3-w20",
+          "fr": "le moteur thermique",
+          "en": "combustion engine"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u101-l3-s1",
+          "fr": "Le mix énergétique français repose surtout sur le nucléaire.",
+          "en": "France's energy mix relies mainly on nuclear power."
+        },
+        {
+          "id": "u101-l3-s2",
+          "fr": "L'hydroélectricité est la première source d'électricité renouvelable en France.",
+          "en": "Hydroelectricity is the leading source of renewable electricity in France."
+        },
+        {
+          "id": "u101-l3-s3",
+          "fr": "Le solaire ne produit pas la nuit. Or, la consommation est maximale le soir.",
+          "en": "Solar power doesn't produce at night. Yet consumption peaks in the evening.",
+          "note": "u101-l3-n1"
+        },
+        {
+          "id": "u101-l3-s4",
+          "fr": "L'intermittence du solaire et de l'éolien oblige à adapter le réseau électrique.",
+          "en": "The intermittency of solar and wind means the power grid has to adapt."
+        },
+        {
+          "id": "u101-l3-s5",
+          "fr": "Avec le parc de Saint-Nazaire, mis en service en 2022, l'éolien en mer a fait son entrée en France.",
+          "en": "With the Saint-Nazaire wind farm, which came into service in 2022, offshore wind arrived in France."
+        },
+        {
+          "id": "u101-l3-s6",
+          "fr": "Le stockage des déchets radioactifs reste un sujet de débat.",
+          "en": "The storage of radioactive waste remains a subject of debate."
+        },
+        {
+          "id": "u101-l3-s7",
+          "fr": "Pour décarboner l'industrie, certains misent sur l'hydrogène.",
+          "en": "To decarbonise industry, some are betting on hydrogen."
+        },
+        {
+          "id": "u101-l3-s8",
+          "fr": "L'électrification des transports passe par la fin progressive du moteur thermique.",
+          "en": "Electrifying transport means gradually phasing out the combustion engine."
+        },
+        {
+          "id": "u101-l3-s9",
+          "fr": "Peu à peu, les passoires thermiques ne pourront plus être louées.",
+          "en": "Gradually, poorly insulated homes will no longer be allowed to be rented out.",
+          "note": "u101-l3-n2"
+        },
+        {
+          "id": "u101-l3-s10",
+          "fr": "Une bonne isolation améliore l'efficacité énergétique d'un logement.",
+          "en": "Good insulation improves a home's energy efficiency."
+        },
+        {
+          "id": "u101-l3-s11",
+          "fr": "La rénovation énergétique aide aussi à lutter contre la précarité énergétique.",
+          "en": "Energy-efficiency renovation also helps fight fuel poverty."
+        },
+        {
+          "id": "u101-l3-s12",
+          "fr": "Importer du gaz crée une dépendance énergétique vis-à-vis des pays producteurs.",
+          "en": "Importing gas creates energy dependence on producing countries."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u101-l3-g1",
+          "prompt": "Le solaire ne produit pas la nuit. ___, la consommation est maximale le soir.",
+          "en": "Solar doesn't produce at night. Yet consumption peaks in the evening.",
+          "answer": "Or",
+          "options": [
+            "Or",
+            "Ou",
+            "Hors"
+          ],
+          "why": "u101-l3-n1"
+        },
+        {
+          "id": "u101-l3-g2",
+          "prompt": "Les ___ thermiques ne pourront plus être louées.",
+          "en": "Poorly insulated homes will no longer be rentable.",
+          "answer": "passoires",
+          "options": [
+            "passoires",
+            "passoire",
+            "passoirs"
+          ],
+          "why": "u101-l3-n2"
+        },
+        {
+          "id": "u101-l3-g3",
+          "prompt": "On installe de plus en plus de pompes ___ chaleur.",
+          "en": "More and more heat pumps are being installed.",
+          "answer": "à",
+          "options": [
+            "à",
+            "aux",
+            "à la"
+          ],
+          "why": "u101-l3-n2"
+        },
+        {
+          "id": "u101-l3-g4",
+          "prompt": "Les pics de ___ ont lieu en hiver.",
+          "en": "Consumption peaks happen in winter.",
+          "answer": "consommation",
+          "options": [
+            "consommation",
+            "consommer",
+            "consommé"
+          ],
+          "why": "u101-l3-n2"
+        },
+        {
+          "id": "u101-l3-g5",
+          "prompt": "La consommation a baissé ___ 5 % cet hiver.",
+          "en": "Consumption fell by 5% this winter.",
+          "answer": "de",
+          "options": [
+            "de",
+            "par",
+            "en"
+          ],
+          "why": "u101-l3-n3"
+        },
+        {
+          "id": "u101-l3-g6",
+          "prompt": "Le prix des panneaux a été divisé ___ plus de cinq.",
+          "en": "The price of panels has been divided by more than five.",
+          "answer": "par",
+          "options": [
+            "par",
+            "de",
+            "en"
+          ],
+          "why": "u101-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u101-l3-v1",
+          "kind": "table",
+          "title": "Energy sources: strengths and limits",
+          "caption": "The arguments most often heard in the French debate.",
+          "head": [
+            "Énergie",
+            "Atout",
+            "Limite"
+          ],
+          "rows": [
+            [
+              "le nucléaire",
+              "peu de CO2, production stable",
+              "déchets radioactifs, coût et délais des nouveaux réacteurs"
+            ],
+            [
+              "le photovoltaïque",
+              "ressource gratuite, prix en forte baisse",
+              "intermittence : rien la nuit"
+            ],
+            [
+              "l'éolien en mer",
+              "vent plus fort et plus régulier en mer",
+              "coût, impact sur la pêche et les paysages"
+            ],
+            [
+              "l'hydroélectricité",
+              "production pilotable, stockage possible",
+              "presque tous les grands sites sont déjà équipés"
+            ],
+            [
+              "l'hydrogène",
+              "pas de CO2 à l'usage",
+              "production coûteuse et souvent encore polluante"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u101-l4",
+      "title": "Solutions",
+      "goal": "I can present solutions to the climate crisis and the debates around them, fairly and formally.",
+      "notes": [
+        {
+          "id": "u101-l4-n1",
+          "title": "Proposer en registre soutenu : il importe que, il est impératif que",
+          "body": "Pour formuler une solution dans un texte formel : **il importe que** + subjonctif (*il est important que*), **il est impératif que** + subjonctif (très fort), **il serait judicieux de** + infinitif (plus prudent). *In short: il importe que / il est impératif que + subjunctive; il serait judicieux de + infinitive.*",
+          "examples": [
+            {
+              "fr": "Il importe que chaque pays tienne ses engagements.",
+              "en": "It is important that every country keeps its commitments."
+            },
+            {
+              "fr": "Il est impératif que les émissions baissent dès cette décennie.",
+              "en": "It is imperative that emissions fall this decade."
+            },
+            {
+              "fr": "Il serait judicieux de protéger les zones humides plutôt que de construire des digues.",
+              "en": "It would be wise to protect wetlands rather than build dykes."
+            }
+          ]
+        },
+        {
+          "id": "u101-l4-n2",
+          "title": "Présenter un débat avec neutralité",
+          "body": "Pour exposer un débat sans prendre parti, on attribue chaque position à ses défenseurs : **ses partisans** estiment que…, **ses détracteurs** objectent que…, **les tenants de**… mettent en avant… Le verbe choisi doit rester neutre : *estimer, affirmer, objecter*, plutôt que *prétendre*, qui met en doute. *In short: attribute each view to its supporters or critics, with neutral verbs.*",
+          "examples": [
+            {
+              "fr": "Les partisans de la décroissance estiment qu'il faut consommer moins.",
+              "en": "Supporters of degrowth believe we must consume less."
+            },
+            {
+              "fr": "Ses détracteurs objectent qu'elle détruirait des emplois.",
+              "en": "Its critics object that it would destroy jobs."
+            },
+            {
+              "fr": "Les tenants de la croissance verte misent sur l'innovation.",
+              "en": "Those in favour of green growth are betting on innovation."
+            }
+          ]
+        },
+        {
+          "id": "u101-l4-n3",
+          "title": "Atténuation et adaptation",
+          "body": "La lutte contre le changement climatique repose sur deux piliers. L'**atténuation** vise à réduire les émissions de gaz à effet de serre, pour limiter le réchauffement. L'**adaptation** vise à vivre avec les changements déjà en cours : canicules, inondations, sécheresses. *In short: mitigation reduces emissions; adaptation prepares for the changes already under way.*",
+          "examples": [
+            {
+              "fr": "Fermer une centrale à charbon relève de l'atténuation.",
+              "en": "Closing a coal power station counts as mitigation."
+            },
+            {
+              "fr": "Végétaliser une cour d'école relève de l'adaptation.",
+              "en": "Greening a schoolyard counts as adaptation."
+            },
+            {
+              "fr": "La reforestation sert à la fois l'atténuation et l'adaptation.",
+              "en": "Reforestation helps both mitigation and adaptation."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u101-l4-w1",
+          "fr": "l'atténuation",
+          "en": "mitigation (cutting emissions)"
+        },
+        {
+          "id": "u101-l4-w2",
+          "fr": "l'adaptation",
+          "en": "adaptation"
+        },
+        {
+          "id": "u101-l4-w3",
+          "fr": "le captage de carbone",
+          "en": "carbon capture"
+        },
+        {
+          "id": "u101-l4-w4",
+          "fr": "la géo-ingénierie",
+          "en": "geoengineering"
+        },
+        {
+          "id": "u101-l4-w5",
+          "fr": "la reforestation",
+          "en": "reforestation"
+        },
+        {
+          "id": "u101-l4-w6",
+          "fr": "l'économie circulaire",
+          "en": "circular economy"
+        },
+        {
+          "id": "u101-l4-w7",
+          "fr": "le réemploi",
+          "en": "reuse"
+        },
+        {
+          "id": "u101-l4-w8",
+          "fr": "la décroissance",
+          "en": "degrowth"
+        },
+        {
+          "id": "u101-l4-w9",
+          "fr": "la croissance verte",
+          "en": "green growth"
+        },
+        {
+          "id": "u101-l4-w10",
+          "fr": "le greenwashing",
+          "en": "greenwashing",
+          "tip": "French equivalent: l'écoblanchiment."
+        },
+        {
+          "id": "u101-l4-w11",
+          "fr": "l'écoanxiété",
+          "en": "eco-anxiety"
+        },
+        {
+          "id": "u101-l4-w12",
+          "fr": "la COP",
+          "en": "COP (UN climate conference)"
+        },
+        {
+          "id": "u101-l4-w13",
+          "fr": "l'Accord de Paris",
+          "en": "the Paris Agreement"
+        },
+        {
+          "id": "u101-l4-w14",
+          "fr": "la planification écologique",
+          "en": "ecological planning"
+        },
+        {
+          "id": "u101-l4-w15",
+          "fr": "le levier",
+          "en": "lever (means of action)"
+        },
+        {
+          "id": "u101-l4-w16",
+          "fr": "la solution fondée sur la nature",
+          "en": "nature-based solution"
+        },
+        {
+          "id": "u101-l4-w17",
+          "fr": "tenir ses engagements",
+          "en": "to keep one's commitments"
+        },
+        {
+          "id": "u101-l4-w18",
+          "fr": "le bilan carbone",
+          "en": "carbon footprint assessment"
+        },
+        {
+          "id": "u101-l4-w19",
+          "fr": "la justice climatique",
+          "en": "climate justice"
+        },
+        {
+          "id": "u101-l4-w20",
+          "fr": "à grande échelle",
+          "en": "on a large scale"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u101-l4-s1",
+          "fr": "Adopté en 2015, l'Accord de Paris vise à limiter le réchauffement bien en dessous de 2 °C.",
+          "en": "Adopted in 2015, the Paris Agreement aims to limit warming to well below 2 °C."
+        },
+        {
+          "id": "u101-l4-s2",
+          "fr": "Il importe que chaque pays tienne ses engagements.",
+          "en": "It is important that every country keeps its commitments.",
+          "note": "u101-l4-n1"
+        },
+        {
+          "id": "u101-l4-s3",
+          "fr": "Chaque année, la COP réunit presque tous les pays du monde.",
+          "en": "Every year, the COP brings together almost every country in the world."
+        },
+        {
+          "id": "u101-l4-s4",
+          "fr": "Le captage de carbone n'existe pas encore à grande échelle.",
+          "en": "Carbon capture does not yet exist on a large scale."
+        },
+        {
+          "id": "u101-l4-s5",
+          "fr": "Beaucoup de chercheurs jugent la géo-ingénierie trop risquée.",
+          "en": "Many researchers consider geoengineering too risky."
+        },
+        {
+          "id": "u101-l4-s6",
+          "fr": "Les partisans de la décroissance estiment qu'il faut consommer moins.",
+          "en": "Supporters of degrowth believe we must consume less.",
+          "note": "u101-l4-n2"
+        },
+        {
+          "id": "u101-l4-s7",
+          "fr": "Les tenants de la croissance verte misent sur l'innovation.",
+          "en": "Those in favour of green growth are betting on innovation.",
+          "note": "u101-l4-n2"
+        },
+        {
+          "id": "u101-l4-s8",
+          "fr": "L'économie circulaire privilégie le réemploi et la réparation.",
+          "en": "The circular economy favours reuse and repair."
+        },
+        {
+          "id": "u101-l4-s9",
+          "fr": "Une solution fondée sur la nature, comme la reforestation, sert à la fois l'atténuation et l'adaptation.",
+          "en": "A nature-based solution, such as reforestation, helps both mitigation and adaptation.",
+          "note": "u101-l4-n3"
+        },
+        {
+          "id": "u101-l4-s10",
+          "fr": "Selon les défenseurs de la justice climatique, les pays qui ont le plus pollué doivent aider les plus vulnérables.",
+          "en": "According to advocates of climate justice, the countries that have polluted most must help the most vulnerable."
+        },
+        {
+          "id": "u101-l4-s11",
+          "fr": "Faire son bilan carbone permet de repérer les vrais leviers d'action.",
+          "en": "Working out your carbon footprint shows you where you can really act."
+        },
+        {
+          "id": "u101-l4-s12",
+          "fr": "L'écoanxiété touche beaucoup de jeunes ; pour certains, agir ensemble aide à l'apaiser.",
+          "en": "Eco-anxiety affects many young people; for some, acting together helps to ease it."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u101-l4-g1",
+          "prompt": "Il importe que chaque pays ___ ses engagements.",
+          "en": "It is important that every country keeps its commitments.",
+          "answer": "tienne",
+          "options": [
+            "tienne",
+            "tient",
+            "tiendra"
+          ],
+          "why": "u101-l4-n1"
+        },
+        {
+          "id": "u101-l4-g2",
+          "prompt": "Il est impératif que les émissions ___ dès cette décennie.",
+          "en": "It is imperative that emissions fall this decade.",
+          "answer": "baissent",
+          "options": [
+            "baissent",
+            "baisseront",
+            "baisser"
+          ],
+          "why": "u101-l4-n1"
+        },
+        {
+          "id": "u101-l4-g3",
+          "prompt": "Il serait judicieux ___ protéger les zones humides.",
+          "en": "It would be wise to protect wetlands.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "à"
+          ],
+          "why": "u101-l4-n1"
+        },
+        {
+          "id": "u101-l4-g4",
+          "prompt": "Ses détracteurs ___ qu'elle détruirait des emplois.",
+          "en": "Its critics object that it would destroy jobs.",
+          "answer": "objectent",
+          "options": [
+            "objectent",
+            "objectionnent",
+            "objectivent"
+          ],
+          "why": "u101-l4-n2"
+        },
+        {
+          "id": "u101-l4-g5",
+          "prompt": "Végétaliser une cour d'école relève ___ l'adaptation.",
+          "en": "Greening a schoolyard counts as adaptation.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "par"
+          ],
+          "why": "u101-l4-n3"
+        },
+        {
+          "id": "u101-l4-g6",
+          "prompt": "Le captage de carbone n'existe pas encore ___ grande échelle.",
+          "en": "Carbon capture does not yet exist on a large scale.",
+          "answer": "à",
+          "options": [
+            "à",
+            "en",
+            "sur"
+          ],
+          "why": "u101-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u101-l4-v1",
+          "kind": "timeline",
+          "title": "Climate diplomacy in five dates",
+          "points": [
+            {
+              "label": "1988",
+              "fr": "Création du GIEC.",
+              "en": "The IPCC is set up."
+            },
+            {
+              "label": "1992",
+              "fr": "Sommet de la Terre à Rio : naissance de la convention de l'ONU sur le climat.",
+              "en": "Earth Summit in Rio: the UN climate convention is born."
+            },
+            {
+              "label": "1997",
+              "fr": "Protocole de Kyoto : des objectifs chiffrés pour les pays industrialisés.",
+              "en": "Kyoto Protocol: binding targets for industrialised countries."
+            },
+            {
+              "label": "2015",
+              "fr": "Accord de Paris (COP21) : rester bien en dessous de 2 °C, viser 1,5 °C.",
+              "en": "Paris Agreement (COP21): stay well below 2 °C, aim for 1.5 °C."
+            },
+            {
+              "label": "2023",
+              "fr": "COP28 à Dubaï : pour la première fois, un texte appelle à s'éloigner des énergies fossiles.",
+              "en": "COP28 in Dubai: for the first time, a text calls for moving away from fossil fuels."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u101-l4-r1",
+          "kind": "dialogue",
+          "title": "Que faire ?",
+          "source": "Written for the course",
+          "intro": "Hugo is worried about the climate. Noisette, a biologist, goes through the possible solutions with him, without taking sides on the economic debate.",
+          "lines": [
+            {
+              "fr": "Encore un record de chaleur cet été. Franchement, je commence à faire de l'écoanxiété.",
+              "en": "Another heat record this summer. Honestly, I'm starting to get eco-anxiety.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Je comprends. Mais l'angoisse ne sert à rien si elle paralyse. Des solutions existent.",
+              "en": "I understand. But anxiety is useless if it paralyses you. Solutions exist.",
+              "who": "Noisette"
+            },
+            {
+              "fr": "Lesquelles ? Les COP se suivent et se ressemblent.",
+              "en": "Which ones? One COP after another, and they're all the same.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "C'est vrai que les États ne tiennent pas toujours leurs engagements. Mais depuis l'Accord de Paris, presque tous les pays se sont fixé des objectifs.",
+              "en": "It's true that countries don't always keep their commitments. But since the Paris Agreement, almost every country has set itself targets.",
+              "who": "Noisette"
+            },
+            {
+              "fr": "Et la technologie ? On pourrait capter le carbone dans l'air, ou refroidir la planète avec la géo-ingénierie.",
+              "en": "What about technology? We could capture carbon from the air, or cool the planet with geoengineering.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Le captage de carbone peut aider pour certaines usines, mais il n'existe pas encore à grande échelle. Quant à la géo-ingénierie, beaucoup de chercheurs la jugent trop risquée.",
+              "en": "Carbon capture can help for some factories, but it doesn't exist on a large scale yet. As for geoengineering, many researchers think it's too risky.",
+              "who": "Noisette"
+            },
+            {
+              "fr": "Alors quoi, la décroissance ? Personne ne voudra vivre moins bien.",
+              "en": "So what, degrowth? Nobody will want a lower standard of living.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Ses partisans répondent qu'il ne s'agit pas de vivre moins bien, mais de consommer autrement. Ses détracteurs objectent qu'elle détruirait des emplois. Les tenants de la croissance verte, eux, misent sur l'innovation.",
+              "en": "Its supporters reply that it's not about living worse, but consuming differently. Its critics object that it would destroy jobs. Those in favour of green growth are betting on innovation.",
+              "who": "Noisette"
+            },
+            {
+              "fr": "Et toi, tu en penses quoi ?",
+              "en": "And what do you think?",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Je suis biologiste, pas économiste ! Mais je sais une chose : il faut agir sur deux fronts. L'atténuation, pour réduire les émissions, et l'adaptation, parce qu'une partie du réchauffement est déjà là.",
+              "en": "I'm a biologist, not an economist! But I know one thing: we have to act on two fronts. Mitigation, to cut emissions, and adaptation, because some of the warming is already here.",
+              "who": "Noisette"
+            },
+            {
+              "fr": "L'adaptation, concrètement ?",
+              "en": "Adaptation, in practice?",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Végétaliser les villes, protéger les zones humides contre les inondations, replanter des forêts avec des arbres plus résistants. Ce sont des solutions fondées sur la nature, souvent peu coûteuses.",
+              "en": "Greening cities, protecting wetlands against floods, replanting forests with hardier trees. These are nature-based solutions, often inexpensive.",
+              "who": "Noisette"
+            },
+            {
+              "fr": "Et moi, à mon échelle ?",
+              "en": "And me, at my level?",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Fais ton bilan carbone : tu verras où sont les vrais leviers. Le logement, les transports et l'alimentation pèsent bien plus lourd que la lumière que tu oublies d'éteindre.",
+              "en": "Work out your carbon footprint: you'll see where the real levers are. Housing, transport and food weigh far more than the light you forget to switch off.",
+              "who": "Noisette"
+            },
+            {
+              "fr": "Et je me méfie du greenwashing, c'est ça ?",
+              "en": "And I watch out for greenwashing, is that it?",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Exactement. Une marque qui plante dix arbres pour faire oublier mille camions, ce n'est pas de l'économie circulaire !",
+              "en": "Exactly. A brand that plants ten trees to make you forget a thousand lorries isn't the circular economy!",
+              "who": "Noisette"
+            },
+            {
+              "fr": "Bon. Je commence par faire réparer mon vieux vélo au lieu d'en acheter un neuf. Le réemploi, c'est déjà ça !",
+              "en": "Right. I'll start by getting my old bike repaired instead of buying a new one. Reuse is a start!",
+              "who": "Hugo"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does Noisette say about carbon capture?",
+              "options": [
+                "It doesn't exist on a large scale yet",
+                "It has solved the problem",
+                "It is banned"
+              ],
+              "answer": "It doesn't exist on a large scale yet"
+            },
+            {
+              "q": "What are the two fronts she mentions?",
+              "options": [
+                "Mitigation and adaptation",
+                "Nuclear and solar",
+                "Taxes and bans"
+              ],
+              "answer": "Mitigation and adaptation"
+            },
+            {
+              "q": "According to her, what weighs most in a personal carbon footprint?",
+              "options": [
+                "Housing, transport and food",
+                "Lights left on",
+                "Phone chargers"
+              ],
+              "answer": "Housing, transport and food"
+            },
+            {
+              "q": "What does Hugo decide to do?",
+              "options": [
+                "Get his old bike repaired",
+                "Buy a new electric bike",
+                "Stop travelling"
+              ],
+              "answer": "Get his old bike repaired"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u101-l5",
+      "title": "L'Invitation au voyage",
+      "goal": "I can read the opening of a Baudelaire poem, count its syllables and talk about the dream of elsewhere it describes.",
+      "notes": [
+        {
+          "id": "u101-l5-n1",
+          "title": "Compter les syllabes d'un vers",
+          "body": "En poésie classique, on compte les syllabes prononcées. Le **e muet** compte devant une consonne et s'élide devant une voyelle. Dans ce poème, Baudelaire alterne deux vers de **cinq** syllabes et un vers de **sept** : des **vers impairs**, plus légers et plus musicaux. Le refrain est fait de deux vers de sept syllabes. *In short: count the pronounced syllables; a mute e counts before a consonant, not before a vowel; here the pattern is 5-5-7.*",
+          "examples": [
+            {
+              "fr": "« Mon enfant, ma sœur » : mon / en / fant / ma / sœur, cinq syllabes.",
+              "en": "“Mon enfant, ma sœur”: five syllables."
+            },
+            {
+              "fr": "« Songe à la douceur » : le e de songe s'élide devant à, cinq syllabes.",
+              "en": "“Songe à la douceur”: the e of songe is elided before à; five syllables."
+            },
+            {
+              "fr": "« Luxe, calme et volupté » : lu / xe / cal / m(e) et / vo / lup / té, sept syllabes.",
+              "en": "“Luxe, calme et volupté”: seven syllables."
+            }
+          ]
+        },
+        {
+          "id": "u101-l5-n2",
+          "title": "L'infinitif exclamatif : exprimer un rêve",
+          "body": "L'infinitif peut s'employer seul, sans verbe conjugué, pour exprimer un souhait, un rêve ou une indignation. Sans sujet, il donne à l'idée une portée universelle. C'est ce que fait Baudelaire : *Aimer à loisir, aimer et mourir…* *In short: a bare infinitive can express a wish, a dream or indignation.*",
+          "examples": [
+            {
+              "fr": "Aimer à loisir, aimer et mourir au pays qui te ressemble !",
+              "en": "To love at leisure, to love and to die in the land that is like you!"
+            },
+            {
+              "fr": "Partir loin d'ici, tout recommencer !",
+              "en": "To go far away from here, to start all over again!"
+            },
+            {
+              "fr": "Moi, mentir ? Jamais !",
+              "en": "Me, lie? Never!"
+            }
+          ]
+        },
+        {
+          "id": "u101-l5-n3",
+          "title": "Spleen et idéal : les mots de Baudelaire",
+          "body": "Chez Baudelaire, le **spleen** (mot emprunté à l'anglais) désigne un ennui profond, une angoisse sans cause précise. L'**idéal**, c'est l'élan vers la beauté, l'amour, l'**ailleurs**. Le voyage rêvé est une **évasion** hors du spleen. Plus tard, on l'a souvent rangé parmi les **poètes maudits**, une expression venue d'un livre de Verlaine paru en 1884. *In short: spleen = deep ennui; idéal = longing for beauty and elsewhere; the dream journey is an escape.*",
+          "examples": [
+            {
+              "fr": "Le poème oppose le spleen de la vie réelle à l'idéal d'un ailleurs.",
+              "en": "The poem sets the spleen of real life against the ideal of somewhere else."
+            },
+            {
+              "fr": "Pour Baudelaire, l'évasion passe par la rêverie et par l'art.",
+              "en": "For Baudelaire, escape comes through daydreams and art."
+            },
+            {
+              "fr": "On range souvent Baudelaire parmi les poètes maudits.",
+              "en": "Baudelaire is often counted among the accursed poets."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u101-l5-w1",
+          "fr": "songer à",
+          "en": "to think of, to dream of (literary)"
+        },
+        {
+          "id": "u101-l5-w2",
+          "fr": "la douceur",
+          "en": "sweetness, gentleness"
+        },
+        {
+          "id": "u101-l5-w3",
+          "fr": "à loisir",
+          "en": "at leisure, as much as one likes"
+        },
+        {
+          "id": "u101-l5-w4",
+          "fr": "brouillé(e)",
+          "en": "hazy, clouded"
+        },
+        {
+          "id": "u101-l5-w5",
+          "fr": "le charme",
+          "en": "charm"
+        },
+        {
+          "id": "u101-l5-w6",
+          "fr": "à travers",
+          "en": "through"
+        },
+        {
+          "id": "u101-l5-w7",
+          "fr": "la volupté",
+          "en": "sensual delight, voluptuousness"
+        },
+        {
+          "id": "u101-l5-w8",
+          "fr": "le luxe",
+          "en": "luxury; richness"
+        },
+        {
+          "id": "u101-l5-w9",
+          "fr": "le vers impair",
+          "en": "line with an odd number of syllables"
+        },
+        {
+          "id": "u101-l5-w10",
+          "fr": "l'ailleurs",
+          "en": "elsewhere, faraway place",
+          "tip": "A noun here: le rêve d'ailleurs."
+        },
+        {
+          "id": "u101-l5-w11",
+          "fr": "l'idéal",
+          "en": "the ideal"
+        },
+        {
+          "id": "u101-l5-w12",
+          "fr": "la contrée",
+          "en": "land, region (literary)"
+        },
+        {
+          "id": "u101-l5-w13",
+          "fr": "l'évasion",
+          "en": "escape"
+        },
+        {
+          "id": "u101-l5-w14",
+          "fr": "le poète maudit",
+          "en": "accursed poet"
+        },
+        {
+          "id": "u101-l5-w15",
+          "fr": "la rêverie",
+          "en": "daydream, reverie"
+        },
+        {
+          "id": "u101-l5-w16",
+          "fr": "le paradis perdu",
+          "en": "lost paradise"
+        },
+        {
+          "id": "u101-l5-w17",
+          "fr": "envoûtant(e)",
+          "en": "bewitching, spellbinding"
+        },
+        {
+          "id": "u101-l5-w18",
+          "fr": "l'harmonie",
+          "en": "harmony"
+        },
+        {
+          "id": "u101-l5-w19",
+          "fr": "la berceuse",
+          "en": "lullaby"
+        },
+        {
+          "id": "u101-l5-w20",
+          "fr": "l'outrage",
+          "en": "offence, outrage",
+          "tip": "l'outrage à la morale publique"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u101-l5-s1",
+          "fr": "Songe à la douceur d'aller là-bas vivre ensemble !",
+          "en": "Think how sweet it would be to go and live together over there!"
+        },
+        {
+          "id": "u101-l5-s2",
+          "fr": "Là, tout n'est qu'ordre et beauté, luxe, calme et volupté.",
+          "en": "There, all is order and beauty, richness, calm and delight."
+        },
+        {
+          "id": "u101-l5-s3",
+          "fr": "Les Fleurs du mal paraissent en 1857.",
+          "en": "Les Fleurs du mal comes out in 1857."
+        },
+        {
+          "id": "u101-l5-s4",
+          "fr": "La même année, Baudelaire est condamné pour outrage à la morale publique.",
+          "en": "The same year, Baudelaire is convicted of offending public morals."
+        },
+        {
+          "id": "u101-l5-s5",
+          "fr": "Le poème oppose le spleen de la vie réelle à l'idéal d'un ailleurs.",
+          "en": "The poem sets the spleen of real life against the ideal of somewhere else.",
+          "note": "u101-l5-n3"
+        },
+        {
+          "id": "u101-l5-s6",
+          "fr": "Baudelaire alterne des vers impairs de cinq et de sept syllabes.",
+          "en": "Baudelaire alternates lines of five and seven syllables.",
+          "note": "u101-l5-n1"
+        },
+        {
+          "id": "u101-l5-s7",
+          "fr": "Le refrain revient trois fois, comme une berceuse envoûtante.",
+          "en": "The refrain comes back three times, like a spellbinding lullaby."
+        },
+        {
+          "id": "u101-l5-s8",
+          "fr": "Les soleils mouillés de ces ciels brouillés ont un charme mystérieux.",
+          "en": "The watery suns of those hazy skies have a mysterious charm."
+        },
+        {
+          "id": "u101-l5-s9",
+          "fr": "En 1904, Matisse emprunte au refrain le titre d'un tableau.",
+          "en": "In 1904, Matisse borrows the title of a painting from the refrain."
+        },
+        {
+          "id": "u101-l5-s10",
+          "fr": "Pour Baudelaire, l'évasion passe par la rêverie et par l'art.",
+          "en": "For Baudelaire, escape comes through daydreams and art.",
+          "note": "u101-l5-n3"
+        },
+        {
+          "id": "u101-l5-s11",
+          "fr": "On peut lire ce poème comme la nostalgie d'un paradis perdu, où tout serait harmonie.",
+          "en": "You can read this poem as a longing for a lost paradise, where all would be harmony."
+        },
+        {
+          "id": "u101-l5-s12",
+          "fr": "Dans cette contrée rêvée, on prendrait le temps d'aimer à loisir.",
+          "en": "In this dream land, you would take the time to love at leisure."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u101-l5-g1",
+          "prompt": "Partir loin d'ici, tout ___ !",
+          "en": "To go far away from here, to start all over again!",
+          "answer": "recommencer",
+          "options": [
+            "recommencer",
+            "recommencé",
+            "recommencez"
+          ],
+          "why": "u101-l5-n2"
+        },
+        {
+          "id": "u101-l5-g2",
+          "prompt": "On range souvent Baudelaire parmi les poètes ___.",
+          "en": "Baudelaire is often counted among the accursed poets.",
+          "answer": "maudits",
+          "options": [
+            "maudits",
+            "maudites",
+            "maudis"
+          ],
+          "why": "u101-l5-n3"
+        },
+        {
+          "id": "u101-l5-g3",
+          "prompt": "___ à loisir, aimer et mourir au pays qui te ressemble !",
+          "en": "To love at leisure, to love and to die in the land that is like you!",
+          "answer": "Aimer",
+          "options": [
+            "Aimer",
+            "Aimé",
+            "Aimait"
+          ],
+          "why": "u101-l5-n2"
+        },
+        {
+          "id": "u101-l5-g4",
+          "prompt": "Baudelaire alterne des vers ___ de cinq et de sept syllabes.",
+          "en": "Baudelaire alternates lines of five and seven syllables.",
+          "answer": "impairs",
+          "options": [
+            "impairs",
+            "impaires",
+            "impair"
+          ],
+          "why": "u101-l5-n1"
+        },
+        {
+          "id": "u101-l5-g5",
+          "prompt": "En 1904, Matisse emprunte ___ refrain le titre d'un tableau.",
+          "en": "In 1904, Matisse borrows the title of a painting from the refrain.",
+          "answer": "au",
+          "options": [
+            "au",
+            "en",
+            "par"
+          ],
+          "why": "u101-l5-n3"
+        },
+        {
+          "id": "u101-l5-g6",
+          "prompt": "Le poème oppose le spleen de la vie réelle ___ l'idéal d'un ailleurs.",
+          "en": "The poem sets the spleen of real life against the ideal of somewhere else.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "sur"
+          ],
+          "why": "u101-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u101-l5-v1",
+          "kind": "table",
+          "title": "The five words of the refrain",
+          "caption": "What each word of “ordre et beauté, luxe, calme et volupté” suggests.",
+          "head": [
+            "Mot",
+            "Ce qu'il évoque"
+          ],
+          "rows": [
+            [
+              "l'ordre",
+              "un monde harmonieux, où chaque chose est à sa place"
+            ],
+            [
+              "la beauté",
+              "l'idéal de l'art"
+            ],
+            [
+              "le luxe",
+              "la richesse des objets et des couleurs"
+            ],
+            [
+              "le calme",
+              "la paix, loin du bruit de la ville"
+            ],
+            [
+              "la volupté",
+              "le plaisir des sens"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u101-l5-r1",
+          "kind": "poem",
+          "title": "L'Invitation au voyage (début)",
+          "source": "Charles Baudelaire, Les Fleurs du mal, 1857 (first stanza and refrain)",
+          "intro": "The opening of one of the best-known poems in French: the poet invites the woman he loves to an imaginary country that resembles her. The English is a plain line-by-line translation.",
+          "lines": [
+            {
+              "fr": "Mon enfant, ma sœur,",
+              "en": "My child, my sister,"
+            },
+            {
+              "fr": "Songe à la douceur",
+              "en": "Think how sweet it would be"
+            },
+            {
+              "fr": "D'aller là-bas vivre ensemble !",
+              "en": "To go and live together over there!"
+            },
+            {
+              "fr": "Aimer à loisir,",
+              "en": "To love at leisure,"
+            },
+            {
+              "fr": "Aimer et mourir",
+              "en": "To love and to die"
+            },
+            {
+              "fr": "Au pays qui te ressemble !",
+              "en": "In the land that is like you!"
+            },
+            {
+              "fr": "Les soleils mouillés",
+              "en": "The watery suns"
+            },
+            {
+              "fr": "De ces ciels brouillés",
+              "en": "Of those hazy skies"
+            },
+            {
+              "fr": "Pour mon esprit ont les charmes",
+              "en": "Hold for my mind the charms,"
+            },
+            {
+              "fr": "Si mystérieux",
+              "en": "So mysterious,"
+            },
+            {
+              "fr": "De tes traîtres yeux,",
+              "en": "Of your treacherous eyes,"
+            },
+            {
+              "fr": "Brillant à travers leurs larmes.",
+              "en": "Shining through their tears."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Là, tout n'est qu'ordre et beauté,",
+              "en": "There, all is order and beauty,"
+            },
+            {
+              "fr": "Luxe, calme et volupté.",
+              "en": "Richness, calm and delight."
+            }
+          ],
+          "questions": [
+            {
+              "q": "How does the poet address the woman?",
+              "options": [
+                "As “my child, my sister”",
+                "As “my queen”",
+                "By her first name"
+              ],
+              "answer": "As “my child, my sister”"
+            },
+            {
+              "q": "What is the dream country like, according to the refrain?",
+              "options": [
+                "Order, beauty, richness, calm and delight",
+                "Noisy and exciting",
+                "Cold and empty"
+              ],
+              "answer": "Order, beauty, richness, calm and delight"
+            },
+            {
+              "q": "What are the suns of that country like?",
+              "options": [
+                "Watery, in hazy skies",
+                "Burning hot",
+                "Hidden by mountains"
+              ],
+              "answer": "Watery, in hazy skies"
+            }
+          ]
+        },
+        {
+          "id": "u101-l5-r2",
+          "kind": "culture",
+          "title": "Le rêve d'ailleurs, de Baudelaire à aujourd'hui",
+          "source": "Written for the course",
+          "intro": "Some background on the poem, and on what the dream of elsewhere means today.",
+          "lines": [
+            {
+              "fr": "« L'Invitation au voyage » ne dit jamais où se trouve ce pays rêvé. On y a souvent reconnu la Hollande, avec ses canaux et ses navires, mais le vrai voyage est intérieur.",
+              "en": "“L'Invitation au voyage” never says where this dream country is. Readers have often seen Holland in it, with its canals and ships, but the real journey is an inner one."
+            },
+            {
+              "fr": "Pour Baudelaire, l'évasion répond au spleen, cet ennui profond de la vie moderne. Le poème appartient d'ailleurs à la partie du recueil intitulée « Spleen et Idéal ».",
+              "en": "For Baudelaire, escape is the answer to spleen, that deep boredom of modern life. The poem belongs to the part of the collection called “Spleen and Ideal”."
+            },
+            {
+              "fr": "Quand Les Fleurs du mal paraissent, en 1857, Baudelaire est condamné pour outrage à la morale publique, et six poèmes doivent être retirés du recueil. Cette condamnation ne sera annulée qu'en 1949.",
+              "en": "When Les Fleurs du mal came out in 1857, Baudelaire was convicted of offending public morals, and six poems had to be removed from the collection. The conviction was only overturned in 1949."
+            },
+            {
+              "fr": "Le refrain a inspiré d'autres artistes : Henri Duparc en a fait une mélodie en 1870, et Henri Matisse a intitulé un tableau de 1904 Luxe, calme et volupté.",
+              "en": "The refrain inspired other artists: Henri Duparc set it to music in 1870, and Henri Matisse called a 1904 painting Luxe, calme et volupté."
+            },
+            {
+              "fr": "Aujourd'hui, le rêve d'ailleurs a changé de visage. Le voyage lointain est devenu accessible à beaucoup, mais il a un coût pour le climat.",
+              "en": "Today, the dream of elsewhere has changed. Faraway travel has become accessible to many, but it comes at a cost for the climate."
+            },
+            {
+              "fr": "Certains choisissent le « voyage lent », en train ou à vélo ; d'autres continuent de prendre l'avion. Le débat reste ouvert.",
+              "en": "Some choose “slow travel”, by train or by bike; others still fly. The debate remains open."
+            },
+            {
+              "fr": "Et si, comme chez Baudelaire, le plus beau des voyages commençait par l'imagination ?",
+              "en": "And what if, as with Baudelaire, the finest journey began in the imagination?"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What happened to Baudelaire in 1857?",
+              "options": [
+                "He was convicted and six poems were removed",
+                "He won a prize",
+                "He moved to Holland"
+              ],
+              "answer": "He was convicted and six poems were removed"
+            },
+            {
+              "q": "Which painter took a title from the refrain?",
+              "options": [
+                "Henri Matisse",
+                "Claude Monet",
+                "Paul Cézanne"
+              ],
+              "answer": "Henri Matisse"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

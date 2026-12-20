@@ -21,9 +21,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **C1** (Stage 7)
 
-- [ ] Unit 99: Politics and geopolitics
-- [ ] Unit 100: Education and work
-- [ ] Unit 101: Science and environment
 - [ ] Unit 102: Media and information
 - [ ] Unit 103: Arts and heritage
 - [ ] Unit 104: Philosophy and ideas
@@ -69,6 +66,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 101: Science and environment — climate science, biodiversity, energy; Baudelaire, L'Invitation au voyage
+- [x] Unit 100: Education and work — universities, careers, remote work, management; a performance review
+- [x] Unit 99: Politics and geopolitics — diplomacy, conflicts, organisations, treaties; an editorial
 - [x] Unit 98: Medicine and ethics — bioethics, public health, research; an ethics debate
 - [x] Unit 97: Law and justice — rights, trials, contracts, legal register; in court
 - [x] Unit 96: Economy and finance — data, crises, inflation, budgets; inflation explained
