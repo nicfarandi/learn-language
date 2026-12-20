@@ -18,9 +18,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **B2** (Stage 6)
 
-- [ ] Unit 65: Present participle
-- [ ] Unit 66: Nouns from verbs
-- [ ] Unit 67: Conditions
 - [ ] Unit 68: Concession
 - [ ] Unit 69: Building an argument
 - [ ] Unit 70: Registers
@@ -103,6 +100,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 67: Conditions — au cas où, à condition que, pourvu que, insurance; renting a flat
+- [x] Unit 66: Nouns from verbs — nominalisation, headlines, notes, reports; front page
+- [x] Unit 65: Present participle — forms, fatiguant/fatigant, ayant fini; job ads
 - [x] Unit 64: Highlighting — c'est… qui/que, ce qui…, c'est, ce dont; TV debate
 - [x] Unit 63: Agreement — agreement with avoir, pronominal verbs, traps; a formal letter
 - [x] Unit 62: Which, to which — lequel, auquel, duquel; company profile of Cycles Ravel

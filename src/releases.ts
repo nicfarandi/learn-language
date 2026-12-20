@@ -3,6 +3,15 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.23.0',
+    released: '2026-12-21 02:10',
+    title: "B2: units 65–67",
+    notes: [
+      "The present participle, nouns made from verbs, and conditions (au cas où, à condition que, pourvu que).",
+      "Read job ads, the front page of the local paper, and visit a flat to rent with Noisette.",
+    ],
+  },
+  {
     version: '0.22.0',
     released: '2026-12-21 02:00',
     title: "B2: units 62–64",

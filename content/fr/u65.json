@@ -1,0 +1,1931 @@
+{
+  "id": "u65",
+  "number": 65,
+  "title": "Present participle",
+  "summary": "Use the present participle in written French (les personnes souhaitant s'inscrire), tell it from the verbal adjective (fatiguant or fatigant?), say what came first with ayant fini, and read the job ads in L'Écho.",
+  "canDo": [
+    "I can form the present participle and use it in notices and formal writing instead of qui + verb.",
+    "I can tell a participle (never changes) from a verbal adjective (agrees), and spell pairs like fatiguant / fatigant and négligeant / négligent.",
+    "I can use ayant or étant + past participle to say that one action came first, and describe a career path.",
+    "I can read a French job ad and find the contract, the hours, the pay and what is required."
+  ],
+  "lessons": [
+    {
+      "id": "u65-l1",
+      "title": "Forms",
+      "goal": "I can form the present participle and use it in written French instead of qui + verb.",
+      "notes": [
+        {
+          "id": "u65-l1-n1",
+          "title": "The present participle: the gérondif without en",
+          "body": "You met the form in unit 46: take the **nous** form, drop **-ons**, add **-ant**: *nous finissons* → *finissant*. Without *en* in front, it is the **present participle**. It **never changes**: no -e, no -s. Only three are irregular: *être* → **étant**, *avoir* → **ayant**, *savoir* → **sachant**.",
+          "examples": [
+            {
+              "fr": "Les personnes souhaitant s'inscrire doivent remplir ce formulaire.",
+              "en": "People wishing to register must fill in this form."
+            },
+            {
+              "fr": "La mairie cherche un agent sachant parler anglais.",
+              "en": "The town hall is looking for an officer who can speak English."
+            },
+            {
+              "fr": "Les usagers ayant un abonnement passent par l'entrée B.",
+              "en": "Users who have a season ticket go through entrance B."
+            }
+          ],
+          "more": "Verbs in -ger and -cer keep the sound, as in the nous form: nous mangeons → mangeant, nous commençons → commençant."
+        },
+        {
+          "id": "u65-l1-n2",
+          "title": "Instead of qui + verb, in writing",
+          "body": "In notices, letters and ads, the participle replaces **qui** + verb: *les riverains qui habitent rue des Lilas* → *les riverains **habitant** rue des Lilas*. It sounds formal, so in conversation keep **qui**: *les gens qui habitent ici*.",
+          "examples": [
+            {
+              "fr": "Les riverains habitant rue des Lilas sont invités à la réunion.",
+              "en": "Residents living on rue des Lilas are invited to the meeting."
+            },
+            {
+              "fr": "Les dossiers arrivant après le 30 juin seront traités ultérieurement.",
+              "en": "Files arriving after 30 June will be dealt with at a later date."
+            },
+            {
+              "fr": "Il y a un panneau indiquant les nouveaux horaires.",
+              "en": "There is a sign showing the new opening hours."
+            }
+          ]
+        },
+        {
+          "id": "u65-l1-n3",
+          "title": "At the start: a reason",
+          "body": "At the start of a sentence, a participle often gives the **reason** for what follows: *Étant malade, il n'est pas venu* = since he was ill, he didn't come. It can even have its own subject, in formal French: *La mairie étant fermée, …* = as the town hall is closed, …",
+          "examples": [
+            {
+              "fr": "Étant en retard, Hugo a pris un taxi.",
+              "en": "Being late, Hugo took a taxi."
+            },
+            {
+              "fr": "La mairie étant fermée le samedi, les démarches se font en ligne.",
+              "en": "As the town hall is closed on Saturdays, the procedures are done online."
+            },
+            {
+              "fr": "Ne sachant pas quoi répondre, Léa a souri.",
+              "en": "Not knowing what to answer, Léa smiled."
+            }
+          ],
+          "more": "Gérondif or participle? En sortant (while / by going out) always goes with the subject of the main verb. Sortant without en can describe another person: j'ai vu Hugo sortant de la banque = I saw Hugo (as he was) coming out of the bank."
+        }
+      ],
+      "words": [
+        {
+          "id": "u65-l1-w1",
+          "fr": "muni(e) de",
+          "en": "carrying, with (a document)",
+          "tip": "Présentez-vous muni d'une pièce d'identité."
+        },
+        {
+          "id": "u65-l1-w2",
+          "fr": "se munir de",
+          "en": "to bring, to take along (formal)",
+          "tip": "Munissez-vous de votre carte."
+        },
+        {
+          "id": "u65-l1-w3",
+          "fr": "fournir",
+          "en": "to provide, to supply",
+          "tip": "Like finir: nous fournissons, fournissant."
+        },
+        {
+          "id": "u65-l1-w4",
+          "fr": "l'intéressé(e)",
+          "en": "the person concerned",
+          "tip": "In official letters: l'intéressée doit signer."
+        },
+        {
+          "id": "u65-l1-w5",
+          "fr": "le demandeur / la demandeuse",
+          "en": "applicant (for a document, for help)",
+          "tip": "Le demandeur d'emploi = jobseeker."
+        },
+        {
+          "id": "u65-l1-w6",
+          "fr": "ci-dessous",
+          "en": "below (in a text)",
+          "tip": "Les horaires figurent ci-dessous."
+        },
+        {
+          "id": "u65-l1-w7",
+          "fr": "ci-dessus",
+          "en": "above (in a text)",
+          "tip": "Voir l'adresse ci-dessus."
+        },
+        {
+          "id": "u65-l1-w8",
+          "fr": "ultérieurement",
+          "en": "at a later date",
+          "tip": "Formal for plus tard."
+        },
+        {
+          "id": "u65-l1-w9",
+          "fr": "en vigueur",
+          "en": "in force, current (a rule, a price)",
+          "tip": "Le tarif en vigueur."
+        },
+        {
+          "id": "u65-l1-w10",
+          "fr": "au préalable",
+          "en": "beforehand, first",
+          "tip": "Prenez rendez-vous au préalable."
+        },
+        {
+          "id": "u65-l1-w11",
+          "fr": "dûment",
+          "en": "duly, properly",
+          "tip": "Mind the û: un formulaire dûment rempli."
+        },
+        {
+          "id": "u65-l1-w12",
+          "fr": "désireux / désireuse de",
+          "en": "wishing to, keen to (formal)",
+          "tip": "Les personnes désireuses de participer…"
+        },
+        {
+          "id": "u65-l1-w13",
+          "fr": "manquant(e)",
+          "en": "missing",
+          "tip": "Une pièce manquante = a missing document or part."
+        },
+        {
+          "id": "u65-l1-w14",
+          "fr": "concerné(e)",
+          "en": "concerned, affected",
+          "tip": "Les habitants concernés."
+        },
+        {
+          "id": "u65-l1-w15",
+          "fr": "le panneau d'affichage",
+          "en": "noticeboard",
+          "tip": "Les avis sont sur le panneau d'affichage."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u65-l1-s1",
+          "fr": "Les personnes souhaitant s'inscrire doivent se présenter au guichet.",
+          "en": "People wishing to register must go to the counter.",
+          "note": "u65-l1-n1"
+        },
+        {
+          "id": "u65-l1-s2",
+          "fr": "La mairie cherche un agent sachant parler anglais.",
+          "en": "The town hall is looking for an officer who can speak English.",
+          "note": "u65-l1-n1"
+        },
+        {
+          "id": "u65-l1-s3",
+          "fr": "Les usagers ayant un abonnement passent par l'entrée B.",
+          "en": "Users who have a season ticket go through entrance B.",
+          "note": "u65-l1-n1"
+        },
+        {
+          "id": "u65-l1-s4",
+          "fr": "Les riverains habitant rue des Lilas sont invités à la réunion.",
+          "en": "Residents living on rue des Lilas are invited to the meeting.",
+          "note": "u65-l1-n2"
+        },
+        {
+          "id": "u65-l1-s5",
+          "fr": "Les dossiers arrivant après le 30 juin seront traités ultérieurement.",
+          "en": "Files arriving after 30 June will be dealt with at a later date.",
+          "note": "u65-l1-n2"
+        },
+        {
+          "id": "u65-l1-s6",
+          "fr": "Toute pièce manquante retardera le traitement de votre demande.",
+          "en": "Any missing document will delay the processing of your application."
+        },
+        {
+          "id": "u65-l1-s7",
+          "fr": "Étant en retard, Hugo a pris un taxi.",
+          "en": "Being late, Hugo took a taxi.",
+          "note": "u65-l1-n3"
+        },
+        {
+          "id": "u65-l1-s8",
+          "fr": "La mairie étant fermée le samedi, les démarches se font en ligne.",
+          "en": "As the town hall is closed on Saturdays, the procedures are done online.",
+          "note": "u65-l1-n3"
+        },
+        {
+          "id": "u65-l1-s9",
+          "fr": "Ne sachant pas quoi répondre, Léa a souri.",
+          "en": "Not knowing what to answer, Léa smiled.",
+          "note": "u65-l1-n3"
+        },
+        {
+          "id": "u65-l1-s10",
+          "fr": "Veuillez vous munir d'une pièce d'identité.",
+          "en": "Please bring an identity document."
+        },
+        {
+          "id": "u65-l1-s11",
+          "fr": "L'intéressée doit fournir au préalable un formulaire dûment rempli.",
+          "en": "The person concerned must first provide a duly completed form."
+        },
+        {
+          "id": "u65-l1-s12",
+          "fr": "Les personnes désireuses de participer trouveront les horaires ci-dessous.",
+          "en": "People wishing to take part will find the times below."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u65-l1-g1",
+          "prompt": "On cherche un vendeur ___ parler anglais.",
+          "en": "We're looking for a salesperson who can speak English.",
+          "answer": "sachant",
+          "options": [
+            "sachant",
+            "savant",
+            "sachante"
+          ],
+          "why": "u65-l1-n1"
+        },
+        {
+          "id": "u65-l1-g2",
+          "prompt": "Les personnes ___ s'inscrire doivent remplir ce formulaire.",
+          "en": "People wishing to register must fill in this form.",
+          "answer": "souhaitant",
+          "options": [
+            "souhaitant",
+            "souhaitantes",
+            "souhaitent"
+          ],
+          "why": "u65-l1-n1"
+        },
+        {
+          "id": "u65-l1-g3",
+          "prompt": "Les usagers ___ un abonnement passent par l'entrée B.",
+          "en": "Users who have a season ticket go through entrance B.",
+          "answer": "ayant",
+          "options": [
+            "ayant",
+            "avant",
+            "aient"
+          ],
+          "why": "u65-l1-n1"
+        },
+        {
+          "id": "u65-l1-g4",
+          "prompt": "Les dossiers ___ après le 30 juin seront traités ultérieurement.",
+          "en": "Files arriving after 30 June will be dealt with later.",
+          "answer": "arrivant",
+          "options": [
+            "arrivant",
+            "arrivants",
+            "arrivent"
+          ],
+          "why": "u65-l1-n2"
+        },
+        {
+          "id": "u65-l1-g5",
+          "prompt": "___ en retard, Hugo a pris un taxi.",
+          "en": "Being late, Hugo took a taxi.",
+          "answer": "Étant",
+          "options": [
+            "Étant",
+            "Été",
+            "Être"
+          ],
+          "why": "u65-l1-n3"
+        },
+        {
+          "id": "u65-l1-g6",
+          "prompt": "Ne ___ pas quoi répondre, Léa a souri.",
+          "en": "Not knowing what to answer, Léa smiled.",
+          "answer": "sachant",
+          "options": [
+            "sachant",
+            "savant",
+            "sait"
+          ],
+          "why": "u65-l1-n3"
+        },
+        {
+          "id": "u65-l1-g7",
+          "prompt": "Veuillez vous ___ d'une pièce d'identité.",
+          "en": "Please bring an identity document.",
+          "answer": "munir",
+          "options": [
+            "munir",
+            "muni",
+            "munissant"
+          ],
+          "why": "u65-l1-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u65-l1-v1",
+          "kind": "table",
+          "title": "From the nous form to the participle",
+          "caption": "Drop -ons, add -ant. Add en in front and you have the gérondif.",
+          "head": [
+            "Infinitive",
+            "Nous form",
+            "Participle",
+            "Gérondif"
+          ],
+          "rows": [
+            [
+              "habiter",
+              "nous habitons",
+              "habitant",
+              "en habitant"
+            ],
+            [
+              "finir",
+              "nous finissons",
+              "finissant",
+              "en finissant"
+            ],
+            [
+              "prendre",
+              "nous prenons",
+              "prenant",
+              "en prenant"
+            ],
+            [
+              "commencer",
+              "nous commençons",
+              "commençant",
+              "en commençant"
+            ],
+            [
+              "être",
+              "nous sommes",
+              "étant",
+              "en étant"
+            ],
+            [
+              "avoir",
+              "nous avons",
+              "ayant",
+              "en ayant"
+            ],
+            [
+              "savoir",
+              "nous savons",
+              "sachant",
+              "en sachant"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u65-l1-r1",
+          "kind": "letter",
+          "title": "Avis aux riverains",
+          "source": "Written for the course",
+          "intro": "A notice from the town hall, pinned up in rue des Lilas. Official notices love present participles: find six of them.",
+          "lines": [
+            {
+              "fr": "Mairie de Vallonsec : avis aux riverains de la rue des Lilas.",
+              "en": "Vallonsec town hall: notice to the residents of rue des Lilas."
+            },
+            {
+              "fr": "Des travaux de rénovation auront lieu du 3 au 14 juin.",
+              "en": "Renovation work will take place from 3 to 14 June."
+            },
+            {
+              "fr": "Les riverains souhaitant garer leur voiture pendant les travaux pourront utiliser le parking de la salle polyvalente.",
+              "en": "Residents wishing to park their car during the work may use the community hall car park."
+            },
+            {
+              "fr": "Les personnes ayant besoin d'un accès en voiture, pour des soins à domicile par exemple, sont priées de contacter la mairie au préalable.",
+              "en": "People needing car access, for home care for example, are asked to contact the town hall beforehand."
+            },
+            {
+              "fr": "Les demandes arrivant après le 31 mai seront traitées ultérieurement.",
+              "en": "Requests arriving after 31 May will be dealt with at a later date."
+            },
+            {
+              "fr": "Tout véhicule stationnant devant le chantier sera enlevé.",
+              "en": "Any vehicle parked in front of the building site will be towed away."
+            },
+            {
+              "fr": "Les horaires des travaux figurent ci-dessous et sur le panneau d'affichage de la mairie : du lundi au vendredi, de 8 h à 17 h.",
+              "en": "The working hours are given below and on the town hall noticeboard: Monday to Friday, 8 am to 5 pm."
+            },
+            {
+              "fr": "Le maire, remerciant les habitants concernés de leur patience, reste à leur disposition.",
+              "en": "The mayor, thanking the residents concerned for their patience, remains at their disposal."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where can residents park during the work?",
+              "options": [
+                "In the community hall car park",
+                "In front of the building site",
+                "In the town hall courtyard"
+              ],
+              "answer": "In the community hall car park"
+            },
+            {
+              "q": "What must people who need car access do?",
+              "options": [
+                "Contact the town hall beforehand",
+                "Leave their car in the street",
+                "Wait until 14 June"
+              ],
+              "answer": "Contact the town hall beforehand"
+            },
+            {
+              "q": "What happens to requests arriving after 31 May?",
+              "options": [
+                "They are dealt with later",
+                "They are refused",
+                "They are dealt with first"
+              ],
+              "answer": "They are dealt with later"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u65-l2",
+      "title": "Fatiguant or fatigant?",
+      "goal": "I can tell the participle (it never changes) from the verbal adjective (it agrees, and is sometimes spelt differently).",
+      "notes": [
+        {
+          "id": "u65-l2-n1",
+          "title": "Participle or adjective?",
+          "body": "The same -ant word can be two things. As a **participle** it shows an action, often with an object after it, and **never agrees**: *des clients **exigeant** un remboursement*. As a **verbal adjective** it describes a quality and **agrees** like any adjective: *des clients très **exigeants***. Test: if you can put *très* in front, it is an adjective.",
+          "examples": [
+            {
+              "fr": "Ce sont des clients très exigeants.",
+              "en": "They are very demanding customers."
+            },
+            {
+              "fr": "Les clients exigeant un remboursement doivent garder leur ticket.",
+              "en": "Customers demanding a refund must keep their receipt."
+            },
+            {
+              "fr": "Minou n'est pas un chat très obéissant.",
+              "en": "Minou isn't a very obedient cat."
+            }
+          ]
+        },
+        {
+          "id": "u65-l2-n2",
+          "title": "-guant / -gant, -quant / -cant",
+          "body": "A few adjectives are **spelt differently** from the participle. *Fatiguer* gives the participle **fatiguant** but the adjective **fatigant**. *Convaincre*: **convainquant** / **convaincant**. *Provoquer*: **provoquant** / **provocant**. The gérondif uses the participle: *en convainquant*.",
+          "examples": [
+            {
+              "fr": "Ce travail de nuit est très fatigant.",
+              "en": "This night work is very tiring."
+            },
+            {
+              "fr": "C'est en convainquant le jury qu'elle a obtenu le poste.",
+              "en": "It's by convincing the panel that she got the job."
+            },
+            {
+              "fr": "Sa remarque provocante a choqué tout le monde.",
+              "en": "Her provocative remark shocked everyone."
+            }
+          ],
+          "more": "Same pattern: naviguer → naviguant / navigant (le personnel navigant = cabin crew); intriguer → intriguant / intrigant; suffoquer → suffoquant / suffocant."
+        },
+        {
+          "id": "u65-l2-n3",
+          "title": "-ant / -ent",
+          "body": "Some adjectives end in **-ent** where the participle ends in **-ant**: *négliger* → **négligeant** / **négligent**; *précéder* → **précédant** / **précédent**; *exceller* → **excellant** / **excellent**; *influer* → **influant** / **influent**; *équivaloir* → **équivalant** / **équivalent**. Nouns take the adjective's spelling: *un adhérent*, *un président* (but *adhérant*, *présidant*).",
+          "examples": [
+            {
+              "fr": "Négligeant les consignes, l'apprenti a abîmé la machine.",
+              "en": "Ignoring the instructions, the apprentice damaged the machine."
+            },
+            {
+              "fr": "Un employé négligent peut coûter cher à l'entreprise.",
+              "en": "A careless employee can cost the company a lot."
+            },
+            {
+              "fr": "La semaine précédant l'examen, Léa a beaucoup révisé.",
+              "en": "In the week before the exam, Léa revised a lot."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u65-l2-w1",
+          "fr": "fatigant(e)",
+          "en": "tiring",
+          "tip": "No u: fatigant. The participle is fatiguant."
+        },
+        {
+          "id": "u65-l2-w2",
+          "fr": "épuisant(e)",
+          "en": "exhausting",
+          "tip": "Stronger than fatigant."
+        },
+        {
+          "id": "u65-l2-w3",
+          "fr": "exigeant(e)",
+          "en": "demanding",
+          "tip": "Un patron exigeant."
+        },
+        {
+          "id": "u65-l2-w4",
+          "fr": "convaincant(e)",
+          "en": "convincing",
+          "tip": "No qu: convaincant. The participle is convainquant."
+        },
+        {
+          "id": "u65-l2-w5",
+          "fr": "provocant(e)",
+          "en": "provocative",
+          "tip": "No qu: provocant. The participle is provoquant."
+        },
+        {
+          "id": "u65-l2-w6",
+          "fr": "négligent(e)",
+          "en": "careless, negligent",
+          "tip": "Ends in -ent. The participle is négligeant."
+        },
+        {
+          "id": "u65-l2-w7",
+          "fr": "excellent(e)",
+          "en": "excellent",
+          "tip": "Ends in -ent. The participle is excellant."
+        },
+        {
+          "id": "u65-l2-w8",
+          "fr": "influent(e)",
+          "en": "influential",
+          "tip": "Ends in -ent. The participle is influant."
+        },
+        {
+          "id": "u65-l2-w9",
+          "fr": "équivalent(e)",
+          "en": "equivalent",
+          "tip": "Un diplôme équivalent au bac."
+        },
+        {
+          "id": "u65-l2-w10",
+          "fr": "l'adhérent / l'adhérente",
+          "en": "member (of a club, an association)",
+          "tip": "Les adhérents de l'association."
+        },
+        {
+          "id": "u65-l2-w11",
+          "fr": "encourageant(e)",
+          "en": "encouraging",
+          "tip": "Keeps the e: encourageant."
+        },
+        {
+          "id": "u65-l2-w12",
+          "fr": "gênant(e)",
+          "en": "embarrassing, awkward",
+          "tip": "Une situation gênante."
+        },
+        {
+          "id": "u65-l2-w13",
+          "fr": "énervant(e)",
+          "en": "annoying",
+          "tip": "Ça m'énerve → c'est énervant."
+        },
+        {
+          "id": "u65-l2-w14",
+          "fr": "obéissant(e)",
+          "en": "obedient",
+          "tip": "From obéir: nous obéissons."
+        },
+        {
+          "id": "u65-l2-w15",
+          "fr": "le personnel navigant",
+          "en": "cabin crew",
+          "tip": "From naviguer, spelt without u."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u65-l2-s1",
+          "fr": "Ce travail de nuit est très fatigant.",
+          "en": "This night work is very tiring.",
+          "note": "u65-l2-n2"
+        },
+        {
+          "id": "u65-l2-s2",
+          "fr": "Son argument était convaincant, et le jury l'a écoutée.",
+          "en": "Her argument was convincing, and the panel listened to her.",
+          "note": "u65-l2-n2"
+        },
+        {
+          "id": "u65-l2-s3",
+          "fr": "C'est en convainquant le jury qu'elle a obtenu le poste.",
+          "en": "It's by convincing the panel that she got the job.",
+          "note": "u65-l2-n2"
+        },
+        {
+          "id": "u65-l2-s4",
+          "fr": "Les clients exigeant un remboursement doivent garder leur ticket.",
+          "en": "Customers demanding a refund must keep their receipt.",
+          "note": "u65-l2-n1"
+        },
+        {
+          "id": "u65-l2-s5",
+          "fr": "Minou n'est pas un chat très obéissant.",
+          "en": "Minou isn't a very obedient cat.",
+          "note": "u65-l2-n1"
+        },
+        {
+          "id": "u65-l2-s6",
+          "fr": "Ces longues réunions sont épuisantes et un peu énervantes.",
+          "en": "These long meetings are exhausting and a bit annoying.",
+          "note": "u65-l2-n1"
+        },
+        {
+          "id": "u65-l2-s7",
+          "fr": "Un employé négligent peut coûter cher à l'entreprise.",
+          "en": "A careless employee can cost the company a lot.",
+          "note": "u65-l2-n3"
+        },
+        {
+          "id": "u65-l2-s8",
+          "fr": "La semaine précédant l'examen, Léa a beaucoup révisé.",
+          "en": "In the week before the exam, Léa revised a lot.",
+          "note": "u65-l2-n3"
+        },
+        {
+          "id": "u65-l2-s9",
+          "fr": "Les adhérents du club ont reçu des nouvelles encourageantes.",
+          "en": "The club members received encouraging news.",
+          "note": "u65-l2-n1"
+        },
+        {
+          "id": "u65-l2-s10",
+          "fr": "Il faut un diplôme équivalent au bac pour ce poste.",
+          "en": "You need a qualification equivalent to the bac for this job."
+        },
+        {
+          "id": "u65-l2-s11",
+          "fr": "Le personnel navigant a été excellent pendant tout le vol.",
+          "en": "The cabin crew were excellent throughout the flight."
+        },
+        {
+          "id": "u65-l2-s12",
+          "fr": "Quelle situation gênante : j'avais oublié son prénom !",
+          "en": "What an awkward situation: I'd forgotten her first name!"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u65-l2-g1",
+          "prompt": "Ce travail de nuit est très ___.",
+          "en": "This night work is very tiring.",
+          "answer": "fatigant",
+          "options": [
+            "fatigant",
+            "fatiguant",
+            "fatigante"
+          ],
+          "why": "u65-l2-n2"
+        },
+        {
+          "id": "u65-l2-g2",
+          "prompt": "C'est en ___ le jury qu'elle a obtenu le poste.",
+          "en": "It's by convincing the panel that she got the job.",
+          "answer": "convainquant",
+          "options": [
+            "convainquant",
+            "convaincant",
+            "convaincante"
+          ],
+          "why": "u65-l2-n2"
+        },
+        {
+          "id": "u65-l2-g3",
+          "prompt": "Sa remarque ___ a choqué tout le monde.",
+          "en": "Her provocative remark shocked everyone.",
+          "answer": "provocante",
+          "options": [
+            "provocante",
+            "provoquante",
+            "provocant"
+          ],
+          "why": "u65-l2-n2"
+        },
+        {
+          "id": "u65-l2-g4",
+          "prompt": "Ce sont des clients très ___.",
+          "en": "They are very demanding customers.",
+          "answer": "exigeants",
+          "options": [
+            "exigeants",
+            "exigeant",
+            "exigeantes"
+          ],
+          "why": "u65-l2-n1"
+        },
+        {
+          "id": "u65-l2-g5",
+          "prompt": "Les clients ___ un remboursement doivent garder leur ticket.",
+          "en": "Customers demanding a refund must keep their receipt.",
+          "answer": "exigeant",
+          "options": [
+            "exigeant",
+            "exigeants",
+            "exigeantes"
+          ],
+          "why": "u65-l2-n1"
+        },
+        {
+          "id": "u65-l2-g6",
+          "prompt": "La semaine ___ l'examen, Léa a beaucoup révisé.",
+          "en": "In the week before the exam, Léa revised a lot.",
+          "answer": "précédant",
+          "options": [
+            "précédant",
+            "précédent",
+            "précédente"
+          ],
+          "why": "u65-l2-n3"
+        },
+        {
+          "id": "u65-l2-g7",
+          "prompt": "Un employé ___ peut coûter cher à l'entreprise.",
+          "en": "A careless employee can cost the company a lot.",
+          "answer": "négligent",
+          "options": [
+            "négligent",
+            "négligeant",
+            "négligente"
+          ],
+          "why": "u65-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u65-l2-v1",
+          "kind": "table",
+          "title": "Participle or adjective: when the spelling changes",
+          "caption": "The participle never changes. The adjective agrees: fatigant, fatigante, fatigants, fatigantes.",
+          "head": [
+            "Verb",
+            "Participle (action)",
+            "Adjective (quality)"
+          ],
+          "rows": [
+            [
+              "fatiguer",
+              "fatiguant",
+              "fatigant(e)"
+            ],
+            [
+              "naviguer",
+              "naviguant",
+              "navigant(e)"
+            ],
+            [
+              "convaincre",
+              "convainquant",
+              "convaincant(e)"
+            ],
+            [
+              "provoquer",
+              "provoquant",
+              "provocant(e)"
+            ],
+            [
+              "négliger",
+              "négligeant",
+              "négligent(e)"
+            ],
+            [
+              "précéder",
+              "précédant",
+              "précédent(e)"
+            ],
+            [
+              "exceller",
+              "excellant",
+              "excellent(e)"
+            ],
+            [
+              "équivaloir",
+              "équivalant",
+              "équivalent(e)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u65-l3",
+      "title": "Ayant fini",
+      "goal": "I can say that one action was finished before another with ayant or étant + past participle, and talk about a career path.",
+      "notes": [
+        {
+          "id": "u65-l3-n1",
+          "title": "Ayant fini, étant parti: the action came first",
+          "body": "**Ayant** + past participle shows that an action was **finished before** the main one: *Ayant fini son travail, Basile est rentré* = having finished his work, Basile went home. Verbs that take *être* in the passé composé use **étant**, and the participle agrees with the subject: *Étant arrivée en avance, Léa a attendu*. For the negative, wrap *ayant*: *n'ayant pas reçu*.",
+          "examples": [
+            {
+              "fr": "Ayant terminé ses études, Plume a cherché un emploi.",
+              "en": "Having finished her studies, Plume looked for a job."
+            },
+            {
+              "fr": "Étant partis tôt, ils sont arrivés à l'heure.",
+              "en": "Having left early, they arrived on time."
+            },
+            {
+              "fr": "N'ayant pas reçu de réponse, Hugo a rappelé l'entreprise.",
+              "en": "Not having had an answer, Hugo called the company back."
+            }
+          ]
+        },
+        {
+          "id": "u65-l3-n2",
+          "title": "Dropping étant",
+          "body": "With *être* verbs and the passive, **étant** is usually dropped and the past participle stands alone at the start of the sentence. It still **agrees** with the subject: *Arrivée à Lyon, elle a trouvé un studio*. It is very common in biographies and CVs.",
+          "examples": [
+            {
+              "fr": "Licencié en mars, il a créé sa propre entreprise.",
+              "en": "Made redundant in March, he set up his own business."
+            },
+            {
+              "fr": "Une fois embauchée, Capucine a suivi une formation.",
+              "en": "Once hired, Capucine did a training course."
+            },
+            {
+              "fr": "Diplômée en 1998, elle a d'abord travaillé en intérim.",
+              "en": "Having graduated in 1998, she first worked as a temp."
+            }
+          ],
+          "more": "The participle must refer to the subject of the main verb. « Ayant perdu ses clés, la porte est restée fermée » is wrong: the door didn't lose the keys. Say: Ayant perdu ses clés, Hugo n'a pas pu ouvrir la porte."
+        },
+        {
+          "id": "u65-l3-n3",
+          "title": "Talking about a career",
+          "body": "**Démissionner** is leaving your job yourself (*la démission*); **être licencié** is when the employer ends it (*le licenciement*). **Exercer** un métier = to work as; **occuper** un poste = to hold a position. **L'ancienneté** is the number of years in the same company.",
+          "examples": [
+            {
+              "fr": "Elle a donné sa démission à son supérieur hiérarchique.",
+              "en": "She handed in her resignation to her line manager."
+            },
+            {
+              "fr": "Après dix ans d'ancienneté, il est devenu cadre.",
+              "en": "After ten years with the company, he became a manager."
+            },
+            {
+              "fr": "Il exerce le métier d'infirmier depuis quinze ans.",
+              "en": "He has worked as a nurse for fifteen years."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u65-l3-w1",
+          "fr": "démissionner",
+          "en": "to resign, to quit",
+          "tip": "Il a démissionné en janvier."
+        },
+        {
+          "id": "u65-l3-w2",
+          "fr": "la démission",
+          "en": "resignation",
+          "tip": "Donner sa démission = to hand in one's notice."
+        },
+        {
+          "id": "u65-l3-w3",
+          "fr": "licencier",
+          "en": "to dismiss, to make redundant",
+          "tip": "Être licencié = to be laid off."
+        },
+        {
+          "id": "u65-l3-w4",
+          "fr": "le licenciement",
+          "en": "dismissal, redundancy",
+          "tip": "Un licenciement économique = redundancy for economic reasons."
+        },
+        {
+          "id": "u65-l3-w5",
+          "fr": "l'ancienneté",
+          "en": "seniority, length of service",
+          "tip": "Feminine: une longue ancienneté."
+        },
+        {
+          "id": "u65-l3-w6",
+          "fr": "le bilan de compétences",
+          "en": "skills assessment (for a career change)",
+          "tip": "A review of what you can do and want to do."
+        },
+        {
+          "id": "u65-l3-w7",
+          "fr": "l'intérim",
+          "en": "temping, temporary work",
+          "tip": "Travailler en intérim. Masculine."
+        },
+        {
+          "id": "u65-l3-w8",
+          "fr": "gravir les échelons",
+          "en": "to climb the ladder (at work)",
+          "tip": "Un échelon = a rung, a grade."
+        },
+        {
+          "id": "u65-l3-w9",
+          "fr": "le tremplin",
+          "en": "springboard",
+          "tip": "Ce stage a été un tremplin."
+        },
+        {
+          "id": "u65-l3-w10",
+          "fr": "le cursus",
+          "en": "course of study, academic path",
+          "tip": "Pronounce the final s."
+        },
+        {
+          "id": "u65-l3-w11",
+          "fr": "le chômeur / la chômeuse",
+          "en": "unemployed person",
+          "tip": "From le chômage."
+        },
+        {
+          "id": "u65-l3-w12",
+          "fr": "le secteur",
+          "en": "sector, field",
+          "tip": "Le secteur de la santé."
+        },
+        {
+          "id": "u65-l3-w13",
+          "fr": "exercer",
+          "en": "to practise, to work as (a profession)",
+          "tip": "Exercer le métier de médecin."
+        },
+        {
+          "id": "u65-l3-w14",
+          "fr": "occuper un poste",
+          "en": "to hold a position",
+          "tip": "Elle occupe ce poste depuis 2018."
+        },
+        {
+          "id": "u65-l3-w15",
+          "fr": "la mutation",
+          "en": "transfer (to another post or town)",
+          "tip": "Demander sa mutation. Être muté(e) = to be transferred."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u65-l3-s1",
+          "fr": "Ayant terminé ses études, Plume a cherché un emploi.",
+          "en": "Having finished her studies, Plume looked for a job.",
+          "note": "u65-l3-n1"
+        },
+        {
+          "id": "u65-l3-s2",
+          "fr": "Ayant démissionné en janvier, il cherche maintenant un poste de cadre.",
+          "en": "Having resigned in January, he is now looking for a management job.",
+          "note": "u65-l3-n1"
+        },
+        {
+          "id": "u65-l3-s3",
+          "fr": "Ayant déjà occupé ce poste, elle connaissait bien le logiciel.",
+          "en": "Having held this position before, she knew the software well.",
+          "note": "u65-l3-n1"
+        },
+        {
+          "id": "u65-l3-s4",
+          "fr": "Licencié en mars, il a créé sa propre entreprise.",
+          "en": "Made redundant in March, he set up his own business.",
+          "note": "u65-l3-n2"
+        },
+        {
+          "id": "u65-l3-s5",
+          "fr": "Une fois embauchée, Capucine a suivi une formation.",
+          "en": "Once hired, Capucine did a training course.",
+          "note": "u65-l3-n2"
+        },
+        {
+          "id": "u65-l3-s6",
+          "fr": "Elle a donné sa démission à son supérieur hiérarchique.",
+          "en": "She handed in her resignation to her line manager.",
+          "note": "u65-l3-n3"
+        },
+        {
+          "id": "u65-l3-s7",
+          "fr": "Il exerce le métier d'infirmier depuis quinze ans.",
+          "en": "He has worked as a nurse for fifteen years.",
+          "note": "u65-l3-n3"
+        },
+        {
+          "id": "u65-l3-s8",
+          "fr": "Son premier stage a été un vrai tremplin pour sa carrière.",
+          "en": "Her first internship was a real springboard for her career."
+        },
+        {
+          "id": "u65-l3-s9",
+          "fr": "Ayant obtenu sa mutation, elle s'est installée à Vallonsec.",
+          "en": "Having got her transfer, she settled in Vallonsec.",
+          "note": "u65-l3-n1"
+        },
+        {
+          "id": "u65-l3-s10",
+          "fr": "Elle a gravi les échelons un à un, jusqu'au poste de directrice.",
+          "en": "She climbed the ladder rung by rung, up to the director's job."
+        },
+        {
+          "id": "u65-l3-s11",
+          "fr": "Dans ce secteur, beaucoup de chômeurs retrouvent un emploi grâce à l'intérim.",
+          "en": "In this sector, many unemployed people find work again through temping."
+        },
+        {
+          "id": "u65-l3-s12",
+          "fr": "Avant de se reconvertir, il a fait un bilan de compétences.",
+          "en": "Before changing career, he did a skills assessment."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u65-l3-g1",
+          "prompt": "___ terminé ses études, Plume a cherché un emploi.",
+          "en": "Having finished her studies, Plume looked for a job.",
+          "answer": "Ayant",
+          "options": [
+            "Ayant",
+            "Étant",
+            "Avant"
+          ],
+          "why": "u65-l3-n1"
+        },
+        {
+          "id": "u65-l3-g2",
+          "prompt": "___ partis tôt, ils sont arrivés à l'heure.",
+          "en": "Having left early, they arrived on time.",
+          "answer": "Étant",
+          "options": [
+            "Étant",
+            "Ayant",
+            "Été"
+          ],
+          "why": "u65-l3-n1"
+        },
+        {
+          "id": "u65-l3-g3",
+          "prompt": "Étant ___ en avance, Léa a attendu au café.",
+          "en": "Having arrived early, Léa waited in the café.",
+          "answer": "arrivée",
+          "options": [
+            "arrivée",
+            "arrivé",
+            "arrivant"
+          ],
+          "why": "u65-l3-n1"
+        },
+        {
+          "id": "u65-l3-g4",
+          "prompt": "Ayant ___ en janvier, il cherche un nouveau poste.",
+          "en": "Having resigned in January, he is looking for a new job.",
+          "answer": "démissionné",
+          "options": [
+            "démissionné",
+            "démissionnant",
+            "démissionner"
+          ],
+          "why": "u65-l3-n1"
+        },
+        {
+          "id": "u65-l3-g5",
+          "prompt": "___ en mars, il a créé sa propre entreprise.",
+          "en": "Made redundant in March, he set up his own business.",
+          "answer": "Licencié",
+          "options": [
+            "Licencié",
+            "Licenciant",
+            "Licencier"
+          ],
+          "why": "u65-l3-n2"
+        },
+        {
+          "id": "u65-l3-g6",
+          "prompt": "Une fois ___, Capucine a suivi une formation.",
+          "en": "Once hired, Capucine did a training course.",
+          "answer": "embauchée",
+          "options": [
+            "embauchée",
+            "embauché",
+            "embauchant"
+          ],
+          "why": "u65-l3-n2"
+        },
+        {
+          "id": "u65-l3-g7",
+          "prompt": "Il ___ le métier d'infirmier depuis quinze ans.",
+          "en": "He has worked as a nurse for fifteen years.",
+          "answer": "exerce",
+          "options": [
+            "exerce",
+            "exercent",
+            "exercer"
+          ],
+          "why": "u65-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u65-l3-v1",
+          "kind": "timeline",
+          "title": "Madame Garnier's career",
+          "caption": "The director of the Vallonsec médiathèque, told the way a CV or a biography would tell it.",
+          "points": [
+            {
+              "label": "1998",
+              "fr": "Diplômée en lettres à Lyon, elle cherche un premier emploi.",
+              "en": "Having graduated in literature in Lyon, she looks for a first job."
+            },
+            {
+              "label": "1999–2004",
+              "fr": "Elle travaille en intérim dans plusieurs bibliothèques.",
+              "en": "She works as a temp in several libraries."
+            },
+            {
+              "label": "2004",
+              "fr": "Ayant fait ses preuves, elle obtient un CDI à Grenoble.",
+              "en": "Having proved herself, she gets a permanent contract in Grenoble."
+            },
+            {
+              "label": "2012",
+              "fr": "Elle devient cadre, responsable du secteur jeunesse.",
+              "en": "She becomes a manager, in charge of the children's section."
+            },
+            {
+              "label": "2018",
+              "fr": "Nommée à Vallonsec, elle dirige la médiathèque.",
+              "en": "Appointed to Vallonsec, she runs the médiathèque."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u65-l4",
+      "title": "Job ads",
+      "goal": "I can read a French job ad: its parts, its short phrases and what is required or only welcome.",
+      "notes": [
+        {
+          "id": "u65-l4-n1",
+          "title": "How a job ad is built",
+          "body": "A French ad usually has a title (*… recrute*, *recherche*), **le poste** and **les missions**, **le profil** (often with participles: *candidat maîtrisant l'anglais*), then the conditions: contract, pay, hours. Ads save space with nouns and past participles: *Poste **à pourvoir** immédiatement*, *Débutants acceptés*. **H/F** (homme / femme) after the job title shows the job is open to both: ads may not discriminate by sex.",
+          "examples": [
+            {
+              "fr": "Boulangerie recrute vendeur (H/F), débutant accepté.",
+              "en": "Bakery recruiting a sales assistant (M/F), beginner accepted."
+            },
+            {
+              "fr": "Poste à pourvoir dès le 1er mars.",
+              "en": "Position to be filled from 1 March."
+            },
+            {
+              "fr": "Nous recherchons un candidat maîtrisant l'anglais et sachant travailler en équipe.",
+              "en": "We're looking for a candidate with a good command of English who can work in a team."
+            }
+          ]
+        },
+        {
+          "id": "u65-l4-n2",
+          "title": "Exigé, souhaité, un plus",
+          "body": "**Exigé** means required: without it, don't apply. **Souhaité** and **apprécié** mean welcome but not essential, and **un plus** is a bonus. **Justifier de** means to show proof of: *justifier d'une expérience de deux ans*. Pay is often given **brut** (before deductions), and *brut* doesn't change after a sum: *2 000 euros brut*.",
+          "examples": [
+            {
+              "fr": "Permis B exigé, expérience souhaitée.",
+              "en": "Driving licence required, experience desirable."
+            },
+            {
+              "fr": "La maîtrise de l'espagnol serait un plus.",
+              "en": "A good command of Spanish would be a plus."
+            },
+            {
+              "fr": "Vous devez justifier d'une expérience de deux ans minimum.",
+              "en": "You must show at least two years' experience."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u65-l4-w1",
+          "fr": "la rémunération",
+          "en": "pay, salary (formal)",
+          "tip": "Rémunération selon expérience."
+        },
+        {
+          "id": "u65-l4-w2",
+          "fr": "à pourvoir",
+          "en": "to be filled (a job)",
+          "tip": "Un poste à pourvoir = a vacancy."
+        },
+        {
+          "id": "u65-l4-w3",
+          "fr": "la prise de poste",
+          "en": "start date (in a new job)",
+          "tip": "Prise de poste : dès que possible."
+        },
+        {
+          "id": "u65-l4-w4",
+          "fr": "maîtriser",
+          "en": "to master, to have a good command of",
+          "tip": "Maîtriser l'anglais, un logiciel."
+        },
+        {
+          "id": "u65-l4-w5",
+          "fr": "la maîtrise",
+          "en": "command, mastery",
+          "tip": "La maîtrise de l'anglais. Also: a former degree."
+        },
+        {
+          "id": "u65-l4-w6",
+          "fr": "justifier de",
+          "en": "to show proof of",
+          "tip": "Justifier d'une expérience."
+        },
+        {
+          "id": "u65-l4-w7",
+          "fr": "l'alternance",
+          "en": "work-study (school and company in turns)",
+          "tip": "Feminine. Une formation en alternance."
+        },
+        {
+          "id": "u65-l4-w8",
+          "fr": "débutant(e)",
+          "en": "beginner; beginning",
+          "tip": "Débutants acceptés."
+        },
+        {
+          "id": "u65-l4-w9",
+          "fr": "exigé(e)",
+          "en": "required",
+          "tip": "Permis B exigé."
+        },
+        {
+          "id": "u65-l4-w10",
+          "fr": "souhaité(e)",
+          "en": "desirable, preferred",
+          "tip": "Expérience souhaitée."
+        },
+        {
+          "id": "u65-l4-w11",
+          "fr": "polyvalent(e)",
+          "en": "versatile, able to do several jobs",
+          "tip": "Une employée polyvalente."
+        },
+        {
+          "id": "u65-l4-w12",
+          "fr": "les congés payés",
+          "en": "paid holiday",
+          "tip": "In France, five weeks a year by law."
+        },
+        {
+          "id": "u65-l4-w13",
+          "fr": "le ticket-restaurant",
+          "en": "meal voucher",
+          "tip": "Plural: des tickets-restaurant."
+        },
+        {
+          "id": "u65-l4-w14",
+          "fr": "brut(e)",
+          "en": "gross (before deductions)",
+          "tip": "The opposite is net: 1 500 euros net."
+        },
+        {
+          "id": "u65-l4-w15",
+          "fr": "les horaires décalés",
+          "en": "unsocial hours, shift hours",
+          "tip": "Nights, early mornings, weekends."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u65-l4-s1",
+          "fr": "Boulangerie recrute vendeur (H/F), débutant accepté.",
+          "en": "Bakery recruiting a sales assistant (M/F), beginner accepted.",
+          "note": "u65-l4-n1"
+        },
+        {
+          "id": "u65-l4-s2",
+          "fr": "Poste à pourvoir dès le 1er mars.",
+          "en": "Position to be filled from 1 March.",
+          "note": "u65-l4-n1"
+        },
+        {
+          "id": "u65-l4-s3",
+          "fr": "Nous recherchons un candidat maîtrisant l'anglais et sachant travailler en équipe.",
+          "en": "We're looking for a candidate with a good command of English who can work in a team.",
+          "note": "u65-l4-n1"
+        },
+        {
+          "id": "u65-l4-s4",
+          "fr": "Prise de poste : dès que possible.",
+          "en": "Start date: as soon as possible.",
+          "note": "u65-l4-n1"
+        },
+        {
+          "id": "u65-l4-s5",
+          "fr": "Permis B exigé, expérience souhaitée.",
+          "en": "Driving licence required, experience desirable.",
+          "note": "u65-l4-n2"
+        },
+        {
+          "id": "u65-l4-s6",
+          "fr": "La maîtrise de l'espagnol serait un plus.",
+          "en": "A good command of Spanish would be a plus.",
+          "note": "u65-l4-n2"
+        },
+        {
+          "id": "u65-l4-s7",
+          "fr": "Vous devez justifier d'une expérience de deux ans minimum.",
+          "en": "You must show at least two years' experience.",
+          "note": "u65-l4-n2"
+        },
+        {
+          "id": "u65-l4-s8",
+          "fr": "La rémunération est de 1 900 euros brut par mois.",
+          "en": "The pay is 1,900 euros gross a month.",
+          "note": "u65-l4-n2"
+        },
+        {
+          "id": "u65-l4-s9",
+          "fr": "Le poste comprend des horaires décalés, le soir et le week-end.",
+          "en": "The job involves unsocial hours, in the evening and at weekends."
+        },
+        {
+          "id": "u65-l4-s10",
+          "fr": "L'entreprise offre des tickets-restaurant et cinq semaines de congés payés.",
+          "en": "The company offers meal vouchers and five weeks' paid holiday."
+        },
+        {
+          "id": "u65-l4-s11",
+          "fr": "Elle prépare son diplôme en alternance : trois semaines en entreprise, une semaine à l'école.",
+          "en": "She's doing her diploma on a work-study basis: three weeks in the company, one at school."
+        },
+        {
+          "id": "u65-l4-s12",
+          "fr": "On cherche une personne polyvalente, capable de servir et de tenir la caisse.",
+          "en": "We're looking for a versatile person who can serve and work the till."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u65-l4-g1",
+          "prompt": "Poste ___ pourvoir dès le 1er mars.",
+          "en": "Position to be filled from 1 March.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "why": "u65-l4-n1"
+        },
+        {
+          "id": "u65-l4-g2",
+          "prompt": "Nous recherchons un candidat ___ l'anglais.",
+          "en": "We're looking for a candidate with a good command of English.",
+          "answer": "maîtrisant",
+          "options": [
+            "maîtrisant",
+            "maîtrisé",
+            "maîtrisante"
+          ],
+          "why": "u65-l4-n1"
+        },
+        {
+          "id": "u65-l4-g3",
+          "prompt": "Débutants ___.",
+          "en": "Beginners accepted.",
+          "answer": "acceptés",
+          "options": [
+            "acceptés",
+            "accepté",
+            "acceptant"
+          ],
+          "why": "u65-l4-n1"
+        },
+        {
+          "id": "u65-l4-g4",
+          "prompt": "Permis B ___.",
+          "en": "Driving licence required.",
+          "answer": "exigé",
+          "options": [
+            "exigé",
+            "exigés",
+            "exiger"
+          ],
+          "why": "u65-l4-n2"
+        },
+        {
+          "id": "u65-l4-g5",
+          "prompt": "Vous devez justifier ___ expérience de deux ans.",
+          "en": "You must show two years' experience.",
+          "answer": "d'une",
+          "options": [
+            "d'une",
+            "de une",
+            "à une"
+          ],
+          "why": "u65-l4-n2"
+        },
+        {
+          "id": "u65-l4-g6",
+          "prompt": "La maîtrise de l'espagnol serait un ___.",
+          "en": "A good command of Spanish would be a bonus.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "plusieurs",
+            "davantage"
+          ],
+          "why": "u65-l4-n2"
+        },
+        {
+          "id": "u65-l4-g7",
+          "prompt": "L'entreprise offre cinq semaines de congés ___.",
+          "en": "The company offers five weeks' paid holiday.",
+          "answer": "payés",
+          "options": [
+            "payés",
+            "payé",
+            "payées"
+          ],
+          "why": "u65-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u65-l4-v1",
+          "kind": "scale",
+          "title": "How much do they want it?",
+          "caption": "Read the profile from the top: anything exigé is a must.",
+          "from": "Required",
+          "to": "Nice to have",
+          "items": [
+            {
+              "fr": "exigé",
+              "en": "required"
+            },
+            {
+              "fr": "indispensable",
+              "en": "essential"
+            },
+            {
+              "fr": "souhaité",
+              "en": "desirable"
+            },
+            {
+              "fr": "apprécié",
+              "en": "appreciated"
+            },
+            {
+              "fr": "un plus",
+              "en": "a bonus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u65-l5",
+      "title": "📰 Job ads",
+      "goal": "I can read real-style job ads, find the contract, the hours and the requirements, and decide which job suits whom.",
+      "notes": [
+        {
+          "id": "u65-l5-n1",
+          "title": "Reading an ad quickly",
+          "body": "Read an ad in this order: the **job** and **contract** (*CDD de six mois*, *CDI à temps plein*), the **hours** (*24 h par semaine*, *horaires décalés*), then what is **exigé**. Look out for **nourri et logé** (meals and housing included), common in seasonal jobs, and for the date: *candidature à adresser avant le 15 avril*.",
+          "examples": [
+            {
+              "fr": "CDD de six mois, 24 h par semaine, à pourvoir dès le 2 mai.",
+              "en": "Six-month fixed-term contract, 24 hours a week, to be filled from 2 May."
+            },
+            {
+              "fr": "Nourri et logé. Permis B exigé.",
+              "en": "Meals and housing included. Driving licence required."
+            },
+            {
+              "fr": "Candidature à adresser à Mme Garnier avant le 15 avril.",
+              "en": "Applications to be sent to Mrs Garnier before 15 April."
+            }
+          ]
+        },
+        {
+          "id": "u65-l5-n2",
+          "title": "Participles that describe the candidate",
+          "body": "In the *profil*, a string of participles and adjectives sketches the ideal person: *jeune motivé, **aimant** le travail manuel, **ne craignant pas** de se lever tôt*. *Ayant* + noun gives experience: ***ayant** deux ans d'expérience*. They never change, even when the ad is H/F.",
+          "examples": [
+            {
+              "fr": "Profil : jeune motivé, aimant le travail manuel.",
+              "en": "Profile: motivated young person who enjoys manual work."
+            },
+            {
+              "fr": "Candidat ne craignant pas de se lever tôt.",
+              "en": "Candidate who doesn't mind getting up early."
+            },
+            {
+              "fr": "Assistant ayant au moins deux ans d'expérience.",
+              "en": "Assistant with at least two years' experience."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u65-l5-w1",
+          "fr": "le fournil",
+          "en": "bakehouse (where bread is baked)",
+          "tip": "Behind the shop: Basile bakes his bread in the fournil."
+        },
+        {
+          "id": "u65-l5-w2",
+          "fr": "manuel(le)",
+          "en": "manual",
+          "tip": "Le travail manuel."
+        },
+        {
+          "id": "u65-l5-w3",
+          "fr": "le saisonnier / la saisonnière",
+          "en": "seasonal worker",
+          "tip": "From la saison."
+        },
+        {
+          "id": "u65-l5-w4",
+          "fr": "nourri(e) et logé(e)",
+          "en": "with meals and housing included",
+          "tip": "Common in hotels and campsites."
+        },
+        {
+          "id": "u65-l5-w5",
+          "fr": "pédagogue",
+          "en": "good at teaching, good at explaining",
+          "tip": "Same for a man and a woman."
+        },
+        {
+          "id": "u65-l5-w6",
+          "fr": "le cabinet comptable",
+          "en": "accountancy firm",
+          "tip": "Un cabinet = a firm, a practice (lawyers, doctors)."
+        },
+        {
+          "id": "u65-l5-w7",
+          "fr": "la bureautique",
+          "en": "office software and computing",
+          "tip": "Word processing, spreadsheets, email."
+        },
+        {
+          "id": "u65-l5-w8",
+          "fr": "l'animateur / l'animatrice",
+          "en": "activity leader, presenter",
+          "tip": "Animer un atelier = to run a workshop."
+        },
+        {
+          "id": "u65-l5-w9",
+          "fr": "le senior",
+          "en": "older person (over about 60)",
+          "tip": "Un atelier pour les seniors."
+        },
+        {
+          "id": "u65-l5-w10",
+          "fr": "adresser",
+          "en": "to send, to address (a letter)",
+          "tip": "Formal for envoyer."
+        },
+        {
+          "id": "u65-l5-w11",
+          "fr": "souriant(e)",
+          "en": "smiling, cheerful",
+          "tip": "From sourire."
+        },
+        {
+          "id": "u65-l5-w12",
+          "fr": "les environs",
+          "en": "surrounding area",
+          "tip": "Vallonsec et ses environs."
+        },
+        {
+          "id": "u65-l5-w13",
+          "fr": "la grille salariale",
+          "en": "pay scale",
+          "tip": "Une grille = a grid, a scale."
+        },
+        {
+          "id": "u65-l5-w14",
+          "fr": "le sens de l'accueil",
+          "en": "a welcoming manner",
+          "tip": "Avoir le sens de l'accueil."
+        },
+        {
+          "id": "u65-l5-w15",
+          "fr": "réactif / réactive",
+          "en": "quick to respond, proactive",
+          "tip": "A common word in ads."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u65-l5-s1",
+          "fr": "Boulangerie Basile recrute un apprenti boulanger en alternance.",
+          "en": "Basile's bakery is recruiting an apprentice baker on a work-study contract.",
+          "note": "u65-l5-n1"
+        },
+        {
+          "id": "u65-l5-s2",
+          "fr": "CDD de six mois, à pourvoir dès le 2 mai.",
+          "en": "Six-month fixed-term contract, to be filled from 2 May.",
+          "note": "u65-l5-n1"
+        },
+        {
+          "id": "u65-l5-s3",
+          "fr": "Pour les saisonniers du camping, c'est nourri et logé.",
+          "en": "For the campsite's seasonal workers, meals and housing are included.",
+          "note": "u65-l5-n1"
+        },
+        {
+          "id": "u65-l5-s4",
+          "fr": "Candidature à adresser à Mme Garnier avant le 15 avril.",
+          "en": "Applications to be sent to Mrs Garnier before 15 April.",
+          "note": "u65-l5-n1"
+        },
+        {
+          "id": "u65-l5-s5",
+          "fr": "Basile cherche un jeune aimant le travail manuel.",
+          "en": "Basile is looking for a young person who enjoys manual work.",
+          "note": "u65-l5-n2"
+        },
+        {
+          "id": "u65-l5-s6",
+          "fr": "Il faut un candidat ne craignant pas de se lever à quatre heures.",
+          "en": "They need a candidate who doesn't mind getting up at four.",
+          "note": "u65-l5-n2"
+        },
+        {
+          "id": "u65-l5-s7",
+          "fr": "Le cabinet comptable veut un assistant ayant deux ans d'expérience.",
+          "en": "The accountancy firm wants an assistant with two years' experience.",
+          "note": "u65-l5-n2"
+        },
+        {
+          "id": "u65-l5-s8",
+          "fr": "Pour animer des ateliers avec des seniors, il faut être patient et pédagogue.",
+          "en": "To run workshops with older people, you have to be patient and good at explaining."
+        },
+        {
+          "id": "u65-l5-s9",
+          "fr": "La rémunération suit la grille salariale de la fonction publique.",
+          "en": "The pay follows the civil service pay scale."
+        },
+        {
+          "id": "u65-l5-s10",
+          "fr": "Au camping, le sens de l'accueil est indispensable.",
+          "en": "At the campsite, a welcoming manner is essential."
+        },
+        {
+          "id": "u65-l5-s11",
+          "fr": "Le camping des Trois Rivières recrute des saisonniers dans les environs de Vallonsec.",
+          "en": "The Trois Rivières campsite is recruiting seasonal workers in the area around Vallonsec."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u65-l5-g1",
+          "prompt": "Basile cherche un jeune ___ le travail manuel.",
+          "en": "Basile is looking for a young person who enjoys manual work.",
+          "answer": "aimant",
+          "options": [
+            "aimant",
+            "aimante",
+            "aimé"
+          ],
+          "why": "u65-l5-n2"
+        },
+        {
+          "id": "u65-l5-g2",
+          "prompt": "Il faut un candidat ne ___ pas de se lever tôt.",
+          "en": "They need a candidate who doesn't mind getting up early.",
+          "answer": "craignant",
+          "options": [
+            "craignant",
+            "craindant",
+            "craint"
+          ],
+          "why": "u65-l5-n2"
+        },
+        {
+          "id": "u65-l5-g3",
+          "prompt": "Le cabinet veut un assistant ___ deux ans d'expérience.",
+          "en": "The firm wants an assistant with two years' experience.",
+          "answer": "ayant",
+          "options": [
+            "ayant",
+            "ayants",
+            "eu"
+          ],
+          "why": "u65-l5-n2"
+        },
+        {
+          "id": "u65-l5-g4",
+          "prompt": "Pour les saisonniers, c'est nourri et ___.",
+          "en": "For the seasonal workers, meals and housing are included.",
+          "answer": "logé",
+          "options": [
+            "logé",
+            "logeant",
+            "loger"
+          ],
+          "why": "u65-l5-n1"
+        },
+        {
+          "id": "u65-l5-g5",
+          "prompt": "Candidature à ___ à Mme Garnier avant le 15 avril.",
+          "en": "Applications to be sent to Mrs Garnier before 15 April.",
+          "answer": "adresser",
+          "options": [
+            "adresser",
+            "adressé",
+            "adressant"
+          ],
+          "why": "u65-l5-n1"
+        },
+        {
+          "id": "u65-l5-g6",
+          "prompt": "CDD de six mois, ___ pourvoir dès le 2 mai.",
+          "en": "Six-month fixed-term contract, to be filled from 2 May.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "why": "u65-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u65-l5-v1",
+          "kind": "table",
+          "title": "The four ads side by side",
+          "caption": "Contract, hours and the one thing you can't do without.",
+          "head": [
+            "Poste",
+            "Contrat",
+            "Horaires",
+            "Essentiel"
+          ],
+          "rows": [
+            [
+              "Apprenti boulanger",
+              "Alternance (2 ans)",
+              "Décalés, dès 4 h",
+              "Se lever tôt"
+            ],
+            [
+              "Animateur numérique",
+              "CDD de 6 mois",
+              "24 h par semaine",
+              "Diplôme ou expérience"
+            ],
+            [
+              "Assistant administratif",
+              "CDI",
+              "Temps plein",
+              "Deux ans d'expérience"
+            ],
+            [
+              "Saisonnier au camping",
+              "Juillet-août",
+              "Selon planning",
+              "Permis B"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u65-l5-r1",
+          "kind": "article",
+          "title": "Les offres d'emploi de L'Écho",
+          "source": "Written for the course",
+          "intro": "Every Thursday, L'Écho de Vallonsec publishes local job ads. Read these four, then answer the questions. Notice the participles and the short noun phrases.",
+          "lines": [
+            {
+              "fr": "Offres d'emploi : Vallonsec et environs.",
+              "en": "Job offers: Vallonsec and the surrounding area."
+            },
+            {
+              "fr": "1. Boulangerie Basile recrute un apprenti boulanger (H/F) en alternance, pour préparer un CAP en deux ans.",
+              "en": "1. Basile's bakery is recruiting an apprentice baker (M/F) on a work-study contract, to prepare a two-year vocational certificate (CAP)."
+            },
+            {
+              "fr": "Missions : préparer la pâte, surveiller la cuisson et servir la clientèle le samedi matin.",
+              "en": "Duties: preparing the dough, watching the baking and serving customers on Saturday mornings."
+            },
+            {
+              "fr": "Profil : jeune motivé, aimant le travail manuel et ne craignant pas de se lever tôt.",
+              "en": "Profile: motivated young person who enjoys manual work and doesn't mind getting up early."
+            },
+            {
+              "fr": "Horaires décalés, début à 4 h. Débutants acceptés. Se présenter au fournil, muni d'un CV.",
+              "en": "Unsocial hours, starting at 4 am. Beginners accepted. Come to the bakehouse with a CV."
+            },
+            {
+              "fr": "2. La médiathèque de Vallonsec recherche un animateur ou une animatrice d'ateliers numériques (H/F).",
+              "en": "2. The Vallonsec médiathèque is looking for a digital workshop leader (M/F)."
+            },
+            {
+              "fr": "CDD de six mois, 24 h par semaine, à pourvoir dès le 2 mai.",
+              "en": "Six-month fixed-term contract, 24 hours a week, to be filled from 2 May."
+            },
+            {
+              "fr": "Missions : animer des ateliers pour les seniors et accompagner les usagers dans leurs démarches en ligne.",
+              "en": "Duties: running workshops for older people and helping users with their online procedures."
+            },
+            {
+              "fr": "Profil : titulaire d'un diplôme dans l'animation ou justifiant d'une expérience équivalente. Vous êtes patient, pédagogue et souriant.",
+              "en": "Profile: holder of a qualification in activity leading, or able to show equivalent experience. You are patient, good at explaining and cheerful."
+            },
+            {
+              "fr": "Rémunération selon la grille salariale de la fonction publique territoriale. Candidature à adresser à Mme Garnier avant le 15 avril.",
+              "en": "Pay according to the local civil service pay scale. Applications to be sent to Mrs Garnier before 15 April."
+            },
+            {
+              "fr": "3. Cabinet comptable du centre-ville recherche un assistant administratif (H/F) en CDI, à temps plein.",
+              "en": "3. Town-centre accountancy firm seeks an administrative assistant (M/F) on a permanent, full-time contract."
+            },
+            {
+              "fr": "Profil : maîtrisant les outils de bureautique, rigoureux et réactif, ayant au moins deux ans d'expérience. La maîtrise de l'anglais serait un plus.",
+              "en": "Profile: good command of office software, thorough and quick to respond, with at least two years' experience. A good command of English would be a plus."
+            },
+            {
+              "fr": "Rémunération : 2 100 euros brut par mois, mutuelle et tickets-restaurant.",
+              "en": "Pay: 2,100 euros gross a month, health insurance and meal vouchers."
+            },
+            {
+              "fr": "4. Le camping des Trois Rivières recrute des saisonniers (H/F) pour juillet et août : accueil, entretien, animation.",
+              "en": "4. The Trois Rivières campsite is recruiting seasonal workers (M/F) for July and August: reception, upkeep, activities."
+            },
+            {
+              "fr": "Nourri et logé. Permis B exigé. Sens de l'accueil indispensable, anglais apprécié.",
+              "en": "Meals and housing included. Driving licence required. Welcoming manner essential, English appreciated."
+            },
+            {
+              "fr": "Pour toutes les annonces : les candidats n'ayant pas reçu de réponse sous trois semaines peuvent considérer que leur candidature n'a pas été retenue.",
+              "en": "For all the ads: candidates who have not had an answer within three weeks may assume that their application was not successful."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Which job is a work-study contract?",
+              "options": [
+                "The apprentice baker",
+                "The workshop leader",
+                "The administrative assistant",
+                "The campsite job"
+              ],
+              "answer": "The apprentice baker"
+            },
+            {
+              "q": "What is required for the campsite job?",
+              "options": [
+                "A driving licence",
+                "English",
+                "Two years' experience",
+                "A CAP"
+              ],
+              "answer": "A driving licence"
+            },
+            {
+              "q": "Which ad gives a gross monthly salary?",
+              "options": [
+                "The accountancy firm",
+                "The médiathèque",
+                "The bakery",
+                "The campsite"
+              ],
+              "answer": "The accountancy firm"
+            },
+            {
+              "q": "What does it mean if you hear nothing after three weeks?",
+              "options": [
+                "Your application was not successful",
+                "You must call the paper",
+                "The job is still open to you"
+              ],
+              "answer": "Your application was not successful"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
