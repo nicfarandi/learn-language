@@ -1,0 +1,2219 @@
+{
+  "id": "u87",
+  "number": 87,
+  "title": "Inversion and style",
+  "summary": "Write and recognise formal French: stylistic inversion (peut-être viendra-t-il, telle est la question), the ne explétif after fears and comparisons, ne on its own (je n'ose le dire), the language of speeches, and Victor Hugo's 1849 speech against poverty.",
+  "canDo": [
+    "I can recognise and use stylistic inversion after peut-être, sans doute, aussi and à peine, and in phrases like telle est la question.",
+    "I can use the ne explétif after verbs of fear and in comparisons, and tell it from a real negative.",
+    "I can understand ne used alone with oser, cesser, pouvoir and savoir, and literary negations like ne… point.",
+    "I can follow a formal speech, its structure and its devices, and read an extract of Victor Hugo's speech on poverty."
+  ],
+  "lessons": [
+    {
+      "id": "u87-l1",
+      "title": "Stylistic inversion",
+      "goal": "I can put the verb before the subject in formal writing: after peut-être, sans doute, à peine, aussi, in quotes, in relative clauses and in phrases like telle est…",
+      "notes": [
+        {
+          "id": "u87-l1-n1",
+          "title": "Peut-être, sans doute, aussi : le verbe passe devant",
+          "body": "À l'écrit soutenu, quand **peut-être**, **sans doute**, **à peine**, **aussi** (= c'est pourquoi) ou **encore** ouvrent la phrase, on inverse le sujet et le verbe : *Peut-être **viendra-t-il**.* Si le sujet est un nom, il reste devant et un pronom le reprend après le verbe : *Peut-être Léa viendra-t-elle.* À l'oral, on préfère *peut-être que* + ordre normal : *Peut-être qu'il viendra.* In short: in formal writing, peut-être, sans doute, à peine, aussi and encore at the start of a sentence put the verb before the subject.",
+          "examples": [
+            {
+              "fr": "Peut-être viendra-t-il demain, mais rien n'est moins sûr.",
+              "en": "Perhaps he will come tomorrow, but nothing is less certain."
+            },
+            {
+              "fr": "Sans doute Basile a-t-il raison de se méfier.",
+              "en": "Basile is no doubt right to be wary."
+            },
+            {
+              "fr": "À peine était-elle arrivée que le téléphone a sonné.",
+              "en": "She had barely arrived when the phone rang."
+            }
+          ],
+          "more": "En tête de phrase, aussi ne veut pas dire also mais c'est pourquoi : La salle était trop petite ; aussi la réunion a-t-elle été déplacée. Ailleurs dans la phrase, aussi garde son sens habituel. Même inversion après du moins et encore : Encore faut-il qu'il accepte."
+        },
+        {
+          "id": "u87-l1-n2",
+          "title": "Après une citation et dans les relatives",
+          "body": "Après des paroles rapportées, le verbe de parole passe devant le sujet : c'est l'**incise** (*« Je refuse », répondit le maire*). Dans une relative, on peut aussi placer un sujet nom après le verbe, surtout s'il est long : *la salle où **se tiendra la réunion***. C'est une question d'équilibre : le groupe le plus long va à la fin. In short: after a quote (dit-il) and in relative clauses (où se tiendra la réunion), a noun subject can come after the verb.",
+          "examples": [
+            {
+              "fr": "« Nous ne céderons pas », déclara le maire.",
+              "en": "'We will not give in,' the mayor declared."
+            },
+            {
+              "fr": "Voici la salle où se tiendra la réunion du conseil municipal.",
+              "en": "Here is the hall where the town council meeting will be held."
+            },
+            {
+              "fr": "Le roman que m'a prêté Capucine date du XIXe siècle.",
+              "en": "The novel Capucine lent me dates from the 19th century."
+            }
+          ]
+        },
+        {
+          "id": "u87-l1-n3",
+          "title": "Telle est la question : l'adjectif en tête",
+          "body": "Pour mettre une idée en relief, on place parfois l'adjectif ou **tel** en tête, puis le verbe, puis le sujet : ***Rares** sont ceux qui…* (= ceux qui… sont rares), ***Telle** est la question.* *Tel* s'accorde avec le nom qui suit : *Telles sont les règles.* Ce procédé est fréquent dans les discours et les essais. In short: putting the adjective or tel first (rares sont…, telle est…) highlights it; tel agrees with the noun that follows.",
+          "examples": [
+            {
+              "fr": "Rares sont ceux qui lisent encore les discours en entier.",
+              "en": "Few people still read speeches in full."
+            },
+            {
+              "fr": "Telle est la conclusion du rapport.",
+              "en": "Such is the conclusion of the report."
+            },
+            {
+              "fr": "Grande fut sa surprise en découvrant la lettre.",
+              "en": "Great was her surprise on discovering the letter."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u87-l1-w1",
+          "fr": "force est de constater que",
+          "en": "one has to admit that, the fact is that",
+          "tip": "An old word order with no article: force est de reconnaître…"
+        },
+        {
+          "id": "u87-l1-w2",
+          "fr": "du moins",
+          "en": "at least, or rather (correcting oneself)",
+          "tip": "Il viendra, du moins l'a-t-il promis."
+        },
+        {
+          "id": "u87-l1-w3",
+          "fr": "à plus forte raison",
+          "en": "all the more so, even more so",
+          "tip": "Si c'est cher pour nous, ça l'est à plus forte raison pour eux."
+        },
+        {
+          "id": "u87-l1-w4",
+          "fr": "ô combien",
+          "en": "oh how, so very (formal, often ironic)",
+          "tip": "Une tâche ô combien difficile."
+        },
+        {
+          "id": "u87-l1-w5",
+          "fr": "d'aucuns",
+          "en": "some people (literary)",
+          "tip": "D'aucuns diront que… Plural verb."
+        },
+        {
+          "id": "u87-l1-w6",
+          "fr": "maint(e)",
+          "en": "many a (literary)",
+          "tip": "À maintes reprises = many times."
+        },
+        {
+          "id": "u87-l1-w7",
+          "fr": "châtié(e)",
+          "en": "refined, polished (language)",
+          "tip": "Une langue châtiée: careful, correct French."
+        },
+        {
+          "id": "u87-l1-w8",
+          "fr": "ampoulé(e)",
+          "en": "pompous, bombastic (style)",
+          "tip": "Un discours ampoulé."
+        },
+        {
+          "id": "u87-l1-w9",
+          "fr": "alambiqué(e)",
+          "en": "convoluted, over-complicated",
+          "tip": "Une phrase alambiquée."
+        },
+        {
+          "id": "u87-l1-w10",
+          "fr": "guindé(e)",
+          "en": "stiff, stilted",
+          "tip": "Un ton guindé."
+        },
+        {
+          "id": "u87-l1-w11",
+          "fr": "recherché(e)",
+          "en": "refined, studied; much sought after",
+          "tip": "Un vocabulaire recherché."
+        },
+        {
+          "id": "u87-l1-w12",
+          "fr": "la lourdeur",
+          "en": "heaviness, clumsiness (of style)",
+          "tip": "Évitez les lourdeurs."
+        },
+        {
+          "id": "u87-l1-w13",
+          "fr": "la sobriété",
+          "en": "restraint, plainness (of style)",
+          "tip": "Un style d'une grande sobriété."
+        },
+        {
+          "id": "u87-l1-w14",
+          "fr": "l'élégance",
+          "en": "elegance",
+          "tip": "Feminine: une grande élégance."
+        },
+        {
+          "id": "u87-l1-w15",
+          "fr": "mettre en relief",
+          "en": "to bring out, to highlight",
+          "tip": "Mettre une idée en relief."
+        },
+        {
+          "id": "u87-l1-w16",
+          "fr": "le procédé",
+          "en": "device, technique",
+          "tip": "Un procédé de style."
+        },
+        {
+          "id": "u87-l1-w17",
+          "fr": "l'incise",
+          "en": "inserted clause (like dit-il)",
+          "tip": "Feminine: une incise."
+        },
+        {
+          "id": "u87-l1-w18",
+          "fr": "tel / telle",
+          "en": "such",
+          "tip": "Telle est la règle. Agrees with the noun after it."
+        },
+        {
+          "id": "u87-l1-w19",
+          "fr": "l'emphase",
+          "en": "pomposity; emphasis",
+          "tip": "Feminine. Often negative: parler avec emphase = to speak pompously."
+        },
+        {
+          "id": "u87-l1-w20",
+          "fr": "en tête de phrase",
+          "en": "at the start of a sentence",
+          "tip": "Peut-être, en tête de phrase, entraîne l'inversion."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u87-l1-s1",
+          "fr": "Peut-être le maire acceptera-t-il de nous recevoir.",
+          "en": "Perhaps the mayor will agree to see us.",
+          "note": "u87-l1-n1"
+        },
+        {
+          "id": "u87-l1-s2",
+          "fr": "Sans doute aurait-il fallu consulter les habitants plus tôt.",
+          "en": "No doubt the residents should have been consulted earlier.",
+          "note": "u87-l1-n1"
+        },
+        {
+          "id": "u87-l1-s3",
+          "fr": "À peine la séance était-elle ouverte que les questions ont fusé.",
+          "en": "The session had barely opened when the questions came flying.",
+          "note": "u87-l1-n1"
+        },
+        {
+          "id": "u87-l1-s4",
+          "fr": "Le projet est séduisant ; encore faut-il qu'il soit financé.",
+          "en": "The project is attractive; it still has to be funded.",
+          "note": "u87-l1-n1"
+        },
+        {
+          "id": "u87-l1-s5",
+          "fr": "Il viendra à la réunion, du moins l'a-t-il promis.",
+          "en": "He'll come to the meeting, or at least he promised he would.",
+          "note": "u87-l1-n1"
+        },
+        {
+          "id": "u87-l1-s6",
+          "fr": "« Je n'en sais rien », répondit Hugo en haussant les épaules.",
+          "en": "'I have no idea,' Hugo replied, shrugging.",
+          "note": "u87-l1-n2"
+        },
+        {
+          "id": "u87-l1-s7",
+          "fr": "C'est dans cette maison qu'a vécu le poète pendant son exil.",
+          "en": "It was in this house that the poet lived during his exile.",
+          "note": "u87-l1-n2"
+        },
+        {
+          "id": "u87-l1-s8",
+          "fr": "Rares sont les orateurs qui savent parler sans notes.",
+          "en": "Few speakers can talk without notes.",
+          "note": "u87-l1-n3"
+        },
+        {
+          "id": "u87-l1-s9",
+          "fr": "Telles sont les raisons de notre refus.",
+          "en": "Such are the reasons for our refusal.",
+          "note": "u87-l1-n3"
+        },
+        {
+          "id": "u87-l1-s10",
+          "fr": "D'aucuns trouvent son style ampoulé, d'autres le trouvent d'une rare élégance.",
+          "en": "Some find his style pompous, others find it uncommonly elegant."
+        },
+        {
+          "id": "u87-l1-s11",
+          "fr": "Force est de constater que les phrases alambiquées lassent le lecteur.",
+          "en": "One has to admit that convoluted sentences tire the reader."
+        },
+        {
+          "id": "u87-l1-s12",
+          "fr": "Cette tâche, ô combien ingrate, revient toujours à Basile.",
+          "en": "This task, oh so thankless, always falls to Basile."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u87-l1-g1",
+          "prompt": "Peut-être ___ demain, mais rien n'est sûr.",
+          "en": "Perhaps he will come tomorrow, but nothing is certain.",
+          "answer": "viendra-t-il",
+          "options": [
+            "viendra-t-il",
+            "il viendra-t-il",
+            "viendra-il"
+          ],
+          "why": "u87-l1-n1"
+        },
+        {
+          "id": "u87-l1-g2",
+          "prompt": "Sans doute Basile ___ raison de se méfier.",
+          "en": "Basile is no doubt right to be wary.",
+          "answer": "a-t-il",
+          "options": [
+            "a-t-il",
+            "a-il",
+            "il a"
+          ],
+          "why": "u87-l1-n1"
+        },
+        {
+          "id": "u87-l1-g3",
+          "prompt": "À peine ___ arrivée que le téléphone a sonné.",
+          "en": "She had barely arrived when the phone rang.",
+          "answer": "était-elle",
+          "options": [
+            "était-elle",
+            "étais-elle",
+            "était-t-elle"
+          ],
+          "why": "u87-l1-n1"
+        },
+        {
+          "id": "u87-l1-g4",
+          "prompt": "Le projet est bon ; encore ___ qu'il soit financé.",
+          "en": "The project is good; it still has to be funded.",
+          "answer": "faut-il",
+          "options": [
+            "faut-il",
+            "il faut",
+            "faut-t-il"
+          ],
+          "why": "u87-l1-n1"
+        },
+        {
+          "id": "u87-l1-g5",
+          "prompt": "« Je n'en sais rien », ___ Hugo.",
+          "en": "'I have no idea,' Hugo replied.",
+          "answer": "répondit",
+          "options": [
+            "répondit",
+            "il répondit",
+            "a-t-il répondu"
+          ],
+          "why": "u87-l1-n2"
+        },
+        {
+          "id": "u87-l1-g6",
+          "prompt": "___ sont les raisons de notre refus.",
+          "en": "Such are the reasons for our refusal.",
+          "answer": "Telles",
+          "options": [
+            "Telles",
+            "Tels",
+            "Telle"
+          ],
+          "why": "u87-l1-n3"
+        },
+        {
+          "id": "u87-l1-g7",
+          "prompt": "___ sont ceux qui parlent sans notes.",
+          "en": "Few people speak without notes.",
+          "answer": "Rares",
+          "options": [
+            "Rares",
+            "Rare",
+            "Rarement"
+          ],
+          "why": "u87-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u87-l1-v1",
+          "kind": "table",
+          "title": "Inversion after an adverb",
+          "caption": "With a noun subject, keep the noun first and add a pronoun: Peut-être Léa viendra-t-elle.",
+          "head": [
+            "En tête",
+            "Oral, ordre normal",
+            "Écrit soutenu, inversion"
+          ],
+          "rows": [
+            [
+              "peut-être",
+              "Peut-être qu'il viendra.",
+              "Peut-être viendra-t-il."
+            ],
+            [
+              "sans doute",
+              "Sans doute qu'elle a raison.",
+              "Sans doute a-t-elle raison."
+            ],
+            [
+              "à peine",
+              "Il était à peine arrivé que…",
+              "À peine était-il arrivé que…"
+            ],
+            [
+              "aussi (= donc)",
+              "C'est pourquoi la réunion a été déplacée.",
+              "Aussi la réunion a-t-elle été déplacée."
+            ],
+            [
+              "encore",
+              "Mais il faut qu'il accepte.",
+              "Encore faut-il qu'il accepte."
+            ]
+          ]
+        },
+        {
+          "id": "u87-l1-v2",
+          "kind": "scale",
+          "title": "From plain to pompous",
+          "from": "Plain",
+          "to": "Pompous",
+          "caption": "Good formal style sits on the left; the right is what a reader calls lourd.",
+          "items": [
+            {
+              "fr": "sobre",
+              "en": "plain, restrained"
+            },
+            {
+              "fr": "élégant",
+              "en": "elegant"
+            },
+            {
+              "fr": "recherché",
+              "en": "refined, studied"
+            },
+            {
+              "fr": "guindé",
+              "en": "stiff"
+            },
+            {
+              "fr": "alambiqué",
+              "en": "convoluted"
+            },
+            {
+              "fr": "ampoulé",
+              "en": "pompous"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u87-l2",
+      "title": "Ne explétif",
+      "goal": "I can use the ne explétif after verbs of fear, after éviter and empêcher, and in unequal comparisons, without making the sentence negative.",
+      "notes": [
+        {
+          "id": "u87-l2-n1",
+          "title": "Craindre que… ne : la peur",
+          "body": "Vous connaissez le *ne* explétif après *avant que* et *à moins que* (unité 59). On le trouve aussi après les mots de la **crainte** : *craindre que*, *avoir peur que*, *redouter que*, *il est à craindre que*. Ce *ne* n'est pas une négation : il est facultatif et marque un registre soutenu. Pour une vraie négation, il faut *ne… pas* : *je crains qu'il ne vienne **pas*** = j'ai peur qu'il soit absent. In short: after words of fear, a lone ne is a formal habit, not a negative; ne… pas makes it negative.",
+          "examples": [
+            {
+              "fr": "Je crains qu'il ne soit trop tard.",
+              "en": "I fear it may be too late."
+            },
+            {
+              "fr": "Il est à craindre que la situation ne s'aggrave.",
+              "en": "It is to be feared that the situation may get worse."
+            },
+            {
+              "fr": "Je crains qu'il ne vienne pas.",
+              "en": "I'm afraid he won't come."
+            }
+          ]
+        },
+        {
+          "id": "u87-l2-n2",
+          "title": "Plus… que je ne le pensais : les comparaisons",
+          "body": "Dans une comparaison d'inégalité (*plus, moins, autre, autrement… que*), l'écrit ajoute souvent un *ne* explétif devant le second verbe, avec le pronom *le* : *C'est plus difficile que je **ne le** pensais.* Jamais de *ne* après *aussi… que* (égalité) : *C'est aussi difficile que je le pensais.* In short: after plus, moins, autre or autrement… que, formal French adds ne (and often le) before the second verb; never after aussi… que.",
+          "examples": [
+            {
+              "fr": "Le chantier a coûté plus cher qu'on ne l'avait prévu.",
+              "en": "The building work cost more than had been forecast."
+            },
+            {
+              "fr": "La situation est moins grave qu'on ne le dit.",
+              "en": "The situation is less serious than people say."
+            },
+            {
+              "fr": "Il s'est comporté autrement que je ne l'imaginais.",
+              "en": "He behaved differently from how I imagined."
+            }
+          ]
+        },
+        {
+          "id": "u87-l2-n3",
+          "title": "Éviter que, empêcher que : un ne facultatif",
+          "body": "Après **éviter que** et **empêcher que** (+ subjonctif), le *ne* explétif est possible, mais rare à l'oral : *Il faut éviter que la crise ne s'étende.* On le trouve aussi après *ne pas douter que* : *Je ne doute pas qu'il ne tienne parole.* Si vous hésitez, omettez-le : la phrase reste correcte. In short: after éviter que and empêcher que the ne is optional; leaving it out is never wrong.",
+          "examples": [
+            {
+              "fr": "Il faut éviter que le conflit ne s'étende.",
+              "en": "We must prevent the conflict from spreading."
+            },
+            {
+              "fr": "La digue empêche que l'eau n'envahisse les rues.",
+              "en": "The dyke stops the water from flooding the streets."
+            },
+            {
+              "fr": "Je ne doute pas qu'il ne tienne parole.",
+              "en": "I have no doubt he will keep his word."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u87-l2-w1",
+          "fr": "l'appréhension",
+          "en": "apprehension, dread",
+          "tip": "Feminine. J'ai de l'appréhension avant l'oral."
+        },
+        {
+          "id": "u87-l2-w2",
+          "fr": "le pressentiment",
+          "en": "premonition, hunch",
+          "tip": "J'avais le pressentiment que…"
+        },
+        {
+          "id": "u87-l2-w3",
+          "fr": "pressentir",
+          "en": "to sense, to have a feeling about",
+          "tip": "Like sentir: je pressens, j'ai pressenti."
+        },
+        {
+          "id": "u87-l2-w4",
+          "fr": "la hantise",
+          "en": "dread, obsessive fear",
+          "tip": "Avoir la hantise de l'échec."
+        },
+        {
+          "id": "u87-l2-w5",
+          "fr": "le péril",
+          "en": "peril, danger (formal)",
+          "tip": "Mettre en péril = to endanger."
+        },
+        {
+          "id": "u87-l2-w6",
+          "fr": "périlleux / périlleuse",
+          "en": "perilous, risky",
+          "tip": "Un exercice périlleux."
+        },
+        {
+          "id": "u87-l2-w7",
+          "fr": "prévisible",
+          "en": "foreseeable, predictable",
+          "tip": "Un échec prévisible."
+        },
+        {
+          "id": "u87-l2-w8",
+          "fr": "imprévisible",
+          "en": "unpredictable",
+          "tip": "Le temps en montagne est imprévisible."
+        },
+        {
+          "id": "u87-l2-w9",
+          "fr": "sous-estimer",
+          "en": "to underestimate",
+          "tip": "Ne sous-estimez pas le travail."
+        },
+        {
+          "id": "u87-l2-w10",
+          "fr": "surestimer",
+          "en": "to overestimate",
+          "tip": "Surestimer ses forces."
+        },
+        {
+          "id": "u87-l2-w11",
+          "fr": "l'ampleur",
+          "en": "scale, extent",
+          "tip": "Feminine: l'ampleur des dégâts."
+        },
+        {
+          "id": "u87-l2-w12",
+          "fr": "démesuré(e)",
+          "en": "excessive, out of all proportion",
+          "tip": "Une ambition démesurée."
+        },
+        {
+          "id": "u87-l2-w13",
+          "fr": "la crainte",
+          "en": "fear (formal)",
+          "tip": "Sans crainte = without fear."
+        },
+        {
+          "id": "u87-l2-w14",
+          "fr": "la dérive",
+          "en": "drift, slide (in the wrong direction)",
+          "tip": "Partir à la dérive = to drift."
+        },
+        {
+          "id": "u87-l2-w15",
+          "fr": "le spectre",
+          "en": "spectre, looming threat",
+          "tip": "Le spectre de la crise."
+        },
+        {
+          "id": "u87-l2-w16",
+          "fr": "autrement",
+          "en": "differently; otherwise",
+          "tip": "Autrement que je ne pensais."
+        },
+        {
+          "id": "u87-l2-w17",
+          "fr": "il est à craindre que",
+          "en": "it is to be feared that (+ subjunctive)",
+          "tip": "Il est à craindre qu'il ne pleuve."
+        },
+        {
+          "id": "u87-l2-w18",
+          "fr": "redoutable",
+          "en": "formidable, fearsome",
+          "tip": "Un adversaire redoutable."
+        },
+        {
+          "id": "u87-l2-w19",
+          "fr": "alarmiste",
+          "en": "alarmist",
+          "tip": "Same form for both genders."
+        },
+        {
+          "id": "u87-l2-w20",
+          "fr": "se prémunir contre",
+          "en": "to protect oneself against",
+          "tip": "Se prémunir contre le froid."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u87-l2-s1",
+          "fr": "Je crains que la réunion ne dure plus longtemps que prévu.",
+          "en": "I fear the meeting may last longer than planned.",
+          "note": "u87-l2-n1"
+        },
+        {
+          "id": "u87-l2-s2",
+          "fr": "Il est à craindre que la crise ne s'aggrave cet hiver.",
+          "en": "It is to be feared that the crisis will worsen this winter.",
+          "note": "u87-l2-n1"
+        },
+        {
+          "id": "u87-l2-s3",
+          "fr": "Basile a la hantise que son four ne tombe en panne un samedi.",
+          "en": "Basile dreads his oven breaking down on a Saturday.",
+          "note": "u87-l2-n1"
+        },
+        {
+          "id": "u87-l2-s4",
+          "fr": "Les dégâts sont plus importants qu'on ne le pensait.",
+          "en": "The damage is more serious than was thought.",
+          "note": "u87-l2-n2"
+        },
+        {
+          "id": "u87-l2-s5",
+          "fr": "Le sentier est moins périlleux qu'il ne le paraît.",
+          "en": "The path is less dangerous than it looks.",
+          "note": "u87-l2-n2"
+        },
+        {
+          "id": "u87-l2-s6",
+          "fr": "Il faut éviter que cette dérive ne devienne la norme.",
+          "en": "We must prevent this drift from becoming the norm.",
+          "note": "u87-l2-n3"
+        },
+        {
+          "id": "u87-l2-s7",
+          "fr": "L'ampleur de la crise a été sous-estimée.",
+          "en": "The scale of the crisis was underestimated."
+        },
+        {
+          "id": "u87-l2-s8",
+          "fr": "Le spectre d'une fermeture de l'usine inquiète toute la vallée.",
+          "en": "The spectre of the factory closing worries the whole valley."
+        },
+        {
+          "id": "u87-l2-s9",
+          "fr": "Sans vouloir être alarmiste, je pense que nous avons surestimé nos forces.",
+          "en": "Without wanting to be alarmist, I think we overestimated our strength."
+        },
+        {
+          "id": "u87-l2-s10",
+          "fr": "Le temps en montagne est imprévisible : prémunissez-vous contre le froid.",
+          "en": "Mountain weather is unpredictable: protect yourself against the cold."
+        },
+        {
+          "id": "u87-l2-s11",
+          "fr": "J'avais le pressentiment que la traversée serait périlleuse.",
+          "en": "I had a feeling the crossing would be perilous."
+        },
+        {
+          "id": "u87-l2-s12",
+          "fr": "C'est un adversaire redoutable : il serait dangereux de le sous-estimer.",
+          "en": "He is a formidable opponent: it would be dangerous to underestimate him."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u87-l2-g1",
+          "prompt": "J'ai peur qu'il ne ___ trop tard.",
+          "en": "I'm afraid it may be too late.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera"
+          ],
+          "why": "u87-l2-n1"
+        },
+        {
+          "id": "u87-l2-g2",
+          "prompt": "Je crains qu'il ___ vienne pas : il n'a pas répondu.",
+          "en": "I'm afraid he won't come: he hasn't answered.",
+          "answer": "ne",
+          "options": [
+            "ne",
+            "pas",
+            "ne pas"
+          ],
+          "why": "u87-l2-n1"
+        },
+        {
+          "id": "u87-l2-g3",
+          "prompt": "C'est plus difficile que je ne ___ pensais.",
+          "en": "It's harder than I thought.",
+          "answer": "le",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "why": "u87-l2-n2"
+        },
+        {
+          "id": "u87-l2-g4",
+          "prompt": "Le chantier a coûté plus cher qu'on ne ___ prévu.",
+          "en": "The building work cost more than had been forecast.",
+          "answer": "l'avait",
+          "options": [
+            "l'avait",
+            "avait",
+            "le avait"
+          ],
+          "why": "u87-l2-n2"
+        },
+        {
+          "id": "u87-l2-g5",
+          "prompt": "C'est aussi difficile que je ___ pensais.",
+          "en": "It's as hard as I thought.",
+          "answer": "le",
+          "options": [
+            "le",
+            "ne le",
+            "ne"
+          ],
+          "why": "u87-l2-n2"
+        },
+        {
+          "id": "u87-l2-g6",
+          "prompt": "Le sentier est moins périlleux qu'il ne le ___.",
+          "en": "The path is less dangerous than it looks.",
+          "answer": "paraît",
+          "options": [
+            "paraît",
+            "paraisse",
+            "paraître"
+          ],
+          "why": "u87-l2-n2"
+        },
+        {
+          "id": "u87-l2-g7",
+          "prompt": "Il faut éviter que cette dérive ne ___ la norme.",
+          "en": "We must prevent this drift from becoming the norm.",
+          "answer": "devienne",
+          "options": [
+            "devienne",
+            "devient",
+            "deviendra"
+          ],
+          "why": "u87-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u87-l2-v1",
+          "kind": "table",
+          "title": "Ne explétif: where it goes",
+          "caption": "It is never compulsory, and it never makes the sentence negative.",
+          "head": [
+            "Après…",
+            "Exemple",
+            "Remarque"
+          ],
+          "rows": [
+            [
+              "avant que, à moins que",
+              "avant qu'il ne parte",
+              "facultatif (unité 59)"
+            ],
+            [
+              "craindre que, avoir peur que",
+              "je crains qu'il ne pleuve",
+              "facultatif, soutenu"
+            ],
+            [
+              "éviter que, empêcher que",
+              "éviter que cela ne recommence",
+              "rare à l'oral"
+            ],
+            [
+              "plus / moins / autre… que",
+              "plus cher qu'on ne le pensait",
+              "très courant à l'écrit"
+            ],
+            [
+              "aussi… que",
+              "aussi cher qu'on le pensait",
+              "jamais de ne"
+            ]
+          ]
+        },
+        {
+          "id": "u87-l2-v2",
+          "kind": "scale",
+          "title": "From a slight worry to dread",
+          "from": "Slight worry",
+          "to": "Dread",
+          "items": [
+            {
+              "fr": "l'inquiétude",
+              "en": "worry"
+            },
+            {
+              "fr": "l'appréhension",
+              "en": "apprehension"
+            },
+            {
+              "fr": "la crainte",
+              "en": "fear (formal)"
+            },
+            {
+              "fr": "la peur",
+              "en": "fear"
+            },
+            {
+              "fr": "la hantise",
+              "en": "obsessive dread"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u87-l3",
+      "title": "Ne alone",
+      "goal": "I can understand ne used alone with oser, cesser, pouvoir and savoir, literary negations like ne… point, and set phrases like si ce n'est and qu'à cela ne tienne.",
+      "notes": [
+        {
+          "id": "u87-l3-n1",
+          "title": "Je n'ose le dire : ne sans pas",
+          "body": "Avec quatre verbes, **oser**, **cesser**, **pouvoir** et **savoir**, la langue soutenue supprime souvent *pas* : *Je n'ose le dire. Il ne cesse de pleuvoir. Je ne puis accepter. Je ne sais que faire.* Ici, *ne* seul est une **vraie négation**. *Je ne puis* est la forme littéraire de *je ne peux*. Au conditionnel, *je ne saurais* veut dire *je ne pourrais pas*, en plus poli : *Je ne saurais vous dire.* In short: with oser, cesser, pouvoir and savoir, ne alone is a real negative in formal French; je ne saurais means I couldn't (politely).",
+          "examples": [
+            {
+              "fr": "Je n'ose imaginer sa réaction.",
+              "en": "I dare not imagine his reaction."
+            },
+            {
+              "fr": "Depuis lundi, il ne cesse de pleuvoir.",
+              "en": "It hasn't stopped raining since Monday."
+            },
+            {
+              "fr": "Je ne saurais trop vous remercier.",
+              "en": "I cannot thank you enough."
+            }
+          ]
+        },
+        {
+          "id": "u87-l3-n2",
+          "title": "Ne… point, ne… nullement : la négation littéraire",
+          "body": "Dans les textes anciens et la langue très soutenue, on trouve **ne… point** à la place de *ne… pas*, et **ne… nullement** (= pas du tout). *Ne… guère* (unité 39) veut dire *pas beaucoup*. Dans une réponse, *nullement* peut s'employer seul : *— Je vous dérange ? — Nullement.* In short: ne… point is an old or literary ne… pas; ne… nullement means not at all.",
+          "examples": [
+            {
+              "fr": "Je ne veux point de vos excuses.",
+              "en": "I want none of your apologies."
+            },
+            {
+              "fr": "Il n'est nullement question de fermer la médiathèque.",
+              "en": "There is no question whatsoever of closing the médiathèque."
+            },
+            {
+              "fr": "— Je vous dérange ? — Nullement, entrez donc.",
+              "en": "'Am I disturbing you?' 'Not at all, do come in.'"
+            }
+          ]
+        },
+        {
+          "id": "u87-l3-n3",
+          "title": "Si ce n'est, qu'à cela ne tienne : des tournures figées",
+          "body": "Quelques tournures gardent un *ne* seul. **Si ce n'est** veut dire *sauf* : *personne, si ce n'est Léa*. **Qu'à cela ne tienne** veut dire *ce n'est pas un problème* : on répond à une objection. **N'avoir de cesse de** veut dire *ne pas s'arrêter avant de* : *Il n'a eu de cesse de la convaincre.* In short: si ce n'est means except; qu'à cela ne tienne means never mind, that's no problem; n'avoir de cesse de means to keep on until.",
+          "examples": [
+            {
+              "fr": "Personne ne connaissait la vérité, si ce n'est sa sœur.",
+              "en": "No one knew the truth, except her sister."
+            },
+            {
+              "fr": "La salle est prise ? Qu'à cela ne tienne, nous irons au café.",
+              "en": "The hall is taken? Never mind, we'll go to the café."
+            },
+            {
+              "fr": "Elle n'a eu de cesse de défendre ce projet.",
+              "en": "She never stopped defending this project."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u87-l3-w1",
+          "fr": "nullement",
+          "en": "not at all, in no way",
+          "tip": "With ne: il n'est nullement fâché."
+        },
+        {
+          "id": "u87-l3-w2",
+          "fr": "ne… point",
+          "en": "not (literary)",
+          "tip": "Je ne sais point."
+        },
+        {
+          "id": "u87-l3-w3",
+          "fr": "si ce n'est",
+          "en": "except, if not",
+          "tip": "Personne, si ce n'est lui."
+        },
+        {
+          "id": "u87-l3-w4",
+          "fr": "qu'à cela ne tienne",
+          "en": "never mind, that's no problem",
+          "tip": "An answer to an objection."
+        },
+        {
+          "id": "u87-l3-w5",
+          "fr": "n'avoir de cesse de",
+          "en": "to keep on, not to rest until",
+          "tip": "Il n'a eu de cesse de chercher."
+        },
+        {
+          "id": "u87-l3-w6",
+          "fr": "cesser",
+          "en": "to stop, to cease",
+          "tip": "Cesser de fumer. Il ne cesse de parler."
+        },
+        {
+          "id": "u87-l3-w7",
+          "fr": "je ne puis",
+          "en": "I cannot (literary)",
+          "tip": "Old form of je ne peux. Puis-je… ? is still common."
+        },
+        {
+          "id": "u87-l3-w8",
+          "fr": "je ne saurais",
+          "en": "I couldn't (polite)",
+          "tip": "Je ne saurais vous dire."
+        },
+        {
+          "id": "u87-l3-w9",
+          "fr": "l'aveu",
+          "en": "confession, admission",
+          "tip": "Masculine: un aveu, faire des aveux."
+        },
+        {
+          "id": "u87-l3-w10",
+          "fr": "la pudeur",
+          "en": "modesty, reserve",
+          "tip": "Par pudeur = out of modesty."
+        },
+        {
+          "id": "u87-l3-w11",
+          "fr": "la retenue",
+          "en": "restraint, self-control",
+          "tip": "Parler avec retenue."
+        },
+        {
+          "id": "u87-l3-w12",
+          "fr": "taire",
+          "en": "to keep quiet about, not to reveal",
+          "tip": "Taire un secret. Se taire = to be silent."
+        },
+        {
+          "id": "u87-l3-w13",
+          "fr": "se garder de",
+          "en": "to take care not to, to refrain from",
+          "tip": "Gardez-vous de juger trop vite."
+        },
+        {
+          "id": "u87-l3-w14",
+          "fr": "à demi-mot",
+          "en": "without it being spelt out",
+          "tip": "Comprendre à demi-mot."
+        },
+        {
+          "id": "u87-l3-w15",
+          "fr": "le non-dit",
+          "en": "what is left unsaid",
+          "tip": "Les non-dits d'une famille."
+        },
+        {
+          "id": "u87-l3-w16",
+          "fr": "importuner",
+          "en": "to bother, to trouble (formal)",
+          "tip": "Je ne voudrais pas vous importuner."
+        },
+        {
+          "id": "u87-l3-w17",
+          "fr": "l'indiscrétion",
+          "en": "indiscretion",
+          "tip": "Feminine: sans indiscrétion, … ?"
+        },
+        {
+          "id": "u87-l3-w18",
+          "fr": "le scrupule",
+          "en": "scruple, qualm",
+          "tip": "Sans scrupules = unscrupulous."
+        },
+        {
+          "id": "u87-l3-w19",
+          "fr": "par égard pour",
+          "en": "out of consideration for",
+          "tip": "Par égard pour sa famille."
+        },
+        {
+          "id": "u87-l3-w20",
+          "fr": "la bienséance",
+          "en": "propriety, good manners",
+          "tip": "Les règles de la bienséance."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u87-l3-s1",
+          "fr": "Je n'ose le lui dire, de peur de la blesser.",
+          "en": "I dare not tell her, for fear of hurting her.",
+          "note": "u87-l3-n1"
+        },
+        {
+          "id": "u87-l3-s2",
+          "fr": "Depuis le départ de Léa, Minou ne cesse de miauler devant la porte.",
+          "en": "Since Léa left, Minou keeps mewing at the door.",
+          "note": "u87-l3-n1"
+        },
+        {
+          "id": "u87-l3-s3",
+          "fr": "Je ne puis accepter une telle proposition.",
+          "en": "I cannot accept such a proposal.",
+          "note": "u87-l3-n1"
+        },
+        {
+          "id": "u87-l3-s4",
+          "fr": "Je ne sais que répondre à sa lettre.",
+          "en": "I don't know what to say in reply to his letter.",
+          "note": "u87-l3-n1"
+        },
+        {
+          "id": "u87-l3-s5",
+          "fr": "Je ne saurais vous dire à quelle heure il rentrera.",
+          "en": "I couldn't tell you what time he'll be back.",
+          "note": "u87-l3-n1"
+        },
+        {
+          "id": "u87-l3-s6",
+          "fr": "Il n'est nullement question de vous importuner.",
+          "en": "There is no question of bothering you.",
+          "note": "u87-l3-n2"
+        },
+        {
+          "id": "u87-l3-s7",
+          "fr": "Personne n'a protesté, si ce n'est Olive.",
+          "en": "Nobody protested, except Olive.",
+          "note": "u87-l3-n3"
+        },
+        {
+          "id": "u87-l3-s8",
+          "fr": "Vous n'avez pas de voiture ? Qu'à cela ne tienne, je viendrai vous chercher.",
+          "en": "You haven't got a car? Never mind, I'll come and fetch you.",
+          "note": "u87-l3-n3"
+        },
+        {
+          "id": "u87-l3-s9",
+          "fr": "Par pudeur, elle a tu son chagrin à ses amis.",
+          "en": "Out of modesty, she kept her grief from her friends."
+        },
+        {
+          "id": "u87-l3-s10",
+          "fr": "Dans cette famille, les non-dits pèsent plus lourd que les disputes.",
+          "en": "In this family, what is left unsaid weighs more than the arguments."
+        },
+        {
+          "id": "u87-l3-s11",
+          "fr": "Il a compris à demi-mot qu'on ne voulait plus de lui.",
+          "en": "He understood, without anyone spelling it out, that he was no longer wanted."
+        },
+        {
+          "id": "u87-l3-s12",
+          "fr": "Gardez-vous de toute indiscrétion : l'affaire est délicate.",
+          "en": "Take care to avoid any indiscretion: the matter is delicate."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u87-l3-g1",
+          "prompt": "Je n'___ le dire, de peur de la blesser.",
+          "en": "I dare not say it, for fear of hurting her.",
+          "answer": "ose",
+          "options": [
+            "ose",
+            "oses",
+            "osé"
+          ],
+          "why": "u87-l3-n1"
+        },
+        {
+          "id": "u87-l3-g2",
+          "prompt": "Depuis lundi, il ne ___ de pleuvoir.",
+          "en": "It hasn't stopped raining since Monday.",
+          "answer": "cesse",
+          "options": [
+            "cesse",
+            "cessé",
+            "cesser"
+          ],
+          "why": "u87-l3-n1"
+        },
+        {
+          "id": "u87-l3-g3",
+          "prompt": "Je ne ___ accepter une telle proposition.",
+          "en": "I cannot accept such a proposal.",
+          "answer": "puis",
+          "options": [
+            "puis",
+            "peut",
+            "puisse"
+          ],
+          "why": "u87-l3-n1"
+        },
+        {
+          "id": "u87-l3-g4",
+          "prompt": "Je ne ___ trop vous remercier.",
+          "en": "I cannot thank you enough.",
+          "answer": "saurais",
+          "options": [
+            "saurais",
+            "saurait",
+            "sachant"
+          ],
+          "why": "u87-l3-n1"
+        },
+        {
+          "id": "u87-l3-g5",
+          "prompt": "Il n'est ___ question de fermer la médiathèque.",
+          "en": "There is no question whatsoever of closing the médiathèque.",
+          "answer": "nullement",
+          "options": [
+            "nullement",
+            "nul",
+            "aucun"
+          ],
+          "why": "u87-l3-n2"
+        },
+        {
+          "id": "u87-l3-g6",
+          "prompt": "Personne n'a protesté, ___ Olive.",
+          "en": "Nobody protested, except Olive.",
+          "answer": "si ce n'est",
+          "options": [
+            "si ce n'est",
+            "sinon que",
+            "si n'est"
+          ],
+          "why": "u87-l3-n3"
+        },
+        {
+          "id": "u87-l3-g7",
+          "prompt": "La salle est prise ? Qu'à cela ne ___, nous irons au café.",
+          "en": "The hall is taken? Never mind, we'll go to the café.",
+          "answer": "tienne",
+          "options": [
+            "tienne",
+            "tient",
+            "tiendra"
+          ],
+          "why": "u87-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u87-l3-v1",
+          "kind": "table",
+          "title": "Ne alone or ne… pas?",
+          "caption": "Both columns are correct; the right-hand one belongs to formal writing and speeches.",
+          "head": [
+            "Verbe",
+            "Langue courante",
+            "Langue soutenue"
+          ],
+          "rows": [
+            [
+              "oser",
+              "Je n'ose pas le dire.",
+              "Je n'ose le dire."
+            ],
+            [
+              "cesser",
+              "Il n'arrête pas de pleuvoir.",
+              "Il ne cesse de pleuvoir."
+            ],
+            [
+              "pouvoir",
+              "Je ne peux pas accepter.",
+              "Je ne puis accepter."
+            ],
+            [
+              "savoir",
+              "Je ne sais pas quoi faire.",
+              "Je ne sais que faire."
+            ],
+            [
+              "savoir (conditionnel)",
+              "Je ne pourrais pas vous dire.",
+              "Je ne saurais vous dire."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u87-l4",
+      "title": "Speeches",
+      "goal": "I can follow the structure of a formal speech and recognise its devices: rhetorical questions, gradation, groups of three and solemn wishes with puisse.",
+      "notes": [
+        {
+          "id": "u87-l4-n1",
+          "title": "L'exorde et la péroraison : le plan d'un discours",
+          "body": "Un discours classique a un début, l'**exorde**, qui capte l'attention de l'auditoire, un développement, et une fin, la **péroraison**, qui cherche à émouvoir et à entraîner. On commence par saluer : *Monsieur le Maire, Mesdames et Messieurs…* On demande la permission de parler avec un subjonctif : *Qu'il me soit permis de…* In short: a classic speech opens with the exorde, which grabs attention, and ends with the péroraison, which aims to move the audience.",
+          "examples": [
+            {
+              "fr": "Monsieur le Maire, Mesdames et Messieurs, chers amis…",
+              "en": "Mr Mayor, ladies and gentlemen, dear friends…"
+            },
+            {
+              "fr": "Qu'il me soit permis de rendre hommage à nos bénévoles.",
+              "en": "Allow me to pay tribute to our volunteers."
+            },
+            {
+              "fr": "Je ne saurais conclure sans remercier ceux qui ont rendu cette journée possible.",
+              "en": "I could not conclude without thanking those who made this day possible."
+            }
+          ]
+        },
+        {
+          "id": "u87-l4-n2",
+          "title": "Questions oratoires, gradation, rythme ternaire",
+          "body": "L'orateur pose des **questions oratoires** : il n'attend pas de réponse, il veut faire réfléchir. La **gradation** aligne des mots de plus en plus forts : *c'est une erreur, c'est une faute, c'est une honte*. Le **rythme ternaire** groupe les idées par trois : *Liberté, Égalité, Fraternité*. Les mots-clés sont **martelés**, c'est-à-dire répétés avec force. In short: speakers use rhetorical questions, gradation (words getting stronger) and groups of three, and hammer home their key words.",
+          "examples": [
+            {
+              "fr": "Pouvons-nous accepter qu'un enfant dorme dans la rue ?",
+              "en": "Can we accept that a child should sleep in the street?"
+            },
+            {
+              "fr": "C'est une erreur, c'est une faute, c'est une honte.",
+              "en": "It is a mistake, it is a wrong, it is a disgrace."
+            },
+            {
+              "fr": "Nous voulons une ville plus juste, plus verte, plus solidaire.",
+              "en": "We want a fairer, greener and more caring town."
+            }
+          ]
+        },
+        {
+          "id": "u87-l4-n3",
+          "title": "Puisse…, vive… : le subjonctif des souhaits",
+          "body": "Pour un souhait solennel, on emploie le **subjonctif sans *que***, souvent avec inversion : ***Puisse** cette journée rester dans nos mémoires !* *Vive la République !* *Ainsi soit-il.* C'est la langue des discours, des toasts et des cérémonies. In short: a solemn wish uses the subjunctive without que, often with inversion: puisse…, vive…, ainsi soit-il.",
+          "examples": [
+            {
+              "fr": "Puisse cette journée rester dans toutes les mémoires !",
+              "en": "May this day stay in everyone's memory!"
+            },
+            {
+              "fr": "Puissiez-vous trouver ici le bonheur que vous méritez.",
+              "en": "May you find here the happiness you deserve."
+            },
+            {
+              "fr": "Vive la République, et vive la France !",
+              "en": "Long live the Republic, and long live France!"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u87-l4-w1",
+          "fr": "l'hémicycle",
+          "en": "semicircular chamber (of parliament)",
+          "tip": "Masculine. L'hémicycle de l'Assemblée nationale."
+        },
+        {
+          "id": "u87-l4-w2",
+          "fr": "les huées",
+          "en": "boos, jeers",
+          "tip": "Feminine plural. Sous les huées = amid boos."
+        },
+        {
+          "id": "u87-l4-w3",
+          "fr": "l'exorde",
+          "en": "opening (of a speech)",
+          "tip": "Masculine: un exorde."
+        },
+        {
+          "id": "u87-l4-w4",
+          "fr": "la péroraison",
+          "en": "closing part (of a speech), peroration",
+          "tip": "The part meant to move the audience."
+        },
+        {
+          "id": "u87-l4-w5",
+          "fr": "solennel(le)",
+          "en": "solemn, formal",
+          "tip": "Say \"solanel\": the e sounds like a."
+        },
+        {
+          "id": "u87-l4-w6",
+          "fr": "haranguer",
+          "en": "to harangue, to address (a crowd)",
+          "tip": "Haranguer la foule."
+        },
+        {
+          "id": "u87-l4-w7",
+          "fr": "le tribun",
+          "en": "great popular orator",
+          "tip": "Not la tribune (the platform)."
+        },
+        {
+          "id": "u87-l4-w8",
+          "fr": "le plaidoyer",
+          "en": "plea, speech in defence of something",
+          "tip": "Un plaidoyer pour la paix."
+        },
+        {
+          "id": "u87-l4-w9",
+          "fr": "le réquisitoire",
+          "en": "indictment, speech attacking something",
+          "tip": "Un réquisitoire contre la guerre."
+        },
+        {
+          "id": "u87-l4-w10",
+          "fr": "prendre la parole",
+          "en": "to take the floor, to speak",
+          "tip": "Elle a pris la parole en premier."
+        },
+        {
+          "id": "u87-l4-w11",
+          "fr": "céder la parole",
+          "en": "to give the floor (to someone)",
+          "tip": "Je cède la parole à Madame Garnier."
+        },
+        {
+          "id": "u87-l4-w12",
+          "fr": "l'éloquence",
+          "en": "eloquence",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u87-l4-w13",
+          "fr": "éloquent(e)",
+          "en": "eloquent",
+          "tip": "Un silence éloquent = a silence that says a lot."
+        },
+        {
+          "id": "u87-l4-w14",
+          "fr": "vibrant(e)",
+          "en": "rousing, moving",
+          "tip": "Un vibrant hommage."
+        },
+        {
+          "id": "u87-l4-w15",
+          "fr": "l'ovation",
+          "en": "ovation",
+          "tip": "Feminine. Une ovation debout = a standing ovation."
+        },
+        {
+          "id": "u87-l4-w16",
+          "fr": "la clameur",
+          "en": "clamour, uproar",
+          "tip": "La clameur de la foule."
+        },
+        {
+          "id": "u87-l4-w17",
+          "fr": "galvaniser",
+          "en": "to galvanise, to fire up",
+          "tip": "Galvaniser les troupes."
+        },
+        {
+          "id": "u87-l4-w18",
+          "fr": "marteler",
+          "en": "to hammer home",
+          "tip": "Like acheter: il martèle, il martelait."
+        },
+        {
+          "id": "u87-l4-w19",
+          "fr": "la question oratoire",
+          "en": "rhetorical question",
+          "tip": "Also: la question rhétorique."
+        },
+        {
+          "id": "u87-l4-w20",
+          "fr": "la gradation",
+          "en": "gradation (words getting stronger)",
+          "tip": "Not la graduation (marks on a scale)."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u87-l4-s1",
+          "fr": "Le maire a pris la parole devant une salle comble.",
+          "en": "The mayor took the floor in front of a packed hall.",
+          "note": "u87-l4-n1"
+        },
+        {
+          "id": "u87-l4-s2",
+          "fr": "Dès l'exorde, l'oratrice a capté l'attention de l'auditoire.",
+          "en": "From the very opening, the speaker caught the audience's attention.",
+          "note": "u87-l4-n1"
+        },
+        {
+          "id": "u87-l4-s3",
+          "fr": "Sa péroraison, vibrante, a été saluée par une longue ovation.",
+          "en": "Her rousing peroration was greeted with a long ovation.",
+          "note": "u87-l4-n1"
+        },
+        {
+          "id": "u87-l4-s4",
+          "fr": "Le président de séance a cédé la parole à un député de l'opposition.",
+          "en": "The chair gave the floor to an opposition MP.",
+          "note": "u87-l4-n1"
+        },
+        {
+          "id": "u87-l4-s5",
+          "fr": "Pourquoi attendre ? Pourquoi hésiter ? Ces questions oratoires n'appelaient aucune réponse.",
+          "en": "Why wait? Why hesitate? These rhetorical questions called for no answer.",
+          "note": "u87-l4-n2"
+        },
+        {
+          "id": "u87-l4-s6",
+          "fr": "L'orateur martelait le même mot : solidarité.",
+          "en": "The speaker kept hammering home the same word: solidarity.",
+          "note": "u87-l4-n2"
+        },
+        {
+          "id": "u87-l4-s7",
+          "fr": "Son plaidoyer pour l'école publique a galvanisé la salle.",
+          "en": "Her plea for state schools fired up the room.",
+          "note": "u87-l4-n2"
+        },
+        {
+          "id": "u87-l4-s8",
+          "fr": "Puisse cette journée rester dans toutes les mémoires !",
+          "en": "May this day stay in everyone's memory!",
+          "note": "u87-l4-n3"
+        },
+        {
+          "id": "u87-l4-s9",
+          "fr": "Le discours s'est achevé sous les huées d'une partie de l'hémicycle.",
+          "en": "The speech ended amid boos from part of the chamber."
+        },
+        {
+          "id": "u87-l4-s10",
+          "fr": "Jean Jaurès était un tribun d'une rare éloquence.",
+          "en": "Jean Jaurès was a popular orator of rare eloquence."
+        },
+        {
+          "id": "u87-l4-s11",
+          "fr": "Une clameur de protestations a accueilli le ministre.",
+          "en": "An uproar of protest greeted the minister."
+        },
+        {
+          "id": "u87-l4-s12",
+          "fr": "La cérémonie fut solennelle, et le discours, d'une grande sobriété.",
+          "en": "The ceremony was solemn, and the speech very restrained."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u87-l4-g1",
+          "prompt": "Qu'il me soit ___ de rendre hommage à nos bénévoles.",
+          "en": "Allow me to pay tribute to our volunteers.",
+          "answer": "permis",
+          "options": [
+            "permis",
+            "permise",
+            "permettre"
+          ],
+          "why": "u87-l4-n1"
+        },
+        {
+          "id": "u87-l4-g2",
+          "prompt": "Le président a ___ la parole à un député de l'opposition.",
+          "en": "The chair gave the floor to an opposition MP.",
+          "answer": "cédé",
+          "options": [
+            "cédé",
+            "céder",
+            "cédée"
+          ],
+          "why": "u87-l4-n1"
+        },
+        {
+          "id": "u87-l4-g3",
+          "prompt": "C'est une erreur, c'est une faute, c'est une honte : c'est une ___.",
+          "en": "It is a mistake, a wrong, a disgrace: words getting stronger.",
+          "answer": "gradation",
+          "options": [
+            "gradation",
+            "gradations",
+            "gradatif"
+          ],
+          "why": "u87-l4-n2"
+        },
+        {
+          "id": "u87-l4-g4",
+          "prompt": "L'orateur ___ le même mot : solidarité.",
+          "en": "The speaker kept hammering home the same word: solidarity.",
+          "answer": "martelait",
+          "options": [
+            "martelait",
+            "martellait",
+            "martèlait"
+          ],
+          "why": "u87-l4-n2"
+        },
+        {
+          "id": "u87-l4-g5",
+          "prompt": "___ cette journée rester dans toutes les mémoires !",
+          "en": "May this day stay in everyone's memory!",
+          "answer": "Puisse",
+          "options": [
+            "Puisse",
+            "Peut",
+            "Pourrait"
+          ],
+          "why": "u87-l4-n3"
+        },
+        {
+          "id": "u87-l4-g6",
+          "prompt": "___-vous trouver ici le bonheur que vous méritez.",
+          "en": "May you find here the happiness you deserve.",
+          "answer": "Puissiez",
+          "options": [
+            "Puissiez",
+            "Puissez",
+            "Puisse"
+          ],
+          "why": "u87-l4-n3"
+        },
+        {
+          "id": "u87-l4-g7",
+          "prompt": "___ la République !",
+          "en": "Long live the Republic!",
+          "answer": "Vive",
+          "options": [
+            "Vive",
+            "Vivre",
+            "Vivant"
+          ],
+          "why": "u87-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u87-l4-v1",
+          "kind": "timeline",
+          "title": "The parts of a classic speech",
+          "caption": "The plan taught since Antiquity, still used for formal speeches.",
+          "points": [
+            {
+              "label": "L'exorde",
+              "fr": "Saluer l'auditoire, capter son attention.",
+              "en": "Greet the audience, catch its attention."
+            },
+            {
+              "label": "La narration",
+              "fr": "Exposer les faits.",
+              "en": "Set out the facts."
+            },
+            {
+              "label": "L'argumentation",
+              "fr": "Prouver, réfuter les objections.",
+              "en": "Prove your case, answer objections."
+            },
+            {
+              "label": "La péroraison",
+              "fr": "Émouvoir, appeler à agir.",
+              "en": "Move the audience, call for action."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u87-l4-r1",
+          "kind": "dialogue",
+          "title": "Le discours du maire",
+          "source": "Written for the course",
+          "intro": "The mayor of Vallonsec speaks at the reopening of the town pool. Find the greeting, a rhetorical question, a gradation, a ne explétif and a solemn wish.",
+          "lines": [
+            {
+              "who": "Le maire",
+              "fr": "Madame la Conseillère régionale, Mesdames et Messieurs, chers amis,",
+              "en": "Councillor, ladies and gentlemen, dear friends,"
+            },
+            {
+              "who": "Le maire",
+              "fr": "Qu'il me soit permis, avant toute chose, de remercier celles et ceux qui ont rendu ce jour possible.",
+              "en": "Allow me, first of all, to thank all those who made this day possible."
+            },
+            {
+              "who": "Le maire",
+              "fr": "Huit mois de travaux, huit mois de bruit, huit mois de patience : rares sont les chantiers qui auront autant éprouvé les riverains.",
+              "en": "Eight months of work, eight months of noise, eight months of patience: few building projects will have tried the neighbours so hard."
+            },
+            {
+              "who": "Le maire",
+              "fr": "Fallait-il pour autant renoncer ? Fallait-il laisser vieillir un équipement que nos enfants aiment tant ?",
+              "en": "Should we have given up, then? Should we have let a facility our children love so much grow old?"
+            },
+            {
+              "who": "La salle",
+              "fr": "Non !",
+              "en": "No!"
+            },
+            {
+              "who": "Le maire",
+              "fr": "Non, bien sûr. Cette piscine a coûté plus cher que nous ne l'avions prévu, je ne le cacherai pas.",
+              "en": "No, of course not. This pool cost more than we had planned, I won't hide it."
+            },
+            {
+              "who": "Le maire",
+              "fr": "Mais je ne saurais parler de dépense quand il s'agit de santé, de sport et de lien entre les générations.",
+              "en": "But I could not call it spending when it is about health, sport and the bond between generations."
+            },
+            {
+              "who": "La salle",
+              "fr": "(Applaudissements.)",
+              "en": "(Applause.)"
+            },
+            {
+              "who": "Le maire",
+              "fr": "Peut-être certains trouveront-ils mon enthousiasme excessif. Qu'à cela ne tienne !",
+              "en": "Perhaps some will find my enthusiasm excessive. Never mind!"
+            },
+            {
+              "who": "Le maire",
+              "fr": "Puisse ce bassin voir grandir des générations de nageurs, et vive Vallonsec !",
+              "en": "May this pool see generations of swimmers grow up, and long live Vallonsec!"
+            },
+            {
+              "who": "La salle",
+              "fr": "(Longue ovation.)",
+              "en": "(Long ovation.)"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does the mayor admit about the pool?",
+              "options": [
+                "It cost more than planned",
+                "It opened late",
+                "It is smaller than before"
+              ],
+              "answer": "It cost more than planned"
+            },
+            {
+              "q": "What is \"Fallait-il pour autant renoncer ?\"",
+              "options": [
+                "A rhetorical question",
+                "A real question to the council",
+                "A solemn wish"
+              ],
+              "answer": "A rhetorical question"
+            },
+            {
+              "q": "How does the speech end?",
+              "options": [
+                "With a wish and a long ovation",
+                "With boos",
+                "With a vote"
+              ],
+              "answer": "With a wish and a long ovation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u87-l5",
+      "title": "🏛 Hugo against poverty",
+      "goal": "I can read an extract of Victor Hugo's 1849 speech on poverty, understand its context and recognise its devices.",
+      "notes": [
+        {
+          "id": "u87-l5-n1",
+          "title": "Victor Hugo, représentant du peuple",
+          "body": "En 1849, Victor Hugo n'est pas seulement un écrivain célèbre : il est **représentant du peuple**, élu à l'Assemblée nationale législative. Le 9 juillet 1849, lors d'un débat sur l'assistance publique, il prononce un discours resté célèbre, souvent appelé *Discours sur la misère*. Il y distingue **la souffrance**, qu'on ne peut pas supprimer, et **la misère**, qu'on peut détruire. In short: in July 1849 Victor Hugo, then an elected member of the Assembly, made a famous speech saying that destitution, unlike suffering, can be destroyed.",
+          "examples": [
+            {
+              "fr": "La souffrance est une loi divine.",
+              "en": "Suffering is a divine law."
+            },
+            {
+              "fr": "Élu avec le soutien des conservateurs, Hugo surprend son propre camp.",
+              "en": "Elected with conservative support, Hugo surprises his own side."
+            }
+          ]
+        },
+        {
+          "id": "u87-l5-n2",
+          "title": "Les procédés du discours",
+          "body": "Hugo construit sa première phrase en deux parties parallèles : *je ne suis pas de ceux qui… mais je suis de ceux qui…*. Puis il aligne quatre verbes faibles (*diminuer, amoindrir, limiter, circonscrire*) pour mieux frapper avec le cinquième : *détruire*. C'est une **gradation**. Enfin, une **comparaison** rend l'idée concrète : la misère est une maladie du corps social, comme la lèpre. In short: Hugo uses a two-part parallel sentence, a gradation of verbs ending on détruire, and a comparison with leprosy.",
+          "examples": [
+            {
+              "fr": "Je ne suis pas de ceux qui croient… mais je suis de ceux qui pensent…",
+              "en": "I am not one of those who believe… but I am one of those who think…"
+            },
+            {
+              "fr": "Je ne dis pas diminuer, amoindrir, limiter, circonscrire, je dis détruire.",
+              "en": "I do not say reduce, lessen, limit, contain; I say destroy."
+            }
+          ]
+        },
+        {
+          "id": "u87-l5-n3",
+          "title": "Être de ceux qui : prendre position",
+          "body": "**Être de ceux qui** permet de prendre position : *Je suis de ceux qui pensent que…* Le verbe s'accorde avec *ceux*, donc il est au pluriel. Au féminin : *être de celles qui*. Hugo s'adresse aussi directement à ses collègues : *messieurs*, *remarquez-le bien*. Cette adresse directe est très fréquente à la tribune. In short: être de ceux qui + plural verb lets you take a stand; speaking straight to the audience (messieurs) is typical of speeches.",
+          "examples": [
+            {
+              "fr": "Je suis de ceux qui pensent que la culture doit être gratuite.",
+              "en": "I am one of those who think culture should be free."
+            },
+            {
+              "fr": "Elle n'est pas de celles qui renoncent.",
+              "en": "She is not one to give up."
+            },
+            {
+              "fr": "Remarquez-le bien, mes chers collègues : je ne demande pas l'impossible.",
+              "en": "Note this well, my dear colleagues: I am not asking for the impossible."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u87-l5-w1",
+          "fr": "la misère",
+          "en": "destitution, extreme poverty",
+          "tip": "Stronger than la pauvreté."
+        },
+        {
+          "id": "u87-l5-w2",
+          "fr": "la souffrance",
+          "en": "suffering",
+          "tip": "From souffrir."
+        },
+        {
+          "id": "u87-l5-w3",
+          "fr": "détruire",
+          "en": "to destroy",
+          "tip": "Like conduire: détruit, nous détruisons."
+        },
+        {
+          "id": "u87-l5-w4",
+          "fr": "amoindrir",
+          "en": "to lessen, to diminish",
+          "tip": "Like finir: amoindrissant."
+        },
+        {
+          "id": "u87-l5-w5",
+          "fr": "circonscrire",
+          "en": "to contain, to limit",
+          "tip": "Like écrire: circonscrit."
+        },
+        {
+          "id": "u87-l5-w6",
+          "fr": "la lèpre",
+          "en": "leprosy",
+          "tip": "Un lépreux = a leper."
+        },
+        {
+          "id": "u87-l5-w7",
+          "fr": "le corps social",
+          "en": "society (seen as a body)",
+          "tip": "A 19th-century image."
+        },
+        {
+          "id": "u87-l5-w8",
+          "fr": "divin(e)",
+          "en": "divine",
+          "tip": "Une loi divine."
+        },
+        {
+          "id": "u87-l5-w9",
+          "fr": "le représentant du peuple",
+          "en": "elected representative of the people",
+          "tip": "The title of members of the Assembly in 1848–1851."
+        },
+        {
+          "id": "u87-l5-w10",
+          "fr": "le paupérisme",
+          "en": "pauperism, mass poverty",
+          "tip": "A 19th-century word for poverty as a social problem."
+        },
+        {
+          "id": "u87-l5-w11",
+          "fr": "les murmures",
+          "en": "murmurs (of disapproval)",
+          "tip": "Un murmure; in parliamentary reports: (Murmures.)"
+        },
+        {
+          "id": "u87-l5-w12",
+          "fr": "l'indignation",
+          "en": "indignation, outrage",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u87-l5-w13",
+          "fr": "l'assistance publique",
+          "en": "public assistance, state relief for the poor",
+          "tip": "Feminine. A 19th-century term."
+        },
+        {
+          "id": "u87-l5-w14",
+          "fr": "le dénuement",
+          "en": "destitution, deprivation",
+          "tip": "Le dénuement le plus total."
+        },
+        {
+          "id": "u87-l5-w15",
+          "fr": "l'indigence",
+          "en": "poverty, indigence (formal)",
+          "tip": "Feminine. Un indigent = a pauper."
+        },
+        {
+          "id": "u87-l5-w16",
+          "fr": "le taudis",
+          "en": "slum, hovel",
+          "tip": "Final s silent."
+        },
+        {
+          "id": "u87-l5-w17",
+          "fr": "la mendicité",
+          "en": "begging",
+          "tip": "Un mendiant = a beggar."
+        },
+        {
+          "id": "u87-l5-w18",
+          "fr": "le législateur",
+          "en": "lawmaker, legislator",
+          "tip": "From la loi: those who make laws."
+        },
+        {
+          "id": "u87-l5-w19",
+          "fr": "la postérité",
+          "en": "posterity",
+          "tip": "Passer à la postérité = to go down in history."
+        },
+        {
+          "id": "u87-l5-w20",
+          "fr": "fustiger",
+          "en": "to castigate, to lash out at",
+          "tip": "Like manger: nous fustigeons."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u87-l5-s1",
+          "fr": "Pour Hugo, la souffrance est une loi divine, mais la misère est l'affaire du législateur.",
+          "en": "For Hugo, suffering is a divine law, but destitution is the lawmaker's business.",
+          "note": "u87-l5-n1"
+        },
+        {
+          "id": "u87-l5-s2",
+          "fr": "Victor Hugo était représentant du peuple depuis 1848.",
+          "en": "Victor Hugo had been a representative of the people since 1848.",
+          "note": "u87-l5-n1"
+        },
+        {
+          "id": "u87-l5-s3",
+          "fr": "Le 9 juillet 1849, il monte à la tribune pour fustiger l'indifférence face à la misère.",
+          "en": "On 9 July 1849, he goes up to the rostrum to castigate indifference to destitution.",
+          "note": "u87-l5-n1"
+        },
+        {
+          "id": "u87-l5-s4",
+          "fr": "Hugo ne veut pas amoindrir la misère : il veut la détruire.",
+          "en": "Hugo does not want to lessen destitution: he wants to destroy it.",
+          "note": "u87-l5-n2"
+        },
+        {
+          "id": "u87-l5-s5",
+          "fr": "Il compare la misère à une maladie du corps social.",
+          "en": "He compares destitution to a disease of the social body.",
+          "note": "u87-l5-n2"
+        },
+        {
+          "id": "u87-l5-s6",
+          "fr": "Je suis de ceux qui pensent qu'on peut agir contre l'indigence.",
+          "en": "I am one of those who think we can act against poverty.",
+          "note": "u87-l5-n3"
+        },
+        {
+          "id": "u87-l5-s7",
+          "fr": "À Paris, des familles entières vivaient dans des taudis, dans le dénuement le plus total.",
+          "en": "In Paris, whole families lived in slums, in utter destitution."
+        },
+        {
+          "id": "u87-l5-s8",
+          "fr": "Au XIXe siècle, la mendicité était un délit.",
+          "en": "In the 19th century, begging was an offence."
+        },
+        {
+          "id": "u87-l5-s9",
+          "fr": "Ses propos ont provoqué l'indignation d'une partie de l'hémicycle.",
+          "en": "His words outraged part of the chamber."
+        },
+        {
+          "id": "u87-l5-s10",
+          "fr": "Ce discours est passé à la postérité.",
+          "en": "This speech has gone down in history."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u87-l5-g1",
+          "prompt": "Ce jour-là, Hugo ___ l'indifférence des puissants.",
+          "en": "That day, Hugo castigates the indifference of the powerful.",
+          "answer": "fustige",
+          "options": [
+            "fustige",
+            "fustigue",
+            "fustigent"
+          ],
+          "why": "u87-l5-n1"
+        },
+        {
+          "id": "u87-l5-g2",
+          "prompt": "Hugo ne veut pas amoindrir la misère : il veut la ___.",
+          "en": "Hugo does not want to lessen destitution: he wants to destroy it.",
+          "answer": "détruire",
+          "options": [
+            "détruire",
+            "détruit",
+            "détruise"
+          ],
+          "why": "u87-l5-n2"
+        },
+        {
+          "id": "u87-l5-g3",
+          "prompt": "La misère peut disparaître comme la lèpre a ___.",
+          "en": "Destitution can disappear as leprosy has disappeared.",
+          "answer": "disparu",
+          "options": [
+            "disparu",
+            "disparue",
+            "disparaît"
+          ],
+          "why": "u87-l5-n2"
+        },
+        {
+          "id": "u87-l5-g4",
+          "prompt": "Je suis de ceux qui ___ qu'on peut détruire la misère.",
+          "en": "I am one of those who think destitution can be destroyed.",
+          "answer": "pensent",
+          "options": [
+            "pensent",
+            "pense",
+            "pensant"
+          ],
+          "why": "u87-l5-n3"
+        },
+        {
+          "id": "u87-l5-g5",
+          "prompt": "Elle n'est pas de ___ qui renoncent.",
+          "en": "She is not one to give up.",
+          "answer": "celles",
+          "options": [
+            "celles",
+            "celle",
+            "celui"
+          ],
+          "why": "u87-l5-n3"
+        },
+        {
+          "id": "u87-l5-g6",
+          "prompt": "Remarquez-___ bien, messieurs.",
+          "en": "Note this well, gentlemen.",
+          "answer": "le",
+          "options": [
+            "le",
+            "en",
+            "y"
+          ],
+          "why": "u87-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u87-l5-v1",
+          "kind": "timeline",
+          "title": "Victor Hugo, writer and politician",
+          "points": [
+            {
+              "label": "1802",
+              "fr": "Naissance à Besançon.",
+              "en": "Born in Besançon."
+            },
+            {
+              "label": "1831",
+              "fr": "Publication de Notre-Dame de Paris.",
+              "en": "Notre-Dame de Paris is published."
+            },
+            {
+              "label": "1848",
+              "fr": "Élu représentant du peuple à l'Assemblée.",
+              "en": "Elected representative of the people."
+            },
+            {
+              "label": "1849",
+              "fr": "Discours sur la misère, le 9 juillet.",
+              "en": "Speech on destitution, 9 July."
+            },
+            {
+              "label": "1851",
+              "fr": "Il s'oppose au coup d'État de Louis-Napoléon Bonaparte et part en exil.",
+              "en": "He opposes Louis-Napoléon Bonaparte's coup and goes into exile."
+            },
+            {
+              "label": "1862",
+              "fr": "Les Misérables paraissent, pendant l'exil.",
+              "en": "Les Misérables is published, during his exile."
+            },
+            {
+              "label": "1870",
+              "fr": "Retour à Paris après la chute du Second Empire.",
+              "en": "Returns to Paris after the fall of the Second Empire."
+            },
+            {
+              "label": "1885",
+              "fr": "Mort à Paris ; funérailles nationales et Panthéon.",
+              "en": "Dies in Paris; state funeral and burial in the Panthéon."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u87-l5-r1",
+          "kind": "article",
+          "title": "Victor Hugo à la tribune",
+          "source": "Written for the course",
+          "intro": "Background to the speech Victor Hugo gave to the Assembly on 9 July 1849. Look out for the inversions, the ne explétif and the formal style.",
+          "lines": [
+            {
+              "fr": "Le 9 juillet 1849, l'Assemblée nationale législative débat d'une proposition sur l'assistance publique.",
+              "en": "On 9 July 1849, the Legislative National Assembly is debating a proposal on public assistance."
+            },
+            {
+              "fr": "Parmi les orateurs figure un représentant du peuple déjà célèbre dans toute l'Europe : Victor Hugo.",
+              "en": "Among the speakers is a representative of the people already famous all over Europe: Victor Hugo."
+            },
+            {
+              "fr": "Poète, romancier, auteur de Notre-Dame de Paris, il est membre de l'Assemblée depuis un an.",
+              "en": "A poet, a novelist, the author of Notre-Dame de Paris, he has sat in the Assembly for a year."
+            },
+            {
+              "fr": "Élu avec le soutien des conservateurs, il pourrait se contenter de voter avec son camp.",
+              "en": "Elected with conservative support, he could simply vote with his side."
+            },
+            {
+              "fr": "Ce jour-là, pourtant, il monte à la tribune pour parler de la misère, ce que l'on nomme alors le paupérisme.",
+              "en": "That day, however, he goes up to the rostrum to speak about destitution, what was then called pauperism."
+            },
+            {
+              "fr": "Il ne se contente pas de décrire le dénuement des plus pauvres, les taudis, la faim ; il affirme que la misère n'est pas une fatalité.",
+              "en": "He does not just describe the deprivation of the poorest, the slums, the hunger; he declares that destitution is not inevitable."
+            },
+            {
+              "fr": "Des cas précis, observés dans les quartiers pauvres de Paris, appuient son propos.",
+              "en": "Specific cases, seen in the poor districts of Paris, support his argument."
+            },
+            {
+              "fr": "La souffrance, dit-il, est une loi divine : nul ne peut la supprimer.",
+              "en": "Suffering, he says, is a divine law: no one can abolish it."
+            },
+            {
+              "fr": "La misère, en revanche, est l'affaire du législateur : on peut, on doit la détruire.",
+              "en": "Destitution, on the other hand, is the lawmaker's business: it can, it must be destroyed."
+            },
+            {
+              "fr": "Peut-être Hugo savait-il que ses mots choqueraient une partie de l'hémicycle.",
+              "en": "Perhaps Hugo knew that his words would shock part of the chamber."
+            },
+            {
+              "fr": "Des murmures se seraient élevés à droite pendant son intervention.",
+              "en": "Murmurs are said to have come from the right during his speech."
+            },
+            {
+              "fr": "Ses propos auraient en effet indigné bon nombre de ses alliés, et l'on voit souvent dans ce discours le début de son éloignement de la droite.",
+              "en": "His words are said to have outraged many of his allies, and this speech is often seen as the beginning of his move away from the right."
+            },
+            {
+              "fr": "En décembre 1851, il s'oppose au coup d'État de Louis-Napoléon Bonaparte et doit s'exiler pendant près de vingt ans.",
+              "en": "In December 1851, he opposes Louis-Napoléon Bonaparte's coup and has to go into exile for nearly twenty years."
+            },
+            {
+              "fr": "C'est en exil qu'il achève Les Misérables, publiés en 1862, où la misère qu'il combattait à la tribune prend le visage de Fantine, de Cosette et de Jean Valjean.",
+              "en": "It is in exile that he finishes Les Misérables, published in 1862, in which the destitution he fought at the rostrum takes on the faces of Fantine, Cosette and Jean Valjean."
+            },
+            {
+              "fr": "Aussi peut-on lire le discours de 1849 comme un prélude au roman.",
+              "en": "So the 1849 speech can be read as a prelude to the novel."
+            },
+            {
+              "fr": "Encore faut-il, pour le comprendre, le replacer dans son époque : l'idée que l'État doive agir contre la pauvreté était alors loin d'aller de soi.",
+              "en": "Still, to understand it, one has to put it back in its time: the idea that the State should act against poverty was far from obvious then."
+            },
+            {
+              "fr": "Aujourd'hui, on le cite sans doute plus souvent qu'on ne le lit en entier.",
+              "en": "Today it is probably quoted more often than it is read in full."
+            },
+            {
+              "fr": "Rares sont les discours politiques qui ont gardé une telle force.",
+              "en": "Few political speeches have kept such power."
+            },
+            {
+              "fr": "Telle est en effet sa force : plus d'un siècle et demi plus tard, il n'a rien perdu de son actualité.",
+              "en": "Such indeed is its power: more than a century and a half later, it has lost none of its relevance."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What was the Assembly debating on 9 July 1849?",
+              "options": [
+                "Public assistance for the poor",
+                "The death penalty",
+                "Hugo's exile"
+              ],
+              "answer": "Public assistance for the poor"
+            },
+            {
+              "q": "Why was Hugo's speech surprising?",
+              "options": [
+                "He had been elected with conservative support",
+                "He was not a member of the Assembly",
+                "He had never written about poverty"
+              ],
+              "answer": "He had been elected with conservative support"
+            },
+            {
+              "q": "What happened to Hugo after December 1851?",
+              "options": [
+                "He went into exile for nearly twenty years",
+                "He became head of state",
+                "He stopped writing"
+              ],
+              "answer": "He went into exile for nearly twenty years"
+            }
+          ]
+        },
+        {
+          "id": "u87-l5-r2",
+          "kind": "culture",
+          "title": "Détruire la misère (extrait)",
+          "source": "Victor Hugo, discours à l'Assemblée nationale législative, 9 juillet 1849",
+          "intro": "Four sentences from the speech, quoted as published. Hugo is speaking to the other members of the Assembly (\"messieurs\").",
+          "lines": [
+            {
+              "fr": "Je ne suis pas, messieurs, de ceux qui croient qu'on peut supprimer la souffrance en ce monde ; la souffrance est une loi divine ; mais je suis de ceux qui pensent et qui affirment qu'on peut détruire la misère.",
+              "en": "I am not, gentlemen, one of those who believe that suffering can be abolished in this world; suffering is a divine law; but I am one of those who think and who declare that destitution can be destroyed."
+            },
+            {
+              "fr": "Remarquez-le bien, messieurs, je ne dis pas diminuer, amoindrir, limiter, circonscrire, je dis détruire.",
+              "en": "Mark this well, gentlemen: I do not say reduce, lessen, limit, contain; I say destroy."
+            },
+            {
+              "fr": "La misère est une maladie du corps social comme la lèpre était une maladie du corps humain ; la misère peut disparaître comme la lèpre a disparu.",
+              "en": "Destitution is a disease of the social body as leprosy was a disease of the human body; destitution can disappear as leprosy has disappeared."
+            },
+            {
+              "fr": "Détruire la misère ! oui, cela est possible.",
+              "en": "Destroy destitution! Yes, it is possible."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does Hugo say cannot be abolished in this world?",
+              "options": [
+                "Suffering",
+                "Destitution",
+                "Leprosy"
+              ],
+              "answer": "Suffering"
+            },
+            {
+              "q": "Why does he list diminuer, amoindrir, limiter, circonscrire?",
+              "options": [
+                "To show that he wants more than that: destruction",
+                "Because they mean the same as détruire",
+                "To describe what the Assembly has already done"
+              ],
+              "answer": "To show that he wants more than that: destruction"
+            },
+            {
+              "q": "What does he compare destitution to?",
+              "options": [
+                "A disease of the social body, like leprosy",
+                "A divine law",
+                "A storm that passes"
+              ],
+              "answer": "A disease of the social body, like leprosy"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

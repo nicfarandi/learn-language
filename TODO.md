@@ -21,9 +21,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **C1** (Stage 7)
 
-- [ ] Unit 87: Inversion and style
-- [ ] Unit 88: Subtle subjunctive
-- [ ] Unit 89: Nominal style
 - [ ] Unit 90: Summarising
 - [ ] Unit 91: The argued essay
 - [ ] Unit 92: Presenting
@@ -81,6 +78,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 89: Nominal style — writing with nouns, abstracts, reports, headlines
+- [x] Unit 88: Subtle subjunctive — relative clauses, superlatives, imparfait du subjonctif; a letter from 1890
+- [x] Unit 87: Inversion and style — stylistic inversion, ne explétif, speeches; Hugo against poverty (1849)
 - [x] Unit 86: Whatever, however — quoi que, quel que, si… que; Verlaine, Chanson d'automne
 - [x] Unit 85: Hedging — journalistic conditional, il semblerait que, rumours; news report
 - [x] Unit 84: The literary past — passé simple and passé antérieur, tales; La Fontaine, Le Corbeau et le Renard

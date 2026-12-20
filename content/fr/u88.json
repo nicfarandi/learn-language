@@ -1,0 +1,2236 @@
+{
+  "id": "u88",
+  "number": 88,
+  "title": "Subtle subjunctive",
+  "summary": "Use the subjunctive where only careful French puts it: in relative clauses (un livre qui soit…), after superlatives and le seul, in the imperfect subjunctive of classic texts (qu'il fût, qu'il vînt) and after formal conjunctions like non que and pour peu que. Then read a letter written in 1890.",
+  "canDo": [
+    "I can use the subjunctive in a relative clause to describe something I am looking for or that may not exist.",
+    "I can use the subjunctive after a superlative or le seul, le premier, le dernier, and choose the indicative for a plain fact.",
+    "I can recognise the imperfect subjunctive (qu'il fût, qu'il eût, qu'il vînt) in a classic text and say it in modern French.",
+    "I can use formal conjunctions with the subjunctive (non que, encore que, pour peu que, si tant est que) and read a 19th-century letter."
+  ],
+  "lessons": [
+    {
+      "id": "u88-l1",
+      "title": "In relative clauses",
+      "goal": "I can use the subjunctive after qui, que or où to describe something I am looking for, something that does not exist, or something I doubt exists.",
+      "notes": [
+        {
+          "id": "u88-l1-n1",
+          "title": "Un exemplaire qui soit… : ce qu'on cherche",
+          "body": "Après *qui, que, où, dont*, on met en général l'indicatif : la chose existe. Mais si l'on décrit une chose **qu'on cherche** ou **qu'on souhaite**, sans savoir si elle existe, on emploie le **subjonctif** : *J'ai trouvé un exemplaire qui **est** en bon état* / *Je cherche un exemplaire qui **soit** en bon état.* In short: in a relative clause, the subjunctive describes something wanted or imagined; the indicative something that exists.",
+          "examples": [
+            {
+              "fr": "Je cherche une édition qui soit illustrée.",
+              "en": "I'm looking for an edition that is illustrated."
+            },
+            {
+              "fr": "J'ai trouvé une édition qui est illustrée.",
+              "en": "I've found an edition that is illustrated."
+            },
+            {
+              "fr": "Capucine voudrait un exemplaire qui ait encore sa reliure d'origine.",
+              "en": "Capucine would like a copy that still has its original binding."
+            }
+          ]
+        },
+        {
+          "id": "u88-l1-n2",
+          "title": "Personne qui sache, rien qui vaille : après une négation",
+          "body": "Après une **négation** ou un mot comme *personne, rien, aucun*, la relative prend le subjonctif : on parle de quelque chose qui n'existe pas. *Il n'y a personne qui **sache** lire ce manuscrit. Je ne connais aucun libraire qui **ait** ce livre.* In short: after a negative (personne, rien, aucun), the relative clause takes the subjunctive.",
+          "examples": [
+            {
+              "fr": "Il n'y a personne qui sache déchiffrer ce manuscrit.",
+              "en": "There is no one who can decipher this manuscript."
+            },
+            {
+              "fr": "Je ne connais aucun bouquiniste qui ait ce livre.",
+              "en": "I know of no second-hand bookseller who has this book."
+            },
+            {
+              "fr": "Il n'y a rien dans ce carton qui vaille la peine d'être gardé.",
+              "en": "There is nothing in this box worth keeping."
+            }
+          ]
+        },
+        {
+          "id": "u88-l1-n3",
+          "title": "Connaissez-vous quelqu'un qui… ? : la question et le doute",
+          "body": "Dans une **question**, ou quand on doute que la chose existe, le subjonctif est aussi possible : *Connaissez-vous quelqu'un qui **puisse** réparer cette reliure ?* Avec l'indicatif, on pense que la personne existe : *Je connais quelqu'un qui **peut** la réparer.* In short: in questions and when in doubt, the subjunctive shows you are not sure such a thing exists.",
+          "examples": [
+            {
+              "fr": "Connaissez-vous quelqu'un qui puisse réparer cette reliure ?",
+              "en": "Do you know anyone who could repair this binding?"
+            },
+            {
+              "fr": "Y a-t-il un libraire qui fasse des recherches pour ses clients ?",
+              "en": "Is there a bookseller who searches for books for customers?"
+            },
+            {
+              "fr": "Je connais un libraire qui fait des recherches pour ses clients.",
+              "en": "I know a bookseller who searches for books for customers."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u88-l1-w1",
+          "fr": "le bouquiniste",
+          "en": "second-hand bookseller",
+          "tip": "The famous green boxes along the Seine in Paris."
+        },
+        {
+          "id": "u88-l1-w2",
+          "fr": "l'édition originale",
+          "en": "first edition",
+          "tip": "Feminine. Much sought after by collectors."
+        },
+        {
+          "id": "u88-l1-w3",
+          "fr": "l'exemplaire",
+          "en": "copy (of a book)",
+          "tip": "Masculine: un exemplaire, tiré à mille exemplaires."
+        },
+        {
+          "id": "u88-l1-w4",
+          "fr": "relié(e)",
+          "en": "bound (a book)",
+          "tip": "Un livre relié en cuir."
+        },
+        {
+          "id": "u88-l1-w5",
+          "fr": "dédicacé(e)",
+          "en": "signed with a dedication",
+          "tip": "Un exemplaire dédicacé par l'auteur."
+        },
+        {
+          "id": "u88-l1-w6",
+          "fr": "le manuscrit",
+          "en": "manuscript",
+          "tip": "From the Latin: written by hand."
+        },
+        {
+          "id": "u88-l1-w7",
+          "fr": "la reliure",
+          "en": "binding",
+          "tip": "From relier."
+        },
+        {
+          "id": "u88-l1-w8",
+          "fr": "introuvable",
+          "en": "impossible to find",
+          "tip": "Ce livre est devenu introuvable."
+        },
+        {
+          "id": "u88-l1-w9",
+          "fr": "le libraire",
+          "en": "bookseller",
+          "tip": "Not a librarian (le bibliothécaire)."
+        },
+        {
+          "id": "u88-l1-w10",
+          "fr": "le collectionneur / la collectionneuse",
+          "en": "collector",
+          "tip": "Un collectionneur de timbres."
+        },
+        {
+          "id": "u88-l1-w11",
+          "fr": "le marque-page",
+          "en": "bookmark",
+          "tip": "Plural: des marque-pages."
+        },
+        {
+          "id": "u88-l1-w12",
+          "fr": "la page de garde",
+          "en": "endpaper, flyleaf",
+          "tip": "The blank page at the front."
+        },
+        {
+          "id": "u88-l1-w13",
+          "fr": "l'ex-libris",
+          "en": "bookplate (owner's name in a book)",
+          "tip": "Masculine, never changes in the plural."
+        },
+        {
+          "id": "u88-l1-w14",
+          "fr": "le relieur / la relieuse",
+          "en": "bookbinder",
+          "tip": "From relier: le relieur refait les reliures."
+        },
+        {
+          "id": "u88-l1-w15",
+          "fr": "feuilleter",
+          "en": "to leaf through",
+          "tip": "Like jeter: je feuillette."
+        },
+        {
+          "id": "u88-l1-w16",
+          "fr": "rarissime",
+          "en": "extremely rare",
+          "tip": "Stronger than très rare."
+        },
+        {
+          "id": "u88-l1-w17",
+          "fr": "jauni(e)",
+          "en": "yellowed",
+          "tip": "Des pages jaunies."
+        },
+        {
+          "id": "u88-l1-w18",
+          "fr": "corné(e)",
+          "en": "dog-eared",
+          "tip": "Une page cornée."
+        },
+        {
+          "id": "u88-l1-w19",
+          "fr": "le bibliophile",
+          "en": "book lover, book collector",
+          "tip": "Same for a man and a woman: une bibliophile."
+        },
+        {
+          "id": "u88-l1-w20",
+          "fr": "dénicher",
+          "en": "to dig out, to find (after searching)",
+          "tip": "Dénicher une perle rare."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u88-l1-s1",
+          "fr": "Capucine cherche une édition qui soit illustrée par Gustave Doré.",
+          "en": "Capucine is looking for an edition illustrated by Gustave Doré.",
+          "note": "u88-l1-n1"
+        },
+        {
+          "id": "u88-l1-s2",
+          "fr": "Elle voudrait un exemplaire qu'elle puisse prêter aux lecteurs de la médiathèque.",
+          "en": "She would like a copy she can lend to the médiathèque readers.",
+          "note": "u88-l1-n1"
+        },
+        {
+          "id": "u88-l1-s3",
+          "fr": "Le bouquiniste a enfin déniché un exemplaire qui est en bon état.",
+          "en": "The bookseller has finally dug out a copy that is in good condition.",
+          "note": "u88-l1-n1"
+        },
+        {
+          "id": "u88-l1-s4",
+          "fr": "Il n'y a personne en ville qui sache restaurer une reliure ancienne.",
+          "en": "There is no one in town who can restore an old binding.",
+          "note": "u88-l1-n2"
+        },
+        {
+          "id": "u88-l1-s5",
+          "fr": "Je ne connais aucun libraire qui vende encore des éditions originales.",
+          "en": "I know of no bookseller who still sells first editions.",
+          "note": "u88-l1-n2"
+        },
+        {
+          "id": "u88-l1-s6",
+          "fr": "Il n'y a rien dans ce carton qui vaille plus de dix euros.",
+          "en": "There is nothing in this box worth more than ten euros.",
+          "note": "u88-l1-n2"
+        },
+        {
+          "id": "u88-l1-s7",
+          "fr": "Connaissez-vous quelqu'un qui puisse estimer ce manuscrit ?",
+          "en": "Do you know anyone who could value this manuscript?",
+          "note": "u88-l1-n3"
+        },
+        {
+          "id": "u88-l1-s8",
+          "fr": "Ce livre est introuvable : même les collectionneurs ne l'ont pas.",
+          "en": "This book can't be found: even collectors don't have it."
+        },
+        {
+          "id": "u88-l1-s9",
+          "fr": "Sur la page de garde, un ex-libris indique le nom du premier propriétaire.",
+          "en": "On the endpaper, a bookplate gives the first owner's name."
+        },
+        {
+          "id": "u88-l1-s10",
+          "fr": "Les pages sont jaunies et cornées, mais le texte est complet.",
+          "en": "The pages are yellowed and dog-eared, but the text is complete."
+        },
+        {
+          "id": "u88-l1-s11",
+          "fr": "Le bibliophile feuilletait l'ouvrage avec mille précautions.",
+          "en": "The book lover leafed through the volume with the greatest care."
+        },
+        {
+          "id": "u88-l1-s12",
+          "fr": "Cet exemplaire dédicacé par l'auteur est rarissime.",
+          "en": "This copy signed by the author is extremely rare."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u88-l1-g1",
+          "prompt": "Capucine cherche une édition qui ___ illustrée.",
+          "en": "Capucine is looking for an edition that is illustrated.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "sois",
+            "soient"
+          ],
+          "why": "u88-l1-n1"
+        },
+        {
+          "id": "u88-l1-g2",
+          "prompt": "Il n'y a personne en ville qui ___ restaurer une reliure ancienne.",
+          "en": "There is no one in town who can restore an old binding.",
+          "answer": "sache",
+          "options": [
+            "sache",
+            "saches",
+            "sachent"
+          ],
+          "why": "u88-l1-n2"
+        },
+        {
+          "id": "u88-l1-g3",
+          "prompt": "Je ne connais aucun libraire qui ___ encore des éditions originales.",
+          "en": "I know of no bookseller who still sells first editions.",
+          "answer": "vende",
+          "options": [
+            "vende",
+            "vendes",
+            "vendre"
+          ],
+          "why": "u88-l1-n2"
+        },
+        {
+          "id": "u88-l1-g4",
+          "prompt": "Il n'y a rien dans ce carton qui ___ la peine d'être gardé.",
+          "en": "There is nothing in this box worth keeping.",
+          "answer": "vaille",
+          "options": [
+            "vaille",
+            "vaillent",
+            "valoir"
+          ],
+          "why": "u88-l1-n2"
+        },
+        {
+          "id": "u88-l1-g5",
+          "prompt": "Connaissez-vous quelqu'un qui ___ estimer ce manuscrit ?",
+          "en": "Do you know anyone who could value this manuscript?",
+          "answer": "puisse",
+          "options": [
+            "puisse",
+            "puissent",
+            "pouvoir"
+          ],
+          "why": "u88-l1-n3"
+        },
+        {
+          "id": "u88-l1-g6",
+          "prompt": "Le bouquiniste a trouvé un exemplaire qui ___ en bon état.",
+          "en": "The bookseller has found a copy that is in good condition.",
+          "answer": "est",
+          "options": [
+            "est",
+            "es",
+            "être"
+          ],
+          "why": "u88-l1-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u88-l1-v1",
+          "kind": "table",
+          "title": "Indicative or subjunctive after qui, que, où?",
+          "caption": "The question is always the same: does the thing exist for the speaker?",
+          "head": [
+            "Ce que pense la personne",
+            "Mode",
+            "Exemple"
+          ],
+          "rows": [
+            [
+              "Elle a trouvé la chose",
+              "indicatif",
+              "J'ai trouvé un exemplaire qui est en bon état."
+            ],
+            [
+              "Elle la cherche, la souhaite",
+              "subjonctif",
+              "Je cherche un exemplaire qui soit en bon état."
+            ],
+            [
+              "La chose n'existe pas",
+              "subjonctif",
+              "Il n'y a personne qui sache le lire."
+            ],
+            [
+              "Elle doute",
+              "subjonctif",
+              "Connaissez-vous quelqu'un qui puisse le réparer ?"
+            ],
+            [
+              "Elle est sûre",
+              "indicatif",
+              "Je connais quelqu'un qui peut le réparer."
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u88-l1-r1",
+          "kind": "dialogue",
+          "title": "Chez le bouquiniste",
+          "source": "Written for the course",
+          "intro": "Capucine, who works at the Vallonsec médiathèque, visits a second-hand bookseller in town. Listen for every subjunctive after qui or que.",
+          "lines": [
+            {
+              "who": "Capucine",
+              "fr": "Bonjour, monsieur. Je cherche une édition des Fables de La Fontaine qui soit illustrée par Gustave Doré.",
+              "en": "Hello. I'm looking for an edition of La Fontaine's Fables illustrated by Gustave Doré."
+            },
+            {
+              "who": "Le bouquiniste",
+              "fr": "Vous ne cherchez pas la facilité ! Une édition originale ?",
+              "en": "You're not making it easy! A first edition?"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Non, ce serait bien trop cher. Je voudrais simplement un exemplaire qu'on puisse prêter aux lecteurs de la médiathèque.",
+              "en": "No, that would be far too expensive. I just want a copy we can lend to the médiathèque readers."
+            },
+            {
+              "who": "Le bouquiniste",
+              "fr": "J'en ai un, mais la reliure est abîmée et quelques pages sont cornées.",
+              "en": "I have one, but the binding is damaged and a few pages are dog-eared."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Connaissez-vous quelqu'un qui puisse réparer la reliure ?",
+              "en": "Do you know anyone who could repair the binding?"
+            },
+            {
+              "who": "Le bouquiniste",
+              "fr": "Dans la région, il n'y a plus personne qui sache faire ce travail, si ce n'est un vieil artisan à Lyon.",
+              "en": "In this area there is no one left who can do that work, except an old craftsman in Lyon."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Tant pis, nous ferons avec. Et sur la page de garde, il y a un ex-libris ?",
+              "en": "Never mind, we'll make do. And is there a bookplate on the endpaper?"
+            },
+            {
+              "who": "Le bouquiniste",
+              "fr": "Oui, regardez : « Adèle Garnier, 1890 ». C'est peut-être une parente de votre directrice !",
+              "en": "Yes, look: 'Adèle Garnier, 1890'. Perhaps she's a relative of your director!"
+            },
+            {
+              "who": "Capucine",
+              "fr": "C'est la plus belle découverte que j'aie faite cette année. Je le prends !",
+              "en": "It's the best find I've made this year. I'll take it!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What kind of copy does Capucine want?",
+              "options": [
+                "One the médiathèque can lend to readers",
+                "A first edition for a collector",
+                "A signed copy"
+              ],
+              "answer": "One the médiathèque can lend to readers"
+            },
+            {
+              "q": "Why can the binding not be repaired locally?",
+              "options": [
+                "No one in the area can do that work any more",
+                "The book is too old",
+                "It would be too expensive"
+              ],
+              "answer": "No one in the area can do that work any more"
+            },
+            {
+              "q": "What is written on the endpaper?",
+              "options": [
+                "A name and the year 1890",
+                "The price",
+                "The author's dedication"
+              ],
+              "answer": "A name and the year 1890"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u88-l2",
+      "title": "After superlatives",
+      "goal": "I can use the subjunctive after a superlative and after le seul, le premier, le dernier, and keep the indicative for a plain fact.",
+      "notes": [
+        {
+          "id": "u88-l2-n1",
+          "title": "Le plus beau que j'aie lu : le superlatif",
+          "body": "Après un **superlatif** (*le plus…, le moins…, le meilleur, le pire*) suivi de *qui* ou *que*, on emploie souvent le subjonctif. Il exprime un **jugement personnel** : *C'est le plus beau livre que j'**aie** jamais lu.* Avec *jamais*, la phrase devient encore plus forte. Attention à l'accord du participe avec *que* : *la meilleure baguette que j'aie mangé**e***. In short: after a superlative + qui or que, the subjunctive expresses a personal judgement.",
+          "examples": [
+            {
+              "fr": "C'est le plus beau livre que j'aie jamais lu.",
+              "en": "It's the most beautiful book I have ever read."
+            },
+            {
+              "fr": "C'est la meilleure baguette que j'aie mangée cette année.",
+              "en": "It's the best baguette I've eaten this year."
+            },
+            {
+              "fr": "C'est le pire hiver qu'on ait connu depuis longtemps.",
+              "en": "It's the worst winter we have had in a long time."
+            }
+          ]
+        },
+        {
+          "id": "u88-l2-n2",
+          "title": "Le seul, le premier, le dernier qui…",
+          "body": "**Le seul**, **l'unique**, **le premier** et **le dernier** fonctionnent comme des superlatifs : *C'est la seule qui me **comprenne**. C'est le premier roman qu'elle **ait** écrit.* Le subjonctif donne à la phrase un ton soutenu, parfois solennel. In short: le seul, l'unique, le premier and le dernier work like superlatives and often take the subjunctive.",
+          "examples": [
+            {
+              "fr": "Léa est la seule qui me comprenne vraiment.",
+              "en": "Léa is the only one who really understands me."
+            },
+            {
+              "fr": "C'est le premier roman qu'elle ait publié.",
+              "en": "It's the first novel she has published."
+            },
+            {
+              "fr": "Marie Curie reste la seule personne qui ait reçu un prix Nobel dans deux sciences différentes.",
+              "en": "Marie Curie is still the only person to have won a Nobel Prize in two different sciences."
+            }
+          ]
+        },
+        {
+          "id": "u88-l2-n3",
+          "title": "Le fait ou le jugement ?",
+          "body": "Quand on présente un **fait objectif**, vérifiable, on peut garder l'**indicatif** : *Marie Curie est la première femme qui **a reçu** un prix Nobel.* Le subjonctif, lui, souligne une **opinion** ou une **émotion** : *C'est le premier ami qui m'**ait** vraiment écouté.* Les deux modes sont corrects ; le choix change la nuance. In short: the indicative presents a plain fact; the subjunctive stresses a judgement or a feeling.",
+          "examples": [
+            {
+              "fr": "Marie Curie est la première femme qui a reçu un prix Nobel.",
+              "en": "Marie Curie is the first woman who received a Nobel Prize."
+            },
+            {
+              "fr": "C'est le premier ami qui m'ait vraiment écouté.",
+              "en": "He is the first friend who has ever really listened to me."
+            },
+            {
+              "fr": "Le dernier train qui part ce soir est à 22 h.",
+              "en": "The last train leaving tonight is at 10 pm."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u88-l2-w1",
+          "fr": "inégalé(e)",
+          "en": "unequalled, unrivalled",
+          "tip": "Un record inégalé."
+        },
+        {
+          "id": "u88-l2-w2",
+          "fr": "sans pareil",
+          "en": "unparalleled, like no other",
+          "tip": "Never changes: une beauté sans pareil (also sans pareille)."
+        },
+        {
+          "id": "u88-l2-w3",
+          "fr": "hors pair",
+          "en": "outstanding, second to none",
+          "tip": "Un cuisinier hors pair. Never changes."
+        },
+        {
+          "id": "u88-l2-w4",
+          "fr": "inouï(e)",
+          "en": "unheard of, incredible",
+          "tip": "Mind the ï: une violence inouïe."
+        },
+        {
+          "id": "u88-l2-w5",
+          "fr": "le joyau",
+          "en": "jewel, gem",
+          "tip": "Plural: des joyaux."
+        },
+        {
+          "id": "u88-l2-w6",
+          "fr": "le fleuron",
+          "en": "jewel in the crown, flagship",
+          "tip": "Le fleuron de l'industrie française."
+        },
+        {
+          "id": "u88-l2-w7",
+          "fr": "le précurseur",
+          "en": "forerunner, pioneer",
+          "tip": "Un précurseur du cinéma."
+        },
+        {
+          "id": "u88-l2-w8",
+          "fr": "inédit(e)",
+          "en": "unpublished; brand new, never seen",
+          "tip": "Un texte inédit, une situation inédite."
+        },
+        {
+          "id": "u88-l2-w9",
+          "fr": "sans précédent",
+          "en": "unprecedented",
+          "tip": "Une crise sans précédent."
+        },
+        {
+          "id": "u88-l2-w10",
+          "fr": "le summum",
+          "en": "the height, the peak",
+          "tip": "Le summum de l'élégance."
+        },
+        {
+          "id": "u88-l2-w11",
+          "fr": "le comble",
+          "en": "the height; the last straw",
+          "tip": "C'est le comble !"
+        },
+        {
+          "id": "u88-l2-w12",
+          "fr": "l'apogée",
+          "en": "peak, apogee",
+          "tip": "Masculine: à l'apogée de sa carrière."
+        },
+        {
+          "id": "u88-l2-w13",
+          "fr": "incomparable",
+          "en": "incomparable",
+          "tip": "Un talent incomparable."
+        },
+        {
+          "id": "u88-l2-w14",
+          "fr": "mémorable",
+          "en": "memorable",
+          "tip": "Une soirée mémorable."
+        },
+        {
+          "id": "u88-l2-w15",
+          "fr": "indépassable",
+          "en": "unsurpassable",
+          "tip": "Un modèle indépassable."
+        },
+        {
+          "id": "u88-l2-w16",
+          "fr": "la consécration",
+          "en": "crowning achievement, recognition",
+          "tip": "Ce prix est la consécration de toute une vie."
+        },
+        {
+          "id": "u88-l2-w17",
+          "fr": "la perle rare",
+          "en": "rare gem, the ideal person or thing",
+          "tip": "Trouver la perle rare."
+        },
+        {
+          "id": "u88-l2-w18",
+          "fr": "le lauréat / la lauréate",
+          "en": "prizewinner",
+          "tip": "La lauréate du prix Goncourt."
+        },
+        {
+          "id": "u88-l2-w19",
+          "fr": "le prodige",
+          "en": "prodigy, marvel",
+          "tip": "Un enfant prodige."
+        },
+        {
+          "id": "u88-l2-w20",
+          "fr": "le nec plus ultra",
+          "en": "the very best, the ultimate",
+          "tip": "Latin, never changes."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u88-l2-s1",
+          "fr": "C'est le plus beau livre que j'aie jamais lu.",
+          "en": "It's the most beautiful book I have ever read.",
+          "note": "u88-l2-n1"
+        },
+        {
+          "id": "u88-l2-s2",
+          "fr": "Selon le jury, c'est la meilleure baguette qu'il ait goûtée cette année.",
+          "en": "According to the jury, it's the best baguette it has tasted this year.",
+          "note": "u88-l2-n1"
+        },
+        {
+          "id": "u88-l2-s3",
+          "fr": "C'est le pire hiver qu'on ait connu depuis vingt ans.",
+          "en": "It's the worst winter we've had for twenty years.",
+          "note": "u88-l2-n1"
+        },
+        {
+          "id": "u88-l2-s4",
+          "fr": "Basile est le seul boulanger du canton qui ait reçu ce prix.",
+          "en": "Basile is the only baker in the district to have received this prize.",
+          "note": "u88-l2-n2"
+        },
+        {
+          "id": "u88-l2-s5",
+          "fr": "C'est le premier roman qu'elle ait publié.",
+          "en": "It's the first novel she has published.",
+          "note": "u88-l2-n2"
+        },
+        {
+          "id": "u88-l2-s6",
+          "fr": "Marie Curie est la première femme qui a reçu un prix Nobel.",
+          "en": "Marie Curie is the first woman who received a Nobel Prize.",
+          "note": "u88-l2-n3"
+        },
+        {
+          "id": "u88-l2-s7",
+          "fr": "Ce succès est sans précédent dans l'histoire du concours.",
+          "en": "This success is unprecedented in the history of the competition."
+        },
+        {
+          "id": "u88-l2-s8",
+          "fr": "Avec ce prix, Basile atteint l'apogée de sa carrière : c'est la consécration.",
+          "en": "With this prize, Basile reaches the peak of his career: it is his crowning achievement."
+        },
+        {
+          "id": "u88-l2-s9",
+          "fr": "Le comble, c'est que la lauréate n'est même pas venue chercher son prix.",
+          "en": "To top it all, the prizewinner didn't even come to collect her prize."
+        },
+        {
+          "id": "u88-l2-s10",
+          "fr": "Ce manuscrit inédit est une découverte inouïe.",
+          "en": "This unpublished manuscript is an incredible discovery."
+        },
+        {
+          "id": "u88-l2-s11",
+          "fr": "Le château est le joyau de la région, et son vin le fleuron de l'économie locale.",
+          "en": "The château is the jewel of the region, and its wine the pride of the local economy."
+        },
+        {
+          "id": "u88-l2-s12",
+          "fr": "Mozart était un prodige : il composait dès l'âge de cinq ans.",
+          "en": "Mozart was a prodigy: he was composing from the age of five."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u88-l2-g1",
+          "prompt": "C'est le plus beau livre que j'___ jamais lu.",
+          "en": "It's the most beautiful book I have ever read.",
+          "answer": "aie",
+          "options": [
+            "aie",
+            "aies",
+            "ait"
+          ],
+          "why": "u88-l2-n1"
+        },
+        {
+          "id": "u88-l2-g2",
+          "prompt": "C'est le pire hiver qu'on ___ connu depuis vingt ans.",
+          "en": "It's the worst winter we've had for twenty years.",
+          "answer": "ait",
+          "options": [
+            "ait",
+            "aie",
+            "aient"
+          ],
+          "why": "u88-l2-n1"
+        },
+        {
+          "id": "u88-l2-g3",
+          "prompt": "C'est la meilleure baguette que j'aie ___ cette année.",
+          "en": "It's the best baguette I've eaten this year.",
+          "answer": "mangée",
+          "options": [
+            "mangée",
+            "mangé",
+            "mangées"
+          ],
+          "why": "u88-l2-n1"
+        },
+        {
+          "id": "u88-l2-g4",
+          "prompt": "Basile est le seul boulanger du canton qui ___ reçu ce prix.",
+          "en": "Basile is the only baker in the district to have received this prize.",
+          "answer": "ait",
+          "options": [
+            "ait",
+            "aie",
+            "aies"
+          ],
+          "why": "u88-l2-n2"
+        },
+        {
+          "id": "u88-l2-g5",
+          "prompt": "C'est le seul artisan qui ___ encore ce travail.",
+          "en": "He is the only craftsman who still does this work.",
+          "answer": "fasse",
+          "options": [
+            "fasse",
+            "fasses",
+            "faire"
+          ],
+          "why": "u88-l2-n2"
+        },
+        {
+          "id": "u88-l2-g6",
+          "prompt": "C'est le premier ami qui m'___ vraiment écouté.",
+          "en": "He is the first friend who has ever really listened to me.",
+          "answer": "ait",
+          "options": [
+            "ait",
+            "aie",
+            "aient"
+          ],
+          "why": "u88-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u88-l2-v1",
+          "kind": "table",
+          "title": "Fact or judgement?",
+          "caption": "After a superlative both moods are correct: the indicative states, the subjunctive judges.",
+          "head": [
+            "Après…",
+            "Fait (indicatif)",
+            "Jugement (subjonctif)"
+          ],
+          "rows": [
+            [
+              "le premier",
+              "la première femme qui a reçu un Nobel",
+              "le premier ami qui m'ait écouté"
+            ],
+            [
+              "le seul",
+              "le seul train qui part ce soir",
+              "la seule qui me comprenne"
+            ],
+            [
+              "le plus…",
+              "le plus haut sommet qui se trouve en France",
+              "le plus beau livre que j'aie lu"
+            ]
+          ]
+        },
+        {
+          "id": "u88-l2-v2",
+          "kind": "scale",
+          "title": "From good to unrivalled",
+          "from": "Good",
+          "to": "Unrivalled",
+          "items": [
+            {
+              "fr": "bon",
+              "en": "good"
+            },
+            {
+              "fr": "remarquable",
+              "en": "remarkable"
+            },
+            {
+              "fr": "exceptionnel",
+              "en": "exceptional"
+            },
+            {
+              "fr": "hors pair",
+              "en": "second to none"
+            },
+            {
+              "fr": "incomparable",
+              "en": "incomparable"
+            },
+            {
+              "fr": "inégalé",
+              "en": "unrivalled"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u88-l3",
+      "title": "Imparfait du subjonctif",
+      "goal": "I can recognise the imperfect subjunctive (qu'il fût, qu'il eût, qu'il vînt) in classic texts, and the few phrases where it is still alive.",
+      "notes": [
+        {
+          "id": "u88-l3-n1",
+          "title": "Qu'il fût, qu'il eût : reconnaître les formes",
+          "body": "L'**imparfait du subjonctif** se forme sur le passé simple. Prenez la forme *il* du passé simple, mettez un accent circonflexe sur la dernière voyelle et terminez par un *t* : *il parla* → *qu'il parl**ât***, *il finit* → *qu'il fin**ît***, *il fut* → *qu'il f**û**t*, *il eut* → *qu'il **eût***. Les autres personnes ont *-sse, -sses, -ssions, -ssiez, -ssent* : *que je fusse, qu'ils eussent*. Aujourd'hui, il suffit de le **reconnaître**, surtout à la 3e personne. In short: the imperfect subjunctive is built on the passé simple (il fut → qu'il fût); you mainly need to recognise the il/elle form.",
+          "examples": [
+            {
+              "fr": "Il fallait qu'elle partît avant la nuit.",
+              "en": "She had to leave before nightfall."
+            },
+            {
+              "fr": "Bien qu'il fût riche, il vivait simplement.",
+              "en": "Although he was rich, he lived simply."
+            },
+            {
+              "fr": "Elle attendait qu'il vînt la chercher.",
+              "en": "She was waiting for him to come and fetch her."
+            }
+          ],
+          "more": "Do not confuse il fut (passé simple, indicative) and qu'il fût (subjunctive): only the circumflex tells them apart. Same for il eut / qu'il eût, il fit / qu'il fît, il vint / qu'il vînt."
+        },
+        {
+          "id": "u88-l3-n2",
+          "title": "Je voulais qu'il vînt : la concordance des temps",
+          "body": "Dans la langue classique, quand le verbe principal est au **passé** ou au conditionnel, le subjonctif passe à l'imparfait : *Je voulais qu'il **vînt***. Aujourd'hui, on dit simplement *Je voulais qu'il **vienne***. Pour une action terminée, on trouve le **plus-que-parfait du subjonctif** : *qu'il **eût fini*** = qu'il ait fini. Lisez ces formes comme un subjonctif présent ou passé. In short: classic French uses the imperfect subjunctive after a past main verb; read qu'il vînt as qu'il vienne, and qu'il eût fini as qu'il ait fini.",
+          "examples": [
+            {
+              "fr": "Je voulais qu'il vînt. (Aujourd'hui : qu'il vienne.)",
+              "en": "I wanted him to come."
+            },
+            {
+              "fr": "Il était impossible qu'elle le sût. (Aujourd'hui : qu'elle le sache.)",
+              "en": "She could not possibly have known."
+            },
+            {
+              "fr": "On attendit qu'il eût fini de parler. (Aujourd'hui : qu'il ait fini.)",
+              "en": "They waited until he had finished speaking."
+            }
+          ]
+        },
+        {
+          "id": "u88-l3-n3",
+          "title": "Ne fût-ce que, dût-il : des formes encore vivantes",
+          "body": "Quelques tours figés s'emploient encore, à l'écrit et dans les discours : **ne fût-ce que** (= ne serait-ce que, même seulement), **fût-ce** (= même si c'était), **dût-il** (= même s'il devait). *Venez, ne fût-ce qu'une heure.* In short: a few fixed phrases are still alive: ne fût-ce que (even if only), fût-ce (even if it were), dût-il (even if he had to).",
+          "examples": [
+            {
+              "fr": "Passez nous voir, ne fût-ce qu'une heure.",
+              "en": "Come and see us, even if only for an hour."
+            },
+            {
+              "fr": "Il refusera, fût-ce au prix de sa carrière.",
+              "en": "He will refuse, even at the cost of his career."
+            },
+            {
+              "fr": "Elle tiendra parole, dût-elle y passer la nuit.",
+              "en": "She will keep her word, even if she has to spend all night on it."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u88-l3-w1",
+          "fr": "la redingote",
+          "en": "frock coat",
+          "tip": "A long, fitted coat."
+        },
+        {
+          "id": "u88-l3-w2",
+          "fr": "le fiacre",
+          "en": "cab (horse-drawn, for hire)",
+          "tip": "Paris's taxi before the motor car."
+        },
+        {
+          "id": "u88-l3-w3",
+          "fr": "la calèche",
+          "en": "open carriage, barouche",
+          "tip": "Une promenade en calèche."
+        },
+        {
+          "id": "u88-l3-w4",
+          "fr": "la dot",
+          "en": "dowry",
+          "tip": "Pronounce the t: la dotte."
+        },
+        {
+          "id": "u88-l3-w5",
+          "fr": "le précepteur",
+          "en": "private tutor",
+          "tip": "Taught the children of rich families at home."
+        },
+        {
+          "id": "u88-l3-w6",
+          "fr": "la gouvernante",
+          "en": "governess; housekeeper",
+          "tip": "Also used for a housekeeper today."
+        },
+        {
+          "id": "u88-l3-w7",
+          "fr": "le notaire",
+          "en": "notary (drafts deeds and wills)",
+          "tip": "Still essential in France to buy a house."
+        },
+        {
+          "id": "u88-l3-w8",
+          "fr": "le haut-de-forme",
+          "en": "top hat",
+          "tip": "Plural: des hauts-de-forme."
+        },
+        {
+          "id": "u88-l3-w9",
+          "fr": "le testament",
+          "en": "will (document)",
+          "tip": "Faire son testament."
+        },
+        {
+          "id": "u88-l3-w10",
+          "fr": "le domestique",
+          "en": "servant",
+          "tip": "Les domestiques = the household staff."
+        },
+        {
+          "id": "u88-l3-w11",
+          "fr": "le cocher",
+          "en": "coachman",
+          "tip": "Drove the fiacre or the calèche."
+        },
+        {
+          "id": "u88-l3-w12",
+          "fr": "la malle",
+          "en": "trunk (for travel)",
+          "tip": "Faire ses malles = to pack up and leave."
+        },
+        {
+          "id": "u88-l3-w13",
+          "fr": "le châle",
+          "en": "shawl",
+          "tip": "Mind the â."
+        },
+        {
+          "id": "u88-l3-w14",
+          "fr": "la bourgeoisie",
+          "en": "middle class, bourgeoisie",
+          "tip": "La petite / la grande bourgeoisie."
+        },
+        {
+          "id": "u88-l3-w15",
+          "fr": "convenable",
+          "en": "suitable, proper",
+          "tip": "Un mariage convenable."
+        },
+        {
+          "id": "u88-l3-w16",
+          "fr": "les convenances",
+          "en": "social conventions, propriety",
+          "tip": "Respecter les convenances."
+        },
+        {
+          "id": "u88-l3-w17",
+          "fr": "le prétendant",
+          "en": "suitor",
+          "tip": "Also: a claimant (to a throne)."
+        },
+        {
+          "id": "u88-l3-w18",
+          "fr": "la rente",
+          "en": "private income, annuity",
+          "tip": "Vivre de ses rentes."
+        },
+        {
+          "id": "u88-l3-w19",
+          "fr": "l'ombrelle",
+          "en": "parasol",
+          "tip": "Feminine. Not un parapluie."
+        },
+        {
+          "id": "u88-l3-w20",
+          "fr": "ne fût-ce que",
+          "en": "even if only, if only",
+          "tip": "Venez, ne fût-ce qu'une heure."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u88-l3-s1",
+          "fr": "Il fallait que la calèche partît avant l'aube.",
+          "en": "The carriage had to leave before dawn.",
+          "note": "u88-l3-n1"
+        },
+        {
+          "id": "u88-l3-s2",
+          "fr": "Bien que la famille fût riche, la dot de la jeune fille était modeste.",
+          "en": "Although the family was rich, the girl's dowry was modest.",
+          "note": "u88-l3-n1"
+        },
+        {
+          "id": "u88-l3-s3",
+          "fr": "Le notaire attendait que la veuve vînt signer.",
+          "en": "The notary was waiting for the widow to come and sign.",
+          "note": "u88-l3-n1"
+        },
+        {
+          "id": "u88-l3-s4",
+          "fr": "Son père exigeait qu'elle épousât un prétendant convenable.",
+          "en": "Her father demanded that she marry a suitable suitor.",
+          "note": "u88-l3-n2"
+        },
+        {
+          "id": "u88-l3-s5",
+          "fr": "La gouvernante craignait que les enfants ne fissent du bruit.",
+          "en": "The governess feared the children might make noise.",
+          "note": "u88-l3-n2"
+        },
+        {
+          "id": "u88-l3-s6",
+          "fr": "Le précepteur voulait que l'enfant sût lire à six ans.",
+          "en": "The tutor wanted the child to be able to read at six.",
+          "note": "u88-l3-n2"
+        },
+        {
+          "id": "u88-l3-s7",
+          "fr": "On attendit que le cocher eût attelé les chevaux.",
+          "en": "They waited until the coachman had harnessed the horses.",
+          "note": "u88-l3-n2"
+        },
+        {
+          "id": "u88-l3-s8",
+          "fr": "Restez dîner, ne fût-ce qu'une heure.",
+          "en": "Stay for dinner, even if only for an hour.",
+          "note": "u88-l3-n3"
+        },
+        {
+          "id": "u88-l3-s9",
+          "fr": "Elle ne sortait jamais sans son ombrelle et son châle, comme l'exigeaient les convenances.",
+          "en": "She never went out without her parasol and her shawl, as propriety demanded."
+        },
+        {
+          "id": "u88-l3-s10",
+          "fr": "Un fiacre attendait devant la porte, chargé de deux malles.",
+          "en": "A cab was waiting at the door, loaded with two trunks."
+        },
+        {
+          "id": "u88-l3-s11",
+          "fr": "Dans le roman, le vieil oncle meurt sans avoir fait de testament.",
+          "en": "In the novel, the old uncle dies without having made a will."
+        },
+        {
+          "id": "u88-l3-s12",
+          "fr": "En redingote et haut-de-forme, le domestique ouvrit la portière de la calèche.",
+          "en": "In a frock coat and top hat, the servant opened the door of the carriage."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u88-l3-g1",
+          "prompt": "Il fallait que la calèche ___ avant l'aube.",
+          "en": "The carriage had to leave before dawn.",
+          "answer": "partît",
+          "options": [
+            "partît",
+            "partit",
+            "partis"
+          ],
+          "why": "u88-l3-n1"
+        },
+        {
+          "id": "u88-l3-g2",
+          "prompt": "Bien que la famille ___ riche, la dot était modeste.",
+          "en": "Although the family was rich, the dowry was modest.",
+          "answer": "fût",
+          "options": [
+            "fût",
+            "fut",
+            "fusse"
+          ],
+          "why": "u88-l3-n1"
+        },
+        {
+          "id": "u88-l3-g3",
+          "prompt": "Le notaire attendait que la veuve ___ signer.",
+          "en": "The notary was waiting for the widow to come and sign.",
+          "answer": "vînt",
+          "options": [
+            "vînt",
+            "vint",
+            "vînmes"
+          ],
+          "why": "u88-l3-n1"
+        },
+        {
+          "id": "u88-l3-g4",
+          "prompt": "Son père exigeait qu'elle ___ un prétendant convenable.",
+          "en": "Her father demanded that she marry a suitable suitor.",
+          "answer": "épousât",
+          "options": [
+            "épousât",
+            "épousa",
+            "épousasse"
+          ],
+          "why": "u88-l3-n2"
+        },
+        {
+          "id": "u88-l3-g5",
+          "prompt": "On attendit que le cocher ___ attelé les chevaux.",
+          "en": "They waited until the coachman had harnessed the horses.",
+          "answer": "eût",
+          "options": [
+            "eût",
+            "eut",
+            "eussent"
+          ],
+          "why": "u88-l3-n2"
+        },
+        {
+          "id": "u88-l3-g6",
+          "prompt": "Restez dîner, ne ___ qu'une heure.",
+          "en": "Stay for dinner, even if only for an hour.",
+          "answer": "fût-ce",
+          "options": [
+            "fût-ce",
+            "fut-ce",
+            "fusse"
+          ],
+          "why": "u88-l3-n3"
+        },
+        {
+          "id": "u88-l3-g7",
+          "prompt": "Elle tiendra parole, ___-elle y passer la nuit.",
+          "en": "She will keep her word, even if she has to spend all night on it.",
+          "answer": "dût",
+          "options": [
+            "dût",
+            "dut",
+            "doit"
+          ],
+          "why": "u88-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u88-l3-v1",
+          "kind": "table",
+          "title": "From passé simple to imperfect subjunctive",
+          "caption": "Recognise the left-hand forms; say the right-hand ones.",
+          "head": [
+            "Infinitif",
+            "Passé simple",
+            "Imparfait du subjonctif",
+            "Aujourd'hui"
+          ],
+          "rows": [
+            [
+              "être",
+              "il fut",
+              "qu'il fût",
+              "qu'il soit"
+            ],
+            [
+              "avoir",
+              "il eut",
+              "qu'il eût",
+              "qu'il ait"
+            ],
+            [
+              "faire",
+              "il fit",
+              "qu'il fît",
+              "qu'il fasse"
+            ],
+            [
+              "venir",
+              "il vint",
+              "qu'il vînt",
+              "qu'il vienne"
+            ],
+            [
+              "savoir",
+              "il sut",
+              "qu'il sût",
+              "qu'il sache"
+            ],
+            [
+              "parler",
+              "il parla",
+              "qu'il parlât",
+              "qu'il parle"
+            ],
+            [
+              "finir",
+              "il finit",
+              "qu'il finît",
+              "qu'il finisse"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u88-l4",
+      "title": "Formal French",
+      "goal": "I can use the formal conjunctions non que, encore que, pour peu que and si tant est que, and a que-clause at the start of a sentence, all with the subjunctive.",
+      "notes": [
+        {
+          "id": "u88-l4-n1",
+          "title": "Non que, encore que : nuancer",
+          "body": "**Non que** (= ce n'est pas que) + subjonctif écarte une fausse raison : *Je refuse, **non que** l'idée **soit** mauvaise, mais elle coûte trop cher.* **Encore que** (= bien que, plus soutenu) + subjonctif ajoute une réserve : *Le projet avance, **encore qu'**il **faille** rester prudent.* In short: non que + subjunctive dismisses a wrong reason (not that…); encore que + subjunctive adds a reservation (although).",
+          "examples": [
+            {
+              "fr": "Je décline l'invitation, non que je sois fâché, mais je suis épuisé.",
+              "en": "I'm declining the invitation, not that I'm cross, but I'm exhausted."
+            },
+            {
+              "fr": "Le projet avance, encore qu'il faille rester prudent.",
+              "en": "The project is moving forward, although we must stay cautious."
+            },
+            {
+              "fr": "Non qu'il manque de talent : il manque de travail.",
+              "en": "Not that he lacks talent: he lacks hard work."
+            }
+          ]
+        },
+        {
+          "id": "u88-l4-n2",
+          "title": "Pour peu que, si tant est que : des conditions fines",
+          "body": "**Pour peu que** + subjonctif veut dire *il suffit que, même un peu* : *Pour peu qu'il pleuve, la route est coupée.* **Si tant est que** + subjonctif ajoute un **doute** : *Nous partirons demain, si tant est que la route soit ouverte* (ce qui n'est pas sûr). **En admettant que** + subjonctif pose une hypothèse. In short: pour peu que means if… even slightly; si tant est que means if indeed (with doubt); en admettant que means assuming that.",
+          "examples": [
+            {
+              "fr": "Pour peu qu'il pleuve, le chemin devient impraticable.",
+              "en": "If it rains even a little, the path becomes impassable."
+            },
+            {
+              "fr": "Nous partirons demain, si tant est que la route soit ouverte.",
+              "en": "We'll leave tomorrow, if indeed the road is open."
+            },
+            {
+              "fr": "En admettant que la mairie accepte, qui paiera les travaux ?",
+              "en": "Assuming the town hall agrees, who will pay for the work?"
+            }
+          ]
+        },
+        {
+          "id": "u88-l4-n3",
+          "title": "Qu'il soit compétent, nul n'en doute : que en tête",
+          "body": "Une proposition avec **que** placée **en tête de phrase** prend le subjonctif, même pour un fait : ***Qu'il soit** compétent, nul n'en doute.* On retrouve ce subjonctif dans **qu'on le veuille ou non**. **Il importe que** + subjonctif souligne une nécessité, dans les textes officiels. In short: a que-clause at the start of a sentence takes the subjunctive (qu'il soit compétent, nul n'en doute); so do qu'on le veuille ou non and il importe que.",
+          "examples": [
+            {
+              "fr": "Qu'il soit compétent, nul n'en doute ; qu'il soit honnête, c'est une autre affaire.",
+              "en": "That he is competent, no one doubts; whether he is honest is another matter."
+            },
+            {
+              "fr": "Qu'on le veuille ou non, la réforme entrera en vigueur en janvier.",
+              "en": "Like it or not, the reform will come into force in January."
+            },
+            {
+              "fr": "Il importe que chaque administré soit informé.",
+              "en": "It is important that every resident be informed."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u88-l4-w1",
+          "fr": "non que",
+          "en": "not that (+ subjunctive)",
+          "tip": "Non qu'il soit paresseux, mais…"
+        },
+        {
+          "id": "u88-l4-w2",
+          "fr": "à l'encontre de",
+          "en": "against (a person, a rule)",
+          "tip": "Aucune sanction ne sera prise à l'encontre des riverains."
+        },
+        {
+          "id": "u88-l4-w3",
+          "fr": "en sus de",
+          "en": "in addition to (formal)",
+          "tip": "Des frais en sus du loyer."
+        },
+        {
+          "id": "u88-l4-w4",
+          "fr": "idoine",
+          "en": "suitable, appropriate (formal)",
+          "tip": "Trouver la solution idoine."
+        },
+        {
+          "id": "u88-l4-w5",
+          "fr": "accuser réception de",
+          "en": "to acknowledge receipt of",
+          "tip": "J'accuse réception de votre courrier."
+        },
+        {
+          "id": "u88-l4-w6",
+          "fr": "qu'on le veuille ou non",
+          "en": "like it or not",
+          "tip": "Also: que tu le veuilles ou non."
+        },
+        {
+          "id": "u88-l4-w7",
+          "fr": "il importe que",
+          "en": "it is important that (+ subjunctive)",
+          "tip": "Formal: il importe que vous veniez."
+        },
+        {
+          "id": "u88-l4-w8",
+          "fr": "soit… soit",
+          "en": "either… or",
+          "tip": "Soit tu viens, soit tu restes."
+        },
+        {
+          "id": "u88-l4-w9",
+          "fr": "donner suite à",
+          "en": "to follow up, to act on",
+          "tip": "Donner suite à une demande."
+        },
+        {
+          "id": "u88-l4-w10",
+          "fr": "l'aire de livraison",
+          "en": "delivery bay",
+          "tip": "Feminine. Une aire de jeux = a playground."
+        },
+        {
+          "id": "u88-l4-w11",
+          "fr": "afférent(e)",
+          "en": "relating to, pertaining to",
+          "tip": "Les frais afférents au dossier."
+        },
+        {
+          "id": "u88-l4-w12",
+          "fr": "eu égard à",
+          "en": "in view of, considering",
+          "tip": "Eu égard à votre situation."
+        },
+        {
+          "id": "u88-l4-w13",
+          "fr": "l'adjoint / l'adjointe au maire",
+          "en": "deputy mayor",
+          "tip": "Each one is in charge of an area: culture, roads…"
+        },
+        {
+          "id": "u88-l4-w14",
+          "fr": "au demeurant",
+          "en": "for all that, besides",
+          "tip": "Une idée au demeurant excellente."
+        },
+        {
+          "id": "u88-l4-w15",
+          "fr": "la municipalité",
+          "en": "town council, municipality",
+          "tip": "The mayor and the council."
+        },
+        {
+          "id": "u88-l4-w16",
+          "fr": "la doléance",
+          "en": "grievance, complaint",
+          "tip": "Usually plural: les doléances."
+        },
+        {
+          "id": "u88-l4-w17",
+          "fr": "faire droit à",
+          "en": "to grant, to accept (a request)",
+          "tip": "Faire droit à une demande."
+        },
+        {
+          "id": "u88-l4-w18",
+          "fr": "l'administré(e)",
+          "en": "resident (in relation to the authorities)",
+          "tip": "Le maire et ses administrés."
+        },
+        {
+          "id": "u88-l4-w19",
+          "fr": "à l'égard de",
+          "en": "towards, with regard to",
+          "tip": "Son attitude à l'égard des habitants."
+        },
+        {
+          "id": "u88-l4-w20",
+          "fr": "la réglementation",
+          "en": "regulations, rules",
+          "tip": "La réglementation en vigueur."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u88-l4-s1",
+          "fr": "Nous ne pouvons faire droit à votre demande, non que celle-ci soit injustifiée, mais le budget est épuisé.",
+          "en": "We cannot grant your request, not that it is unjustified, but the budget has run out.",
+          "note": "u88-l4-n1"
+        },
+        {
+          "id": "u88-l4-s2",
+          "fr": "Le chantier avance, encore qu'il faille rester vigilant.",
+          "en": "The work is moving forward, although we must remain vigilant.",
+          "note": "u88-l4-n1"
+        },
+        {
+          "id": "u88-l4-s3",
+          "fr": "Pour peu qu'il gèle, la route du col devient dangereuse.",
+          "en": "If it freezes even slightly, the pass road becomes dangerous.",
+          "note": "u88-l4-n2"
+        },
+        {
+          "id": "u88-l4-s4",
+          "fr": "La fête aura lieu samedi, si tant est que le temps le permette.",
+          "en": "The fête will take place on Saturday, if indeed the weather allows.",
+          "note": "u88-l4-n2"
+        },
+        {
+          "id": "u88-l4-s5",
+          "fr": "En admettant que le conseil vote le projet, les travaux commenceraient en mars.",
+          "en": "Assuming the council votes for the project, work would start in March.",
+          "note": "u88-l4-n2"
+        },
+        {
+          "id": "u88-l4-s6",
+          "fr": "Qu'il faille réduire les dépenses, personne ne le conteste.",
+          "en": "That spending must be cut, no one disputes.",
+          "note": "u88-l4-n3"
+        },
+        {
+          "id": "u88-l4-s7",
+          "fr": "Qu'on le veuille ou non, la loi s'applique à tous.",
+          "en": "Like it or not, the law applies to everyone.",
+          "note": "u88-l4-n3"
+        },
+        {
+          "id": "u88-l4-s8",
+          "fr": "Il importe que les administrés soient consultés avant toute décision.",
+          "en": "It is important that residents be consulted before any decision.",
+          "note": "u88-l4-n3"
+        },
+        {
+          "id": "u88-l4-s9",
+          "fr": "La municipalité accuse réception de votre courrier et y donnera suite rapidement.",
+          "en": "The council acknowledges receipt of your letter and will act on it promptly."
+        },
+        {
+          "id": "u88-l4-s10",
+          "fr": "La réglementation ne permet pas de réserver une place à un particulier.",
+          "en": "The regulations do not allow a space to be reserved for a private individual."
+        },
+        {
+          "id": "u88-l4-s11",
+          "fr": "Les frais afférents à la réparation sont à la charge du propriétaire.",
+          "en": "The costs relating to the repair are to be paid by the owner."
+        },
+        {
+          "id": "u88-l4-s12",
+          "fr": "L'adjointe au maire propose une aire de livraison, en sus des places existantes.",
+          "en": "The deputy mayor is proposing a delivery bay, in addition to the existing spaces."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u88-l4-g1",
+          "prompt": "Je refuse, non que l'idée ___ mauvaise, mais elle coûte trop cher.",
+          "en": "I'm refusing, not that the idea is bad, but it costs too much.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "serait"
+          ],
+          "why": "u88-l4-n1"
+        },
+        {
+          "id": "u88-l4-g2",
+          "prompt": "Le projet avance, encore qu'il ___ rester prudent.",
+          "en": "The project is moving forward, although we must stay cautious.",
+          "answer": "faille",
+          "options": [
+            "faille",
+            "faut",
+            "faudra"
+          ],
+          "why": "u88-l4-n1"
+        },
+        {
+          "id": "u88-l4-g3",
+          "prompt": "Pour peu qu'il ___, le chemin devient impraticable.",
+          "en": "If it rains even a little, the path becomes impassable.",
+          "answer": "pleuve",
+          "options": [
+            "pleuve",
+            "pleut",
+            "pleuvra"
+          ],
+          "why": "u88-l4-n2"
+        },
+        {
+          "id": "u88-l4-g4",
+          "prompt": "Nous partirons demain, si tant est que la météo le ___.",
+          "en": "We'll leave tomorrow, if indeed the weather allows.",
+          "answer": "permette",
+          "options": [
+            "permette",
+            "permet",
+            "permettra"
+          ],
+          "why": "u88-l4-n2"
+        },
+        {
+          "id": "u88-l4-g5",
+          "prompt": "Qu'il ___ compétent, nul n'en doute.",
+          "en": "That he is competent, no one doubts.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera"
+          ],
+          "why": "u88-l4-n3"
+        },
+        {
+          "id": "u88-l4-g6",
+          "prompt": "Qu'on le ___ ou non, la réforme entrera en vigueur.",
+          "en": "Like it or not, the reform will come into force.",
+          "answer": "veuille",
+          "options": [
+            "veuille",
+            "veut",
+            "voudra"
+          ],
+          "why": "u88-l4-n3"
+        },
+        {
+          "id": "u88-l4-g7",
+          "prompt": "Il importe que chaque administré ___ informé.",
+          "en": "It is important that every resident be informed.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "sera"
+          ],
+          "why": "u88-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u88-l4-v1",
+          "kind": "table",
+          "title": "Formal conjunctions + subjunctive",
+          "caption": "All of these take the subjunctive. Keep them for writing and formal speech.",
+          "head": [
+            "Conjonction",
+            "Sens",
+            "Exemple"
+          ],
+          "rows": [
+            [
+              "non que",
+              "not that",
+              "non qu'il soit paresseux, mais…"
+            ],
+            [
+              "encore que",
+              "although (formal)",
+              "encore qu'il faille attendre"
+            ],
+            [
+              "pour peu que",
+              "if… even slightly",
+              "pour peu qu'il pleuve"
+            ],
+            [
+              "si tant est que",
+              "if indeed (doubt)",
+              "si tant est qu'il vienne"
+            ],
+            [
+              "en admettant que",
+              "assuming that",
+              "en admettant qu'elle accepte"
+            ],
+            [
+              "qu'on le veuille ou non",
+              "like it or not",
+              "qu'on le veuille ou non, …"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u88-l4-r1",
+          "kind": "letter",
+          "title": "Réponse de la mairie",
+          "source": "Written for the course",
+          "intro": "A resident of rue des Lilas has written to the town hall about parking outside her house. Here is the deputy mayor's answer: polite, formal and full of subjunctives.",
+          "lines": [
+            {
+              "fr": "Objet : votre courrier du 3 mars relatif au stationnement rue des Lilas",
+              "en": "Re: your letter of 3 March about parking on rue des Lilas"
+            },
+            {
+              "fr": "Madame,",
+              "en": "Dear Madam,"
+            },
+            {
+              "fr": "J'ai bien reçu votre courrier, dans lequel vous nous faites part de vos doléances à l'égard du stationnement devant votre domicile.",
+              "en": "I have received your letter, in which you tell us of your grievances about parking outside your home."
+            },
+            {
+              "fr": "Il ne nous est malheureusement pas possible de faire droit à votre demande de place réservée, non que celle-ci soit injustifiée, mais la réglementation en vigueur ne nous y autorise pas.",
+              "en": "Unfortunately we cannot grant your request for a reserved space, not that it is unjustified, but the current regulations do not allow us to."
+            },
+            {
+              "fr": "En revanche, eu égard à la situation que vous décrivez, une aire de livraison sera créée à l'angle de la rue, si tant est que le conseil municipal en approuve le financement.",
+              "en": "On the other hand, in view of the situation you describe, a delivery bay will be created at the corner of the street, provided the town council approves the funding."
+            },
+            {
+              "fr": "Les frais afférents à ces travaux seraient intégralement pris en charge par la commune.",
+              "en": "The costs relating to this work would be paid in full by the town."
+            },
+            {
+              "fr": "Je ne doute pas que cette solution, encore qu'elle soit imparfaite, ne vous apporte un réel soulagement.",
+              "en": "I have no doubt that this solution, although imperfect, will bring you real relief."
+            },
+            {
+              "fr": "Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées.",
+              "en": "Yours faithfully,"
+            },
+            {
+              "fr": "L'adjointe au maire chargée de la voirie",
+              "en": "The deputy mayor in charge of roads"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Does the town hall grant the reserved parking space?",
+              "options": [
+                "No, the regulations do not allow it",
+                "Yes, from next month",
+                "Yes, if she pays for it"
+              ],
+              "answer": "No, the regulations do not allow it"
+            },
+            {
+              "q": "What will happen if the council approves the funding?",
+              "options": [
+                "A delivery bay will be created at the corner",
+                "The street will become pedestrian",
+                "She will get a parking permit"
+              ],
+              "answer": "A delivery bay will be created at the corner"
+            },
+            {
+              "q": "Who will pay for the work?",
+              "options": [
+                "The town",
+                "The resident",
+                "The neighbours"
+              ],
+              "answer": "The town"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u88-l5",
+      "title": "✉️ A letter from 1890",
+      "goal": "I can read a formal letter from 1890, find its subjunctives and understand its historical background.",
+      "notes": [
+        {
+          "id": "u88-l5-n1",
+          "title": "Lire une lettre du XIXe siècle",
+          "body": "Une lettre de 1890 commence par une formule affectueuse mais respectueuse (*Ma chère marraine*), emploie le **vous** avec les aînés et finit par une longue formule : *Daignez agréer… l'assurance de ma respectueuse affection.* Les phrases sont longues et le **ne… point** remplace souvent *ne… pas*. On **cachette** la lettre avant de la confier au facteur. In short: a letter from 1890 uses vous with elders, long sentences, ne… point, and a long, respectful closing formula.",
+          "examples": [
+            {
+              "fr": "Vous vous enquériez de nos vendanges avec une sollicitude touchante.",
+              "en": "You asked about our grape harvest with touching concern."
+            },
+            {
+              "fr": "Daignez agréer, ma chère marraine, l'assurance de ma respectueuse affection.",
+              "en": "Please accept, my dear godmother, the assurance of my respectful affection."
+            }
+          ]
+        },
+        {
+          "id": "u88-l5-n2",
+          "title": "Les subjonctifs de la lettre",
+          "body": "La lettre réunit tout ce que vous avez vu dans cette unité : un superlatif (*la meilleure élève qu'il **ait** jamais eue*), une relative après une négation (*il n'est personne qui **sache***), la concordance classique (*il voudrait que je me **présentasse***), et un *ne* explétif (*je crains qu'il ne **s'épuise***). In short: the letter uses the subjunctive after a superlative, after a negative relative, in classic sequence of tenses, and with a ne explétif.",
+          "examples": [
+            {
+              "fr": "Il voudrait que je me présentasse au concours. (Aujourd'hui : que je me présente.)",
+              "en": "He would like me to sit the entrance exam."
+            },
+            {
+              "fr": "Mon père eût souhaité que je restasse auprès de ma mère. (Aujourd'hui : que je reste.)",
+              "en": "My father would have liked me to stay with my mother."
+            },
+            {
+              "fr": "Il n'est personne au village qui sache mieux lire que lui.",
+              "en": "There is no one in the village who reads better than he does."
+            }
+          ]
+        },
+        {
+          "id": "u88-l5-n3",
+          "title": "1890 : le phylloxéra et l'école de Jules Ferry",
+          "body": "À partir des années 1860, le **phylloxéra**, un petit insecte venu d'Amérique, ravage une grande partie du vignoble français. On replante des vignes greffées sur des **porte-greffes** américains, qui lui résistent. Au même moment, l'école change : depuis les lois Ferry (1881-1882), l'école primaire est gratuite, obligatoire et laïque, et chaque département doit former ses **institutrices** dans une **École normale**. In short: from the 1860s phylloxera devastated French vineyards, which were replanted on American rootstocks; the Ferry laws made primary school free, compulsory and secular, and each département trained its women teachers in an École normale.",
+          "examples": [
+            {
+              "fr": "Le phylloxéra, ce fléau venu d'Amérique, n'a épargné aucun de nos ceps.",
+              "en": "Phylloxera, that scourge from America, has spared none of our vines."
+            },
+            {
+              "fr": "Mon père veut replanter la vigne sur des porte-greffes américains.",
+              "en": "My father wants to replant the vineyard on American rootstocks."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u88-l5-w1",
+          "fr": "la missive",
+          "en": "letter, missive (formal)",
+          "tip": "A literary word for une lettre."
+        },
+        {
+          "id": "u88-l5-w2",
+          "fr": "cacheter",
+          "en": "to seal (a letter)",
+          "tip": "Je cachette. From le cachet (seal)."
+        },
+        {
+          "id": "u88-l5-w3",
+          "fr": "l'encrier",
+          "en": "inkwell",
+          "tip": "Masculine. From l'encre."
+        },
+        {
+          "id": "u88-l5-w4",
+          "fr": "le phylloxéra",
+          "en": "phylloxera (vine pest)",
+          "tip": "An insect that attacks the roots of vines."
+        },
+        {
+          "id": "u88-l5-w5",
+          "fr": "le cep",
+          "en": "vine stock",
+          "tip": "Pronounce the p: un cep de vigne."
+        },
+        {
+          "id": "u88-l5-w6",
+          "fr": "replanter",
+          "en": "to replant",
+          "tip": "Like planter."
+        },
+        {
+          "id": "u88-l5-w7",
+          "fr": "le porte-greffe",
+          "en": "rootstock",
+          "tip": "Plural: des porte-greffes."
+        },
+        {
+          "id": "u88-l5-w8",
+          "fr": "l'institutrice",
+          "en": "primary school teacher (woman)",
+          "tip": "Masculine: l'instituteur. Today: professeur des écoles."
+        },
+        {
+          "id": "u88-l5-w9",
+          "fr": "l'École normale",
+          "en": "teacher-training college (historical)",
+          "tip": "Trained primary school teachers until 1990."
+        },
+        {
+          "id": "u88-l5-w10",
+          "fr": "l'Exposition universelle",
+          "en": "World's Fair",
+          "tip": "Paris held one in 1889, for which the Eiffel Tower was built."
+        },
+        {
+          "id": "u88-l5-w11",
+          "fr": "le filleul / la filleule",
+          "en": "godson, goddaughter",
+          "tip": "Le parrain, la marraine et leur filleul."
+        },
+        {
+          "id": "u88-l5-w12",
+          "fr": "le vigneron / la vigneronne",
+          "en": "wine grower",
+          "tip": "From la vigne."
+        },
+        {
+          "id": "u88-l5-w13",
+          "fr": "la vendange",
+          "en": "grape harvest",
+          "tip": "Often plural: les vendanges."
+        },
+        {
+          "id": "u88-l5-w14",
+          "fr": "le fléau",
+          "en": "scourge, plague",
+          "tip": "Plural: des fléaux."
+        },
+        {
+          "id": "u88-l5-w15",
+          "fr": "ruiné(e)",
+          "en": "ruined, bankrupt",
+          "tip": "Être ruiné = to have lost everything."
+        },
+        {
+          "id": "u88-l5-w16",
+          "fr": "le pressoir",
+          "en": "wine press",
+          "tip": "From presser."
+        },
+        {
+          "id": "u88-l5-w17",
+          "fr": "s'enquérir de",
+          "en": "to ask about, to inquire after",
+          "tip": "Like acquérir: il s'enquiert, il s'est enquis."
+        },
+        {
+          "id": "u88-l5-w18",
+          "fr": "affectueux / affectueuse",
+          "en": "affectionate",
+          "tip": "Votre filleule affectueuse."
+        },
+        {
+          "id": "u88-l5-w19",
+          "fr": "la sollicitude",
+          "en": "concern, solicitude",
+          "tip": "Avec sollicitude = with care and concern."
+        },
+        {
+          "id": "u88-l5-w20",
+          "fr": "réprouver",
+          "en": "to disapprove of, to condemn",
+          "tip": "Formal: réprouver une conduite."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u88-l5-s1",
+          "fr": "Le phylloxéra, ce fléau venu d'Amérique, n'a épargné aucun cep.",
+          "en": "Phylloxera, that scourge from America, has spared no vine.",
+          "note": "u88-l5-n3"
+        },
+        {
+          "id": "u88-l5-s2",
+          "fr": "Mon père veut replanter la vigne sur des porte-greffes américains.",
+          "en": "My father wants to replant the vineyard on American rootstocks.",
+          "note": "u88-l5-n3"
+        },
+        {
+          "id": "u88-l5-s3",
+          "fr": "C'est la meilleure élève qu'il ait jamais eue.",
+          "en": "She is the best pupil he has ever had.",
+          "note": "u88-l5-n2"
+        },
+        {
+          "id": "u88-l5-s4",
+          "fr": "Il voudrait que je me présentasse au concours de l'École normale.",
+          "en": "He would like me to sit the entrance exam for the teacher-training college.",
+          "note": "u88-l5-n2"
+        },
+        {
+          "id": "u88-l5-s5",
+          "fr": "Il n'est personne au village qui sache mieux lire que lui.",
+          "en": "There is no one in the village who reads better than he does.",
+          "note": "u88-l5-n2"
+        },
+        {
+          "id": "u88-l5-s6",
+          "fr": "Mon père eût souhaité que je restasse auprès de ma mère.",
+          "en": "My father would have liked me to stay with my mother.",
+          "note": "u88-l5-n2"
+        },
+        {
+          "id": "u88-l5-s7",
+          "fr": "Vous vous enquériez de nos vendanges avec une sollicitude touchante.",
+          "en": "You asked about our grape harvest with touching concern.",
+          "note": "u88-l5-n1"
+        },
+        {
+          "id": "u88-l5-s8",
+          "fr": "Je cachette cette missive en hâte, car l'encrier est presque vide.",
+          "en": "I am sealing this letter in haste, as the inkwell is almost empty.",
+          "note": "u88-l5-n1"
+        },
+        {
+          "id": "u88-l5-s9",
+          "fr": "Le pressoir est resté vide pour la première fois.",
+          "en": "The wine press has stayed empty for the first time."
+        },
+        {
+          "id": "u88-l5-s10",
+          "fr": "Mon père réprouve ce projet, qu'il ne juge point convenable.",
+          "en": "My father disapproves of this plan, which he does not consider proper.",
+          "note": "u88-l5-n1"
+        },
+        {
+          "id": "u88-l5-s11",
+          "fr": "Si vous m'envoyiez une dépêche, il comprendrait que l'affaire est sérieuse.",
+          "en": "If you sent me a telegram, he would understand that the matter is serious."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u88-l5-g1",
+          "prompt": "C'est la meilleure élève qu'il ___ jamais eue.",
+          "en": "She is the best pupil he has ever had.",
+          "answer": "ait",
+          "options": [
+            "ait",
+            "aie",
+            "aies"
+          ],
+          "why": "u88-l5-n2"
+        },
+        {
+          "id": "u88-l5-g2",
+          "prompt": "Il voudrait que je me ___ au concours.",
+          "en": "He would like me to sit the entrance exam.",
+          "answer": "présentasse",
+          "options": [
+            "présentasse",
+            "présentât",
+            "présentais"
+          ],
+          "why": "u88-l5-n2"
+        },
+        {
+          "id": "u88-l5-g3",
+          "prompt": "Il n'est personne au village qui ___ mieux lire que lui.",
+          "en": "There is no one in the village who reads better than he does.",
+          "answer": "sache",
+          "options": [
+            "sache",
+            "saches",
+            "savoir"
+          ],
+          "why": "u88-l5-n2"
+        },
+        {
+          "id": "u88-l5-g4",
+          "prompt": "Mon père eût souhaité que je ___ auprès de ma mère.",
+          "en": "My father would have liked me to stay with my mother.",
+          "answer": "restasse",
+          "options": [
+            "restasse",
+            "restât",
+            "restais"
+          ],
+          "why": "u88-l5-n2"
+        },
+        {
+          "id": "u88-l5-g5",
+          "prompt": "Le phylloxéra n'a épargné aucun de nos ___.",
+          "en": "Phylloxera has spared none of our vines.",
+          "answer": "ceps",
+          "options": [
+            "ceps",
+            "cep",
+            "cepes"
+          ],
+          "why": "u88-l5-n3"
+        },
+        {
+          "id": "u88-l5-g6",
+          "prompt": "Je ___ cette lettre en hâte.",
+          "en": "I am sealing this letter in haste.",
+          "answer": "cachette",
+          "options": [
+            "cachette",
+            "cachettes",
+            "cacheté"
+          ],
+          "why": "u88-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u88-l5-v1",
+          "kind": "timeline",
+          "title": "France around 1890",
+          "caption": "The background to Adèle's letter.",
+          "points": [
+            {
+              "label": "Années 1860",
+              "fr": "Le phylloxéra apparaît dans le Sud de la France et gagne tout le vignoble.",
+              "en": "Phylloxera appears in the south of France and spreads to all the vineyards."
+            },
+            {
+              "label": "1879",
+              "fr": "Chaque département doit avoir une École normale d'institutrices.",
+              "en": "Every département must have a teacher-training college for women."
+            },
+            {
+              "label": "1881-1882",
+              "fr": "Lois Ferry : l'école primaire devient gratuite, obligatoire et laïque.",
+              "en": "Ferry laws: primary school becomes free, compulsory and secular."
+            },
+            {
+              "label": "1889",
+              "fr": "Exposition universelle à Paris ; la tour Eiffel est inaugurée.",
+              "en": "World's Fair in Paris; the Eiffel Tower is opened."
+            },
+            {
+              "label": "1890",
+              "fr": "Adèle Garnier écrit à sa marraine.",
+              "en": "Adèle Garnier writes to her godmother."
+            }
+          ]
+        },
+        {
+          "id": "u88-l5-v2",
+          "kind": "table",
+          "title": "The letter, then and now",
+          "head": [
+            "Dans la lettre (1890)",
+            "En français d'aujourd'hui"
+          ],
+          "rows": [
+            [
+              "il voudrait que je me présentasse",
+              "il voudrait que je me présente"
+            ],
+            [
+              "il eût souhaité que je restasse",
+              "il aurait souhaité que je reste"
+            ],
+            [
+              "qu'il empruntât une somme considérable",
+              "qu'il emprunte beaucoup d'argent"
+            ],
+            [
+              "il ne lui paraît point convenable",
+              "ça ne lui paraît pas convenable"
+            ],
+            [
+              "une dépêche",
+              "un télégramme"
+            ],
+            [
+              "Daignez agréer… l'assurance de ma respectueuse affection",
+              "Je vous embrasse affectueusement"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u88-l5-r1",
+          "kind": "letter",
+          "title": "Lettre d'Adèle à sa marraine",
+          "source": "Written for the course",
+          "intro": "In the médiathèque archives, Capucine finds a letter written in 1890 by Adèle Garnier, the daughter of a Vallonsec wine grower, to her godmother in Paris. It was written for the course, in the formal style of the period.",
+          "lines": [
+            {
+              "fr": "Vallonsec, le 12 octobre 1890",
+              "en": "Vallonsec, 12 October 1890"
+            },
+            {
+              "fr": "Ma chère marraine,",
+              "en": "My dear godmother,"
+            },
+            {
+              "fr": "Je ne saurais vous dire combien votre dernière missive m'a touchée. Vous vous enquériez de notre santé et de nos vendanges avec une sollicitude qui nous a tous émus.",
+              "en": "I cannot tell you how much your last letter touched me. You asked about our health and our harvest with a concern that moved us all."
+            },
+            {
+              "fr": "Hélas, les nouvelles ne sont guère bonnes. Le phylloxéra, ce fléau venu d'Amérique, n'a épargné aucun de nos ceps, et la vendange tiendrait cette année dans un seul panier.",
+              "en": "Alas, the news is hardly good. Phylloxera, that scourge from America, has spared none of our vines, and this year the harvest would fit in a single basket."
+            },
+            {
+              "fr": "Le pressoir est resté vide pour la première fois depuis que mon grand-père l'a fait construire.",
+              "en": "The wine press has stayed empty for the first time since my grandfather had it built."
+            },
+            {
+              "fr": "Mon père, qui se croit ruiné, veut replanter toute la vigne sur des porte-greffes américains, les seuls, dit-on, qui résistent à l'insecte.",
+              "en": "My father, who believes he is ruined, wants to replant the whole vineyard on American rootstocks, the only ones, they say, that resist the insect."
+            },
+            {
+              "fr": "Il faudrait pour cela qu'il empruntât une somme considérable, et je crains qu'il ne s'épuise à la tâche.",
+              "en": "To do so he would have to borrow a considerable sum, and I fear he may wear himself out."
+            },
+            {
+              "fr": "Je viens maintenant, chère marraine, vous confier un projet qui m'est cher.",
+              "en": "And now, dear godmother, I come to tell you of a plan dear to my heart."
+            },
+            {
+              "fr": "Monsieur Lacombe, notre instituteur, m'assure que je suis la meilleure élève qu'il ait jamais eue, et il voudrait que je me présentasse l'an prochain au concours de l'École normale d'institutrices.",
+              "en": "Monsieur Lacombe, our schoolmaster, assures me that I am the best pupil he has ever had, and he would like me to sit the entrance exam for the women teachers' college next year."
+            },
+            {
+              "fr": "Il n'est personne au village qui sache mieux que lui ce que l'école a changé depuis les lois de Monsieur Ferry : les filles y apprennent à lire aussi bien que les garçons.",
+              "en": "There is no one in the village who knows better than he does what school has changed since Monsieur Ferry's laws: girls learn to read there just as well as boys."
+            },
+            {
+              "fr": "Mais mon père réprouve ce projet. Il eût souhaité que je restasse auprès de ma mère et que j'épousasse quelque vigneron du voisinage.",
+              "en": "But my father disapproves of this plan. He would have liked me to stay with my mother and marry some wine grower from nearby."
+            },
+            {
+              "fr": "Il ne lui paraît point convenable qu'une jeune fille quitte les siens pour gagner sa vie, fût-ce comme institutrice.",
+              "en": "He does not find it proper for a young woman to leave her family to earn her living, even as a teacher."
+            },
+            {
+              "fr": "Vous êtes la seule personne qui puisse le faire changer d'avis. Oserais-je vous demander de lui écrire, ne fût-ce que quelques lignes ?",
+              "en": "You are the only person who could make him change his mind. Might I ask you to write to him, even if only a few lines?"
+            },
+            {
+              "fr": "Merci encore pour le récit de votre visite à l'Exposition universelle. Mes petits frères ne cessent de parler de cette tour de fer haute de trois cents mètres que Monsieur Eiffel a fait construire.",
+              "en": "Thank you again for your account of your visit to the World's Fair. My little brothers keep talking about that three-hundred-metre iron tower Monsieur Eiffel had built."
+            },
+            {
+              "fr": "Je cachette cette lettre en hâte, car le facteur va passer et l'encrier est presque vide.",
+              "en": "I am sealing this letter in haste, as the postman is about to come and the inkwell is almost empty."
+            },
+            {
+              "fr": "Daignez agréer, ma chère marraine, l'assurance de ma respectueuse affection.",
+              "en": "Please accept, my dear godmother, the assurance of my respectful affection."
+            },
+            {
+              "fr": "Votre filleule affectueuse et dévouée,",
+              "en": "Your affectionate and devoted goddaughter,"
+            },
+            {
+              "fr": "Adèle Garnier",
+              "en": "Adèle Garnier"
+            },
+            {
+              "fr": "P.-S. Si vous m'envoyiez une dépêche, mon père comprendrait que l'affaire est sérieuse.",
+              "en": "P.S. If you sent me a telegram, my father would understand that the matter is serious."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why is the family's harvest so poor?",
+              "options": [
+                "Phylloxera has destroyed the vines",
+                "A storm ruined the grapes",
+                "The father sold the vineyard"
+              ],
+              "answer": "Phylloxera has destroyed the vines"
+            },
+            {
+              "q": "What does Adèle want to do?",
+              "options": [
+                "Sit the entrance exam for the women teachers' college",
+                "Marry a wine grower",
+                "Work at the World's Fair in Paris"
+              ],
+              "answer": "Sit the entrance exam for the women teachers' college"
+            },
+            {
+              "q": "Why does she write to her godmother?",
+              "options": [
+                "She is the only person who could change her father's mind",
+                "She needs money for the vineyard",
+                "She wants to visit Paris"
+              ],
+              "answer": "She is the only person who could change her father's mind"
+            },
+            {
+              "q": "In modern French, \"que je restasse\" is…",
+              "options": [
+                "que je reste",
+                "que je restais",
+                "que je resterai"
+              ],
+              "answer": "que je reste"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

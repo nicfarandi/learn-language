@@ -1,0 +1,2186 @@
+{
+  "id": "u89",
+  "number": 89,
+  "title": "Nominal style",
+  "summary": "Write dense, precise French with nouns: abstract nouns from adjectives, clauses turned into noun phrases, academic abstracts, public reports and press headlines. Finish with the summary of a report on reviving the centre of Vallonsec.",
+  "canDo": [
+    "I can turn adjectives and whole clauses into noun phrases (la vétusté du bâtiment, à l'approche des élections) without making my text heavy.",
+    "I can read and write the abstract of an academic article, with relational adjectives and the verbs of research.",
+    "I can read the key parts of a public report: diagnosis, recommendations, timetable and budget.",
+    "I can tell an informative headline from an eye-catching one, spot wordplay, and read a report summary with its figures."
+  ],
+  "lessons": [
+    {
+      "id": "u89-l1",
+      "title": "Writing with nouns",
+      "goal": "I can turn adjectives and whole clauses into nouns (la vétusté du bâtiment, à l'approche des élections) and keep nominal style readable.",
+      "notes": [
+        {
+          "id": "u89-l1-n1",
+          "title": "La vétusté, la justesse : des noms tirés d'adjectifs",
+          "body": "Le style nominal transforme aussi les **adjectifs** en noms. Les suffixes les plus fréquents sont **-ité** (*viable* → *la viabilité*), **-esse** (*juste* → *la justesse*), **-ance / -ence** (*pertinent* → *la pertinence*) et **-eur** (*lent* → *la lenteur*). Ces noms sont presque tous **féminins**. *Le bâtiment est vétuste* devient *la vétusté du bâtiment*. In short: nominal style also turns adjectives into nouns, mostly feminine, with -ité, -esse, -ance / -ence or -eur.",
+          "examples": [
+            {
+              "fr": "Le bâtiment est vétuste. → La vétusté du bâtiment inquiète les parents.",
+              "en": "The building is run-down. → The run-down state of the building worries parents."
+            },
+            {
+              "fr": "Les locaux sont exigus. → L'exiguïté des locaux pose problème.",
+              "en": "The premises are cramped. → The cramped premises are a problem."
+            },
+            {
+              "fr": "Le projet est-il viable ? → On s'interroge sur la viabilité du projet.",
+              "en": "Is the project viable? → People wonder about the viability of the project."
+            }
+          ],
+          "more": "A few nouns in -eur are masculine: le bonheur, le malheur, l'honneur. Nouns of measurement in -eur are feminine: la largeur, la hauteur, la lenteur."
+        },
+        {
+          "id": "u89-l1-n2",
+          "title": "À l'approche de, compte tenu de : remplacer une subordonnée",
+          "body": "Une proposition entière peut devenir un groupe nominal introduit par une **locution prépositionnelle** : *quand les élections approchent* → ***à l'approche des** élections* ; *pour préparer le festival* → ***en vue du** festival* ; *puisqu'il faut tenir compte du budget* → ***compte tenu du** budget* ; *s'il n'y a pas d'accord* → ***en l'absence d'**accord*. La phrase devient plus courte et plus dense. In short: a whole clause can become a noun phrase after à l'approche de, en vue de, compte tenu de or en l'absence de.",
+          "examples": [
+            {
+              "fr": "À l'approche des élections, les promesses se multiplient.",
+              "en": "As the elections draw near, promises multiply."
+            },
+            {
+              "fr": "Compte tenu de la cherté des loyers, beaucoup de jeunes quittent la ville.",
+              "en": "Given how expensive rents are, many young people leave the town."
+            },
+            {
+              "fr": "En l'absence d'accord, la réunion a été reportée.",
+              "en": "As no agreement was reached, the meeting was postponed."
+            }
+          ]
+        },
+        {
+          "id": "u89-l1-n3",
+          "title": "Les pièges du style nominal",
+          "body": "Le style nominal est **concis** et **impersonnel**, mais il devient vite lourd : *la mise en place de la réforme de la gestion des déchets de la commune*. Évitez plus de deux *de* à la suite, gardez au moins un **verbe conjugué** par phrase et vérifiez la **lisibilité** : le lecteur doit comprendre qui fait quoi. In short: nominal style is concise but can get heavy; avoid long chains of de, keep a real verb in each sentence, and make sure the reader knows who does what.",
+          "examples": [
+            {
+              "fr": "Lourd : la mise en place de la réforme de la gestion des déchets de la commune.",
+              "en": "Heavy: the implementation of the reform of the management of the waste of the town."
+            },
+            {
+              "fr": "Plus clair : la commune réforme la gestion de ses déchets.",
+              "en": "Clearer: the town is reforming the way it manages its waste."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u89-l1-w1",
+          "fr": "l'ambiguïté",
+          "en": "ambiguity",
+          "tip": "Feminine. From ambigu, ambiguë. Mind the ï."
+        },
+        {
+          "id": "u89-l1-w2",
+          "fr": "la rentabilité",
+          "en": "profitability",
+          "tip": "From rentable."
+        },
+        {
+          "id": "u89-l1-w3",
+          "fr": "la complexité",
+          "en": "complexity",
+          "tip": "From complexe."
+        },
+        {
+          "id": "u89-l1-w4",
+          "fr": "la viabilité",
+          "en": "viability",
+          "tip": "From viable."
+        },
+        {
+          "id": "u89-l1-w5",
+          "fr": "la lisibilité",
+          "en": "readability, legibility",
+          "tip": "From lisible."
+        },
+        {
+          "id": "u89-l1-w6",
+          "fr": "la vétusté",
+          "en": "dilapidation, run-down state",
+          "tip": "From vétuste (old and in poor condition)."
+        },
+        {
+          "id": "u89-l1-w7",
+          "fr": "l'exiguïté",
+          "en": "cramped state, smallness",
+          "tip": "Feminine. From exigu, exiguë. Mind the ï."
+        },
+        {
+          "id": "u89-l1-w8",
+          "fr": "la justesse",
+          "en": "accuracy, soundness",
+          "tip": "La justesse d'une remarque."
+        },
+        {
+          "id": "u89-l1-w9",
+          "fr": "la faisabilité",
+          "en": "feasibility",
+          "tip": "Une étude de faisabilité."
+        },
+        {
+          "id": "u89-l1-w10",
+          "fr": "la désaffection",
+          "en": "loss of interest, disaffection",
+          "tip": "La désaffection pour la politique."
+        },
+        {
+          "id": "u89-l1-w11",
+          "fr": "l'opacité",
+          "en": "opacity, lack of transparency",
+          "tip": "Feminine. The opposite of la transparence."
+        },
+        {
+          "id": "u89-l1-w12",
+          "fr": "la cherté",
+          "en": "high cost, expensiveness",
+          "tip": "La cherté de la vie."
+        },
+        {
+          "id": "u89-l1-w13",
+          "fr": "la rareté",
+          "en": "scarcity, rarity",
+          "tip": "La rareté de l'eau."
+        },
+        {
+          "id": "u89-l1-w14",
+          "fr": "en vue de",
+          "en": "with a view to, for",
+          "tip": "En vue du festival, en vue de partir."
+        },
+        {
+          "id": "u89-l1-w15",
+          "fr": "compte tenu de",
+          "en": "given, in view of",
+          "tip": "Compte tenu des circonstances."
+        },
+        {
+          "id": "u89-l1-w16",
+          "fr": "au vu de",
+          "en": "in the light of, given",
+          "tip": "Au vu des résultats."
+        },
+        {
+          "id": "u89-l1-w17",
+          "fr": "à la faveur de",
+          "en": "thanks to, taking advantage of",
+          "tip": "À la faveur de la nuit = under cover of darkness."
+        },
+        {
+          "id": "u89-l1-w18",
+          "fr": "à l'approche de",
+          "en": "as… draws near",
+          "tip": "À l'approche de l'hiver."
+        },
+        {
+          "id": "u89-l1-w19",
+          "fr": "lors de",
+          "en": "during, at the time of",
+          "tip": "Lors de la réunion."
+        },
+        {
+          "id": "u89-l1-w20",
+          "fr": "en l'absence de",
+          "en": "in the absence of, without",
+          "tip": "En l'absence d'accord."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u89-l1-s1",
+          "fr": "La vétusté de l'école inquiète les parents d'élèves.",
+          "en": "The run-down state of the school worries parents.",
+          "note": "u89-l1-n1"
+        },
+        {
+          "id": "u89-l1-s2",
+          "fr": "L'exiguïté des locaux oblige la médiathèque à refuser des groupes.",
+          "en": "The cramped premises force the médiathèque to turn groups away.",
+          "note": "u89-l1-n1"
+        },
+        {
+          "id": "u89-l1-s3",
+          "fr": "Le jury a salué la justesse de son analyse.",
+          "en": "The panel praised the soundness of her analysis.",
+          "note": "u89-l1-n1"
+        },
+        {
+          "id": "u89-l1-s4",
+          "fr": "La faisabilité du projet reste à démontrer.",
+          "en": "The feasibility of the project has yet to be shown.",
+          "note": "u89-l1-n1"
+        },
+        {
+          "id": "u89-l1-s5",
+          "fr": "On s'interroge sur la rentabilité de la nouvelle ligne de bus.",
+          "en": "People wonder whether the new bus route will pay its way.",
+          "note": "u89-l1-n1"
+        },
+        {
+          "id": "u89-l1-s6",
+          "fr": "À l'approche de l'hiver, la mairie ouvre un accueil de nuit.",
+          "en": "As winter draws near, the town hall opens a night shelter.",
+          "note": "u89-l1-n2"
+        },
+        {
+          "id": "u89-l1-s7",
+          "fr": "En vue du festival, la rue principale sera fermée à la circulation.",
+          "en": "For the festival, the main street will be closed to traffic.",
+          "note": "u89-l1-n2"
+        },
+        {
+          "id": "u89-l1-s8",
+          "fr": "Compte tenu de la cherté des loyers, beaucoup de jeunes partent en ville.",
+          "en": "Given how expensive rents are, many young people move to the city.",
+          "note": "u89-l1-n2"
+        },
+        {
+          "id": "u89-l1-s9",
+          "fr": "En l'absence d'accord, la décision a été reportée.",
+          "en": "As no agreement was reached, the decision was postponed.",
+          "note": "u89-l1-n2"
+        },
+        {
+          "id": "u89-l1-s10",
+          "fr": "Au vu des résultats, le conseil a décidé de prolonger l'expérience.",
+          "en": "In the light of the results, the council decided to extend the trial.",
+          "note": "u89-l1-n2"
+        },
+        {
+          "id": "u89-l1-s11",
+          "fr": "Lors de la réunion, plusieurs habitants ont critiqué l'opacité des décisions.",
+          "en": "During the meeting, several residents criticised the lack of transparency in decisions.",
+          "note": "u89-l1-n2"
+        },
+        {
+          "id": "u89-l1-s12",
+          "fr": "L'ambiguïté et la complexité du rapport nuisent à sa lisibilité.",
+          "en": "The ambiguity and complexity of the report make it hard to read.",
+          "note": "u89-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u89-l1-g1",
+          "prompt": "La ___ du bâtiment inquiète les parents.",
+          "en": "The run-down state of the building worries parents.",
+          "answer": "vétusté",
+          "options": [
+            "vétusté",
+            "vétuste",
+            "vétustesse"
+          ],
+          "why": "u89-l1-n1"
+        },
+        {
+          "id": "u89-l1-g2",
+          "prompt": "L'___ des locaux pose problème.",
+          "en": "The cramped premises are a problem.",
+          "answer": "exiguïté",
+          "options": [
+            "exiguïté",
+            "exiguë",
+            "exigu"
+          ],
+          "why": "u89-l1-n1"
+        },
+        {
+          "id": "u89-l1-g3",
+          "prompt": "On s'interroge sur la ___ du projet.",
+          "en": "People wonder about the viability of the project.",
+          "answer": "viabilité",
+          "options": [
+            "viabilité",
+            "viable",
+            "viableté"
+          ],
+          "why": "u89-l1-n1"
+        },
+        {
+          "id": "u89-l1-g4",
+          "prompt": "___ l'approche de l'hiver, la mairie ouvre un accueil de nuit.",
+          "en": "As winter draws near, the town hall opens a night shelter.",
+          "answer": "À",
+          "options": [
+            "À",
+            "En",
+            "Par"
+          ],
+          "why": "u89-l1-n2"
+        },
+        {
+          "id": "u89-l1-g5",
+          "prompt": "___ tenu de la cherté des loyers, beaucoup de jeunes partent.",
+          "en": "Given how expensive rents are, many young people leave.",
+          "answer": "Compte",
+          "options": [
+            "Compte",
+            "Comptes",
+            "Compté"
+          ],
+          "why": "u89-l1-n2"
+        },
+        {
+          "id": "u89-l1-g6",
+          "prompt": "En ___ d'accord, la décision a été reportée.",
+          "en": "As no agreement was reached, the decision was postponed.",
+          "answer": "l'absence",
+          "options": [
+            "l'absence",
+            "absence",
+            "l'absent"
+          ],
+          "why": "u89-l1-n2"
+        },
+        {
+          "id": "u89-l1-g7",
+          "prompt": "En vue ___ festival, la rue sera fermée.",
+          "en": "For the festival, the street will be closed.",
+          "answer": "du",
+          "options": [
+            "du",
+            "de",
+            "au"
+          ],
+          "why": "u89-l1-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u89-l1-v1",
+          "kind": "table",
+          "title": "From adjective to noun",
+          "caption": "Almost all of these nouns are feminine.",
+          "head": [
+            "Adjectif",
+            "Nom",
+            "Suffixe"
+          ],
+          "rows": [
+            [
+              "viable",
+              "la viabilité",
+              "-ité"
+            ],
+            [
+              "lisible",
+              "la lisibilité",
+              "-ité"
+            ],
+            [
+              "exigu",
+              "l'exiguïté",
+              "-ité"
+            ],
+            [
+              "juste",
+              "la justesse",
+              "-esse"
+            ],
+            [
+              "pertinent",
+              "la pertinence",
+              "-ence"
+            ],
+            [
+              "vétuste",
+              "la vétusté",
+              "-é"
+            ],
+            [
+              "cher",
+              "la cherté",
+              "-té"
+            ],
+            [
+              "rare",
+              "la rareté",
+              "-té"
+            ]
+          ]
+        },
+        {
+          "id": "u89-l1-v2",
+          "kind": "table",
+          "title": "From a clause to a noun phrase",
+          "head": [
+            "Avec un verbe",
+            "Avec un nom"
+          ],
+          "rows": [
+            [
+              "quand les élections approchent",
+              "à l'approche des élections"
+            ],
+            [
+              "pour préparer le festival",
+              "en vue du festival"
+            ],
+            [
+              "puisqu'il faut tenir compte du budget",
+              "compte tenu du budget"
+            ],
+            [
+              "s'il n'y a pas d'accord",
+              "en l'absence d'accord"
+            ],
+            [
+              "quand on voit les résultats",
+              "au vu des résultats"
+            ],
+            [
+              "pendant que la réunion avait lieu",
+              "lors de la réunion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u89-l2",
+      "title": "Abstracts",
+      "goal": "I can read and write the abstract of an academic article: aim, method, results, with relational adjectives and the verbs of research.",
+      "notes": [
+        {
+          "id": "u89-l2-n1",
+          "title": "Le résumé d'article : quatre temps",
+          "body": "Le **résumé** d'un article scientifique tient en général en un paragraphe de 150 à 250 mots et suit souvent quatre temps : l'**objectif** (*Cet article se propose d'analyser…*), la **méthode** (*à partir d'un corpus de…*, *une enquête de terrain menée auprès de…*), les **résultats** (*Les résultats mettent en évidence…*) et la **conclusion** (*L'étude aboutit à…*). On l'écrit au présent, de façon impersonnelle. In short: an abstract states the aim, the method, the results and the conclusion, in the present tense and an impersonal style.",
+          "examples": [
+            {
+              "fr": "Cet article se propose d'analyser l'évolution des commerces dans les petites villes.",
+              "en": "This article sets out to analyse how shops in small towns are changing."
+            },
+            {
+              "fr": "L'étude s'appuie sur une enquête de terrain menée auprès de 300 habitants.",
+              "en": "The study is based on fieldwork carried out with 300 residents."
+            },
+            {
+              "fr": "Les résultats mettent en évidence un lien entre l'âge et la façon de faire ses courses.",
+              "en": "The results show a link between age and the way people shop."
+            }
+          ]
+        },
+        {
+          "id": "u89-l2-n2",
+          "title": "Les adjectifs de relation",
+          "body": "Pour éviter les *de* en cascade, on remplace souvent un complément par un **adjectif de relation** : *les dépenses de l'État* → *les dépenses **étatiques*** ; *l'évolution de la population* → *l'évolution **démographique*** ; *les contraintes du budget* → *les contraintes **budgétaires***. Ces adjectifs n'ont pas de degrés : on ne dit pas *très démographique*. In short: a relational adjective replaces de + noun (les contraintes du budget → les contraintes budgétaires); it cannot take très.",
+          "examples": [
+            {
+              "fr": "les enjeux de la société → les enjeux sociétaux",
+              "en": "the issues facing society → societal issues"
+            },
+            {
+              "fr": "les liens entre les générations → les liens intergénérationnels",
+              "en": "links between generations → intergenerational links"
+            },
+            {
+              "fr": "le contrôle de l'État → le contrôle étatique",
+              "en": "state control"
+            }
+          ]
+        },
+        {
+          "id": "u89-l2-n3",
+          "title": "Quantitatif ou qualitatif : décrire une méthode",
+          "body": "Une étude **quantitative** compte et mesure, souvent avec un **questionnaire** rempli par beaucoup de personnes. Une étude **qualitative** cherche à comprendre, par exemple avec des **entretiens semi-directifs** : on suit une liste de thèmes, mais la personne interrogée, l'**enquêté**, parle librement. Le **cadre théorique** et l'**état de l'art** situent l'étude par rapport aux travaux existants. In short: quantitative studies count and measure (questionnaires); qualitative ones seek to understand (semi-structured interviews); the theoretical framework and the review of earlier work place the study.",
+          "examples": [
+            {
+              "fr": "Le questionnaire a été rempli par 1 200 personnes.",
+              "en": "The questionnaire was filled in by 1,200 people."
+            },
+            {
+              "fr": "Vingt entretiens semi-directifs ont été menés auprès de commerçants.",
+              "en": "Twenty semi-structured interviews were carried out with shopkeepers."
+            },
+            {
+              "fr": "L'état de l'art montre que la question a été peu étudiée en milieu rural.",
+              "en": "The review of earlier work shows that the question has rarely been studied in rural areas."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u89-l2-w1",
+          "fr": "le corpus",
+          "en": "corpus, body of texts or data",
+          "tip": "Pronounce the final s."
+        },
+        {
+          "id": "u89-l2-w2",
+          "fr": "l'enquête de terrain",
+          "en": "fieldwork, field study",
+          "tip": "Feminine: une enquête de terrain."
+        },
+        {
+          "id": "u89-l2-w3",
+          "fr": "le cadre théorique",
+          "en": "theoretical framework",
+          "tip": "The ideas a study is built on."
+        },
+        {
+          "id": "u89-l2-w4",
+          "fr": "l'état de l'art",
+          "en": "review of earlier work, state of the art",
+          "tip": "Masculine. What has already been written on the subject."
+        },
+        {
+          "id": "u89-l2-w5",
+          "fr": "la méthodologie",
+          "en": "methodology",
+          "tip": "How a study is carried out."
+        },
+        {
+          "id": "u89-l2-w6",
+          "fr": "viser à",
+          "en": "to aim to, to seek to",
+          "tip": "L'étude vise à mesurer…"
+        },
+        {
+          "id": "u89-l2-w7",
+          "fr": "mettre en évidence",
+          "en": "to show, to bring to light",
+          "tip": "Les résultats mettent en évidence…"
+        },
+        {
+          "id": "u89-l2-w8",
+          "fr": "s'appuyer sur",
+          "en": "to be based on, to rely on",
+          "tip": "L'étude s'appuie sur des entretiens."
+        },
+        {
+          "id": "u89-l2-w9",
+          "fr": "aboutir à",
+          "en": "to lead to, to result in",
+          "tip": "Aboutir à une conclusion."
+        },
+        {
+          "id": "u89-l2-w10",
+          "fr": "le questionnaire",
+          "en": "questionnaire",
+          "tip": "Remplir un questionnaire."
+        },
+        {
+          "id": "u89-l2-w11",
+          "fr": "l'entretien semi-directif",
+          "en": "semi-structured interview",
+          "tip": "Masculine. A guided but open interview."
+        },
+        {
+          "id": "u89-l2-w12",
+          "fr": "l'enquêté(e)",
+          "en": "respondent, person interviewed",
+          "tip": "Les enquêtés = the people surveyed."
+        },
+        {
+          "id": "u89-l2-w13",
+          "fr": "quantitatif / quantitative",
+          "en": "quantitative",
+          "tip": "Une étude quantitative."
+        },
+        {
+          "id": "u89-l2-w14",
+          "fr": "qualitatif / qualitative",
+          "en": "qualitative",
+          "tip": "Une approche qualitative."
+        },
+        {
+          "id": "u89-l2-w15",
+          "fr": "l'objet d'étude",
+          "en": "subject of study",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u89-l2-w16",
+          "fr": "étatique",
+          "en": "state (adjective), of the State",
+          "tip": "Le contrôle étatique."
+        },
+        {
+          "id": "u89-l2-w17",
+          "fr": "démographique",
+          "en": "demographic, population (adjective)",
+          "tip": "Le vieillissement démographique."
+        },
+        {
+          "id": "u89-l2-w18",
+          "fr": "sociétal(e)",
+          "en": "societal",
+          "tip": "Plural: sociétaux, sociétales."
+        },
+        {
+          "id": "u89-l2-w19",
+          "fr": "intergénérationnel(le)",
+          "en": "intergenerational",
+          "tip": "Des liens intergénérationnels."
+        },
+        {
+          "id": "u89-l2-w20",
+          "fr": "budgétaire",
+          "en": "budgetary, budget (adjective)",
+          "tip": "Les contraintes budgétaires."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u89-l2-s1",
+          "fr": "Cet article se propose d'analyser la vie commerçante des petites villes.",
+          "en": "This article sets out to analyse shopping life in small towns.",
+          "note": "u89-l2-n1"
+        },
+        {
+          "id": "u89-l2-s2",
+          "fr": "L'étude s'appuie sur un corpus de cinquante articles de presse locale.",
+          "en": "The study is based on a corpus of fifty local newspaper articles.",
+          "note": "u89-l2-n1"
+        },
+        {
+          "id": "u89-l2-s3",
+          "fr": "Les résultats mettent en évidence le rôle des marchés dans le lien social.",
+          "en": "The results show the role of markets in social ties.",
+          "note": "u89-l2-n1"
+        },
+        {
+          "id": "u89-l2-s4",
+          "fr": "L'enquête aboutit à une conclusion nuancée.",
+          "en": "The survey leads to a nuanced conclusion.",
+          "note": "u89-l2-n1"
+        },
+        {
+          "id": "u89-l2-s5",
+          "fr": "Les contraintes budgétaires limitent la marge de manœuvre des communes.",
+          "en": "Budget constraints limit the room for manoeuvre of local councils.",
+          "note": "u89-l2-n2"
+        },
+        {
+          "id": "u89-l2-s6",
+          "fr": "Le vieillissement démographique transforme les besoins des villages.",
+          "en": "The ageing of the population is changing what villages need.",
+          "note": "u89-l2-n2"
+        },
+        {
+          "id": "u89-l2-s7",
+          "fr": "Les aides étatiques ne suffisent pas à sauver les petits commerces.",
+          "en": "State aid is not enough to save small shops.",
+          "note": "u89-l2-n2"
+        },
+        {
+          "id": "u89-l2-s8",
+          "fr": "Les jardins partagés favorisent les liens intergénérationnels.",
+          "en": "Shared gardens encourage links between generations.",
+          "note": "u89-l2-n2"
+        },
+        {
+          "id": "u89-l2-s9",
+          "fr": "Ces questions sociétales divisent l'opinion.",
+          "en": "These societal issues divide public opinion.",
+          "note": "u89-l2-n2"
+        },
+        {
+          "id": "u89-l2-s10",
+          "fr": "Une étude quantitative a été menée à l'aide d'un questionnaire en ligne.",
+          "en": "A quantitative study was carried out using an online questionnaire.",
+          "note": "u89-l2-n3"
+        },
+        {
+          "id": "u89-l2-s11",
+          "fr": "L'approche qualitative repose sur vingt entretiens semi-directifs.",
+          "en": "The qualitative approach is based on twenty semi-structured interviews.",
+          "note": "u89-l2-n3"
+        },
+        {
+          "id": "u89-l2-s12",
+          "fr": "L'étude vise à mesurer l'effet de la fermeture des commerces sur les habitants.",
+          "en": "The study aims to measure the effect of shop closures on residents.",
+          "note": "u89-l2-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u89-l2-g1",
+          "prompt": "Cet article se ___ d'analyser la vie commerçante des petites villes.",
+          "en": "This article sets out to analyse shopping life in small towns.",
+          "answer": "propose",
+          "options": [
+            "propose",
+            "proposent",
+            "proposé"
+          ],
+          "why": "u89-l2-n1"
+        },
+        {
+          "id": "u89-l2-g2",
+          "prompt": "Les résultats mettent en ___ le rôle des marchés.",
+          "en": "The results show the role of markets.",
+          "answer": "évidence",
+          "options": [
+            "évidence",
+            "évident",
+            "évidences"
+          ],
+          "why": "u89-l2-n1"
+        },
+        {
+          "id": "u89-l2-g3",
+          "prompt": "L'étude s'appuie ___ une enquête de terrain.",
+          "en": "The study is based on fieldwork.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "à",
+            "de"
+          ],
+          "why": "u89-l2-n1"
+        },
+        {
+          "id": "u89-l2-g4",
+          "prompt": "Les contraintes ___ limitent la marge de manœuvre des communes.",
+          "en": "Budget constraints limit the room for manoeuvre of local councils.",
+          "answer": "budgétaires",
+          "options": [
+            "budgétaires",
+            "budgétaire",
+            "budgets"
+          ],
+          "why": "u89-l2-n2"
+        },
+        {
+          "id": "u89-l2-g5",
+          "prompt": "Le vieillissement ___ transforme les besoins des villages.",
+          "en": "The ageing of the population is changing what villages need.",
+          "answer": "démographique",
+          "options": [
+            "démographique",
+            "démographie",
+            "démographiques"
+          ],
+          "why": "u89-l2-n2"
+        },
+        {
+          "id": "u89-l2-g6",
+          "prompt": "Les jardins partagés favorisent les liens ___.",
+          "en": "Shared gardens encourage links between generations.",
+          "answer": "intergénérationnels",
+          "options": [
+            "intergénérationnels",
+            "intergénérationnelles",
+            "intergénérationnel"
+          ],
+          "why": "u89-l2-n2"
+        },
+        {
+          "id": "u89-l2-g7",
+          "prompt": "Une étude ___ a été menée à l'aide d'un questionnaire.",
+          "en": "A quantitative study was carried out using a questionnaire.",
+          "answer": "quantitative",
+          "options": [
+            "quantitative",
+            "quantitatif",
+            "quantitatives"
+          ],
+          "why": "u89-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u89-l2-v1",
+          "kind": "table",
+          "title": "Relational adjectives",
+          "caption": "They replace de + noun and never take très.",
+          "head": [
+            "De + nom",
+            "Adjectif de relation"
+          ],
+          "rows": [
+            [
+              "de l'État",
+              "étatique"
+            ],
+            [
+              "de la population",
+              "démographique"
+            ],
+            [
+              "de la société",
+              "sociétal"
+            ],
+            [
+              "entre les générations",
+              "intergénérationnel"
+            ],
+            [
+              "du budget",
+              "budgétaire"
+            ],
+            [
+              "de la commune",
+              "communal"
+            ],
+            [
+              "de l'école",
+              "scolaire"
+            ],
+            [
+              "de l'hôpital",
+              "hospitalier"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u89-l2-r1",
+          "kind": "article",
+          "title": "Résumé : commerces et lien social",
+          "source": "Written for the course",
+          "intro": "The abstract of an imaginary research article about Vallonsec. Find the aim, the method, the results and the conclusion.",
+          "lines": [
+            {
+              "fr": "Commerces et lien social dans les petites villes : l'exemple de Vallonsec",
+              "en": "Shops and social ties in small towns: the case of Vallonsec"
+            },
+            {
+              "fr": "Résumé. Cet article se propose d'analyser le rôle des commerces de proximité dans le lien social des petites villes françaises.",
+              "en": "Abstract. This article sets out to analyse the role of local shops in the social ties of small French towns."
+            },
+            {
+              "fr": "Si l'état de l'art est abondant sur les grandes agglomérations, les communes de moins de 5 000 habitants restent un objet d'étude peu exploré.",
+              "en": "While there is plenty of earlier work on large cities, towns of under 5,000 inhabitants remain a little-explored subject."
+            },
+            {
+              "fr": "La méthodologie associe une approche quantitative et une approche qualitative.",
+              "en": "The methodology combines a quantitative and a qualitative approach."
+            },
+            {
+              "fr": "L'étude s'appuie d'une part sur un questionnaire rempli par 412 habitants, d'autre part sur vingt entretiens semi-directifs menés auprès de commerçants et de clients.",
+              "en": "The study is based on the one hand on a questionnaire filled in by 412 residents, and on the other on twenty semi-structured interviews with shopkeepers and customers."
+            },
+            {
+              "fr": "Les résultats mettent en évidence le rôle central de la boulangerie et du marché hebdomadaire : plus de la moitié des enquêtés déclarent y croiser des voisins chaque semaine.",
+              "en": "The results show the central role of the bakery and the weekly market: more than half the respondents say they meet neighbours there every week."
+            },
+            {
+              "fr": "L'analyse aboutit à une conclusion nuancée : la fermeture d'un commerce n'entraîne pas seulement une perte économique, mais aussi un affaiblissement des liens intergénérationnels.",
+              "en": "The analysis leads to a nuanced conclusion: when a shop closes, the loss is not only economic but also a weakening of links between generations."
+            },
+            {
+              "fr": "Mots-clés : commerce de proximité, lien social, petites villes, vieillissement démographique.",
+              "en": "Keywords: local shops, social ties, small towns, population ageing."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does the study combine?",
+              "options": [
+                "A questionnaire and interviews",
+                "Only interviews",
+                "Only official statistics"
+              ],
+              "answer": "A questionnaire and interviews"
+            },
+            {
+              "q": "Where do more than half the respondents meet neighbours?",
+              "options": [
+                "At the bakery and the weekly market",
+                "At the town hall",
+                "At the shopping centre"
+              ],
+              "answer": "At the bakery and the weekly market"
+            },
+            {
+              "q": "What else is lost when a shop closes, according to the study?",
+              "options": [
+                "Links between generations",
+                "Tourists",
+                "Local elections"
+              ],
+              "answer": "Links between generations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u89-l3",
+      "title": "Reports",
+      "goal": "I can read and write the key parts of a public report: diagnosis, recommendations, timetable and budget, in an impersonal nominal style.",
+      "notes": [
+        {
+          "id": "u89-l3-n1",
+          "title": "Du diagnostic aux préconisations",
+          "body": "Un rapport public commence souvent par une **synthèse**, puis présente un **diagnostic** (ce qui va et ce qui ne va pas), les **enjeux** et enfin des **préconisations**, c'est-à-dire des recommandations précises. Pour relier les parties, on emploie **au regard de** (= en considérant) et **dans le cadre de** (= à l'intérieur de) : *Au regard de ce diagnostic, le rapport formule douze préconisations.* In short: a public report moves from a diagnosis to the stakes to precise recommendations (préconisations), linked with au regard de and dans le cadre de.",
+          "examples": [
+            {
+              "fr": "Au regard de ce diagnostic, le rapport formule douze préconisations.",
+              "en": "In view of this diagnosis, the report makes twelve recommendations."
+            },
+            {
+              "fr": "Dans le cadre de ce programme, chaque commune désigne un référent.",
+              "en": "Under this programme, each town appoints a contact person."
+            },
+            {
+              "fr": "Trois leviers d'action sont identifiés : le logement, le commerce et les transports.",
+              "en": "Three levers for action are identified: housing, shops and transport."
+            }
+          ]
+        },
+        {
+          "id": "u89-l3-n2",
+          "title": "Il est proposé de… : l'impersonnel et le passif",
+          "body": "Le rapport parle rarement à la première personne. Il préfère l'**impersonnel** (*Il est proposé de mutualiser les moyens*) et le **passif** avec un nom d'action (*Une expérimentation sera menée*). L'accent porte ainsi sur l'action, pas sur la personne. In short: reports prefer impersonal phrases (il est proposé de…) and the passive with action nouns, so the focus is on the action, not on who does it.",
+          "examples": [
+            {
+              "fr": "Il est proposé de mutualiser les services des trois communes.",
+              "en": "It is proposed that the three towns pool their services."
+            },
+            {
+              "fr": "Une expérimentation sera menée pendant deux ans.",
+              "en": "A trial will be run for two years."
+            },
+            {
+              "fr": "Le dispositif fera l'objet d'une évaluation à mi-parcours.",
+              "en": "The scheme will be evaluated halfway through."
+            }
+          ]
+        },
+        {
+          "id": "u89-l3-n3",
+          "title": "À l'horizon 2030 : le calendrier et le budget",
+          "body": "Les rapports datent et chiffrent leurs propositions : **à court, à moyen, à long terme**, **à l'horizon 2030** (= d'ici 2030), un **échéancier** (les étapes et leurs dates), un **chiffrage** (le coût estimé), un **cofinancement** (plusieurs financeurs), parfois un **surcoût** (un coût en plus). Une mesure **pérenne** est faite pour durer. In short: reports put dates and figures on proposals: short, medium and long term, à l'horizon 2030, a timetable, a costing, co-funding, extra costs, lasting measures.",
+          "examples": [
+            {
+              "fr": "À l'horizon 2030, la moitié des bâtiments publics devra être rénovée.",
+              "en": "By 2030, half the public buildings will have to be renovated."
+            },
+            {
+              "fr": "Le chiffrage des travaux s'élève à 1,2 million d'euros, avec un cofinancement de la région.",
+              "en": "The work is costed at 1.2 million euros, co-funded by the region."
+            },
+            {
+              "fr": "Il faut des solutions pérennes, et non des mesures ponctuelles.",
+              "en": "We need lasting solutions, not one-off measures."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u89-l3-w1",
+          "fr": "la préconisation",
+          "en": "recommendation (in a report)",
+          "tip": "From préconiser."
+        },
+        {
+          "id": "u89-l3-w2",
+          "fr": "le frein",
+          "en": "brake; obstacle",
+          "tip": "Un frein au développement."
+        },
+        {
+          "id": "u89-l3-w3",
+          "fr": "l'évaluation",
+          "en": "evaluation, assessment",
+          "tip": "Feminine. Une évaluation à mi-parcours."
+        },
+        {
+          "id": "u89-l3-w4",
+          "fr": "l'échéancier",
+          "en": "timetable, schedule (of steps)",
+          "tip": "Masculine. From l'échéance."
+        },
+        {
+          "id": "u89-l3-w5",
+          "fr": "le cofinancement",
+          "en": "co-funding, joint funding",
+          "tip": "Several bodies pay together."
+        },
+        {
+          "id": "u89-l3-w6",
+          "fr": "le référent / la référente",
+          "en": "contact person, person in charge",
+          "tip": "Le référent du projet dans chaque commune."
+        },
+        {
+          "id": "u89-l3-w7",
+          "fr": "au regard de",
+          "en": "in view of, with regard to",
+          "tip": "Au regard de la loi."
+        },
+        {
+          "id": "u89-l3-w8",
+          "fr": "dans le cadre de",
+          "en": "as part of, under",
+          "tip": "Dans le cadre du projet."
+        },
+        {
+          "id": "u89-l3-w9",
+          "fr": "à l'horizon",
+          "en": "by (a year), looking ahead to",
+          "tip": "À l'horizon 2030."
+        },
+        {
+          "id": "u89-l3-w10",
+          "fr": "à moyen terme",
+          "en": "in the medium term",
+          "tip": "Also: à court terme, à long terme."
+        },
+        {
+          "id": "u89-l3-w11",
+          "fr": "la mutualisation",
+          "en": "pooling, sharing (of resources)",
+          "tip": "La mutualisation des moyens."
+        },
+        {
+          "id": "u89-l3-w12",
+          "fr": "le financeur",
+          "en": "funder, funding body",
+          "tip": "Les financeurs du projet."
+        },
+        {
+          "id": "u89-l3-w13",
+          "fr": "pérenne",
+          "en": "lasting, permanent",
+          "tip": "Same form for both genders."
+        },
+        {
+          "id": "u89-l3-w14",
+          "fr": "la pérennité",
+          "en": "durability, long-term survival",
+          "tip": "La pérennité de l'entreprise."
+        },
+        {
+          "id": "u89-l3-w15",
+          "fr": "le dispositif",
+          "en": "scheme, system, set of measures",
+          "tip": "Un dispositif d'aide."
+        },
+        {
+          "id": "u89-l3-w16",
+          "fr": "l'estimation",
+          "en": "estimate",
+          "tip": "Feminine. Selon les estimations…"
+        },
+        {
+          "id": "u89-l3-w17",
+          "fr": "le surcoût",
+          "en": "extra cost",
+          "tip": "Un surcoût de 10 %."
+        },
+        {
+          "id": "u89-l3-w18",
+          "fr": "l'expérimentation",
+          "en": "trial, experiment (of a policy)",
+          "tip": "Feminine. À titre d'expérimentation."
+        },
+        {
+          "id": "u89-l3-w19",
+          "fr": "le bilan d'étape",
+          "en": "progress review",
+          "tip": "A review halfway through a project."
+        },
+        {
+          "id": "u89-l3-w20",
+          "fr": "territorial(e)",
+          "en": "territorial, local (government)",
+          "tip": "Plural: territoriaux. Les collectivités territoriales."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u89-l3-s1",
+          "fr": "Le rapport formule douze préconisations pour redonner vie au centre.",
+          "en": "The report makes twelve recommendations to bring the centre back to life.",
+          "note": "u89-l3-n1"
+        },
+        {
+          "id": "u89-l3-s2",
+          "fr": "Au regard de ce diagnostic, plusieurs leviers d'action sont identifiés.",
+          "en": "In view of this diagnosis, several levers for action are identified.",
+          "note": "u89-l3-n1"
+        },
+        {
+          "id": "u89-l3-s3",
+          "fr": "Dans le cadre de ce programme, chaque commune désigne un référent.",
+          "en": "Under this programme, each town appoints a contact person.",
+          "note": "u89-l3-n1"
+        },
+        {
+          "id": "u89-l3-s4",
+          "fr": "Il est proposé de mutualiser les services techniques des trois communes.",
+          "en": "It is proposed that the three towns pool their technical services.",
+          "note": "u89-l3-n2"
+        },
+        {
+          "id": "u89-l3-s5",
+          "fr": "Une expérimentation sera menée pendant deux ans dans cinq villages.",
+          "en": "A trial will be run for two years in five villages.",
+          "note": "u89-l3-n2"
+        },
+        {
+          "id": "u89-l3-s6",
+          "fr": "Le dispositif fera l'objet d'une évaluation à mi-parcours.",
+          "en": "The scheme will be evaluated halfway through.",
+          "note": "u89-l3-n2"
+        },
+        {
+          "id": "u89-l3-s7",
+          "fr": "À l'horizon 2030, toutes les écoles devront être rénovées.",
+          "en": "By 2030, every school will have to be renovated.",
+          "note": "u89-l3-n3"
+        },
+        {
+          "id": "u89-l3-s8",
+          "fr": "Selon les estimations, les travaux coûteront 1,2 million d'euros.",
+          "en": "According to estimates, the work will cost 1.2 million euros.",
+          "note": "u89-l3-n3"
+        },
+        {
+          "id": "u89-l3-s9",
+          "fr": "À moyen terme, la mutualisation devrait réduire les coûts.",
+          "en": "In the medium term, pooling should cut costs.",
+          "note": "u89-l3-n3"
+        },
+        {
+          "id": "u89-l3-s10",
+          "fr": "L'échéancier prévoit la fin des travaux en 2028.",
+          "en": "The timetable has the work finishing in 2028.",
+          "note": "u89-l3-n3"
+        },
+        {
+          "id": "u89-l3-s11",
+          "fr": "Un bilan d'étape aura lieu tous les six mois avec les financeurs.",
+          "en": "A progress review will take place every six months with the funders."
+        },
+        {
+          "id": "u89-l3-s12",
+          "fr": "Le manque de transports reste le principal frein au développement territorial.",
+          "en": "Lack of transport is still the main obstacle to local development."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u89-l3-g1",
+          "prompt": "___ regard de ce diagnostic, le rapport formule douze préconisations.",
+          "en": "In view of this diagnosis, the report makes twelve recommendations.",
+          "answer": "Au",
+          "options": [
+            "Au",
+            "À",
+            "Aux"
+          ],
+          "why": "u89-l3-n1"
+        },
+        {
+          "id": "u89-l3-g2",
+          "prompt": "Il est ___ de mutualiser les services techniques.",
+          "en": "It is proposed to pool the technical services.",
+          "answer": "proposé",
+          "options": [
+            "proposé",
+            "proposer",
+            "proposée"
+          ],
+          "why": "u89-l3-n2"
+        },
+        {
+          "id": "u89-l3-g3",
+          "prompt": "Le dispositif fera l'objet d'une ___ à mi-parcours.",
+          "en": "The scheme will be evaluated halfway through.",
+          "answer": "évaluation",
+          "options": [
+            "évaluation",
+            "évaluer",
+            "évaluée"
+          ],
+          "why": "u89-l3-n2"
+        },
+        {
+          "id": "u89-l3-g4",
+          "prompt": "___ l'horizon 2030, toutes les écoles devront être rénovées.",
+          "en": "By 2030, every school will have to be renovated.",
+          "answer": "À",
+          "options": [
+            "À",
+            "Dans",
+            "En"
+          ],
+          "why": "u89-l3-n3"
+        },
+        {
+          "id": "u89-l3-g5",
+          "prompt": "Il faut des solutions ___, et non des mesures provisoires.",
+          "en": "We need lasting solutions, not temporary measures.",
+          "answer": "pérennes",
+          "options": [
+            "pérennes",
+            "pérenne",
+            "pérennité"
+          ],
+          "why": "u89-l3-n3"
+        },
+        {
+          "id": "u89-l3-g6",
+          "prompt": "Les travaux prévus entraînent un ___ de 200 000 euros.",
+          "en": "The planned work brings an extra cost of 200,000 euros.",
+          "answer": "surcoût",
+          "options": [
+            "surcoût",
+            "surcoûts",
+            "surcoûter"
+          ],
+          "why": "u89-l3-n3"
+        },
+        {
+          "id": "u89-l3-g7",
+          "prompt": "L'___ précise les étapes et leurs dates.",
+          "en": "The timetable sets out the steps and their dates.",
+          "answer": "échéancier",
+          "options": [
+            "échéancier",
+            "échéancière",
+            "échéanciers"
+          ],
+          "why": "u89-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u89-l3-v1",
+          "kind": "timeline",
+          "title": "An action plan and its timetable",
+          "caption": "A typical échéancier, made up for the lesson.",
+          "points": [
+            {
+              "label": "Année 1",
+              "fr": "Diagnostic et réunions avec les habitants.",
+              "en": "Diagnosis and meetings with residents."
+            },
+            {
+              "label": "Année 2",
+              "fr": "Expérimentation de la rue piétonne le samedi.",
+              "en": "Trial of a pedestrian street on Saturdays."
+            },
+            {
+              "label": "Année 3",
+              "fr": "Évaluation à mi-parcours par le comité de pilotage.",
+              "en": "Mid-term evaluation by the steering committee."
+            },
+            {
+              "label": "Années 4-5",
+              "fr": "Généralisation des mesures qui ont fait leurs preuves.",
+              "en": "Rolling out the measures that worked."
+            },
+            {
+              "label": "Année 6",
+              "fr": "Bilan final et mesures pérennes.",
+              "en": "Final review and lasting measures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u89-l4",
+      "title": "Headlines",
+      "goal": "I can tell an informative headline from an eye-catching one, spot wordplay and twisted expressions, and name the parts of a press article.",
+      "notes": [
+        {
+          "id": "u89-l4-n1",
+          "title": "Titre informatif ou incitatif ?",
+          "body": "Le **titre informatif** dit l'essentiel, souvent sans verbe : *Hausse de 3 % des loyers en 2025*. Le **titre incitatif** donne envie de lire : question, citation, image, jeu de mots. Au-dessus du titre, le **surtitre** donne le thème ; sous le titre, le **chapô**, un court paragraphe en gras, résume l'article ; sous une photo, la **légende** l'explique. In short: an informative headline gives the facts; an eye-catching one makes you want to read; around it come the surtitre above, the chapô below and captions under photos.",
+          "examples": [
+            {
+              "fr": "Informatif : Fermeture définitive de la dernière librairie du centre",
+              "en": "Informative: Last bookshop in the centre closes for good"
+            },
+            {
+              "fr": "Incitatif : La dernière page de la librairie Martin",
+              "en": "Eye-catching: The last page of Martin's bookshop"
+            },
+            {
+              "fr": "Incitatif : Le pain, nouvelle star de Vallonsec ?",
+              "en": "Eye-catching: Bread, Vallonsec's new star?"
+            }
+          ]
+        },
+        {
+          "id": "u89-l4-n2",
+          "title": "Le jeu de mots et l'expression détournée",
+          "body": "Beaucoup de titres **détournent** une expression connue, un proverbe ou un titre d'œuvre : on change un mot et le lecteur reconnaît le modèle. *Petit à petit, l'oiseau fait son nid* devient *Petit à petit, la piste cyclable fait son nid*. C'est un **clin d'œil** au lecteur. Le **marronnier**, lui, est un sujet qui revient chaque année à la même saison : la rentrée, les soldes, les bouchons des vacances. In short: many headlines twist a well-known phrase or title as a wink to the reader; a marronnier is a story that comes back every year.",
+          "examples": [
+            {
+              "fr": "Petit à petit, la piste cyclable fait son nid",
+              "en": "Little by little, the cycle lane builds its nest"
+            },
+            {
+              "fr": "À la recherche du parking perdu",
+              "en": "In search of lost parking (after Proust, À la recherche du temps perdu)"
+            },
+            {
+              "fr": "Une grève peut en cacher une autre",
+              "en": "One strike may hide another (after the level-crossing sign Un train peut en cacher un autre)"
+            }
+          ]
+        },
+        {
+          "id": "u89-l4-n3",
+          "title": "Les noms forts de la presse",
+          "body": "La presse aime les noms qui résument une situation en un mot : le **camouflet** (une humiliation publique), le **désaveu** (on retire son soutien), la **déroute** (une défaite totale), l'**embellie** (une amélioration après une période difficile), le **sursaut** (une réaction soudaine), l'**impasse** (une situation bloquée), le **couac** (une fausse note, une erreur gênante). In short: the press loves strong nouns that sum up a situation: camouflet, désaveu, déroute, embellie, sursaut, impasse, couac.",
+          "examples": [
+            {
+              "fr": "Camouflet pour le maire : le conseil rejette son budget",
+              "en": "Snub for the mayor: council throws out his budget"
+            },
+            {
+              "fr": "Embellie sur le marché de l'emploi local",
+              "en": "Brighter outlook for local jobs"
+            },
+            {
+              "fr": "Négociations : l'impasse",
+              "en": "Talks: deadlock"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u89-l4-w1",
+          "fr": "le chapô",
+          "en": "standfirst, lead paragraph (under a headline)",
+          "tip": "Also spelt le chapeau."
+        },
+        {
+          "id": "u89-l4-w2",
+          "fr": "la légende",
+          "en": "caption; legend",
+          "tip": "La légende de la photo."
+        },
+        {
+          "id": "u89-l4-w3",
+          "fr": "le surtitre",
+          "en": "kicker, line above a headline",
+          "tip": "It names the topic."
+        },
+        {
+          "id": "u89-l4-w4",
+          "fr": "le titre incitatif",
+          "en": "eye-catching headline",
+          "tip": "It makes you want to read."
+        },
+        {
+          "id": "u89-l4-w5",
+          "fr": "le titre informatif",
+          "en": "informative headline",
+          "tip": "It gives the facts."
+        },
+        {
+          "id": "u89-l4-w6",
+          "fr": "la manchette",
+          "en": "front-page headline (in big letters)",
+          "tip": "Also: a cuff (of a shirt)."
+        },
+        {
+          "id": "u89-l4-w7",
+          "fr": "le sous-titre",
+          "en": "subheading; subtitle",
+          "tip": "Plural: des sous-titres."
+        },
+        {
+          "id": "u89-l4-w8",
+          "fr": "le marronnier",
+          "en": "evergreen story (that comes back every year); chestnut tree",
+          "tip": "The press word comes from the tree that flowers every spring."
+        },
+        {
+          "id": "u89-l4-w9",
+          "fr": "le camouflet",
+          "en": "snub, public humiliation",
+          "tip": "Infliger un camouflet à quelqu'un."
+        },
+        {
+          "id": "u89-l4-w10",
+          "fr": "le désaveu",
+          "en": "disavowal, rejection (of a leader, a decision)",
+          "tip": "Un désaveu cinglant."
+        },
+        {
+          "id": "u89-l4-w11",
+          "fr": "l'embellie",
+          "en": "brighter spell, improvement",
+          "tip": "Feminine. Also in weather: a sunny spell."
+        },
+        {
+          "id": "u89-l4-w12",
+          "fr": "la déroute",
+          "en": "rout, crushing defeat",
+          "tip": "Mettre en déroute."
+        },
+        {
+          "id": "u89-l4-w13",
+          "fr": "le sursaut",
+          "en": "sudden reaction, burst",
+          "tip": "Un sursaut d'énergie."
+        },
+        {
+          "id": "u89-l4-w14",
+          "fr": "l'impasse",
+          "en": "deadlock; dead end",
+          "tip": "Feminine. Être dans l'impasse."
+        },
+        {
+          "id": "u89-l4-w15",
+          "fr": "la passe d'armes",
+          "en": "heated exchange, sparring",
+          "tip": "Between two politicians, for example."
+        },
+        {
+          "id": "u89-l4-w16",
+          "fr": "le pavé dans la mare",
+          "en": "bombshell (that shakes things up)",
+          "tip": "Jeter un pavé dans la mare."
+        },
+        {
+          "id": "u89-l4-w17",
+          "fr": "le coup de gueule",
+          "en": "angry outburst, rant (informal)",
+          "tip": "Pousser un coup de gueule."
+        },
+        {
+          "id": "u89-l4-w18",
+          "fr": "la bourde",
+          "en": "blunder",
+          "tip": "Faire une bourde."
+        },
+        {
+          "id": "u89-l4-w19",
+          "fr": "le couac",
+          "en": "false note; embarrassing slip",
+          "tip": "Un couac de communication."
+        },
+        {
+          "id": "u89-l4-w20",
+          "fr": "la tempête dans un verre d'eau",
+          "en": "storm in a teacup",
+          "tip": "A fuss about nothing."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u89-l4-s1",
+          "fr": "La manchette de L'Écho annonce la réouverture de la piscine ; le chapô résume l'article en trois lignes.",
+          "en": "L'Écho's front-page headline announces the reopening of the pool; the standfirst sums up the article in three lines.",
+          "note": "u89-l4-n1"
+        },
+        {
+          "id": "u89-l4-s2",
+          "fr": "Sous la photo, la légende précise le lieu et la date.",
+          "en": "Under the photo, the caption gives the place and the date.",
+          "note": "u89-l4-n1"
+        },
+        {
+          "id": "u89-l4-s3",
+          "fr": "Ce titre incitatif donne envie de lire la suite.",
+          "en": "This eye-catching headline makes you want to read on.",
+          "note": "u89-l4-n1"
+        },
+        {
+          "id": "u89-l4-s4",
+          "fr": "« À la recherche du parking perdu » : le titre fait un clin d'œil à Proust.",
+          "en": "'In search of lost parking': the headline is a nod to Proust.",
+          "note": "u89-l4-n2"
+        },
+        {
+          "id": "u89-l4-s5",
+          "fr": "Chaque année en septembre, le marronnier de la rentrée revient dans tous les journaux.",
+          "en": "Every September, the back-to-school story comes back in every paper.",
+          "note": "u89-l4-n2"
+        },
+        {
+          "id": "u89-l4-s6",
+          "fr": "Les journalistes adorent les jeux de mots, parfois un peu faciles.",
+          "en": "Journalists love puns, sometimes rather easy ones.",
+          "note": "u89-l4-n2"
+        },
+        {
+          "id": "u89-l4-s7",
+          "fr": "Camouflet pour le maire : le conseil rejette son budget.",
+          "en": "Snub for the mayor: the council throws out his budget.",
+          "note": "u89-l4-n3"
+        },
+        {
+          "id": "u89-l4-s8",
+          "fr": "Après deux ans de crise, une embellie se dessine pour les commerçants.",
+          "en": "After two years of crisis, things are looking up for shopkeepers.",
+          "note": "u89-l4-n3"
+        },
+        {
+          "id": "u89-l4-s9",
+          "fr": "Les négociations sont dans l'impasse depuis trois semaines.",
+          "en": "The talks have been deadlocked for three weeks.",
+          "note": "u89-l4-n3"
+        },
+        {
+          "id": "u89-l4-s10",
+          "fr": "L'élu a commis une bourde en confondant le nom de deux villages.",
+          "en": "The councillor made a blunder by mixing up the names of two villages.",
+          "note": "u89-l4-n3"
+        },
+        {
+          "id": "u89-l4-s11",
+          "fr": "Le rapport a jeté un pavé dans la mare : personne ne s'attendait à de telles critiques.",
+          "en": "The report dropped a bombshell: no one expected such criticism."
+        },
+        {
+          "id": "u89-l4-s12",
+          "fr": "Beaucoup de bruit pour rien : cette polémique n'était qu'une tempête dans un verre d'eau.",
+          "en": "Much ado about nothing: the row was just a storm in a teacup."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u89-l4-g1",
+          "prompt": "Sous la photo, la ___ précise le lieu et la date.",
+          "en": "Under the photo, the caption gives the place and the date.",
+          "answer": "légende",
+          "options": [
+            "légende",
+            "légendes",
+            "légendaire"
+          ],
+          "why": "u89-l4-n1"
+        },
+        {
+          "id": "u89-l4-g2",
+          "prompt": "Ce titre ___ donne envie de lire la suite.",
+          "en": "This eye-catching headline makes you want to read on.",
+          "answer": "incitatif",
+          "options": [
+            "incitatif",
+            "incitative",
+            "incitatifs"
+          ],
+          "why": "u89-l4-n1"
+        },
+        {
+          "id": "u89-l4-g3",
+          "prompt": "Le titre fait un clin d'___ à Proust.",
+          "en": "The headline is a nod to Proust.",
+          "answer": "œil",
+          "options": [
+            "œil",
+            "yeux",
+            "oeils"
+          ],
+          "why": "u89-l4-n2"
+        },
+        {
+          "id": "u89-l4-g4",
+          "prompt": "Petit à petit, la piste cyclable fait son ___.",
+          "en": "Little by little, the cycle lane builds its nest.",
+          "answer": "nid",
+          "options": [
+            "nid",
+            "nids",
+            "nie"
+          ],
+          "why": "u89-l4-n2"
+        },
+        {
+          "id": "u89-l4-g5",
+          "prompt": "___ pour le maire : le conseil rejette son budget.",
+          "en": "Snub for the mayor: the council throws out his budget.",
+          "answer": "Camouflet",
+          "options": [
+            "Camouflet",
+            "Camoufler",
+            "Camouflé"
+          ],
+          "why": "u89-l4-n3"
+        },
+        {
+          "id": "u89-l4-g6",
+          "prompt": "Les négociations sont dans l'___ depuis trois semaines.",
+          "en": "The talks have been deadlocked for three weeks.",
+          "answer": "impasse",
+          "options": [
+            "impasse",
+            "impasses",
+            "impassible"
+          ],
+          "why": "u89-l4-n3"
+        },
+        {
+          "id": "u89-l4-g7",
+          "prompt": "Après la crise, une ___ se dessine pour les commerçants.",
+          "en": "After the crisis, things are looking up for shopkeepers.",
+          "answer": "embellie",
+          "options": [
+            "embellie",
+            "embelli",
+            "embellir"
+          ],
+          "why": "u89-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u89-l4-v1",
+          "kind": "table",
+          "title": "Same news, two headlines",
+          "head": [
+            "Titre informatif",
+            "Titre incitatif"
+          ],
+          "rows": [
+            [
+              "Fermeture de la dernière librairie du centre",
+              "La dernière page de la librairie Martin"
+            ],
+            [
+              "Le conseil municipal rejette le budget du maire",
+              "Camouflet pour le maire"
+            ],
+            [
+              "Ouverture de la piste cyclable entre la gare et le lycée",
+              "Petit à petit, la piste fait son nid"
+            ],
+            [
+              "Le chômage baisse de 2 % dans le canton",
+              "Embellie sur l'emploi"
+            ]
+          ]
+        },
+        {
+          "id": "u89-l4-v2",
+          "kind": "scale",
+          "title": "From a slip to a rout",
+          "from": "Small slip",
+          "to": "Total defeat",
+          "items": [
+            {
+              "fr": "le couac",
+              "en": "embarrassing slip"
+            },
+            {
+              "fr": "la bourde",
+              "en": "blunder"
+            },
+            {
+              "fr": "le camouflet",
+              "en": "public snub"
+            },
+            {
+              "fr": "le désaveu",
+              "en": "rejection"
+            },
+            {
+              "fr": "la déroute",
+              "en": "rout"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u89-l5",
+      "title": "📰 A report summary",
+      "goal": "I can read the summary of a public report on reviving a town centre, follow its figures and recommendations, and sum it up in plain words.",
+      "notes": [
+        {
+          "id": "u89-l5-n1",
+          "title": "Lire la synthèse d'un rapport",
+          "body": "La **synthèse** est la partie la plus lue d'un rapport : en une page, elle donne le diagnostic, les chiffres clés et les principales préconisations. Lisez-la avec trois questions : *Quel est le problème ? Quels chiffres le montrent ? Que propose-t-on, à quel coût et dans quels délais ?* In short: the summary is the most-read page of a report; read it for the problem, the key figures, and what is proposed, at what cost and by when.",
+          "examples": [
+            {
+              "fr": "La vacance commerciale atteint 19 % dans le centre-bourg.",
+              "en": "Nineteen per cent of shop premises in the town centre are empty."
+            },
+            {
+              "fr": "Le rapport préconise la piétonnisation de la rue principale.",
+              "en": "The report recommends making the main street pedestrian."
+            }
+          ]
+        },
+        {
+          "id": "u89-l5-n2",
+          "title": "Redonner vie à un centre-bourg : le vocabulaire",
+          "body": "Un **centre-bourg** est le centre d'une petite commune. La **vacance commerciale** mesure la part des boutiques vides. Pour redonner vie au centre, la commune peut **préempter** des locaux (elle les achète en priorité grâce au **droit de préemption**), ouvrir une **boutique éphémère**, faire baisser les **loyers commerciaux** ou aider les **porteurs de projet**. In short: a centre-bourg is a small town's centre; commercial vacancy is the share of empty shops; to revive it, a town can buy premises first (pre-emption), open pop-up shops, bring commercial rents down and help people with business plans.",
+          "examples": [
+            {
+              "fr": "La commune a fait jouer son droit de préemption pour racheter l'ancienne quincaillerie.",
+              "en": "The town used its right of pre-emption to buy the old hardware shop."
+            },
+            {
+              "fr": "Une boutique éphémère accueille chaque mois un nouvel artisan.",
+              "en": "A pop-up shop welcomes a new craftsperson every month."
+            },
+            {
+              "fr": "Les porteurs de projet bénéficient d'un loyer réduit la première année.",
+              "en": "People starting a business get reduced rent in the first year."
+            }
+          ]
+        },
+        {
+          "id": "u89-l5-n3",
+          "title": "Résumer une synthèse : du nom au verbe",
+          "body": "Pour résumer à l'oral ou dans un courriel, on refait souvent le chemin inverse : on remplace les noms par des **verbes** et on montre **qui agit**. *Piétonnisation de la rue principale* → *La commune va rendre la rue principale piétonne.* *Réhabilitation de logements vacants* → *On va rénover des logements vides.* In short: to sum up a report aloud or in an email, turn the nouns back into verbs and say who does what.",
+          "examples": [
+            {
+              "fr": "Piétonnisation de la rue principale → La commune va rendre la rue principale piétonne.",
+              "en": "Pedestrianisation of the main street → The town is going to make the main street pedestrian."
+            },
+            {
+              "fr": "Réhabilitation de logements vacants → On va rénover des logements vides pour attirer des habitants.",
+              "en": "Rehabilitation of vacant housing → Empty flats will be renovated to attract residents."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u89-l5-w1",
+          "fr": "le centre-bourg",
+          "en": "centre of a small town or village",
+          "tip": "Plural: des centres-bourgs."
+        },
+        {
+          "id": "u89-l5-w2",
+          "fr": "la revitalisation",
+          "en": "revival, regeneration",
+          "tip": "La revitalisation des centres-villes."
+        },
+        {
+          "id": "u89-l5-w3",
+          "fr": "la vacance commerciale",
+          "en": "commercial vacancy, empty shop premises",
+          "tip": "Not holidays: here vacance = being empty."
+        },
+        {
+          "id": "u89-l5-w4",
+          "fr": "la piétonnisation",
+          "en": "pedestrianisation",
+          "tip": "From piéton."
+        },
+        {
+          "id": "u89-l5-w5",
+          "fr": "l'attractivité",
+          "en": "attractiveness, appeal",
+          "tip": "Feminine. L'attractivité d'un territoire."
+        },
+        {
+          "id": "u89-l5-w6",
+          "fr": "la réhabilitation",
+          "en": "renovation, rehabilitation (of buildings)",
+          "tip": "Réhabiliter un quartier."
+        },
+        {
+          "id": "u89-l5-w7",
+          "fr": "le maillage",
+          "en": "network, coverage",
+          "tip": "Un maillage de pistes cyclables."
+        },
+        {
+          "id": "u89-l5-w8",
+          "fr": "le loyer commercial",
+          "en": "commercial rent",
+          "tip": "The rent a shop pays."
+        },
+        {
+          "id": "u89-l5-w9",
+          "fr": "le porteur de projet",
+          "en": "project leader, would-be entrepreneur",
+          "tip": "Une porteuse de projet."
+        },
+        {
+          "id": "u89-l5-w10",
+          "fr": "la boutique éphémère",
+          "en": "pop-up shop",
+          "tip": "Open for a few weeks or months."
+        },
+        {
+          "id": "u89-l5-w11",
+          "fr": "la zone commerciale",
+          "en": "retail park, out-of-town shopping area",
+          "tip": "Usually on the edge of town."
+        },
+        {
+          "id": "u89-l5-w12",
+          "fr": "le pas-de-porte",
+          "en": "key money (paid to take over a shop lease)",
+          "tip": "Plural: des pas-de-porte."
+        },
+        {
+          "id": "u89-l5-w13",
+          "fr": "la rue commerçante",
+          "en": "shopping street",
+          "tip": "Une rue très commerçante."
+        },
+        {
+          "id": "u89-l5-w14",
+          "fr": "la requalification",
+          "en": "redevelopment, redesign (of a public space)",
+          "tip": "La requalification de la place."
+        },
+        {
+          "id": "u89-l5-w15",
+          "fr": "le droit de préemption",
+          "en": "right of first refusal, pre-emption right",
+          "tip": "The town can buy before anyone else."
+        },
+        {
+          "id": "u89-l5-w16",
+          "fr": "préempter",
+          "en": "to pre-empt, to buy first (by right)",
+          "tip": "La commune a préempté le local."
+        },
+        {
+          "id": "u89-l5-w17",
+          "fr": "le cœur de ville",
+          "en": "town centre",
+          "tip": "Revitaliser le cœur de ville."
+        },
+        {
+          "id": "u89-l5-w18",
+          "fr": "le logement vacant",
+          "en": "empty home, vacant dwelling",
+          "tip": "Un logement sans occupant."
+        },
+        {
+          "id": "u89-l5-w19",
+          "fr": "la locomotive",
+          "en": "locomotive; anchor shop (that draws customers)",
+          "tip": "Cette boulangerie est la locomotive du quartier."
+        },
+        {
+          "id": "u89-l5-w20",
+          "fr": "le chaland",
+          "en": "customer (old-fashioned); barge",
+          "tip": "Attirer le chaland = to bring in customers."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u89-l5-s1",
+          "fr": "La vacance commerciale atteint 19 pour cent dans le centre-bourg.",
+          "en": "Nineteen per cent of shop premises in the town centre are empty.",
+          "note": "u89-l5-n1"
+        },
+        {
+          "id": "u89-l5-s2",
+          "fr": "Le marché et la boulangerie restent les deux locomotives du cœur de ville.",
+          "en": "The market and the bakery are still the two big draws in the town centre.",
+          "note": "u89-l5-n1"
+        },
+        {
+          "id": "u89-l5-s3",
+          "fr": "L'ouverture d'une zone commerciale en périphérie a vidé la rue commerçante.",
+          "en": "The opening of an out-of-town retail park has emptied the shopping street.",
+          "note": "u89-l5-n1"
+        },
+        {
+          "id": "u89-l5-s4",
+          "fr": "La commune a fait jouer son droit de préemption pour racheter l'ancienne quincaillerie.",
+          "en": "The town used its right of pre-emption to buy the old hardware shop.",
+          "note": "u89-l5-n2"
+        },
+        {
+          "id": "u89-l5-s5",
+          "fr": "Une boutique éphémère accueille chaque mois un nouvel artisan.",
+          "en": "A pop-up shop welcomes a new craftsperson every month.",
+          "note": "u89-l5-n2"
+        },
+        {
+          "id": "u89-l5-s6",
+          "fr": "Les porteurs de projet bénéficient d'un loyer commercial réduit la première année.",
+          "en": "People starting a business get reduced commercial rent in the first year.",
+          "note": "u89-l5-n2"
+        },
+        {
+          "id": "u89-l5-s7",
+          "fr": "Le repreneur a dû payer un pas-de-porte de 30 000 euros.",
+          "en": "The new owner had to pay 30,000 euros in key money.",
+          "note": "u89-l5-n2"
+        },
+        {
+          "id": "u89-l5-s8",
+          "fr": "La réhabilitation des logements vacants doit attirer de nouveaux habitants.",
+          "en": "Renovating empty homes should attract new residents.",
+          "note": "u89-l5-n3"
+        },
+        {
+          "id": "u89-l5-s9",
+          "fr": "Sans un bon maillage de transports, l'attractivité du centre restera faible.",
+          "en": "Without a good transport network, the centre's appeal will stay weak."
+        },
+        {
+          "id": "u89-l5-s10",
+          "fr": "La requalification de la place du marché est prévue à l'horizon 2030.",
+          "en": "The redesign of the market square is planned for 2030."
+        },
+        {
+          "id": "u89-l5-s11",
+          "fr": "Comme le dit un commerçant, il faut d'abord faire revenir le chaland.",
+          "en": "As one shopkeeper puts it, first you have to bring the customers back."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u89-l5-g1",
+          "prompt": "La vacance ___ atteint 19 % dans le centre-bourg.",
+          "en": "Nineteen per cent of shop premises in the town centre are empty.",
+          "answer": "commerciale",
+          "options": [
+            "commerciale",
+            "commercial",
+            "commerce"
+          ],
+          "why": "u89-l5-n1"
+        },
+        {
+          "id": "u89-l5-g2",
+          "prompt": "Le marché et la boulangerie restent les deux ___ du centre.",
+          "en": "The market and the bakery are still the two big draws in the centre.",
+          "answer": "locomotives",
+          "options": [
+            "locomotives",
+            "locomotive",
+            "locomotifs"
+          ],
+          "why": "u89-l5-n1"
+        },
+        {
+          "id": "u89-l5-g3",
+          "prompt": "La commune a fait jouer son droit de ___.",
+          "en": "The town used its right of pre-emption.",
+          "answer": "préemption",
+          "options": [
+            "préemption",
+            "préempter",
+            "préemptif"
+          ],
+          "why": "u89-l5-n2"
+        },
+        {
+          "id": "u89-l5-g4",
+          "prompt": "Une boutique ___ accueille chaque mois un nouvel artisan.",
+          "en": "A pop-up shop welcomes a new craftsperson every month.",
+          "answer": "éphémère",
+          "options": [
+            "éphémère",
+            "éphémères",
+            "éphémèrement"
+          ],
+          "why": "u89-l5-n2"
+        },
+        {
+          "id": "u89-l5-g5",
+          "prompt": "Les porteurs ___ projet bénéficient d'un loyer réduit.",
+          "en": "People starting a business get reduced rent.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "why": "u89-l5-n2"
+        },
+        {
+          "id": "u89-l5-g6",
+          "prompt": "Réhabilitation des logements vacants : on va ___ des logements vides.",
+          "en": "Rehabilitation of vacant housing: empty homes are going to be renovated.",
+          "answer": "rénover",
+          "options": [
+            "rénover",
+            "rénové",
+            "rénovation"
+          ],
+          "why": "u89-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u89-l5-v1",
+          "kind": "table",
+          "title": "Key figures of the report",
+          "caption": "Figures made up for the course, for the imaginary town of Vallonsec.",
+          "head": [
+            "Indicateur",
+            "Il y a dix ans",
+            "Aujourd'hui"
+          ],
+          "rows": [
+            [
+              "Locaux commerciaux vides",
+              "5 sur 64 (8 %)",
+              "12 sur 64 (19 %)"
+            ],
+            [
+              "Commerces ouverts",
+              "59",
+              "52"
+            ],
+            [
+              "Logements vacants dans le centre",
+              "1 sur 12",
+              "1 sur 6"
+            ],
+            [
+              "Habitants du centre de plus de 65 ans",
+              "24 %",
+              "33 %"
+            ]
+          ]
+        },
+        {
+          "id": "u89-l5-v2",
+          "kind": "bars",
+          "title": "Commercial vacancy in the centre-bourg",
+          "unit": "%",
+          "caption": "Made-up figures for the story. The retail park opened in 2016.",
+          "items": [
+            {
+              "label": "2015",
+              "value": 8
+            },
+            {
+              "label": "2018",
+              "value": 11
+            },
+            {
+              "label": "2021",
+              "value": 15
+            },
+            {
+              "label": "2024",
+              "value": 19
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u89-l5-r1",
+          "kind": "article",
+          "title": "Synthèse : redonner vie au centre-bourg",
+          "source": "Written for the course",
+          "intro": "The summary of an imaginary report commissioned by the town of Vallonsec. Read it for the problem, the figures and what is proposed, then sum it up in plain words. All figures are made up.",
+          "lines": [
+            {
+              "fr": "Synthèse du rapport « Redonner vie au centre-bourg de Vallonsec »",
+              "en": "Summary of the report 'Bringing the centre of Vallonsec back to life'"
+            },
+            {
+              "fr": "Commandé par la municipalité et réalisé par un cabinet d'études, ce rapport dresse un état des lieux du cœur de ville et formule dix préconisations.",
+              "en": "Commissioned by the town council and carried out by a consultancy, this report takes stock of the town centre and makes ten recommendations."
+            },
+            {
+              "fr": "1. Le diagnostic",
+              "en": "1. The diagnosis"
+            },
+            {
+              "fr": "En dix ans, la vacance commerciale est passée de 8 % à 19 % dans le centre-bourg : près d'une vitrine sur cinq est vide.",
+              "en": "In ten years, commercial vacancy in the town centre has risen from 8% to 19%: nearly one shop window in five is empty."
+            },
+            {
+              "fr": "Cette dégradation s'explique par trois facteurs : l'ouverture d'une zone commerciale en périphérie en 2016, la cherté des loyers commerciaux dans la rue principale et le vieillissement démographique du centre, où un logement sur six est vacant.",
+              "en": "This decline is explained by three factors: the opening of an out-of-town retail park in 2016, high commercial rents on the main street, and the ageing population of the centre, where one home in six is empty."
+            },
+            {
+              "fr": "Le marché du jeudi et la boulangerie restent les deux locomotives du centre : ils attirent à eux seuls plus de la moitié des passants.",
+              "en": "The Thursday market and the bakery remain the two big draws in the centre: between them they bring in more than half the passers-by."
+            },
+            {
+              "fr": "2. Les enjeux",
+              "en": "2. What is at stake"
+            },
+            {
+              "fr": "Au-delà de la perte économique, la fermeture des commerces menace le lien social, en particulier pour les personnes âgées sans voiture.",
+              "en": "Beyond the economic loss, shop closures threaten social ties, especially for older people without a car."
+            },
+            {
+              "fr": "L'attractivité du centre dépend aussi de son accessibilité : un maillage de pistes cyclables et de navettes reste à construire.",
+              "en": "The centre's appeal also depends on how easy it is to reach: a network of cycle lanes and shuttle buses has yet to be built."
+            },
+            {
+              "fr": "3. Les principales préconisations",
+              "en": "3. The main recommendations"
+            },
+            {
+              "fr": "À court terme : ouverture d'une boutique éphémère, gratuite pendant trois mois pour les porteurs de projet, et piétonnisation de la rue principale le samedi, à titre d'essai.",
+              "en": "In the short term: opening a pop-up shop, free for three months for people starting a business, and making the main street pedestrian on Saturdays, on a trial basis."
+            },
+            {
+              "fr": "À moyen terme : acquisition de trois locaux vides par la commune, grâce à son droit de préemption, et baisse des loyers commerciaux en contrepartie de travaux de rénovation.",
+              "en": "In the medium term: the town buys three empty premises using its right of pre-emption, and commercial rents come down in return for renovation work."
+            },
+            {
+              "fr": "À l'horizon 2030 : réhabilitation de quarante logements vacants au-dessus des commerces et requalification de la place du marché.",
+              "en": "By 2030: renovating forty empty flats above the shops and redesigning the market square."
+            },
+            {
+              "fr": "4. Le chiffrage",
+              "en": "4. The costing"
+            },
+            {
+              "fr": "Le coût total est estimé à 2,4 millions d'euros sur cinq ans, avec un cofinancement attendu de la région et de l'État.",
+              "en": "The total cost is estimated at 2.4 million euros over five years, with co-funding expected from the region and the State."
+            },
+            {
+              "fr": "Un comité de pilotage, associant élus, commerçants et habitants, assurera le suivi du dispositif ; une première évaluation est prévue au bout de deux ans.",
+              "en": "A steering committee of councillors, shopkeepers and residents will monitor the scheme; a first evaluation is planned after two years."
+            },
+            {
+              "fr": "En conclusion, le rapport souligne qu'aucune mesure isolée ne suffira : c'est la cohérence de l'ensemble qui fera revenir le chaland.",
+              "en": "In conclusion, the report stresses that no single measure will be enough: it is the whole plan hanging together that will bring the customers back."
+            }
+          ],
+          "questions": [
+            {
+              "q": "How has commercial vacancy changed in ten years?",
+              "options": [
+                "It has risen from 8% to 19%",
+                "It has fallen from 19% to 8%",
+                "It has stayed the same"
+              ],
+              "answer": "It has risen from 8% to 19%"
+            },
+            {
+              "q": "Which two places still draw most passers-by?",
+              "options": [
+                "The Thursday market and the bakery",
+                "The retail park and the station",
+                "The médiathèque and the pool"
+              ],
+              "answer": "The Thursday market and the bakery"
+            },
+            {
+              "q": "What is planned by 2030?",
+              "options": [
+                "Renovating forty empty flats and redesigning the market square",
+                "Closing the retail park",
+                "Building a car park in the centre"
+              ],
+              "answer": "Renovating forty empty flats and redesigning the market square"
+            },
+            {
+              "q": "Who will monitor the plan?",
+              "options": [
+                "A steering committee of councillors, shopkeepers and residents",
+                "The consultancy alone",
+                "The State"
+              ],
+              "answer": "A steering committee of councillors, shopkeepers and residents"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
