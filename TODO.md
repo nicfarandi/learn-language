@@ -18,9 +18,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **B2** (Stage 6)
 
-- [ ] Unit 56: Back to the past
-- [ ] Unit 57: Had I known
-- [ ] Unit 58: By the time
 - [ ] Unit 59: So that, before
 - [ ] Unit 60: Past subjunctive
 - [ ] Unit 61: He said he would
@@ -112,6 +109,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 58: By the time — futur antérieur, dès que / une fois que, deadlines; planning a wedding
+- [x] Unit 57: Had I known — past conditional, si + plus-que-parfait, regrets and reproaches; poem Si j'avais su
+- [x] Unit 56: Back to the past — biographies, mixing past tenses, history words, dates; Marie Curie
 - [x] A1–A2 word gap closed: lesson 6 (More words) in units 19–34, ~315 words, recorded; A1–A2 now ~1,820 words
 - [x] Unit 55: DELF B1 — the four papers, timing, strategies and a mock exam
 - [x] Unit 54: Health, travel, rights — explaining a problem, insisting politely, consumer rights; Le temps des cerises and the Paris Commune
