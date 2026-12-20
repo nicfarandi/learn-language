@@ -40,7 +40,9 @@ export function WordIcon({ wordId, size, ink, backdrop }: { wordId: string; size
     // The 24-unit icon, scaled into the middle of the 100-unit picture.
     art = (
       <G transform="translate(22 22) scale(2.333)" stroke={ink} strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" fill="none">
-        {shapes.map((s, i) => (s[0] === 'p' ? <Path key={i} d={s[1]} /> : <Circle key={i} cx={s[1]} cy={s[2]} r={s[3]} />))}
+        {shapes.map((s, i) => (s[0] === 'p' ? <Path key={i} d={s[1]} />
+          : s[0] === 'c' ? <Circle key={i} cx={s[1]} cy={s[2]} r={s[3]} />
+            : <Rect key={i} x={s[1]} y={s[2]} width={s[3]} height={s[4]} rx={s[5]} />))}
       </G>
     );
   }

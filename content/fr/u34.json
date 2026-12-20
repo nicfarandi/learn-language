@@ -1,0 +1,829 @@
+{
+  "id": "u34",
+  "number": 34,
+  "title": "Final review",
+  "summary": "Put the whole course together: the past, present and future side by side, the pronouns le, lui, y and en, a short story to retell, and a practice text in the style of the DELF A2.",
+  "canDo": [
+    "I can say what I do, what I did and what I will do, for example Hier, j'ai mangé une pomme and Demain, je partirai en train.",
+    "I can describe how things were and what I used to do, for example Quand j'étais petit, je jouais au foot.",
+    "I can replace a word with le, lui, leur, y or en, for example Oui, j'y vais and J'en ai deux.",
+    "I can retell a short story in order and write a short message to a friend or to someone polite."
+  ],
+  "lessons": [
+    {
+      "id": "u34-l1",
+      "title": "The three tenses",
+      "goal": "Say what is happening, what happened, what used to be and what will happen.",
+      "notes": [
+        {
+          "id": "u34-l1-n1",
+          "title": "Past: passé composé or imparfait?",
+          "body": "The **present** (*je mange*) is what is happening now or what happens as a habit. The **passé composé** (*j'ai mangé*) is one finished event, with a clear end. The **imparfait** (*je jouais*, *il faisait*) is a habit in the past or the background of a story. Use the passé composé for what happened, and the imparfait for how things were.",
+          "examples": [
+            {
+              "fr": "**Hier**, j'**ai mangé** une pomme.",
+              "en": "Yesterday I ate an apple."
+            },
+            {
+              "fr": "Quand j'étais petit, je **jouais** au foot.",
+              "en": "When I was little, I used to play football."
+            },
+            {
+              "fr": "**Récemment**, j'**ai lu** un journal.",
+              "en": "Recently I read a newspaper."
+            }
+          ]
+        },
+        {
+          "id": "u34-l1-n2",
+          "title": "Future: je vais or the futur",
+          "body": "Use **je vais** + a verb for something soon or already planned. Use the **futur** (*je partirai*) for something later, built on the infinitive with the endings **-ai, -as, -a, -ons, -ez, -ont**. Both are about the future, so check the time word: *tout à l'heure*, *demain*, *l'année prochaine*.",
+          "examples": [
+            {
+              "fr": "**Tout à l'heure**, je **vais manger**.",
+              "en": "In a little while, I'm going to eat."
+            },
+            {
+              "fr": "**Demain**, je **partirai** en train.",
+              "en": "Tomorrow I will leave by train."
+            },
+            {
+              "fr": "**L'année prochaine**, je **voyagerai** au Japon.",
+              "en": "Next year I will travel to Japan."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u34-l1-w1",
+          "fr": "maintenant",
+          "en": "now",
+          "tip": "Maintenant, je mange = now I'm eating. Use it with the present."
+        },
+        {
+          "id": "u34-l1-w2",
+          "fr": "le passé",
+          "en": "the past",
+          "tip": "Au passé = in the past. Sounds like 'pa-SAY'."
+        },
+        {
+          "id": "u34-l1-w3",
+          "fr": "le présent",
+          "en": "the present",
+          "tip": "Au présent = in the present."
+        },
+        {
+          "id": "u34-l1-w4",
+          "fr": "le futur",
+          "en": "the future",
+          "tip": "Au futur = in the future."
+        },
+        {
+          "id": "u34-l1-w5",
+          "fr": "récemment",
+          "en": "recently",
+          "tip": "Récemment, j'ai lu un journal = recently I read a newspaper."
+        },
+        {
+          "id": "u34-l1-w6",
+          "fr": "tout à l'heure",
+          "en": "in a little while",
+          "tip": "Can also mean 'a little while ago', so check the tense."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u34-l1-s1",
+          "fr": "Maintenant, je mange.",
+          "en": "Now I'm eating.",
+          "note": "u34-l1-n1"
+        },
+        {
+          "id": "u34-l1-s2",
+          "fr": "Hier, j'ai mangé une pomme.",
+          "en": "Yesterday I ate an apple.",
+          "note": "u34-l1-n1"
+        },
+        {
+          "id": "u34-l1-s3",
+          "fr": "Quand j'étais petit, je jouais au foot.",
+          "en": "When I was little, I used to play football.",
+          "note": "u34-l1-n1"
+        },
+        {
+          "id": "u34-l1-s4",
+          "fr": "Il faisait beau hier.",
+          "en": "The weather was nice yesterday.",
+          "note": "u34-l1-n1"
+        },
+        {
+          "id": "u34-l1-s5",
+          "fr": "Tout à l'heure, je vais manger.",
+          "en": "In a little while, I'm going to eat.",
+          "note": "u34-l1-n2"
+        },
+        {
+          "id": "u34-l1-s6",
+          "fr": "Demain, je partirai en train.",
+          "en": "Tomorrow I will leave by train.",
+          "note": "u34-l1-n2"
+        },
+        {
+          "id": "u34-l1-s7",
+          "fr": "L'année prochaine, je voyagerai au Japon.",
+          "en": "Next year I will travel to Japan.",
+          "note": "u34-l1-n2"
+        },
+        {
+          "id": "u34-l1-s8",
+          "fr": "Le passé, le présent, le futur.",
+          "en": "The past, the present, the future."
+        },
+        {
+          "id": "u34-l1-s9",
+          "fr": "Récemment, j'ai lu un journal.",
+          "en": "Recently I read a newspaper.",
+          "note": "u34-l1-n1"
+        },
+        {
+          "id": "u34-l1-s10",
+          "fr": "Je travaille maintenant, mais j'ai travaillé hier.",
+          "en": "I'm working now, but I worked yesterday.",
+          "note": "u34-l1-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u34-l1-g1",
+          "prompt": "Hier, j'___ mangé une pomme.",
+          "en": "Yesterday I ate an apple.",
+          "answer": "ai",
+          "options": [
+            "ai",
+            "suis",
+            "avais"
+          ],
+          "why": "u34-l1-n1"
+        },
+        {
+          "id": "u34-l1-g2",
+          "prompt": "Quand j'étais petit, je ___ au foot.",
+          "en": "When I was little, I used to play football.",
+          "answer": "jouais",
+          "options": [
+            "jouais",
+            "ai joué",
+            "jouerai"
+          ],
+          "why": "u34-l1-n1"
+        },
+        {
+          "id": "u34-l1-g3",
+          "prompt": "Demain, je ___ en train.",
+          "en": "Tomorrow I will leave by train.",
+          "answer": "partirai",
+          "options": [
+            "partirai",
+            "pars",
+            "partais"
+          ],
+          "why": "u34-l1-n2"
+        },
+        {
+          "id": "u34-l1-g4",
+          "prompt": "Tout à l'heure, je ___ manger.",
+          "en": "In a little while, I'm going to eat.",
+          "answer": "vais",
+          "options": [
+            "vais",
+            "vas",
+            "irai"
+          ],
+          "why": "u34-l1-n2"
+        },
+        {
+          "id": "u34-l1-g5",
+          "prompt": "Récemment, nous ___ regardé un film.",
+          "en": "Recently we watched a film.",
+          "answer": "avons",
+          "options": [
+            "avons",
+            "sommes",
+            "allons"
+          ],
+          "why": "u34-l1-n1"
+        }
+      ]
+    },
+    {
+      "id": "u34-l2",
+      "title": "Le, lui, y and en",
+      "goal": "Use object pronouns and y or en so you do not repeat a word.",
+      "notes": [
+        {
+          "id": "u34-l2-n1",
+          "title": "Le, lui and leur before the verb",
+          "body": "Object pronouns go **before the verb**. **Le** replaces a thing or a person that has *le* or *la* in front of it: *je le vois*. **Lui** means to him or to her, and **leur** means to them. They go before the verb too: *je lui donne*, *il leur téléphone*. With *ne … pas*, the pronoun goes between *ne* and the verb: *je **ne le** connais **pas***.",
+          "examples": [
+            {
+              "fr": "Tu connais Paul ? Oui, je **le** connais.",
+              "en": "Do you know Paul? Yes, I know him."
+            },
+            {
+              "fr": "Je **lui** donne le cadeau.",
+              "en": "I give him the present."
+            },
+            {
+              "fr": "Il **leur** téléphone souvent.",
+              "en": "He often phones them."
+            }
+          ]
+        },
+        {
+          "id": "u34-l2-n2",
+          "title": "Y and en: there and some",
+          "body": "**Y** replaces **à** + a place: *Tu vas à Paris ? J'**y** vais.* **En** replaces **de** + a noun, or *du / de la / des*: *du café* becomes *en*. With a number, keep **en** and put the number after the verb: *j'**en** ai deux*. Both go before the verb.",
+          "examples": [
+            {
+              "fr": "Tu vas à Paris ? Oui, j'**y** vais.",
+              "en": "Are you going to Paris? Yes, I'm going there."
+            },
+            {
+              "fr": "Tu veux du café ? J'**en** veux bien.",
+              "en": "Do you want some coffee? I'd love some."
+            },
+            {
+              "fr": "Tu as des frères ? J'**en** ai deux.",
+              "en": "Do you have brothers? I have two of them."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u34-l2-w1",
+          "fr": "y",
+          "en": "there",
+          "tip": "Il y en a deux = there are two of them. Y replaces à + a place."
+        },
+        {
+          "id": "u34-l2-w2",
+          "fr": "en",
+          "en": "some, of it",
+          "tip": "J'en veux = I want some. En replaces de + a noun."
+        },
+        {
+          "id": "u34-l2-w3",
+          "fr": "une question",
+          "en": "question",
+          "tip": "Une question ? = a question?"
+        },
+        {
+          "id": "u34-l2-w4",
+          "fr": "répondre à",
+          "en": "to answer",
+          "tip": "Je te réponds = I answer you."
+        },
+        {
+          "id": "u34-l2-w5",
+          "fr": "remplir",
+          "en": "to fill in",
+          "tip": "Remplissez = fill in (polite, to more than one person)."
+        },
+        {
+          "id": "u34-l2-w6",
+          "fr": "un formulaire",
+          "en": "form",
+          "tip": "Un formulaire = a form to fill in."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u34-l2-s1",
+          "fr": "Je le vois ce soir.",
+          "en": "I'm seeing him tonight.",
+          "note": "u34-l2-n1"
+        },
+        {
+          "id": "u34-l2-s2",
+          "fr": "Je lui donne le cadeau.",
+          "en": "I give him the present.",
+          "note": "u34-l2-n1"
+        },
+        {
+          "id": "u34-l2-s3",
+          "fr": "Oui, j'y vais.",
+          "en": "Yes, I'm going there.",
+          "note": "u34-l2-n2"
+        },
+        {
+          "id": "u34-l2-s4",
+          "fr": "Il y en a deux.",
+          "en": "There are two of them.",
+          "note": "u34-l2-n2"
+        },
+        {
+          "id": "u34-l2-s5",
+          "fr": "J'en veux bien.",
+          "en": "I'd love some.",
+          "note": "u34-l2-n2"
+        },
+        {
+          "id": "u34-l2-s6",
+          "fr": "J'en ai deux.",
+          "en": "I have two of them.",
+          "note": "u34-l2-n2"
+        },
+        {
+          "id": "u34-l2-s7",
+          "fr": "Je ne le connais pas.",
+          "en": "I don't know him.",
+          "note": "u34-l2-n1"
+        },
+        {
+          "id": "u34-l2-s8",
+          "fr": "Il leur téléphone souvent.",
+          "en": "He often phones them.",
+          "note": "u34-l2-n1"
+        },
+        {
+          "id": "u34-l2-s9",
+          "fr": "Remplissez le formulaire, s'il vous plaît.",
+          "en": "Fill in the form, please."
+        },
+        {
+          "id": "u34-l2-s10",
+          "fr": "Une question ? Je te réponds.",
+          "en": "A question? I'll answer you.",
+          "note": "u34-l2-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u34-l2-g1",
+          "prompt": "Tu connais Paul ? Oui, je ___ connais.",
+          "en": "Do you know Paul? Yes, I know him.",
+          "answer": "le",
+          "options": [
+            "le",
+            "lui",
+            "y"
+          ],
+          "why": "u34-l2-n1"
+        },
+        {
+          "id": "u34-l2-g2",
+          "prompt": "Je ___ donne le cadeau.",
+          "en": "I give him the present.",
+          "answer": "lui",
+          "options": [
+            "lui",
+            "le",
+            "y"
+          ],
+          "why": "u34-l2-n1"
+        },
+        {
+          "id": "u34-l2-g3",
+          "prompt": "Tu vas à Paris ? Oui, j'___ vais.",
+          "en": "Yes, I'm going there.",
+          "answer": "y",
+          "options": [
+            "y",
+            "en",
+            "le"
+          ],
+          "why": "u34-l2-n2"
+        },
+        {
+          "id": "u34-l2-g4",
+          "prompt": "Tu as des frères ? Oui, j'___ ai deux.",
+          "en": "Yes, I have two of them.",
+          "answer": "en",
+          "options": [
+            "en",
+            "y",
+            "les"
+          ],
+          "why": "u34-l2-n2"
+        },
+        {
+          "id": "u34-l2-g5",
+          "prompt": "Il ___ téléphone souvent.",
+          "en": "He often phones them.",
+          "answer": "leur",
+          "options": [
+            "leur",
+            "les",
+            "lui"
+          ],
+          "why": "u34-l2-n1"
+        }
+      ]
+    },
+    {
+      "id": "u34-l3",
+      "title": "Story: a day out",
+      "goal": "Retell a short story in order, with the events in the passé composé and the scene in the imparfait.",
+      "notes": [
+        {
+          "id": "u34-l3-n1",
+          "title": "Order of events and avoir or être",
+          "body": "Use **d'abord** (first), **ensuite** (then), **puis** (then, next) and **enfin** (finally) to put the events in order. Each event is in the passé composé. Most verbs take **avoir** (*nous avons acheté*). Movement verbs such as *aller* and *rentrer* take **être**, and the past form agrees with the subject (*nous sommes allés*).",
+          "examples": [
+            {
+              "fr": "**D'abord**, nous **avons acheté** un gâteau.",
+              "en": "First, we bought a cake."
+            },
+            {
+              "fr": "Nous **sommes allés** au parc.",
+              "en": "We went to the park."
+            },
+            {
+              "fr": "**Enfin**, nous **sommes rentrés**.",
+              "en": "Finally, we went home."
+            }
+          ]
+        },
+        {
+          "id": "u34-l3-n2",
+          "title": "The scene: imparfait",
+          "body": "Use the **imparfait** to describe the scene: the weather, how someone felt, what things were like. The usual phrases are *c'était* (it was), *il faisait* (the weather was) and *était* (was). Do not use the passé composé for these.",
+          "examples": [
+            {
+              "fr": "**C'était** samedi.",
+              "en": "It was Saturday."
+            },
+            {
+              "fr": "**Il faisait** beau.",
+              "en": "The weather was nice."
+            },
+            {
+              "fr": "Elle **était** très contente.",
+              "en": "She was very happy."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u34-l3-w1",
+          "fr": "une histoire",
+          "en": "story",
+          "tip": "Quelle histoire ! = what a story!"
+        },
+        {
+          "id": "u34-l3-w2",
+          "fr": "une surprise",
+          "en": "surprise",
+          "tip": "Quelle surprise ! = what a surprise!"
+        },
+        {
+          "id": "u34-l3-w3",
+          "fr": "une promenade",
+          "en": "walk",
+          "tip": "Faire une promenade = to go for a walk."
+        },
+        {
+          "id": "u34-l3-w4",
+          "fr": "un gâteau",
+          "en": "cake",
+          "tip": "Faire un gâteau = to bake a cake."
+        },
+        {
+          "id": "u34-l3-w5",
+          "fr": "rentrer",
+          "en": "to go home",
+          "tip": "Je rentre = I'm going home. Takes être in the passé composé."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u34-l3-s1",
+          "fr": "C'était samedi.",
+          "en": "It was Saturday.",
+          "note": "u34-l3-n2"
+        },
+        {
+          "id": "u34-l3-s2",
+          "fr": "Il faisait beau.",
+          "en": "The weather was nice.",
+          "note": "u34-l3-n2"
+        },
+        {
+          "id": "u34-l3-s3",
+          "fr": "Nous sommes allés au parc.",
+          "en": "We went to the park.",
+          "note": "u34-l3-n1"
+        },
+        {
+          "id": "u34-l3-s4",
+          "fr": "D'abord, nous avons acheté un gâteau.",
+          "en": "First, we bought a cake.",
+          "note": "u34-l3-n1"
+        },
+        {
+          "id": "u34-l3-s5",
+          "fr": "Ensuite, on a fait une promenade.",
+          "en": "Then we went for a walk.",
+          "note": "u34-l3-n1"
+        },
+        {
+          "id": "u34-l3-s6",
+          "fr": "Puis, Léa a eu une surprise.",
+          "en": "Then Léa had a surprise.",
+          "note": "u34-l3-n1"
+        },
+        {
+          "id": "u34-l3-s7",
+          "fr": "Elle était très contente.",
+          "en": "She was very happy.",
+          "note": "u34-l3-n2"
+        },
+        {
+          "id": "u34-l3-s8",
+          "fr": "Enfin, nous sommes rentrés.",
+          "en": "Finally, we went home.",
+          "note": "u34-l3-n1"
+        },
+        {
+          "id": "u34-l3-s9",
+          "fr": "C'était une belle journée !",
+          "en": "It was a lovely day!",
+          "note": "u34-l3-n2"
+        },
+        {
+          "id": "u34-l3-s10",
+          "fr": "Quelle belle histoire !",
+          "en": "What a lovely story!"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u34-l3-g1",
+          "prompt": "D'abord, nous ___ acheté un gâteau.",
+          "en": "First, we bought a cake.",
+          "answer": "avons",
+          "options": [
+            "avons",
+            "sommes",
+            "allons"
+          ],
+          "why": "u34-l3-n1"
+        },
+        {
+          "id": "u34-l3-g2",
+          "prompt": "Il ___ beau.",
+          "en": "The weather was nice.",
+          "answer": "faisait",
+          "options": [
+            "faisait",
+            "fera",
+            "a fait"
+          ],
+          "why": "u34-l3-n2"
+        },
+        {
+          "id": "u34-l3-g3",
+          "prompt": "Nous ___ allés au parc.",
+          "en": "We went to the park.",
+          "answer": "sommes",
+          "options": [
+            "sommes",
+            "avons",
+            "allons"
+          ],
+          "why": "u34-l3-n1"
+        },
+        {
+          "id": "u34-l3-g4",
+          "prompt": "Elle ___ très contente.",
+          "en": "She was very happy.",
+          "answer": "était",
+          "options": [
+            "était",
+            "est",
+            "sera"
+          ],
+          "why": "u34-l3-n2"
+        },
+        {
+          "id": "u34-l3-g5",
+          "prompt": "Puis, Léa ___ eu une surprise.",
+          "en": "Then Léa had a surprise.",
+          "answer": "a",
+          "options": [
+            "a",
+            "est",
+            "fait"
+          ],
+          "why": "u34-l3-n1"
+        }
+      ]
+    },
+    {
+      "id": "u34-l4",
+      "title": "A2 test practice",
+      "goal": "Read a notice, understand a short message and choose the right tense and greeting.",
+      "notes": [
+        {
+          "id": "u34-l4-n1",
+          "title": "Pick the tense from the time word",
+          "body": "Look for the time word first. A finished event (*hier*, *la semaine dernière*) takes the **passé composé**: *j'ai fait*. A habit or the background (*d'habitude*, *il faisait*) takes the **imparfait**. A plan for later (*demain*) takes the **futur**: *je partirai*, or **je vais** + verb for something soon.",
+          "examples": [
+            {
+              "fr": "**Hier**, j'**ai visité** Lyon.",
+              "en": "Yesterday I visited Lyon."
+            },
+            {
+              "fr": "**D'habitude**, je **marchais** au parc.",
+              "en": "I usually walked in the park."
+            },
+            {
+              "fr": "**Demain**, je **partirai** en train.",
+              "en": "Tomorrow I will leave by train."
+            }
+          ]
+        },
+        {
+          "id": "u34-l4-n2",
+          "title": "A short message: greetings and goodbyes",
+          "body": "To a friend, start with **Salut** and the name. To someone you do not know, or someone older, start with **Bonjour Madame** or **Bonjour Monsieur**. End with **À bientôt** (see you soon) or **Au revoir** (goodbye). Use **vous** with the polite greeting, and **tu** with a friend.",
+          "examples": [
+            {
+              "fr": "**Salut** Léa, ça va ?",
+              "en": "Hi Léa, how are you?"
+            },
+            {
+              "fr": "**Bonjour** Madame, merci !",
+              "en": "Hello Madam, thank you!"
+            },
+            {
+              "fr": "**À bientôt** !",
+              "en": "See you soon!"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u34-l4-w1",
+          "fr": "une annonce",
+          "en": "notice",
+          "tip": "Une annonce = a notice or advert on a board or in a shop."
+        },
+        {
+          "id": "u34-l4-w2",
+          "fr": "un horaire",
+          "en": "timetable",
+          "tip": "Les horaires = the timetables. Plural: des horaires."
+        },
+        {
+          "id": "u34-l4-w3",
+          "fr": "une réservation",
+          "en": "booking",
+          "tip": "Faire une réservation = to make a booking."
+        },
+        {
+          "id": "u34-l4-w4",
+          "fr": "un e-mail",
+          "en": "email",
+          "tip": "Un e-mail, des e-mails."
+        },
+        {
+          "id": "u34-l4-w5",
+          "fr": "ouvert(e)",
+          "en": "open",
+          "tip": "Le musée est ouvert = the museum is open."
+        },
+        {
+          "id": "u34-l4-w6",
+          "fr": "fermé(e)",
+          "en": "closed",
+          "tip": "Le magasin est fermé = the shop is closed."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u34-l4-s1",
+          "fr": "Le musée est ouvert le dimanche.",
+          "en": "The museum is open on Sundays."
+        },
+        {
+          "id": "u34-l4-s2",
+          "fr": "Le magasin est fermé le lundi.",
+          "en": "The shop is closed on Mondays."
+        },
+        {
+          "id": "u34-l4-s3",
+          "fr": "Voici l'horaire du train.",
+          "en": "Here is the train timetable."
+        },
+        {
+          "id": "u34-l4-s4",
+          "fr": "J'ai fait une réservation hier.",
+          "en": "I made a booking yesterday.",
+          "note": "u34-l4-n1"
+        },
+        {
+          "id": "u34-l4-s5",
+          "fr": "J'ai lu un e-mail ce matin.",
+          "en": "I read an email this morning."
+        },
+        {
+          "id": "u34-l4-s6",
+          "fr": "Tu as vu l'annonce ?",
+          "en": "Did you see the notice?",
+          "note": "u34-l4-n1"
+        },
+        {
+          "id": "u34-l4-s7",
+          "fr": "Salut Léa, ça va ? Je pars demain.",
+          "en": "Hi Léa, how are you? I'm leaving tomorrow.",
+          "note": "u34-l4-n2"
+        },
+        {
+          "id": "u34-l4-s8",
+          "fr": "Bonjour, madame. Merci !",
+          "en": "Hello Madam, thank you!",
+          "note": "u34-l4-n2"
+        },
+        {
+          "id": "u34-l4-s9",
+          "fr": "À bientôt !",
+          "en": "See you soon!",
+          "note": "u34-l4-n2"
+        },
+        {
+          "id": "u34-l4-s10",
+          "fr": "Demain, j'irai au musée.",
+          "en": "Tomorrow I will go to the museum.",
+          "note": "u34-l4-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u34-l4-g1",
+          "prompt": "J'ai ___ une réservation hier.",
+          "en": "I made a booking yesterday.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "fais",
+            "faire"
+          ],
+          "why": "u34-l4-n1"
+        },
+        {
+          "id": "u34-l4-g2",
+          "prompt": "Demain, je ___ au cinéma.",
+          "en": "Tomorrow I will go to the cinema.",
+          "answer": "irai",
+          "options": [
+            "irai",
+            "suis allé",
+            "allais"
+          ],
+          "why": "u34-l4-n1"
+        },
+        {
+          "id": "u34-l4-g3",
+          "prompt": "___ Léa, ça va ?",
+          "en": "Hi Léa, how are you?",
+          "answer": "Salut",
+          "options": [
+            "Salut",
+            "Madame",
+            "Bonsoir"
+          ],
+          "why": "u34-l4-n2"
+        },
+        {
+          "id": "u34-l4-g4",
+          "prompt": "Merci, Léa. ___ !",
+          "en": "Thanks, Léa. See you soon!",
+          "answer": "À bientôt",
+          "options": [
+            "À bientôt",
+            "Bonjour",
+            "Bonsoir"
+          ],
+          "why": "u34-l4-n2"
+        },
+        {
+          "id": "u34-l4-g5",
+          "prompt": "Tu ___ vu l'annonce ?",
+          "en": "Did you see the notice?",
+          "answer": "as",
+          "options": [
+            "as",
+            "vois",
+            "avais"
+          ],
+          "why": "u34-l4-n1"
+        }
+      ]
+    }
+  ]
+}

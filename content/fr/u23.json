@@ -1,0 +1,828 @@
+{
+  "id": "u23",
+  "number": 23,
+  "title": "How things were",
+  "summary": "Describe how things used to be with the imparfait: what you were like when you were little, what you did again and again, and the weather and scene around past events. Finish with a short story about a childhood in a village.",
+  "canDo": [
+    "Say what you were like and what you had when you were little, such as Quand j'étais petit, j'habitais à Lyon and Autrefois, j'avais un chien.",
+    "Say what you used to do again and again, such as Je jouais au foot tous les jours and Chaque matin, je prenais un café.",
+    "Describe the weather and a past scene, such as Il faisait beau, Il y avait une table dans la cuisine and Le ciel était bleu.",
+    "Follow a short story about a childhood in a village, and tell the background lines (with the imparfait) from the events (with the passé composé)."
+  ],
+  "lessons": [
+    {
+      "id": "u23-l1",
+      "title": "Making it",
+      "goal": "Say what things were like when you were little, using the imparfait of être, avoir and habiter.",
+      "notes": [
+        {
+          "id": "u23-l1-n1",
+          "title": "Making the imparfait",
+          "body": "To make the **imparfait** (the past of *was*, *had* and *used to*), take the **nous** form of the present, drop **-ons**, and add **-ais, -ais, -ait, -ions, -iez, -aient**. *Nous habitons* gives *j'habitais*, and *nous avons* gives *nous avions*. **Être** is the one exception, with the stem **ét-**: *j'étais*, *il était*, *ils étaient*.",
+          "examples": [
+            {
+              "fr": "Nous habitions dans une petite maison.",
+              "en": "We used to live in a small house."
+            },
+            {
+              "fr": "Ils étaient amis.",
+              "en": "They were friends."
+            },
+            {
+              "fr": "Vous aviez quel âge, madame ?",
+              "en": "How old were you, madam?"
+            }
+          ]
+        },
+        {
+          "id": "u23-l1-n2",
+          "title": "Time words that set the scene",
+          "body": "**Autrefois** means *in the past*, and **à l'époque** means *at that time*. Put them at the start of the sentence, with a comma after: *Autrefois, j'avais un chien.* **Quand j'étais petit(e)** means *when I was little*. Use **petit** for a boy and **petite** for a girl.",
+          "examples": [
+            {
+              "fr": "Autrefois, j'avais un chien.",
+              "en": "In the past, I had a dog."
+            },
+            {
+              "fr": "À l'époque, nous étions à Paris.",
+              "en": "At that time, we were in Paris."
+            },
+            {
+              "fr": "Quand j'étais petite, je lisais des livres.",
+              "en": "When I was little, I used to read books."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u23-l1-w1",
+          "fr": "quand j'étais petit(e)",
+          "en": "when I was little",
+          "tip": "Quand j'étais petite = when I was little (said by a woman)."
+        },
+        {
+          "id": "u23-l1-w2",
+          "fr": "autrefois",
+          "en": "in the past",
+          "tip": "Autrefois, j'avais un chien = In the past, I had a dog."
+        },
+        {
+          "id": "u23-l1-w3",
+          "fr": "à l'époque",
+          "en": "at that time",
+          "tip": "À l'époque, nous étions à Paris = At that time, we were in Paris."
+        },
+        {
+          "id": "u23-l1-w4",
+          "fr": "j'étais",
+          "en": "I was",
+          "tip": "J'étais petit = I was little. Être is irregular: étais, était, étaient."
+        },
+        {
+          "id": "u23-l1-w5",
+          "fr": "j'avais",
+          "en": "I had",
+          "tip": "J'avais un chien = I had a dog. Avoir keeps its stem: av-."
+        },
+        {
+          "id": "u23-l1-w6",
+          "fr": "j'habitais",
+          "en": "I used to live",
+          "tip": "J'habitais à Lyon = I used to live in Lyon."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u23-l1-s1",
+          "fr": "Quand j'étais petit, j'habitais à Lyon.",
+          "en": "When I was little, I lived in Lyon.",
+          "note": "u23-l1-n2"
+        },
+        {
+          "id": "u23-l1-s2",
+          "fr": "Autrefois, j'avais un chien.",
+          "en": "In the past, I had a dog.",
+          "note": "u23-l1-n2"
+        },
+        {
+          "id": "u23-l1-s3",
+          "fr": "À l'époque, nous étions à Paris.",
+          "en": "At that time, we were in Paris.",
+          "note": "u23-l1-n2"
+        },
+        {
+          "id": "u23-l1-s4",
+          "fr": "Mon père était grand.",
+          "en": "My father was tall.",
+          "note": "u23-l1-n1"
+        },
+        {
+          "id": "u23-l1-s5",
+          "fr": "Ma mère avait une voiture rouge.",
+          "en": "My mother had a red car.",
+          "note": "u23-l1-n1"
+        },
+        {
+          "id": "u23-l1-s6",
+          "fr": "Nous habitions dans une petite maison.",
+          "en": "We used to live in a small house.",
+          "note": "u23-l1-n1"
+        },
+        {
+          "id": "u23-l1-s7",
+          "fr": "Tu étais gentil, Paul.",
+          "en": "You were kind, Paul.",
+          "note": "u23-l1-n1"
+        },
+        {
+          "id": "u23-l1-s8",
+          "fr": "Vous aviez quel âge, madame ?",
+          "en": "How old were you, madam?",
+          "note": "u23-l1-n1"
+        },
+        {
+          "id": "u23-l1-s9",
+          "fr": "Ils étaient amis.",
+          "en": "They were friends.",
+          "note": "u23-l1-n1"
+        },
+        {
+          "id": "u23-l1-s10",
+          "fr": "Quand j'étais petite, je lisais des livres.",
+          "en": "When I was little, I used to read books.",
+          "note": "u23-l1-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u23-l1-g1",
+          "prompt": "Quand nous ___ petits, nous habitions à Lyon.",
+          "en": "When we were little, we lived in Lyon.",
+          "answer": "étions",
+          "options": [
+            "étions",
+            "sommes"
+          ],
+          "why": "u23-l1-n1"
+        },
+        {
+          "id": "u23-l1-g2",
+          "prompt": "Autrefois, nous ___ un chat.",
+          "en": "In the past, we had a cat.",
+          "answer": "avions",
+          "options": [
+            "avions",
+            "avons"
+          ],
+          "why": "u23-l1-n1"
+        },
+        {
+          "id": "u23-l1-g3",
+          "prompt": "Mon père ___ une voiture rouge.",
+          "en": "My father had a red car.",
+          "answer": "avait",
+          "options": [
+            "avait",
+            "a"
+          ],
+          "why": "u23-l1-n1"
+        },
+        {
+          "id": "u23-l1-g4",
+          "prompt": "À ___, nous étions à Paris.",
+          "en": "At that time, we were in Paris.",
+          "answer": "l'époque",
+          "options": [
+            "l'époque",
+            "l'heure"
+          ],
+          "why": "u23-l1-n2"
+        },
+        {
+          "id": "u23-l1-g5",
+          "prompt": "___, j'avais un chien.",
+          "en": "In the past, I had a dog.",
+          "answer": "Autrefois",
+          "options": [
+            "Autrefois",
+            "Pendant"
+          ],
+          "why": "u23-l1-n2"
+        }
+      ]
+    },
+    {
+      "id": "u23-l2",
+      "title": "Habits",
+      "goal": "Say what you used to do again and again, using tous les jours, chaque matin and d'habitude.",
+      "notes": [
+        {
+          "id": "u23-l2-n1",
+          "title": "The imparfait for habits",
+          "body": "The **imparfait** also means *used to* (or *would*) for things you did again and again. Put it with a time word such as **tous les jours** (every day) or **d'habitude** (usually). *Je jouais au foot tous les jours* = I used to play football every day. For something that happened only once, use the passé composé instead.",
+          "examples": [
+            {
+              "fr": "Je jouais au foot tous les jours.",
+              "en": "I used to play football every day."
+            },
+            {
+              "fr": "D'habitude, nous mangions à la maison.",
+              "en": "We usually ate at home."
+            },
+            {
+              "fr": "Chaque été, nous allions à Lyon.",
+              "en": "Every summer, we used to go to Lyon."
+            }
+          ]
+        },
+        {
+          "id": "u23-l2-n2",
+          "title": "Every, each and on Sundays",
+          "body": "**Tous les** and a plural noun mean *every*: *tous les soirs*. **Chaque** means *each* or *every*, and it goes before a singular noun: *chaque matin*. It never changes. **Le dimanche** means *on Sundays*, like *le lundi* from Unit 8.",
+          "examples": [
+            {
+              "fr": "Tous les soirs, je lisais un livre.",
+              "en": "Every evening, I used to read a book."
+            },
+            {
+              "fr": "Chaque matin, je prenais un café.",
+              "en": "Every morning, I used to have a coffee."
+            },
+            {
+              "fr": "Le dimanche, tu jouais au tennis.",
+              "en": "On Sundays, you used to play tennis."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u23-l2-w1",
+          "fr": "tous les jours",
+          "en": "every day",
+          "tip": "Je jouais au foot tous les jours = I used to play football every day."
+        },
+        {
+          "id": "u23-l2-w2",
+          "fr": "tous les soirs",
+          "en": "every evening",
+          "tip": "Tous les soirs, je lisais un livre = Every evening, I used to read a book."
+        },
+        {
+          "id": "u23-l2-w3",
+          "fr": "chaque été",
+          "en": "every summer",
+          "tip": "Chaque été = every summer. Un été = a summer."
+        },
+        {
+          "id": "u23-l2-w4",
+          "fr": "chaque matin",
+          "en": "every morning",
+          "tip": "Chaque matin, je prenais un café = Every morning, I had a coffee."
+        },
+        {
+          "id": "u23-l2-w5",
+          "fr": "d'habitude",
+          "en": "usually",
+          "tip": "D'habitude, nous mangions à la maison = We usually ate at home."
+        },
+        {
+          "id": "u23-l2-w6",
+          "fr": "le dimanche",
+          "en": "on Sundays",
+          "tip": "Le dimanche, tu jouais au tennis = On Sundays, you used to play tennis."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u23-l2-s1",
+          "fr": "Je jouais au foot tous les jours.",
+          "en": "I used to play football every day.",
+          "note": "u23-l2-n1"
+        },
+        {
+          "id": "u23-l2-s2",
+          "fr": "D'habitude, nous mangions à la maison.",
+          "en": "We usually ate at home.",
+          "note": "u23-l2-n1"
+        },
+        {
+          "id": "u23-l2-s3",
+          "fr": "Chaque été, nous allions à Lyon.",
+          "en": "Every summer, we used to go to Lyon.",
+          "note": "u23-l2-n1"
+        },
+        {
+          "id": "u23-l2-s4",
+          "fr": "Tous les soirs, je lisais un livre.",
+          "en": "Every evening, I used to read a book.",
+          "note": "u23-l2-n2"
+        },
+        {
+          "id": "u23-l2-s5",
+          "fr": "Chaque matin, je prenais un café.",
+          "en": "Every morning, I used to have a coffee.",
+          "note": "u23-l2-n2"
+        },
+        {
+          "id": "u23-l2-s6",
+          "fr": "Le dimanche, tu jouais au tennis.",
+          "en": "On Sundays, you used to play tennis.",
+          "note": "u23-l2-n2"
+        },
+        {
+          "id": "u23-l2-s7",
+          "fr": "Je travaillais souvent le matin.",
+          "en": "I often worked in the morning.",
+          "note": "u23-l2-n1"
+        },
+        {
+          "id": "u23-l2-s8",
+          "fr": "Ma sœur allait au cinéma le samedi.",
+          "en": "My sister used to go to the cinema on Saturdays.",
+          "note": "u23-l2-n1"
+        },
+        {
+          "id": "u23-l2-s9",
+          "fr": "Vous faisiez du sport, monsieur ?",
+          "en": "Did you use to do sport, sir?",
+          "note": "u23-l2-n1"
+        },
+        {
+          "id": "u23-l2-s10",
+          "fr": "Nous jouions au tennis chaque semaine.",
+          "en": "We used to play tennis every week.",
+          "note": "u23-l2-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u23-l2-g1",
+          "prompt": "Tous les jours, je ___ au foot.",
+          "en": "Every day, I used to play football.",
+          "answer": "jouais",
+          "options": [
+            "jouais",
+            "joue"
+          ],
+          "why": "u23-l2-n1"
+        },
+        {
+          "id": "u23-l2-g2",
+          "prompt": "D'habitude, nous ___ à la maison.",
+          "en": "We usually ate at home.",
+          "answer": "mangions",
+          "options": [
+            "mangions",
+            "mangeons"
+          ],
+          "why": "u23-l2-n1"
+        },
+        {
+          "id": "u23-l2-g3",
+          "prompt": "Chaque été, nous ___ à Lyon.",
+          "en": "Every summer, we used to go to Lyon.",
+          "answer": "allions",
+          "options": [
+            "allions",
+            "irons"
+          ],
+          "why": "u23-l2-n1"
+        },
+        {
+          "id": "u23-l2-g4",
+          "prompt": "Tous les ___, je lisais un livre.",
+          "en": "Every evening, I used to read a book.",
+          "answer": "soirs",
+          "options": [
+            "soirs",
+            "soir"
+          ],
+          "why": "u23-l2-n2"
+        },
+        {
+          "id": "u23-l2-g5",
+          "prompt": "Chaque ___, je prenais un café.",
+          "en": "Every morning, I used to have a coffee.",
+          "answer": "matin",
+          "options": [
+            "matin",
+            "soir"
+          ],
+          "why": "u23-l2-n2"
+        }
+      ]
+    },
+    {
+      "id": "u23-l3",
+      "title": "Descriptions",
+      "goal": "Describe a past scene: the weather, a place and how someone felt, using il faisait, c'était and il y avait.",
+      "notes": [
+        {
+          "id": "u23-l3-n1",
+          "title": "The imparfait sets the scene",
+          "body": "In a story, the **imparfait** describes the background: what the weather was like, how someone felt, what a place looked like. It does not say that something happened once. It paints the scene, so *être* plus an adjective is very common: *le ciel était bleu* (the sky was blue). Adjectives agree with the thing described: *la maison était grande*.",
+          "examples": [
+            {
+              "fr": "Le ciel était bleu.",
+              "en": "The sky was blue."
+            },
+            {
+              "fr": "La maison était grande et belle.",
+              "en": "The house was big and beautiful."
+            },
+            {
+              "fr": "J'étais très fatigué.",
+              "en": "I was very tired."
+            }
+          ]
+        },
+        {
+          "id": "u23-l3-n2",
+          "title": "Weather, il y avait and c'était",
+          "body": "The weather words from Unit 11 change to the imparfait: **il faisait** (the weather was), **il pleuvait** (it was raining) and **il neigeait** (it was snowing). Use **c'était** (it was) for a thing or a situation. Use **il y avait** (there was / there were) for something that existed.",
+          "examples": [
+            {
+              "fr": "Il faisait chaud dans la voiture.",
+              "en": "It was hot in the car."
+            },
+            {
+              "fr": "Il y avait une table dans la cuisine.",
+              "en": "There was a table in the kitchen."
+            },
+            {
+              "fr": "C'était un bon film.",
+              "en": "It was a good film."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u23-l3-w1",
+          "fr": "il y avait",
+          "en": "there was",
+          "tip": "Il y avait une table = There was a table. Il y avait des livres = There were books."
+        },
+        {
+          "id": "u23-l3-w2",
+          "fr": "c'était",
+          "en": "it was",
+          "tip": "C'était un bon film = It was a good film."
+        },
+        {
+          "id": "u23-l3-w3",
+          "fr": "il faisait",
+          "en": "the weather was",
+          "tip": "Il faisait beau = The weather was nice."
+        },
+        {
+          "id": "u23-l3-w4",
+          "fr": "il pleuvait",
+          "en": "it was raining",
+          "tip": "Il pleuvait, et il faisait froid = It was raining, and it was cold."
+        },
+        {
+          "id": "u23-l3-w5",
+          "fr": "il neigeait",
+          "en": "it was snowing",
+          "tip": "Il neigeait à Lyon = It was snowing in Lyon."
+        },
+        {
+          "id": "u23-l3-w6",
+          "fr": "le ciel",
+          "en": "sky",
+          "tip": "Le ciel était bleu = The sky was blue."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u23-l3-s1",
+          "fr": "Il faisait beau, et j'étais content.",
+          "en": "The weather was nice, and I was happy.",
+          "note": "u23-l3-n2"
+        },
+        {
+          "id": "u23-l3-s2",
+          "fr": "Le ciel était bleu.",
+          "en": "The sky was blue.",
+          "note": "u23-l3-n1"
+        },
+        {
+          "id": "u23-l3-s3",
+          "fr": "Il pleuvait, et il faisait froid.",
+          "en": "It was raining, and it was cold.",
+          "note": "u23-l3-n2"
+        },
+        {
+          "id": "u23-l3-s4",
+          "fr": "Il y avait une table dans la cuisine.",
+          "en": "There was a table in the kitchen.",
+          "note": "u23-l3-n2"
+        },
+        {
+          "id": "u23-l3-s5",
+          "fr": "C'était un bon film.",
+          "en": "It was a good film.",
+          "note": "u23-l3-n2"
+        },
+        {
+          "id": "u23-l3-s6",
+          "fr": "Il neigeait à Lyon.",
+          "en": "It was snowing in Lyon.",
+          "note": "u23-l3-n2"
+        },
+        {
+          "id": "u23-l3-s7",
+          "fr": "La maison était grande et belle.",
+          "en": "The house was big and beautiful.",
+          "note": "u23-l3-n1"
+        },
+        {
+          "id": "u23-l3-s8",
+          "fr": "J'étais très fatigué.",
+          "en": "I was very tired.",
+          "note": "u23-l3-n1"
+        },
+        {
+          "id": "u23-l3-s9",
+          "fr": "Il faisait chaud dans la voiture.",
+          "en": "It was hot in the car.",
+          "note": "u23-l3-n2"
+        },
+        {
+          "id": "u23-l3-s10",
+          "fr": "C'était bien, madame ?",
+          "en": "Was it good, madam?",
+          "note": "u23-l3-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u23-l3-g1",
+          "prompt": "Il ___ beau, et j'étais content.",
+          "en": "The weather was nice, and I was happy.",
+          "answer": "faisait",
+          "options": [
+            "faisait",
+            "fait"
+          ],
+          "why": "u23-l3-n2"
+        },
+        {
+          "id": "u23-l3-g2",
+          "prompt": "Le ciel ___ bleu.",
+          "en": "The sky was blue.",
+          "answer": "était",
+          "options": [
+            "était",
+            "est"
+          ],
+          "why": "u23-l3-n1"
+        },
+        {
+          "id": "u23-l3-g3",
+          "prompt": "Il ___ une table dans la cuisine.",
+          "en": "There was a table in the kitchen.",
+          "answer": "y avait",
+          "options": [
+            "y avait",
+            "a"
+          ],
+          "why": "u23-l3-n2"
+        },
+        {
+          "id": "u23-l3-g4",
+          "prompt": "Il pleuvait, et il ___ froid.",
+          "en": "It was raining, and it was cold.",
+          "answer": "faisait",
+          "options": [
+            "faisait",
+            "était"
+          ],
+          "why": "u23-l3-n2"
+        },
+        {
+          "id": "u23-l3-g5",
+          "prompt": "C'___ un bon film.",
+          "en": "It was a good film.",
+          "answer": "était",
+          "options": [
+            "était",
+            "est"
+          ],
+          "why": "u23-l3-n2"
+        }
+      ]
+    },
+    {
+      "id": "u23-l4",
+      "title": "Story: when I was a child",
+      "goal": "Follow a short story about a childhood in a village, and tell the background lines from the events.",
+      "notes": [
+        {
+          "id": "u23-l4-n1",
+          "title": "Background and events",
+          "body": "In a story, the **imparfait** gives the background: where you lived, what you did every day, what things were like. The **passé composé** gives the events that happened once: *j'ai pris*, *je suis tombé*. Ask of each line: is it the scene, or something that happened? Check the helper too: **avoir** or **être**, as in Unit 20 and Unit 21.",
+          "examples": [
+            {
+              "fr": "Quand j'étais enfant, j'habitais dans un village.",
+              "en": "When I was a child, I lived in a village."
+            },
+            {
+              "fr": "Un matin, j'ai pris mon vélo.",
+              "en": "One morning, I took my bike."
+            },
+            {
+              "fr": "Je suis tombé de mon vélo.",
+              "en": "I fell off my bike."
+            }
+          ]
+        },
+        {
+          "id": "u23-l4-n2",
+          "title": "Heureux and triste",
+          "body": "**Heureux** (happy) changes for a woman: **heureuse**. **Triste** (sad) does not change: *il est triste*, *elle est triste*. Both come after *être*, like other adjectives.",
+          "examples": [
+            {
+              "fr": "Ma mère était très triste.",
+              "en": "My mother was very sad."
+            },
+            {
+              "fr": "Elle était heureuse.",
+              "en": "She was happy."
+            },
+            {
+              "fr": "Aujourd'hui, je suis heureux.",
+              "en": "Today, I am happy."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u23-l4-w1",
+          "fr": "grandir",
+          "en": "to grow up",
+          "tip": "J'ai grandi dans ce village = I grew up in this village."
+        },
+        {
+          "id": "u23-l4-w2",
+          "fr": "heureux(se)",
+          "en": "happy",
+          "tip": "Heureux for a man, heureuse for a woman."
+        },
+        {
+          "id": "u23-l4-w3",
+          "fr": "triste",
+          "en": "sad",
+          "tip": "Triste does not change: il est triste, elle est triste."
+        },
+        {
+          "id": "u23-l4-w4",
+          "fr": "un village",
+          "en": "village",
+          "tip": "Dans un village = in a village."
+        },
+        {
+          "id": "u23-l4-w5",
+          "fr": "un vélo",
+          "en": "bike",
+          "tip": "Mon vélo = my bike. J'ai pris mon vélo = I took my bike."
+        },
+        {
+          "id": "u23-l4-w6",
+          "fr": "un matin",
+          "en": "one morning",
+          "tip": "Un matin = one morning. Le matin = in the morning."
+        },
+        {
+          "id": "u23-l4-w7",
+          "fr": "tomber",
+          "en": "to fall",
+          "tip": "Je suis tombé = I fell. Tomber uses être in the past."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u23-l4-s1",
+          "fr": "Quand j'étais enfant, j'habitais dans un village.",
+          "en": "When I was a child, I lived in a village.",
+          "note": "u23-l4-n1"
+        },
+        {
+          "id": "u23-l4-s2",
+          "fr": "Le village était petit et beau.",
+          "en": "The village was small and pretty.",
+          "note": "u23-l4-n1"
+        },
+        {
+          "id": "u23-l4-s3",
+          "fr": "Chaque jour, je jouais dans le jardin.",
+          "en": "Every day, I used to play in the garden.",
+          "note": "u23-l4-n1"
+        },
+        {
+          "id": "u23-l4-s4",
+          "fr": "Un matin, j'ai pris mon vélo.",
+          "en": "One morning, I took my bike.",
+          "note": "u23-l4-n1"
+        },
+        {
+          "id": "u23-l4-s5",
+          "fr": "Je suis tombé de mon vélo.",
+          "en": "I fell off my bike.",
+          "note": "u23-l4-n1"
+        },
+        {
+          "id": "u23-l4-s6",
+          "fr": "Ma mère était très triste.",
+          "en": "My mother was very sad.",
+          "note": "u23-l4-n2"
+        },
+        {
+          "id": "u23-l4-s7",
+          "fr": "Nous sommes rentrés à la maison.",
+          "en": "We went back home.",
+          "note": "u23-l4-n1"
+        },
+        {
+          "id": "u23-l4-s8",
+          "fr": "Le soir, je me suis couché tôt.",
+          "en": "In the evening, I went to bed early.",
+          "note": "u23-l4-n1"
+        },
+        {
+          "id": "u23-l4-s9",
+          "fr": "J'ai grandi dans ce village.",
+          "en": "I grew up in this village.",
+          "note": "u23-l4-n1"
+        },
+        {
+          "id": "u23-l4-s10",
+          "fr": "Aujourd'hui, je suis heureux.",
+          "en": "Today, I am happy.",
+          "note": "u23-l4-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u23-l4-g1",
+          "prompt": "Quand nous ___ enfants, nous habitions dans un village.",
+          "en": "When we were children, we lived in a village.",
+          "answer": "étions",
+          "options": [
+            "étions",
+            "sommes"
+          ],
+          "why": "u23-l4-n1"
+        },
+        {
+          "id": "u23-l4-g2",
+          "prompt": "Un matin, j'___ pris mon vélo.",
+          "en": "One morning, I took my bike.",
+          "answer": "ai",
+          "options": [
+            "ai",
+            "avais"
+          ],
+          "why": "u23-l4-n1"
+        },
+        {
+          "id": "u23-l4-g3",
+          "prompt": "Je ___ tombé de mon vélo.",
+          "en": "I fell off my bike.",
+          "answer": "suis",
+          "options": [
+            "suis",
+            "ai"
+          ],
+          "why": "u23-l4-n1"
+        },
+        {
+          "id": "u23-l4-g4",
+          "prompt": "Le village ___ petit et beau.",
+          "en": "The village was small and pretty.",
+          "answer": "était",
+          "options": [
+            "était",
+            "est"
+          ],
+          "why": "u23-l4-n1"
+        },
+        {
+          "id": "u23-l4-g5",
+          "prompt": "Ma mère était très ___.",
+          "en": "My mother was very sad.",
+          "answer": "triste",
+          "options": [
+            "triste",
+            "tristes"
+          ],
+          "why": "u23-l4-n2"
+        }
+      ]
+    }
+  ]
+}

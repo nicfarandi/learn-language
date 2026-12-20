@@ -1,0 +1,848 @@
+{
+  "id": "u22",
+  "number": 22,
+  "title": "Telling a story",
+  "summary": "Tell what happened in order with d'abord, ensuite and enfin, say when it happened with il y a and pendant, and say what did not happen with jamais, rien and personne. Finish with a short story about an evening that went wrong.",
+  "canDo": [
+    "Put events in order, such as D'abord, je me suis levé and Puis, nous sommes partis.",
+    "Say when something happened or how long it lasted, such as Il y a une heure, j'ai mangé and Nous avons habité à Lyon pendant deux ans.",
+    "Say what did not happen in the past, such as Je n'ai jamais vu ce film and Je n'ai rien mangé.",
+    "Follow a short story told in the past about an evening that went wrong, and answer questions on its verbs."
+  ],
+  "lessons": [
+    {
+      "id": "u22-l1",
+      "title": "Order of events",
+      "goal": "Tell the order of events in a day, using d'abord, ensuite, puis, après and enfin.",
+      "notes": [
+        {
+          "id": "u22-l1-n1",
+          "title": "Linking words for the order",
+          "body": "Use these words to show the order of events: **d'abord** (first), **ensuite** and **puis** (then, next), **après** (afterwards) and **enfin** (finally). Put the word at the start of the sentence with a comma after it: *D'abord, je me suis levé.* **Le lendemain** means *the next day*: *Le lendemain, j'ai travaillé.*",
+          "examples": [
+            {
+              "fr": "D'abord, je me suis levé.",
+              "en": "First, I got up."
+            },
+            {
+              "fr": "Puis, nous sommes partis.",
+              "en": "Then, we left."
+            },
+            {
+              "fr": "Enfin, je suis rentré à la maison.",
+              "en": "Finally, I went home."
+            }
+          ]
+        },
+        {
+          "id": "u22-l1-n2",
+          "title": "The past tense after a linking word",
+          "body": "After a linking word, keep the past tense you already know. Most verbs use **avoir** plus a past form: *j'ai pris*. Verbs of going, arriving and leaving use **être**, and the past form agrees with the subject. *Léa* is a woman, so *Léa est allée* (not *allé*).",
+          "examples": [
+            {
+              "fr": "Puis, Léa est allée au travail.",
+              "en": "Then, Léa went to work."
+            },
+            {
+              "fr": "Après, nous avons mangé au café.",
+              "en": "Afterwards, we ate at the café."
+            },
+            {
+              "fr": "Paul est arrivé à huit heures.",
+              "en": "Paul arrived at eight o'clock."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u22-l1-w1",
+          "fr": "d'abord",
+          "en": "first",
+          "tip": "D'abord, je me suis levé = First, I got up."
+        },
+        {
+          "id": "u22-l1-w2",
+          "fr": "ensuite",
+          "en": "next",
+          "tip": "Ensuite, j'ai pris le petit-déjeuner = Next, I had breakfast."
+        },
+        {
+          "id": "u22-l1-w3",
+          "fr": "puis",
+          "en": "then",
+          "tip": "Puis, je suis allé au travail = Then, I went to work."
+        },
+        {
+          "id": "u22-l1-w4",
+          "fr": "après",
+          "en": "afterwards",
+          "tip": "Après, nous avons mangé = Afterwards, we ate."
+        },
+        {
+          "id": "u22-l1-w5",
+          "fr": "enfin",
+          "en": "finally",
+          "tip": "Enfin, je suis rentré = Finally, I went home."
+        },
+        {
+          "id": "u22-l1-w6",
+          "fr": "le lendemain",
+          "en": "the next day",
+          "tip": "Le lendemain = the day after. Le lendemain, j'ai travaillé."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u22-l1-s1",
+          "fr": "D'abord, je me suis levé.",
+          "en": "First, I got up.",
+          "note": "u22-l1-n1"
+        },
+        {
+          "id": "u22-l1-s2",
+          "fr": "Ensuite, j'ai pris le petit-déjeuner.",
+          "en": "Next, I had breakfast.",
+          "note": "u22-l1-n2"
+        },
+        {
+          "id": "u22-l1-s3",
+          "fr": "Puis, je suis allé au travail.",
+          "en": "Then, I went to work.",
+          "note": "u22-l1-n2"
+        },
+        {
+          "id": "u22-l1-s4",
+          "fr": "Après, nous avons mangé au café.",
+          "en": "Afterwards, we ate at the café.",
+          "note": "u22-l1-n2"
+        },
+        {
+          "id": "u22-l1-s5",
+          "fr": "Le lendemain, j'ai travaillé.",
+          "en": "The next day, I worked.",
+          "note": "u22-l1-n1"
+        },
+        {
+          "id": "u22-l1-s6",
+          "fr": "Paul est arrivé à huit heures.",
+          "en": "Paul arrived at eight o'clock.",
+          "note": "u22-l1-n2"
+        },
+        {
+          "id": "u22-l1-s7",
+          "fr": "Puis, nous sommes partis.",
+          "en": "Then, we left.",
+          "note": "u22-l1-n2"
+        },
+        {
+          "id": "u22-l1-s8",
+          "fr": "Enfin, je suis rentré à la maison.",
+          "en": "Finally, I went home.",
+          "note": "u22-l1-n2"
+        },
+        {
+          "id": "u22-l1-s9",
+          "fr": "Léa a regardé un film au cinéma.",
+          "en": "Léa watched a film at the cinema.",
+          "note": "u22-l1-n2"
+        },
+        {
+          "id": "u22-l1-s10",
+          "fr": "Le soir, je me suis couché tôt.",
+          "en": "In the evening, I went to bed early.",
+          "note": "u22-l1-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u22-l1-g1",
+          "prompt": "___, je me suis levé à sept heures.",
+          "en": "First, I got up at seven o'clock.",
+          "answer": "D'abord",
+          "options": [
+            "D'abord",
+            "Enfin"
+          ],
+          "why": "u22-l1-n1"
+        },
+        {
+          "id": "u22-l1-g2",
+          "prompt": "Puis, Léa est ___ au travail.",
+          "en": "Then, Léa went to work.",
+          "answer": "allée",
+          "options": [
+            "allée",
+            "allé"
+          ],
+          "why": "u22-l1-n2"
+        },
+        {
+          "id": "u22-l1-g3",
+          "prompt": "Après, nous avons ___ au café.",
+          "en": "Afterwards, we ate at the café.",
+          "answer": "mangé",
+          "options": [
+            "mangé",
+            "manger"
+          ],
+          "why": "u22-l1-n2"
+        },
+        {
+          "id": "u22-l1-g4",
+          "prompt": "Enfin, je suis ___ à la maison.",
+          "en": "Finally, I went home.",
+          "answer": "rentré",
+          "options": [
+            "rentré",
+            "rentrer"
+          ],
+          "why": "u22-l1-n2"
+        },
+        {
+          "id": "u22-l1-g5",
+          "prompt": "Le ___, j'ai travaillé.",
+          "en": "The next day, I worked.",
+          "answer": "lendemain",
+          "options": [
+            "lendemain",
+            "matin"
+          ],
+          "why": "u22-l1-n1"
+        }
+      ]
+    },
+    {
+      "id": "u22-l2",
+      "title": "When",
+      "goal": "Say how long ago something happened and for how long, using il y a, pendant and the last year or month.",
+      "notes": [
+        {
+          "id": "u22-l2-n1",
+          "title": "Il y a means ago",
+          "body": "**Il y a** plus a time means *that long ago*. It is the same word as *there is* from Unit 10, but here it is followed by a time: *il y a une heure* (an hour ago). It can go at the start of a sentence or after the verb. **Il y a longtemps** means *long ago*, with no number.",
+          "examples": [
+            {
+              "fr": "Il y a une heure, j'ai mangé.",
+              "en": "An hour ago, I ate."
+            },
+            {
+              "fr": "Il est né il y a vingt ans.",
+              "en": "He was born twenty years ago."
+            },
+            {
+              "fr": "Il y a longtemps, j'ai vu ce film.",
+              "en": "Long ago, I saw this film."
+            }
+          ]
+        },
+        {
+          "id": "u22-l2-n2",
+          "title": "Pendant, last year and last month",
+          "body": "**Pendant** means *for* a length of time, and it answers *how long?* *Pendant deux ans* = for two years. Use **il y a** for a point in the past, and **pendant** for the whole period. For the last year or month, say **l'année dernière** and **le mois dernier**, like *la semaine dernière* (last week).",
+          "examples": [
+            {
+              "fr": "Nous avons habité à Lyon pendant deux ans.",
+              "en": "We lived in Lyon for two years."
+            },
+            {
+              "fr": "L'année dernière, je suis allé à Paris.",
+              "en": "Last year, I went to Paris."
+            },
+            {
+              "fr": "Le mois dernier, Paul a travaillé à Lyon.",
+              "en": "Last month, Paul worked in Lyon."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u22-l2-w1",
+          "fr": "il y a",
+          "en": "ago",
+          "tip": "Il y a une heure = an hour ago. Il y a un an = a year ago."
+        },
+        {
+          "id": "u22-l2-w2",
+          "fr": "il y a longtemps",
+          "en": "long ago",
+          "tip": "Il y a longtemps, j'ai vu ce film = Long ago, I saw this film."
+        },
+        {
+          "id": "u22-l2-w3",
+          "fr": "pendant",
+          "en": "for (a length of time)",
+          "tip": "Pendant deux ans = for two years."
+        },
+        {
+          "id": "u22-l2-w4",
+          "fr": "l'année dernière",
+          "en": "last year",
+          "tip": "L'année dernière = last year. Une année = a year."
+        },
+        {
+          "id": "u22-l2-w5",
+          "fr": "le mois dernier",
+          "en": "last month",
+          "tip": "Le mois dernier = last month. Un mois = a month."
+        },
+        {
+          "id": "u22-l2-w6",
+          "fr": "une semaine",
+          "en": "a week",
+          "tip": "Il y a une semaine = a week ago."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u22-l2-s1",
+          "fr": "Il y a une heure, j'ai mangé.",
+          "en": "An hour ago, I ate.",
+          "note": "u22-l2-n1"
+        },
+        {
+          "id": "u22-l2-s2",
+          "fr": "Il y a un an, je suis parti.",
+          "en": "A year ago, I left.",
+          "note": "u22-l2-n1"
+        },
+        {
+          "id": "u22-l2-s3",
+          "fr": "Nous avons habité à Lyon pendant deux ans.",
+          "en": "We lived in Lyon for two years.",
+          "note": "u22-l2-n2"
+        },
+        {
+          "id": "u22-l2-s4",
+          "fr": "Vous êtes arrivé il y a une semaine, monsieur ?",
+          "en": "Did you arrive a week ago, sir?",
+          "note": "u22-l2-n1"
+        },
+        {
+          "id": "u22-l2-s5",
+          "fr": "L'année dernière, je suis allé à Paris.",
+          "en": "Last year, I went to Paris.",
+          "note": "u22-l2-n2"
+        },
+        {
+          "id": "u22-l2-s6",
+          "fr": "Le mois dernier, Paul a travaillé à Lyon.",
+          "en": "Last month, Paul worked in Lyon.",
+          "note": "u22-l2-n2"
+        },
+        {
+          "id": "u22-l2-s7",
+          "fr": "Tu as attendu pendant une heure, Paul ?",
+          "en": "Did you wait for an hour, Paul?",
+          "note": "u22-l2-n2"
+        },
+        {
+          "id": "u22-l2-s8",
+          "fr": "J'ai vu Léa il y a dix ans.",
+          "en": "I saw Léa ten years ago.",
+          "note": "u22-l2-n1"
+        },
+        {
+          "id": "u22-l2-s9",
+          "fr": "Il y a longtemps, j'ai vu ce film.",
+          "en": "Long ago, I saw this film.",
+          "note": "u22-l2-n1"
+        },
+        {
+          "id": "u22-l2-s10",
+          "fr": "Il est né il y a vingt ans.",
+          "en": "He was born twenty years ago.",
+          "note": "u22-l2-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u22-l2-g1",
+          "prompt": "J'ai vu Léa ___ une semaine.",
+          "en": "I saw Léa a week ago.",
+          "answer": "il y a",
+          "options": [
+            "il y a",
+            "pendant"
+          ],
+          "why": "u22-l2-n1"
+        },
+        {
+          "id": "u22-l2-g2",
+          "prompt": "Nous avons habité à Lyon ___ deux ans.",
+          "en": "We lived in Lyon for two years.",
+          "answer": "pendant",
+          "options": [
+            "pendant",
+            "il y a"
+          ],
+          "why": "u22-l2-n2"
+        },
+        {
+          "id": "u22-l2-g3",
+          "prompt": "Le ___ dernier, Paul a travaillé à Lyon.",
+          "en": "Last month, Paul worked in Lyon.",
+          "answer": "mois",
+          "options": [
+            "mois",
+            "semaine"
+          ],
+          "why": "u22-l2-n2"
+        },
+        {
+          "id": "u22-l2-g4",
+          "prompt": "L'___ dernière, je suis allé à Paris.",
+          "en": "Last year, I went to Paris.",
+          "answer": "année",
+          "options": [
+            "année",
+            "semaine"
+          ],
+          "why": "u22-l2-n2"
+        },
+        {
+          "id": "u22-l2-g5",
+          "prompt": "___ longtemps, j'ai vu ce film.",
+          "en": "Long ago, I saw this film.",
+          "answer": "Il y a",
+          "options": [
+            "Il y a",
+            "Pendant"
+          ],
+          "why": "u22-l2-n1"
+        },
+        {
+          "id": "u22-l2-g6",
+          "prompt": "Il est né il y a ___ ans.",
+          "en": "He was born twenty years ago.",
+          "answer": "vingt",
+          "options": [
+            "vingt",
+            "vingts"
+          ],
+          "why": "u22-l2-n1"
+        }
+      ]
+    },
+    {
+      "id": "u22-l3",
+      "title": "Not, in the past",
+      "goal": "Say what did not happen in the past, with jamais, rien, personne and ne … plus.",
+      "notes": [
+        {
+          "id": "u22-l3-n1",
+          "title": "Ne … jamais and ne … pas go around the helper",
+          "body": "In the past, the negative wraps around the helper verb, **avoir** or **être**. *Ne* goes before the helper, and *pas*, *jamais* or *plus* go after it: *je n'ai jamais vu*. **Ne … plus** means *no more* or *not any more*, and it works the same way. With **être** verbs, the past form still agrees: *nous ne sommes jamais allés*.",
+          "examples": [
+            {
+              "fr": "Je n'ai jamais vu ce film.",
+              "en": "I have never seen this film."
+            },
+            {
+              "fr": "Tu n'as pas fini, Paul ?",
+              "en": "Haven't you finished, Paul?"
+            },
+            {
+              "fr": "Je n'ai plus faim, madame.",
+              "en": "I'm not hungry any more, madam."
+            }
+          ]
+        },
+        {
+          "id": "u22-l3-n2",
+          "title": "Rien and personne go after the past form",
+          "body": "**Rien** (nothing) and **personne** (nobody) come after the past form when they are the object: *je n'ai rien mangé*, *je n'ai vu personne*. When **personne** is the subject, it comes first and *ne* goes before the verb: *Personne n'est venu*.",
+          "examples": [
+            {
+              "fr": "Je n'ai rien mangé, monsieur.",
+              "en": "I haven't eaten anything, sir."
+            },
+            {
+              "fr": "Je n'ai vu personne hier.",
+              "en": "I saw nobody yesterday."
+            },
+            {
+              "fr": "Personne n'est venu, madame.",
+              "en": "Nobody came, madam."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u22-l3-w1",
+          "fr": "jamais",
+          "en": "never",
+          "tip": "Je n'ai jamais vu = I have never seen."
+        },
+        {
+          "id": "u22-l3-w2",
+          "fr": "rien",
+          "en": "nothing",
+          "tip": "Je n'ai rien mangé = I haven't eaten anything."
+        },
+        {
+          "id": "u22-l3-w3",
+          "fr": "personne",
+          "en": "nobody",
+          "tip": "Personne n'est venu = Nobody came."
+        },
+        {
+          "id": "u22-l3-w4",
+          "fr": "avant",
+          "en": "before",
+          "tip": "Il est parti avant nous = He left before us."
+        },
+        {
+          "id": "u22-l3-w5",
+          "fr": "ne … plus",
+          "en": "no more, not any more",
+          "tip": "Je n'ai plus faim = I'm not hungry any more."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u22-l3-s1",
+          "fr": "Je n'ai jamais vu ce film.",
+          "en": "I have never seen this film.",
+          "note": "u22-l3-n1"
+        },
+        {
+          "id": "u22-l3-s2",
+          "fr": "Tu n'as pas fini, Paul ?",
+          "en": "Haven't you finished, Paul?",
+          "note": "u22-l3-n1"
+        },
+        {
+          "id": "u22-l3-s3",
+          "fr": "Nous ne sommes jamais allés au Japon.",
+          "en": "We have never been to Japan.",
+          "note": "u22-l3-n1"
+        },
+        {
+          "id": "u22-l3-s4",
+          "fr": "Je n'ai rien mangé, monsieur.",
+          "en": "I haven't eaten anything, sir.",
+          "note": "u22-l3-n2"
+        },
+        {
+          "id": "u22-l3-s5",
+          "fr": "Je n'ai vu personne hier.",
+          "en": "I saw nobody yesterday.",
+          "note": "u22-l3-n2"
+        },
+        {
+          "id": "u22-l3-s6",
+          "fr": "Personne n'est venu, madame.",
+          "en": "Nobody came, madam.",
+          "note": "u22-l3-n2"
+        },
+        {
+          "id": "u22-l3-s7",
+          "fr": "Il n'a rien acheté.",
+          "en": "He didn't buy anything.",
+          "note": "u22-l3-n2"
+        },
+        {
+          "id": "u22-l3-s8",
+          "fr": "Vous n'êtes jamais venu ici, monsieur ?",
+          "en": "Have you never come here, sir?",
+          "note": "u22-l3-n1"
+        },
+        {
+          "id": "u22-l3-s9",
+          "fr": "Je n'ai plus faim, madame.",
+          "en": "I'm not hungry any more, madam.",
+          "note": "u22-l3-n1"
+        },
+        {
+          "id": "u22-l3-s10",
+          "fr": "Il est parti avant nous.",
+          "en": "He left before us."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u22-l3-g1",
+          "prompt": "Je n'___ jamais vu ce film.",
+          "en": "I have never seen this film.",
+          "answer": "ai",
+          "options": [
+            "ai",
+            "suis"
+          ],
+          "why": "u22-l3-n1"
+        },
+        {
+          "id": "u22-l3-g2",
+          "prompt": "Tu n'as ___ fini, Paul ?",
+          "en": "Haven't you finished, Paul?",
+          "answer": "pas",
+          "options": [
+            "pas",
+            "jamais"
+          ],
+          "why": "u22-l3-n1"
+        },
+        {
+          "id": "u22-l3-g3",
+          "prompt": "Je n'ai ___ mangé, monsieur.",
+          "en": "I haven't eaten anything, sir.",
+          "answer": "rien",
+          "options": [
+            "rien",
+            "personne"
+          ],
+          "why": "u22-l3-n2"
+        },
+        {
+          "id": "u22-l3-g4",
+          "prompt": "Je n'ai ___ vu hier.",
+          "en": "I saw nobody yesterday.",
+          "answer": "personne",
+          "options": [
+            "personne",
+            "rien"
+          ],
+          "why": "u22-l3-n2"
+        },
+        {
+          "id": "u22-l3-g5",
+          "prompt": "Personne n'___ venu, madame.",
+          "en": "Nobody came, madam.",
+          "answer": "est",
+          "options": [
+            "est",
+            "a"
+          ],
+          "why": "u22-l3-n2"
+        },
+        {
+          "id": "u22-l3-g6",
+          "prompt": "Je n'ai ___ faim, madame.",
+          "en": "I'm not hungry any more, madam.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "pas"
+          ],
+          "why": "u22-l3-n1"
+        }
+      ]
+    },
+    {
+      "id": "u22-l4",
+      "title": "Story: an evening gone wrong",
+      "goal": "Follow a short story told in the past about an evening that went wrong, line by line, and answer on its verbs.",
+      "notes": [
+        {
+          "id": "u22-l4-n1",
+          "title": "Check the helper in each line",
+          "body": "Most lines in this story use **avoir**: *j'ai pris*, *j'ai raté*, *nous avons bu*. Lines about going, arriving and leaving use **être**, and the past form agrees with the subject: *je suis allé*, *le train est arrivé*, *Léa est arrivée*. Read the helper first, then the past form.",
+          "examples": [
+            {
+              "fr": "Samedi, je suis allé à une soirée.",
+              "en": "On Saturday, I went to a party."
+            },
+            {
+              "fr": "J'ai raté le bus.",
+              "en": "I missed the bus."
+            },
+            {
+              "fr": "Léa est arrivée avant moi.",
+              "en": "Léa arrived before me."
+            }
+          ]
+        },
+        {
+          "id": "u22-l4-n2",
+          "title": "En retard and déçu",
+          "body": "**En retard** means *late*, and it never changes. **Déçu** means *disappointed*. Add **-e** for a woman: *déçue*. It follows *être* or the past form of a verb, like an adjective.",
+          "examples": [
+            {
+              "fr": "Le train est arrivé en retard.",
+              "en": "The train arrived late."
+            },
+            {
+              "fr": "Je suis rentré à la maison, déçu.",
+              "en": "I went home, disappointed."
+            },
+            {
+              "fr": "Léa est déçue.",
+              "en": "Léa is disappointed."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u22-l4-w1",
+          "fr": "une soirée",
+          "en": "evening party",
+          "tip": "Une soirée = an evening party. Aller à une soirée = to go to a party."
+        },
+        {
+          "id": "u22-l4-w2",
+          "fr": "en retard",
+          "en": "late",
+          "tip": "Le train est arrivé en retard = The train arrived late."
+        },
+        {
+          "id": "u22-l4-w3",
+          "fr": "rater",
+          "en": "to miss",
+          "tip": "J'ai raté le bus = I missed the bus. Raté = missed."
+        },
+        {
+          "id": "u22-l4-w4",
+          "fr": "un restaurant",
+          "en": "restaurant",
+          "tip": "Nous sommes allés dans un restaurant = We went to a restaurant."
+        },
+        {
+          "id": "u22-l4-w5",
+          "fr": "déçu(e)",
+          "en": "disappointed",
+          "tip": "Je suis déçu = I'm disappointed (a man). Une femme dit déçue."
+        },
+        {
+          "id": "u22-l4-w6",
+          "fr": "ensemble",
+          "en": "together",
+          "tip": "Nous sommes partis ensemble = We left together."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u22-l4-s1",
+          "fr": "Samedi, je suis allé à une soirée.",
+          "en": "On Saturday, I went to a party.",
+          "note": "u22-l4-n1"
+        },
+        {
+          "id": "u22-l4-s2",
+          "fr": "D'abord, j'ai pris le train.",
+          "en": "First, I took the train.",
+          "note": "u22-l4-n1"
+        },
+        {
+          "id": "u22-l4-s3",
+          "fr": "Le train est arrivé en retard.",
+          "en": "The train arrived late.",
+          "note": "u22-l4-n1"
+        },
+        {
+          "id": "u22-l4-s4",
+          "fr": "Ensuite, j'ai raté le bus.",
+          "en": "Next, I missed the bus.",
+          "note": "u22-l4-n1"
+        },
+        {
+          "id": "u22-l4-s5",
+          "fr": "Puis, j'ai pris un taxi.",
+          "en": "Then, I took a taxi.",
+          "note": "u22-l4-n1"
+        },
+        {
+          "id": "u22-l4-s6",
+          "fr": "Léa est arrivée avant moi.",
+          "en": "Léa arrived before me.",
+          "note": "u22-l4-n1"
+        },
+        {
+          "id": "u22-l4-s7",
+          "fr": "Nous sommes allés dans un restaurant.",
+          "en": "We went to a restaurant.",
+          "note": "u22-l4-n1"
+        },
+        {
+          "id": "u22-l4-s8",
+          "fr": "Nous avons bu un verre.",
+          "en": "We had a drink.",
+          "note": "u22-l4-n1"
+        },
+        {
+          "id": "u22-l4-s9",
+          "fr": "Nous sommes partis ensemble.",
+          "en": "We left together.",
+          "note": "u22-l4-n1"
+        },
+        {
+          "id": "u22-l4-s10",
+          "fr": "Je suis rentré à la maison, déçu.",
+          "en": "I went home, disappointed.",
+          "note": "u22-l4-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u22-l4-g1",
+          "prompt": "Samedi, je ___ allé à une soirée.",
+          "en": "On Saturday, I went to a party.",
+          "answer": "suis",
+          "options": [
+            "suis",
+            "ai"
+          ],
+          "why": "u22-l4-n1"
+        },
+        {
+          "id": "u22-l4-g2",
+          "prompt": "Le train est ___ en retard.",
+          "en": "The train arrived late.",
+          "answer": "arrivé",
+          "options": [
+            "arrivé",
+            "arrivée"
+          ],
+          "why": "u22-l4-n1"
+        },
+        {
+          "id": "u22-l4-g3",
+          "prompt": "J'ai ___ le bus.",
+          "en": "I missed the bus.",
+          "answer": "raté",
+          "options": [
+            "raté",
+            "attendu"
+          ],
+          "why": "u22-l4-n1"
+        },
+        {
+          "id": "u22-l4-g4",
+          "prompt": "Nous sommes ___ dans un restaurant.",
+          "en": "We went to a restaurant.",
+          "answer": "allés",
+          "options": [
+            "allés",
+            "allées"
+          ],
+          "why": "u22-l4-n1"
+        },
+        {
+          "id": "u22-l4-g5",
+          "prompt": "Nous avons ___ un verre.",
+          "en": "We had a drink.",
+          "answer": "bu",
+          "options": [
+            "bu",
+            "boire"
+          ],
+          "why": "u22-l4-n1"
+        },
+        {
+          "id": "u22-l4-g6",
+          "prompt": "Je suis rentré à la maison, ___.",
+          "en": "I went home, disappointed.",
+          "answer": "déçu",
+          "options": [
+            "déçu",
+            "déçue"
+          ],
+          "why": "u22-l4-n2"
+        }
+      ]
+    }
+  ]
+}

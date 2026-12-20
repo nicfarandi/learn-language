@@ -3,6 +3,17 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.6.0',
+    released: '2026-12-20 12:00',
+    title: 'The whole course',
+    notes: [
+      'All 36 units are here: Stage 2 (complete A1), Stage 3 (A2: the past tenses, the future, pronouns, comparing, opinions) and Stage 4 (DELF A2 exam skills). Almost 900 words and 144 lessons.',
+      'Phonetic symbols (IPA) under every French word and sentence: on word cards, under each answer in listening questions, in feedback and in the Words tab.',
+      'Every new word has its own picture, and every new line is recorded.',
+      'Two new neighbours: Capucine the rabbit at the clothes shop and Olive the owl at the bank and the doctor’s. 23 new places to visit in town.',
+    ],
+  },
+  {
     version: '0.5.0',
     released: '2026-12-20 01:00',
     title: 'Pictures for words, listening switch',

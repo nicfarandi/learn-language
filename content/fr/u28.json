@@ -1,0 +1,798 @@
+{
+  "id": "u28",
+  "number": 28,
+  "title": "Comparing",
+  "summary": "Compare two things with plus, moins and aussi, say better or worse with meilleur, mieux and pire, and name the most or the least of something.",
+  "canDo": [
+    "I can compare two things with plus, moins or aussi, for example Le train est plus rapide que le vélo.",
+    "I can say that something is better or worse, with meilleur, mieux or pire, for example Ce vin est meilleur que le thé.",
+    "I can name the most or the least of something, for example La montagne est la plus jolie.",
+    "I can read a short story about choosing between the city and the countryside, and say what Léa and Marc think."
+  ],
+  "lessons": [
+    {
+      "id": "u28-l1",
+      "title": "More, less, as",
+      "goal": "Compare two things with plus, moins and aussi, followed by que.",
+      "notes": [
+        {
+          "id": "u28-l1-n1",
+          "title": "Plus, moins, aussi … que",
+          "body": "To compare two things, put **plus** (more), **moins** (less) or **aussi** (as) before an adjective. Then add **que** (than, or as) before the second thing. The adjective agrees with the first thing: *le train* is masculine, *la ville* is feminine.",
+          "examples": [
+            {
+              "fr": "Le train est **plus rapide que** le vélo.",
+              "en": "The train is faster than the bike."
+            },
+            {
+              "fr": "Le vélo est **moins rapide que** la voiture.",
+              "en": "The bike is less fast than the car."
+            },
+            {
+              "fr": "Ce livre est **aussi intéressant que** le film.",
+              "en": "This book is as interesting as the film."
+            }
+          ]
+        },
+        {
+          "id": "u28-l1-n2",
+          "title": "Adjectives in comparisons",
+          "body": "Adjectives change in comparisons just as they do anywhere else. Most add **-e** for a woman: *intéressant* becomes *intéressante*, *bruyant* becomes *bruyante*. Words that already end in **-e** stay the same: *facile*, *difficile*, *calme*.",
+          "examples": [
+            {
+              "fr": "La ville est **plus bruyante** que le village.",
+              "en": "The city is noisier than the village."
+            },
+            {
+              "fr": "La musique est **plus intéressante** que le sport.",
+              "en": "Music is more interesting than sport."
+            },
+            {
+              "fr": "Ce film est **facile** à comprendre.",
+              "en": "This film is easy to understand."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u28-l1-w1",
+          "fr": "rapide",
+          "en": "fast",
+          "tip": "Le train est rapide = the train is fast."
+        },
+        {
+          "id": "u28-l1-w2",
+          "fr": "facile",
+          "en": "easy",
+          "tip": "Same form for a man and a woman."
+        },
+        {
+          "id": "u28-l1-w3",
+          "fr": "difficile",
+          "en": "difficult, hard",
+          "tip": "The opposite of facile."
+        },
+        {
+          "id": "u28-l1-w4",
+          "fr": "intéressant(e)",
+          "en": "interesting"
+        },
+        {
+          "id": "u28-l1-w5",
+          "fr": "calme",
+          "en": "calm, quiet",
+          "tip": "Same form for a man and a woman."
+        },
+        {
+          "id": "u28-l1-w6",
+          "fr": "bruyant(e)",
+          "en": "noisy",
+          "tip": "Le bruit = the noise."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u28-l1-s1",
+          "fr": "Le train est plus rapide que le vélo.",
+          "en": "The train is faster than the bike.",
+          "note": "u28-l1-n1"
+        },
+        {
+          "id": "u28-l1-s2",
+          "fr": "Le vélo est moins rapide que la voiture.",
+          "en": "The bike is less fast than the car.",
+          "note": "u28-l1-n1"
+        },
+        {
+          "id": "u28-l1-s3",
+          "fr": "Le parc est plus calme que la ville.",
+          "en": "The park is calmer than the city.",
+          "note": "u28-l1-n1"
+        },
+        {
+          "id": "u28-l1-s4",
+          "fr": "La ville est plus bruyante que le village.",
+          "en": "The city is noisier than the village.",
+          "note": "u28-l1-n2"
+        },
+        {
+          "id": "u28-l1-s5",
+          "fr": "Ce livre est aussi intéressant que le film.",
+          "en": "This book is as interesting as the film.",
+          "note": "u28-l1-n1"
+        },
+        {
+          "id": "u28-l1-s6",
+          "fr": "Le métro est aussi rapide que le bus.",
+          "en": "The metro is as fast as the bus.",
+          "note": "u28-l1-n1"
+        },
+        {
+          "id": "u28-l1-s7",
+          "fr": "Le piano est plus difficile que la guitare.",
+          "en": "The piano is more difficult than the guitar.",
+          "note": "u28-l1-n1"
+        },
+        {
+          "id": "u28-l1-s8",
+          "fr": "Ce film est facile à comprendre.",
+          "en": "This film is easy to understand.",
+          "note": "u28-l1-n2"
+        },
+        {
+          "id": "u28-l1-s9",
+          "fr": "Paris est moins calme que mon village.",
+          "en": "Paris is less calm than my village.",
+          "note": "u28-l1-n1"
+        },
+        {
+          "id": "u28-l1-s10",
+          "fr": "La musique est plus intéressante que le sport.",
+          "en": "Music is more interesting than sport.",
+          "note": "u28-l1-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u28-l1-g1",
+          "prompt": "Le train est ___ rapide que le vélo.",
+          "en": "The train is faster than the bike.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "moins",
+            "très"
+          ],
+          "why": "u28-l1-n1"
+        },
+        {
+          "id": "u28-l1-g2",
+          "prompt": "Le parc est ___ bruyant que la ville.",
+          "en": "The park is less noisy than the city.",
+          "answer": "moins",
+          "options": [
+            "moins",
+            "plus",
+            "aussi"
+          ],
+          "why": "u28-l1-n1"
+        },
+        {
+          "id": "u28-l1-g3",
+          "prompt": "Ce film est ___ intéressant que le livre.",
+          "en": "This film is as interesting as the book.",
+          "answer": "aussi",
+          "options": [
+            "aussi",
+            "plus",
+            "très"
+          ],
+          "why": "u28-l1-n1"
+        },
+        {
+          "id": "u28-l1-g4",
+          "prompt": "Le bus est ___ cher que le vélo.",
+          "en": "The bus is more expensive than the bike.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "moins",
+            "aussi"
+          ],
+          "why": "u28-l1-n1"
+        },
+        {
+          "id": "u28-l1-g5",
+          "prompt": "Paris est ___ calme que mon village.",
+          "en": "Paris is less calm than my village.",
+          "answer": "moins",
+          "options": [
+            "moins",
+            "plus",
+            "aussi"
+          ],
+          "why": "u28-l1-n1"
+        }
+      ]
+    },
+    {
+      "id": "u28-l2",
+      "title": "Better and worse",
+      "goal": "Say that something is better or worse, choosing meilleur, mieux or pire correctly.",
+      "notes": [
+        {
+          "id": "u28-l2-n1",
+          "title": "Meilleur or mieux?",
+          "body": "**Meilleur(e)** (better) is an adjective: it describes a noun and agrees with it, *meilleur* for a masculine noun and *meilleure* for a feminine one. **Mieux** (better, or better at) is an adverb: it says how well something is done and never changes. Use *mieux* after a verb.",
+          "examples": [
+            {
+              "fr": "Ce vin est **meilleur** que le thé.",
+              "en": "This wine is better than the tea."
+            },
+            {
+              "fr": "Cette maison est **meilleure** que l'appartement.",
+              "en": "This house is better than the flat."
+            },
+            {
+              "fr": "Je travaille **mieux** le matin.",
+              "en": "I work better in the morning."
+            }
+          ]
+        },
+        {
+          "id": "u28-l2-n2",
+          "title": "Mauvais and pire",
+          "body": "**Mauvais(e)** (bad) is an adjective and agrees, like *petit*. **Pire** (worse) is the comparison of *mauvais*. It never changes, and it is followed by **que** when you compare: *c'est pire qu'hier*.",
+          "examples": [
+            {
+              "fr": "Ce thé est **mauvais**.",
+              "en": "This tea is bad."
+            },
+            {
+              "fr": "Cette chaise est **mauvaise**.",
+              "en": "This chair is bad."
+            },
+            {
+              "fr": "C'est **pire** qu'hier.",
+              "en": "It's worse than yesterday."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u28-l2-w1",
+          "fr": "meilleur(e)",
+          "en": "better, best (adjective)",
+          "tip": "Un meilleur café = a better coffee."
+        },
+        {
+          "id": "u28-l2-w2",
+          "fr": "mieux",
+          "en": "better (adverb, how well)",
+          "tip": "Je vais mieux = I'm feeling better."
+        },
+        {
+          "id": "u28-l2-w3",
+          "fr": "pire",
+          "en": "worse",
+          "tip": "Le pire = the worst. Pire never changes."
+        },
+        {
+          "id": "u28-l2-w4",
+          "fr": "mauvais(e)",
+          "en": "bad",
+          "tip": "The opposite of bon(ne)."
+        },
+        {
+          "id": "u28-l2-w5",
+          "fr": "ça va mieux",
+          "en": "I'm feeling better, it's getting better",
+          "tip": "Useful after being ill or after a bad day."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u28-l2-s1",
+          "fr": "Ce vin est meilleur que le thé.",
+          "en": "This wine is better than the tea.",
+          "note": "u28-l2-n1"
+        },
+        {
+          "id": "u28-l2-s2",
+          "fr": "Cette maison est meilleure que l'appartement.",
+          "en": "This house is better than the flat.",
+          "note": "u28-l2-n1"
+        },
+        {
+          "id": "u28-l2-s3",
+          "fr": "Je travaille mieux le matin.",
+          "en": "I work better in the morning.",
+          "note": "u28-l2-n1"
+        },
+        {
+          "id": "u28-l2-s4",
+          "fr": "Ça va mieux, merci !",
+          "en": "I'm feeling better, thanks!",
+          "note": "u28-l2-n1"
+        },
+        {
+          "id": "u28-l2-s5",
+          "fr": "C'est pire qu'hier.",
+          "en": "It's worse than yesterday.",
+          "note": "u28-l2-n2"
+        },
+        {
+          "id": "u28-l2-s6",
+          "fr": "Ce thé est mauvais.",
+          "en": "This tea is bad.",
+          "note": "u28-l2-n2"
+        },
+        {
+          "id": "u28-l2-s7",
+          "fr": "Le bruit est pire le soir.",
+          "en": "The noise is worse in the evening.",
+          "note": "u28-l2-n2"
+        },
+        {
+          "id": "u28-l2-s8",
+          "fr": "Léa est meilleure en français que Marc.",
+          "en": "Léa is better at French than Marc.",
+          "note": "u28-l2-n1"
+        },
+        {
+          "id": "u28-l2-s9",
+          "fr": "Je vais mieux aujourd'hui.",
+          "en": "I'm feeling better today.",
+          "note": "u28-l2-n1"
+        },
+        {
+          "id": "u28-l2-s10",
+          "fr": "Le café est meilleur chaud.",
+          "en": "Coffee is better hot.",
+          "note": "u28-l2-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u28-l2-g1",
+          "prompt": "Ce film est ___ que le livre.",
+          "en": "This film is better than the book.",
+          "answer": "meilleur",
+          "options": [
+            "meilleur",
+            "mieux",
+            "pire"
+          ],
+          "why": "u28-l2-n1"
+        },
+        {
+          "id": "u28-l2-g2",
+          "prompt": "Je mange ___ le soir.",
+          "en": "I eat better in the evening.",
+          "answer": "mieux",
+          "options": [
+            "mieux",
+            "meilleur",
+            "pire"
+          ],
+          "why": "u28-l2-n1"
+        },
+        {
+          "id": "u28-l2-g3",
+          "prompt": "C'est ___ qu'hier.",
+          "en": "It's worse than yesterday.",
+          "answer": "pire",
+          "options": [
+            "pire",
+            "mauvais",
+            "meilleure"
+          ],
+          "why": "u28-l2-n2"
+        },
+        {
+          "id": "u28-l2-g4",
+          "prompt": "Ce café est ___.",
+          "en": "This coffee is bad.",
+          "answer": "mauvais",
+          "options": [
+            "mauvais",
+            "pire",
+            "mieux"
+          ],
+          "why": "u28-l2-n2"
+        },
+        {
+          "id": "u28-l2-g5",
+          "prompt": "Marc est ___ en français que Léa.",
+          "en": "Marc is better at French than Léa.",
+          "answer": "meilleur",
+          "options": [
+            "meilleur",
+            "meilleure",
+            "mieux"
+          ],
+          "why": "u28-l2-n1"
+        }
+      ]
+    },
+    {
+      "id": "u28-l3",
+      "title": "The most, the least",
+      "goal": "Name the most or the least of something with le plus, la plus, le moins and la moins, and link it to a place with de.",
+      "notes": [
+        {
+          "id": "u28-l3-n1",
+          "title": "Le plus and le moins",
+          "body": "To say **the most** or **the least**, put **le**, **la** or **les** before **plus** or **moins**, then the adjective. The article agrees with the noun you are talking about, not with the adjective. Say **le moins** for *the least* and **le plus** for *the most*.",
+          "examples": [
+            {
+              "fr": "La montagne est **la plus** jolie.",
+              "en": "The mountain is the prettiest."
+            },
+            {
+              "fr": "Le vélo est **le moins** cher.",
+              "en": "The bike is the cheapest."
+            },
+            {
+              "fr": "Paris est **la capitale la plus** bruyante.",
+              "en": "Paris is the noisiest capital."
+            }
+          ]
+        },
+        {
+          "id": "u28-l3-n2",
+          "title": "De after le plus",
+          "body": "To say where the most or least is, use **de** and the place. It joins up with the article: **de + le = du**, **de + les = des**. With **la** or **l'** it stays *de la* or *de l'*.",
+          "examples": [
+            {
+              "fr": "Le marché est le plus grand **du** village.",
+              "en": "The market is the biggest in the village."
+            },
+            {
+              "fr": "Mon quartier est le plus calme **de la** ville.",
+              "en": "My neighbourhood is the calmest in the city."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u28-l3-w1",
+          "fr": "le plus",
+          "en": "the most",
+          "tip": "La plus, les plus for other nouns."
+        },
+        {
+          "id": "u28-l3-w2",
+          "fr": "le moins",
+          "en": "the least",
+          "tip": "Le moins cher = the cheapest."
+        },
+        {
+          "id": "u28-l3-w3",
+          "fr": "la campagne",
+          "en": "countryside"
+        },
+        {
+          "id": "u28-l3-w4",
+          "fr": "la capitale",
+          "en": "capital city"
+        },
+        {
+          "id": "u28-l3-w5",
+          "fr": "la nature",
+          "en": "nature"
+        },
+        {
+          "id": "u28-l3-w6",
+          "fr": "un quartier",
+          "en": "district, neighbourhood"
+        },
+        {
+          "id": "u28-l3-w7",
+          "fr": "la montagne",
+          "en": "mountain",
+          "tip": "À la montagne = in the mountains."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u28-l3-s1",
+          "fr": "La campagne est la plus calme.",
+          "en": "The countryside is the calmest.",
+          "note": "u28-l3-n1"
+        },
+        {
+          "id": "u28-l3-s2",
+          "fr": "Paris est la capitale la plus bruyante.",
+          "en": "Paris is the noisiest capital.",
+          "note": "u28-l3-n1"
+        },
+        {
+          "id": "u28-l3-s3",
+          "fr": "Le vélo est le moins cher.",
+          "en": "The bike is the cheapest.",
+          "note": "u28-l3-n1"
+        },
+        {
+          "id": "u28-l3-s4",
+          "fr": "La montagne est la plus jolie.",
+          "en": "The mountain is the prettiest.",
+          "note": "u28-l3-n1"
+        },
+        {
+          "id": "u28-l3-s5",
+          "fr": "Mon quartier est le plus calme.",
+          "en": "My neighbourhood is the calmest.",
+          "note": "u28-l3-n1"
+        },
+        {
+          "id": "u28-l3-s6",
+          "fr": "J'aime la nature.",
+          "en": "I love nature."
+        },
+        {
+          "id": "u28-l3-s7",
+          "fr": "Le parc est le plus joli du quartier.",
+          "en": "The park is the prettiest in the neighbourhood.",
+          "note": "u28-l3-n2"
+        },
+        {
+          "id": "u28-l3-s8",
+          "fr": "Le village est le moins bruyant.",
+          "en": "The village is the least noisy.",
+          "note": "u28-l3-n1"
+        },
+        {
+          "id": "u28-l3-s9",
+          "fr": "Le marché est le plus grand du village.",
+          "en": "The market is the biggest in the village.",
+          "note": "u28-l3-n2"
+        },
+        {
+          "id": "u28-l3-s10",
+          "fr": "Il habite à la campagne.",
+          "en": "He lives in the countryside."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u28-l3-g1",
+          "prompt": "Le train est ___ cher.",
+          "en": "The train is the cheapest.",
+          "answer": "le moins",
+          "options": [
+            "le moins",
+            "le plus",
+            "moins"
+          ],
+          "why": "u28-l3-n1"
+        },
+        {
+          "id": "u28-l3-g2",
+          "prompt": "La montagne est ___ belle.",
+          "en": "The mountain is the most beautiful.",
+          "answer": "la plus",
+          "options": [
+            "la plus",
+            "le plus",
+            "plus"
+          ],
+          "why": "u28-l3-n1"
+        },
+        {
+          "id": "u28-l3-g3",
+          "prompt": "Ce quartier est ___ bruyant.",
+          "en": "This district is the least noisy.",
+          "answer": "le moins",
+          "options": [
+            "le moins",
+            "le plus",
+            "moins"
+          ],
+          "why": "u28-l3-n1"
+        },
+        {
+          "id": "u28-l3-g4",
+          "prompt": "Le parc est le plus calme ___ quartier.",
+          "en": "The park is the calmest in the neighbourhood.",
+          "answer": "du",
+          "options": [
+            "du",
+            "de",
+            "le"
+          ],
+          "why": "u28-l3-n2"
+        }
+      ]
+    },
+    {
+      "id": "u28-l4",
+      "title": "Paris or the countryside? (story)",
+      "goal": "Read a short story about a choice between the city and the countryside, and say what the characters prefer.",
+      "notes": [
+        {
+          "id": "u28-l4-n1",
+          "title": "Ou, or où?",
+          "body": "**Ou** means *or*. It gives a choice between two things. Do not confuse it with **où** (with an accent), which means *where*. **Hésiter** (to hesitate) is a regular -er verb: *je hésite*, *il hésite*.",
+          "examples": [
+            {
+              "fr": "Tu veux du café **ou** du thé ?",
+              "en": "Do you want coffee or tea?"
+            },
+            {
+              "fr": "Je **hésite** : le train **ou** le vélo ?",
+              "en": "I'm hesitating: the train or the bike?"
+            },
+            {
+              "fr": "**Où** est la gare ?",
+              "en": "Where is the station?"
+            }
+          ]
+        },
+        {
+          "id": "u28-l4-n2",
+          "title": "Mieux and pire in a story",
+          "body": "**Mieux** (better) follows a verb and says how well something is done: *il respire **mieux***. **Pire** (worse) describes a noun and does not change: *le bruit est pire*.",
+          "examples": [
+            {
+              "fr": "Léa respire **mieux** à la campagne.",
+              "en": "Léa breathes better in the countryside."
+            },
+            {
+              "fr": "Le bruit est **pire** le soir.",
+              "en": "The noise is worse in the evening."
+            },
+            {
+              "fr": "Ça va **mieux**, merci.",
+              "en": "I'm feeling better, thanks."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u28-l4-w1",
+          "fr": "hésiter",
+          "en": "to hesitate",
+          "tip": "J'hésite = I'm hesitating."
+        },
+        {
+          "id": "u28-l4-w2",
+          "fr": "ou",
+          "en": "or",
+          "tip": "Not to be confused with où (where)."
+        },
+        {
+          "id": "u28-l4-w3",
+          "fr": "tranquille",
+          "en": "quiet, peaceful",
+          "tip": "Same form for a man and a woman."
+        },
+        {
+          "id": "u28-l4-w4",
+          "fr": "respirer",
+          "en": "to breathe"
+        },
+        {
+          "id": "u28-l4-w5",
+          "fr": "la vie",
+          "en": "life"
+        },
+        {
+          "id": "u28-l4-w6",
+          "fr": "un voisin",
+          "en": "neighbour (man)",
+          "tip": "Une voisine = a neighbour (woman)."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u28-l4-s1",
+          "fr": "Léa hésite : Paris ou la campagne ?",
+          "en": "Léa is hesitating: Paris or the countryside?",
+          "note": "u28-l4-n1"
+        },
+        {
+          "id": "u28-l4-s2",
+          "fr": "Léa habite à Paris, dans un petit appartement.",
+          "en": "Léa lives in Paris, in a small flat."
+        },
+        {
+          "id": "u28-l4-s3",
+          "fr": "Paris est très bruyant.",
+          "en": "Paris is very noisy."
+        },
+        {
+          "id": "u28-l4-s4",
+          "fr": "Marc habite à la campagne.",
+          "en": "Marc lives in the countryside."
+        },
+        {
+          "id": "u28-l4-s5",
+          "fr": "Il a un voisin très gentil.",
+          "en": "He has a very kind neighbour."
+        },
+        {
+          "id": "u28-l4-s6",
+          "fr": "Marc dit que la campagne est tranquille.",
+          "en": "Marc says the countryside is quiet."
+        },
+        {
+          "id": "u28-l4-s7",
+          "fr": "Le bruit de la ville est pire.",
+          "en": "The noise of the city is worse.",
+          "note": "u28-l4-n2"
+        },
+        {
+          "id": "u28-l4-s8",
+          "fr": "Léa respire mieux à la campagne.",
+          "en": "Léa breathes better in the countryside.",
+          "note": "u28-l4-n2"
+        },
+        {
+          "id": "u28-l4-s9",
+          "fr": "La vie est plus calme à la campagne.",
+          "en": "Life is calmer in the countryside."
+        },
+        {
+          "id": "u28-l4-s10",
+          "fr": "Un jour, elle habitera à la campagne.",
+          "en": "One day, she will live in the countryside."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u28-l4-g1",
+          "prompt": "Tu habites à Paris ___ à la campagne ?",
+          "en": "Do you live in Paris or in the countryside?",
+          "answer": "ou",
+          "options": [
+            "ou",
+            "où",
+            "mais"
+          ],
+          "why": "u28-l4-n1"
+        },
+        {
+          "id": "u28-l4-g2",
+          "prompt": "Je ___ : le train ou le vélo ?",
+          "en": "I'm hesitating: the train or the bike?",
+          "answer": "hésite",
+          "options": [
+            "hésite",
+            "habite",
+            "respire"
+          ],
+          "why": "u28-l4-n1"
+        },
+        {
+          "id": "u28-l4-g3",
+          "prompt": "Marc ___ mieux à la campagne.",
+          "en": "Marc breathes better in the countryside.",
+          "answer": "respire",
+          "options": [
+            "respire",
+            "respirer",
+            "respirez"
+          ],
+          "why": "u28-l4-n2"
+        },
+        {
+          "id": "u28-l4-g4",
+          "prompt": "Le bruit de Paris est ___.",
+          "en": "The noise in Paris is worse.",
+          "answer": "pire",
+          "options": [
+            "pire",
+            "mieux",
+            "mauvais"
+          ],
+          "why": "u28-l4-n2"
+        }
+      ]
+    }
+  ]
+}

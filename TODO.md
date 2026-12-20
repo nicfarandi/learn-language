@@ -5,6 +5,8 @@ summary. One line per card.
 
 ## To do
 
+- [ ] Timed DELF A2 practice exams (unit 35, block 5): full listening / reading / writing / speaking papers, marked per part
+- [ ] Longer stories (100–250 words) for story lessons: needs a story format beyond 2–8-word sentences
 - [ ] Re-record audio with Google Chirp 3 HD, one voice per character — *waiting on you: add a Google Cloud key (the in-chat form couldn't open; see the session reply for where)*
 - [ ] Checkpoint at the end of each unit (15 mixed exercises, 90 % to unlock the next unit)
 - [ ] Library: grammar rules and phrases next to the Words tab
@@ -12,11 +14,12 @@ summary. One line per card.
 
 ## In progress
 
-- [ ] Phonetic symbols (IPA) for every word and sentence: on listening questions, word cards, feedback and the Words tab
-- [ ] Complete the course: units 13–35 (Stages 2–4) written by Haiku, one per unit in order, each checked; places, icons and audio for them
 
 ## Done
 
+- [x] Whole course written: units 13–35 by Haiku, one per unit in order, each reviewed and corrected (36 units, 144 lessons, ~900 words)
+- [x] Phonetic symbols (IPA, via espeak-ng with liaison rules) for every French line, shown on listening options, word cards, feedback and Words tab
+- [x] Places for every unit, two new neighbours (Capucine, Olive), icons for 864 of 896 words, audio for every line
 - [x] Word pictures: hand-picked Tabler / Lucide icons for 311 of 343 words (numerals, colour swatches, calendar days), on word cards and the Words tab
 - [x] Speaking practice removed, with the microphone permission
 - [x] Listening switch: headphones pill on Today, Settings, "Can't listen now"; no listening questions or auto-play while off

@@ -1,0 +1,843 @@
+{
+  "id": "u31",
+  "number": 31,
+  "title": "Who, which, where",
+  "summary": "Join two parts of a sentence with qui (who, the one doing it), que (the thing it is done to) and où (where or when), then tell a short story about a family house.",
+  "canDo": [
+    "I can say who does something, for example L'homme qui parle est mon voisin.",
+    "I can say what someone likes or uses, for example La chanson que tu aimes est belle.",
+    "I can describe a place or a time with où, for example La rue où il habite est calme.",
+    "I can tell a short story about a family house, with the past tenses and qui, que and où."
+  ],
+  "lessons": [
+    {
+      "id": "u31-l1",
+      "title": "Who: qui",
+      "goal": "Describe people and things that do something, with qui: the man who is speaking.",
+      "notes": [
+        {
+          "id": "u31-l1-n1",
+          "title": "Qui: the one doing the action",
+          "body": "**Qui** means *who* (or *that*) and joins two parts of a sentence. It stands for the person or thing that **does** the action in the second part. After **qui**, the verb comes straight away, with no subject word: *l'homme **qui** parle*. Never drop **qui** in French, even though English can say 'the man speaking'.",
+          "examples": [
+            {
+              "fr": "L'homme **qui** parle est mon voisin.",
+              "en": "The man who is speaking is my neighbour."
+            },
+            {
+              "fr": "La femme **qui** court est ma sœur.",
+              "en": "The woman who is running is my sister."
+            },
+            {
+              "fr": "Je vois une fille **qui** court.",
+              "en": "I can see a girl who is running."
+            }
+          ]
+        },
+        {
+          "id": "u31-l1-n2",
+          "title": "Qui for things too",
+          "body": "**Qui** is the same for people and for things. Whatever does the action, use **qui**. This is the same word whether the thing is a train, a coffee or a person, so you only need one word here.",
+          "examples": [
+            {
+              "fr": "Le café **qui** est chaud est à moi.",
+              "en": "The coffee that is hot is mine."
+            },
+            {
+              "fr": "Voici le train **qui** arrive.",
+              "en": "Here is the train that is arriving."
+            },
+            {
+              "fr": "Les enfants **qui** jouent sont contents.",
+              "en": "The children who are playing are happy."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u31-l1-w1",
+          "fr": "un homme",
+          "en": "man",
+          "tip": "Un homme qui parle = a man who is speaking. Sounds like 'uhn num'."
+        },
+        {
+          "id": "u31-l1-w2",
+          "fr": "une femme",
+          "en": "woman",
+          "tip": "Une femme qui court = a woman who is running."
+        },
+        {
+          "id": "u31-l1-w3",
+          "fr": "une fille",
+          "en": "girl",
+          "tip": "Une fille qui sourit = a girl who is smiling."
+        },
+        {
+          "id": "u31-l1-w4",
+          "fr": "un chauffeur",
+          "en": "driver",
+          "tip": "The same word for a man or a woman. Un chauffeur de taxi = a taxi driver."
+        },
+        {
+          "id": "u31-l1-w5",
+          "fr": "courir",
+          "en": "to run",
+          "tip": "Il court = he runs. Elle court = she runs."
+        },
+        {
+          "id": "u31-l1-w6",
+          "fr": "sourire",
+          "en": "to smile",
+          "tip": "Il sourit = he smiles. Sounds like 'soo-reer'."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u31-l1-s1",
+          "fr": "L'homme qui parle est mon voisin.",
+          "en": "The man who is speaking is my neighbour.",
+          "note": "u31-l1-n1"
+        },
+        {
+          "id": "u31-l1-s2",
+          "fr": "La femme qui court est ma sœur.",
+          "en": "The woman who is running is my sister.",
+          "note": "u31-l1-n1"
+        },
+        {
+          "id": "u31-l1-s3",
+          "fr": "Le garçon qui sourit, c'est Paul.",
+          "en": "The boy who is smiling is Paul.",
+          "note": "u31-l1-n1"
+        },
+        {
+          "id": "u31-l1-s4",
+          "fr": "Le chauffeur qui attend est ici.",
+          "en": "The driver who is waiting is here.",
+          "note": "u31-l1-n1"
+        },
+        {
+          "id": "u31-l1-s5",
+          "fr": "Je connais la femme qui habite ici.",
+          "en": "I know the woman who lives here.",
+          "note": "u31-l1-n1"
+        },
+        {
+          "id": "u31-l1-s6",
+          "fr": "Le café qui est chaud est à moi.",
+          "en": "The coffee that is hot is mine.",
+          "note": "u31-l1-n2"
+        },
+        {
+          "id": "u31-l1-s7",
+          "fr": "Voici le train qui arrive.",
+          "en": "Here is the train that is arriving.",
+          "note": "u31-l1-n2"
+        },
+        {
+          "id": "u31-l1-s8",
+          "fr": "Les enfants qui jouent sont contents.",
+          "en": "The children who are playing are happy.",
+          "note": "u31-l1-n2"
+        },
+        {
+          "id": "u31-l1-s9",
+          "fr": "Je vois une fille qui court.",
+          "en": "I can see a girl who is running.",
+          "note": "u31-l1-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u31-l1-g1",
+          "prompt": "L'homme ___ parle est mon voisin.",
+          "en": "The man who is speaking is my neighbour.",
+          "answer": "qui",
+          "options": [
+            "qui",
+            "que",
+            "où"
+          ],
+          "why": "u31-l1-n1"
+        },
+        {
+          "id": "u31-l1-g2",
+          "prompt": "La femme ___ court est ma sœur.",
+          "en": "The woman who is running is my sister.",
+          "answer": "qui",
+          "options": [
+            "qui",
+            "que",
+            "où"
+          ],
+          "why": "u31-l1-n1"
+        },
+        {
+          "id": "u31-l1-g3",
+          "prompt": "Le garçon ___ sourit, c'est Paul.",
+          "en": "The boy who is smiling is Paul.",
+          "answer": "qui",
+          "options": [
+            "qui",
+            "que",
+            "ou"
+          ],
+          "why": "u31-l1-n1"
+        },
+        {
+          "id": "u31-l1-g4",
+          "prompt": "Je connais la femme ___ habite ici.",
+          "en": "I know the woman who lives here.",
+          "answer": "qui",
+          "options": [
+            "qui",
+            "que",
+            "qu'"
+          ],
+          "why": "u31-l1-n1"
+        },
+        {
+          "id": "u31-l1-g5",
+          "prompt": "Voici le train ___ arrive.",
+          "en": "Here is the train that is arriving.",
+          "answer": "qui",
+          "options": [
+            "qui",
+            "que",
+            "où"
+          ],
+          "why": "u31-l1-n2"
+        },
+        {
+          "id": "u31-l1-g6",
+          "prompt": "Le café ___ est chaud est à moi.",
+          "en": "The coffee that is hot is mine.",
+          "answer": "qui",
+          "options": [
+            "qui",
+            "que",
+            "ou"
+          ],
+          "why": "u31-l1-n2"
+        }
+      ]
+    },
+    {
+      "id": "u31-l2",
+      "title": "What: que",
+      "goal": "Talk about things people like, read or make, with que: the book I am reading.",
+      "notes": [
+        {
+          "id": "u31-l2-n1",
+          "title": "Que: the thing the action is done to",
+          "body": "**Que** stands for the thing or person that the second verb acts on. It comes before its own subject and verb: *le livre **que** je lis*. Unlike **qui**, **que** is never followed straight away by a verb. English often leaves out 'that' (the book I read), but French never does.",
+          "examples": [
+            {
+              "fr": "Le roman **que** je lis est bien.",
+              "en": "The novel (that) I am reading is good."
+            },
+            {
+              "fr": "Voici l'émission **que** j'aime.",
+              "en": "Here is the programme (that) I like."
+            },
+            {
+              "fr": "C'est le jeu **que** nous jouons.",
+              "en": "It is the game (that) we play."
+            }
+          ]
+        },
+        {
+          "id": "u31-l2-n2",
+          "title": "Qu' before a vowel, and the verb after it",
+          "body": "Before a vowel sound, **que** becomes **qu'**: *qu'elle lit*, *qu'il écoute*. Before *je*, *tu*, *nous* or *vous*, keep the full **que**. The verb after **que** matches its own subject (*je*, *tu*, *il*…), as usual: *le sandwich que **tu** manges*.",
+          "examples": [
+            {
+              "fr": "Le roman **qu'**elle lit est intéressant.",
+              "en": "The novel she reads is interesting."
+            },
+            {
+              "fr": "La chanson **qu'**il écoute est jolie.",
+              "en": "The song he listens to is pretty."
+            },
+            {
+              "fr": "Le sandwich **que** tu manges est petit.",
+              "en": "The sandwich you eat is small."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u31-l2-w1",
+          "fr": "un roman",
+          "en": "novel",
+          "tip": "Un roman is a book of story, not a dictionary or a comic."
+        },
+        {
+          "id": "u31-l2-w2",
+          "fr": "une chanson",
+          "en": "song",
+          "tip": "La chanson que tu aimes = the song you like."
+        },
+        {
+          "id": "u31-l2-w3",
+          "fr": "un plat",
+          "en": "dish",
+          "tip": "Le plat du jour = the dish of the day."
+        },
+        {
+          "id": "u31-l2-w4",
+          "fr": "un sandwich",
+          "en": "sandwich",
+          "tip": "Sounds like 'sahn-weech'. Plural: des sandwichs."
+        },
+        {
+          "id": "u31-l2-w5",
+          "fr": "une émission",
+          "en": "TV programme",
+          "tip": "Une émission de télé = a TV programme."
+        },
+        {
+          "id": "u31-l2-w6",
+          "fr": "un jeu",
+          "en": "game",
+          "tip": "Un jeu de société = a board game. Plural: des jeux."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u31-l2-s1",
+          "fr": "Le roman que je lis est bien.",
+          "en": "The novel I am reading is good.",
+          "note": "u31-l2-n1"
+        },
+        {
+          "id": "u31-l2-s2",
+          "fr": "La chanson que tu aimes est belle.",
+          "en": "The song you like is beautiful. (to a friend)",
+          "note": "u31-l2-n1"
+        },
+        {
+          "id": "u31-l2-s3",
+          "fr": "Le plat que je prépare est bon.",
+          "en": "The dish I am preparing is good.",
+          "note": "u31-l2-n1"
+        },
+        {
+          "id": "u31-l2-s4",
+          "fr": "Le sandwich que tu manges est petit.",
+          "en": "The sandwich you eat is small.",
+          "note": "u31-l2-n2"
+        },
+        {
+          "id": "u31-l2-s5",
+          "fr": "Voici l'émission que j'aime.",
+          "en": "Here is the programme I like.",
+          "note": "u31-l2-n1"
+        },
+        {
+          "id": "u31-l2-s6",
+          "fr": "C'est le jeu que nous aimons.",
+          "en": "It is the game we like.",
+          "note": "u31-l2-n1"
+        },
+        {
+          "id": "u31-l2-s7",
+          "fr": "Le roman qu'elle lit est intéressant.",
+          "en": "The novel she reads is interesting.",
+          "note": "u31-l2-n2"
+        },
+        {
+          "id": "u31-l2-s8",
+          "fr": "La chanson qu'il écoute est jolie.",
+          "en": "The song he listens to is pretty.",
+          "note": "u31-l2-n2"
+        },
+        {
+          "id": "u31-l2-s9",
+          "fr": "Voici le plat que vous voulez, madame.",
+          "en": "Here is the dish you want, madam.",
+          "note": "u31-l2-n1"
+        },
+        {
+          "id": "u31-l2-s10",
+          "fr": "Le film que nous regardons est triste.",
+          "en": "The film we are watching is sad.",
+          "note": "u31-l2-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u31-l2-g1",
+          "prompt": "Le roman ___ je lis est bien.",
+          "en": "The novel I am reading is good.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qui",
+            "qu'"
+          ],
+          "why": "u31-l2-n1"
+        },
+        {
+          "id": "u31-l2-g2",
+          "prompt": "La chanson ___ tu aimes est belle.",
+          "en": "The song you like is beautiful.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qui",
+            "qu'"
+          ],
+          "why": "u31-l2-n1"
+        },
+        {
+          "id": "u31-l2-g3",
+          "prompt": "Le plat ___ je prépare est bon.",
+          "en": "The dish I am preparing is good.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qu'",
+            "où"
+          ],
+          "why": "u31-l2-n2"
+        },
+        {
+          "id": "u31-l2-g4",
+          "prompt": "Le sandwich que tu ___ est petit.",
+          "en": "The sandwich you eat is small.",
+          "answer": "manges",
+          "options": [
+            "manges",
+            "mange",
+            "manger"
+          ],
+          "why": "u31-l2-n2"
+        },
+        {
+          "id": "u31-l2-g5",
+          "prompt": "Voici l'émission ___ j'aime.",
+          "en": "Here is the programme I like.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qui",
+            "quand"
+          ],
+          "why": "u31-l2-n1"
+        },
+        {
+          "id": "u31-l2-g6",
+          "prompt": "Le roman qu'elle ___ est intéressant.",
+          "en": "The novel she reads is interesting.",
+          "answer": "lit",
+          "options": [
+            "lit",
+            "lire",
+            "lisez"
+          ],
+          "why": "u31-l2-n2"
+        }
+      ]
+    },
+    {
+      "id": "u31-l3",
+      "title": "Where and when: où",
+      "goal": "Describe a place or a time with où: the town where I live, the day when it rained.",
+      "notes": [
+        {
+          "id": "u31-l3-n1",
+          "title": "Où: where or when",
+          "body": "**Où** means *where* for a place and *when* for a time. Put it right after the place or time noun, then the subject and verb: *la ville **où** je suis né*. Use it when the place is where something is or happens, or when the time is when something happens.",
+          "examples": [
+            {
+              "fr": "La rue **où** il habite est calme.",
+              "en": "The street where he lives is quiet."
+            },
+            {
+              "fr": "Voici l'hôtel **où** nous dormons.",
+              "en": "Here is the hotel where we sleep."
+            },
+            {
+              "fr": "Le jour **où** il pleuvait, j'étais triste.",
+              "en": "The day when it was raining, I was sad."
+            }
+          ]
+        },
+        {
+          "id": "u31-l3-n2",
+          "title": "Où or que: a place or a thing",
+          "body": "Ask yourself what the place or time does in the sentence. If it is **where** something is or happens, use **où**. If the noun is the thing you act on, like *je vois*, use **que**. Test: if you can say 'where' in English, it is **où**. If you can say 'that' or 'which', it is **que**.",
+          "examples": [
+            {
+              "fr": "La rue **où** il habite est calme.",
+              "en": "The street where he lives is quiet."
+            },
+            {
+              "fr": "Voici la rue **que** je vois.",
+              "en": "Here is the street that I can see."
+            },
+            {
+              "fr": "Le pays **que** tu aimes est beau.",
+              "en": "The country you like is beautiful."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u31-l3-w1",
+          "fr": "une rue",
+          "en": "street",
+          "tip": "La rue où j'habite = the street where I live."
+        },
+        {
+          "id": "u31-l3-w2",
+          "fr": "un hôtel",
+          "en": "hotel",
+          "tip": "The first letter is silent: 'oh-tel'."
+        },
+        {
+          "id": "u31-l3-w3",
+          "fr": "une bibliothèque",
+          "en": "library",
+          "tip": "Sounds like 'bee-blee-oh-tek'. Short: la bibli."
+        },
+        {
+          "id": "u31-l3-w4",
+          "fr": "un aéroport",
+          "en": "airport",
+          "tip": "Sounds like 'ah-eh-roh-por'."
+        },
+        {
+          "id": "u31-l3-w5",
+          "fr": "une église",
+          "en": "church",
+          "tip": "Sounds like 'ay-gleez'."
+        },
+        {
+          "id": "u31-l3-w6",
+          "fr": "le jour où",
+          "en": "the day when",
+          "tip": "Le jour où je suis arrivé = the day I arrived."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u31-l3-s1",
+          "fr": "La ville où j'habite est belle.",
+          "en": "The town where I live is beautiful.",
+          "note": "u31-l3-n1"
+        },
+        {
+          "id": "u31-l3-s2",
+          "fr": "La rue où il habite est calme.",
+          "en": "The street where he lives is quiet.",
+          "note": "u31-l3-n1"
+        },
+        {
+          "id": "u31-l3-s3",
+          "fr": "Voici l'hôtel où nous dormons.",
+          "en": "Here is the hotel where we sleep.",
+          "note": "u31-l3-n1"
+        },
+        {
+          "id": "u31-l3-s4",
+          "fr": "La bibliothèque où je travaille est près d'ici.",
+          "en": "The library where I work is near here.",
+          "note": "u31-l3-n1"
+        },
+        {
+          "id": "u31-l3-s5",
+          "fr": "L'aéroport où on arrive est loin.",
+          "en": "The airport where we arrive is far.",
+          "note": "u31-l3-n1"
+        },
+        {
+          "id": "u31-l3-s6",
+          "fr": "Le jour où il pleuvait, j'étais triste.",
+          "en": "The day when it was raining, I was sad.",
+          "note": "u31-l3-n1"
+        },
+        {
+          "id": "u31-l3-s7",
+          "fr": "C'est l'église où nous allons.",
+          "en": "This is the church where we go.",
+          "note": "u31-l3-n1"
+        },
+        {
+          "id": "u31-l3-s8",
+          "fr": "Le pays où il habite est beau.",
+          "en": "The country where he lives is beautiful.",
+          "note": "u31-l3-n1"
+        },
+        {
+          "id": "u31-l3-s9",
+          "fr": "C'est le restaurant où on mange.",
+          "en": "This is the restaurant where we eat.",
+          "note": "u31-l3-n1"
+        },
+        {
+          "id": "u31-l3-s10",
+          "fr": "Voici la rue que je vois.",
+          "en": "Here is the street that I can see.",
+          "note": "u31-l3-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u31-l3-g1",
+          "prompt": "La ville ___ j'habite est belle.",
+          "en": "The town where I live is beautiful.",
+          "answer": "où",
+          "options": [
+            "où",
+            "ou",
+            "que"
+          ],
+          "why": "u31-l3-n1"
+        },
+        {
+          "id": "u31-l3-g2",
+          "prompt": "Voici l'hôtel ___ nous dormons.",
+          "en": "Here is the hotel where we sleep.",
+          "answer": "où",
+          "options": [
+            "où",
+            "que",
+            "qui"
+          ],
+          "why": "u31-l3-n1"
+        },
+        {
+          "id": "u31-l3-g3",
+          "prompt": "Voici la rue ___ je vois.",
+          "en": "Here is the street that I can see.",
+          "answer": "que",
+          "options": [
+            "que",
+            "où",
+            "qui"
+          ],
+          "why": "u31-l3-n2"
+        },
+        {
+          "id": "u31-l3-g4",
+          "prompt": "Le jour ___ il pleuvait, j'étais triste.",
+          "en": "The day when it was raining, I was sad.",
+          "answer": "où",
+          "options": [
+            "où",
+            "que",
+            "quand"
+          ],
+          "why": "u31-l3-n1"
+        },
+        {
+          "id": "u31-l3-g5",
+          "prompt": "C'est le restaurant ___ on mange.",
+          "en": "This is the restaurant where we eat.",
+          "answer": "où",
+          "options": [
+            "où",
+            "qui",
+            "que"
+          ],
+          "why": "u31-l3-n1"
+        }
+      ]
+    },
+    {
+      "id": "u31-l4",
+      "title": "Story: the house of my grandmother",
+      "goal": "Read a short story about a family house and a memory, and say what happened and what used to be.",
+      "notes": [
+        {
+          "id": "u31-l4-n1",
+          "title": "Telling a story: two past tenses",
+          "body": "Use the **passé composé** (*avoir* or *être* + past form) for what happened once: *elle **a construit***. Use the **imparfait** (Unit 23) for the scene and for what used to happen often: *nous **mangions***. In a story, set the scene with the imparfait, then tell the event with the passé composé.",
+          "examples": [
+            {
+              "fr": "Elle **a construit** la maison il y a longtemps.",
+              "en": "She built the house a long time ago."
+            },
+            {
+              "fr": "Le soir, nous **mangions** dans le jardin.",
+              "en": "In the evening, we used to eat in the garden."
+            },
+            {
+              "fr": "Ma grand-mère **était** très gentille.",
+              "en": "My grandmother was very kind."
+            }
+          ]
+        },
+        {
+          "id": "u31-l4-n2",
+          "title": "Qui, que, où together",
+          "body": "Three small words join two parts of a sentence. **Qui** is the one doing the action (*la femme **qui** court*). **Que** is the thing the action is done to (*la maison **que** j'aime*). **Où** is the place or time (*le grenier **où** je jouais*).",
+          "examples": [
+            {
+              "fr": "La femme **qui** court est ma sœur.",
+              "en": "The woman who is running is my sister."
+            },
+            {
+              "fr": "C'est la maison **que** j'aime le plus.",
+              "en": "It is the house I like the most."
+            },
+            {
+              "fr": "C'est le grenier **où** je jouais.",
+              "en": "This is the attic where I used to play."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u31-l4-w1",
+          "fr": "une grand-mère",
+          "en": "grandmother",
+          "tip": "Ma grand-mère = my grandmother. Plural: les grands-mères."
+        },
+        {
+          "id": "u31-l4-w2",
+          "fr": "un souvenir",
+          "en": "memory",
+          "tip": "C'est un bon souvenir = it is a good memory."
+        },
+        {
+          "id": "u31-l4-w3",
+          "fr": "un arbre",
+          "en": "tree",
+          "tip": "Un grand arbre = a big tree. Sounds like 'ar-br'."
+        },
+        {
+          "id": "u31-l4-w4",
+          "fr": "un grenier",
+          "en": "attic",
+          "tip": "The room under the roof of a house."
+        },
+        {
+          "id": "u31-l4-w5",
+          "fr": "construire",
+          "en": "to build",
+          "tip": "Il a construit la maison = he built the house."
+        },
+        {
+          "id": "u31-l4-w6",
+          "fr": "se souvenir de",
+          "en": "to remember",
+          "tip": "Je me souviens du jardin = I remember the garden."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u31-l4-s1",
+          "fr": "Voici la maison de ma grand-mère.",
+          "en": "Here is my grandmother's house."
+        },
+        {
+          "id": "u31-l4-s2",
+          "fr": "C'est une grande maison avec un jardin.",
+          "en": "It is a big house with a garden."
+        },
+        {
+          "id": "u31-l4-s3",
+          "fr": "Elle a construit la maison il y a longtemps.",
+          "en": "She built the house a long time ago.",
+          "note": "u31-l4-n1"
+        },
+        {
+          "id": "u31-l4-s4",
+          "fr": "Il y a un grand arbre devant la porte.",
+          "en": "There is a big tree in front of the door."
+        },
+        {
+          "id": "u31-l4-s5",
+          "fr": "C'est un très bon souvenir.",
+          "en": "It is a very good memory."
+        },
+        {
+          "id": "u31-l4-s6",
+          "fr": "C'est le grenier où je jouais.",
+          "en": "This is the attic where I used to play.",
+          "note": "u31-l4-n2"
+        },
+        {
+          "id": "u31-l4-s7",
+          "fr": "Je me souviens du jardin.",
+          "en": "I remember the garden."
+        },
+        {
+          "id": "u31-l4-s8",
+          "fr": "C'est la maison que j'aime le plus.",
+          "en": "It is the house I like the most.",
+          "note": "u31-l4-n2"
+        },
+        {
+          "id": "u31-l4-s9",
+          "fr": "Le soir, nous mangions dans le jardin.",
+          "en": "In the evening, we used to eat in the garden.",
+          "note": "u31-l4-n1"
+        },
+        {
+          "id": "u31-l4-s10",
+          "fr": "Ma grand-mère était très gentille.",
+          "en": "My grandmother was very kind.",
+          "note": "u31-l4-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u31-l4-g1",
+          "prompt": "La maison ___ ma grand-mère habite est belle.",
+          "en": "The house where my grandmother lives is beautiful.",
+          "answer": "où",
+          "options": [
+            "où",
+            "que",
+            "ou"
+          ],
+          "why": "u31-l4-n2"
+        },
+        {
+          "id": "u31-l4-g2",
+          "prompt": "Elle a ___ la maison il y a longtemps.",
+          "en": "She built the house a long time ago.",
+          "answer": "construit",
+          "options": [
+            "construit",
+            "construire",
+            "construis"
+          ],
+          "why": "u31-l4-n1"
+        },
+        {
+          "id": "u31-l4-g3",
+          "prompt": "C'est la maison ___ j'aime le plus.",
+          "en": "It is the house I like the most.",
+          "answer": "que",
+          "options": [
+            "que",
+            "où",
+            "qui"
+          ],
+          "why": "u31-l4-n2"
+        },
+        {
+          "id": "u31-l4-g4",
+          "prompt": "Le soir, nous ___ dans le jardin.",
+          "en": "In the evening, we used to eat in the garden.",
+          "answer": "mangions",
+          "options": [
+            "mangions",
+            "mangeons",
+            "mangeait"
+          ],
+          "why": "u31-l4-n1"
+        }
+      ]
+    }
+  ]
+}

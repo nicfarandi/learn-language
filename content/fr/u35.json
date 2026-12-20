@@ -1,0 +1,822 @@
+{
+  "id": "u35",
+  "number": 35,
+  "title": "The exam",
+  "summary": "Learn how the DELF A2 works in its four parts: listening, reading, writing and speaking. Each lesson gives the strategy that earns points and the set phrases to use.",
+  "canDo": [
+    "I can follow an exam recording, read the questions first and spot the key words.",
+    "I can read a notice, advert or email and say whether a statement is true, false or unknown, with a reason.",
+    "I can write a 60 to 80 word message or short story, with a clear opening, links and a closing.",
+    "I can answer questions about myself, talk for two minutes and handle a shop or booking role-play."
+  ],
+  "lessons": [
+    {
+      "id": "u35-l1",
+      "title": "Listening",
+      "goal": "I can follow an exam recording, read the questions first and spot the key words.",
+      "notes": [
+        {
+          "id": "u35-l1-n1",
+          "title": "The listening test",
+          "body": "The listening test has four exercises. Each one uses a short recording: an announcement, a message, a short radio item or a conversation. You hear every recording **twice**, so the second listen is your chance to check, not to start again.",
+          "examples": [
+            {
+              "fr": "Une annonce à la gare.",
+              "en": "An announcement at the station."
+            },
+            {
+              "fr": "Un message de Léa.",
+              "en": "A message from Léa."
+            },
+            {
+              "fr": "Le train part à huit heures.",
+              "en": "The train leaves at eight o'clock."
+            }
+          ]
+        },
+        {
+          "id": "u35-l1-n2",
+          "title": "Read first, listen for the key words",
+          "body": "Before the recording starts, read the questions and the answers. Find the question word, because it tells you what to listen for: **où** (where), **quand** (when), **à quelle heure** (what time) and **combien** (how much). The start of a recording often gives the place and the topic, so listen to it carefully.",
+          "examples": [
+            {
+              "fr": "À quelle heure part le train ?",
+              "en": "What time does the train leave?"
+            },
+            {
+              "fr": "Où est la gare ?",
+              "en": "Where is the station?"
+            },
+            {
+              "fr": "Quel est le sujet ?",
+              "en": "What is the topic?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u35-l1-w1",
+          "fr": "un enregistrement",
+          "en": "recording",
+          "tip": "Each recording is played twice in the exam."
+        },
+        {
+          "id": "u35-l1-w2",
+          "fr": "le début",
+          "en": "beginning",
+          "tip": "Au début means at the start."
+        },
+        {
+          "id": "u35-l1-w3",
+          "fr": "deux fois",
+          "en": "twice",
+          "tip": "Fois means time, as in une fois par semaine."
+        },
+        {
+          "id": "u35-l1-w4",
+          "fr": "un numéro",
+          "en": "number",
+          "tip": "Un numéro de téléphone is a phone number."
+        },
+        {
+          "id": "u35-l1-w5",
+          "fr": "un détail",
+          "en": "detail"
+        },
+        {
+          "id": "u35-l1-w6",
+          "fr": "le sujet",
+          "en": "topic"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u35-l1-s1",
+          "fr": "Lisez les questions d'abord.",
+          "en": "Read the questions first.",
+          "note": "u35-l1-n2"
+        },
+        {
+          "id": "u35-l1-s2",
+          "fr": "Vous écoutez deux fois.",
+          "en": "You listen twice.",
+          "note": "u35-l1-n1"
+        },
+        {
+          "id": "u35-l1-s3",
+          "fr": "Écoutez le début, s'il vous plaît.",
+          "en": "Listen to the beginning, please.",
+          "note": "u35-l1-n2"
+        },
+        {
+          "id": "u35-l1-s4",
+          "fr": "Le sujet, c'est la gare.",
+          "en": "The topic is the station.",
+          "note": "u35-l1-n2"
+        },
+        {
+          "id": "u35-l1-s5",
+          "fr": "Quel est le sujet ?",
+          "en": "What is the topic?",
+          "note": "u35-l1-n2"
+        },
+        {
+          "id": "u35-l1-s6",
+          "fr": "Le train part à huit heures.",
+          "en": "The train leaves at eight o'clock.",
+          "note": "u35-l1-n1"
+        },
+        {
+          "id": "u35-l1-s7",
+          "fr": "Il y a un petit détail.",
+          "en": "There is a small detail."
+        },
+        {
+          "id": "u35-l1-s8",
+          "fr": "Ce message est de Léa.",
+          "en": "This message is from Léa.",
+          "note": "u35-l1-n1"
+        },
+        {
+          "id": "u35-l1-s9",
+          "fr": "Choisissez la bonne réponse.",
+          "en": "Choose the right answer.",
+          "note": "u35-l1-n2"
+        },
+        {
+          "id": "u35-l1-s10",
+          "fr": "Un numéro de téléphone, s'il vous plaît.",
+          "en": "A phone number, please."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u35-l1-g1",
+          "prompt": "Le ___ de l'annonce, c'est le train.",
+          "en": "The topic of the announcement is the train.",
+          "answer": "sujet",
+          "options": [
+            "sujet",
+            "début"
+          ],
+          "why": "u35-l1-n2"
+        },
+        {
+          "id": "u35-l1-g2",
+          "prompt": "Vous écoutez ___ fois.",
+          "en": "You listen twice.",
+          "answer": "deux",
+          "options": [
+            "deux",
+            "deuxième"
+          ],
+          "why": "u35-l1-n1"
+        },
+        {
+          "id": "u35-l1-g3",
+          "prompt": "___ part le train ?",
+          "en": "What time does the train leave?",
+          "answer": "À quelle heure",
+          "options": [
+            "À quelle heure",
+            "Où"
+          ],
+          "why": "u35-l1-n2"
+        },
+        {
+          "id": "u35-l1-g4",
+          "prompt": "___ est la gare, monsieur ?",
+          "en": "Where is the station, sir?",
+          "answer": "Où",
+          "options": [
+            "Où",
+            "Quel"
+          ],
+          "why": "u35-l1-n2"
+        },
+        {
+          "id": "u35-l1-g5",
+          "prompt": "Écoutez la ___ de l'annonce.",
+          "en": "Listen to the end of the announcement.",
+          "answer": "fin",
+          "options": [
+            "fin",
+            "début"
+          ],
+          "why": "u35-l1-n2"
+        }
+      ]
+    },
+    {
+      "id": "u35-l2",
+      "title": "Reading",
+      "goal": "I can skim a notice, advert or email and answer true, false or justify.",
+      "notes": [
+        {
+          "id": "u35-l2-n1",
+          "title": "The documents you will read",
+          "body": "The reading test uses real documents: a sign or poster (*un panneau*, *une affiche*), an advert (*une publicité*), a message or email, a timetable (*un horaire*) and a short article (*un article*). On notices, **ouvert** means open and **fermé** means closed. Prices are in euros, so read every number carefully.",
+          "examples": [
+            {
+              "fr": "Le magasin est fermé le dimanche.",
+              "en": "The shop is closed on Sundays."
+            },
+            {
+              "fr": "Une publicité : un café à un euro.",
+              "en": "Advert: a coffee for one euro."
+            },
+            {
+              "fr": "Un horaire du train, madame.",
+              "en": "A train timetable, madam."
+            }
+          ]
+        },
+        {
+          "id": "u35-l2-n2",
+          "title": "Skim first, then find the answer",
+          "body": "Start by skimming (**parcourir**): read the title and the first line to see what the document is. For each question, find its key word in the text, because the answer is near it, often in other words. For **vrai ou faux**, answer **on ne sait pas** (we do not know) when the text does not say. For **justifiez**, copy the phrase from the text that proves your answer.",
+          "examples": [
+            {
+              "fr": "Vrai ou faux ?",
+              "en": "True or false?"
+            },
+            {
+              "fr": "Réponse : on ne sait pas.",
+              "en": "Answer: we don't know."
+            },
+            {
+              "fr": "Le texte dit : « fermé le dimanche ».",
+              "en": "The text says: 'closed on Sundays'."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u35-l2-w1",
+          "fr": "un panneau",
+          "en": "sign",
+          "tip": "Signs in shops, streets and stations."
+        },
+        {
+          "id": "u35-l2-w2",
+          "fr": "une affiche",
+          "en": "poster",
+          "tip": "A notice on a wall, often with a date or an event."
+        },
+        {
+          "id": "u35-l2-w3",
+          "fr": "une publicité",
+          "en": "advert",
+          "tip": "Short form: une pub."
+        },
+        {
+          "id": "u35-l2-w4",
+          "fr": "un article",
+          "en": "newspaper article"
+        },
+        {
+          "id": "u35-l2-w5",
+          "fr": "un texte",
+          "en": "text",
+          "tip": "Any written document you read in the exam."
+        },
+        {
+          "id": "u35-l2-w6",
+          "fr": "parcourir",
+          "en": "to skim",
+          "tip": "Read quickly to find the main idea."
+        },
+        {
+          "id": "u35-l2-w7",
+          "fr": "justifier",
+          "en": "to justify",
+          "tip": "Justifiez means justify (the polite form, as in the exam)."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u35-l2-s1",
+          "fr": "C'est une affiche, pas un article.",
+          "en": "It's a poster, not an article.",
+          "note": "u35-l2-n1"
+        },
+        {
+          "id": "u35-l2-s2",
+          "fr": "Parcourez le texte d'abord.",
+          "en": "Skim the text first.",
+          "note": "u35-l2-n2"
+        },
+        {
+          "id": "u35-l2-s3",
+          "fr": "Le magasin est fermé le dimanche.",
+          "en": "The shop is closed on Sundays.",
+          "note": "u35-l2-n1"
+        },
+        {
+          "id": "u35-l2-s4",
+          "fr": "Une publicité : un café à un euro.",
+          "en": "Advert: a coffee for one euro.",
+          "note": "u35-l2-n1"
+        },
+        {
+          "id": "u35-l2-s5",
+          "fr": "Vrai ou faux ? Répondez.",
+          "en": "True or false? Answer.",
+          "note": "u35-l2-n2"
+        },
+        {
+          "id": "u35-l2-s6",
+          "fr": "Justifiez avec le texte.",
+          "en": "Justify with the text.",
+          "note": "u35-l2-n2"
+        },
+        {
+          "id": "u35-l2-s7",
+          "fr": "Réponse : on ne sait pas.",
+          "en": "Answer: we don't know.",
+          "note": "u35-l2-n2"
+        },
+        {
+          "id": "u35-l2-s8",
+          "fr": "Le texte dit : « fermé le dimanche ».",
+          "en": "The text says: 'closed on Sundays'.",
+          "note": "u35-l2-n2"
+        },
+        {
+          "id": "u35-l2-s9",
+          "fr": "Une affiche : fête de la musique.",
+          "en": "Poster: music festival.",
+          "note": "u35-l2-n1"
+        },
+        {
+          "id": "u35-l2-s10",
+          "fr": "Voici l'horaire du train, madame.",
+          "en": "Here is the train timetable, madam.",
+          "note": "u35-l2-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u35-l2-g1",
+          "prompt": "Le magasin est ___ le dimanche.",
+          "en": "The shop is closed on Sundays.",
+          "answer": "fermé",
+          "options": [
+            "fermé",
+            "ouvert"
+          ],
+          "why": "u35-l2-n1"
+        },
+        {
+          "id": "u35-l2-g2",
+          "prompt": "Voici ___ du train, madame.",
+          "en": "Here is the train timetable, madam.",
+          "answer": "l'horaire",
+          "options": [
+            "l'horaire",
+            "l'affiche"
+          ],
+          "why": "u35-l2-n1"
+        },
+        {
+          "id": "u35-l2-g3",
+          "prompt": "Le ___ dit : « fermé le dimanche ».",
+          "en": "The text says: 'closed on Sundays'.",
+          "answer": "texte",
+          "options": [
+            "texte",
+            "panneau"
+          ],
+          "why": "u35-l2-n2"
+        },
+        {
+          "id": "u35-l2-g4",
+          "prompt": "Vrai ou ___ ?",
+          "en": "True or false?",
+          "answer": "faux",
+          "options": [
+            "faux",
+            "faut"
+          ],
+          "why": "u35-l2-n2"
+        },
+        {
+          "id": "u35-l2-g5",
+          "prompt": "Réponse : on ne ___ pas.",
+          "en": "Answer: we don't know.",
+          "answer": "sait",
+          "options": [
+            "sait",
+            "savons"
+          ],
+          "why": "u35-l2-n2"
+        }
+      ]
+    },
+    {
+      "id": "u35-l3",
+      "title": "Writing",
+      "goal": "I can write a 60 to 80 word friendly email or story, with openings, links and closings.",
+      "notes": [
+        {
+          "id": "u35-l3-n1",
+          "title": "Two tasks, 60 to 80 words",
+          "body": "Task 1 is a short message to someone you know: to invite, thank, apologise or ask. Task 2 tells a short story about something that happened, usually in the past. Write 60 to 80 words and count them. Plan three parts: an opening, the main news and a closing.",
+          "examples": [
+            {
+              "fr": "Salut Léa, ça va ?",
+              "en": "Hi Léa, how are you?"
+            },
+            {
+              "fr": "Hier, je suis allé au cinéma.",
+              "en": "Yesterday I went to the cinema."
+            },
+            {
+              "fr": "Je suis désolé, je suis en retard.",
+              "en": "I'm sorry, I'm late."
+            }
+          ]
+        },
+        {
+          "id": "u35-l3-n2",
+          "title": "Openings, links and closings",
+          "body": "Open with a greeting that fits the person: **salut** for a friend, or **cher** (for a man) and **chère** (for a woman) in a letter, like *content* and *contente*. Link your ideas with **d'abord** (first), **ensuite** (then) and **enfin** (finally), and with **mais** (but) or **donc** (so). Close with **bises** (kisses) or **amicalement** (best wishes) for a friend, and **cordialement** (kind regards) for a formal letter.",
+          "examples": [
+            {
+              "fr": "Chère Léa, merci de ton message.",
+              "en": "Dear Léa, thanks for your message."
+            },
+            {
+              "fr": "D'abord, j'ai mangé un croissant.",
+              "en": "First, I ate a croissant."
+            },
+            {
+              "fr": "Bises, à bientôt !",
+              "en": "Kisses, see you soon!"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u35-l3-w1",
+          "fr": "cher / chère",
+          "en": "dear",
+          "tip": "Starts a letter: Cher Paul (a man), Chère Léa (a woman). Cher can also mean expensive."
+        },
+        {
+          "id": "u35-l3-w2",
+          "fr": "bises",
+          "en": "kisses",
+          "tip": "A friendly goodbye, for people you know well."
+        },
+        {
+          "id": "u35-l3-w3",
+          "fr": "amicalement",
+          "en": "best wishes",
+          "tip": "A friendly closing, as in Bien amicalement."
+        },
+        {
+          "id": "u35-l3-w4",
+          "fr": "cordialement",
+          "en": "kind regards",
+          "tip": "A polite closing for a letter or a formal email."
+        },
+        {
+          "id": "u35-l3-w5",
+          "fr": "un peu",
+          "en": "a bit",
+          "tip": "Je suis un peu fatigué means I'm a bit tired."
+        },
+        {
+          "id": "u35-l3-w6",
+          "fr": "un mot",
+          "en": "short note",
+          "tip": "Un petit mot is a short note."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u35-l3-s1",
+          "fr": "Salut Léa, ça va ?",
+          "en": "Hi Léa, how are you?",
+          "note": "u35-l3-n2"
+        },
+        {
+          "id": "u35-l3-s2",
+          "fr": "Chère Léa, merci de ton message.",
+          "en": "Dear Léa, thanks for your message.",
+          "note": "u35-l3-n2"
+        },
+        {
+          "id": "u35-l3-s3",
+          "fr": "Je suis désolé, je suis en retard.",
+          "en": "I'm sorry, I'm late.",
+          "note": "u35-l3-n1"
+        },
+        {
+          "id": "u35-l3-s4",
+          "fr": "D'abord, j'ai mangé un croissant.",
+          "en": "First, I ate a croissant.",
+          "note": "u35-l3-n2"
+        },
+        {
+          "id": "u35-l3-s5",
+          "fr": "Ensuite, je suis allé au parc.",
+          "en": "Then I went to the park.",
+          "note": "u35-l3-n2"
+        },
+        {
+          "id": "u35-l3-s6",
+          "fr": "Enfin, je suis rentré à la maison.",
+          "en": "Finally, I went home.",
+          "note": "u35-l3-n2"
+        },
+        {
+          "id": "u35-l3-s7",
+          "fr": "Hier, je suis allé au cinéma.",
+          "en": "Yesterday I went to the cinema.",
+          "note": "u35-l3-n1"
+        },
+        {
+          "id": "u35-l3-s8",
+          "fr": "Bises, à bientôt !",
+          "en": "Kisses, see you soon!",
+          "note": "u35-l3-n2"
+        },
+        {
+          "id": "u35-l3-s9",
+          "fr": "Bien amicalement.",
+          "en": "Best wishes.",
+          "note": "u35-l3-n2"
+        },
+        {
+          "id": "u35-l3-s10",
+          "fr": "Je suis un peu fatigué.",
+          "en": "I'm a bit tired."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u35-l3-g1",
+          "prompt": "___ Léa, ça va ?",
+          "en": "Hi Léa, how are you? (to a friend)",
+          "answer": "Salut",
+          "options": [
+            "Salut",
+            "Cordialement"
+          ],
+          "why": "u35-l3-n2"
+        },
+        {
+          "id": "u35-l3-g2",
+          "prompt": "D'___, j'ai mangé un croissant.",
+          "en": "First, I ate a croissant.",
+          "answer": "abord",
+          "options": [
+            "abord",
+            "après"
+          ],
+          "why": "u35-l3-n2"
+        },
+        {
+          "id": "u35-l3-g3",
+          "prompt": "Je suis ___, je suis en retard.",
+          "en": "I'm sorry, I'm late.",
+          "answer": "désolé",
+          "options": [
+            "désolé",
+            "content"
+          ],
+          "why": "u35-l3-n1"
+        },
+        {
+          "id": "u35-l3-g4",
+          "prompt": "___ Léa, merci de ton message.",
+          "en": "Dear Léa, thanks for your message.",
+          "answer": "Chère",
+          "options": [
+            "Chère",
+            "Cher"
+          ],
+          "why": "u35-l3-n2"
+        },
+        {
+          "id": "u35-l3-g5",
+          "prompt": "Bises, à ___ !",
+          "en": "Kisses, see you soon!",
+          "answer": "bientôt",
+          "options": [
+            "bientôt",
+            "demain"
+          ],
+          "why": "u35-l3-n2"
+        }
+      ]
+    },
+    {
+      "id": "u35-l4",
+      "title": "Speaking",
+      "goal": "I can answer questions about myself, speak for two minutes and handle a role-play.",
+      "notes": [
+        {
+          "id": "u35-l4-n1",
+          "title": "The interview and the two-minute talk",
+          "body": "In the interview, the examiner asks about you: your name, studies or job, family, hobbies and daily life. Answer in a full sentence, then add a detail: say what you like and why. Useful phrases: **mon passe-temps, c'est…** (my hobby is…), **je m'intéresse à…** (I'm interested in…) and **ça dépend** (it depends). For the two-minute talk, plan three points: the topic, two ideas with an example, and a short ending.",
+          "examples": [
+            {
+              "fr": "Je me présente, je suis étudiant.",
+              "en": "Let me introduce myself, I'm a student."
+            },
+            {
+              "fr": "Mon passe-temps, c'est le sport.",
+              "en": "My hobby is sport."
+            },
+            {
+              "fr": "Je voudrais parler de mon voyage.",
+              "en": "I'd like to talk about my trip."
+            }
+          ]
+        },
+        {
+          "id": "u35-l4-n2",
+          "title": "Role-play: buy, book, ask",
+          "body": "In a role-play you have one goal: buy something, book a room or ask for information. Use polite phrases: **je voudrais** (I'd like), **je peux** (can I) and **pourriez-vous** (could you). If you miss something, ask **pourriez-vous répéter ?** (could you repeat?).",
+          "examples": [
+            {
+              "fr": "Je voudrais une chambre, s'il vous plaît.",
+              "en": "I'd like a room, please."
+            },
+            {
+              "fr": "Vous avez la monnaie, monsieur ?",
+              "en": "Do you have change, sir?"
+            },
+            {
+              "fr": "Je peux payer avec la carte ?",
+              "en": "Can I pay by card?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u35-l4-w1",
+          "fr": "un passe-temps",
+          "en": "hobby",
+          "tip": "Mon passe-temps, c'est le sport."
+        },
+        {
+          "id": "u35-l4-w2",
+          "fr": "parler de",
+          "en": "to talk about",
+          "tip": "Je voudrais parler de mon voyage."
+        },
+        {
+          "id": "u35-l4-w3",
+          "fr": "je m'intéresse à",
+          "en": "I'm interested in",
+          "tip": "Followed by a noun: je m'intéresse à la musique."
+        },
+        {
+          "id": "u35-l4-w4",
+          "fr": "ça dépend",
+          "en": "it depends",
+          "tip": "A useful answer when there is no simple yes or no."
+        },
+        {
+          "id": "u35-l4-w5",
+          "fr": "se présenter",
+          "en": "to introduce oneself",
+          "tip": "Je me présente means let me introduce myself."
+        },
+        {
+          "id": "u35-l4-w6",
+          "fr": "la monnaie",
+          "en": "change (coins)",
+          "tip": "Vous avez la monnaie ? means do you have change?"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u35-l4-s1",
+          "fr": "Je me présente, je suis étudiant.",
+          "en": "Let me introduce myself, I'm a student.",
+          "note": "u35-l4-n1"
+        },
+        {
+          "id": "u35-l4-s2",
+          "fr": "Mon passe-temps, c'est le sport.",
+          "en": "My hobby is sport.",
+          "note": "u35-l4-n1"
+        },
+        {
+          "id": "u35-l4-s3",
+          "fr": "Je m'intéresse à la musique.",
+          "en": "I'm interested in music.",
+          "note": "u35-l4-n1"
+        },
+        {
+          "id": "u35-l4-s4",
+          "fr": "Vous faites du sport ?",
+          "en": "Do you do any sport?",
+          "note": "u35-l4-n1"
+        },
+        {
+          "id": "u35-l4-s5",
+          "fr": "Ça dépend, Paul.",
+          "en": "It depends, Paul.",
+          "note": "u35-l4-n1"
+        },
+        {
+          "id": "u35-l4-s6",
+          "fr": "Je voudrais parler de mon voyage.",
+          "en": "I'd like to talk about my trip.",
+          "note": "u35-l4-n1"
+        },
+        {
+          "id": "u35-l4-s7",
+          "fr": "Je voudrais une chambre, s'il vous plaît.",
+          "en": "I'd like a room, please.",
+          "note": "u35-l4-n2"
+        },
+        {
+          "id": "u35-l4-s8",
+          "fr": "Pourriez-vous répéter, s'il vous plaît ?",
+          "en": "Could you repeat, please?",
+          "note": "u35-l4-n2"
+        },
+        {
+          "id": "u35-l4-s9",
+          "fr": "Vous avez la monnaie, monsieur ?",
+          "en": "Do you have change, sir?",
+          "note": "u35-l4-n2"
+        },
+        {
+          "id": "u35-l4-s10",
+          "fr": "Je peux payer avec la carte ?",
+          "en": "Can I pay by card?",
+          "note": "u35-l4-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u35-l4-g1",
+          "prompt": "Mon ___, c'est le sport.",
+          "en": "My hobby is sport.",
+          "answer": "passe-temps",
+          "options": [
+            "passe-temps",
+            "temps"
+          ],
+          "why": "u35-l4-n1"
+        },
+        {
+          "id": "u35-l4-g2",
+          "prompt": "Je ___ à la musique.",
+          "en": "I'm interested in music.",
+          "answer": "m'intéresse",
+          "options": [
+            "m'intéresse",
+            "m'appelle"
+          ],
+          "why": "u35-l4-n1"
+        },
+        {
+          "id": "u35-l4-g3",
+          "prompt": "___, Paul.",
+          "en": "It depends, Paul.",
+          "answer": "Ça dépend",
+          "options": [
+            "Ça dépend",
+            "Ça va"
+          ],
+          "why": "u35-l4-n1"
+        },
+        {
+          "id": "u35-l4-g4",
+          "prompt": "___ répéter, s'il vous plaît ?",
+          "en": "Could you repeat, please?",
+          "answer": "Pourriez-vous",
+          "options": [
+            "Pourriez-vous",
+            "Je voudrais"
+          ],
+          "why": "u35-l4-n2"
+        },
+        {
+          "id": "u35-l4-g5",
+          "prompt": "Je ___ payer avec la carte ?",
+          "en": "Can I pay by card?",
+          "answer": "peux",
+          "options": [
+            "peux",
+            "veux"
+          ],
+          "why": "u35-l4-n2"
+        }
+      ]
+    }
+  ]
+}

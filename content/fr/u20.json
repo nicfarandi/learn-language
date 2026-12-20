@@ -1,0 +1,877 @@
+{
+  "id": "u20",
+  "number": 20,
+  "title": "The past I: passé composé with avoir",
+  "summary": "Talk about finished actions with avoir and a past form, such as j'ai mangé, j'ai fini and j'ai vu. Learn the time words hier and la semaine dernière, and follow a short story about a weekend.",
+  "canDo": [
+    "Say what I did yesterday or last week, such as J'ai mangé une pomme and Hier soir, j'ai écouté de la musique.",
+    "Use -ir and -re verbs in the past, such as J'ai fini and J'ai attendu, and say déjà or pas encore.",
+    "Use irregular past forms such as j'ai fait, j'ai vu and j'ai écrit.",
+    "Follow a short story told in the past about my weekend."
+  ],
+  "lessons": [
+    {
+      "id": "u20-l1",
+      "title": "What I did",
+      "goal": "Say what I did yesterday or last week, using avoir and a past form such as j'ai mangé.",
+      "notes": [
+        {
+          "id": "u20-l1-n1",
+          "title": "Avoir plus a past form",
+          "body": "To talk about something finished, French uses **avoir** in the present (*j'ai*, *tu as*, *il a*, *nous avons*, *vous avez*, *ils ont*) plus a past form. For most **-er** verbs, drop **-er** and add **-é**: *manger* becomes *mangé*, *parler* becomes *parlé*. Together they make the *passé composé*, which means both *I ate* and *I have eaten*.",
+          "examples": [
+            {
+              "fr": "J'ai mangé une pomme, madame.",
+              "en": "I ate an apple, madam."
+            },
+            {
+              "fr": "Tu as parlé à Léa, Paul ?",
+              "en": "Did you talk to Léa, Paul?"
+            },
+            {
+              "fr": "Il a travaillé hier.",
+              "en": "He worked yesterday."
+            }
+          ]
+        },
+        {
+          "id": "u20-l1-n2",
+          "title": "Time words in the past",
+          "body": "Time words such as *hier* and *la semaine dernière* tell you when the action happened. They can go at the start of the sentence, with a comma after them, or at the end. *Hier soir* means *last night*, and *le week-end dernier* means *last weekend*.",
+          "examples": [
+            {
+              "fr": "Hier, j'ai regardé un film.",
+              "en": "Yesterday, I watched a film."
+            },
+            {
+              "fr": "J'ai parlé à Léa hier.",
+              "en": "I talked to Léa yesterday."
+            },
+            {
+              "fr": "La semaine dernière, nous avons travaillé.",
+              "en": "Last week, we worked."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u20-l1-w1",
+          "fr": "le passé composé",
+          "en": "past tense (I did)",
+          "tip": "J'ai mangé = I ate, or I have eaten."
+        },
+        {
+          "id": "u20-l1-w2",
+          "fr": "hier",
+          "en": "yesterday",
+          "tip": "Hier = yesterday. Il a travaillé hier = he worked yesterday."
+        },
+        {
+          "id": "u20-l1-w3",
+          "fr": "hier soir",
+          "en": "last night",
+          "tip": "Hier soir = last night, yesterday evening."
+        },
+        {
+          "id": "u20-l1-w4",
+          "fr": "la semaine dernière",
+          "en": "last week",
+          "tip": "La semaine dernière = last week."
+        },
+        {
+          "id": "u20-l1-w5",
+          "fr": "le week-end dernier",
+          "en": "last weekend",
+          "tip": "Le week-end dernier = last weekend."
+        },
+        {
+          "id": "u20-l1-w6",
+          "fr": "le cinéma",
+          "en": "cinema",
+          "tip": "Au cinéma = at the cinema."
+        },
+        {
+          "id": "u20-l1-w7",
+          "fr": "un film",
+          "en": "film",
+          "tip": "Un film = a film. Le film = the film."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u20-l1-s1",
+          "fr": "J'ai mangé une pomme, madame.",
+          "en": "I ate an apple, madam.",
+          "note": "u20-l1-n1"
+        },
+        {
+          "id": "u20-l1-s2",
+          "fr": "Tu as parlé à Léa, Paul ?",
+          "en": "Did you talk to Léa, Paul?",
+          "note": "u20-l1-n1"
+        },
+        {
+          "id": "u20-l1-s3",
+          "fr": "Il a travaillé hier.",
+          "en": "He worked yesterday.",
+          "note": "u20-l1-n1"
+        },
+        {
+          "id": "u20-l1-s4",
+          "fr": "Nous avons habité à Paris.",
+          "en": "We lived in Paris.",
+          "note": "u20-l1-n1"
+        },
+        {
+          "id": "u20-l1-s5",
+          "fr": "Hier soir, j'ai écouté de la musique.",
+          "en": "Last night, I listened to music.",
+          "note": "u20-l1-n2"
+        },
+        {
+          "id": "u20-l1-s6",
+          "fr": "J'ai regardé un film au cinéma.",
+          "en": "I watched a film at the cinema.",
+          "note": "u20-l1-n1"
+        },
+        {
+          "id": "u20-l1-s7",
+          "fr": "La semaine dernière, j'ai travaillé.",
+          "en": "Last week, I worked.",
+          "note": "u20-l1-n2"
+        },
+        {
+          "id": "u20-l1-s8",
+          "fr": "Le week-end dernier, vous avez aimé le film, madame ?",
+          "en": "Did you like the film last weekend, madam?",
+          "note": "u20-l1-n2"
+        },
+        {
+          "id": "u20-l1-s9",
+          "fr": "Ils ont joué au tennis, hier.",
+          "en": "They played tennis yesterday.",
+          "note": "u20-l1-n2"
+        },
+        {
+          "id": "u20-l1-s10",
+          "fr": "Vous avez acheté un pull, monsieur ?",
+          "en": "Did you buy a sweater, sir?",
+          "note": "u20-l1-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u20-l1-g1",
+          "prompt": "J'___ mangé une pomme, madame.",
+          "en": "I ate an apple, madam.",
+          "answer": "ai",
+          "options": [
+            "ai",
+            "suis"
+          ],
+          "why": "u20-l1-n1"
+        },
+        {
+          "id": "u20-l1-g2",
+          "prompt": "Tu ___ parlé à Léa, Paul ?",
+          "en": "Did you talk to Léa, Paul?",
+          "answer": "as",
+          "options": [
+            "as",
+            "es"
+          ],
+          "why": "u20-l1-n1"
+        },
+        {
+          "id": "u20-l1-g3",
+          "prompt": "Il ___ travaillé hier.",
+          "en": "He worked yesterday.",
+          "answer": "a",
+          "options": [
+            "a",
+            "est"
+          ],
+          "why": "u20-l1-n1"
+        },
+        {
+          "id": "u20-l1-g4",
+          "prompt": "Hier soir, j'ai ___ de la musique.",
+          "en": "Last night, I listened to music.",
+          "answer": "écouté",
+          "options": [
+            "écouté",
+            "écouter"
+          ],
+          "why": "u20-l1-n1"
+        },
+        {
+          "id": "u20-l1-g5",
+          "prompt": "Nous ___ habité à Paris.",
+          "en": "We lived in Paris.",
+          "answer": "avons",
+          "options": [
+            "avons",
+            "sommes"
+          ],
+          "why": "u20-l1-n1"
+        },
+        {
+          "id": "u20-l1-g6",
+          "prompt": "Vous ___ acheté un pull, monsieur ?",
+          "en": "Did you buy a sweater, sir?",
+          "answer": "avez",
+          "options": [
+            "avez",
+            "êtes"
+          ],
+          "why": "u20-l1-n1"
+        }
+      ]
+    },
+    {
+      "id": "u20-l2",
+      "title": "-ir and -re in the past",
+      "goal": "Say what I finished, waited for, sold and heard, and say whether I have done something yet.",
+      "notes": [
+        {
+          "id": "u20-l2-n1",
+          "title": "-ir becomes -i, -re becomes -u",
+          "body": "For **-ir** verbs, drop **-ir** and add **-i**: *finir* becomes *fini*, *choisir* becomes *choisi*. For **-re** verbs, drop **-re** and add **-u**: *attendre* becomes *attendu*, *vendre* becomes *vendu*, *répondre* becomes *répondu*, *entendre* becomes *entendu*. The helper is still **avoir**, so the pattern is the same as in the last lesson: *j'ai fini*, *j'ai attendu*.",
+          "examples": [
+            {
+              "fr": "J'ai fini mon café, madame.",
+              "en": "I finished my coffee, madam."
+            },
+            {
+              "fr": "Tu as vendu ta voiture, Paul ?",
+              "en": "Did you sell your car, Paul?"
+            },
+            {
+              "fr": "Nous avons entendu le bruit.",
+              "en": "We heard the noise."
+            }
+          ]
+        },
+        {
+          "id": "u20-l2-n2",
+          "title": "Déjà and pas encore",
+          "body": "**Déjà** means *already*, and **pas encore** means *not yet*. Both go between the helper and the past form: *tu as déjà mangé*. In a question, *déjà* asks whether something has already happened. A short answer is *Non, pas encore*.",
+          "examples": [
+            {
+              "fr": "Tu as déjà mangé, Paul ?",
+              "en": "Have you already eaten, Paul?"
+            },
+            {
+              "fr": "Il a déjà répondu.",
+              "en": "He has already answered."
+            },
+            {
+              "fr": "Non, pas encore.",
+              "en": "No, not yet."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u20-l2-w1",
+          "fr": "j'ai fini",
+          "en": "I finished",
+          "tip": "Finir becomes fini. J'ai fini = I finished."
+        },
+        {
+          "id": "u20-l2-w2",
+          "fr": "j'ai attendu",
+          "en": "I waited",
+          "tip": "Attendre becomes attendu. Ils ont attendu = they waited."
+        },
+        {
+          "id": "u20-l2-w3",
+          "fr": "j'ai vendu",
+          "en": "I sold",
+          "tip": "Vendre becomes vendu. J'ai vendu mon vélo = I sold my bike."
+        },
+        {
+          "id": "u20-l2-w4",
+          "fr": "j'ai répondu",
+          "en": "I answered",
+          "tip": "Répondre becomes répondu. Il a répondu à Léa = he answered Léa."
+        },
+        {
+          "id": "u20-l2-w5",
+          "fr": "j'ai entendu",
+          "en": "I heard",
+          "tip": "Entendre becomes entendu. Nous avons entendu = we heard."
+        },
+        {
+          "id": "u20-l2-w6",
+          "fr": "déjà",
+          "en": "already",
+          "tip": "Tu as déjà mangé ? = Have you already eaten?"
+        },
+        {
+          "id": "u20-l2-w7",
+          "fr": "pas encore",
+          "en": "not yet",
+          "tip": "Non, pas encore = No, not yet."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u20-l2-s1",
+          "fr": "J'ai fini mon café, madame.",
+          "en": "I finished my coffee, madam.",
+          "note": "u20-l2-n1"
+        },
+        {
+          "id": "u20-l2-s2",
+          "fr": "J'ai attendu le bus, monsieur.",
+          "en": "I waited for the bus, sir.",
+          "note": "u20-l2-n1"
+        },
+        {
+          "id": "u20-l2-s3",
+          "fr": "Tu as vendu ta voiture, Paul ?",
+          "en": "Did you sell your car, Paul?",
+          "note": "u20-l2-n1"
+        },
+        {
+          "id": "u20-l2-s4",
+          "fr": "Il a répondu à Léa.",
+          "en": "He answered Léa.",
+          "note": "u20-l2-n1"
+        },
+        {
+          "id": "u20-l2-s5",
+          "fr": "Nous avons entendu le bruit.",
+          "en": "We heard the noise.",
+          "note": "u20-l2-n1"
+        },
+        {
+          "id": "u20-l2-s6",
+          "fr": "Vous avez déjà fini, madame ?",
+          "en": "Have you already finished, madam?",
+          "note": "u20-l2-n2"
+        },
+        {
+          "id": "u20-l2-s7",
+          "fr": "Tu as déjà mangé, Paul ?",
+          "en": "Have you already eaten, Paul?",
+          "note": "u20-l2-n2"
+        },
+        {
+          "id": "u20-l2-s8",
+          "fr": "Non, pas encore.",
+          "en": "No, not yet.",
+          "note": "u20-l2-n2"
+        },
+        {
+          "id": "u20-l2-s9",
+          "fr": "Ils ont attendu le train.",
+          "en": "They waited for the train.",
+          "note": "u20-l2-n2"
+        },
+        {
+          "id": "u20-l2-s10",
+          "fr": "J'ai déjà vendu mon vélo.",
+          "en": "I have already sold my bike.",
+          "note": "u20-l2-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u20-l2-g1",
+          "prompt": "Tu as ___ ta voiture, Paul ?",
+          "en": "Did you sell your car, Paul?",
+          "answer": "vendu",
+          "options": [
+            "vendu",
+            "vends"
+          ],
+          "why": "u20-l2-n1"
+        },
+        {
+          "id": "u20-l2-g2",
+          "prompt": "J'ai ___ le bus, monsieur.",
+          "en": "I waited for the bus, sir.",
+          "answer": "attendu",
+          "options": [
+            "attendu",
+            "attendre"
+          ],
+          "why": "u20-l2-n1"
+        },
+        {
+          "id": "u20-l2-g3",
+          "prompt": "Il a ___ à Léa.",
+          "en": "He answered Léa.",
+          "answer": "répondu",
+          "options": [
+            "répondu",
+            "répond"
+          ],
+          "why": "u20-l2-n1"
+        },
+        {
+          "id": "u20-l2-g4",
+          "prompt": "Vous avez ___ fini, madame ?",
+          "en": "Have you already finished, madam?",
+          "answer": "déjà",
+          "options": [
+            "déjà",
+            "pas encore"
+          ],
+          "why": "u20-l2-n2"
+        },
+        {
+          "id": "u20-l2-g5",
+          "prompt": "Non, ___ encore.",
+          "en": "No, not yet.",
+          "answer": "pas",
+          "options": [
+            "pas",
+            "déjà"
+          ],
+          "why": "u20-l2-n2"
+        },
+        {
+          "id": "u20-l2-g6",
+          "prompt": "Nous avons ___ le bruit.",
+          "en": "We heard the noise.",
+          "answer": "entendu",
+          "options": [
+            "entendu",
+            "entendons"
+          ],
+          "why": "u20-l2-n1"
+        }
+      ]
+    },
+    {
+      "id": "u20-l3",
+      "title": "Irregular past forms",
+      "goal": "Use the irregular past forms such as fait, pris, vu, écrit and lu for common verbs.",
+      "notes": [
+        {
+          "id": "u20-l3-n1",
+          "title": "Irregular past forms to learn",
+          "body": "Some verbs do not follow the **-é**, **-i** or **-u** pattern, so learn each one as a pair with its past form: *faire* becomes *fait*, *prendre* becomes *pris*, *boire* becomes *bu*, *dire* becomes *dit*, *mettre* becomes *mis*, *voir* becomes *vu*. They still take **avoir**: *j'ai fait*, *nous avons pris*, *j'ai bu*. The verbs *avoir* and *être* are irregular too: *j'ai eu* (I had), *j'ai été* (I have been).",
+          "examples": [
+            {
+              "fr": "J'ai fait les courses, monsieur.",
+              "en": "I did the shopping, sir."
+            },
+            {
+              "fr": "Nous avons pris le train.",
+              "en": "We took the train."
+            },
+            {
+              "fr": "Vous avez eu faim, madame ?",
+              "en": "Were you hungry, madam?"
+            }
+          ]
+        },
+        {
+          "id": "u20-l3-n2",
+          "title": "Voir, écrire and lire",
+          "body": "**Voir** (to see), **écrire** (to write) and **lire** (to read) are irregular in the present too, but in the past you only need their past forms: *vu*, *écrit* and *lu*. Learn them as pairs with **avoir**: *j'ai vu*, *j'ai écrit*, *j'ai lu*.",
+          "examples": [
+            {
+              "fr": "Tu as écrit une lettre, Paul ?",
+              "en": "Did you write a letter, Paul?"
+            },
+            {
+              "fr": "Il a lu le journal.",
+              "en": "He read the newspaper."
+            },
+            {
+              "fr": "Nous avons vu le film.",
+              "en": "We saw the film."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u20-l3-w1",
+          "fr": "voir",
+          "en": "to see",
+          "tip": "J'ai vu = I saw. Vu = seen."
+        },
+        {
+          "id": "u20-l3-w2",
+          "fr": "écrire",
+          "en": "to write",
+          "tip": "J'ai écrit = I wrote. Écrit = written."
+        },
+        {
+          "id": "u20-l3-w3",
+          "fr": "lire",
+          "en": "to read",
+          "tip": "J'ai lu = I read. Lu = read."
+        },
+        {
+          "id": "u20-l3-w4",
+          "fr": "une lettre",
+          "en": "letter",
+          "tip": "Une lettre = a letter, on paper or by post."
+        },
+        {
+          "id": "u20-l3-w5",
+          "fr": "un message",
+          "en": "message",
+          "tip": "Un message = a message, such as a text."
+        },
+        {
+          "id": "u20-l3-w6",
+          "fr": "un journal",
+          "en": "newspaper",
+          "tip": "Un journal = a newspaper."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u20-l3-s1",
+          "fr": "J'ai vu un film, madame.",
+          "en": "I saw a film, madam.",
+          "note": "u20-l3-n1"
+        },
+        {
+          "id": "u20-l3-s2",
+          "fr": "Tu as écrit une lettre, Paul ?",
+          "en": "Did you write a letter, Paul?",
+          "note": "u20-l3-n2"
+        },
+        {
+          "id": "u20-l3-s3",
+          "fr": "J'ai fait les courses, monsieur.",
+          "en": "I did the shopping, sir.",
+          "note": "u20-l3-n1"
+        },
+        {
+          "id": "u20-l3-s4",
+          "fr": "Nous avons pris le train.",
+          "en": "We took the train.",
+          "note": "u20-l3-n1"
+        },
+        {
+          "id": "u20-l3-s5",
+          "fr": "Il a lu le journal.",
+          "en": "He read the newspaper.",
+          "note": "u20-l3-n2"
+        },
+        {
+          "id": "u20-l3-s6",
+          "fr": "J'ai bu un café, madame.",
+          "en": "I drank a coffee, madam.",
+          "note": "u20-l3-n1"
+        },
+        {
+          "id": "u20-l3-s7",
+          "fr": "Elle a écrit un message.",
+          "en": "She wrote a message.",
+          "note": "u20-l3-n2"
+        },
+        {
+          "id": "u20-l3-s8",
+          "fr": "Vous avez eu faim, madame ?",
+          "en": "Were you hungry, madam?",
+          "note": "u20-l3-n1"
+        },
+        {
+          "id": "u20-l3-s9",
+          "fr": "Il a dit bonjour, monsieur.",
+          "en": "He said hello, sir.",
+          "note": "u20-l3-n1"
+        },
+        {
+          "id": "u20-l3-s10",
+          "fr": "Nous avons mis le lait dans le café.",
+          "en": "We put the milk in the coffee.",
+          "note": "u20-l3-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u20-l3-g1",
+          "prompt": "J'ai ___ un film, madame.",
+          "en": "I saw a film, madam.",
+          "answer": "vu",
+          "options": [
+            "vu",
+            "voir"
+          ],
+          "why": "u20-l3-n1"
+        },
+        {
+          "id": "u20-l3-g2",
+          "prompt": "Tu as ___ une lettre, Paul ?",
+          "en": "Did you write a letter, Paul?",
+          "answer": "écrit",
+          "options": [
+            "écrit",
+            "écris"
+          ],
+          "why": "u20-l3-n2"
+        },
+        {
+          "id": "u20-l3-g3",
+          "prompt": "J'ai ___ les courses, monsieur.",
+          "en": "I did the shopping, sir.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "fais"
+          ],
+          "why": "u20-l3-n1"
+        },
+        {
+          "id": "u20-l3-g4",
+          "prompt": "Nous avons ___ le train.",
+          "en": "We took the train.",
+          "answer": "pris",
+          "options": [
+            "pris",
+            "prenons"
+          ],
+          "why": "u20-l3-n1"
+        },
+        {
+          "id": "u20-l3-g5",
+          "prompt": "Il a ___ le journal.",
+          "en": "He read the newspaper.",
+          "answer": "lu",
+          "options": [
+            "lu",
+            "lis"
+          ],
+          "why": "u20-l3-n2"
+        },
+        {
+          "id": "u20-l3-g6",
+          "prompt": "Vous avez ___ faim, madame ?",
+          "en": "Were you hungry, madam?",
+          "answer": "eu",
+          "options": [
+            "eu",
+            "été"
+          ],
+          "why": "u20-l3-n1"
+        }
+      ]
+    },
+    {
+      "id": "u20-l4",
+      "title": "Story: my weekend",
+      "goal": "Follow a short story about a weekend told in the past, line by line, and answer on its verbs.",
+      "notes": [
+        {
+          "id": "u20-l4-n1",
+          "title": "A story in the past",
+          "body": "This story is told in the *passé composé*, the same tense as the last three lessons: **avoir** plus a past form. Each line describes one finished action. Read the line, find the past form, then tap the words you do not know.",
+          "examples": [
+            {
+              "fr": "Samedi, j'ai fait les courses.",
+              "en": "On Saturday, I did the shopping."
+            },
+            {
+              "fr": "J'ai acheté du pain et des fruits.",
+              "en": "I bought bread and fruit."
+            },
+            {
+              "fr": "Ma sœur a écouté de la musique.",
+              "en": "My sister listened to music."
+            }
+          ]
+        },
+        {
+          "id": "u20-l4-n2",
+          "title": "Time words at the start",
+          "body": "A time word at the start of a line says when it happened. *Samedi* means *on Saturday*, one particular day. *Le samedi* means *on Saturdays*, every week. Put a comma after the time word: *Samedi soir, j'ai vu un film.*",
+          "examples": [
+            {
+              "fr": "Dimanche matin, j'ai écrit une lettre à mon ami.",
+              "en": "On Sunday morning, I wrote a letter to my friend."
+            },
+            {
+              "fr": "Le samedi, je fais les courses.",
+              "en": "On Saturdays, I do the shopping."
+            },
+            {
+              "fr": "Le soir, j'ai mangé avec ma sœur.",
+              "en": "In the evening, I ate with my sister."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u20-l4-w1",
+          "fr": "le week-end",
+          "en": "weekend",
+          "tip": "Le week-end a été très bien = the weekend was very good."
+        },
+        {
+          "id": "u20-l4-w2",
+          "fr": "samedi",
+          "en": "Saturday",
+          "tip": "Samedi = on Saturday, one particular day."
+        },
+        {
+          "id": "u20-l4-w3",
+          "fr": "dimanche",
+          "en": "Sunday",
+          "tip": "Dimanche matin = Sunday morning."
+        },
+        {
+          "id": "u20-l4-w4",
+          "fr": "j'ai acheté",
+          "en": "I bought",
+          "tip": "Acheter becomes acheté."
+        },
+        {
+          "id": "u20-l4-w5",
+          "fr": "j'ai lu",
+          "en": "I read",
+          "tip": "Lire becomes lu."
+        },
+        {
+          "id": "u20-l4-w6",
+          "fr": "avec",
+          "en": "with",
+          "tip": "Avec ma sœur = with my sister."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u20-l4-s1",
+          "fr": "Samedi, j'ai fait les courses.",
+          "en": "On Saturday, I did the shopping.",
+          "note": "u20-l4-n1"
+        },
+        {
+          "id": "u20-l4-s2",
+          "fr": "J'ai acheté du pain et des fruits.",
+          "en": "I bought bread and fruit.",
+          "note": "u20-l4-n1"
+        },
+        {
+          "id": "u20-l4-s3",
+          "fr": "Samedi soir, j'ai vu un film.",
+          "en": "On Saturday evening, I saw a film.",
+          "note": "u20-l4-n2"
+        },
+        {
+          "id": "u20-l4-s4",
+          "fr": "Dimanche matin, j'ai écrit une lettre à mon ami.",
+          "en": "On Sunday morning, I wrote a letter to my friend.",
+          "note": "u20-l4-n2"
+        },
+        {
+          "id": "u20-l4-s5",
+          "fr": "L'après-midi, j'ai lu un livre.",
+          "en": "In the afternoon, I read a book.",
+          "note": "u20-l4-n2"
+        },
+        {
+          "id": "u20-l4-s6",
+          "fr": "Le soir, j'ai mangé avec ma sœur.",
+          "en": "In the evening, I ate with my sister.",
+          "note": "u20-l4-n2"
+        },
+        {
+          "id": "u20-l4-s7",
+          "fr": "Ma sœur a écouté de la musique.",
+          "en": "My sister listened to music.",
+          "note": "u20-l4-n1"
+        },
+        {
+          "id": "u20-l4-s8",
+          "fr": "Nous avons pris le bus.",
+          "en": "We took the bus.",
+          "note": "u20-l4-n1"
+        },
+        {
+          "id": "u20-l4-s9",
+          "fr": "Le week-end a été très bien.",
+          "en": "The weekend was very good.",
+          "note": "u20-l4-n1"
+        },
+        {
+          "id": "u20-l4-s10",
+          "fr": "Et toi, Léa, tu as fait les courses ?",
+          "en": "And you, Léa, did you do the shopping?"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u20-l4-g1",
+          "prompt": "Samedi, j'ai ___ les courses.",
+          "en": "On Saturday, I did the shopping.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "fais"
+          ],
+          "why": "u20-l4-n1"
+        },
+        {
+          "id": "u20-l4-g2",
+          "prompt": "J'ai ___ du pain et des fruits.",
+          "en": "I bought bread and fruit.",
+          "answer": "acheté",
+          "options": [
+            "acheté",
+            "achète"
+          ],
+          "why": "u20-l4-n1"
+        },
+        {
+          "id": "u20-l4-g3",
+          "prompt": "L'après-midi, j'ai ___ un livre.",
+          "en": "In the afternoon, I read a book.",
+          "answer": "lu",
+          "options": [
+            "lu",
+            "lis"
+          ],
+          "why": "u20-l4-n1"
+        },
+        {
+          "id": "u20-l4-g4",
+          "prompt": "___ soir, j'ai vu un film.",
+          "en": "On Saturday evening, I saw a film.",
+          "answer": "Samedi",
+          "options": [
+            "Samedi",
+            "Le samedi"
+          ],
+          "why": "u20-l4-n2"
+        },
+        {
+          "id": "u20-l4-g5",
+          "prompt": "Ma sœur a ___ de la musique.",
+          "en": "My sister listened to music.",
+          "answer": "écouté",
+          "options": [
+            "écouté",
+            "écoute"
+          ],
+          "why": "u20-l4-n1"
+        },
+        {
+          "id": "u20-l4-g6",
+          "prompt": "Le week-end a ___ très bien.",
+          "en": "The weekend was very good.",
+          "answer": "été",
+          "options": [
+            "été",
+            "eu"
+          ],
+          "why": "u20-l4-n1"
+        }
+      ]
+    }
+  ]
+}

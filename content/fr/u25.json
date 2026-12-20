@@ -1,0 +1,810 @@
+{
+  "id": "u25",
+  "number": 25,
+  "title": "Him, her, it (object pronouns)",
+  "summary": "Replace a thing or a person with le, la, les, lui, leur, me, te, nous or vous. These words go in front of the verb.",
+  "canDo": [
+    "I can say 'it' and 'them' for things I already named, using le, la and les.",
+    "I can say 'to him', 'to her' and 'to them' with lui and leur, after verbs like téléphoner à.",
+    "I can say 'me', 'you' and 'us' with a verb, for example Tu m'aides ?",
+    "I can read a short story about a gift and understand which word replaces what."
+  ],
+  "lessons": [
+    {
+      "id": "u25-l1",
+      "title": "It and them",
+      "goal": "Replace a thing or a person you already named with le, la or les.",
+      "notes": [
+        {
+          "id": "u25-l1-n1",
+          "title": "Le, la, les = it, him, her, them",
+          "body": "Use **le** (masculine), **la** (feminine) or **les** (plural) to replace a thing or a person you already named. Before a vowel, **le** and **la** become **l'**. The word goes **before** the verb. In English it can be *it*, *him*, *her* or *them*.",
+          "examples": [
+            {
+              "fr": "Tu cherches la clé ? — Oui, je **la** cherche.",
+              "en": "Are you looking for the key? — Yes, I'm looking for it."
+            },
+            {
+              "fr": "Tu aimes Paul ? — Oui, je **l'**aime bien.",
+              "en": "Do you like Paul? — Yes, I like him."
+            },
+            {
+              "fr": "Tu prends les clés ? — Oui, je **les** prends.",
+              "en": "Are you taking the keys? — Yes, I'm taking them."
+            }
+          ]
+        },
+        {
+          "id": "u25-l1-n2",
+          "title": "With two verbs, go in front of the second verb",
+          "body": "When one verb is followed by a second verb (*je **veux**, je **peux**, je **dois***), put the pronoun in front of the **second** verb, in its basic form. It is the same place as *je veux **manger***.",
+          "examples": [
+            {
+              "fr": "Je peux **le** prendre.",
+              "en": "I can take it."
+            },
+            {
+              "fr": "Il doit **la** fermer.",
+              "en": "He must close it."
+            },
+            {
+              "fr": "Je veux **les** acheter.",
+              "en": "I want to buy them."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u25-l1-w1",
+          "fr": "chercher",
+          "en": "to look for",
+          "tip": "Je cherche… = I'm looking for…"
+        },
+        {
+          "id": "u25-l1-w2",
+          "fr": "fermer",
+          "en": "to close",
+          "tip": "The opposite of ouvrir (to open)."
+        },
+        {
+          "id": "u25-l1-w3",
+          "fr": "inviter",
+          "en": "to invite"
+        },
+        {
+          "id": "u25-l1-w4",
+          "fr": "préparer",
+          "en": "to prepare",
+          "tip": "Also used for getting a meal ready."
+        },
+        {
+          "id": "u25-l1-w5",
+          "fr": "oublier",
+          "en": "to forget"
+        },
+        {
+          "id": "u25-l1-w6",
+          "fr": "perdre",
+          "en": "to lose",
+          "tip": "Je perds, il perd, nous perdons."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u25-l1-s1",
+          "fr": "Je le cherche.",
+          "en": "I'm looking for it.",
+          "note": "u25-l1-n1"
+        },
+        {
+          "id": "u25-l1-s2",
+          "fr": "Je la ferme.",
+          "en": "I'm closing it.",
+          "note": "u25-l1-n1"
+        },
+        {
+          "id": "u25-l1-s3",
+          "fr": "Tu les oublies ?",
+          "en": "Are you forgetting them?",
+          "note": "u25-l1-n1"
+        },
+        {
+          "id": "u25-l1-s4",
+          "fr": "Je l'invite demain.",
+          "en": "I'm inviting him tomorrow.",
+          "note": "u25-l1-n1"
+        },
+        {
+          "id": "u25-l1-s5",
+          "fr": "Elle le perd souvent.",
+          "en": "She often loses it.",
+          "note": "u25-l1-n1"
+        },
+        {
+          "id": "u25-l1-s6",
+          "fr": "Je veux les préparer.",
+          "en": "I want to prepare them.",
+          "note": "u25-l1-n2"
+        },
+        {
+          "id": "u25-l1-s7",
+          "fr": "Tu peux la chercher ?",
+          "en": "Can you look for it?",
+          "note": "u25-l1-n2"
+        },
+        {
+          "id": "u25-l1-s8",
+          "fr": "Je ne le perds pas.",
+          "en": "I don't lose it.",
+          "note": "u25-l1-n1"
+        },
+        {
+          "id": "u25-l1-s9",
+          "fr": "Je ne les oublie jamais.",
+          "en": "I never forget them.",
+          "note": "u25-l1-n1"
+        },
+        {
+          "id": "u25-l1-s10",
+          "fr": "Il doit la fermer.",
+          "en": "He must close it.",
+          "note": "u25-l1-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u25-l1-g1",
+          "prompt": "Tu as les clés ? Oui, je ___ prends.",
+          "en": "Do you have the keys? Yes, I'm taking them.",
+          "answer": "les",
+          "options": [
+            "les",
+            "le",
+            "lui"
+          ],
+          "why": "u25-l1-n1"
+        },
+        {
+          "id": "u25-l1-g2",
+          "prompt": "Où est ma clé ? Je ___ cherche.",
+          "en": "Where is my key? I'm looking for it.",
+          "answer": "la",
+          "options": [
+            "la",
+            "lui",
+            "les"
+          ],
+          "why": "u25-l1-n1"
+        },
+        {
+          "id": "u25-l1-g3",
+          "prompt": "Tu aimes Paul ? Oui, je ___ aime bien.",
+          "en": "Do you like Paul? Yes, I like him.",
+          "answer": "l'",
+          "options": [
+            "l'",
+            "les",
+            "leur"
+          ],
+          "why": "u25-l1-n1"
+        },
+        {
+          "id": "u25-l1-g4",
+          "prompt": "La porte est ouverte. Je dois ___ fermer.",
+          "en": "The door is open. I must close it.",
+          "answer": "la",
+          "options": [
+            "la",
+            "lui",
+            "leur"
+          ],
+          "why": "u25-l1-n2"
+        },
+        {
+          "id": "u25-l1-g5",
+          "prompt": "Mon stylo est bleu. Je ne ___ perds pas.",
+          "en": "My pen is blue. I don't lose it.",
+          "answer": "le",
+          "options": [
+            "le",
+            "lui",
+            "leur"
+          ],
+          "why": "u25-l1-n1"
+        }
+      ]
+    },
+    {
+      "id": "u25-l2",
+      "title": "To him, to her, to them",
+      "goal": "Say who you talk to, give to or ask, using lui and leur.",
+      "notes": [
+        {
+          "id": "u25-l2-n1",
+          "title": "Lui and leur = to him, to her, to them",
+          "body": "**Lui** means *to him* or *to her*. **Leur** means *to them*. Like le, la and les, they go **before** the verb. Use them for a person after **à**: *parler à Paul* becomes *lui parler*.",
+          "examples": [
+            {
+              "fr": "Il **lui** écrit souvent.",
+              "en": "He often writes to her."
+            },
+            {
+              "fr": "Nous **leur** disons bonjour.",
+              "en": "We say hello to them."
+            },
+            {
+              "fr": "Tu **leur** donnes un livre ?",
+              "en": "Are you giving them a book?"
+            }
+          ]
+        },
+        {
+          "id": "u25-l2-n2",
+          "title": "Verbs that take à before a person",
+          "body": "Some verbs need **à** before the person: **téléphoner à**, **demander à**, **donner à**, **montrer à**, **dire à**, **répondre à**. The pronoun replaces **à + person**, so the **à** disappears: *je téléphone à Léa* becomes *je **lui** téléphone*. If there is also a thing, it stays after the verb: *je **lui** donne le livre*.",
+          "examples": [
+            {
+              "fr": "Je demande à mes parents. → Je **leur** demande.",
+              "en": "I ask my parents. → I ask them."
+            },
+            {
+              "fr": "Tu **lui** donnes le livre ?",
+              "en": "Are you giving her the book?"
+            },
+            {
+              "fr": "Je **lui** montre le stylo.",
+              "en": "I'm showing him the pen."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u25-l2-w1",
+          "fr": "lui",
+          "en": "to him, to her",
+          "tip": "Before the verb: Je lui parle."
+        },
+        {
+          "id": "u25-l2-w2",
+          "fr": "leur",
+          "en": "to them",
+          "tip": "Never changes. Leur is not the same as leurs (their)."
+        },
+        {
+          "id": "u25-l2-w3",
+          "fr": "donner",
+          "en": "to give"
+        },
+        {
+          "id": "u25-l2-w4",
+          "fr": "téléphoner à",
+          "en": "to phone (someone)",
+          "tip": "Always with à before the person."
+        },
+        {
+          "id": "u25-l2-w5",
+          "fr": "demander à",
+          "en": "to ask (someone)",
+          "tip": "Demander à Paul = to ask Paul."
+        },
+        {
+          "id": "u25-l2-w6",
+          "fr": "montrer",
+          "en": "to show"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u25-l2-s1",
+          "fr": "Je lui parle souvent.",
+          "en": "I often talk to him.",
+          "note": "u25-l2-n1"
+        },
+        {
+          "id": "u25-l2-s2",
+          "fr": "Tu leur téléphones ce soir ?",
+          "en": "Are you phoning them tonight?",
+          "note": "u25-l2-n2"
+        },
+        {
+          "id": "u25-l2-s3",
+          "fr": "Il lui donne un livre.",
+          "en": "He gives her a book.",
+          "note": "u25-l2-n1"
+        },
+        {
+          "id": "u25-l2-s4",
+          "fr": "Je leur montre mes livres.",
+          "en": "I'm showing them my books.",
+          "note": "u25-l2-n2"
+        },
+        {
+          "id": "u25-l2-s5",
+          "fr": "Nous lui demandons l'heure.",
+          "en": "We ask him the time.",
+          "note": "u25-l2-n2"
+        },
+        {
+          "id": "u25-l2-s6",
+          "fr": "Tu lui demandes un stylo ?",
+          "en": "Are you asking him for a pen?",
+          "note": "u25-l2-n2"
+        },
+        {
+          "id": "u25-l2-s7",
+          "fr": "Je ne leur réponds pas.",
+          "en": "I don't answer them.",
+          "note": "u25-l2-n2"
+        },
+        {
+          "id": "u25-l2-s8",
+          "fr": "Elle leur dit bonjour.",
+          "en": "She says hello to them.",
+          "note": "u25-l2-n2"
+        },
+        {
+          "id": "u25-l2-s9",
+          "fr": "Je lui donne mon sac.",
+          "en": "I'm giving him my bag.",
+          "note": "u25-l2-n2"
+        },
+        {
+          "id": "u25-l2-s10",
+          "fr": "Tu lui téléphones demain ?",
+          "en": "Are you phoning him tomorrow?",
+          "note": "u25-l2-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u25-l2-g1",
+          "prompt": "Marc est mon ami. Je ___ parle souvent.",
+          "en": "Marc is my friend. I often talk to him.",
+          "answer": "lui",
+          "options": [
+            "lui",
+            "leur",
+            "les"
+          ],
+          "why": "u25-l2-n1"
+        },
+        {
+          "id": "u25-l2-g2",
+          "prompt": "Mes parents sont à Paris. Je ___ téléphone ce soir.",
+          "en": "My parents are in Paris. I'm phoning them tonight.",
+          "answer": "leur",
+          "options": [
+            "leur",
+            "lui",
+            "vous"
+          ],
+          "why": "u25-l2-n2"
+        },
+        {
+          "id": "u25-l2-g3",
+          "prompt": "Paul a un livre. Tu ___ demandes le livre ?",
+          "en": "Paul has a book. Are you asking him for the book?",
+          "answer": "lui",
+          "options": [
+            "lui",
+            "leur",
+            "le"
+          ],
+          "why": "u25-l2-n2"
+        },
+        {
+          "id": "u25-l2-g4",
+          "prompt": "Les enfants ont faim. Je ___ donne du pain.",
+          "en": "The children are hungry. I'm giving them some bread.",
+          "answer": "leur",
+          "options": [
+            "leur",
+            "lui",
+            "nous"
+          ],
+          "why": "u25-l2-n2"
+        },
+        {
+          "id": "u25-l2-g5",
+          "prompt": "Voilà Marc. Je ___ dis bonjour.",
+          "en": "Here's Marc. I say hello to him.",
+          "answer": "lui",
+          "options": [
+            "lui",
+            "leur",
+            "vous"
+          ],
+          "why": "u25-l2-n2"
+        }
+      ]
+    },
+    {
+      "id": "u25-l3",
+      "title": "Me, you, us",
+      "goal": "Say me, you and us in front of a verb, for people.",
+      "notes": [
+        {
+          "id": "u25-l3-n1",
+          "title": "Me, te, nous, vous = me, you, us, you",
+          "body": "For people, use **me** (me), **te** (you, to a friend), **nous** (us) or **vous** (you, polite or more than one person). Like the others, they go **before** the verb. Use **te** with a friend and **vous** with a stranger.",
+          "examples": [
+            {
+              "fr": "Ils **nous** attendent.",
+              "en": "They are waiting for us."
+            },
+            {
+              "fr": "Je **te** remercie.",
+              "en": "I thank you. (to a friend)"
+            },
+            {
+              "fr": "Je **vous** présente Marc.",
+              "en": "I'd like to introduce you to Marc. (polite)"
+            }
+          ]
+        },
+        {
+          "id": "u25-l3-n2",
+          "title": "M' and t' before a vowel, and with two verbs",
+          "body": "Before a vowel, **me** and **te** become **m'** and **t'**, just like **le** and **la** become **l'**. With two verbs, the pronoun goes in front of the second verb: *je peux **te** téléphoner*.",
+          "examples": [
+            {
+              "fr": "Il **m'**appelle ce soir.",
+              "en": "He's calling me tonight."
+            },
+            {
+              "fr": "Je veux **t'**aider.",
+              "en": "I want to help you."
+            },
+            {
+              "fr": "Je peux **te** rencontrer demain.",
+              "en": "I can meet you tomorrow."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u25-l3-w1",
+          "fr": "appeler",
+          "en": "to call",
+          "tip": "Tu appelles, il appelle (double l)."
+        },
+        {
+          "id": "u25-l3-w2",
+          "fr": "rencontrer",
+          "en": "to meet",
+          "tip": "For a first meeting or running into someone."
+        },
+        {
+          "id": "u25-l3-w3",
+          "fr": "remercier",
+          "en": "to thank"
+        },
+        {
+          "id": "u25-l3-w4",
+          "fr": "présenter",
+          "en": "to introduce",
+          "tip": "Je vous présente… = Let me introduce…"
+        },
+        {
+          "id": "u25-l3-w5",
+          "fr": "accompagner",
+          "en": "to go with",
+          "tip": "To walk or travel with someone."
+        },
+        {
+          "id": "u25-l3-w6",
+          "fr": "quitter",
+          "en": "to leave",
+          "tip": "Leave a person or a place."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u25-l3-s1",
+          "fr": "Tu m'aides ?",
+          "en": "Can you help me?",
+          "note": "u25-l3-n2"
+        },
+        {
+          "id": "u25-l3-s2",
+          "fr": "Je te remercie, Léa.",
+          "en": "I thank you, Léa.",
+          "note": "u25-l3-n1"
+        },
+        {
+          "id": "u25-l3-s3",
+          "fr": "Nous vous attendons, madame.",
+          "en": "We are waiting for you, madam.",
+          "note": "u25-l3-n1"
+        },
+        {
+          "id": "u25-l3-s4",
+          "fr": "Je vous présente mon ami Marc.",
+          "en": "I'd like to introduce you to my friend Marc.",
+          "note": "u25-l3-n1"
+        },
+        {
+          "id": "u25-l3-s5",
+          "fr": "Il m'appelle ce soir.",
+          "en": "He's calling me tonight.",
+          "note": "u25-l3-n2"
+        },
+        {
+          "id": "u25-l3-s6",
+          "fr": "Tu nous quittes déjà ?",
+          "en": "Are you leaving us already?",
+          "note": "u25-l3-n1"
+        },
+        {
+          "id": "u25-l3-s7",
+          "fr": "Je peux te téléphoner ce soir.",
+          "en": "I can phone you tonight.",
+          "note": "u25-l3-n2"
+        },
+        {
+          "id": "u25-l3-s8",
+          "fr": "Tu veux nous accompagner ?",
+          "en": "Do you want to come with us?",
+          "note": "u25-l3-n2"
+        },
+        {
+          "id": "u25-l3-s9",
+          "fr": "Tu m'attends au café ?",
+          "en": "Are you waiting for me at the café?",
+          "note": "u25-l3-n1"
+        },
+        {
+          "id": "u25-l3-s10",
+          "fr": "Je t'accompagne à la gare.",
+          "en": "I'm going with you to the station.",
+          "note": "u25-l3-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u25-l3-g1",
+          "prompt": "Tu ___ aides ?",
+          "en": "Can you help me?",
+          "answer": "m'",
+          "options": [
+            "m'",
+            "te",
+            "nous"
+          ],
+          "why": "u25-l3-n2"
+        },
+        {
+          "id": "u25-l3-g2",
+          "prompt": "Il ___ appelle ce soir.",
+          "en": "He's calling me tonight.",
+          "answer": "m'",
+          "options": [
+            "m'",
+            "te",
+            "vous"
+          ],
+          "why": "u25-l3-n2"
+        },
+        {
+          "id": "u25-l3-g3",
+          "prompt": "Bonjour, madame. Je ___ présente mon ami.",
+          "en": "Hello, madam. Let me introduce my friend to you.",
+          "answer": "vous",
+          "options": [
+            "vous",
+            "te",
+            "nous"
+          ],
+          "why": "u25-l3-n1"
+        },
+        {
+          "id": "u25-l3-g4",
+          "prompt": "Merci, Marc ! Je ___ remercie.",
+          "en": "Thanks, Marc! I thank you. (Marc is a friend.)",
+          "answer": "te",
+          "options": [
+            "te",
+            "vous",
+            "nous"
+          ],
+          "why": "u25-l3-n1"
+        },
+        {
+          "id": "u25-l3-g5",
+          "prompt": "Bonjour, madame. Nous ___ attendons.",
+          "en": "Hello, madam. We're waiting for you.",
+          "answer": "vous",
+          "options": [
+            "vous",
+            "nous",
+            "te"
+          ],
+          "why": "u25-l3-n1"
+        }
+      ]
+    },
+    {
+      "id": "u25-l4",
+      "title": "Le cadeau (story)",
+      "goal": "Read and understand a short story about a birthday gift, using the pronouns in it.",
+      "notes": [
+        {
+          "id": "u25-l4-n1",
+          "title": "Which pronoun? A recap",
+          "body": "Choose the pronoun by what it replaces. A **thing**, or a **person** with no **à**, takes **le, la, les** (*it, him, her, them*). A **person after à** takes **lui** (to him, to her) or **leur** (to them). All of them go **before** the verb.",
+          "examples": [
+            {
+              "fr": "Je **l'**ouvre.",
+              "en": "I open it."
+            },
+            {
+              "fr": "Il **lui** donne un livre.",
+              "en": "He gives her a book."
+            },
+            {
+              "fr": "Je **leur** dis bonjour.",
+              "en": "I say hello to them."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u25-l4-w1",
+          "fr": "le cadeau",
+          "en": "gift, present",
+          "tip": "Un cadeau = a gift."
+        },
+        {
+          "id": "u25-l4-w2",
+          "fr": "l'anniversaire",
+          "en": "birthday",
+          "tip": "Masculine: un anniversaire."
+        },
+        {
+          "id": "u25-l4-w3",
+          "fr": "la surprise",
+          "en": "surprise"
+        },
+        {
+          "id": "u25-l4-w4",
+          "fr": "la fleur",
+          "en": "flower"
+        },
+        {
+          "id": "u25-l4-w5",
+          "fr": "joli(e)",
+          "en": "pretty",
+          "tip": "Joli goes before or after the noun: une jolie fleur."
+        },
+        {
+          "id": "u25-l4-w6",
+          "fr": "heureux(se)",
+          "en": "happy"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u25-l4-s1",
+          "fr": "C'est l'anniversaire de Léa aujourd'hui.",
+          "en": "It's Léa's birthday today."
+        },
+        {
+          "id": "u25-l4-s2",
+          "fr": "Marc a un petit cadeau.",
+          "en": "Marc has a small gift."
+        },
+        {
+          "id": "u25-l4-s3",
+          "fr": "Il le donne à Léa.",
+          "en": "He gives it to Léa.",
+          "note": "u25-l4-n1"
+        },
+        {
+          "id": "u25-l4-s4",
+          "fr": "Léa l'ouvre : c'est une fleur !",
+          "en": "Léa opens it: it's a flower!",
+          "note": "u25-l4-n1"
+        },
+        {
+          "id": "u25-l4-s5",
+          "fr": "La fleur est très jolie.",
+          "en": "The flower is very pretty."
+        },
+        {
+          "id": "u25-l4-s6",
+          "fr": "Elle est heureuse.",
+          "en": "She is happy."
+        },
+        {
+          "id": "u25-l4-s7",
+          "fr": "Léa lui dit merci.",
+          "en": "Léa says thank you to him.",
+          "note": "u25-l4-n1"
+        },
+        {
+          "id": "u25-l4-s8",
+          "fr": "Marc lui répond : « De rien ! »",
+          "en": "Marc answers her: \"You're welcome!\"",
+          "note": "u25-l4-n1"
+        },
+        {
+          "id": "u25-l4-s9",
+          "fr": "Tu aimes la surprise, Léa ?",
+          "en": "Do you like the surprise, Léa?"
+        },
+        {
+          "id": "u25-l4-s10",
+          "fr": "Léa la prend et la regarde.",
+          "en": "Léa takes it and looks at it.",
+          "note": "u25-l4-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u25-l4-g1",
+          "prompt": "Marc a un cadeau. Il ___ donne à Léa.",
+          "en": "He gives it to Léa.",
+          "answer": "le",
+          "options": [
+            "le",
+            "lui",
+            "leur"
+          ],
+          "why": "u25-l4-n1"
+        },
+        {
+          "id": "u25-l4-g2",
+          "prompt": "Marc a une fleur. Léa ___ prend.",
+          "en": "Léa takes it.",
+          "answer": "la",
+          "options": [
+            "la",
+            "lui",
+            "leur"
+          ],
+          "why": "u25-l4-n1"
+        },
+        {
+          "id": "u25-l4-g3",
+          "prompt": "Marc parle à Léa. Il ___ dit bonjour.",
+          "en": "He says hello to her.",
+          "answer": "lui",
+          "options": [
+            "lui",
+            "le",
+            "leur"
+          ],
+          "why": "u25-l4-n1"
+        },
+        {
+          "id": "u25-l4-g4",
+          "prompt": "Le cadeau est très joli. Je ___ regarde.",
+          "en": "The gift is very pretty. I'm looking at it.",
+          "answer": "le",
+          "options": [
+            "le",
+            "lui",
+            "leur"
+          ],
+          "why": "u25-l4-n1"
+        },
+        {
+          "id": "u25-l4-g5",
+          "prompt": "Mes amis ont faim. Je ___ donne du pain.",
+          "en": "My friends are hungry. I'm giving them some bread.",
+          "answer": "leur",
+          "options": [
+            "leur",
+            "lui",
+            "nous"
+          ],
+          "why": "u25-l4-n1"
+        }
+      ]
+    }
+  ]
+}

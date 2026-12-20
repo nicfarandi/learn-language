@@ -1,0 +1,814 @@
+{
+  "id": "u30",
+  "number": 30,
+  "title": "Asking and advising",
+  "summary": "Give instructions with the command form, ask politely with pourriez-vous and j'aimerais, and give advice with tu devrais and il vaut mieux.",
+  "canDo": [
+    "I can give simple instructions to a friend or to someone polite, for example Tournez à gauche, s'il vous plaît.",
+    "I can ask for things and for help politely, for example Pourriez-vous répéter, s'il vous plaît ?",
+    "I can say what I would like, and give advice, for example J'aimerais un café or Tu devrais dormir.",
+    "I can read a short story about a visit to the doctor, and say what happened and what the doctor said."
+  ],
+  "lessons": [
+    {
+      "id": "u30-l1",
+      "title": "Commands",
+      "goal": "Give instructions to a friend or to someone polite, and say Let's eat!",
+      "notes": [
+        {
+          "id": "u30-l1-n1",
+          "title": "Commands: no subject word",
+          "body": "A command has no subject word (*je, tu, vous, nous*). Use the verb with the subject taken away. With **tu** (a friend), drop the **-s**: *tu écoutes* becomes **Écoute !** With **vous** (polite, or more than one person), keep the **-ez**: *vous écoutez* becomes **Écoutez !** The same goes for -re and -ir verbs: *vous attendez* becomes **Attendez !**",
+          "examples": [
+            {
+              "fr": "**Écoute**, Léa !",
+              "en": "Listen, Léa! (to a friend)"
+            },
+            {
+              "fr": "**Regardez** la carte, monsieur.",
+              "en": "Look at the map, sir. (polite)"
+            },
+            {
+              "fr": "**Venez** à la maison ce soir.",
+              "en": "Come to the house tonight. (polite)"
+            }
+          ]
+        },
+        {
+          "id": "u30-l1-n2",
+          "title": "Let's and don't",
+          "body": "**Let's** is the **nous** form without *nous*: *nous mangeons* becomes **Mangeons !** To say **don't**, put **ne … pas** around the verb: *Ne mange pas !* to a friend, *N'attendez pas !* to someone polite. Before a vowel, *ne* becomes *n'*.",
+          "examples": [
+            {
+              "fr": "**Mangeons** ensemble !",
+              "en": "Let's eat together!"
+            },
+            {
+              "fr": "**Ne mange pas** le pain !",
+              "en": "Don't eat the bread! (to a friend)"
+            },
+            {
+              "fr": "**N'attendez pas**, madame.",
+              "en": "Don't wait, madam. (polite)"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u30-l1-w1",
+          "fr": "ouvrez",
+          "en": "open (polite)",
+          "tip": "Ouvrez la fenêtre = open the window. Friend: ouvre."
+        },
+        {
+          "id": "u30-l1-w2",
+          "fr": "fermez",
+          "en": "close (polite)",
+          "tip": "Fermez la porte = close the door. Friend: ferme."
+        },
+        {
+          "id": "u30-l1-w3",
+          "fr": "tournez",
+          "en": "turn (polite)",
+          "tip": "Tournez à gauche = turn left."
+        },
+        {
+          "id": "u30-l1-w4",
+          "fr": "continuez",
+          "en": "keep going (polite)",
+          "tip": "Continuez tout droit = keep going straight on."
+        },
+        {
+          "id": "u30-l1-w5",
+          "fr": "arrêtez-vous",
+          "en": "stop (polite)",
+          "tip": "Arrêtez-vous ici = stop here."
+        },
+        {
+          "id": "u30-l1-w6",
+          "fr": "asseyez-vous",
+          "en": "sit down (polite)",
+          "tip": "Asseyez-vous, madame = sit down, madam."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u30-l1-s1",
+          "fr": "Ouvrez la fenêtre, s'il vous plaît.",
+          "en": "Open the window, please.",
+          "note": "u30-l1-n1"
+        },
+        {
+          "id": "u30-l1-s2",
+          "fr": "Asseyez-vous, madame.",
+          "en": "Sit down, madam."
+        },
+        {
+          "id": "u30-l1-s3",
+          "fr": "Arrêtez-vous ici, monsieur.",
+          "en": "Stop here, sir.",
+          "note": "u30-l1-n1"
+        },
+        {
+          "id": "u30-l1-s4",
+          "fr": "Tournez à gauche.",
+          "en": "Turn left.",
+          "note": "u30-l1-n1"
+        },
+        {
+          "id": "u30-l1-s5",
+          "fr": "Continuez tout droit.",
+          "en": "Keep going straight on.",
+          "note": "u30-l1-n1"
+        },
+        {
+          "id": "u30-l1-s6",
+          "fr": "Fermez la porte, madame.",
+          "en": "Close the door, madam.",
+          "note": "u30-l1-n1"
+        },
+        {
+          "id": "u30-l1-s7",
+          "fr": "Écoute bien, Paul !",
+          "en": "Listen carefully, Paul! (to a friend)",
+          "note": "u30-l1-n1"
+        },
+        {
+          "id": "u30-l1-s8",
+          "fr": "Mangez les légumes.",
+          "en": "Eat the vegetables.",
+          "note": "u30-l1-n1"
+        },
+        {
+          "id": "u30-l1-s9",
+          "fr": "Ne mange pas le pain !",
+          "en": "Don't eat the bread!",
+          "note": "u30-l1-n2"
+        },
+        {
+          "id": "u30-l1-s10",
+          "fr": "Mangeons ensemble !",
+          "en": "Let's eat together!",
+          "note": "u30-l1-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u30-l1-g1",
+          "prompt": "___ la fenêtre, s'il vous plaît.",
+          "en": "Open the window, please. (polite)",
+          "answer": "Ouvrez",
+          "options": [
+            "Ouvrez",
+            "Ouvre",
+            "Ouvrons"
+          ],
+          "why": "u30-l1-n1"
+        },
+        {
+          "id": "u30-l1-g2",
+          "prompt": "___ à gauche, monsieur.",
+          "en": "Turn left, sir. (polite)",
+          "answer": "Tournez",
+          "options": [
+            "Tournez",
+            "Tournes",
+            "Tournons"
+          ],
+          "why": "u30-l1-n1"
+        },
+        {
+          "id": "u30-l1-g3",
+          "prompt": "___ tout droit, Léa.",
+          "en": "Keep going straight on, Léa. (to a friend)",
+          "answer": "Continue",
+          "options": [
+            "Continue",
+            "Continuez",
+            "Continuons"
+          ],
+          "why": "u30-l1-n1"
+        },
+        {
+          "id": "u30-l1-g4",
+          "prompt": "Ne ___ pas le pain !",
+          "en": "Don't eat the bread! (to a friend)",
+          "answer": "mange",
+          "options": [
+            "mange",
+            "mangez",
+            "mangeons"
+          ],
+          "why": "u30-l1-n2"
+        },
+        {
+          "id": "u30-l1-g5",
+          "prompt": "___ ensemble !",
+          "en": "Let's eat together!",
+          "answer": "Mangeons",
+          "options": [
+            "Mangeons",
+            "Mangez",
+            "Mangent"
+          ],
+          "why": "u30-l1-n2"
+        }
+      ]
+    },
+    {
+      "id": "u30-l2",
+      "title": "Polite requests",
+      "goal": "Ask for things and for help politely, and say what you would like.",
+      "notes": [
+        {
+          "id": "u30-l2-n1",
+          "title": "Could and would: polite forms",
+          "body": "The polite forms use the **conditional**, the 'would' form. Take the future stem and add the endings **-ais, -ais, -ait, -ions, -iez, -aient**: *aimer* becomes *j'aimerais*, and *pouvoir* becomes *pourriez*. These are much politer than *je veux* (I want).",
+          "examples": [
+            {
+              "fr": "**Pourriez-vous** répéter, s'il vous plaît ?",
+              "en": "Could you repeat, please?"
+            },
+            {
+              "fr": "**J'aimerais** un café, s'il vous plaît.",
+              "en": "I would like a coffee, please."
+            },
+            {
+              "fr": "**Tu pourrais** m'aider ?",
+              "en": "Could you help me? (to a friend)"
+            }
+          ]
+        },
+        {
+          "id": "u30-l2-n2",
+          "title": "Ce serait possible de: very polite",
+          "body": "For a very polite request, say *ce serait possible de* + a verb: *would it be possible to…*. *Ce serait* is the conditional of **être** (*it would be*). To agree, say **volontiers** (gladly).",
+          "examples": [
+            {
+              "fr": "**Ce serait possible de** venir demain ?",
+              "en": "Would it be possible to come tomorrow?"
+            },
+            {
+              "fr": "**Ce serait possible de** rester ici ?",
+              "en": "Would it be possible to stay here?"
+            },
+            {
+              "fr": "Oui, **volontiers**, madame.",
+              "en": "Yes, gladly, madam."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u30-l2-w1",
+          "fr": "pourriez-vous",
+          "en": "could you (polite)",
+          "tip": "Pourriez-vous m'aider ? = could you help me?"
+        },
+        {
+          "id": "u30-l2-w2",
+          "fr": "j'aimerais",
+          "en": "I would like",
+          "tip": "Polite. Je voudrais means the same."
+        },
+        {
+          "id": "u30-l2-w3",
+          "fr": "ce serait possible de",
+          "en": "would it be possible to",
+          "tip": "Followed by a verb in the basic form."
+        },
+        {
+          "id": "u30-l2-w4",
+          "fr": "répéter",
+          "en": "to repeat",
+          "tip": "Pourriez-vous répéter ? = could you say that again?"
+        },
+        {
+          "id": "u30-l2-w5",
+          "fr": "lentement",
+          "en": "slowly",
+          "tip": "Parlez lentement = speak slowly."
+        },
+        {
+          "id": "u30-l2-w6",
+          "fr": "volontiers",
+          "en": "gladly",
+          "tip": "Oui, volontiers = yes, gladly."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u30-l2-s1",
+          "fr": "Pourriez-vous répéter, s'il vous plaît ?",
+          "en": "Could you repeat, please?",
+          "note": "u30-l2-n1"
+        },
+        {
+          "id": "u30-l2-s2",
+          "fr": "Pourriez-vous parler lentement ?",
+          "en": "Could you speak slowly?",
+          "note": "u30-l2-n1"
+        },
+        {
+          "id": "u30-l2-s3",
+          "fr": "Tu pourrais m'aider ?",
+          "en": "Could you help me? (to a friend)",
+          "note": "u30-l2-n1"
+        },
+        {
+          "id": "u30-l2-s4",
+          "fr": "J'aimerais un café, s'il vous plaît.",
+          "en": "I would like a coffee, please.",
+          "note": "u30-l2-n1"
+        },
+        {
+          "id": "u30-l2-s5",
+          "fr": "J'aimerais aller au parc.",
+          "en": "I would like to go to the park.",
+          "note": "u30-l2-n1"
+        },
+        {
+          "id": "u30-l2-s6",
+          "fr": "Ce serait possible de venir demain ?",
+          "en": "Would it be possible to come tomorrow?",
+          "note": "u30-l2-n2"
+        },
+        {
+          "id": "u30-l2-s7",
+          "fr": "Ce serait possible de rester ici ?",
+          "en": "Would it be possible to stay here?",
+          "note": "u30-l2-n2"
+        },
+        {
+          "id": "u30-l2-s8",
+          "fr": "Oui, volontiers, madame.",
+          "en": "Yes, gladly, madam.",
+          "note": "u30-l2-n2"
+        },
+        {
+          "id": "u30-l2-s9",
+          "fr": "Pourriez-vous m'aider, monsieur ?",
+          "en": "Could you help me, sir?",
+          "note": "u30-l2-n1"
+        },
+        {
+          "id": "u30-l2-s10",
+          "fr": "Je voudrais une tasse de thé.",
+          "en": "I would like a cup of tea."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u30-l2-g1",
+          "prompt": "___ répéter, s'il vous plaît ?",
+          "en": "Could you repeat, please?",
+          "answer": "Pourriez-vous",
+          "options": [
+            "Pourriez-vous",
+            "Pourrez-vous",
+            "Pourriez"
+          ],
+          "why": "u30-l2-n1"
+        },
+        {
+          "id": "u30-l2-g2",
+          "prompt": "J'___ un café, s'il vous plaît.",
+          "en": "I would like a coffee, please.",
+          "answer": "aimerais",
+          "options": [
+            "aimerais",
+            "aime",
+            "aimer"
+          ],
+          "why": "u30-l2-n1"
+        },
+        {
+          "id": "u30-l2-g3",
+          "prompt": "Ce ___ possible de venir demain ?",
+          "en": "Would it be possible to come tomorrow?",
+          "answer": "serait",
+          "options": [
+            "serait",
+            "est",
+            "sera"
+          ],
+          "why": "u30-l2-n2"
+        },
+        {
+          "id": "u30-l2-g4",
+          "prompt": "Tu ___ m'aider ?",
+          "en": "Could you help me? (to a friend)",
+          "answer": "pourrais",
+          "options": [
+            "pourrais",
+            "pourrait",
+            "pourrons"
+          ],
+          "why": "u30-l2-n1"
+        }
+      ]
+    },
+    {
+      "id": "u30-l3",
+      "title": "Advice",
+      "goal": "Give advice with should and it is better to.",
+      "notes": [
+        {
+          "id": "u30-l3-n1",
+          "title": "Should: devoir in the conditional",
+          "body": "**Devoir** (must) means **should** when it is in the conditional. Use the stem **devr-** with the endings **-ais, -ais, -ait, -ions, -iez, -aient**: *je devrais, tu devrais, il devrait, vous devriez*. The verb after it stays in the basic form: *tu devrais **dormir***.",
+          "examples": [
+            {
+              "fr": "Tu **devrais** dormir.",
+              "en": "You should sleep. (to a friend)"
+            },
+            {
+              "fr": "Vous **devriez** voir un médecin.",
+              "en": "You should see a doctor. (polite)"
+            },
+            {
+              "fr": "Il **devrait** rester au lit.",
+              "en": "He should stay in bed."
+            }
+          ]
+        },
+        {
+          "id": "u30-l3-n2",
+          "title": "Il vaut mieux: it is better to",
+          "body": "**Il vaut mieux** means *it is better to*. It is followed by a verb in the basic form. Put **ne … pas** around that verb to say *better not to*. *Mieux* (better) is the word from Unit 28.",
+          "examples": [
+            {
+              "fr": "**Il vaut mieux** partir tôt.",
+              "en": "It is better to leave early."
+            },
+            {
+              "fr": "**Il vaut mieux** boire de l'eau.",
+              "en": "It is better to drink water."
+            },
+            {
+              "fr": "**Il vaut mieux ne pas** manger trop.",
+              "en": "It is better not to eat too much."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u30-l3-w1",
+          "fr": "tu devrais",
+          "en": "you should",
+          "tip": "To a friend. Tu devrais partir = you should leave."
+        },
+        {
+          "id": "u30-l3-w2",
+          "fr": "vous devriez",
+          "en": "you should (polite)",
+          "tip": "Vous devriez rester = you should stay."
+        },
+        {
+          "id": "u30-l3-w3",
+          "fr": "il vaut mieux",
+          "en": "it is better to",
+          "tip": "Il vaut mieux attendre = it is better to wait."
+        },
+        {
+          "id": "u30-l3-w4",
+          "fr": "un conseil",
+          "en": "piece of advice",
+          "tip": "C'est un bon conseil = that's good advice."
+        },
+        {
+          "id": "u30-l3-w5",
+          "fr": "conseiller",
+          "en": "to advise",
+          "tip": "Je vous conseille de… = I advise you to…"
+        },
+        {
+          "id": "u30-l3-w6",
+          "fr": "faire attention",
+          "en": "to be careful",
+          "tip": "Faites attention = be careful (polite)."
+        },
+        {
+          "id": "u30-l3-w7",
+          "fr": "une pause",
+          "en": "break",
+          "tip": "Prendre une pause = to take a break."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u30-l3-s1",
+          "fr": "Tu devrais dormir.",
+          "en": "You should sleep.",
+          "note": "u30-l3-n1"
+        },
+        {
+          "id": "u30-l3-s2",
+          "fr": "Tu devrais rester ici.",
+          "en": "You should stay here.",
+          "note": "u30-l3-n1"
+        },
+        {
+          "id": "u30-l3-s3",
+          "fr": "Vous devriez prendre une pause.",
+          "en": "You should take a break. (polite)",
+          "note": "u30-l3-n1"
+        },
+        {
+          "id": "u30-l3-s4",
+          "fr": "Il vaut mieux boire de l'eau.",
+          "en": "It is better to drink water.",
+          "note": "u30-l3-n2"
+        },
+        {
+          "id": "u30-l3-s5",
+          "fr": "Il vaut mieux partir tôt.",
+          "en": "It is better to leave early.",
+          "note": "u30-l3-n2"
+        },
+        {
+          "id": "u30-l3-s6",
+          "fr": "Je vous conseille de prendre une pause.",
+          "en": "I advise you to take a break. (polite)"
+        },
+        {
+          "id": "u30-l3-s7",
+          "fr": "C'est un bon conseil.",
+          "en": "That's good advice."
+        },
+        {
+          "id": "u30-l3-s8",
+          "fr": "Faites attention, madame.",
+          "en": "Be careful, madam."
+        },
+        {
+          "id": "u30-l3-s9",
+          "fr": "Il vaut mieux ne pas trop manger.",
+          "en": "It is better not to eat too much.",
+          "note": "u30-l3-n2"
+        },
+        {
+          "id": "u30-l3-s10",
+          "fr": "Vous devriez voir un médecin.",
+          "en": "You should see a doctor. (polite)",
+          "note": "u30-l3-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u30-l3-g1",
+          "prompt": "Tu ___ dormir.",
+          "en": "You should sleep. (to a friend)",
+          "answer": "devrais",
+          "options": [
+            "devrais",
+            "devrait",
+            "devez"
+          ],
+          "why": "u30-l3-n1"
+        },
+        {
+          "id": "u30-l3-g2",
+          "prompt": "Vous ___ prendre une pause.",
+          "en": "You should take a break. (polite)",
+          "answer": "devriez",
+          "options": [
+            "devriez",
+            "devez",
+            "devons"
+          ],
+          "why": "u30-l3-n1"
+        },
+        {
+          "id": "u30-l3-g3",
+          "prompt": "Il ___ mieux partir tôt.",
+          "en": "It is better to leave early.",
+          "answer": "vaut",
+          "options": [
+            "vaut",
+            "veut",
+            "va"
+          ],
+          "why": "u30-l3-n2"
+        },
+        {
+          "id": "u30-l3-g4",
+          "prompt": "Vous devriez ___ un médecin.",
+          "en": "You should see a doctor. (polite)",
+          "answer": "voir",
+          "options": [
+            "voir",
+            "voyez",
+            "voit"
+          ],
+          "why": "u30-l3-n1"
+        },
+        {
+          "id": "u30-l3-g5",
+          "prompt": "Il vaut mieux ___ de l'eau.",
+          "en": "It is better to drink water.",
+          "answer": "boire",
+          "options": [
+            "boire",
+            "bois",
+            "boit"
+          ],
+          "why": "u30-l3-n2"
+        }
+      ]
+    },
+    {
+      "id": "u30-l4",
+      "title": "At the doctor's (story)",
+      "goal": "Read a short story about a visit to the doctor, and say what happened.",
+      "notes": [
+        {
+          "id": "u30-l4-n1",
+          "title": "Past with avoir: what happened",
+          "body": "To say what happened and is finished, use **avoir** (to have) + a past form, the **passé composé**. Regular -er verbs end in **-é** (*donné*). Some are irregular: *vu* (from *voir*) and *dit* (from *dire*). Object words like *m'* go before *avoir*.",
+          "examples": [
+            {
+              "fr": "**J'ai vu** le médecin.",
+              "en": "I saw the doctor."
+            },
+            {
+              "fr": "Il **m'a donné** une ordonnance.",
+              "en": "He gave me a prescription."
+            },
+            {
+              "fr": "Vous avez la grippe, **a dit** le médecin.",
+              "en": "You have the flu, said the doctor."
+            }
+          ]
+        },
+        {
+          "id": "u30-l4-n2",
+          "title": "Depuis: an illness still going on",
+          "body": "Use **depuis** with the **present** tense when a problem started earlier and is **still going on** now, as in Unit 29. *J'ai mal à la tête depuis lundi* means I have had a headache since Monday, and it is still there.",
+          "examples": [
+            {
+              "fr": "J'ai une toux **depuis** hier.",
+              "en": "I have had a cough since yesterday."
+            },
+            {
+              "fr": "Je suis malade **depuis** deux jours.",
+              "en": "I have been ill for two days."
+            },
+            {
+              "fr": "J'ai mal au dos **depuis** lundi.",
+              "en": "My back has hurt since Monday."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u30-l4-w1",
+          "fr": "un rhume",
+          "en": "cold (the illness)",
+          "tip": "Un rhume et une toux go together."
+        },
+        {
+          "id": "u30-l4-w2",
+          "fr": "la toux",
+          "en": "cough",
+          "tip": "J'ai une toux = I have a cough."
+        },
+        {
+          "id": "u30-l4-w3",
+          "fr": "une ordonnance",
+          "en": "prescription",
+          "tip": "The doctor writes it; the pharmacy gives you the medicine."
+        },
+        {
+          "id": "u30-l4-w4",
+          "fr": "un comprimé",
+          "en": "tablet, pill",
+          "tip": "Prendre un comprimé = to take a tablet."
+        },
+        {
+          "id": "u30-l4-w5",
+          "fr": "la grippe",
+          "en": "flu",
+          "tip": "Feminine: la grippe, not un grippe."
+        },
+        {
+          "id": "u30-l4-w6",
+          "fr": "guérir",
+          "en": "to get better",
+          "tip": "Je vais guérir bientôt = I will get better soon."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u30-l4-s1",
+          "fr": "Lundi, j'ai vu le médecin.",
+          "en": "On Monday, I saw the doctor.",
+          "note": "u30-l4-n1"
+        },
+        {
+          "id": "u30-l4-s2",
+          "fr": "J'ai mal à la gorge et j'ai de la fièvre.",
+          "en": "My throat hurts and I have a fever."
+        },
+        {
+          "id": "u30-l4-s3",
+          "fr": "J'ai une toux et un rhume depuis hier.",
+          "en": "I have had a cough and a cold since yesterday.",
+          "note": "u30-l4-n2"
+        },
+        {
+          "id": "u30-l4-s4",
+          "fr": "Vous avez la grippe, a dit le médecin.",
+          "en": "You have the flu, said the doctor.",
+          "note": "u30-l4-n1"
+        },
+        {
+          "id": "u30-l4-s5",
+          "fr": "Il m'a donné une ordonnance.",
+          "en": "He gave me a prescription.",
+          "note": "u30-l4-n1"
+        },
+        {
+          "id": "u30-l4-s6",
+          "fr": "Je dois prendre un comprimé le matin.",
+          "en": "I must take a tablet in the morning."
+        },
+        {
+          "id": "u30-l4-s7",
+          "fr": "Il vaut mieux rester au lit.",
+          "en": "It is better to stay in bed."
+        },
+        {
+          "id": "u30-l4-s8",
+          "fr": "Je vais guérir bientôt.",
+          "en": "I will get better soon."
+        },
+        {
+          "id": "u30-l4-s9",
+          "fr": "Ma mère m'a conseillé de boire du thé.",
+          "en": "My mother advised me to drink tea.",
+          "note": "u30-l4-n1"
+        },
+        {
+          "id": "u30-l4-s10",
+          "fr": "Merci, monsieur. Au revoir !",
+          "en": "Thank you, sir. Goodbye!"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u30-l4-g1",
+          "prompt": "Lundi, j'ai ___ le médecin.",
+          "en": "On Monday, I saw the doctor.",
+          "answer": "vu",
+          "options": [
+            "vu",
+            "vois",
+            "voir"
+          ],
+          "why": "u30-l4-n1"
+        },
+        {
+          "id": "u30-l4-g2",
+          "prompt": "J'ai une toux et un ___ depuis hier.",
+          "en": "I have had a cough and a cold since yesterday.",
+          "answer": "rhume",
+          "options": [
+            "rhume",
+            "rhumes",
+            "toux"
+          ],
+          "why": "u30-l4-n2"
+        },
+        {
+          "id": "u30-l4-g3",
+          "prompt": "Il m'a ___ une ordonnance.",
+          "en": "He gave me a prescription.",
+          "answer": "donné",
+          "options": [
+            "donné",
+            "donne",
+            "donner"
+          ],
+          "why": "u30-l4-n1"
+        },
+        {
+          "id": "u30-l4-g4",
+          "prompt": "J'ai mal à la tête ___ lundi.",
+          "en": "I have had a headache since Monday.",
+          "answer": "depuis",
+          "options": [
+            "depuis",
+            "pendant",
+            "il y a"
+          ],
+          "why": "u30-l4-n2"
+        }
+      ]
+    }
+  ]
+}

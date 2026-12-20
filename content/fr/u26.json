@@ -1,0 +1,778 @@
+{
+  "id": "u26",
+  "number": 26,
+  "title": "y and en",
+  "summary": "Replace a place with y, and a quantity with en. Both go in front of the verb, like le, la and lui.",
+  "canDo": [
+    "I can say I go to a place or stay there without naming it again, using y, as in J'y vais.",
+    "I can say 'some' or 'of it' with en, for example Tu veux du café ? Oui, j'en veux.",
+    "I can say how many I have with en and a number, for example J'en ai deux.",
+    "I can read a short story at a market and understand which word replaces a place, a quantity or a person."
+  ],
+  "lessons": [
+    {
+      "id": "u26-l1",
+      "title": "Going there (y)",
+      "goal": "Say that you go or stay somewhere without repeating the place, using y.",
+      "notes": [
+        {
+          "id": "u26-l1-n1",
+          "title": "Y = there (a place you already named)",
+          "body": "**Y** replaces **à** + a place, so you don't repeat it. It goes **before** the verb, like *le* and *lui*. In English it is usually *there*. Use it for places, not for people.",
+          "examples": [
+            {
+              "fr": "Tu vas à la poste ? — Oui, j'**y** vais.",
+              "en": "Are you going to the post office? — Yes, I'm going there."
+            },
+            {
+              "fr": "Vous allez au musée ? — Oui, nous **y** allons.",
+              "en": "Are you going to the museum? — Yes, we're going there."
+            },
+            {
+              "fr": "Tu es à Paris ? — Non, je n'**y** suis pas.",
+              "en": "Are you in Paris? — No, I'm not there."
+            }
+          ]
+        },
+        {
+          "id": "u26-l1-n2",
+          "title": "Y with two verbs, and il y a",
+          "body": "When one verb is followed by a second verb (*je veux, je peux, je dois*), put **y** in front of the **second** verb, in its basic form. *Il y a* (there is) is a fixed phrase that already has **y** in it, so it does not change.",
+          "examples": [
+            {
+              "fr": "Je peux **y** aller demain.",
+              "en": "I can go there tomorrow."
+            },
+            {
+              "fr": "Il veut **y** rester.",
+              "en": "He wants to stay there."
+            },
+            {
+              "fr": "Il **y** a une piscine ici.",
+              "en": "There is a swimming pool here."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u26-l1-w1",
+          "fr": "la boulangerie",
+          "en": "bakery",
+          "tip": "Where you buy bread."
+        },
+        {
+          "id": "u26-l1-w2",
+          "fr": "la banque",
+          "en": "bank"
+        },
+        {
+          "id": "u26-l1-w3",
+          "fr": "le musée",
+          "en": "museum"
+        },
+        {
+          "id": "u26-l1-w4",
+          "fr": "la piscine",
+          "en": "swimming pool"
+        },
+        {
+          "id": "u26-l1-w5",
+          "fr": "la poste",
+          "en": "post office",
+          "tip": "Also where you buy stamps."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u26-l1-s1",
+          "fr": "Tu vas à la banque ?",
+          "en": "Are you going to the bank?"
+        },
+        {
+          "id": "u26-l1-s2",
+          "fr": "Oui, j'y vais.",
+          "en": "Yes, I'm going there.",
+          "note": "u26-l1-n1"
+        },
+        {
+          "id": "u26-l1-s3",
+          "fr": "Je n'y vais pas aujourd'hui.",
+          "en": "I'm not going there today.",
+          "note": "u26-l1-n1"
+        },
+        {
+          "id": "u26-l1-s4",
+          "fr": "Nous allons à la piscine.",
+          "en": "We're going to the swimming pool."
+        },
+        {
+          "id": "u26-l1-s5",
+          "fr": "Nous y allons demain.",
+          "en": "We're going there tomorrow.",
+          "note": "u26-l1-n1"
+        },
+        {
+          "id": "u26-l1-s6",
+          "fr": "Elle est à la poste.",
+          "en": "She is at the post office."
+        },
+        {
+          "id": "u26-l1-s7",
+          "fr": "Tu y restes ce soir ?",
+          "en": "Are you staying there tonight?",
+          "note": "u26-l1-n1"
+        },
+        {
+          "id": "u26-l1-s8",
+          "fr": "Il y a une boulangerie ici.",
+          "en": "There is a bakery here.",
+          "note": "u26-l1-n2"
+        },
+        {
+          "id": "u26-l1-s9",
+          "fr": "Je veux y aller.",
+          "en": "I want to go there.",
+          "note": "u26-l1-n2"
+        },
+        {
+          "id": "u26-l1-s10",
+          "fr": "Ils n'y vont jamais.",
+          "en": "They never go there.",
+          "note": "u26-l1-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u26-l1-g1",
+          "prompt": "Tu vas à la poste ? Oui, j'___ vais.",
+          "en": "Are you going to the post office? Yes, I'm going there.",
+          "answer": "y",
+          "options": [
+            "y",
+            "le",
+            "lui"
+          ],
+          "why": "u26-l1-n1"
+        },
+        {
+          "id": "u26-l1-g2",
+          "prompt": "Vous allez à la banque ? Non, nous n'___ allons pas.",
+          "en": "Are you going to the bank? No, we're not going there.",
+          "answer": "y",
+          "options": [
+            "y",
+            "en",
+            "les"
+          ],
+          "why": "u26-l1-n1"
+        },
+        {
+          "id": "u26-l1-g3",
+          "prompt": "Je veux ___ aller demain.",
+          "en": "I want to go there tomorrow.",
+          "answer": "y",
+          "options": [
+            "y",
+            "lui",
+            "le"
+          ],
+          "why": "u26-l1-n2"
+        },
+        {
+          "id": "u26-l1-g4",
+          "prompt": "Il ___ a une piscine ici.",
+          "en": "There is a swimming pool here.",
+          "answer": "y",
+          "options": [
+            "y",
+            "en",
+            "lui"
+          ],
+          "why": "u26-l1-n2"
+        },
+        {
+          "id": "u26-l1-g5",
+          "prompt": "Je n'___ vais jamais.",
+          "en": "I never go there.",
+          "answer": "y",
+          "options": [
+            "y",
+            "en",
+            "le"
+          ],
+          "why": "u26-l1-n1"
+        }
+      ]
+    },
+    {
+      "id": "u26-l2",
+      "title": "Some of it (en)",
+      "goal": "Say 'some' or 'of it' with en, and say how many you have.",
+      "notes": [
+        {
+          "id": "u26-l2-n1",
+          "title": "En = some, or of it",
+          "body": "**En** replaces **du, de la, de l'** and **des** (*some*) so you don't repeat the thing. It goes **before** the verb. In English it is often *some*, *any* or *of it*. Use it when the thing is already known.",
+          "examples": [
+            {
+              "fr": "Tu veux du sucre ? — Oui, j'**en** veux.",
+              "en": "Do you want some sugar? — Yes, I want some."
+            },
+            {
+              "fr": "Tu manges de la viande ? — Non, je n'**en** mange pas.",
+              "en": "Do you eat any meat? — No, I don't eat any."
+            },
+            {
+              "fr": "Vous avez des œufs ? — Oui, nous **en** avons.",
+              "en": "Do you have any eggs? — Yes, we have some."
+            }
+          ]
+        },
+        {
+          "id": "u26-l2-n2",
+          "title": "En with a number",
+          "body": "When you say how many, **en** goes before the verb and the number stays where it is, usually at the end: *j'en ai deux*. The phrase *il y en a* means *there are some*, and it takes a number too.",
+          "examples": [
+            {
+              "fr": "Vous avez combien de pommes ? — J'**en** ai trois.",
+              "en": "How many apples do you have? — I have three."
+            },
+            {
+              "fr": "Il y a combien de stylos ? — Il y **en** a cinq.",
+              "en": "How many pens are there? — There are five."
+            },
+            {
+              "fr": "Il veut un kilo de carottes. Il **en** veut un kilo.",
+              "en": "He wants a kilo of carrots. He wants a kilo of them."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u26-l2-w1",
+          "fr": "un kilo",
+          "en": "kilo",
+          "tip": "Un kilo de pommes = a kilo of apples."
+        },
+        {
+          "id": "u26-l2-w2",
+          "fr": "une bouteille",
+          "en": "bottle",
+          "tip": "Une bouteille d'eau = a bottle of water."
+        },
+        {
+          "id": "u26-l2-w3",
+          "fr": "les carottes",
+          "en": "carrots"
+        },
+        {
+          "id": "u26-l2-w4",
+          "fr": "les œufs",
+          "en": "eggs",
+          "tip": "One egg is un œuf."
+        },
+        {
+          "id": "u26-l2-w5",
+          "fr": "le beurre",
+          "en": "butter"
+        },
+        {
+          "id": "u26-l2-w6",
+          "fr": "le sucre",
+          "en": "sugar"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u26-l2-s1",
+          "fr": "Tu veux du sucre ?",
+          "en": "Do you want some sugar?"
+        },
+        {
+          "id": "u26-l2-s2",
+          "fr": "Oui, j'en veux.",
+          "en": "Yes, I want some.",
+          "note": "u26-l2-n1"
+        },
+        {
+          "id": "u26-l2-s3",
+          "fr": "Non, je n'en veux pas.",
+          "en": "No, I don't want any.",
+          "note": "u26-l2-n1"
+        },
+        {
+          "id": "u26-l2-s4",
+          "fr": "Tu as des œufs ?",
+          "en": "Do you have any eggs?"
+        },
+        {
+          "id": "u26-l2-s5",
+          "fr": "Oui, j'en ai six.",
+          "en": "Yes, I have six.",
+          "note": "u26-l2-n2"
+        },
+        {
+          "id": "u26-l2-s6",
+          "fr": "Nous avons du beurre.",
+          "en": "We have some butter."
+        },
+        {
+          "id": "u26-l2-s7",
+          "fr": "Vous en avez combien ?",
+          "en": "How many do you have?",
+          "note": "u26-l2-n2"
+        },
+        {
+          "id": "u26-l2-s8",
+          "fr": "Il veut un kilo de carottes.",
+          "en": "He wants a kilo of carrots."
+        },
+        {
+          "id": "u26-l2-s9",
+          "fr": "Il en veut un kilo.",
+          "en": "He wants a kilo of them.",
+          "note": "u26-l2-n2"
+        },
+        {
+          "id": "u26-l2-s10",
+          "fr": "Tu veux une bouteille d'eau ?",
+          "en": "Do you want a bottle of water?"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u26-l2-g1",
+          "prompt": "Tu veux du café ? Oui, j'___ veux.",
+          "en": "Do you want some coffee? Yes, I want some.",
+          "answer": "en",
+          "options": [
+            "en",
+            "y",
+            "le"
+          ],
+          "why": "u26-l2-n1"
+        },
+        {
+          "id": "u26-l2-g2",
+          "prompt": "Tu as des pommes ? Oui, j'___ ai trois.",
+          "en": "Do you have any apples? Yes, I have three.",
+          "answer": "en",
+          "options": [
+            "en",
+            "y",
+            "lui"
+          ],
+          "why": "u26-l2-n2"
+        },
+        {
+          "id": "u26-l2-g3",
+          "prompt": "Vous mangez de la viande ? Non, nous n'___ mangeons pas.",
+          "en": "Do you eat meat? No, we don't eat any.",
+          "answer": "en",
+          "options": [
+            "en",
+            "y",
+            "les"
+          ],
+          "why": "u26-l2-n1"
+        },
+        {
+          "id": "u26-l2-g4",
+          "prompt": "Tu as combien de stylos ? J'___ ai deux.",
+          "en": "How many pens do you have? I have two.",
+          "answer": "en",
+          "options": [
+            "en",
+            "y",
+            "les"
+          ],
+          "why": "u26-l2-n2"
+        },
+        {
+          "id": "u26-l2-g5",
+          "prompt": "Tu prends du beurre ? Oui, j'___ prends.",
+          "en": "Are you taking some butter? Yes, I'm taking some.",
+          "answer": "en",
+          "options": [
+            "en",
+            "les",
+            "y"
+          ],
+          "why": "u26-l2-n1"
+        }
+      ]
+    },
+    {
+      "id": "u26-l3",
+      "title": "Choosing the right word",
+      "goal": "Choose le, la, les, lui, leur, y or en for the sentence in front of you.",
+      "notes": [
+        {
+          "id": "u26-l3-n1",
+          "title": "Which word? A recap",
+          "body": "Look at what the word replaces and what comes after the verb. A **thing** takes **le, la, les** (*it, them*). A **person after à** takes **lui** (to him, to her) or **leur** (to them). A **place after à** takes **y**. **De** + a noun (*some, of it*) takes **en**. All of them go **before** the verb.",
+          "examples": [
+            {
+              "fr": "Tu prends le bus ? — Oui, je **le** prends.",
+              "en": "Are you taking the bus? — Yes, I'm taking it."
+            },
+            {
+              "fr": "Tu parles à Marc ? — Oui, je **lui** parle.",
+              "en": "Are you talking to Marc? — Yes, I'm talking to him."
+            },
+            {
+              "fr": "Tu vas au magasin ? — Oui, j'**y** vais.",
+              "en": "Are you going to the shop? — Yes, I'm going there."
+            }
+          ]
+        },
+        {
+          "id": "u26-l3-n2",
+          "title": "Y or en? Ask two questions",
+          "body": "First ask: is the word after the verb **à + a place**? Then use **y**. If it is **de** or **du, de la, des** (*some, of it, a number*), use **en**. Your answer goes in front of the verb, not after it.",
+          "examples": [
+            {
+              "fr": "Tu habites à Paris ? — Oui, j'**y** habite.",
+              "en": "Do you live in Paris? — Yes, I live there."
+            },
+            {
+              "fr": "Tu as des livres ? — Oui, j'**en** ai trois.",
+              "en": "Do you have books? — Yes, I have three."
+            },
+            {
+              "fr": "Il mange des fruits ? — Oui, il **en** mange.",
+              "en": "Does he eat fruit? — Yes, he eats some."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u26-l3-w1",
+          "fr": "le magasin",
+          "en": "shop",
+          "tip": "Any shop, not a supermarket."
+        },
+        {
+          "id": "u26-l3-w2",
+          "fr": "une boîte",
+          "en": "box, tin",
+          "tip": "Une boîte de thé = a tin of tea."
+        },
+        {
+          "id": "u26-l3-w3",
+          "fr": "avoir envie de",
+          "en": "to feel like",
+          "tip": "J'ai envie de manger = I feel like eating."
+        },
+        {
+          "id": "u26-l3-w4",
+          "fr": "le rendez-vous",
+          "en": "appointment",
+          "tip": "Avoir rendez-vous = to have an appointment."
+        },
+        {
+          "id": "u26-l3-w5",
+          "fr": "tout le monde",
+          "en": "everyone"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u26-l3-s1",
+          "fr": "Je le prends, merci.",
+          "en": "I'll take it, thanks.",
+          "note": "u26-l3-n1"
+        },
+        {
+          "id": "u26-l3-s2",
+          "fr": "Je lui parle demain.",
+          "en": "I'm talking to him tomorrow.",
+          "note": "u26-l3-n1"
+        },
+        {
+          "id": "u26-l3-s3",
+          "fr": "Tu y vas ce soir ?",
+          "en": "Are you going there tonight?",
+          "note": "u26-l3-n2"
+        },
+        {
+          "id": "u26-l3-s4",
+          "fr": "Oui, j'en ai un.",
+          "en": "Yes, I have one.",
+          "note": "u26-l3-n2"
+        },
+        {
+          "id": "u26-l3-s5",
+          "fr": "J'ai envie d'un café.",
+          "en": "I feel like a coffee."
+        },
+        {
+          "id": "u26-l3-s6",
+          "fr": "Tout le monde aime le café.",
+          "en": "Everyone likes coffee."
+        },
+        {
+          "id": "u26-l3-s7",
+          "fr": "Le magasin est à côté de la gare.",
+          "en": "The shop is next to the station."
+        },
+        {
+          "id": "u26-l3-s8",
+          "fr": "Tu veux une boîte de thé ?",
+          "en": "Do you want a tin of tea?"
+        },
+        {
+          "id": "u26-l3-s9",
+          "fr": "Elle en achète deux.",
+          "en": "She buys two of them.",
+          "note": "u26-l3-n2"
+        },
+        {
+          "id": "u26-l3-s10",
+          "fr": "Léa, tu leur téléphones ce soir ?",
+          "en": "Léa, are you phoning them tonight?",
+          "note": "u26-l3-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u26-l3-g1",
+          "prompt": "Tu prends le bus ? Oui, je ___ prends.",
+          "en": "Are you taking the bus? Yes, I'm taking it.",
+          "answer": "le",
+          "options": [
+            "le",
+            "lui",
+            "y"
+          ],
+          "why": "u26-l3-n1"
+        },
+        {
+          "id": "u26-l3-g2",
+          "prompt": "Tu parles à Marc ? Oui, je ___ parle.",
+          "en": "Are you talking to Marc? Yes, I'm talking to him.",
+          "answer": "lui",
+          "options": [
+            "lui",
+            "le",
+            "y"
+          ],
+          "why": "u26-l3-n1"
+        },
+        {
+          "id": "u26-l3-g3",
+          "prompt": "Tu vas à la boulangerie ? Oui, j'___ vais.",
+          "en": "Are you going to the bakery? Yes, I'm going there.",
+          "answer": "y",
+          "options": [
+            "y",
+            "en",
+            "le"
+          ],
+          "why": "u26-l3-n2"
+        },
+        {
+          "id": "u26-l3-g4",
+          "prompt": "Tu as du lait ? Non, je n'___ ai pas.",
+          "en": "Do you have any milk? No, I don't have any.",
+          "answer": "en",
+          "options": [
+            "en",
+            "y",
+            "les"
+          ],
+          "why": "u26-l3-n2"
+        },
+        {
+          "id": "u26-l3-g5",
+          "prompt": "Les enfants sont à la piscine. Nous ___ allons demain.",
+          "en": "The children are at the pool. We're going there tomorrow.",
+          "answer": "y",
+          "options": [
+            "y",
+            "en",
+            "les"
+          ],
+          "why": "u26-l3-n2"
+        }
+      ]
+    },
+    {
+      "id": "u26-l4",
+      "title": "Au marché (story)",
+      "goal": "Read and understand a short market story that uses y, en and lui.",
+      "notes": [
+        {
+          "id": "u26-l4-n1",
+          "title": "The pronouns in the story",
+          "body": "**Y** is for a place (*there*). **En** is for *some* or *of them*. **Lui** is for *to him* or *to her*. All three go **before** the verb.",
+          "examples": [
+            {
+              "fr": "Tu vas au marché ? — Oui, j'**y** vais.",
+              "en": "Are you going to the market? — Yes, I'm going there."
+            },
+            {
+              "fr": "Tu veux des fraises ? — Oui, j'**en** veux un kilo.",
+              "en": "Do you want strawberries? — Yes, I want a kilo of them."
+            },
+            {
+              "fr": "Il **lui** donne une pomme.",
+              "en": "He gives her an apple."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u26-l4-w1",
+          "fr": "le panier",
+          "en": "basket",
+          "tip": "Un panier = a shopping basket."
+        },
+        {
+          "id": "u26-l4-w2",
+          "fr": "la salade",
+          "en": "lettuce",
+          "tip": "Also means a salad dish."
+        },
+        {
+          "id": "u26-l4-w3",
+          "fr": "une fraise",
+          "en": "strawberry"
+        },
+        {
+          "id": "u26-l4-w4",
+          "fr": "frais(fraîche)",
+          "en": "fresh"
+        },
+        {
+          "id": "u26-l4-w5",
+          "fr": "le client",
+          "en": "customer",
+          "tip": "For a woman: la cliente."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u26-l4-s1",
+          "fr": "Samedi matin, Léa va au marché.",
+          "en": "On Saturday morning, Léa goes to the market."
+        },
+        {
+          "id": "u26-l4-s2",
+          "fr": "Elle a un grand panier.",
+          "en": "She has a big basket."
+        },
+        {
+          "id": "u26-l4-s3",
+          "fr": "Au marché, il y a des fraises.",
+          "en": "At the market, there are strawberries."
+        },
+        {
+          "id": "u26-l4-s4",
+          "fr": "La cliente dit bonjour au marchand.",
+          "en": "The customer says hello to the shopkeeper."
+        },
+        {
+          "id": "u26-l4-s5",
+          "fr": "Vous avez des fraises, monsieur ?",
+          "en": "Do you have strawberries, sir?"
+        },
+        {
+          "id": "u26-l4-s6",
+          "fr": "Oui, j'en ai. Elles sont très fraîches !",
+          "en": "Yes, I have some. They are very fresh!",
+          "note": "u26-l4-n1"
+        },
+        {
+          "id": "u26-l4-s7",
+          "fr": "Bon, j'en prends un kilo.",
+          "en": "Right, I'll take a kilo of them.",
+          "note": "u26-l4-n1"
+        },
+        {
+          "id": "u26-l4-s8",
+          "fr": "Le marchand lui donne une salade.",
+          "en": "The shopkeeper gives her a lettuce.",
+          "note": "u26-l4-n1"
+        },
+        {
+          "id": "u26-l4-s9",
+          "fr": "Léa est très contente.",
+          "en": "Léa is very happy."
+        },
+        {
+          "id": "u26-l4-s10",
+          "fr": "Elle y va souvent le samedi.",
+          "en": "She goes there often on Saturdays.",
+          "note": "u26-l4-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u26-l4-g1",
+          "prompt": "Le marchand a des pommes. Léa ___ prend trois.",
+          "en": "The seller has apples. Léa takes three of them.",
+          "answer": "en",
+          "options": [
+            "en",
+            "y",
+            "les"
+          ],
+          "why": "u26-l4-n1"
+        },
+        {
+          "id": "u26-l4-g2",
+          "prompt": "Léa aime les fraises. Elle ___ achète souvent.",
+          "en": "Léa likes strawberries. She often buys them.",
+          "answer": "les",
+          "options": [
+            "les",
+            "en",
+            "y"
+          ],
+          "why": "u26-l4-n1"
+        },
+        {
+          "id": "u26-l4-g3",
+          "prompt": "Léa est contente. Le marchand ___ donne une salade.",
+          "en": "Léa is happy. The shopkeeper gives her a lettuce.",
+          "answer": "lui",
+          "options": [
+            "lui",
+            "le",
+            "leur"
+          ],
+          "why": "u26-l4-n1"
+        },
+        {
+          "id": "u26-l4-g4",
+          "prompt": "Le marché est à côté de la gare. Léa ___ va le samedi.",
+          "en": "The market is next to the station. Léa goes there on Saturdays.",
+          "answer": "y",
+          "options": [
+            "y",
+            "en",
+            "lui"
+          ],
+          "why": "u26-l4-n1"
+        },
+        {
+          "id": "u26-l4-g5",
+          "prompt": "Tu as des fraises ? Oui, j'___ ai un kilo.",
+          "en": "Do you have any strawberries? Yes, I have a kilo.",
+          "answer": "en",
+          "options": [
+            "en",
+            "y",
+            "les"
+          ],
+          "why": "u26-l4-n1"
+        }
+      ]
+    }
+  ]
+}

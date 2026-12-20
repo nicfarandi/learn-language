@@ -1,0 +1,808 @@
+{
+  "id": "u32",
+  "number": 32,
+  "title": "Holidays",
+  "summary": "Book a hotel room, point out a problem politely, and tell a holiday story that moves from the past to your plans for next time.",
+  "canDo": [
+    "I can book a hotel room and check in, for example J'ai réservé une chambre.",
+    "I can point out a problem politely, for example Excusez-moi, la douche ne marche pas.",
+    "I can say what I did on holiday and what I am going to do, for example Je suis allé à la plage et demain je vais nager.",
+    "I can tell a short holiday story in the past and end it with a plan, for example L'année prochaine, nous allons visiter Lyon."
+  ],
+  "lessons": [
+    {
+      "id": "u32-l1",
+      "title": "At the hotel",
+      "goal": "Book a room, check in and ask what is included.",
+      "notes": [
+        {
+          "id": "u32-l1-n1",
+          "title": "Booking in the past: avoir",
+          "body": "**Réserver** (to book) uses **avoir** in the past tense, like *manger* in Unit 20. Drop -er, add **-é**, and put the form of *avoir* in front: *j'ai réservé*, *nous avons réservé*. Use the same pattern for questions: *Vous avez réservé ?*",
+          "examples": [
+            {
+              "fr": "J'ai **réservé** une chambre.",
+              "en": "I booked a room."
+            },
+            {
+              "fr": "Nous avons **réservé** deux nuits.",
+              "en": "We booked two nights."
+            },
+            {
+              "fr": "Vous avez **réservé** ?",
+              "en": "Did you book?"
+            }
+          ]
+        },
+        {
+          "id": "u32-l1-n2",
+          "title": "Compris and complet agree",
+          "body": "**Compris** (included) and **complet** (full) describe a noun, so they agree with it. For a masculine noun use *compris* or *complet*. For a feminine noun add **-e**: *comprise*, *complète*. Hotel signs and receptionists use these words all the time.",
+          "examples": [
+            {
+              "fr": "Le petit-déjeuner est **compris**.",
+              "en": "Breakfast is included."
+            },
+            {
+              "fr": "La chambre est **complète**.",
+              "en": "The room is full."
+            },
+            {
+              "fr": "Ce soir, l'hôtel est **complet**.",
+              "en": "Tonight, the hotel is full."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u32-l1-w1",
+          "fr": "réserver",
+          "en": "to book",
+          "tip": "J'ai réservé = I booked. Sounds like 'ray-zair-vay'."
+        },
+        {
+          "id": "u32-l1-w2",
+          "fr": "la réception",
+          "en": "front desk",
+          "tip": "The desk in a hotel lobby. Not a wedding reception."
+        },
+        {
+          "id": "u32-l1-w3",
+          "fr": "une nuit",
+          "en": "a night",
+          "tip": "Deux nuits = two nights. Sounds like 'nwee'."
+        },
+        {
+          "id": "u32-l1-w4",
+          "fr": "complet(ète)",
+          "en": "full (no rooms left)",
+          "tip": "C'est complet = it is full."
+        },
+        {
+          "id": "u32-l1-w5",
+          "fr": "le passeport",
+          "en": "passport",
+          "tip": "The hotel may ask to see it. Voici mon passeport = here is my passport."
+        },
+        {
+          "id": "u32-l1-w6",
+          "fr": "compris(e)",
+          "en": "included",
+          "tip": "Le petit-déjeuner est compris = breakfast is included."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u32-l1-s1",
+          "fr": "Bonjour, j'ai réservé une chambre.",
+          "en": "Hello, I booked a room.",
+          "note": "u32-l1-n1"
+        },
+        {
+          "id": "u32-l1-s2",
+          "fr": "Vous avez réservé ?",
+          "en": "Did you book?",
+          "note": "u32-l1-n1"
+        },
+        {
+          "id": "u32-l1-s3",
+          "fr": "Oui, nous avons réservé deux nuits.",
+          "en": "Yes, we booked two nights.",
+          "note": "u32-l1-n1"
+        },
+        {
+          "id": "u32-l1-s4",
+          "fr": "Voici mon passeport.",
+          "en": "Here is my passport."
+        },
+        {
+          "id": "u32-l1-s5",
+          "fr": "Voici la clé de la chambre.",
+          "en": "Here is the key to the room."
+        },
+        {
+          "id": "u32-l1-s6",
+          "fr": "La réception est au premier étage.",
+          "en": "The front desk is on the first floor."
+        },
+        {
+          "id": "u32-l1-s7",
+          "fr": "Le petit-déjeuner est compris.",
+          "en": "Breakfast is included.",
+          "note": "u32-l1-n2"
+        },
+        {
+          "id": "u32-l1-s8",
+          "fr": "Ce soir, l'hôtel est complet.",
+          "en": "Tonight, the hotel is full.",
+          "note": "u32-l1-n2"
+        },
+        {
+          "id": "u32-l1-s9",
+          "fr": "Une nuit, ça coûte combien ?",
+          "en": "How much is one night?"
+        },
+        {
+          "id": "u32-l1-s10",
+          "fr": "Nous restons deux nuits.",
+          "en": "We are staying two nights."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u32-l1-g1",
+          "prompt": "J'ai ___ une chambre.",
+          "en": "I booked a room.",
+          "answer": "réservé",
+          "options": [
+            "réservé",
+            "réserve",
+            "réserver"
+          ],
+          "why": "u32-l1-n1"
+        },
+        {
+          "id": "u32-l1-g2",
+          "prompt": "Nous ___ réservé deux nuits.",
+          "en": "We booked two nights.",
+          "answer": "avons",
+          "options": [
+            "avons",
+            "sommes",
+            "avez"
+          ],
+          "why": "u32-l1-n1"
+        },
+        {
+          "id": "u32-l1-g3",
+          "prompt": "Le petit-déjeuner est ___.",
+          "en": "Breakfast is included.",
+          "answer": "compris",
+          "options": [
+            "compris",
+            "comprise",
+            "comprend"
+          ],
+          "why": "u32-l1-n2"
+        },
+        {
+          "id": "u32-l1-g4",
+          "prompt": "Ce soir, l'hôtel est ___.",
+          "en": "Tonight, the hotel is full.",
+          "answer": "complet",
+          "options": [
+            "complet",
+            "complète",
+            "complets"
+          ],
+          "why": "u32-l1-n2"
+        }
+      ]
+    },
+    {
+      "id": "u32-l2",
+      "title": "Problems",
+      "goal": "Say what does not work or is missing, and ask politely for help.",
+      "notes": [
+        {
+          "id": "u32-l2-n1",
+          "title": "Il manque: something is missing",
+          "body": "**Il manque** means *something is missing*. The word after it is the missing thing, and it stays the same: *il manque **une** serviette*. Use **il** even though the thing is not a person. With **du**, **de la** or **des**, you say what is not there: *il manque **du** sucre*.",
+          "examples": [
+            {
+              "fr": "**Il manque** une serviette.",
+              "en": "A towel is missing."
+            },
+            {
+              "fr": "**Il manque** du sucre dans la cuisine.",
+              "en": "There is no sugar in the kitchen."
+            },
+            {
+              "fr": "**Il manque** la clé.",
+              "en": "The key is missing."
+            }
+          ]
+        },
+        {
+          "id": "u32-l2-n2",
+          "title": "Sorry, then a polite request",
+          "body": "Start with **Je suis désolé** (a man says it) or **désolée** (a woman adds **-e**). Say what is wrong with **ne … pas** around the verb: *la douche **ne** marche **pas***. To ask for help, use **Pourriez-vous** + a basic verb, the same pattern as *je veux manger*: *Pourriez-vous **rembourser** ?*",
+          "examples": [
+            {
+              "fr": "Je suis **désolée**, madame.",
+              "en": "I am sorry, madam. (said by a woman)"
+            },
+            {
+              "fr": "Le chauffage **ne marche pas**.",
+              "en": "The heating does not work."
+            },
+            {
+              "fr": "**Pourriez-vous** me **rembourser** ?",
+              "en": "Could you refund me?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u32-l2-w1",
+          "fr": "marcher",
+          "en": "to work (of a machine)",
+          "tip": "Ça marche = it works, it is fine. Ça ne marche pas = it does not work."
+        },
+        {
+          "id": "u32-l2-w2",
+          "fr": "il manque",
+          "en": "something is missing",
+          "tip": "Il manque une serviette = a towel is missing."
+        },
+        {
+          "id": "u32-l2-w3",
+          "fr": "désolé(e)",
+          "en": "sorry (apologising)",
+          "tip": "Je suis désolé (a man) / désolée (a woman)."
+        },
+        {
+          "id": "u32-l2-w4",
+          "fr": "rembourser",
+          "en": "to refund",
+          "tip": "Pourriez-vous me rembourser ? = could you refund me?"
+        },
+        {
+          "id": "u32-l2-w5",
+          "fr": "le chauffage",
+          "en": "heating",
+          "tip": "Sounds like 'sho-fazh'. A hotel room needs the heating to work in winter."
+        },
+        {
+          "id": "u32-l2-w6",
+          "fr": "une serviette",
+          "en": "towel",
+          "tip": "Une serviette de bain = a bath towel."
+        },
+        {
+          "id": "u32-l2-w7",
+          "fr": "un problème",
+          "en": "problem",
+          "tip": "Il y a un problème = there is a problem. Plural: des problèmes."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u32-l2-s1",
+          "fr": "Excusez-moi, la douche ne marche pas.",
+          "en": "Excuse me, the shower does not work.",
+          "note": "u32-l2-n2"
+        },
+        {
+          "id": "u32-l2-s2",
+          "fr": "Le chauffage ne marche pas.",
+          "en": "The heating does not work.",
+          "note": "u32-l2-n2"
+        },
+        {
+          "id": "u32-l2-s3",
+          "fr": "Il manque une serviette.",
+          "en": "A towel is missing.",
+          "note": "u32-l2-n1"
+        },
+        {
+          "id": "u32-l2-s4",
+          "fr": "Il manque du sucre dans la cuisine.",
+          "en": "We're out of sugar in the kitchen.",
+          "note": "u32-l2-n1"
+        },
+        {
+          "id": "u32-l2-s5",
+          "fr": "Il y a un problème, madame.",
+          "en": "There is a problem, madam."
+        },
+        {
+          "id": "u32-l2-s6",
+          "fr": "Je suis désolé, monsieur.",
+          "en": "I am sorry, sir. (said by a man)",
+          "note": "u32-l2-n2"
+        },
+        {
+          "id": "u32-l2-s7",
+          "fr": "Je suis désolée, madame.",
+          "en": "I am sorry, madam. (said by a woman)",
+          "note": "u32-l2-n2"
+        },
+        {
+          "id": "u32-l2-s8",
+          "fr": "Pourriez-vous me rembourser ?",
+          "en": "Could you refund me?",
+          "note": "u32-l2-n2"
+        },
+        {
+          "id": "u32-l2-s9",
+          "fr": "J'aimerais une chambre plus calme.",
+          "en": "I would like a quieter room."
+        },
+        {
+          "id": "u32-l2-s10",
+          "fr": "Pas de problème, merci.",
+          "en": "No problem, thank you."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u32-l2-g1",
+          "prompt": "Je suis ___.",
+          "en": "I am sorry. (said by a woman)",
+          "answer": "désolée",
+          "options": [
+            "désolée",
+            "désolé",
+            "désolés"
+          ],
+          "why": "u32-l2-n2"
+        },
+        {
+          "id": "u32-l2-g2",
+          "prompt": "La douche ne ___ pas.",
+          "en": "The shower does not work.",
+          "answer": "marche",
+          "options": [
+            "marche",
+            "marches",
+            "marcher"
+          ],
+          "why": "u32-l2-n2"
+        },
+        {
+          "id": "u32-l2-g3",
+          "prompt": "Il ___ une serviette.",
+          "en": "A towel is missing.",
+          "answer": "manque",
+          "options": [
+            "manque",
+            "manquent",
+            "manquer"
+          ],
+          "why": "u32-l2-n1"
+        },
+        {
+          "id": "u32-l2-g4",
+          "prompt": "Pourriez-vous me ___ ?",
+          "en": "Could you refund me?",
+          "answer": "rembourser",
+          "options": [
+            "rembourser",
+            "rembourse",
+            "remboursez"
+          ],
+          "why": "u32-l2-n2"
+        }
+      ]
+    },
+    {
+      "id": "u32-l3",
+      "title": "Holiday stories",
+      "goal": "Say what you did on holiday and what you are going to do next.",
+      "notes": [
+        {
+          "id": "u32-l3-n1",
+          "title": "Past and plans in one sentence",
+          "body": "Use the **passé composé** for what you did: *j'ai visité*, *je suis allé*. Use **aller** + a basic verb for what you are going to do: *je vais nager*. A time word at the start shows when: *l'été dernier* (last summer), *demain* (tomorrow).",
+          "examples": [
+            {
+              "fr": "Nous **avons visité** un vieux monument.",
+              "en": "We visited an old monument."
+            },
+            {
+              "fr": "L'été dernier, je **suis allé** à la plage.",
+              "en": "Last summer, I went to the beach."
+            },
+            {
+              "fr": "Demain, je **vais nager** dans la mer.",
+              "en": "Tomorrow, I am going to swim in the sea."
+            }
+          ]
+        },
+        {
+          "id": "u32-l3-n2",
+          "title": "Il faisait: describing the holiday",
+          "body": "Describe the weather and the mood of a holiday with the **imparfait**: *il **faisait*** (it was), *il **y avait*** (there was), *c'**était*** (it was). Use it for the scene, not for one single event.",
+          "examples": [
+            {
+              "fr": "Il **y avait** du soleil.",
+              "en": "There was sun."
+            },
+            {
+              "fr": "Il **faisait** très chaud à la plage.",
+              "en": "It was very hot at the beach."
+            },
+            {
+              "fr": "**C'était** très bien.",
+              "en": "It was very good."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u32-l3-w1",
+          "fr": "les vacances",
+          "en": "holidays",
+          "tip": "Les vacances commencent demain = the holidays start tomorrow. Always plural."
+        },
+        {
+          "id": "u32-l3-w2",
+          "fr": "la plage",
+          "en": "beach",
+          "tip": "À la plage = at the beach."
+        },
+        {
+          "id": "u32-l3-w3",
+          "fr": "visiter",
+          "en": "to visit (a place)",
+          "tip": "Visiter a place, not a person. Je vais visiter Paris."
+        },
+        {
+          "id": "u32-l3-w4",
+          "fr": "le soleil",
+          "en": "sun",
+          "tip": "Il y a du soleil = it is sunny."
+        },
+        {
+          "id": "u32-l3-w5",
+          "fr": "une excursion",
+          "en": "day trip",
+          "tip": "On a fait une excursion à vélo = we went on a bike trip."
+        },
+        {
+          "id": "u32-l3-w6",
+          "fr": "un monument",
+          "en": "monument",
+          "tip": "Un vieux monument = an old monument."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u32-l3-s1",
+          "fr": "L'été dernier, je suis allé à la plage.",
+          "en": "Last summer, I went to the beach.",
+          "note": "u32-l3-n1"
+        },
+        {
+          "id": "u32-l3-s2",
+          "fr": "Nous avons visité un vieux monument.",
+          "en": "We visited an old monument.",
+          "note": "u32-l3-n1"
+        },
+        {
+          "id": "u32-l3-s3",
+          "fr": "Il y avait du soleil.",
+          "en": "There was sun.",
+          "note": "u32-l3-n2"
+        },
+        {
+          "id": "u32-l3-s4",
+          "fr": "On a fait une excursion à vélo.",
+          "en": "We went on a bike day trip.",
+          "note": "u32-l3-n1"
+        },
+        {
+          "id": "u32-l3-s5",
+          "fr": "Mes vacances ont été magnifiques.",
+          "en": "My holidays were wonderful.",
+          "note": "u32-l3-n1"
+        },
+        {
+          "id": "u32-l3-s6",
+          "fr": "Les vacances commencent demain.",
+          "en": "The holidays start tomorrow."
+        },
+        {
+          "id": "u32-l3-s7",
+          "fr": "Demain, je vais nager dans la mer.",
+          "en": "Tomorrow, I am going to swim in the sea.",
+          "note": "u32-l3-n1"
+        },
+        {
+          "id": "u32-l3-s8",
+          "fr": "Je vais visiter Paris l'année prochaine.",
+          "en": "I am going to visit Paris next year.",
+          "note": "u32-l3-n1"
+        },
+        {
+          "id": "u32-l3-s9",
+          "fr": "Il faisait très chaud à la plage.",
+          "en": "It was very hot at the beach.",
+          "note": "u32-l3-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u32-l3-g1",
+          "prompt": "L'été dernier, je ___ allé à la plage.",
+          "en": "Last summer, I went to the beach.",
+          "answer": "suis",
+          "options": [
+            "suis",
+            "ai",
+            "vais"
+          ],
+          "why": "u32-l3-n1"
+        },
+        {
+          "id": "u32-l3-g2",
+          "prompt": "Nous ___ visité un vieux monument.",
+          "en": "We visited an old monument.",
+          "answer": "avons",
+          "options": [
+            "avons",
+            "sommes",
+            "allons"
+          ],
+          "why": "u32-l3-n1"
+        },
+        {
+          "id": "u32-l3-g3",
+          "prompt": "Demain, je ___ nager dans la mer.",
+          "en": "Tomorrow, I am going to swim in the sea.",
+          "answer": "vais",
+          "options": [
+            "vais",
+            "suis",
+            "vas"
+          ],
+          "why": "u32-l3-n1"
+        },
+        {
+          "id": "u32-l3-g4",
+          "prompt": "Il faisait très ___ à la plage.",
+          "en": "It was very hot at the beach.",
+          "answer": "chaud",
+          "options": [
+            "chaud",
+            "chaude",
+            "chaleur"
+          ],
+          "why": "u32-l3-n2"
+        },
+        {
+          "id": "u32-l3-g5",
+          "prompt": "Mes vacances ont ___ magnifiques.",
+          "en": "My holidays were wonderful.",
+          "answer": "été",
+          "options": [
+            "été",
+            "être",
+            "eu"
+          ],
+          "why": "u32-l3-n1"
+        }
+      ]
+    },
+    {
+      "id": "u32-l4",
+      "title": "Story: the holiday in Brittany",
+      "goal": "Read and hear a short holiday story, then say what the holiday was like and what comes next.",
+      "notes": [
+        {
+          "id": "u32-l4-n1",
+          "title": "Story tenses: what happened and the scene",
+          "body": "Use the **passé composé** for what happened once: *nous **avons** fait*, *nous **sommes** allés*. Use the **imparfait** for the scene and for what was usual: *il **faisait** beau*, *nous **allions***. Some verbs of going and coming (Unit 21) take **être**, so the past form agrees with the subject.",
+          "examples": [
+            {
+              "fr": "Un jour, nous **avons fait** un pique-nique.",
+              "en": "One day, we had a picnic."
+            },
+            {
+              "fr": "Il **faisait** beau tous les jours.",
+              "en": "The weather was nice every day."
+            },
+            {
+              "fr": "Le matin, nous **allions** à la plage.",
+              "en": "In the morning, we used to go to the beach."
+            }
+          ]
+        },
+        {
+          "id": "u32-l4-n2",
+          "title": "Ending with a plan: aller + verb",
+          "body": "To say what comes next, use **aller** (in the present) + a basic verb: *nous **allons** visiter*. The verb after **aller** stays in its basic form, like *je veux manger* in Unit 14.",
+          "examples": [
+            {
+              "fr": "L'année prochaine, nous **allons visiter** Lyon.",
+              "en": "Next year, we are going to visit Lyon."
+            },
+            {
+              "fr": "Demain, je **vais nager**.",
+              "en": "Tomorrow, I am going to swim."
+            },
+            {
+              "fr": "Nous **allons manger** ici.",
+              "en": "We are going to eat here."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u32-l4-w1",
+          "fr": "la Bretagne",
+          "en": "Brittany",
+          "tip": "A region in the west of France, by the sea. En Bretagne = in Brittany."
+        },
+        {
+          "id": "u32-l4-w2",
+          "fr": "un bateau",
+          "en": "boat",
+          "tip": "Un bateau de pêche = a fishing boat. Plural: des bateaux."
+        },
+        {
+          "id": "u32-l4-w3",
+          "fr": "la côte",
+          "en": "coast",
+          "tip": "Près de la côte = near the coast."
+        },
+        {
+          "id": "u32-l4-w4",
+          "fr": "un pique-nique",
+          "en": "picnic",
+          "tip": "Faire un pique-nique = to have a picnic."
+        },
+        {
+          "id": "u32-l4-w5",
+          "fr": "une tente",
+          "en": "tent",
+          "tip": "Sounds like 'tont'. Dormir sous une tente = to sleep in a tent."
+        },
+        {
+          "id": "u32-l4-w6",
+          "fr": "le vent",
+          "en": "wind",
+          "tip": "Il y avait du vent = it was windy."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u32-l4-s1",
+          "fr": "L'été dernier, nous sommes allés en Bretagne.",
+          "en": "Last summer, we went to Brittany.",
+          "note": "u32-l4-n1"
+        },
+        {
+          "id": "u32-l4-s2",
+          "fr": "Il faisait beau tous les jours.",
+          "en": "The weather was nice every day.",
+          "note": "u32-l4-n1"
+        },
+        {
+          "id": "u32-l4-s3",
+          "fr": "Nous avons dormi sous une tente près de la côte.",
+          "en": "We slept in a tent near the coast.",
+          "note": "u32-l4-n1"
+        },
+        {
+          "id": "u32-l4-s4",
+          "fr": "Le matin, nous allions à la plage.",
+          "en": "In the morning, we used to go to the beach.",
+          "note": "u32-l4-n1"
+        },
+        {
+          "id": "u32-l4-s5",
+          "fr": "Un jour, nous avons fait un pique-nique.",
+          "en": "One day, we had a picnic.",
+          "note": "u32-l4-n1"
+        },
+        {
+          "id": "u32-l4-s6",
+          "fr": "Mon frère a pris un bateau.",
+          "en": "My brother took a boat.",
+          "note": "u32-l4-n1"
+        },
+        {
+          "id": "u32-l4-s7",
+          "fr": "Le midi, nous mangions près de la tente.",
+          "en": "At midday, we used to eat near the tent.",
+          "note": "u32-l4-n1"
+        },
+        {
+          "id": "u32-l4-s8",
+          "fr": "Le soir, il y avait du vent.",
+          "en": "In the evening, there was wind.",
+          "note": "u32-l4-n1"
+        },
+        {
+          "id": "u32-l4-s9",
+          "fr": "C'était les meilleures vacances !",
+          "en": "It was the best holiday!"
+        },
+        {
+          "id": "u32-l4-s10",
+          "fr": "L'année prochaine, nous allons visiter Lyon.",
+          "en": "Next year, we are going to visit Lyon.",
+          "note": "u32-l4-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u32-l4-g1",
+          "prompt": "L'été dernier, nous ___ allés en Bretagne.",
+          "en": "Last summer, we went to Brittany.",
+          "answer": "sommes",
+          "options": [
+            "sommes",
+            "avons",
+            "sont"
+          ],
+          "why": "u32-l4-n1"
+        },
+        {
+          "id": "u32-l4-g2",
+          "prompt": "Il ___ beau tous les jours.",
+          "en": "The weather was nice every day.",
+          "answer": "faisait",
+          "options": [
+            "faisait",
+            "a fait",
+            "fait"
+          ],
+          "why": "u32-l4-n1"
+        },
+        {
+          "id": "u32-l4-g3",
+          "prompt": "Un jour, nous ___ fait un pique-nique.",
+          "en": "One day, we had a picnic.",
+          "answer": "avons",
+          "options": [
+            "avons",
+            "sommes",
+            "avez"
+          ],
+          "why": "u32-l4-n1"
+        },
+        {
+          "id": "u32-l4-g4",
+          "prompt": "Le soir, il ___ du vent.",
+          "en": "In the evening, there was wind.",
+          "answer": "y avait",
+          "options": [
+            "y avait",
+            "a",
+            "avait"
+          ],
+          "why": "u32-l4-n1"
+        },
+        {
+          "id": "u32-l4-g5",
+          "prompt": "L'année prochaine, nous ___ visiter Lyon.",
+          "en": "Next year, we are going to visit Lyon.",
+          "answer": "allons",
+          "options": [
+            "allons",
+            "sommes",
+            "avons"
+          ],
+          "why": "u32-l4-n2"
+        }
+      ]
+    }
+  ]
+}

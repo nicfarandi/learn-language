@@ -1,0 +1,832 @@
+{
+  "id": "u33",
+  "number": 33,
+  "title": "Opinions",
+  "summary": "Say what you think, link your ideas with mais, donc and pourtant, agree or disagree, and reply to a friend's email with your own opinion.",
+  "canDo": [
+    "I can give my opinion, for example Je pense que le film est intéressant.",
+    "I can link two ideas with mais, donc, alors and pourtant, for example Il pleut, donc je reste à la maison.",
+    "I can agree or disagree, for example Moi aussi ! or Je ne suis pas d'accord.",
+    "I can reply to a friend's email and give my opinion, for example Je pense que tu vas adorer."
+  ],
+  "lessons": [
+    {
+      "id": "u33-l1",
+      "title": "What I think",
+      "goal": "Give your opinion with je pense que, je trouve que and à mon avis.",
+      "notes": [
+        {
+          "id": "u33-l1-n1",
+          "title": "Je pense que and je trouve que",
+          "body": "**Je pense que** (I think that) is followed by a full sentence. **Je trouve que** (I find that) is followed by a description. *Penser* and *trouver* are regular **-er** verbs, so they follow the pattern of *parler* (Unit 7): *je pense*, *tu penses*, *il pense*. Keep **que** after both.",
+          "examples": [
+            {
+              "fr": "**Je pense que** le film est intéressant.",
+              "en": "I think the film is interesting."
+            },
+            {
+              "fr": "**Je trouve que** la ville est belle.",
+              "en": "I find the town beautiful."
+            },
+            {
+              "fr": "Tu **penses que** c'est facile ?",
+              "en": "Do you think it is easy?"
+            }
+          ]
+        },
+        {
+          "id": "u33-l1-n2",
+          "title": "À mon avis and je crois que",
+          "body": "**À mon avis** (in my opinion) starts a sentence and is followed by a comma. **Je crois que** (I believe that) gives a softer opinion. For a yes or no answer, say **je crois que oui** (I think so) or **je crois que non** (I don't think so).",
+          "examples": [
+            {
+              "fr": "**À mon avis**, c'est très bien.",
+              "en": "In my opinion, it's very good."
+            },
+            {
+              "fr": "**Je crois que oui.**",
+              "en": "I think so."
+            },
+            {
+              "fr": "**Je crois que non.**",
+              "en": "I don't think so."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u33-l1-w1",
+          "fr": "penser",
+          "en": "to think",
+          "tip": "Je pense que… = I think that… Sounds like 'pon-SAY'."
+        },
+        {
+          "id": "u33-l1-w2",
+          "fr": "croire",
+          "en": "to believe",
+          "tip": "Je crois que oui = I think so. Je crois = I believe."
+        },
+        {
+          "id": "u33-l1-w3",
+          "fr": "trouver",
+          "en": "to find (an opinion)",
+          "tip": "Je trouve que… = I find that… Same verb as 'to find' an object."
+        },
+        {
+          "id": "u33-l1-w4",
+          "fr": "à mon avis",
+          "en": "in my opinion",
+          "tip": "À mon avis, c'est bien = in my opinion, it's good."
+        },
+        {
+          "id": "u33-l1-w5",
+          "fr": "un avis",
+          "en": "opinion",
+          "tip": "Quel est ton avis ? = what is your opinion? Plural: des avis."
+        },
+        {
+          "id": "u33-l1-w6",
+          "fr": "vrai(e)",
+          "en": "true",
+          "tip": "C'est vrai = it's true."
+        },
+        {
+          "id": "u33-l1-w7",
+          "fr": "faux(sse)",
+          "en": "false, wrong",
+          "tip": "C'est faux = it's wrong. Feminine: fausse."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u33-l1-s1",
+          "fr": "Je pense que c'est bien.",
+          "en": "I think it's good.",
+          "note": "u33-l1-n1"
+        },
+        {
+          "id": "u33-l1-s2",
+          "fr": "Je pense que le film est intéressant.",
+          "en": "I think the film is interesting.",
+          "note": "u33-l1-n1"
+        },
+        {
+          "id": "u33-l1-s3",
+          "fr": "Je trouve que la ville est belle.",
+          "en": "I find the town beautiful.",
+          "note": "u33-l1-n1"
+        },
+        {
+          "id": "u33-l1-s4",
+          "fr": "Tu penses que c'est facile ?",
+          "en": "Do you think it's easy?",
+          "note": "u33-l1-n1"
+        },
+        {
+          "id": "u33-l1-s5",
+          "fr": "À mon avis, c'est très bien.",
+          "en": "In my opinion, it's very good.",
+          "note": "u33-l1-n2"
+        },
+        {
+          "id": "u33-l1-s6",
+          "fr": "Je crois que oui.",
+          "en": "I think so.",
+          "note": "u33-l1-n2"
+        },
+        {
+          "id": "u33-l1-s7",
+          "fr": "Je crois que non.",
+          "en": "I don't think so.",
+          "note": "u33-l1-n2"
+        },
+        {
+          "id": "u33-l1-s8",
+          "fr": "C'est vrai, ça coûte cher.",
+          "en": "That's true, it costs a lot."
+        },
+        {
+          "id": "u33-l1-s9",
+          "fr": "Ce n'est pas faux.",
+          "en": "That's not wrong."
+        },
+        {
+          "id": "u33-l1-s10",
+          "fr": "Quel est ton avis ?",
+          "en": "What is your opinion?"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u33-l1-g1",
+          "prompt": "Je ___ que le film est intéressant.",
+          "en": "I think the film is interesting.",
+          "answer": "pense",
+          "options": [
+            "pense",
+            "pensez",
+            "penser"
+          ],
+          "why": "u33-l1-n1"
+        },
+        {
+          "id": "u33-l1-g2",
+          "prompt": "Je ___ que la ville est belle.",
+          "en": "I find the town beautiful.",
+          "answer": "trouve",
+          "options": [
+            "trouve",
+            "trouves",
+            "trouver"
+          ],
+          "why": "u33-l1-n1"
+        },
+        {
+          "id": "u33-l1-g3",
+          "prompt": "___ mon avis, c'est très bien.",
+          "en": "In my opinion, it's very good.",
+          "answer": "À",
+          "options": [
+            "À",
+            "Pour",
+            "Dans"
+          ],
+          "why": "u33-l1-n2"
+        },
+        {
+          "id": "u33-l1-g4",
+          "prompt": "Je crois que ___.",
+          "en": "I think so.",
+          "answer": "oui",
+          "options": [
+            "oui",
+            "si",
+            "bien"
+          ],
+          "why": "u33-l1-n2"
+        },
+        {
+          "id": "u33-l1-g5",
+          "prompt": "Tu ___ que c'est facile ?",
+          "en": "Do you think it's easy?",
+          "answer": "penses",
+          "options": [
+            "penses",
+            "pense",
+            "penser"
+          ],
+          "why": "u33-l1-n1"
+        }
+      ]
+    },
+    {
+      "id": "u33-l2",
+      "title": "Linking ideas",
+      "goal": "Join two ideas with mais, donc, alors and pourtant.",
+      "notes": [
+        {
+          "id": "u33-l2-n1",
+          "title": "Mais, donc and alors",
+          "body": "**Mais** (but) joins two different ideas. **Donc** (therefore) gives a result. **Alors** (so, then) is more casual and often starts a suggestion. Put a comma before **mais** and **donc**, and after **alors** when it starts the sentence.",
+          "examples": [
+            {
+              "fr": "Je voudrais aller au parc, **mais** il pleut.",
+              "en": "I would like to go to the park, but it's raining."
+            },
+            {
+              "fr": "Il pleut, **donc** je reste à la maison.",
+              "en": "It's raining, so I'm staying at home."
+            },
+            {
+              "fr": "Il est tard, **alors** je rentre.",
+              "en": "It's late, so I'm going home."
+            }
+          ]
+        },
+        {
+          "id": "u33-l2-n2",
+          "title": "Pourtant, quand même and c'est pour ça que",
+          "body": "**Pourtant** (yet, even so) and **quand même** (all the same) show that the second idea goes against what you would expect. **C'est pour ça que** (that's why) gives the reason for something. *Pourtant* usually starts its sentence and is followed by a comma.",
+          "examples": [
+            {
+              "fr": "Il fait froid. **Pourtant**, je vais nager.",
+              "en": "It's cold. Yet I'm going to swim."
+            },
+            {
+              "fr": "Il est tard, mais je reste **quand même**.",
+              "en": "It's late, but I'm staying all the same."
+            },
+            {
+              "fr": "**C'est pour ça que** je reste à Paris.",
+              "en": "That's why I'm staying in Paris."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u33-l2-w1",
+          "fr": "mais",
+          "en": "but",
+          "tip": "Sounds like 'meh'. Always a comma before it."
+        },
+        {
+          "id": "u33-l2-w2",
+          "fr": "donc",
+          "en": "therefore",
+          "tip": "Il pleut, donc je reste = it's raining, so I'm staying."
+        },
+        {
+          "id": "u33-l2-w3",
+          "fr": "alors",
+          "en": "so, then",
+          "tip": "Alors, on part ? = so, shall we go?"
+        },
+        {
+          "id": "u33-l2-w4",
+          "fr": "pourtant",
+          "en": "yet, even so",
+          "tip": "Il fait froid. Pourtant, je nage = it's cold, yet I swim."
+        },
+        {
+          "id": "u33-l2-w5",
+          "fr": "quand même",
+          "en": "all the same",
+          "tip": "Je reste quand même = I'm staying all the same."
+        },
+        {
+          "id": "u33-l2-w6",
+          "fr": "c'est pour ça que",
+          "en": "that's why",
+          "tip": "C'est pour ça que je reste = that's why I'm staying."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u33-l2-s1",
+          "fr": "Je voudrais aller au parc, mais il pleut.",
+          "en": "I would like to go to the park, but it's raining.",
+          "note": "u33-l2-n1"
+        },
+        {
+          "id": "u33-l2-s2",
+          "fr": "Il pleut, donc je reste à la maison.",
+          "en": "It's raining, so I'm staying at home.",
+          "note": "u33-l2-n1"
+        },
+        {
+          "id": "u33-l2-s3",
+          "fr": "Il est tard, alors je rentre.",
+          "en": "It's late, so I'm going home.",
+          "note": "u33-l2-n1"
+        },
+        {
+          "id": "u33-l2-s4",
+          "fr": "Il fait froid. Pourtant, je vais nager.",
+          "en": "It's cold. Yet I'm going to swim.",
+          "note": "u33-l2-n2"
+        },
+        {
+          "id": "u33-l2-s5",
+          "fr": "Il est tard, mais je reste quand même.",
+          "en": "It's late, but I'm staying all the same.",
+          "note": "u33-l2-n2"
+        },
+        {
+          "id": "u33-l2-s6",
+          "fr": "C'est pour ça que je reste à Paris.",
+          "en": "That's why I'm staying in Paris.",
+          "note": "u33-l2-n2"
+        },
+        {
+          "id": "u33-l2-s7",
+          "fr": "C'est cher, mais c'est bien.",
+          "en": "It's expensive, but it's good.",
+          "note": "u33-l2-n1"
+        },
+        {
+          "id": "u33-l2-s8",
+          "fr": "Alors, on part ?",
+          "en": "So, shall we go?",
+          "note": "u33-l2-n1"
+        },
+        {
+          "id": "u33-l2-s9",
+          "fr": "Il fait beau, donc je vais au parc.",
+          "en": "The weather is nice, so I'm going to the park.",
+          "note": "u33-l2-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u33-l2-g1",
+          "prompt": "Je voudrais aller au parc, ___ il pleut.",
+          "en": "I would like to go to the park, but it's raining.",
+          "answer": "mais",
+          "options": [
+            "mais",
+            "donc",
+            "alors"
+          ],
+          "why": "u33-l2-n1"
+        },
+        {
+          "id": "u33-l2-g2",
+          "prompt": "Il pleut, ___ je reste à la maison.",
+          "en": "It's raining, so I'm staying at home.",
+          "answer": "donc",
+          "options": [
+            "donc",
+            "mais",
+            "pourtant"
+          ],
+          "why": "u33-l2-n1"
+        },
+        {
+          "id": "u33-l2-g3",
+          "prompt": "Il fait froid. ___, je vais nager.",
+          "en": "It's cold. Yet I'm going to swim.",
+          "answer": "Pourtant",
+          "options": [
+            "Pourtant",
+            "Donc",
+            "Parce que"
+          ],
+          "why": "u33-l2-n2"
+        },
+        {
+          "id": "u33-l2-g4",
+          "prompt": "C'est ___ que je reste à Paris.",
+          "en": "That's why I'm staying in Paris.",
+          "answer": "pour ça",
+          "options": [
+            "pour ça",
+            "pour ce",
+            "par ça"
+          ],
+          "why": "u33-l2-n2"
+        },
+        {
+          "id": "u33-l2-g5",
+          "prompt": "___ on part ?",
+          "en": "So, shall we go?",
+          "answer": "Alors",
+          "options": [
+            "Alors",
+            "Pourtant",
+            "Mais"
+          ],
+          "why": "u33-l2-n1"
+        }
+      ]
+    },
+    {
+      "id": "u33-l3",
+      "title": "Agreeing and disagreeing",
+      "goal": "Agree, disagree, and say whether you do the same as someone else.",
+      "notes": [
+        {
+          "id": "u33-l3-n1",
+          "title": "Moi aussi or moi non plus",
+          "body": "After someone says what they like, answer **moi aussi** (me too) if you agree. After a negative sentence with *ne … pas*, answer **moi non plus** (me neither). *Moi* is the stress form of *je*, and it starts the answer.",
+          "examples": [
+            {
+              "fr": "J'aime le café. **Moi aussi !**",
+              "en": "I like coffee. Me too!"
+            },
+            {
+              "fr": "Je n'aime pas le sport. **Moi non plus.**",
+              "en": "I don't like sport. Me neither."
+            },
+            {
+              "fr": "Je ne suis pas fatigué. **Moi non plus.**",
+              "en": "I'm not tired. Me neither."
+            }
+          ]
+        },
+        {
+          "id": "u33-l3-n2",
+          "title": "Agreeing, disagreeing and pas du tout",
+          "body": "**Je suis d'accord** (I agree) is the simplest way to agree. For no, say **je ne suis pas d'accord** (I don't agree), with *ne … pas* around *suis*. **Pas du tout** (not at all) makes it stronger, and goes after the verb: *je n'aime pas du tout*. *D'accord* never changes.",
+          "examples": [
+            {
+              "fr": "Je suis **d'accord**.",
+              "en": "I agree."
+            },
+            {
+              "fr": "Je ne suis **pas d'accord**.",
+              "en": "I don't agree."
+            },
+            {
+              "fr": "Ce n'est **pas du tout** facile.",
+              "en": "It's not easy at all."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u33-l3-w1",
+          "fr": "d'accord",
+          "en": "agreed, OK",
+          "tip": "Je suis d'accord = I agree. D'accord ! = OK!"
+        },
+        {
+          "id": "u33-l3-w2",
+          "fr": "je ne suis pas d'accord",
+          "en": "I don't agree",
+          "tip": "A polite way to disagree: Je ne suis pas d'accord, désolé."
+        },
+        {
+          "id": "u33-l3-w3",
+          "fr": "pas du tout",
+          "en": "not at all",
+          "tip": "Pas du tout ! = not at all! Always after the verb."
+        },
+        {
+          "id": "u33-l3-w4",
+          "fr": "moi aussi",
+          "en": "me too",
+          "tip": "Moi aussi, j'aime le café = me too, I like coffee."
+        },
+        {
+          "id": "u33-l3-w5",
+          "fr": "moi non plus",
+          "en": "me neither",
+          "tip": "Je n'aime pas le thé. Moi non plus = I don't like tea. Me neither."
+        },
+        {
+          "id": "u33-l3-w6",
+          "fr": "bien sûr",
+          "en": "of course",
+          "tip": "Bien sûr ! = of course! Sounds like 'bee-en sewr'."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u33-l3-s1",
+          "fr": "Je suis d'accord.",
+          "en": "I agree.",
+          "note": "u33-l3-n2"
+        },
+        {
+          "id": "u33-l3-s2",
+          "fr": "Je ne suis pas d'accord, désolé.",
+          "en": "I don't agree, sorry.",
+          "note": "u33-l3-n2"
+        },
+        {
+          "id": "u33-l3-s3",
+          "fr": "Ce n'est pas du tout facile.",
+          "en": "It's not easy at all.",
+          "note": "u33-l3-n2"
+        },
+        {
+          "id": "u33-l3-s4",
+          "fr": "J'aime le café. Moi aussi !",
+          "en": "I like coffee. Me too!",
+          "note": "u33-l3-n1"
+        },
+        {
+          "id": "u33-l3-s5",
+          "fr": "Je n'aime pas le sport. Moi non plus.",
+          "en": "I don't like sport. Me neither.",
+          "note": "u33-l3-n1"
+        },
+        {
+          "id": "u33-l3-s6",
+          "fr": "Bien sûr, c'est vrai.",
+          "en": "Of course, it's true."
+        },
+        {
+          "id": "u33-l3-s7",
+          "fr": "Moi aussi, je pense que c'est bien.",
+          "en": "Me too, I think it's good.",
+          "note": "u33-l3-n1"
+        },
+        {
+          "id": "u33-l3-s8",
+          "fr": "Tu es d'accord ?",
+          "en": "Do you agree?",
+          "note": "u33-l3-n2"
+        },
+        {
+          "id": "u33-l3-s9",
+          "fr": "Moi non plus, je n'aime pas le thé.",
+          "en": "Me neither, I don't like tea.",
+          "note": "u33-l3-n1"
+        },
+        {
+          "id": "u33-l3-s10",
+          "fr": "D'accord, on part à huit heures.",
+          "en": "OK, we leave at eight o'clock."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u33-l3-g1",
+          "prompt": "Je suis ___.",
+          "en": "I agree.",
+          "answer": "d'accord",
+          "options": [
+            "d'accord",
+            "pas d'accord",
+            "accord"
+          ],
+          "why": "u33-l3-n2"
+        },
+        {
+          "id": "u33-l3-g2",
+          "prompt": "Je ne suis ___ d'accord.",
+          "en": "I don't agree.",
+          "answer": "pas",
+          "options": [
+            "pas",
+            "plus",
+            "rien"
+          ],
+          "why": "u33-l3-n2"
+        },
+        {
+          "id": "u33-l3-g3",
+          "prompt": "Ce n'est ___ du tout facile.",
+          "en": "It's not easy at all.",
+          "answer": "pas",
+          "options": [
+            "pas",
+            "plus",
+            "jamais"
+          ],
+          "why": "u33-l3-n2"
+        },
+        {
+          "id": "u33-l3-g4",
+          "prompt": "J'aime le café. ___ aussi !",
+          "en": "I like coffee. Me too!",
+          "answer": "Moi",
+          "options": [
+            "Moi",
+            "Je",
+            "Toi"
+          ],
+          "why": "u33-l3-n1"
+        },
+        {
+          "id": "u33-l3-g5",
+          "prompt": "Je n'aime pas le sport. ___ non plus.",
+          "en": "I don't like sport. Me neither.",
+          "answer": "Moi",
+          "options": [
+            "Moi",
+            "Je",
+            "Toi"
+          ],
+          "why": "u33-l3-n1"
+        }
+      ]
+    },
+    {
+      "id": "u33-l4",
+      "title": "Story: an email from a friend",
+      "goal": "Read a friend's email, then reply with your own opinion and a question.",
+      "notes": [
+        {
+          "id": "u33-l4-n1",
+          "title": "Replying with your opinion",
+          "body": "In a reply, give your opinion with **Je pense que** or **À mon avis**, and link your ideas with **mais**, **donc** or **pourtant**. Use the same linking words you learned in this unit, one per sentence.",
+          "examples": [
+            {
+              "fr": "**À mon avis**, c'est sympa.",
+              "en": "In my opinion, it's nice."
+            },
+            {
+              "fr": "Le repas est cher, **mais** il est bon.",
+              "en": "The meal is expensive, but it's good."
+            },
+            {
+              "fr": "**Je pense que** tu vas adorer.",
+              "en": "I think you are going to love it."
+            }
+          ]
+        },
+        {
+          "id": "u33-l4-n2",
+          "title": "Email greetings and questions",
+          "body": "Start a friend's email with **Salut**, and finish with **À bientôt !** (see you soon). In a question, put **est-ce que** before the sentence, and keep the normal word order: *Est-ce que tu viens ?*",
+          "examples": [
+            {
+              "fr": "**Salut** ! Comment ça va ?",
+              "en": "Hi! How are you?"
+            },
+            {
+              "fr": "**Est-ce que** tu viens avec moi ?",
+              "en": "Are you coming with me?"
+            },
+            {
+              "fr": "**À bientôt** !",
+              "en": "See you soon!"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u33-l4-w1",
+          "fr": "génial(e)",
+          "en": "great, brilliant",
+          "tip": "Casual and enthusiastic. Sounds like 'zheh-nee-AL'."
+        },
+        {
+          "id": "u33-l4-w2",
+          "fr": "sympa",
+          "en": "nice, friendly",
+          "tip": "Casual, and does not change: sympa for everyone. Short for sympathique."
+        },
+        {
+          "id": "u33-l4-w3",
+          "fr": "un repas",
+          "en": "meal",
+          "tip": "Un bon repas = a good meal. Plural: des repas."
+        },
+        {
+          "id": "u33-l4-w4",
+          "fr": "une idée",
+          "en": "idea",
+          "tip": "J'ai une idée = I have an idea. C'est une bonne idée = it's a good idea."
+        },
+        {
+          "id": "u33-l4-w5",
+          "fr": "un spectacle",
+          "en": "show",
+          "tip": "Un spectacle de danse = a dance show."
+        },
+        {
+          "id": "u33-l4-w6",
+          "fr": "une fête",
+          "en": "party",
+          "tip": "Il y a une fête = there is a party."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u33-l4-s1",
+          "fr": "Salut ! Comment ça va ?",
+          "en": "Hi! How are you?"
+        },
+        {
+          "id": "u33-l4-s2",
+          "fr": "J'ai vu un spectacle de danse hier.",
+          "en": "I saw a dance show yesterday."
+        },
+        {
+          "id": "u33-l4-s3",
+          "fr": "C'était génial !",
+          "en": "It was great!"
+        },
+        {
+          "id": "u33-l4-s4",
+          "fr": "Le repas est cher, mais il est bon.",
+          "en": "The meal is expensive, but it's good.",
+          "note": "u33-l4-n1"
+        },
+        {
+          "id": "u33-l4-s5",
+          "fr": "À mon avis, c'est sympa.",
+          "en": "In my opinion, it's nice.",
+          "note": "u33-l4-n1"
+        },
+        {
+          "id": "u33-l4-s6",
+          "fr": "J'ai une idée.",
+          "en": "I have an idea."
+        },
+        {
+          "id": "u33-l4-s7",
+          "fr": "Il y a une fête au parc.",
+          "en": "There is a party in the park."
+        },
+        {
+          "id": "u33-l4-s8",
+          "fr": "Je pense que tu vas adorer.",
+          "en": "I think you are going to love it.",
+          "note": "u33-l4-n1"
+        },
+        {
+          "id": "u33-l4-s9",
+          "fr": "Est-ce que tu viens avec moi ?",
+          "en": "Are you coming with me?",
+          "note": "u33-l4-n2"
+        },
+        {
+          "id": "u33-l4-s10",
+          "fr": "À bientôt !",
+          "en": "See you soon!",
+          "note": "u33-l4-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u33-l4-g1",
+          "prompt": "Le repas est cher, ___ il est bon.",
+          "en": "The meal is expensive, but it's good.",
+          "answer": "mais",
+          "options": [
+            "mais",
+            "donc",
+            "parce que"
+          ],
+          "why": "u33-l4-n1"
+        },
+        {
+          "id": "u33-l4-g2",
+          "prompt": "Je ___ que tu vas adorer.",
+          "en": "I think you are going to love it.",
+          "answer": "pense",
+          "options": [
+            "pense",
+            "penses",
+            "pensez"
+          ],
+          "why": "u33-l4-n1"
+        },
+        {
+          "id": "u33-l4-g3",
+          "prompt": "Est-___ que tu viens avec moi ?",
+          "en": "Are you coming with me?",
+          "answer": "ce",
+          "options": [
+            "ce",
+            "ça",
+            "se"
+          ],
+          "why": "u33-l4-n2"
+        },
+        {
+          "id": "u33-l4-g4",
+          "prompt": "À ___ !",
+          "en": "See you soon!",
+          "answer": "bientôt",
+          "options": [
+            "bientôt",
+            "bonsoir",
+            "demain"
+          ],
+          "why": "u33-l4-n2"
+        },
+        {
+          "id": "u33-l4-g5",
+          "prompt": "___ mon avis, c'est sympa.",
+          "en": "In my opinion, it's nice.",
+          "answer": "À",
+          "options": [
+            "À",
+            "Pour",
+            "Avec"
+          ],
+          "why": "u33-l4-n1"
+        }
+      ]
+    }
+  ]
+}

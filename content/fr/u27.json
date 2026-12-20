@@ -1,0 +1,797 @@
+{
+  "id": "u27",
+  "number": 27,
+  "title": "The future",
+  "summary": "Talk about plans with the future tense: add endings to the infinitive, with a few irregular stems. Use aller + verb for what is soon.",
+  "canDo": [
+    "I can say what I will do with regular verbs, for example Je parlerai français demain.",
+    "I can use the irregular future of être, avoir, aller and faire, for example Il fera beau samedi.",
+    "I can choose between aller + verb and the future for soon and for later, for example Je vais partir dans deux jours or Je partirai plus tard.",
+    "I can read a short story about someone's plans and say which plans are near and which are later."
+  ],
+  "lessons": [
+    {
+      "id": "u27-l1",
+      "title": "Will (regular verbs)",
+      "goal": "Say what you will do with regular verbs, and when, using future time words.",
+      "notes": [
+        {
+          "id": "u27-l1-n1",
+          "title": "The future: infinitive plus endings",
+          "body": "To say what **will** happen, keep the whole infinitive (the basic form, like *parler*) and add **-ai, -as, -a, -ons, -ez, -ont**. For *-re* verbs, drop the final **-e** first: *prendre* becomes *prendr-*. The same endings work for -er, -ir and -re verbs.",
+          "examples": [
+            {
+              "fr": "Je **parlerai** français demain.",
+              "en": "I will speak French tomorrow."
+            },
+            {
+              "fr": "Tu **habiteras** à Paris ?",
+              "en": "Will you live in Paris?"
+            },
+            {
+              "fr": "Nous **mangerons** au restaurant.",
+              "en": "We will eat at the restaurant."
+            }
+          ]
+        },
+        {
+          "id": "u27-l1-n2",
+          "title": "Future time words",
+          "body": "Words such as **demain** (tomorrow), **un jour** (one day), **l'année prochaine** (next year), **la semaine prochaine** (next week) and **le mois prochain** (next month) tell you when. They can go at the start or at the end of the sentence.",
+          "examples": [
+            {
+              "fr": "**Un jour**, je **réussirai**.",
+              "en": "One day, I will succeed."
+            },
+            {
+              "fr": "Je **déménagerai** l'année prochaine.",
+              "en": "I will move house next year."
+            },
+            {
+              "fr": "**La semaine prochaine**, je **finirai** mon travail.",
+              "en": "Next week, I will finish my work."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u27-l1-w1",
+          "fr": "voyager",
+          "en": "to travel",
+          "tip": "Je voyage souvent = I often travel."
+        },
+        {
+          "id": "u27-l1-w2",
+          "fr": "déménager",
+          "en": "to move house",
+          "tip": "Je déménage = I'm moving house."
+        },
+        {
+          "id": "u27-l1-w3",
+          "fr": "un jour",
+          "en": "one day, someday"
+        },
+        {
+          "id": "u27-l1-w4",
+          "fr": "l'année prochaine",
+          "en": "next year"
+        },
+        {
+          "id": "u27-l1-w5",
+          "fr": "la semaine prochaine",
+          "en": "next week"
+        },
+        {
+          "id": "u27-l1-w6",
+          "fr": "le mois prochain",
+          "en": "next month"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u27-l1-s1",
+          "fr": "Je parlerai français demain.",
+          "en": "I will speak French tomorrow.",
+          "note": "u27-l1-n1"
+        },
+        {
+          "id": "u27-l1-s2",
+          "fr": "Tu habiteras à Paris ?",
+          "en": "Will you live in Paris?",
+          "note": "u27-l1-n1"
+        },
+        {
+          "id": "u27-l1-s3",
+          "fr": "Nous mangerons au restaurant.",
+          "en": "We will eat at the restaurant.",
+          "note": "u27-l1-n1"
+        },
+        {
+          "id": "u27-l1-s4",
+          "fr": "Un jour, je voyagerai.",
+          "en": "One day, I will travel.",
+          "note": "u27-l1-n2"
+        },
+        {
+          "id": "u27-l1-s5",
+          "fr": "L'année prochaine, je déménagerai.",
+          "en": "Next year, I will move house.",
+          "note": "u27-l1-n2"
+        },
+        {
+          "id": "u27-l1-s6",
+          "fr": "Vous travaillerez lundi ?",
+          "en": "Will you work on Monday?",
+          "note": "u27-l1-n1"
+        },
+        {
+          "id": "u27-l1-s7",
+          "fr": "Ils regarderont un film ce soir.",
+          "en": "They will watch a film tonight.",
+          "note": "u27-l1-n1"
+        },
+        {
+          "id": "u27-l1-s8",
+          "fr": "La semaine prochaine, je finirai mon travail.",
+          "en": "Next week, I will finish my work.",
+          "note": "u27-l1-n2"
+        },
+        {
+          "id": "u27-l1-s9",
+          "fr": "Le mois prochain, nous partirons.",
+          "en": "Next month, we will leave.",
+          "note": "u27-l1-n2"
+        },
+        {
+          "id": "u27-l1-s10",
+          "fr": "Tu attendras le bus ici ?",
+          "en": "Will you wait for the bus here?",
+          "note": "u27-l1-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u27-l1-g1",
+          "prompt": "Un jour, je ___ au Japon.",
+          "en": "One day, I will travel to Japan.",
+          "answer": "voyagerai",
+          "options": [
+            "voyagerai",
+            "voyage",
+            "voyagé"
+          ],
+          "why": "u27-l1-n1"
+        },
+        {
+          "id": "u27-l1-g2",
+          "prompt": "L'année prochaine, nous ___ à Lyon.",
+          "en": "Next year, we will move house to Lyon.",
+          "answer": "déménagerons",
+          "options": [
+            "déménagerons",
+            "déménageons",
+            "déménagé"
+          ],
+          "why": "u27-l1-n1"
+        },
+        {
+          "id": "u27-l1-g3",
+          "prompt": "Demain, tu ___ à la maison ?",
+          "en": "Will you stay at home tomorrow?",
+          "answer": "resteras",
+          "options": [
+            "resteras",
+            "restes",
+            "rester"
+          ],
+          "why": "u27-l1-n1"
+        },
+        {
+          "id": "u27-l1-g4",
+          "prompt": "Samedi, nous ___ au restaurant.",
+          "en": "On Saturday, we will eat at the restaurant.",
+          "answer": "mangerons",
+          "options": [
+            "mangerons",
+            "mangeons",
+            "mangerai"
+          ],
+          "why": "u27-l1-n1"
+        },
+        {
+          "id": "u27-l1-g5",
+          "prompt": "Demain, elle ___ le train à huit heures.",
+          "en": "Tomorrow she will take the eight o'clock train.",
+          "answer": "prendra",
+          "options": [
+            "prendra",
+            "prend",
+            "prendre"
+          ],
+          "why": "u27-l1-n1"
+        }
+      ]
+    },
+    {
+      "id": "u27-l2",
+      "title": "Irregular stems",
+      "goal": "Use the irregular future of être, avoir, aller, faire, pouvoir and venir.",
+      "notes": [
+        {
+          "id": "u27-l2-n1",
+          "title": "Irregular stems: être, avoir, aller",
+          "body": "Some verbs change their stem in the future (the part before the ending). The endings stay the same: **-ai, -as, -a, -ons, -ez, -ont**. Learn the new stem with each verb: **être** becomes **ser-**, **avoir** becomes **aur-**, **aller** becomes **ir-**.",
+          "examples": [
+            {
+              "fr": "Je **serai** en retard demain.",
+              "en": "I will be late tomorrow."
+            },
+            {
+              "fr": "Tu **auras** faim ce soir ?",
+              "en": "Will you be hungry tonight?"
+            },
+            {
+              "fr": "Tu **iras** au cinéma samedi ?",
+              "en": "Will you go to the cinema on Saturday?"
+            }
+          ]
+        },
+        {
+          "id": "u27-l2-n2",
+          "title": "More stems: faire, pouvoir, venir, falloir",
+          "body": "**Faire** becomes **fer-**, **pouvoir** becomes **pourr-**, **venir** becomes **viendr-**. *Il faut* (one must) becomes **il faudra** (one will have to). Add the normal endings to each new stem: *je ferai*, *tu feras*, *il fera*.",
+          "examples": [
+            {
+              "fr": "Il **fera** froid lundi.",
+              "en": "It will be cold on Monday."
+            },
+            {
+              "fr": "Je **pourrai** venir samedi.",
+              "en": "I will be able to come on Saturday."
+            },
+            {
+              "fr": "Il **faudra** prendre le train.",
+              "en": "We will have to take the train."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u27-l2-w1",
+          "fr": "il faudra",
+          "en": "one will have to",
+          "tip": "The future of il faut (one must)."
+        },
+        {
+          "id": "u27-l2-w2",
+          "fr": "un emploi",
+          "en": "job",
+          "tip": "A job you have, like un travail."
+        },
+        {
+          "id": "u27-l2-w3",
+          "fr": "un appartement",
+          "en": "flat",
+          "tip": "Often shortened to un appart."
+        },
+        {
+          "id": "u27-l2-w4",
+          "fr": "le permis de conduire",
+          "en": "driving licence"
+        },
+        {
+          "id": "u27-l2-w5",
+          "fr": "un rêve",
+          "en": "dream",
+          "tip": "Mon rêve, c'est… = My dream is…"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u27-l2-s1",
+          "fr": "Je serai en retard demain.",
+          "en": "I will be late tomorrow.",
+          "note": "u27-l2-n1"
+        },
+        {
+          "id": "u27-l2-s2",
+          "fr": "Tu auras faim ce soir ?",
+          "en": "Will you be hungry tonight?",
+          "note": "u27-l2-n1"
+        },
+        {
+          "id": "u27-l2-s3",
+          "fr": "Nous irons au cinéma samedi.",
+          "en": "We will go to the cinema on Saturday.",
+          "note": "u27-l2-n1"
+        },
+        {
+          "id": "u27-l2-s4",
+          "fr": "Tu feras les courses demain ?",
+          "en": "Will you do the shopping tomorrow?",
+          "note": "u27-l2-n2"
+        },
+        {
+          "id": "u27-l2-s5",
+          "fr": "Il fera beau samedi.",
+          "en": "The weather will be fine on Saturday.",
+          "note": "u27-l2-n2"
+        },
+        {
+          "id": "u27-l2-s6",
+          "fr": "Je pourrai venir samedi.",
+          "en": "I will be able to come on Saturday.",
+          "note": "u27-l2-n2"
+        },
+        {
+          "id": "u27-l2-s7",
+          "fr": "J'aurai un emploi l'année prochaine.",
+          "en": "I will have a job next year.",
+          "note": "u27-l2-n1"
+        },
+        {
+          "id": "u27-l2-s8",
+          "fr": "Tu auras ton permis de conduire ?",
+          "en": "Will you get your driving licence?",
+          "note": "u27-l2-n1"
+        },
+        {
+          "id": "u27-l2-s9",
+          "fr": "Il faudra prendre le train.",
+          "en": "We will have to take the train.",
+          "note": "u27-l2-n2"
+        },
+        {
+          "id": "u27-l2-s10",
+          "fr": "Mon rêve, c'est d'avoir un appartement.",
+          "en": "My dream is to have a flat."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u27-l2-g1",
+          "prompt": "Demain, il ___ beau.",
+          "en": "Tomorrow the weather will be fine.",
+          "answer": "fera",
+          "options": [
+            "fera",
+            "fait",
+            "ferai"
+          ],
+          "why": "u27-l2-n2"
+        },
+        {
+          "id": "u27-l2-g2",
+          "prompt": "Je ___ à Paris l'année prochaine.",
+          "en": "I will be in Paris next year.",
+          "answer": "serai",
+          "options": [
+            "serai",
+            "suis",
+            "serais"
+          ],
+          "why": "u27-l2-n1"
+        },
+        {
+          "id": "u27-l2-g3",
+          "prompt": "Nous ___ au parc samedi.",
+          "en": "We will go to the park on Saturday.",
+          "answer": "irons",
+          "options": [
+            "irons",
+            "allons",
+            "irions"
+          ],
+          "why": "u27-l2-n1"
+        },
+        {
+          "id": "u27-l2-g4",
+          "prompt": "Samedi, vous ___ du sport ?",
+          "en": "On Saturday, will you do some sport?",
+          "answer": "ferez",
+          "options": [
+            "ferez",
+            "faites",
+            "ferons"
+          ],
+          "why": "u27-l2-n2"
+        },
+        {
+          "id": "u27-l2-g5",
+          "prompt": "Il ___ partir tôt.",
+          "en": "We will have to leave early.",
+          "answer": "faudra",
+          "options": [
+            "faudra",
+            "faut",
+            "faudrait"
+          ],
+          "why": "u27-l2-n2"
+        }
+      ]
+    },
+    {
+      "id": "u27-l3",
+      "title": "Going to or will?",
+      "goal": "Choose between aller + verb and the future for soon and for later, and say when with dans and plus tard.",
+      "notes": [
+        {
+          "id": "u27-l3-n1",
+          "title": "Aller + verb or the future?",
+          "body": "**Aller + infinitive** (*je vais manger*) is for something soon or already planned, like English *I'm going to*. The **future** (*je mangerai*) is for something later, or a general plan or promise. Both talk about the future, so choose by how near and how sure it is.",
+          "examples": [
+            {
+              "fr": "Ce soir, je **vais manger**.",
+              "en": "Tonight, I'm going to eat."
+            },
+            {
+              "fr": "Tu **vas partir** demain ?",
+              "en": "Are you going to leave tomorrow?"
+            },
+            {
+              "fr": "Un jour, je **partirai** au Canada.",
+              "en": "One day, I will leave for Canada."
+            }
+          ]
+        },
+        {
+          "id": "u27-l3-n2",
+          "title": "Dans, plus tard and peut-être",
+          "body": "**Dans** + a time (*dans deux jours*) means *in* two days, in a week, in a month. **Plus tard** means *later*. **Peut-être** (*maybe*) goes at the start of the sentence, followed by the verb in the future.",
+          "examples": [
+            {
+              "fr": "Je te téléphone **dans deux jours**.",
+              "en": "I'll phone you in two days."
+            },
+            {
+              "fr": "Je mangerai **plus tard**.",
+              "en": "I'll eat later."
+            },
+            {
+              "fr": "**Peut-être**, je viendrai demain.",
+              "en": "Maybe I'll come tomorrow."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u27-l3-w1",
+          "fr": "dans deux jours",
+          "en": "in two days"
+        },
+        {
+          "id": "u27-l3-w2",
+          "fr": "dans une semaine",
+          "en": "in a week"
+        },
+        {
+          "id": "u27-l3-w3",
+          "fr": "dans un mois",
+          "en": "in a month"
+        },
+        {
+          "id": "u27-l3-w4",
+          "fr": "plus tard",
+          "en": "later"
+        },
+        {
+          "id": "u27-l3-w5",
+          "fr": "peut-être",
+          "en": "maybe"
+        },
+        {
+          "id": "u27-l3-w6",
+          "fr": "vraiment",
+          "en": "really",
+          "tip": "Il est vraiment content = he's really happy."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u27-l3-s1",
+          "fr": "Ce soir, je vais manger.",
+          "en": "Tonight, I'm going to eat.",
+          "note": "u27-l3-n1"
+        },
+        {
+          "id": "u27-l3-s2",
+          "fr": "Je vais partir dans deux jours.",
+          "en": "I'm going to leave in two days.",
+          "note": "u27-l3-n2"
+        },
+        {
+          "id": "u27-l3-s3",
+          "fr": "Je partirai plus tard.",
+          "en": "I'll leave later.",
+          "note": "u27-l3-n2"
+        },
+        {
+          "id": "u27-l3-s4",
+          "fr": "Un jour, je partirai au Canada.",
+          "en": "One day, I will leave for Canada.",
+          "note": "u27-l3-n1"
+        },
+        {
+          "id": "u27-l3-s5",
+          "fr": "Tu vas être en retard !",
+          "en": "You're going to be late!",
+          "note": "u27-l3-n1"
+        },
+        {
+          "id": "u27-l3-s6",
+          "fr": "Je viendrai peut-être demain.",
+          "en": "Maybe I'll come tomorrow.",
+          "note": "u27-l3-n2"
+        },
+        {
+          "id": "u27-l3-s7",
+          "fr": "Nous déménagerons dans un mois.",
+          "en": "We will move house in a month.",
+          "note": "u27-l3-n2"
+        },
+        {
+          "id": "u27-l3-s8",
+          "fr": "Il sera vraiment content.",
+          "en": "He will be really happy."
+        },
+        {
+          "id": "u27-l3-s9",
+          "fr": "Tu viendras dans une semaine ?",
+          "en": "Will you come in a week?",
+          "note": "u27-l3-n2"
+        },
+        {
+          "id": "u27-l3-s10",
+          "fr": "Je vais téléphoner à Léa demain.",
+          "en": "I'm going to phone Léa tomorrow.",
+          "note": "u27-l3-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u27-l3-g1",
+          "prompt": "Tu ___ être en retard !",
+          "en": "You're going to be late!",
+          "answer": "vas",
+          "options": [
+            "vas",
+            "iras",
+            "es"
+          ],
+          "why": "u27-l3-n1"
+        },
+        {
+          "id": "u27-l3-g2",
+          "prompt": "Un jour, nous ___ au Japon.",
+          "en": "One day, we will leave for Japan.",
+          "answer": "partirons",
+          "options": [
+            "partirons",
+            "partons",
+            "partions"
+          ],
+          "why": "u27-l3-n1"
+        },
+        {
+          "id": "u27-l3-g3",
+          "prompt": "Ils arriveront ___ une semaine.",
+          "en": "They will arrive in a week.",
+          "answer": "dans",
+          "options": [
+            "dans",
+            "il y a",
+            "pendant"
+          ],
+          "why": "u27-l3-n2"
+        },
+        {
+          "id": "u27-l3-g4",
+          "prompt": "Je ___ acheter du pain demain.",
+          "en": "I'm going to buy some bread tomorrow.",
+          "answer": "vais",
+          "options": [
+            "vais",
+            "irai",
+            "vas"
+          ],
+          "why": "u27-l3-n1"
+        },
+        {
+          "id": "u27-l3-g5",
+          "prompt": "Nous ___ peut-être au café.",
+          "en": "Maybe we will eat at the café.",
+          "answer": "mangerons",
+          "options": [
+            "mangerons",
+            "mangeons",
+            "mangerez"
+          ],
+          "why": "u27-l3-n2"
+        }
+      ]
+    },
+    {
+      "id": "u27-l4",
+      "title": "Mes projets (story)",
+      "goal": "Read a short story about plans and tell the near plans from the later ones.",
+      "notes": [
+        {
+          "id": "u27-l4-n1",
+          "title": "Near plans and later plans",
+          "body": "In a story about plans, **aller + verb** shows a near plan (*elle va parler*). The **future** shows a later plan or a dream (*ils habiteront*). Some future forms are irregular, like *ira*, *fera* and *viendra* (see Lesson 2). Time words such as **un jour** (one day) tell you when.",
+          "examples": [
+            {
+              "fr": "Demain, elle **va partir**.",
+              "en": "Tomorrow she is going to leave."
+            },
+            {
+              "fr": "Un jour, ils **habiteront** ensemble.",
+              "en": "One day, they will live together."
+            },
+            {
+              "fr": "Le samedi, elle **ira** au parc.",
+              "en": "On Saturdays, she will go to the park."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u27-l4-w1",
+          "fr": "la mer",
+          "en": "sea",
+          "tip": "Près de la mer = near the sea."
+        },
+        {
+          "id": "u27-l4-w2",
+          "fr": "espérer",
+          "en": "to hope",
+          "tip": "J'espère = I hope."
+        },
+        {
+          "id": "u27-l4-w3",
+          "fr": "un concert",
+          "en": "concert"
+        },
+        {
+          "id": "u27-l4-w4",
+          "fr": "la danse",
+          "en": "dance"
+        },
+        {
+          "id": "u27-l4-w5",
+          "fr": "un cours",
+          "en": "class, lesson",
+          "tip": "Un cours de danse = a dance class."
+        },
+        {
+          "id": "u27-l4-w6",
+          "fr": "un sac à dos",
+          "en": "backpack"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u27-l4-s1",
+          "fr": "Léa a un grand rêve.",
+          "en": "Léa has a big dream."
+        },
+        {
+          "id": "u27-l4-s2",
+          "fr": "Demain, elle va parler à Marc.",
+          "en": "Tomorrow she is going to talk to Marc.",
+          "note": "u27-l4-n1"
+        },
+        {
+          "id": "u27-l4-s3",
+          "fr": "Marc a un appartement près de la mer.",
+          "en": "Marc has a flat near the sea."
+        },
+        {
+          "id": "u27-l4-s4",
+          "fr": "Elle espère voir Marc souvent.",
+          "en": "She hopes to see Marc often."
+        },
+        {
+          "id": "u27-l4-s5",
+          "fr": "Un jour, ils habiteront ensemble.",
+          "en": "One day, they will live together.",
+          "note": "u27-l4-n1"
+        },
+        {
+          "id": "u27-l4-s6",
+          "fr": "Le samedi, elle ira au parc.",
+          "en": "On Saturdays, she will go to the park.",
+          "note": "u27-l4-n1"
+        },
+        {
+          "id": "u27-l4-s7",
+          "fr": "Elle prendra un cours de danse.",
+          "en": "She will take a dance class.",
+          "note": "u27-l4-n1"
+        },
+        {
+          "id": "u27-l4-s8",
+          "fr": "Marc fera du vélo le week-end.",
+          "en": "Marc will go cycling at the weekend.",
+          "note": "u27-l4-n1"
+        },
+        {
+          "id": "u27-l4-s9",
+          "fr": "Elle prendra son sac à dos.",
+          "en": "She will take her backpack."
+        },
+        {
+          "id": "u27-l4-s10",
+          "fr": "Léa est très contente !",
+          "en": "Léa is very happy."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u27-l4-g1",
+          "prompt": "Le samedi, Léa ___ à un concert.",
+          "en": "On Saturdays, Léa will go to a concert.",
+          "answer": "ira",
+          "options": [
+            "ira",
+            "va",
+            "irai"
+          ],
+          "why": "u27-l4-n1"
+        },
+        {
+          "id": "u27-l4-g2",
+          "prompt": "Un jour, ils ___ ensemble.",
+          "en": "One day, they will live together.",
+          "answer": "habiteront",
+          "options": [
+            "habiteront",
+            "habitent",
+            "habiter"
+          ],
+          "why": "u27-l4-n1"
+        },
+        {
+          "id": "u27-l4-g3",
+          "prompt": "Marc ___ avec Léa au concert.",
+          "en": "Marc will come to the concert with Léa.",
+          "answer": "viendra",
+          "options": [
+            "viendra",
+            "vient",
+            "venir"
+          ],
+          "why": "u27-l4-n1"
+        },
+        {
+          "id": "u27-l4-g4",
+          "prompt": "Marc ___ du sport le matin.",
+          "en": "Marc will do some sport in the morning.",
+          "answer": "fera",
+          "options": [
+            "fera",
+            "fait",
+            "faire"
+          ],
+          "why": "u27-l4-n1"
+        },
+        {
+          "id": "u27-l4-g5",
+          "prompt": "Léa ___ parler à Marc demain.",
+          "en": "Léa is going to talk to Marc tomorrow.",
+          "answer": "va",
+          "options": [
+            "va",
+            "ira",
+            "parle"
+          ],
+          "why": "u27-l4-n1"
+        }
+      ]
+    }
+  ]
+}

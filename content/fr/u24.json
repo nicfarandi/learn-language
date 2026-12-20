@@ -1,0 +1,820 @@
+{
+  "id": "u24",
+  "number": 24,
+  "title": "Which past?",
+  "summary": "Put the two past tenses together: the imparfait for the scene and the passé composé for what happened, with pendant que, quand and en train de. Finish with a short story about a car breakdown.",
+  "canDo": [
+    "Tell a past scene and the event that breaks into it, such as Il pleuvait quand je suis sorti and Tout à coup, mon parapluie est tombé.",
+    "Say what was going on when something happened, using pendant que, quand and être en train de, such as Pendant que je mangeais, tu lisais and J'étais en train de manger.",
+    "Choose between the imparfait and the passé composé in a short text, using time words such as encore, tout de suite and la veille.",
+    "Follow a short story about a car breakdown, and tell the background lines from the events."
+  ],
+  "lessons": [
+    {
+      "id": "u24-l1",
+      "title": "Background and event",
+      "goal": "Tell a past scene and the event that happens in it, using the imparfait for the scene and the passé composé for the event.",
+      "notes": [
+        {
+          "id": "u24-l1-n1",
+          "title": "Scene and event",
+          "body": "Use the **imparfait** for the **scene**: the weather, what was going on, what you were doing. Use the **passé composé** for the **event**: the one thing that happened. The scene is the background, and the event breaks into it, joined by **quand** (when).",
+          "examples": [
+            {
+              "fr": "Il pleuvait quand je suis sorti.",
+              "en": "It was raining when I went out."
+            },
+            {
+              "fr": "Je dormais quand Paul est arrivé.",
+              "en": "I was sleeping when Paul arrived."
+            },
+            {
+              "fr": "Il faisait froid quand je suis parti.",
+              "en": "It was cold when I left."
+            }
+          ]
+        },
+        {
+          "id": "u24-l1-n2",
+          "title": "Suddenly and all of a sudden",
+          "body": "**Soudain** and **tout à coup** both mean *suddenly*. They start a sentence and introduce an event, so the verb after them is usually in the **passé composé**. Put a comma after them: *Soudain, j'ai entendu un bruit.*",
+          "examples": [
+            {
+              "fr": "Soudain, j'ai entendu un bruit.",
+              "en": "Suddenly, I heard a noise."
+            },
+            {
+              "fr": "Tout à coup, mon parapluie est tombé.",
+              "en": "All of a sudden, my umbrella fell."
+            },
+            {
+              "fr": "Tout à coup, Léa est arrivée.",
+              "en": "All of a sudden, Léa arrived."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u24-l1-w1",
+          "fr": "soudain",
+          "en": "suddenly",
+          "tip": "Soudain, j'ai entendu un bruit = Suddenly, I heard a noise."
+        },
+        {
+          "id": "u24-l1-w2",
+          "fr": "tout à coup",
+          "en": "all of a sudden",
+          "tip": "Tout à coup, mon parapluie est tombé = All of a sudden, my umbrella fell."
+        },
+        {
+          "id": "u24-l1-w3",
+          "fr": "la pluie",
+          "en": "rain",
+          "tip": "Il pleuvait = it was raining. La pluie is the noun: rain."
+        },
+        {
+          "id": "u24-l1-w4",
+          "fr": "un parapluie",
+          "en": "umbrella",
+          "tip": "Un parapluie is masculine, so it takes un."
+        },
+        {
+          "id": "u24-l1-w5",
+          "fr": "mouillé(e)",
+          "en": "wet",
+          "tip": "Mouillé for a masculine thing, mouillée for a feminine one: mon manteau est mouillé."
+        },
+        {
+          "id": "u24-l1-w6",
+          "fr": "dormir",
+          "en": "to sleep",
+          "tip": "Je dormais = I was sleeping."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u24-l1-s1",
+          "fr": "Il pleuvait quand je suis sorti.",
+          "en": "It was raining when I went out.",
+          "note": "u24-l1-n1"
+        },
+        {
+          "id": "u24-l1-s2",
+          "fr": "Je dormais quand Paul est arrivé.",
+          "en": "I was sleeping when Paul arrived.",
+          "note": "u24-l1-n1"
+        },
+        {
+          "id": "u24-l1-s3",
+          "fr": "Il faisait froid quand je suis parti.",
+          "en": "It was cold when I left.",
+          "note": "u24-l1-n1"
+        },
+        {
+          "id": "u24-l1-s4",
+          "fr": "Soudain, j'ai entendu un bruit.",
+          "en": "Suddenly, I heard a noise.",
+          "note": "u24-l1-n2"
+        },
+        {
+          "id": "u24-l1-s5",
+          "fr": "Tout à coup, mon parapluie est tombé.",
+          "en": "All of a sudden, my umbrella fell.",
+          "note": "u24-l1-n2"
+        },
+        {
+          "id": "u24-l1-s6",
+          "fr": "La pluie a mouillé mon manteau.",
+          "en": "The rain soaked my coat."
+        },
+        {
+          "id": "u24-l1-s7",
+          "fr": "Il pleuvait, et j'avais un parapluie.",
+          "en": "It was raining, and I had an umbrella.",
+          "note": "u24-l1-n1"
+        },
+        {
+          "id": "u24-l1-s8",
+          "fr": "Tout à coup, Léa est arrivée.",
+          "en": "All of a sudden, Léa arrived.",
+          "note": "u24-l1-n2"
+        },
+        {
+          "id": "u24-l1-s9",
+          "fr": "Mes chaussures sont mouillées.",
+          "en": "My shoes are wet."
+        },
+        {
+          "id": "u24-l1-s10",
+          "fr": "Je dormais, et il faisait nuit.",
+          "en": "I was sleeping, and it was dark.",
+          "note": "u24-l1-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u24-l1-g1",
+          "prompt": "Il ___ quand je suis sorti.",
+          "en": "It was raining when I went out.",
+          "answer": "pleuvait",
+          "options": [
+            "pleuvait",
+            "pleut"
+          ],
+          "why": "u24-l1-n1"
+        },
+        {
+          "id": "u24-l1-g2",
+          "prompt": "Soudain, j'___ entendu un bruit.",
+          "en": "Suddenly, I heard a noise.",
+          "answer": "ai",
+          "options": [
+            "ai",
+            "avais"
+          ],
+          "why": "u24-l1-n2"
+        },
+        {
+          "id": "u24-l1-g3",
+          "prompt": "Je ___ quand Paul est arrivé.",
+          "en": "I was sleeping when Paul arrived.",
+          "answer": "dormais",
+          "options": [
+            "dormais",
+            "dors"
+          ],
+          "why": "u24-l1-n1"
+        },
+        {
+          "id": "u24-l1-g4",
+          "prompt": "Tout à ___, mon parapluie est tombé.",
+          "en": "All of a sudden, my umbrella fell.",
+          "answer": "coup",
+          "options": [
+            "coup",
+            "temps"
+          ],
+          "why": "u24-l1-n2"
+        },
+        {
+          "id": "u24-l1-g5",
+          "prompt": "Il ___ froid quand je suis parti.",
+          "en": "It was cold when I left.",
+          "answer": "faisait",
+          "options": [
+            "faisait",
+            "fait"
+          ],
+          "why": "u24-l1-n1"
+        }
+      ]
+    },
+    {
+      "id": "u24-l2",
+      "title": "Interrupted actions",
+      "goal": "Say what was going on when something else happened, using pendant que, quand, au moment où and être en train de.",
+      "notes": [
+        {
+          "id": "u24-l2-n1",
+          "title": "Two things at the same time",
+          "body": "**Pendant que** means *while*. Use it when two things were going on together. Both verbs are in the **imparfait**, and a comma comes after the first part.",
+          "examples": [
+            {
+              "fr": "Pendant que je mangeais, tu lisais.",
+              "en": "While I was eating, you were reading."
+            },
+            {
+              "fr": "Pendant que nous dormions, il pleuvait.",
+              "en": "While we were sleeping, it was raining."
+            },
+            {
+              "fr": "Paul parlait pendant que j'écoutais.",
+              "en": "Paul was talking while I was listening."
+            }
+          ]
+        },
+        {
+          "id": "u24-l2-n2",
+          "title": "A short event breaks in",
+          "body": "A long action in the **imparfait** is often broken into by a short event in the **passé composé**. Use **quand** (when) or **au moment où** (just as) before the event. **Être en train de** plus a verb means *was in the middle of*: *j'étais en train de manger*.",
+          "examples": [
+            {
+              "fr": "Je prenais une douche quand Paul a frappé.",
+              "en": "I was having a shower when Paul knocked."
+            },
+            {
+              "fr": "Au moment où le téléphone a sonné, je dormais.",
+              "en": "Just as the phone rang, I was sleeping."
+            },
+            {
+              "fr": "J'étais en train de manger quand Paul a frappé.",
+              "en": "I was in the middle of eating when Paul knocked."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u24-l2-w1",
+          "fr": "pendant que",
+          "en": "while",
+          "tip": "Pendant que je mangeais, tu lisais = While I was eating, you were reading."
+        },
+        {
+          "id": "u24-l2-w2",
+          "fr": "au moment où",
+          "en": "just as",
+          "tip": "Au moment où Paul a frappé = Just as Paul knocked."
+        },
+        {
+          "id": "u24-l2-w3",
+          "fr": "en train de",
+          "en": "in the middle of",
+          "tip": "J'étais en train de manger = I was in the middle of eating."
+        },
+        {
+          "id": "u24-l2-w4",
+          "fr": "sonner",
+          "en": "to ring",
+          "tip": "Le téléphone a sonné = The phone rang."
+        },
+        {
+          "id": "u24-l2-w5",
+          "fr": "la douche",
+          "en": "shower",
+          "tip": "Je prenais une douche = I was having a shower."
+        },
+        {
+          "id": "u24-l2-w6",
+          "fr": "frapper",
+          "en": "to knock",
+          "tip": "Frapper à la porte = to knock on the door."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u24-l2-s1",
+          "fr": "Pendant que je mangeais, tu lisais.",
+          "en": "While I was eating, you were reading.",
+          "note": "u24-l2-n1"
+        },
+        {
+          "id": "u24-l2-s2",
+          "fr": "Pendant que nous dormions, il pleuvait.",
+          "en": "While we were sleeping, it was raining.",
+          "note": "u24-l2-n1"
+        },
+        {
+          "id": "u24-l2-s3",
+          "fr": "Le téléphone a sonné pendant ma douche.",
+          "en": "The phone rang during my shower.",
+          "note": "u24-l2-n2"
+        },
+        {
+          "id": "u24-l2-s4",
+          "fr": "Je prenais une douche quand Paul a frappé.",
+          "en": "I was having a shower when Paul knocked.",
+          "note": "u24-l2-n2"
+        },
+        {
+          "id": "u24-l2-s5",
+          "fr": "J'étais en train de manger.",
+          "en": "I was in the middle of eating.",
+          "note": "u24-l2-n2"
+        },
+        {
+          "id": "u24-l2-s6",
+          "fr": "Au moment où Paul a frappé, je mangeais.",
+          "en": "Just as Paul knocked, I was eating.",
+          "note": "u24-l2-n2"
+        },
+        {
+          "id": "u24-l2-s7",
+          "fr": "Pendant que tu dormais, je lisais.",
+          "en": "While you were sleeping, I was reading.",
+          "note": "u24-l2-n1"
+        },
+        {
+          "id": "u24-l2-s8",
+          "fr": "Paul parlait pendant que j'écoutais.",
+          "en": "Paul was talking while I was listening.",
+          "note": "u24-l2-n1"
+        },
+        {
+          "id": "u24-l2-s9",
+          "fr": "Tu mangeais quand le chat est entré.",
+          "en": "You were eating when the cat came in.",
+          "note": "u24-l2-n2"
+        },
+        {
+          "id": "u24-l2-s10",
+          "fr": "Nous étions en train de dîner.",
+          "en": "We were having dinner.",
+          "note": "u24-l2-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u24-l2-g1",
+          "prompt": "___ je mangeais, tu lisais.",
+          "en": "While I was eating, you were reading.",
+          "answer": "Pendant que",
+          "options": [
+            "Pendant que",
+            "Pendant"
+          ],
+          "why": "u24-l2-n1"
+        },
+        {
+          "id": "u24-l2-g2",
+          "prompt": "Je prenais une douche ___ Paul a frappé.",
+          "en": "I was having a shower when Paul knocked.",
+          "answer": "quand",
+          "options": [
+            "quand",
+            "pendant"
+          ],
+          "why": "u24-l2-n2"
+        },
+        {
+          "id": "u24-l2-g3",
+          "prompt": "J'étais ___ de manger quand Paul a frappé.",
+          "en": "I was in the middle of eating when Paul knocked.",
+          "answer": "en train",
+          "options": [
+            "en train",
+            "en retard"
+          ],
+          "why": "u24-l2-n2"
+        },
+        {
+          "id": "u24-l2-g4",
+          "prompt": "Le téléphone a ___ pendant ma douche.",
+          "en": "The phone rang during my shower.",
+          "answer": "sonné",
+          "options": [
+            "sonné",
+            "sonnait"
+          ],
+          "why": "u24-l2-n2"
+        },
+        {
+          "id": "u24-l2-g5",
+          "prompt": "Tu ___ quand le chat est entré.",
+          "en": "You were eating when the cat came in.",
+          "answer": "mangeais",
+          "options": [
+            "mangeais",
+            "as mangé"
+          ],
+          "why": "u24-l2-n2"
+        }
+      ]
+    },
+    {
+      "id": "u24-l3",
+      "title": "Practice",
+      "goal": "Choose between the imparfait and the passé composé in a short text, using time words such as encore, tout de suite and la veille.",
+      "notes": [
+        {
+          "id": "u24-l3-n1",
+          "title": "Scene or event?",
+          "body": "Read each verb and ask: is it **the scene** (what was going on, the weather, how someone felt, what there was) or **one thing that happened**? The scene takes the **imparfait**. The one thing takes the **passé composé**.",
+          "examples": [
+            {
+              "fr": "Il faisait nuit.",
+              "en": "It was dark. (scene, imparfait)"
+            },
+            {
+              "fr": "Le téléphone a sonné.",
+              "en": "The phone rang. (event, passé composé)"
+            },
+            {
+              "fr": "Vous étiez malade, monsieur ?",
+              "en": "Were you ill, sir? (scene, imparfait)"
+            }
+          ]
+        },
+        {
+          "id": "u24-l3-n2",
+          "title": "Time words and their tense",
+          "body": "**Encore** (still) and **pendant des heures** (for hours) describe something that carried on, so they go with the **imparfait**. **De nouveau** (again) and **tout de suite** (right away) describe something that happened, so they go with the **passé composé**.",
+          "examples": [
+            {
+              "fr": "Il pleuvait encore à midi.",
+              "en": "It was still raining at noon."
+            },
+            {
+              "fr": "Nous avons attendu pendant des heures.",
+              "en": "We waited for hours."
+            },
+            {
+              "fr": "Je suis parti tout de suite.",
+              "en": "I left right away."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u24-l3-w1",
+          "fr": "la veille",
+          "en": "the day before",
+          "tip": "La veille, j'étais malade = The day before, I was ill."
+        },
+        {
+          "id": "u24-l3-w2",
+          "fr": "tout de suite",
+          "en": "right away",
+          "tip": "Je suis parti tout de suite = I left right away."
+        },
+        {
+          "id": "u24-l3-w3",
+          "fr": "encore",
+          "en": "still",
+          "tip": "Il pleuvait encore = It was still raining."
+        },
+        {
+          "id": "u24-l3-w4",
+          "fr": "de nouveau",
+          "en": "again",
+          "tip": "Paul a frappé de nouveau = Paul knocked again."
+        },
+        {
+          "id": "u24-l3-w5",
+          "fr": "pendant des heures",
+          "en": "for hours",
+          "tip": "Nous avons attendu pendant des heures = We waited for hours."
+        },
+        {
+          "id": "u24-l3-w6",
+          "fr": "à ce moment-là",
+          "en": "at that moment",
+          "tip": "À ce moment-là, il faisait nuit = At that moment, it was dark."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u24-l3-s1",
+          "fr": "La veille, j'étais malade.",
+          "en": "The day before, I was ill.",
+          "note": "u24-l3-n1"
+        },
+        {
+          "id": "u24-l3-s2",
+          "fr": "Il pleuvait encore à midi.",
+          "en": "It was still raining at noon.",
+          "note": "u24-l3-n2"
+        },
+        {
+          "id": "u24-l3-s3",
+          "fr": "Soudain, Paul a frappé de nouveau.",
+          "en": "Suddenly, Paul knocked again.",
+          "note": "u24-l3-n2"
+        },
+        {
+          "id": "u24-l3-s4",
+          "fr": "Nous avons attendu pendant des heures.",
+          "en": "We waited for hours.",
+          "note": "u24-l3-n2"
+        },
+        {
+          "id": "u24-l3-s5",
+          "fr": "Je suis parti tout de suite.",
+          "en": "I left right away.",
+          "note": "u24-l3-n2"
+        },
+        {
+          "id": "u24-l3-s6",
+          "fr": "À ce moment-là, le téléphone a sonné.",
+          "en": "At that moment, the phone rang.",
+          "note": "u24-l3-n1"
+        },
+        {
+          "id": "u24-l3-s7",
+          "fr": "À ce moment-là, il faisait nuit.",
+          "en": "At that moment, it was dark.",
+          "note": "u24-l3-n1"
+        },
+        {
+          "id": "u24-l3-s8",
+          "fr": "Il était tard, et j'étais fatigué.",
+          "en": "It was late, and I was tired.",
+          "note": "u24-l3-n1"
+        },
+        {
+          "id": "u24-l3-s9",
+          "fr": "Le matin, je prenais le train.",
+          "en": "In the morning, I used to take the train.",
+          "note": "u24-l3-n1"
+        },
+        {
+          "id": "u24-l3-s10",
+          "fr": "La veille, nous étions à Lyon.",
+          "en": "The day before, we were in Lyon.",
+          "note": "u24-l3-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u24-l3-g1",
+          "prompt": "La veille, j'___ malade.",
+          "en": "The day before, I was ill.",
+          "answer": "étais",
+          "options": [
+            "étais",
+            "suis"
+          ],
+          "why": "u24-l3-n1"
+        },
+        {
+          "id": "u24-l3-g2",
+          "prompt": "Soudain, Paul ___ frappé de nouveau.",
+          "en": "Suddenly, Paul knocked again.",
+          "answer": "a",
+          "options": [
+            "a",
+            "était"
+          ],
+          "why": "u24-l3-n1"
+        },
+        {
+          "id": "u24-l3-g3",
+          "prompt": "Nous ___ attendu pendant des heures.",
+          "en": "We waited for hours.",
+          "answer": "avons",
+          "options": [
+            "avons",
+            "sommes"
+          ],
+          "why": "u24-l3-n2"
+        },
+        {
+          "id": "u24-l3-g4",
+          "prompt": "Je suis parti ___ de suite.",
+          "en": "I left right away.",
+          "answer": "tout",
+          "options": [
+            "tout",
+            "encore"
+          ],
+          "why": "u24-l3-n2"
+        },
+        {
+          "id": "u24-l3-g5",
+          "prompt": "Vous ___ malade, monsieur ?",
+          "en": "Were you ill, sir?",
+          "answer": "étiez",
+          "options": [
+            "étiez",
+            "êtes"
+          ],
+          "why": "u24-l3-n1"
+        }
+      ]
+    },
+    {
+      "id": "u24-l4",
+      "title": "Story: the breakdown",
+      "goal": "Follow a short story about a car breakdown, and tell the background lines from the events.",
+      "notes": [
+        {
+          "id": "u24-l4-n1",
+          "title": "Background and events in a story",
+          "body": "Read the story line by line. Ask of each line: is it the scene (imparfait) or one thing that happened (passé composé)? With **être** verbs, the past form agrees with the subject: *la voiture est tombée*, *nous sommes rentrés*.",
+          "examples": [
+            {
+              "fr": "C'était un samedi d'été.",
+              "en": "It was a Saturday in summer. (scene)"
+            },
+            {
+              "fr": "Mon père a appelé un mécanicien.",
+              "en": "My father called a mechanic. (event)"
+            },
+            {
+              "fr": "Nous sommes rentrés, fatigués.",
+              "en": "We went back home, tired. (event, with agreement)"
+            }
+          ]
+        },
+        {
+          "id": "u24-l4-n2",
+          "title": "En panne: broken down",
+          "body": "**Une panne** is a breakdown. **Tomber en panne** means *to break down*, and **être en panne** means *to be broken down*. Use the passé composé of *tomber* for the moment it happened: *la voiture est tombée en panne*.",
+          "examples": [
+            {
+              "fr": "La voiture est en panne.",
+              "en": "The car has broken down."
+            },
+            {
+              "fr": "Soudain, la voiture est tombée en panne.",
+              "en": "Suddenly, the car broke down."
+            },
+            {
+              "fr": "Il y a une panne.",
+              "en": "There is a breakdown."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u24-l4-w1",
+          "fr": "une panne",
+          "en": "breakdown",
+          "tip": "Une panne = a breakdown. Une is the article: une panne."
+        },
+        {
+          "id": "u24-l4-w2",
+          "fr": "en panne",
+          "en": "broken down",
+          "tip": "La voiture est en panne = The car has broken down."
+        },
+        {
+          "id": "u24-l4-w3",
+          "fr": "le garage",
+          "en": "garage (car repair shop)",
+          "tip": "Il n'y avait pas de garage = There was no garage."
+        },
+        {
+          "id": "u24-l4-w4",
+          "fr": "un mécanicien",
+          "en": "mechanic",
+          "tip": "Un mécanicien repairs cars."
+        },
+        {
+          "id": "u24-l4-w5",
+          "fr": "appeler",
+          "en": "to call",
+          "tip": "Mon père a appelé = My father called (on the phone)."
+        },
+        {
+          "id": "u24-l4-w6",
+          "fr": "la route",
+          "en": "road",
+          "tip": "Nous attendions sur la route = We were waiting on the road."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u24-l4-s1",
+          "fr": "C'était un samedi d'été.",
+          "en": "It was a Saturday in summer.",
+          "note": "u24-l4-n1"
+        },
+        {
+          "id": "u24-l4-s2",
+          "fr": "Il faisait très chaud.",
+          "en": "It was very hot.",
+          "note": "u24-l4-n1"
+        },
+        {
+          "id": "u24-l4-s3",
+          "fr": "Mon père conduisait la voiture.",
+          "en": "My father was driving the car.",
+          "note": "u24-l4-n1"
+        },
+        {
+          "id": "u24-l4-s4",
+          "fr": "Nous allions au parc.",
+          "en": "We were going to the park.",
+          "note": "u24-l4-n1"
+        },
+        {
+          "id": "u24-l4-s5",
+          "fr": "Soudain, la voiture est tombée en panne.",
+          "en": "Suddenly, the car broke down.",
+          "note": "u24-l4-n2"
+        },
+        {
+          "id": "u24-l4-s6",
+          "fr": "Il n'y avait pas de garage.",
+          "en": "There was no garage.",
+          "note": "u24-l4-n1"
+        },
+        {
+          "id": "u24-l4-s7",
+          "fr": "Mon père a appelé un mécanicien.",
+          "en": "My father called a mechanic.",
+          "note": "u24-l4-n1"
+        },
+        {
+          "id": "u24-l4-s8",
+          "fr": "Le mécanicien est arrivé après une heure.",
+          "en": "The mechanic arrived after an hour.",
+          "note": "u24-l4-n1"
+        },
+        {
+          "id": "u24-l4-s9",
+          "fr": "Nous attendions sur la route.",
+          "en": "We were waiting on the road.",
+          "note": "u24-l4-n1"
+        },
+        {
+          "id": "u24-l4-s10",
+          "fr": "Le soir, nous sommes rentrés, fatigués.",
+          "en": "In the evening, we went back home, tired.",
+          "note": "u24-l4-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u24-l4-g1",
+          "prompt": "Il ___ très chaud.",
+          "en": "It was very hot.",
+          "answer": "faisait",
+          "options": [
+            "faisait",
+            "fait"
+          ],
+          "why": "u24-l4-n1"
+        },
+        {
+          "id": "u24-l4-g2",
+          "prompt": "Mon père ___ la voiture.",
+          "en": "My father was driving the car.",
+          "answer": "conduisait",
+          "options": [
+            "conduisait",
+            "conduit"
+          ],
+          "why": "u24-l4-n1"
+        },
+        {
+          "id": "u24-l4-g3",
+          "prompt": "Soudain, la voiture ___ en panne.",
+          "en": "Suddenly, the car broke down.",
+          "answer": "est tombée",
+          "options": [
+            "est tombée",
+            "tombait"
+          ],
+          "why": "u24-l4-n1"
+        },
+        {
+          "id": "u24-l4-g4",
+          "prompt": "Mon père a ___ un mécanicien.",
+          "en": "My father called a mechanic.",
+          "answer": "appelé",
+          "options": [
+            "appelé",
+            "appelait"
+          ],
+          "why": "u24-l4-n1"
+        },
+        {
+          "id": "u24-l4-g5",
+          "prompt": "Le soir, nous sommes ___, fatigués.",
+          "en": "In the evening, we went back home, tired.",
+          "answer": "rentrés",
+          "options": [
+            "rentrés",
+            "restés"
+          ],
+          "why": "u24-l4-n1"
+        }
+      ]
+    }
+  ]
+}

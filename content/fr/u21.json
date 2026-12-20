@@ -1,0 +1,856 @@
+{
+  "id": "u21",
+  "number": 21,
+  "title": "The past II: passé composé with être",
+  "summary": "Talk about where you went, came and stayed with être in the passé composé, such as je suis allé and elle est allée. Make the past form agree, use reflexive verbs in the past, then follow a short story about a trip to Lyon.",
+  "canDo": [
+    "Say where I went, came, left, arrived, stayed or went out, such as Je suis allé au marché and Il est parti à huit heures.",
+    "Make the past form agree with the subject, such as Léa est allée au marché and Elles sont arrivées en train.",
+    "Talk about what I did to myself in the past, such as Je me suis levé and Nous nous sommes amusés.",
+    "Follow a short story told in the past about a trip to Lyon, and answer questions on its verbs."
+  ],
+  "lessons": [
+    {
+      "id": "u21-l1",
+      "title": "Movement verbs",
+      "goal": "Say where I went, came, left, arrived, stayed or went out, using être and a past form such as je suis allé.",
+      "notes": [
+        {
+          "id": "u21-l1-n1",
+          "title": "Être, not avoir, for movement verbs",
+          "body": "Most verbs of going, coming, leaving and staying use **être** instead of **avoir** in the *passé composé*. The present of *être* is *je suis*, *tu es*, *il est*, *nous sommes*, *vous êtes*, *ils sont*. Add the past form after it: *allé*, *venu*, *parti*, *arrivé*, *entré*, *sorti*, *resté*. Learn these seven verbs first.",
+          "examples": [
+            {
+              "fr": "Je suis allé au marché, madame.",
+              "en": "I went to the market, madam."
+            },
+            {
+              "fr": "Tu es venu à Paris, Paul ?",
+              "en": "Did you come to Paris, Paul?"
+            },
+            {
+              "fr": "Il est parti à huit heures.",
+              "en": "He left at eight o'clock."
+            }
+          ]
+        },
+        {
+          "id": "u21-l1-n2",
+          "title": "Ne … pas goes around être",
+          "body": "Put **ne** before the form of **être** and **pas** after it: *je **ne** suis **pas** sorti*. In *il* and *elle*, *ne* becomes *n'*: *il n'est pas venu*. To ask a question, raise your voice or use *est-ce que*, as you did before.",
+          "examples": [
+            {
+              "fr": "Je ne suis pas sorti hier.",
+              "en": "I didn't go out yesterday."
+            },
+            {
+              "fr": "Il n'est pas venu, madame.",
+              "en": "He didn't come, madam."
+            },
+            {
+              "fr": "Est-ce que tu es resté à la maison, Paul ?",
+              "en": "Did you stay at home, Paul?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u21-l1-w1",
+          "fr": "je suis allé(e)",
+          "en": "I went",
+          "tip": "Aller becomes allé. Je suis allé au marché = I went to the market."
+        },
+        {
+          "id": "u21-l1-w2",
+          "fr": "je suis venu(e)",
+          "en": "I came",
+          "tip": "Venir becomes venu. Il est venu = he came."
+        },
+        {
+          "id": "u21-l1-w3",
+          "fr": "je suis parti(e)",
+          "en": "I left",
+          "tip": "Partir becomes parti. Il est parti = he left."
+        },
+        {
+          "id": "u21-l1-w4",
+          "fr": "je suis arrivé(e)",
+          "en": "I arrived",
+          "tip": "Arriver becomes arrivé. Il est arrivé = he arrived."
+        },
+        {
+          "id": "u21-l1-w5",
+          "fr": "je suis entré(e)",
+          "en": "I went in",
+          "tip": "Entrer becomes entré. Il est entré = he went in."
+        },
+        {
+          "id": "u21-l1-w6",
+          "fr": "je suis sorti(e)",
+          "en": "I went out",
+          "tip": "Sortir becomes sorti. Il est sorti = he went out."
+        },
+        {
+          "id": "u21-l1-w7",
+          "fr": "je suis resté(e)",
+          "en": "I stayed",
+          "tip": "Rester becomes resté. Je suis resté à la maison = I stayed at home."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u21-l1-s1",
+          "fr": "Je suis allé au marché, madame.",
+          "en": "I went to the market, madam.",
+          "note": "u21-l1-n1"
+        },
+        {
+          "id": "u21-l1-s2",
+          "fr": "Tu es venu à Paris, Paul ?",
+          "en": "Did you come to Paris, Paul?",
+          "note": "u21-l1-n1"
+        },
+        {
+          "id": "u21-l1-s3",
+          "fr": "Il est parti à huit heures.",
+          "en": "He left at eight o'clock.",
+          "note": "u21-l1-n1"
+        },
+        {
+          "id": "u21-l1-s4",
+          "fr": "Je suis arrivé à la gare.",
+          "en": "I arrived at the station.",
+          "note": "u21-l1-n1"
+        },
+        {
+          "id": "u21-l1-s5",
+          "fr": "Je suis entré dans la maison.",
+          "en": "I went into the house.",
+          "note": "u21-l1-n1"
+        },
+        {
+          "id": "u21-l1-s6",
+          "fr": "Il est sorti hier soir.",
+          "en": "He went out last night.",
+          "note": "u21-l1-n1"
+        },
+        {
+          "id": "u21-l1-s7",
+          "fr": "Je suis resté à la maison.",
+          "en": "I stayed at home.",
+          "note": "u21-l1-n1"
+        },
+        {
+          "id": "u21-l1-s8",
+          "fr": "Vous êtes arrivé à quelle heure, monsieur ?",
+          "en": "What time did you arrive, sir?",
+          "note": "u21-l1-n1"
+        },
+        {
+          "id": "u21-l1-s9",
+          "fr": "Je ne suis pas sorti hier.",
+          "en": "I didn't go out yesterday.",
+          "note": "u21-l1-n2"
+        },
+        {
+          "id": "u21-l1-s10",
+          "fr": "Tu es allé au cinéma, Paul ?",
+          "en": "Did you go to the cinema, Paul?",
+          "note": "u21-l1-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u21-l1-g1",
+          "prompt": "Je ___ allé au marché, madame.",
+          "en": "I went to the market, madam.",
+          "answer": "suis",
+          "options": [
+            "suis",
+            "ai"
+          ],
+          "why": "u21-l1-n1"
+        },
+        {
+          "id": "u21-l1-g2",
+          "prompt": "Tu ___ venu à Paris, Paul ?",
+          "en": "Did you come to Paris, Paul?",
+          "answer": "es",
+          "options": [
+            "es",
+            "as"
+          ],
+          "why": "u21-l1-n1"
+        },
+        {
+          "id": "u21-l1-g3",
+          "prompt": "Il ___ parti à huit heures.",
+          "en": "He left at eight o'clock.",
+          "answer": "est",
+          "options": [
+            "est",
+            "a"
+          ],
+          "why": "u21-l1-n1"
+        },
+        {
+          "id": "u21-l1-g4",
+          "prompt": "Je ne ___ pas sorti hier.",
+          "en": "I didn't go out yesterday.",
+          "answer": "suis",
+          "options": [
+            "suis",
+            "ai"
+          ],
+          "why": "u21-l1-n2"
+        },
+        {
+          "id": "u21-l1-g5",
+          "prompt": "Vous ___ arrivé à quelle heure, monsieur ?",
+          "en": "What time did you arrive, sir?",
+          "answer": "êtes",
+          "options": [
+            "êtes",
+            "avez"
+          ],
+          "why": "u21-l1-n1"
+        },
+        {
+          "id": "u21-l1-g6",
+          "prompt": "Hier, je suis ___ à la maison.",
+          "en": "Yesterday, I stayed at home.",
+          "answer": "resté",
+          "options": [
+            "resté",
+            "rester"
+          ],
+          "why": "u21-l1-n1"
+        }
+      ]
+    },
+    {
+      "id": "u21-l2",
+      "title": "Agreement",
+      "goal": "Make the past form agree with the subject, and use être with fall, go up, go down, be born and die.",
+      "notes": [
+        {
+          "id": "u21-l2-n1",
+          "title": "The past form agrees with the subject",
+          "body": "With **être**, the past form agrees with the subject, like an adjective. Add **-e** for a woman, **-s** for more than one man, and **-es** for more than one woman. If a group has men and women, use the masculine **-s**. You do not hear these endings in most cases, but you must write them: *allé* becomes *allée*, *allés*, *allées*.",
+          "examples": [
+            {
+              "fr": "Léa est allée au marché.",
+              "en": "Léa went to the market."
+            },
+            {
+              "fr": "Ils sont partis à huit heures.",
+              "en": "They left at eight o'clock."
+            },
+            {
+              "fr": "Elles sont arrivées en train.",
+              "en": "They (women) arrived by train."
+            }
+          ]
+        },
+        {
+          "id": "u21-l2-n2",
+          "title": "Tomber, monter, descendre, naître and mourir",
+          "body": "**Tomber** (to fall) takes **être**. **Monter** (to go up) and **descendre** (to go down) take **être** when you go up or down yourself. **Naître** (to be born) and **mourir** (to die) also take **être**: *il est né*, *elle est morte*. The past form still agrees with the subject.",
+          "examples": [
+            {
+              "fr": "Je suis tombé dans l'escalier, madame.",
+              "en": "I fell on the stairs, madam."
+            },
+            {
+              "fr": "Elle est descendue du bus.",
+              "en": "She got off the bus."
+            },
+            {
+              "fr": "Il est né à Paris.",
+              "en": "He was born in Paris."
+            }
+          ],
+          "more": "When *monter* or *descendre* has an object, such as a suitcase, it takes **avoir**: *j'ai monté la valise* (I carried the suitcase up)."
+        }
+      ],
+      "words": [
+        {
+          "id": "u21-l2-w1",
+          "fr": "je suis tombé(e)",
+          "en": "I fell",
+          "tip": "Tomber becomes tombé. Il est tombé = he fell."
+        },
+        {
+          "id": "u21-l2-w2",
+          "fr": "je suis monté(e)",
+          "en": "I went up",
+          "tip": "Monter becomes monté. Il est monté = he went up."
+        },
+        {
+          "id": "u21-l2-w3",
+          "fr": "je suis descendu(e)",
+          "en": "I went down",
+          "tip": "Descendre becomes descendu. Elle est descendue = she went down."
+        },
+        {
+          "id": "u21-l2-w4",
+          "fr": "je suis né(e)",
+          "en": "I was born",
+          "tip": "Naître becomes né. Elle est née en France = she was born in France."
+        },
+        {
+          "id": "u21-l2-w5",
+          "fr": "il est mort(e)",
+          "en": "he died",
+          "tip": "Mourir becomes mort. Elle est morte = she died."
+        },
+        {
+          "id": "u21-l2-w6",
+          "fr": "l'escalier",
+          "en": "the stairs",
+          "tip": "Un escalier = a staircase. Monter l'escalier = to go up the stairs."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u21-l2-s1",
+          "fr": "Léa est allée au marché.",
+          "en": "Léa went to the market.",
+          "note": "u21-l2-n1"
+        },
+        {
+          "id": "u21-l2-s2",
+          "fr": "Ils sont partis à huit heures.",
+          "en": "They left at eight o'clock.",
+          "note": "u21-l2-n1"
+        },
+        {
+          "id": "u21-l2-s3",
+          "fr": "Elles sont arrivées en train.",
+          "en": "They (women) arrived by train.",
+          "note": "u21-l2-n1"
+        },
+        {
+          "id": "u21-l2-s4",
+          "fr": "Je suis tombé dans l'escalier, madame.",
+          "en": "I fell on the stairs, madam.",
+          "note": "u21-l2-n2"
+        },
+        {
+          "id": "u21-l2-s5",
+          "fr": "Nous sommes montés au deuxième étage.",
+          "en": "We went up to the second floor.",
+          "note": "u21-l2-n2"
+        },
+        {
+          "id": "u21-l2-s6",
+          "fr": "Elle est descendue du bus.",
+          "en": "She got off the bus.",
+          "note": "u21-l2-n2"
+        },
+        {
+          "id": "u21-l2-s7",
+          "fr": "Il est né à Paris.",
+          "en": "He was born in Paris.",
+          "note": "u21-l2-n2"
+        },
+        {
+          "id": "u21-l2-s8",
+          "fr": "Elle est née en France.",
+          "en": "She was born in France.",
+          "note": "u21-l2-n2"
+        },
+        {
+          "id": "u21-l2-s9",
+          "fr": "Mon chien est mort.",
+          "en": "My dog died.",
+          "note": "u21-l2-n2"
+        },
+        {
+          "id": "u21-l2-s10",
+          "fr": "Elles sont descendues à la gare.",
+          "en": "They got off at the station.",
+          "note": "u21-l2-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u21-l2-g1",
+          "prompt": "Léa est ___ au marché.",
+          "en": "Léa went to the market.",
+          "answer": "allée",
+          "options": [
+            "allée",
+            "allé"
+          ],
+          "why": "u21-l2-n1"
+        },
+        {
+          "id": "u21-l2-g2",
+          "prompt": "Elles sont ___ en train.",
+          "en": "They, all women, arrived by train.",
+          "answer": "arrivées",
+          "options": [
+            "arrivées",
+            "arrivés"
+          ],
+          "why": "u21-l2-n1"
+        },
+        {
+          "id": "u21-l2-g3",
+          "prompt": "Ils sont ___ à huit heures.",
+          "en": "They left at eight o'clock.",
+          "answer": "partis",
+          "options": [
+            "partis",
+            "parti"
+          ],
+          "why": "u21-l2-n1"
+        },
+        {
+          "id": "u21-l2-g4",
+          "prompt": "Je suis ___ dans l'escalier.",
+          "en": "I fell on the stairs.",
+          "answer": "tombé",
+          "options": [
+            "tombé",
+            "tomber"
+          ],
+          "why": "u21-l2-n2"
+        },
+        {
+          "id": "u21-l2-g5",
+          "prompt": "Il est ___ à Paris.",
+          "en": "He was born in Paris.",
+          "answer": "né",
+          "options": [
+            "né",
+            "naître"
+          ],
+          "why": "u21-l2-n2"
+        },
+        {
+          "id": "u21-l2-g6",
+          "prompt": "Mon chien est ___.",
+          "en": "My dog died.",
+          "answer": "mort",
+          "options": [
+            "mort",
+            "morte"
+          ],
+          "why": "u21-l2-n2"
+        }
+      ]
+    },
+    {
+      "id": "u21-l3",
+      "title": "Reflexives in the past",
+      "goal": "Say what I did to myself in the past, such as je me suis levé and nous nous sommes amusés.",
+      "notes": [
+        {
+          "id": "u21-l3-n1",
+          "title": "Reflexive verbs also use être",
+          "body": "Reflexive verbs such as *se lever* also use **être** in the *passé composé*. Put the small word (**me**, **te**, **se**, **nous** or **vous**) in front of **être**: *je **me** suis levé*. Before *es* and *est*, **te** and **se** become **t'** and **s'**: *tu **t'es** couché*. The past form agrees with the subject, as in the last lesson: *levé* for a man, *levée* for a woman.",
+          "examples": [
+            {
+              "fr": "Je me suis levé à sept heures, monsieur.",
+              "en": "I got up at seven o'clock, sir."
+            },
+            {
+              "fr": "Tu t'es couché tard, Paul ?",
+              "en": "Did you go to bed late, Paul?"
+            },
+            {
+              "fr": "Elle s'est habillée à huit heures.",
+              "en": "She got dressed at eight o'clock."
+            }
+          ]
+        },
+        {
+          "id": "u21-l3-n2",
+          "title": "Ne … pas with reflexives in the past",
+          "body": "Put **ne** before the small word and **pas** after the form of **être**: *je **ne** me suis **pas** reposé*. The small word always stays with the verb, so *ne … pas* goes around both.",
+          "examples": [
+            {
+              "fr": "Je ne me suis pas reposé.",
+              "en": "I did not rest."
+            },
+            {
+              "fr": "Tu ne t'es pas arrêté, Paul ?",
+              "en": "Didn't you stop, Paul?"
+            },
+            {
+              "fr": "Nous ne nous sommes pas rencontrés.",
+              "en": "We didn't meet."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u21-l3-w1",
+          "fr": "s'amuser",
+          "en": "to have fun",
+          "tip": "Je me suis bien amusé(e) = I had a good time."
+        },
+        {
+          "id": "u21-l3-w2",
+          "fr": "s'arrêter",
+          "en": "to stop",
+          "tip": "Il s'est arrêté = he stopped."
+        },
+        {
+          "id": "u21-l3-w3",
+          "fr": "se rencontrer",
+          "en": "to meet",
+          "tip": "Nous nous sommes rencontrés = we met."
+        },
+        {
+          "id": "u21-l3-w4",
+          "fr": "je me suis levé(e)",
+          "en": "I got up",
+          "tip": "Se lever becomes levé. Elle s'est levée = she got up."
+        },
+        {
+          "id": "u21-l3-w5",
+          "fr": "je me suis couché(e)",
+          "en": "I went to bed",
+          "tip": "Se coucher becomes couché. Il s'est couché = he went to bed."
+        },
+        {
+          "id": "u21-l3-w6",
+          "fr": "je me suis promené(e)",
+          "en": "I went for a walk",
+          "tip": "Se promener becomes promené. Je me suis promené au parc = I went for a walk in the park."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u21-l3-s1",
+          "fr": "Je me suis levé à sept heures, monsieur.",
+          "en": "I got up at seven o'clock, sir.",
+          "note": "u21-l3-n1"
+        },
+        {
+          "id": "u21-l3-s2",
+          "fr": "Tu t'es couché tard, Paul ?",
+          "en": "Did you go to bed late, Paul?",
+          "note": "u21-l3-n1"
+        },
+        {
+          "id": "u21-l3-s3",
+          "fr": "Elle s'est habillée à huit heures.",
+          "en": "She got dressed at eight o'clock.",
+          "note": "u21-l3-n1"
+        },
+        {
+          "id": "u21-l3-s4",
+          "fr": "Nous nous sommes amusés hier.",
+          "en": "We had fun yesterday.",
+          "note": "u21-l3-n1"
+        },
+        {
+          "id": "u21-l3-s5",
+          "fr": "Je me suis promené au parc.",
+          "en": "I went for a walk in the park.",
+          "note": "u21-l3-n1"
+        },
+        {
+          "id": "u21-l3-s6",
+          "fr": "Je ne me suis pas reposé.",
+          "en": "I did not rest.",
+          "note": "u21-l3-n2"
+        },
+        {
+          "id": "u21-l3-s7",
+          "fr": "Ils se sont arrêtés à la gare.",
+          "en": "They stopped at the station.",
+          "note": "u21-l3-n1"
+        },
+        {
+          "id": "u21-l3-s8",
+          "fr": "Nous nous sommes rencontrés à Paris.",
+          "en": "We met in Paris.",
+          "note": "u21-l3-n1"
+        },
+        {
+          "id": "u21-l3-s9",
+          "fr": "Vous vous êtes levée tôt, madame ?",
+          "en": "Did you get up early, madam?",
+          "note": "u21-l3-n1"
+        },
+        {
+          "id": "u21-l3-s10",
+          "fr": "Tu ne t'es pas arrêté, Paul ?",
+          "en": "Didn't you stop, Paul?",
+          "note": "u21-l3-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u21-l3-g1",
+          "prompt": "Tu t'___ couché tard, Paul ?",
+          "en": "Did you go to bed late, Paul?",
+          "answer": "es",
+          "options": [
+            "es",
+            "as"
+          ],
+          "why": "u21-l3-n1"
+        },
+        {
+          "id": "u21-l3-g2",
+          "prompt": "Elle s'est ___ à huit heures.",
+          "en": "She got dressed at eight o'clock.",
+          "answer": "habillée",
+          "options": [
+            "habillée",
+            "habillé"
+          ],
+          "why": "u21-l3-n1"
+        },
+        {
+          "id": "u21-l3-g3",
+          "prompt": "Nous nous ___ rencontrés à Paris.",
+          "en": "We met in Paris.",
+          "answer": "sommes",
+          "options": [
+            "sommes",
+            "avons"
+          ],
+          "why": "u21-l3-n1"
+        },
+        {
+          "id": "u21-l3-g4",
+          "prompt": "Je me suis ___ au parc.",
+          "en": "I went for a walk in the park.",
+          "answer": "promené",
+          "options": [
+            "promené",
+            "promener"
+          ],
+          "why": "u21-l3-n1"
+        },
+        {
+          "id": "u21-l3-g5",
+          "prompt": "Nous nous sommes ___ hier.",
+          "en": "We had fun yesterday.",
+          "answer": "amusés",
+          "options": [
+            "amusés",
+            "amuser"
+          ],
+          "why": "u21-l3-n1"
+        }
+      ]
+    },
+    {
+      "id": "u21-l4",
+      "title": "Story: the trip to Lyon",
+      "goal": "Follow a short story about a trip to Lyon, told in the past, line by line, and answer on its verbs.",
+      "notes": [
+        {
+          "id": "u21-l4-n1",
+          "title": "Être or avoir in a story",
+          "body": "This story is told in the *passé composé*. Movement and reflexive verbs take **être**, and their past form agrees with the subject. Most other verbs, such as *acheter* and *prendre*, take **avoir**. Before you read a line, check which helper it uses.",
+          "examples": [
+            {
+              "fr": "Samedi, je suis parti à Lyon en voiture.",
+              "en": "On Saturday, I left for Lyon by car."
+            },
+            {
+              "fr": "J'ai acheté un plan de la ville.",
+              "en": "I bought a map of the city."
+            },
+            {
+              "fr": "Nous sommes entrés dans un café.",
+              "en": "We went into a café."
+            }
+          ]
+        },
+        {
+          "id": "u21-l4-n2",
+          "title": "Être itself takes avoir",
+          "body": "The verb **être** is the exception: it takes **avoir** in the *passé composé*. So *être* becomes *j'ai été* (I have been, I was) and *il a été* (he was). Its past form *été* never changes.",
+          "examples": [
+            {
+              "fr": "Vous avez été très gentil, monsieur.",
+              "en": "You were very kind, sir."
+            },
+            {
+              "fr": "J'ai été malade, madame.",
+              "en": "I was ill, madam."
+            },
+            {
+              "fr": "Le voyage a été magnifique.",
+              "en": "The trip was magnificent."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u21-l4-w1",
+          "fr": "Lyon",
+          "en": "Lyon (a city)",
+          "tip": "A city in France. Say à Lyon = in Lyon."
+        },
+        {
+          "id": "u21-l4-w2",
+          "fr": "le voyage",
+          "en": "journey, trip",
+          "tip": "Faire un voyage = to go on a trip."
+        },
+        {
+          "id": "u21-l4-w3",
+          "fr": "une photo",
+          "en": "photo",
+          "tip": "Prendre une photo = to take a photo."
+        },
+        {
+          "id": "u21-l4-w4",
+          "fr": "magnifique",
+          "en": "magnificent",
+          "tip": "The same for a man and a woman: une ville magnifique."
+        },
+        {
+          "id": "u21-l4-w5",
+          "fr": "rentrer",
+          "en": "to go back home",
+          "tip": "Je suis rentré(e) = I went back home."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u21-l4-s1",
+          "fr": "Samedi, je suis parti à Lyon en voiture.",
+          "en": "On Saturday, I left for Lyon by car.",
+          "note": "u21-l4-n1"
+        },
+        {
+          "id": "u21-l4-s2",
+          "fr": "Mon ami Paul est venu avec moi.",
+          "en": "My friend Paul came with me.",
+          "note": "u21-l4-n1"
+        },
+        {
+          "id": "u21-l4-s3",
+          "fr": "Nous sommes arrivés à dix heures.",
+          "en": "We arrived at ten o'clock.",
+          "note": "u21-l4-n1"
+        },
+        {
+          "id": "u21-l4-s4",
+          "fr": "Nous sommes entrés dans un café.",
+          "en": "We went into a café.",
+          "note": "u21-l4-n1"
+        },
+        {
+          "id": "u21-l4-s5",
+          "fr": "Nous sommes allés au parc.",
+          "en": "We went to the park.",
+          "note": "u21-l4-n1"
+        },
+        {
+          "id": "u21-l4-s6",
+          "fr": "J'ai acheté un plan de la ville.",
+          "en": "I bought a map of the city.",
+          "note": "u21-l4-n1"
+        },
+        {
+          "id": "u21-l4-s7",
+          "fr": "J'ai pris une photo de la ville.",
+          "en": "I took a photo of the city.",
+          "note": "u21-l4-n1"
+        },
+        {
+          "id": "u21-l4-s8",
+          "fr": "La ville est magnifique !",
+          "en": "The city is magnificent!",
+          "note": "u21-l4-n1"
+        },
+        {
+          "id": "u21-l4-s9",
+          "fr": "Le soir, je suis rentré à la maison.",
+          "en": "In the evening, I went back home.",
+          "note": "u21-l4-n1"
+        },
+        {
+          "id": "u21-l4-s10",
+          "fr": "Le voyage a été magnifique.",
+          "en": "The trip was magnificent.",
+          "note": "u21-l4-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u21-l4-g1",
+          "prompt": "Samedi, je ___ parti à Lyon en voiture.",
+          "en": "On Saturday, I left for Lyon by car.",
+          "answer": "suis",
+          "options": [
+            "suis",
+            "ai"
+          ],
+          "why": "u21-l4-n1"
+        },
+        {
+          "id": "u21-l4-g2",
+          "prompt": "Mon ami Paul ___ venu avec moi.",
+          "en": "My friend Paul came with me.",
+          "answer": "est",
+          "options": [
+            "est",
+            "a"
+          ],
+          "why": "u21-l4-n1"
+        },
+        {
+          "id": "u21-l4-g3",
+          "prompt": "Nous ___ arrivés à dix heures.",
+          "en": "We arrived at ten o'clock.",
+          "answer": "sommes",
+          "options": [
+            "sommes",
+            "avons"
+          ],
+          "why": "u21-l4-n1"
+        },
+        {
+          "id": "u21-l4-g4",
+          "prompt": "J'ai ___ un plan de la ville.",
+          "en": "I bought a map of the city.",
+          "answer": "acheté",
+          "options": [
+            "acheté",
+            "achète"
+          ],
+          "why": "u21-l4-n1"
+        },
+        {
+          "id": "u21-l4-g5",
+          "prompt": "La ville est ___ !",
+          "en": "The city is magnificent!",
+          "answer": "magnifique",
+          "options": [
+            "magnifique",
+            "magnifiques"
+          ],
+          "why": "u21-l4-n1"
+        },
+        {
+          "id": "u21-l4-g6",
+          "prompt": "Le voyage ___ été magnifique.",
+          "en": "The trip was magnificent.",
+          "answer": "a",
+          "options": [
+            "a",
+            "est"
+          ],
+          "why": "u21-l4-n2"
+        }
+      ]
+    }
+  ]
+}
