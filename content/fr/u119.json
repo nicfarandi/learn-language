@@ -1,0 +1,2140 @@
+{
+  "id": "u119",
+  "number": 119,
+  "title": "Thought and essays",
+  "summary": "Read and discuss great French thinkers: Montaigne and his Essais, Pascal between reason and the heart, Rousseau on nature and society, and the methods of the philosophy essay and debate. Then work through Pascal's « roseau pensant » line by line.",
+  "canDo": [
+    "I can explain what Montaigne meant by an essay and discuss his scepticism, quoting him briefly.",
+    "I can present Pascal's main ideas: the two kinds of mind, the wager, diversion and the two infinities.",
+    "I can sum up Rousseau's ideas on the state of nature, the social contract and education.",
+    "I can build a philosophy essay, spot faulty reasoning and give a close reading of Pascal's « roseau pensant »."
+  ],
+  "lessons": [
+    {
+      "id": "u119-l1",
+      "title": "Montaigne",
+      "goal": "I can explain what Montaigne meant by an essay and discuss his scepticism, his view of other cultures and his friendship with La Boétie.",
+      "notes": [
+        {
+          "id": "u119-l1-n1",
+          "title": "Les Essais : s'essayer",
+          "body": "En 1571, Michel de Montaigne (1533-1592) se retire dans la tour de son château, en Périgord, au milieu de ses livres. Il y écrit les *Essais*, publiés en 1580 et enrichis jusqu'à sa mort. Le mot *essai* veut dire « tentative » : Montaigne **s'essaie** à penser par lui-même, il **met** son jugement **à l'épreuve** sur tous les sujets, et sa pensée avance **à sauts et à gambades**. Son sujet principal, c'est lui-même : il **se peint** tel qu'il est.",
+          "examples": [
+            {
+              "fr": "« Je suis moi-même la matière de mon livre. » (« Au lecteur », orthographe modernisée)",
+              "en": "\"I am myself the matter of my book.\""
+            },
+            {
+              "fr": "Il met son jugement à l'épreuve sur les sujets les plus variés.",
+              "en": "He tests his judgement on the most varied subjects."
+            },
+            {
+              "fr": "Sa pensée avance à sauts et à gambades, d'un sujet à l'autre.",
+              "en": "His thought moves in leaps and bounds, from one subject to another."
+            }
+          ]
+        },
+        {
+          "id": "u119-l1-n2",
+          "title": "« Que sais-je ? »",
+          "body": "Montaigne prend pour devise « Que sais-je ? » : face à l'**inconstance** des choses et des hommes, le sage doit savoir **suspendre son jugement**. Pour lui, l'homme est « un sujet merveilleusement vain, divers et **ondoyant** ». Dans le chapitre « Des cannibales », il observe que chacun juge **barbare** ce qui n'est pas de sa propre **coutume** : une critique de l'**ethnocentrisme** des Européens face aux peuples du **Nouveau Monde**, bien avant que le mot existe.",
+          "examples": [
+            {
+              "fr": "Devant une question difficile, le sage sait suspendre son jugement.",
+              "en": "Faced with a hard question, the wise person knows how to suspend judgement."
+            },
+            {
+              "fr": "Chacun appelle barbare ce qui ne correspond pas à sa coutume.",
+              "en": "Everyone calls barbaric whatever doesn't match their own custom."
+            },
+            {
+              "fr": "Dans « Des cannibales », Montaigne critique l'ethnocentrisme des Européens.",
+              "en": "In \"Of Cannibals\", Montaigne criticises the Europeans' ethnocentrism."
+            }
+          ]
+        },
+        {
+          "id": "u119-l1-n3",
+          "title": "L'amitié, la mort, l'éducation",
+          "body": "L'**amitié** de Montaigne avec Étienne de La Boétie, mort en 1563, est restée légendaire : à qui lui demande pourquoi il l'aimait, il répond « Parce que c'était lui, parce que c'était moi. » Un de ses chapitres s'intitule « Que philosopher, c'est apprendre à mourir » : il faut **apprivoiser** la mort pour mieux vivre. En éducation, il préfère **une tête bien faite** à une tête bien pleine, et se moque du **pédantisme**.",
+          "examples": [
+            {
+              "fr": "« Parce que c'était lui, parce que c'était moi. »",
+              "en": "\"Because it was him, because it was me.\""
+            },
+            {
+              "fr": "« Chaque homme porte la forme entière de l'humaine condition. »",
+              "en": "\"Every man bears the whole form of the human condition.\""
+            },
+            {
+              "fr": "Mieux vaut une tête bien faite qu'une tête bien pleine.",
+              "en": "Better a well-formed mind than a well-filled one."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u119-l1-w1",
+          "fr": "s'essayer à",
+          "en": "to try one's hand at",
+          "tip": "D'où le titre : les Essais."
+        },
+        {
+          "id": "u119-l1-w2",
+          "fr": "mettre à l'épreuve",
+          "en": "to put to the test",
+          "tip": "Mettre son jugement à l'épreuve."
+        },
+        {
+          "id": "u119-l1-w3",
+          "fr": "à sauts et à gambades",
+          "en": "in leaps and bounds, skipping from one thing to another",
+          "tip": "Expression de Montaigne pour son style."
+        },
+        {
+          "id": "u119-l1-w4",
+          "fr": "suspendre son jugement",
+          "en": "to suspend one's judgement",
+          "tip": "Ne pas trancher trop vite."
+        },
+        {
+          "id": "u119-l1-w5",
+          "fr": "l'inconstance",
+          "en": "inconstancy, changeability",
+          "tip": "Féminin. Contraire : la constance."
+        },
+        {
+          "id": "u119-l1-w6",
+          "fr": "ondoyant(e)",
+          "en": "changeable, wavering, undulating",
+          "tip": "Comme l'eau qui ondule."
+        },
+        {
+          "id": "u119-l1-w7",
+          "fr": "vain(e)",
+          "en": "vain, empty, futile",
+          "tip": "Un effort vain."
+        },
+        {
+          "id": "u119-l1-w8",
+          "fr": "la coutume",
+          "en": "custom",
+          "tip": "Les us et coutumes d'un peuple."
+        },
+        {
+          "id": "u119-l1-w9",
+          "fr": "barbare",
+          "en": "barbaric; barbarian",
+          "tip": "Pour les Grecs : celui qui ne parle pas grec."
+        },
+        {
+          "id": "u119-l1-w10",
+          "fr": "l'ethnocentrisme",
+          "en": "ethnocentrism",
+          "tip": "Masculin. Juger les autres cultures d'après la sienne."
+        },
+        {
+          "id": "u119-l1-w11",
+          "fr": "le cannibale",
+          "en": "cannibal",
+          "tip": "Le chapitre « Des cannibales » (I, 31)."
+        },
+        {
+          "id": "u119-l1-w12",
+          "fr": "le Nouveau Monde",
+          "en": "the New World",
+          "tip": "Les Amériques, pour les Européens du XVIe siècle."
+        },
+        {
+          "id": "u119-l1-w13",
+          "fr": "l'amitié",
+          "en": "friendship",
+          "tip": "Féminin."
+        },
+        {
+          "id": "u119-l1-w14",
+          "fr": "apprivoiser",
+          "en": "to tame",
+          "tip": "Apprivoiser un animal, apprivoiser sa peur."
+        },
+        {
+          "id": "u119-l1-w15",
+          "fr": "le moraliste",
+          "en": "moralist (writer who observes human behaviour)",
+          "tip": "Montaigne, Pascal, La Rochefoucauld…"
+        },
+        {
+          "id": "u119-l1-w16",
+          "fr": "l'humaniste",
+          "en": "humanist (Renaissance scholar)",
+          "tip": "Masculin ou féminin."
+        },
+        {
+          "id": "u119-l1-w17",
+          "fr": "le for intérieur",
+          "en": "one's heart of hearts, inner self",
+          "tip": "Dans mon for intérieur = au fond de moi."
+        },
+        {
+          "id": "u119-l1-w18",
+          "fr": "l'arrière-boutique",
+          "en": "back room (of a shop); inner refuge",
+          "tip": "Féminin. Image de Montaigne : un lieu à soi, en soi."
+        },
+        {
+          "id": "u119-l1-w19",
+          "fr": "la nonchalance",
+          "en": "nonchalance, easy-going casualness",
+          "tip": "Un style d'une élégante nonchalance."
+        },
+        {
+          "id": "u119-l1-w20",
+          "fr": "se peindre",
+          "en": "to portray oneself",
+          "tip": "Montaigne se peint dans ses Essais."
+        },
+        {
+          "id": "u119-l1-w21",
+          "fr": "une tête bien faite",
+          "en": "a well-formed mind",
+          "tip": "Plutôt qu'une tête bien pleine (Montaigne)."
+        },
+        {
+          "id": "u119-l1-w22",
+          "fr": "le pédantisme",
+          "en": "pedantry",
+          "tip": "Le pédant étale son savoir."
+        },
+        {
+          "id": "u119-l1-w23",
+          "fr": "l'entendement",
+          "en": "understanding, intellect",
+          "tip": "Masculin. La faculté de comprendre."
+        },
+        {
+          "id": "u119-l1-w24",
+          "fr": "s'observer",
+          "en": "to observe oneself",
+          "tip": "S'observer pour se connaître."
+        },
+        {
+          "id": "u119-l1-w25",
+          "fr": "l'âme sœur",
+          "en": "soulmate",
+          "tip": "Féminin. Un ami, un amour très proche."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u119-l1-s1",
+          "fr": "Montaigne s'essaie à penser par lui-même : d'où le titre des Essais.",
+          "en": "Montaigne tries his hand at thinking for himself: hence the title Essais.",
+          "note": "u119-l1-n1"
+        },
+        {
+          "id": "u119-l1-s2",
+          "fr": "En 1571, Montaigne se retire dans sa tour, au milieu de ses livres.",
+          "en": "In 1571, Montaigne withdraws to his tower, among his books.",
+          "note": "u119-l1-n1"
+        },
+        {
+          "id": "u119-l1-s3",
+          "fr": "Il met son jugement à l'épreuve sur les sujets les plus variés.",
+          "en": "He tests his judgement on the most varied subjects.",
+          "note": "u119-l1-n1"
+        },
+        {
+          "id": "u119-l1-s4",
+          "fr": "Sa pensée avance à sauts et à gambades, d'un sujet à l'autre.",
+          "en": "His thought moves in leaps and bounds, from one subject to another.",
+          "note": "u119-l1-n1"
+        },
+        {
+          "id": "u119-l1-s5",
+          "fr": "Pour se connaître, il s'observe et se peint tel qu'il est.",
+          "en": "To know himself, he observes himself and portrays himself as he is.",
+          "note": "u119-l1-n1"
+        },
+        {
+          "id": "u119-l1-s6",
+          "fr": "Pour Montaigne, l'homme est un être divers et ondoyant.",
+          "en": "For Montaigne, man is a diverse and changeable being.",
+          "note": "u119-l1-n2"
+        },
+        {
+          "id": "u119-l1-s7",
+          "fr": "Devant une question difficile, le sage sait suspendre son jugement.",
+          "en": "Faced with a hard question, the wise person knows how to suspend judgement.",
+          "note": "u119-l1-n2"
+        },
+        {
+          "id": "u119-l1-s8",
+          "fr": "Chacun appelle barbare ce qui ne correspond pas à sa coutume.",
+          "en": "Everyone calls barbaric whatever doesn't match their own custom.",
+          "note": "u119-l1-n2"
+        },
+        {
+          "id": "u119-l1-s9",
+          "fr": "Les peuples du Nouveau Monde ne sont pas plus barbares que nous.",
+          "en": "The peoples of the New World are no more barbaric than we are.",
+          "note": "u119-l1-n2"
+        },
+        {
+          "id": "u119-l1-s10",
+          "fr": "Son amitié avec La Boétie a pris fin avec la mort de celui-ci, en 1563.",
+          "en": "His friendship with La Boétie ended with La Boétie's death in 1563.",
+          "note": "u119-l1-n3"
+        },
+        {
+          "id": "u119-l1-s11",
+          "fr": "Philosopher, pour Montaigne, c'est apprendre à apprivoiser la mort.",
+          "en": "For Montaigne, to philosophise is to learn to tame death.",
+          "note": "u119-l1-n3"
+        },
+        {
+          "id": "u119-l1-s12",
+          "fr": "Chacun doit se réserver une arrière-boutique, un espace de liberté intérieure.",
+          "en": "Everyone should keep a back room for themselves, a space of inner freedom.",
+          "note": "u119-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u119-l1-g1",
+          "prompt": "Sa pensée avance à sauts et à ___.",
+          "en": "His thought moves in leaps and bounds.",
+          "answer": "gambades",
+          "options": [
+            "gambades",
+            "gambade",
+            "gambadés"
+          ],
+          "why": "u119-l1-n1"
+        },
+        {
+          "id": "u119-l1-g2",
+          "prompt": "Il met son jugement à l'___.",
+          "en": "He puts his judgement to the test.",
+          "answer": "épreuve",
+          "options": [
+            "épreuve",
+            "épreuves",
+            "éprouve"
+          ],
+          "why": "u119-l1-n1"
+        },
+        {
+          "id": "u119-l1-g3",
+          "prompt": "Le sage sait ___ son jugement.",
+          "en": "The wise person knows how to suspend judgement.",
+          "answer": "suspendre",
+          "options": [
+            "suspendre",
+            "suspend",
+            "suspendu"
+          ],
+          "why": "u119-l1-n2"
+        },
+        {
+          "id": "u119-l1-g4",
+          "prompt": "Pour Montaigne, l'homme est divers et ___.",
+          "en": "For Montaigne, man is diverse and changeable.",
+          "answer": "ondoyant",
+          "options": [
+            "ondoyant",
+            "ondoyante",
+            "ondoyants"
+          ],
+          "why": "u119-l1-n2"
+        },
+        {
+          "id": "u119-l1-g5",
+          "prompt": "Chacun appelle ___ ce qui ne correspond pas à sa coutume.",
+          "en": "Everyone calls barbaric whatever doesn't match their own custom.",
+          "answer": "barbare",
+          "options": [
+            "barbare",
+            "barbares",
+            "barbar"
+          ],
+          "why": "u119-l1-n2"
+        },
+        {
+          "id": "u119-l1-g6",
+          "prompt": "Philosopher, c'est apprendre à ___ la mort.",
+          "en": "To philosophise is to learn to tame death.",
+          "answer": "apprivoiser",
+          "options": [
+            "apprivoiser",
+            "apprivoisé",
+            "apprivoise"
+          ],
+          "why": "u119-l1-n3"
+        },
+        {
+          "id": "u119-l1-g7",
+          "prompt": "Mieux vaut une tête bien ___ qu'une tête bien pleine.",
+          "en": "Better a well-formed mind than a well-filled one.",
+          "answer": "faite",
+          "options": [
+            "faite",
+            "fait",
+            "faites"
+          ],
+          "why": "u119-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u119-l1-v1",
+          "kind": "timeline",
+          "title": "La vie de Montaigne",
+          "points": [
+            {
+              "label": "1533",
+              "fr": "Naissance au château de Montaigne, en Périgord",
+              "en": "Born at the Château de Montaigne, in Périgord"
+            },
+            {
+              "label": "vers 1558",
+              "fr": "Rencontre avec Étienne de La Boétie",
+              "en": "Meets Étienne de La Boétie"
+            },
+            {
+              "label": "1563",
+              "fr": "Mort de La Boétie",
+              "en": "La Boétie dies"
+            },
+            {
+              "label": "1571",
+              "fr": "Il se retire dans sa tour pour lire et écrire",
+              "en": "He withdraws to his tower to read and write"
+            },
+            {
+              "label": "1580",
+              "fr": "Première édition des Essais (livres I et II)",
+              "en": "First edition of the Essais (books I and II)"
+            },
+            {
+              "label": "1581-1585",
+              "fr": "Maire de Bordeaux",
+              "en": "Mayor of Bordeaux"
+            },
+            {
+              "label": "1588",
+              "fr": "Nouvelle édition, avec le livre III",
+              "en": "New edition, with book III"
+            },
+            {
+              "label": "1592",
+              "fr": "Mort de Montaigne",
+              "en": "Montaigne dies"
+            },
+            {
+              "label": "1595",
+              "fr": "Édition posthume des Essais",
+              "en": "Posthumous edition of the Essais"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u119-l2",
+      "title": "Pascal",
+      "goal": "I can present Pascal's life and main ideas: the two kinds of mind, the wager, diversion and the two infinities.",
+      "notes": [
+        {
+          "id": "u119-l2-n1",
+          "title": "Un génie précoce",
+          "body": "Blaise Pascal (1623-1662) est un savant **précoce** : à dix-neuf ans, il invente une **machine arithmétique**, la Pascaline, et ses expériences sur le **vide** et la **pression atmosphérique** font date. Touché par le **jansénisme** dès 1646, il vit en 1654 une expérience mystique, sa « nuit de feu », et se consacre dès lors à la foi, proche de l'abbaye de Port-Royal. Dans *Les Provinciales* (1656-1657), il attaque la **casuistique** des **jésuites**, qu'il juge trop indulgente. Ses notes pour une défense de la religion chrétienne, classées en **liasses**, seront publiées après sa mort sous le titre *Pensées* (1670).",
+          "examples": [
+            {
+              "fr": "À dix-neuf ans, Pascal invente une machine arithmétique, la Pascaline.",
+              "en": "At nineteen, Pascal invents a calculating machine, the Pascaline."
+            },
+            {
+              "fr": "Proche du jansénisme, il attaque les jésuites dans Les Provinciales.",
+              "en": "Close to Jansenism, he attacks the Jesuits in Les Provinciales."
+            }
+          ]
+        },
+        {
+          "id": "u119-l2-n2",
+          "title": "Le cœur et la raison",
+          "body": "Pascal distingue l'**esprit de géométrie**, qui raisonne pas à pas à partir de quelques principes, et l'**esprit de finesse**, qui saisit d'un seul regard des choses nombreuses et délicates. La raison ne suffit pas : « Le cœur a ses raisons que la raison ne connaît point. » Au **libertin** qui doute, il propose un **pari** : **miser sur** l'existence de Dieu, car si Dieu existe, on gagne tout ; s'il n'existe pas, on ne perd presque rien.",
+          "examples": [
+            {
+              "fr": "« Le cœur a ses raisons que la raison ne connaît point. »",
+              "en": "\"The heart has its reasons which reason does not know.\""
+            },
+            {
+              "fr": "Avec son pari, Pascal invite le libertin à miser sur l'existence de Dieu.",
+              "en": "With his wager, Pascal invites the freethinker to bet on the existence of God."
+            }
+          ]
+        },
+        {
+          "id": "u119-l2-n3",
+          "title": "Entre deux infinis",
+          "body": "Pour Pascal, l'homme est perdu entre l'**infiniment grand** et l'**infiniment petit**, entre le tout et le **néant**. Cette situation l'**effraie** : « Le silence éternel de ces espaces infinis m'effraie. » Pour ne pas y penser, l'homme se divertit sans cesse : c'est ce que Pascal appelle le divertissement. Seule la **foi**, selon lui, peut combler cet **abîme**.",
+          "examples": [
+            {
+              "fr": "« Le silence éternel de ces espaces infinis m'effraie. »",
+              "en": "\"The eternal silence of these infinite spaces frightens me.\""
+            },
+            {
+              "fr": "L'homme est perdu entre l'infiniment grand et l'infiniment petit.",
+              "en": "Man is lost between the infinitely large and the infinitely small."
+            },
+            {
+              "fr": "Pour ne pas penser à sa mort, l'homme se divertit sans cesse.",
+              "en": "So as not to think about his death, man constantly distracts himself."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u119-l2-w1",
+          "fr": "précoce",
+          "en": "precocious, early",
+          "tip": "Un enfant précoce."
+        },
+        {
+          "id": "u119-l2-w2",
+          "fr": "la machine arithmétique",
+          "en": "calculating machine",
+          "tip": "La Pascaline, inventée en 1642."
+        },
+        {
+          "id": "u119-l2-w3",
+          "fr": "le vide",
+          "en": "vacuum; emptiness",
+          "tip": "Faire le vide."
+        },
+        {
+          "id": "u119-l2-w4",
+          "fr": "la pression atmosphérique",
+          "en": "atmospheric pressure",
+          "tip": "Mesurée en hectopascals, en hommage à Pascal."
+        },
+        {
+          "id": "u119-l2-w5",
+          "fr": "le jansénisme",
+          "en": "Jansenism",
+          "tip": "Un courant catholique austère, centré sur la grâce."
+        },
+        {
+          "id": "u119-l2-w6",
+          "fr": "le jésuite",
+          "en": "Jesuit",
+          "tip": "Membre de la Compagnie de Jésus."
+        },
+        {
+          "id": "u119-l2-w7",
+          "fr": "la casuistique",
+          "en": "casuistry",
+          "tip": "L'art de juger les cas de conscience, parfois avec trop d'indulgence."
+        },
+        {
+          "id": "u119-l2-w8",
+          "fr": "l'esprit de géométrie",
+          "en": "the geometrical mind (step-by-step reasoning)",
+          "tip": "Masculin."
+        },
+        {
+          "id": "u119-l2-w9",
+          "fr": "l'esprit de finesse",
+          "en": "the intuitive mind",
+          "tip": "Masculin."
+        },
+        {
+          "id": "u119-l2-w10",
+          "fr": "le pari",
+          "en": "wager, bet",
+          "tip": "Le pari de Pascal."
+        },
+        {
+          "id": "u119-l2-w11",
+          "fr": "miser sur",
+          "en": "to bet on, to stake on",
+          "tip": "Miser sur un cheval, sur l'avenir."
+        },
+        {
+          "id": "u119-l2-w12",
+          "fr": "l'infiniment grand",
+          "en": "the infinitely large",
+          "tip": "Masculin."
+        },
+        {
+          "id": "u119-l2-w13",
+          "fr": "l'infiniment petit",
+          "en": "the infinitely small",
+          "tip": "Masculin."
+        },
+        {
+          "id": "u119-l2-w14",
+          "fr": "effrayer",
+          "en": "to frighten",
+          "tip": "Il m'effraie, ils m'effraient (ou m'effrayent)."
+        },
+        {
+          "id": "u119-l2-w15",
+          "fr": "la conversion",
+          "en": "conversion",
+          "tip": "La nuit de feu de 1654."
+        },
+        {
+          "id": "u119-l2-w16",
+          "fr": "mystique",
+          "en": "mystical; mystic",
+          "tip": "Une expérience mystique."
+        },
+        {
+          "id": "u119-l2-w17",
+          "fr": "la grâce",
+          "en": "grace (divine)",
+          "tip": "Au sens religieux : le don de Dieu."
+        },
+        {
+          "id": "u119-l2-w18",
+          "fr": "se divertir",
+          "en": "to amuse oneself, to distract oneself",
+          "tip": "Chez Pascal : se détourner de sa condition."
+        },
+        {
+          "id": "u119-l2-w19",
+          "fr": "le néant",
+          "en": "nothingness",
+          "tip": "Retourner au néant."
+        },
+        {
+          "id": "u119-l2-w20",
+          "fr": "l'abîme",
+          "en": "abyss",
+          "tip": "Masculin. Un gouffre sans fond."
+        },
+        {
+          "id": "u119-l2-w21",
+          "fr": "le libertin / la libertine",
+          "en": "freethinker (17th century)",
+          "tip": "Au XVIIe siècle : celui qui ne croit pas."
+        },
+        {
+          "id": "u119-l2-w22",
+          "fr": "la foi",
+          "en": "faith",
+          "tip": "Avoir la foi."
+        },
+        {
+          "id": "u119-l2-w23",
+          "fr": "le géomètre",
+          "en": "geometer, mathematician",
+          "tip": "Pascal, grand géomètre."
+        },
+        {
+          "id": "u119-l2-w24",
+          "fr": "la liasse",
+          "en": "bundle (of papers)",
+          "tip": "Une liasse de billets."
+        },
+        {
+          "id": "u119-l2-w25",
+          "fr": "l'ascèse",
+          "en": "asceticism, austere discipline",
+          "tip": "Féminin. Une vie d'ascèse."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u119-l2-s1",
+          "fr": "À dix-neuf ans, Pascal invente une machine arithmétique, la Pascaline.",
+          "en": "At nineteen, Pascal invents a calculating machine, the Pascaline.",
+          "note": "u119-l2-n1"
+        },
+        {
+          "id": "u119-l2-s2",
+          "fr": "Ses expériences sur le vide et la pression atmosphérique font date.",
+          "en": "His experiments on the vacuum and atmospheric pressure are landmarks.",
+          "note": "u119-l2-n1"
+        },
+        {
+          "id": "u119-l2-s3",
+          "fr": "Proche du jansénisme, il attaque les jésuites dans Les Provinciales.",
+          "en": "Close to Jansenism, he attacks the Jesuits in Les Provinciales.",
+          "note": "u119-l2-n1"
+        },
+        {
+          "id": "u119-l2-s4",
+          "fr": "Il reproche aux jésuites une casuistique trop indulgente.",
+          "en": "He criticises the Jesuits for an over-lenient casuistry.",
+          "note": "u119-l2-n1"
+        },
+        {
+          "id": "u119-l2-s5",
+          "fr": "Après sa conversion, il mène une vie d'ascèse.",
+          "en": "After his conversion, he leads an austere life.",
+          "note": "u119-l2-n1"
+        },
+        {
+          "id": "u119-l2-s6",
+          "fr": "L'esprit de géométrie raisonne à partir de principes ; l'esprit de finesse voit tout d'un seul regard.",
+          "en": "The geometrical mind reasons from principles; the intuitive mind sees everything at a glance.",
+          "note": "u119-l2-n2"
+        },
+        {
+          "id": "u119-l2-s7",
+          "fr": "Avec son pari, Pascal invite le libertin à miser sur l'existence de Dieu.",
+          "en": "With his wager, Pascal invites the freethinker to bet on the existence of God.",
+          "note": "u119-l2-n2"
+        },
+        {
+          "id": "u119-l2-s8",
+          "fr": "Si Dieu existe, le parieur gagne tout ; sinon, il ne perd presque rien.",
+          "en": "If God exists, the gambler wins everything; if not, he loses almost nothing.",
+          "note": "u119-l2-n2"
+        },
+        {
+          "id": "u119-l2-s9",
+          "fr": "L'homme est perdu entre l'infiniment grand et l'infiniment petit.",
+          "en": "Man is lost between the infinitely large and the infinitely small.",
+          "note": "u119-l2-n3"
+        },
+        {
+          "id": "u119-l2-s10",
+          "fr": "Pour ne pas penser à sa mort, l'homme se divertit sans cesse.",
+          "en": "So as not to think about his death, man constantly distracts himself.",
+          "note": "u119-l2-n3"
+        },
+        {
+          "id": "u119-l2-s11",
+          "fr": "Entre le tout et le néant, l'homme se tient au bord de l'abîme.",
+          "en": "Between everything and nothingness, man stands on the edge of the abyss.",
+          "note": "u119-l2-n3"
+        },
+        {
+          "id": "u119-l2-s12",
+          "fr": "Après sa mort, on a retrouvé ses notes classées en liasses.",
+          "en": "After his death, his notes were found sorted into bundles.",
+          "note": "u119-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u119-l2-g1",
+          "prompt": "À dix-neuf ans, Pascal invente une machine ___.",
+          "en": "At nineteen, Pascal invents a calculating machine.",
+          "answer": "arithmétique",
+          "options": [
+            "arithmétique",
+            "arithmétic",
+            "arythmétique"
+          ],
+          "why": "u119-l2-n1"
+        },
+        {
+          "id": "u119-l2-g2",
+          "prompt": "Il reproche aux jésuites leur ___ trop indulgente.",
+          "en": "He criticises the Jesuits for their over-lenient casuistry.",
+          "answer": "casuistique",
+          "options": [
+            "casuistique",
+            "casuistic",
+            "cazuistique"
+          ],
+          "why": "u119-l2-n1"
+        },
+        {
+          "id": "u119-l2-g3",
+          "prompt": "L'esprit de ___ voit tout d'un seul regard.",
+          "en": "The intuitive mind sees everything at a glance.",
+          "answer": "finesse",
+          "options": [
+            "finesse",
+            "finnesse",
+            "finesses"
+          ],
+          "why": "u119-l2-n2"
+        },
+        {
+          "id": "u119-l2-g4",
+          "prompt": "Pascal invite le libertin à ___ sur l'existence de Dieu.",
+          "en": "Pascal invites the freethinker to bet on the existence of God.",
+          "answer": "miser",
+          "options": [
+            "miser",
+            "misé",
+            "mise"
+          ],
+          "why": "u119-l2-n2"
+        },
+        {
+          "id": "u119-l2-g5",
+          "prompt": "L'homme est perdu entre l'infiniment grand et l'infiniment ___.",
+          "en": "Man is lost between the infinitely large and the infinitely small.",
+          "answer": "petit",
+          "options": [
+            "petit",
+            "petits",
+            "petite"
+          ],
+          "why": "u119-l2-n3"
+        },
+        {
+          "id": "u119-l2-g6",
+          "prompt": "Pour ne pas penser à sa mort, l'homme se ___ sans cesse.",
+          "en": "So as not to think about his death, man constantly distracts himself.",
+          "answer": "divertit",
+          "options": [
+            "divertit",
+            "divertie",
+            "divertis"
+          ],
+          "why": "u119-l2-n3"
+        },
+        {
+          "id": "u119-l2-g7",
+          "prompt": "On a retrouvé ses notes classées en ___.",
+          "en": "His notes were found sorted into bundles.",
+          "answer": "liasses",
+          "options": [
+            "liasses",
+            "liaces",
+            "lyasses"
+          ],
+          "why": "u119-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u119-l2-v1",
+          "kind": "table",
+          "title": "L'esprit de géométrie et l'esprit de finesse",
+          "caption": "Pour Pascal, il faut les deux : les géomètres manquent souvent de finesse, et les esprits fins de rigueur.",
+          "head": [
+            "",
+            "Esprit de géométrie",
+            "Esprit de finesse"
+          ],
+          "rows": [
+            [
+              "Point de départ",
+              "peu de principes, clairs et éloignés de l'usage commun",
+              "des principes nombreux et délicats, dans l'usage commun"
+            ],
+            [
+              "Méthode",
+              "démontrer pas à pas",
+              "voir d'un seul regard"
+            ],
+            [
+              "Domaine",
+              "les mathématiques, la physique",
+              "la vie, les sentiments, la société"
+            ],
+            [
+              "Risque",
+              "ne pas voir ce qui ne se démontre pas",
+              "manquer de rigueur"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u119-l3",
+      "title": "Rousseau",
+      "goal": "I can sum up Rousseau's ideas on the state of nature, property, the social contract and education, and discuss his contradictions.",
+      "notes": [
+        {
+          "id": "u119-l3-n1",
+          "title": "L'homme naturel et la société",
+          "body": "Dans le *Discours sur l'origine et les fondements de l'inégalité parmi les hommes* (1755), Jean-Jacques Rousseau imagine l'homme à l'**état de nature** : libre, guidé par l'**amour de soi** et la **pitié**. C'est la société qui le **corrompt**, en faisant naître l'**amour-propre**, ce besoin de se comparer aux autres. Le premier qui, ayant **enclos** un terrain, a dit « Ceci est à moi » a fondé la **propriété privée** et, avec elle, l'inégalité. L'expression « **bon sauvage** », souvent associée à Rousseau, simplifie beaucoup sa pensée.",
+          "examples": [
+            {
+              "fr": "À l'état de nature, selon Rousseau, l'homme est bon ; c'est la société qui le corrompt.",
+              "en": "In the state of nature, according to Rousseau, man is good; it is society that corrupts him."
+            },
+            {
+              "fr": "L'amour-propre naît de la comparaison avec les autres.",
+              "en": "Amour-propre is born of comparing oneself with others."
+            }
+          ]
+        },
+        {
+          "id": "u119-l3-n2",
+          "title": "Le contrat social",
+          "body": "*Du contrat social* (1762) s'ouvre sur une phrase célèbre : « L'homme est né libre, et partout il est dans les fers. » Pour Rousseau, une société légitime repose sur un **pacte** : chacun se soumet à la **volonté générale**, qui vise l'intérêt commun et non la somme des **intérêts particuliers**. Le peuple forme un **corps politique** souverain, et sa souveraineté est inaliénable. Ces idées marqueront profondément les révolutionnaires de 1789.",
+          "examples": [
+            {
+              "fr": "« L'homme est né libre, et partout il est dans les fers. »",
+              "en": "\"Man is born free, and everywhere he is in chains.\""
+            },
+            {
+              "fr": "Par le contrat social, chacun se soumet à la volonté générale.",
+              "en": "Through the social contract, each person submits to the general will."
+            }
+          ]
+        },
+        {
+          "id": "u119-l3-n3",
+          "title": "Émile, les Confessions et les contradictions",
+          "body": "En 1762, *Émile ou De l'éducation* est condamné et brûlé : **proscrit**, Rousseau doit fuir et se croit **persécuté**. Dans *Les Confessions*, publiées après sa mort, il raconte sa vie avec une franchise nouvelle ; on y voit souvent la première **autobiographie** moderne. Sa **sensibilité** et son goût de la nature annoncent le **préromantisme**. Ses adversaires lui ont souvent rappelé une contradiction : l'auteur d'un grand traité d'éducation avait confié ses cinq enfants à l'hospice des **Enfants-Trouvés**.",
+          "examples": [
+            {
+              "fr": "En 1762, Émile est condamné et brûlé, et Rousseau doit fuir.",
+              "en": "In 1762, Émile is condemned and burned, and Rousseau has to flee."
+            },
+            {
+              "fr": "On voit souvent dans Les Confessions la première autobiographie moderne.",
+              "en": "Les Confessions is often seen as the first modern autobiography."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u119-l3-w1",
+          "fr": "l'état de nature",
+          "en": "the state of nature",
+          "tip": "Masculin. L'homme avant la société."
+        },
+        {
+          "id": "u119-l3-w2",
+          "fr": "corrompre",
+          "en": "to corrupt",
+          "tip": "Il corrompt, ils corrompent."
+        },
+        {
+          "id": "u119-l3-w3",
+          "fr": "la corruption",
+          "en": "corruption",
+          "tip": "La corruption des mœurs."
+        },
+        {
+          "id": "u119-l3-w4",
+          "fr": "la propriété privée",
+          "en": "private property",
+          "tip": "Rousseau y voit l'origine de l'inégalité."
+        },
+        {
+          "id": "u119-l3-w5",
+          "fr": "le bon sauvage",
+          "en": "the noble savage",
+          "tip": "Un mythe du XVIIIe siècle."
+        },
+        {
+          "id": "u119-l3-w6",
+          "fr": "enclore",
+          "en": "to enclose, to fence in",
+          "tip": "Il enclôt, il a enclos. Un enclos."
+        },
+        {
+          "id": "u119-l3-w7",
+          "fr": "l'amour-propre",
+          "en": "self-esteem, vanity (born of comparison)",
+          "tip": "Masculin. Chez Rousseau, un sentiment social."
+        },
+        {
+          "id": "u119-l3-w8",
+          "fr": "l'amour de soi",
+          "en": "self-love (natural instinct to preserve oneself)",
+          "tip": "Masculin. Naturel et bon, selon Rousseau."
+        },
+        {
+          "id": "u119-l3-w9",
+          "fr": "la pitié",
+          "en": "pity, compassion",
+          "tip": "Chez Rousseau : la répugnance naturelle à voir souffrir."
+        },
+        {
+          "id": "u119-l3-w10",
+          "fr": "le pacte",
+          "en": "pact",
+          "tip": "Conclure un pacte."
+        },
+        {
+          "id": "u119-l3-w11",
+          "fr": "le contrat social",
+          "en": "the social contract",
+          "tip": "Du contrat social, 1762."
+        },
+        {
+          "id": "u119-l3-w12",
+          "fr": "la volonté générale",
+          "en": "the general will",
+          "tip": "Elle vise l'intérêt commun."
+        },
+        {
+          "id": "u119-l3-w13",
+          "fr": "l'intérêt particulier",
+          "en": "private interest",
+          "tip": "Masculin. Contraire : l'intérêt général."
+        },
+        {
+          "id": "u119-l3-w14",
+          "fr": "le corps politique",
+          "en": "the body politic",
+          "tip": "Le peuple uni par le contrat."
+        },
+        {
+          "id": "u119-l3-w15",
+          "fr": "les fers",
+          "en": "chains, irons",
+          "tip": "Masculin pluriel. Être dans les fers."
+        },
+        {
+          "id": "u119-l3-w16",
+          "fr": "l'autodafé",
+          "en": "book-burning; auto-da-fé",
+          "tip": "Masculin. Brûler des livres en public."
+        },
+        {
+          "id": "u119-l3-w17",
+          "fr": "proscrit(e)",
+          "en": "outlawed, banished",
+          "tip": "Aussi un nom : un proscrit."
+        },
+        {
+          "id": "u119-l3-w18",
+          "fr": "persécuté(e)",
+          "en": "persecuted",
+          "tip": "Se croire persécuté."
+        },
+        {
+          "id": "u119-l3-w19",
+          "fr": "l'autobiographie",
+          "en": "autobiography",
+          "tip": "Féminin."
+        },
+        {
+          "id": "u119-l3-w20",
+          "fr": "l'enfant trouvé",
+          "en": "foundling",
+          "tip": "L'hospice des Enfants-Trouvés, à Paris."
+        },
+        {
+          "id": "u119-l3-w21",
+          "fr": "la sensibilité",
+          "en": "sensitivity, feeling",
+          "tip": "Un écrivain d'une grande sensibilité."
+        },
+        {
+          "id": "u119-l3-w22",
+          "fr": "le promeneur solitaire",
+          "en": "the solitary walker",
+          "tip": "Les Rêveries du promeneur solitaire."
+        },
+        {
+          "id": "u119-l3-w23",
+          "fr": "le préromantisme",
+          "en": "pre-Romanticism",
+          "tip": "Les sentiments, la nature, le moi."
+        },
+        {
+          "id": "u119-l3-w24",
+          "fr": "la brouille",
+          "en": "falling-out, quarrel",
+          "tip": "Sa brouille avec Voltaire et Diderot."
+        },
+        {
+          "id": "u119-l3-w25",
+          "fr": "genevois(e)",
+          "en": "Genevan, from Geneva",
+          "tip": "Rousseau signait « citoyen de Genève »."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u119-l3-s1",
+          "fr": "« L'homme est né libre, et partout il est dans les fers. »",
+          "en": "\"Man is born free, and everywhere he is in chains.\"",
+          "note": "u119-l3-n2"
+        },
+        {
+          "id": "u119-l3-s2",
+          "fr": "À l'état de nature, selon Rousseau, l'homme est bon ; c'est la société qui le corrompt.",
+          "en": "In the state of nature, according to Rousseau, man is good; it is society that corrupts him.",
+          "note": "u119-l3-n1"
+        },
+        {
+          "id": "u119-l3-s3",
+          "fr": "Le premier qui enclôt un terrain et dit « Ceci est à moi » invente la propriété privée.",
+          "en": "The first person who fences in a plot and says \"This is mine\" invents private property.",
+          "note": "u119-l3-n1"
+        },
+        {
+          "id": "u119-l3-s4",
+          "fr": "L'amour-propre naît de la comparaison avec les autres.",
+          "en": "Amour-propre is born of comparing oneself with others.",
+          "note": "u119-l3-n1"
+        },
+        {
+          "id": "u119-l3-s5",
+          "fr": "Le mythe du bon sauvage simplifie beaucoup la pensée de Rousseau.",
+          "en": "The myth of the noble savage greatly oversimplifies Rousseau's thought.",
+          "note": "u119-l3-n1"
+        },
+        {
+          "id": "u119-l3-s6",
+          "fr": "Par le contrat social, chacun se soumet à la volonté générale.",
+          "en": "Through the social contract, each person submits to the general will.",
+          "note": "u119-l3-n2"
+        },
+        {
+          "id": "u119-l3-s7",
+          "fr": "La volonté générale vise l'intérêt commun, non la somme des intérêts particuliers.",
+          "en": "The general will aims at the common interest, not the sum of private interests.",
+          "note": "u119-l3-n2"
+        },
+        {
+          "id": "u119-l3-s8",
+          "fr": "Le peuple souverain forme un corps politique.",
+          "en": "The sovereign people forms a body politic.",
+          "note": "u119-l3-n2"
+        },
+        {
+          "id": "u119-l3-s9",
+          "fr": "En 1762, Émile est condamné et brûlé, et Rousseau doit fuir.",
+          "en": "In 1762, Émile is condemned and burned, and Rousseau has to flee.",
+          "note": "u119-l3-n3"
+        },
+        {
+          "id": "u119-l3-s10",
+          "fr": "Proscrit, se croyant persécuté, il mène une vie d'errance.",
+          "en": "Banished, believing himself persecuted, he leads a wandering life.",
+          "note": "u119-l3-n3"
+        },
+        {
+          "id": "u119-l3-s11",
+          "fr": "On voit souvent dans Les Confessions la première autobiographie moderne.",
+          "en": "Les Confessions is often seen as the first modern autobiography.",
+          "note": "u119-l3-n3"
+        },
+        {
+          "id": "u119-l3-s12",
+          "fr": "Sa brouille avec Voltaire est restée célèbre.",
+          "en": "His quarrel with Voltaire has remained famous.",
+          "note": "u119-l3-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u119-l3-g1",
+          "prompt": "À l'état de ___, l'homme est bon.",
+          "en": "In the state of nature, man is good.",
+          "answer": "nature",
+          "options": [
+            "nature",
+            "natures",
+            "naturel"
+          ],
+          "why": "u119-l3-n1"
+        },
+        {
+          "id": "u119-l3-g2",
+          "prompt": "C'est la société qui le ___.",
+          "en": "It is society that corrupts him.",
+          "answer": "corrompt",
+          "options": [
+            "corrompt",
+            "corromp",
+            "corrompe"
+          ],
+          "why": "u119-l3-n1"
+        },
+        {
+          "id": "u119-l3-g3",
+          "prompt": "L'amour-___ naît de la comparaison avec les autres.",
+          "en": "Amour-propre is born of comparing oneself with others.",
+          "answer": "propre",
+          "options": [
+            "propre",
+            "propres",
+            "proche"
+          ],
+          "why": "u119-l3-n1"
+        },
+        {
+          "id": "u119-l3-g4",
+          "prompt": "L'homme est né libre, et partout il est dans les ___.",
+          "en": "Man is born free, and everywhere he is in chains.",
+          "answer": "fers",
+          "options": [
+            "fers",
+            "fer",
+            "faire"
+          ],
+          "why": "u119-l3-n2"
+        },
+        {
+          "id": "u119-l3-g5",
+          "prompt": "Chacun se soumet à la volonté ___.",
+          "en": "Each person submits to the general will.",
+          "answer": "générale",
+          "options": [
+            "générale",
+            "général",
+            "généraux"
+          ],
+          "why": "u119-l3-n2"
+        },
+        {
+          "id": "u119-l3-g6",
+          "prompt": "___, Rousseau mène une vie d'errance.",
+          "en": "Banished, Rousseau leads a wandering life.",
+          "answer": "Proscrit",
+          "options": [
+            "Proscrit",
+            "Proscrite",
+            "Proscrits"
+          ],
+          "why": "u119-l3-n3"
+        },
+        {
+          "id": "u119-l3-g7",
+          "prompt": "Sa ___ avec Voltaire est restée célèbre.",
+          "en": "His quarrel with Voltaire has remained famous.",
+          "answer": "brouille",
+          "options": [
+            "brouille",
+            "brouillard",
+            "brouillon"
+          ],
+          "why": "u119-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u119-l3-v1",
+          "kind": "timeline",
+          "title": "Rousseau, de Genève au Panthéon",
+          "points": [
+            {
+              "label": "1712",
+              "fr": "Naissance à Genève",
+              "en": "Born in Geneva"
+            },
+            {
+              "label": "1750",
+              "fr": "Discours sur les sciences et les arts",
+              "en": "Discourse on the Sciences and Arts"
+            },
+            {
+              "label": "1755",
+              "fr": "Discours sur l'origine de l'inégalité",
+              "en": "Discourse on Inequality"
+            },
+            {
+              "label": "1761",
+              "fr": "Julie ou la Nouvelle Héloïse",
+              "en": "Julie, or the New Heloise"
+            },
+            {
+              "label": "1762",
+              "fr": "Du contrat social ; Émile, condamné et brûlé",
+              "en": "The Social Contract; Émile, condemned and burned"
+            },
+            {
+              "label": "1778",
+              "fr": "Mort à Ermenonville",
+              "en": "Dies at Ermenonville"
+            },
+            {
+              "label": "1782",
+              "fr": "Publication posthume des Rêveries et des premiers livres des Confessions",
+              "en": "Posthumous publication of the Reveries and the first books of the Confessions"
+            },
+            {
+              "label": "1794",
+              "fr": "Ses cendres entrent au Panthéon",
+              "en": "His ashes are moved to the Panthéon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u119-l4",
+      "title": "Debate",
+      "goal": "I can build a philosophy essay, spot faulty reasoning and debate an idea in the Socratic way.",
+      "notes": [
+        {
+          "id": "u119-l4-n1",
+          "title": "L'épreuve de philosophie",
+          "body": "En classe de **terminale**, l'épreuve de philosophie du bac (le **bac philo**) dure quatre heures : le candidat choisit entre deux sujets de dissertation et une **explication de texte**. Avant d'écrire, on analyse chaque mot de l'**intitulé**, on repère les **présupposés** du sujet et on le **problématise**, c'est-à-dire qu'on transforme la question en vrai problème. L'introduction commence par une accroche ; la conclusion répond à la question, puis propose une ouverture, un **prolongement** de la réflexion. Le soir même, les journaux publient des **corrigés**.",
+          "examples": [
+            {
+              "fr": "Le candidat choisit entre deux sujets de dissertation et une explication de texte.",
+              "en": "The candidate chooses between two essay questions and a text commentary."
+            },
+            {
+              "fr": "Avant d'écrire, analysez chaque mot de l'intitulé.",
+              "en": "Before writing, analyse every word of the question."
+            },
+            {
+              "fr": "Problématiser, c'est transformer une question en véritable problème.",
+              "en": "To problematise is to turn a question into a real problem."
+            }
+          ]
+        },
+        {
+          "id": "u119-l4-n2",
+          "title": "Les pièges du raisonnement",
+          "body": "Une **tautologie** répète la même idée sous une autre forme (« un enfant est un enfant ») ; un **truisme** énonce une évidence qui n'apprend rien. La **pétition de principe** consiste à supposer vrai ce qu'on doit démontrer. À l'inverse, le **raisonnement par l'absurde** est une méthode valide : on suppose le contraire de sa thèse et on montre qu'on aboutit à une contradiction. Le **syllogisme** tire une conclusion de deux prémisses : *tous les hommes sont mortels ; or Socrate est un homme ; **partant**, Socrate est mortel*.",
+          "examples": [
+            {
+              "fr": "« Un enfant est un enfant » : cette tautologie n'apprend rien.",
+              "en": "\"A child is a child\": this tautology tells us nothing."
+            },
+            {
+              "fr": "Supposer vrai ce qu'on doit démontrer, c'est commettre une pétition de principe.",
+              "en": "Assuming true what you have to prove is begging the question."
+            }
+          ]
+        },
+        {
+          "id": "u119-l4-n3",
+          "title": "Débattre comme Socrate",
+          "body": "Dans les dialogues de Platon, Socrate pratique la **maïeutique** : par ses questions, il aide son interlocuteur à « accoucher » lui-même de la vérité. Son **ironie socratique** consiste à feindre l'ignorance pour faire apparaître les contradictions de l'autre. Beaucoup de ces dialogues s'achèvent sur une **aporie** : une difficulté sans solution. Débattre avec **honnêteté intellectuelle**, c'est accepter de remettre en cause la **doxa**, l'opinion commune, et ses propres certitudes.",
+          "examples": [
+            {
+              "fr": "Par la maïeutique, Socrate aide son interlocuteur à trouver la vérité lui-même.",
+              "en": "Through maieutics, Socrates helps the person he talks to find the truth for himself."
+            },
+            {
+              "fr": "Beaucoup de dialogues de Platon s'achèvent sur une aporie.",
+              "en": "Many of Plato's dialogues end in an aporia."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u119-l4-w1",
+          "fr": "la terminale",
+          "en": "final year of lycée",
+          "tip": "La classe du bac."
+        },
+        {
+          "id": "u119-l4-w2",
+          "fr": "le bac philo",
+          "en": "the baccalauréat philosophy exam",
+          "tip": "Familier. Le premier écrit du bac."
+        },
+        {
+          "id": "u119-l4-w3",
+          "fr": "l'explication de texte",
+          "en": "text commentary",
+          "tip": "Féminin. Expliquer un extrait de philosophe."
+        },
+        {
+          "id": "u119-l4-w4",
+          "fr": "la formulation",
+          "en": "wording, phrasing",
+          "tip": "La formulation exacte du sujet."
+        },
+        {
+          "id": "u119-l4-w5",
+          "fr": "le présupposé",
+          "en": "presupposition, underlying assumption",
+          "tip": "Ce que la question suppose sans le dire."
+        },
+        {
+          "id": "u119-l4-w6",
+          "fr": "problématiser",
+          "en": "to problematise, to frame as a problem",
+          "tip": "La problématique."
+        },
+        {
+          "id": "u119-l4-w7",
+          "fr": "le corrigé",
+          "en": "model answer",
+          "tip": "Le corrigé du bac paraît le soir de l'épreuve."
+        },
+        {
+          "id": "u119-l4-w8",
+          "fr": "le prolongement",
+          "en": "extension, follow-up",
+          "tip": "Le prolongement de la réflexion."
+        },
+        {
+          "id": "u119-l4-w9",
+          "fr": "la copie double",
+          "en": "double sheet (exam paper)",
+          "tip": "Une grande feuille pliée en deux."
+        },
+        {
+          "id": "u119-l4-w10",
+          "fr": "la tautologie",
+          "en": "tautology",
+          "tip": "Dire deux fois la même chose."
+        },
+        {
+          "id": "u119-l4-w11",
+          "fr": "le truisme",
+          "en": "truism",
+          "tip": "Une vérité trop évidente."
+        },
+        {
+          "id": "u119-l4-w12",
+          "fr": "la pétition de principe",
+          "en": "begging the question",
+          "tip": "Supposer ce qu'il faut prouver."
+        },
+        {
+          "id": "u119-l4-w13",
+          "fr": "le raisonnement par l'absurde",
+          "en": "proof by contradiction, reductio ad absurdum",
+          "tip": "On montre que le contraire est impossible."
+        },
+        {
+          "id": "u119-l4-w14",
+          "fr": "le syllogisme",
+          "en": "syllogism",
+          "tip": "Deux prémisses, une conclusion."
+        },
+        {
+          "id": "u119-l4-w15",
+          "fr": "partant",
+          "en": "therefore, consequently (literary)",
+          "tip": "Soutenu, vieilli : « par conséquent »."
+        },
+        {
+          "id": "u119-l4-w16",
+          "fr": "la maïeutique",
+          "en": "maieutics, the Socratic method",
+          "tip": "Du grec : l'art de faire accoucher."
+        },
+        {
+          "id": "u119-l4-w17",
+          "fr": "l'ironie socratique",
+          "en": "Socratic irony",
+          "tip": "Féminin. Feindre l'ignorance."
+        },
+        {
+          "id": "u119-l4-w18",
+          "fr": "le dialogue socratique",
+          "en": "Socratic dialogue",
+          "tip": "Les dialogues de Platon."
+        },
+        {
+          "id": "u119-l4-w19",
+          "fr": "l'aporie",
+          "en": "aporia, insoluble difficulty",
+          "tip": "Féminin."
+        },
+        {
+          "id": "u119-l4-w20",
+          "fr": "la doxa",
+          "en": "received opinion, conventional wisdom",
+          "tip": "Mot grec : l'opinion."
+        },
+        {
+          "id": "u119-l4-w21",
+          "fr": "l'honnêteté intellectuelle",
+          "en": "intellectual honesty",
+          "tip": "Féminin."
+        },
+        {
+          "id": "u119-l4-w22",
+          "fr": "la gageure",
+          "en": "challenge, near-impossible task",
+          "tip": "Se prononce [gaʒyʁ], comme « ure »."
+        },
+        {
+          "id": "u119-l4-w23",
+          "fr": "ériger en",
+          "en": "to set up as, to raise to the rank of",
+          "tip": "Ériger une opinion en vérité."
+        },
+        {
+          "id": "u119-l4-w24",
+          "fr": "la mise en perspective",
+          "en": "putting into perspective",
+          "tip": "Replacer une idée dans son contexte."
+        },
+        {
+          "id": "u119-l4-w25",
+          "fr": "le sophiste",
+          "en": "sophist",
+          "tip": "Pour Platon, celui qui cherche à convaincre plutôt qu'à dire vrai."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u119-l4-s1",
+          "fr": "Au bac, l'épreuve de philosophie dure quatre heures.",
+          "en": "At the baccalauréat, the philosophy exam lasts four hours.",
+          "note": "u119-l4-n1"
+        },
+        {
+          "id": "u119-l4-s2",
+          "fr": "Le candidat choisit entre deux sujets de dissertation et une explication de texte.",
+          "en": "The candidate chooses between two essay questions and a text commentary.",
+          "note": "u119-l4-n1"
+        },
+        {
+          "id": "u119-l4-s3",
+          "fr": "Avant d'écrire, analysez chaque mot de l'intitulé.",
+          "en": "Before writing, analyse every word of the question.",
+          "note": "u119-l4-n1"
+        },
+        {
+          "id": "u119-l4-s4",
+          "fr": "Repérez les présupposés du sujet : que suppose la question ?",
+          "en": "Find the assumptions behind the question: what does it take for granted?",
+          "note": "u119-l4-n1"
+        },
+        {
+          "id": "u119-l4-s5",
+          "fr": "Problématiser, c'est transformer une question en véritable problème.",
+          "en": "To problematise is to turn a question into a real problem.",
+          "note": "u119-l4-n1"
+        },
+        {
+          "id": "u119-l4-s6",
+          "fr": "Écrire une bonne dissertation en quatre heures est une gageure.",
+          "en": "Writing a good essay in four hours is quite a challenge.",
+          "note": "u119-l4-n1"
+        },
+        {
+          "id": "u119-l4-s7",
+          "fr": "« Un enfant est un enfant » : cette tautologie n'apprend rien.",
+          "en": "\"A child is a child\": this tautology tells us nothing.",
+          "note": "u119-l4-n2"
+        },
+        {
+          "id": "u119-l4-s8",
+          "fr": "Supposer vrai ce qu'on doit démontrer, c'est commettre une pétition de principe.",
+          "en": "Assuming true what you have to prove is begging the question.",
+          "note": "u119-l4-n2"
+        },
+        {
+          "id": "u119-l4-s9",
+          "fr": "Ne transformez pas votre opinion en vérité : ne l'érigez pas en principe.",
+          "en": "Don't turn your opinion into a truth: don't set it up as a principle.",
+          "note": "u119-l4-n2"
+        },
+        {
+          "id": "u119-l4-s10",
+          "fr": "Par la maïeutique, Socrate aide son interlocuteur à trouver la vérité lui-même.",
+          "en": "Through maieutics, Socrates helps the person he talks to find the truth for himself.",
+          "note": "u119-l4-n3"
+        },
+        {
+          "id": "u119-l4-s11",
+          "fr": "Beaucoup de dialogues de Platon s'achèvent sur une aporie.",
+          "en": "Many of Plato's dialogues end in an aporia.",
+          "note": "u119-l4-n3"
+        },
+        {
+          "id": "u119-l4-s12",
+          "fr": "Pour Simone de Beauvoir, la condition féminine est une construction sociale, non un destin.",
+          "en": "For Simone de Beauvoir, women's condition is a social construction, not a destiny.",
+          "note": "u119-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u119-l4-g1",
+          "prompt": "Avant d'écrire, analysez chaque mot de l'___.",
+          "en": "Before writing, analyse every word of the question.",
+          "answer": "intitulé",
+          "options": [
+            "intitulé",
+            "intitulée",
+            "intitulés"
+          ],
+          "why": "u119-l4-n1"
+        },
+        {
+          "id": "u119-l4-g2",
+          "prompt": "Repérez les ___ du sujet.",
+          "en": "Find the assumptions behind the question.",
+          "answer": "présupposés",
+          "options": [
+            "présupposés",
+            "présupposées",
+            "présuposés"
+          ],
+          "why": "u119-l4-n1"
+        },
+        {
+          "id": "u119-l4-g3",
+          "prompt": "Écrire une bonne dissertation en quatre heures est une ___.",
+          "en": "Writing a good essay in four hours is quite a challenge.",
+          "answer": "gageure",
+          "options": [
+            "gageure",
+            "gajure",
+            "gageur"
+          ],
+          "why": "u119-l4-n1"
+        },
+        {
+          "id": "u119-l4-g4",
+          "prompt": "Cette ___ n'apprend rien.",
+          "en": "This tautology tells us nothing.",
+          "answer": "tautologie",
+          "options": [
+            "tautologie",
+            "tautologi",
+            "totologie"
+          ],
+          "why": "u119-l4-n2"
+        },
+        {
+          "id": "u119-l4-g5",
+          "prompt": "Supposer vrai ce qu'on doit démontrer, c'est une pétition de ___.",
+          "en": "Assuming true what you have to prove is begging the question.",
+          "answer": "principe",
+          "options": [
+            "principe",
+            "principes",
+            "principal"
+          ],
+          "why": "u119-l4-n2"
+        },
+        {
+          "id": "u119-l4-g6",
+          "prompt": "Socrate pratique la ___ : il fait accoucher les esprits.",
+          "en": "Socrates practises maieutics: he helps minds give birth to ideas.",
+          "answer": "maïeutique",
+          "options": [
+            "maïeutique",
+            "maieutique",
+            "mayeutique"
+          ],
+          "why": "u119-l4-n3"
+        },
+        {
+          "id": "u119-l4-g7",
+          "prompt": "Beaucoup de dialogues de Platon s'achèvent sur une ___.",
+          "en": "Many of Plato's dialogues end in an aporia.",
+          "answer": "aporie",
+          "options": [
+            "aporie",
+            "apporie",
+            "aporis"
+          ],
+          "why": "u119-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u119-l4-v1",
+          "kind": "table",
+          "title": "Construire une dissertation",
+          "caption": "Le plan peut être dialectique (thèse, antithèse, synthèse) ou progressif : l'essentiel est qu'il réponde à la problématique.",
+          "head": [
+            "Étape",
+            "Ce qu'on fait"
+          ],
+          "rows": [
+            [
+              "Analyse du sujet",
+              "définir les termes de l'intitulé, repérer les présupposés"
+            ],
+            [
+              "Introduction",
+              "accroche, problématique, annonce du plan"
+            ],
+            [
+              "Développement",
+              "deux ou trois parties, chaque argument étayé par un exemple"
+            ],
+            [
+              "Transitions",
+              "relier chaque partie à la suivante"
+            ],
+            [
+              "Conclusion",
+              "répondre à la question, puis proposer une ouverture"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u119-l5",
+      "title": "Pascal: le roseau pensant",
+      "goal": "I can give a close reading of Pascal's « roseau pensant » and explain how its sentence turns weakness into greatness.",
+      "notes": [
+        {
+          "id": "u119-l5-n1",
+          "title": "Une phrase en trois temps",
+          "body": "« L'homme n'est qu'un roseau, le plus faible de la nature ; mais c'est un roseau pensant. » La **tournure restrictive** *ne… que* réduit d'abord l'homme à presque rien, et le **superlatif** « le plus faible de la nature » **enfonce le clou**. Puis le point-virgule marque une pause, et *mais* retourne la phrase : le nom *roseau* est repris, mais un seul adjectif change tout, *pensant*.",
+          "examples": [
+            {
+              "fr": "La tournure restrictive « ne… que » souligne la faiblesse de l'homme.",
+              "en": "The restrictive construction « ne… que » stresses man's weakness."
+            },
+            {
+              "fr": "Le superlatif « le plus faible de la nature » enfonce le clou.",
+              "en": "The superlative \"the weakest in nature\" drives the point home."
+            }
+          ]
+        },
+        {
+          "id": "u119-l5-n2",
+          "title": "Misère et grandeur",
+          "body": "Dans la suite du **fragment**, Pascal explique que l'univers n'a pas besoin de **s'armer** pour **anéantir** l'homme : un rien suffit à tuer ce corps **chétif**. Mais l'homme sait qu'il meurt, alors que l'univers n'en sait rien. Sa **supériorité** tient donc dans la pensée, c'est-à-dire dans la **conscience de soi**. Toute la vision **pascalienne** est là : l'homme est à la fois **misérable** et grand, et sa **grandeur** naît de la conscience même de sa **fragilité**.",
+          "examples": [
+            {
+              "fr": "Face à l'immensité de l'univers, l'homme semble dérisoire.",
+              "en": "Faced with the immensity of the universe, man seems insignificant."
+            },
+            {
+              "fr": "La grandeur de l'homme tient tout entière dans la pensée.",
+              "en": "Man's greatness lies entirely in thought."
+            },
+            {
+              "fr": "Pourtant, l'homme a conscience de sa mort ; l'univers, lui, ne sait rien.",
+              "en": "And yet man is aware of his death; the universe knows nothing."
+            }
+          ]
+        },
+        {
+          "id": "u119-l5-n3",
+          "title": "L'explication linéaire",
+          "body": "À l'oral du bac de français, on pratique l'**explication linéaire** : on lit le texte, on dégage son **mouvement** (les grandes étapes de sa progression), puis on l'analyse phrase par phrase, en montrant comment chaque procédé produit du sens. La conclusion revient sur la question posée et sur la portée du texte aujourd'hui. Pour un texte aussi bref que celui de Pascal, chaque mot compte.",
+          "examples": [
+            {
+              "fr": "Dans une explication linéaire, on suit le mouvement du texte phrase par phrase.",
+              "en": "In a linear commentary, you follow the text's movement sentence by sentence."
+            },
+            {
+              "fr": "En conclusion, montrez la portée du texte aujourd'hui.",
+              "en": "In your conclusion, show the text's relevance today."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u119-l5-w1",
+          "fr": "le roseau",
+          "en": "reed",
+          "tip": "Une plante des bords de l'eau, creuse et flexible."
+        },
+        {
+          "id": "u119-l5-w2",
+          "fr": "pensant(e)",
+          "en": "thinking",
+          "tip": "Un roseau pensant."
+        },
+        {
+          "id": "u119-l5-w3",
+          "fr": "le fragment",
+          "en": "fragment",
+          "tip": "Les Pensées sont un recueil de fragments."
+        },
+        {
+          "id": "u119-l5-w4",
+          "fr": "la tournure restrictive",
+          "en": "restrictive construction (ne… que)",
+          "tip": "« Il n'est qu'un roseau » = il est seulement un roseau."
+        },
+        {
+          "id": "u119-l5-w5",
+          "fr": "le superlatif",
+          "en": "superlative",
+          "tip": "Le plus faible, le moins fort."
+        },
+        {
+          "id": "u119-l5-w6",
+          "fr": "enfoncer le clou",
+          "en": "to drive the point home",
+          "tip": "Image du marteau."
+        },
+        {
+          "id": "u119-l5-w7",
+          "fr": "chétif / chétive",
+          "en": "puny, frail",
+          "tip": "Un corps chétif."
+        },
+        {
+          "id": "u119-l5-w8",
+          "fr": "dérisoire",
+          "en": "derisory, insignificant",
+          "tip": "Une somme dérisoire."
+        },
+        {
+          "id": "u119-l5-w9",
+          "fr": "l'immensité",
+          "en": "immensity, vastness",
+          "tip": "Féminin."
+        },
+        {
+          "id": "u119-l5-w10",
+          "fr": "s'armer",
+          "en": "to arm oneself",
+          "tip": "S'armer de patience."
+        },
+        {
+          "id": "u119-l5-w11",
+          "fr": "anéantir",
+          "en": "to annihilate, to wipe out",
+          "tip": "Le néant : anéantir, c'est réduire à rien."
+        },
+        {
+          "id": "u119-l5-w12",
+          "fr": "l'explication linéaire",
+          "en": "linear commentary (close reading in order)",
+          "tip": "Féminin. L'oral du bac de français."
+        },
+        {
+          "id": "u119-l5-w13",
+          "fr": "le mouvement du texte",
+          "en": "the text's movement, its stages",
+          "tip": "Les grandes étapes de la progression."
+        },
+        {
+          "id": "u119-l5-w14",
+          "fr": "la conscience de soi",
+          "en": "self-awareness",
+          "tip": "Savoir qu'on existe et qu'on meurt."
+        },
+        {
+          "id": "u119-l5-w15",
+          "fr": "la grandeur",
+          "en": "greatness, grandeur",
+          "tip": "Grandeur et misère de l'homme."
+        },
+        {
+          "id": "u119-l5-w16",
+          "fr": "la fragilité",
+          "en": "fragility",
+          "tip": "Fragile."
+        },
+        {
+          "id": "u119-l5-w17",
+          "fr": "la faiblesse",
+          "en": "weakness",
+          "tip": "Faible."
+        },
+        {
+          "id": "u119-l5-w18",
+          "fr": "la supériorité",
+          "en": "superiority",
+          "tip": "Supérieur(e)."
+        },
+        {
+          "id": "u119-l5-w19",
+          "fr": "pascalien(ne)",
+          "en": "Pascalian",
+          "tip": "La vision pascalienne de l'homme."
+        },
+        {
+          "id": "u119-l5-w20",
+          "fr": "avoir conscience de",
+          "en": "to be aware of",
+          "tip": "Avoir conscience de sa fragilité."
+        },
+        {
+          "id": "u119-l5-w21",
+          "fr": "misérable",
+          "en": "wretched, pitiful",
+          "tip": "Chez Pascal : malheureux, faible, pas forcément pauvre."
+        },
+        {
+          "id": "u119-l5-w22",
+          "fr": "la créature",
+          "en": "creature",
+          "tip": "Les créatures de Dieu."
+        },
+        {
+          "id": "u119-l5-w23",
+          "fr": "l'humilité",
+          "en": "humility",
+          "tip": "Féminin. Humble."
+        },
+        {
+          "id": "u119-l5-w24",
+          "fr": "la toute-puissance",
+          "en": "omnipotence",
+          "tip": "La toute-puissance de la nature."
+        },
+        {
+          "id": "u119-l5-w25",
+          "fr": "le roi de la création",
+          "en": "the lord of creation",
+          "tip": "Souvent ironique."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u119-l5-s1",
+          "fr": "Pour Pascal, l'homme n'est qu'un roseau, mais un roseau pensant.",
+          "en": "For Pascal, man is only a reed, but a thinking reed.",
+          "note": "u119-l5-n1"
+        },
+        {
+          "id": "u119-l5-s2",
+          "fr": "La tournure restrictive « ne… que » souligne la faiblesse de l'homme.",
+          "en": "The restrictive construction « ne… que » stresses man's weakness.",
+          "note": "u119-l5-n1"
+        },
+        {
+          "id": "u119-l5-s3",
+          "fr": "Le superlatif « le plus faible de la nature » enfonce le clou.",
+          "en": "The superlative \"the weakest in nature\" drives the point home.",
+          "note": "u119-l5-n1"
+        },
+        {
+          "id": "u119-l5-s4",
+          "fr": "L'homme n'est pas le roi de la création : il en est la créature la plus fragile.",
+          "en": "Man is not the lord of creation: he is its frailest creature.",
+          "note": "u119-l5-n1"
+        },
+        {
+          "id": "u119-l5-s5",
+          "fr": "Un rien suffit à anéantir ce corps chétif.",
+          "en": "A mere nothing is enough to wipe out this frail body.",
+          "note": "u119-l5-n2"
+        },
+        {
+          "id": "u119-l5-s6",
+          "fr": "Face à l'immensité de l'univers, l'homme semble dérisoire.",
+          "en": "Faced with the immensity of the universe, man seems insignificant.",
+          "note": "u119-l5-n2"
+        },
+        {
+          "id": "u119-l5-s7",
+          "fr": "Pourtant, l'homme a conscience de sa mort ; l'univers, lui, ne sait rien.",
+          "en": "And yet man is aware of his death; the universe knows nothing.",
+          "note": "u119-l5-n2"
+        },
+        {
+          "id": "u119-l5-s8",
+          "fr": "La grandeur de l'homme tient tout entière dans la pensée.",
+          "en": "Man's greatness lies entirely in thought.",
+          "note": "u119-l5-n2"
+        },
+        {
+          "id": "u119-l5-s9",
+          "fr": "Sa fragilité même fait ressortir sa supériorité.",
+          "en": "His very fragility brings out his superiority.",
+          "note": "u119-l5-n2"
+        },
+        {
+          "id": "u119-l5-s10",
+          "fr": "Dans une explication linéaire, on suit le mouvement du texte phrase par phrase.",
+          "en": "In a linear commentary, you follow the text's movement sentence by sentence.",
+          "note": "u119-l5-n3"
+        },
+        {
+          "id": "u119-l5-s11",
+          "fr": "En conclusion, montrez la portée du texte aujourd'hui.",
+          "en": "In your conclusion, show the text's relevance today.",
+          "note": "u119-l5-n3"
+        },
+        {
+          "id": "u119-l5-s12",
+          "fr": "Ce fragment n'a été publié qu'après la mort de Pascal, en 1670.",
+          "en": "This fragment was only published after Pascal's death, in 1670.",
+          "note": "u119-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u119-l5-g1",
+          "prompt": "L'homme n'est qu'un ___, le plus faible de la nature.",
+          "en": "Man is only a reed, the weakest in nature.",
+          "answer": "roseau",
+          "options": [
+            "roseau",
+            "roseaux",
+            "rosseau"
+          ],
+          "why": "u119-l5-n1"
+        },
+        {
+          "id": "u119-l5-g2",
+          "prompt": "Mais c'est un roseau ___.",
+          "en": "But he is a thinking reed.",
+          "answer": "pensant",
+          "options": [
+            "pensant",
+            "pensante",
+            "pensants"
+          ],
+          "why": "u119-l5-n1"
+        },
+        {
+          "id": "u119-l5-g3",
+          "prompt": "La tournure ___ « ne… que » souligne la faiblesse.",
+          "en": "The restrictive construction « ne… que » stresses weakness.",
+          "answer": "restrictive",
+          "options": [
+            "restrictive",
+            "restrictif",
+            "restrictives"
+          ],
+          "why": "u119-l5-n1"
+        },
+        {
+          "id": "u119-l5-g4",
+          "prompt": "Face à l'immensité de l'univers, l'homme semble ___.",
+          "en": "Faced with the immensity of the universe, man seems insignificant.",
+          "answer": "dérisoire",
+          "options": [
+            "dérisoire",
+            "dérisoir",
+            "dérisoires"
+          ],
+          "why": "u119-l5-n2"
+        },
+        {
+          "id": "u119-l5-g5",
+          "prompt": "Un rien suffit à ___ ce corps chétif.",
+          "en": "A mere nothing is enough to wipe out this frail body.",
+          "answer": "anéantir",
+          "options": [
+            "anéantir",
+            "anéanti",
+            "anéantit"
+          ],
+          "why": "u119-l5-n2"
+        },
+        {
+          "id": "u119-l5-g6",
+          "prompt": "L'homme a ___ de sa mort.",
+          "en": "Man is aware of his death.",
+          "answer": "conscience",
+          "options": [
+            "conscience",
+            "consciance",
+            "conscient"
+          ],
+          "why": "u119-l5-n2"
+        },
+        {
+          "id": "u119-l5-g7",
+          "prompt": "Dans une explication ___, on suit le texte phrase par phrase.",
+          "en": "In a linear commentary, you follow the text sentence by sentence.",
+          "answer": "linéaire",
+          "options": [
+            "linéaire",
+            "linéair",
+            "linéaires"
+          ],
+          "why": "u119-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u119-l5-v1",
+          "kind": "table",
+          "title": "Le roseau pensant en trois temps",
+          "head": [
+            "Mouvement",
+            "Mots du texte",
+            "Effet"
+          ],
+          "rows": [
+            [
+              "La faiblesse",
+              "« L'homme n'est qu'un roseau »",
+              "la tournure restrictive réduit l'homme à presque rien"
+            ],
+            [
+              "L'insistance",
+              "« le plus faible de la nature »",
+              "le superlatif enfonce le clou"
+            ],
+            [
+              "Le renversement",
+              "« mais c'est un roseau pensant »",
+              "un seul adjectif fait de la faiblesse une grandeur"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u119-l5-r1",
+          "kind": "article",
+          "title": "« Un roseau pensant » : explication d'un fragment",
+          "source": "Written for the course, quoting Blaise Pascal, Pensées (1670)",
+          "intro": "A model close reading, written for the course, of the most famous sentence in Pascal's Pensées. Only that one sentence is quoted; the rest of Pascal's argument is summed up in the commentator's own words.",
+          "lines": [
+            {
+              "fr": "Les Pensées de Pascal ne sont pas un livre achevé. À sa mort, en 1662, Pascal laisse des centaines de fragments, classés en liasses, qui devaient servir à une défense de la religion chrétienne. Ils sont publiés en 1670.",
+              "en": "Pascal's Pensées are not a finished book. When he died in 1662, Pascal left hundreds of fragments, sorted into bundles, which were meant to serve as a defence of the Christian religion. They were published in 1670."
+            },
+            {
+              "fr": "L'un d'eux s'ouvre sur une phrase que tout le monde connaît :",
+              "en": "One of them opens with a sentence everyone knows:"
+            },
+            {
+              "fr": "« L'homme n'est qu'un roseau, le plus faible de la nature ; mais c'est un roseau pensant. »",
+              "en": "\"Man is only a reed, the weakest in nature; but he is a thinking reed.\""
+            },
+            {
+              "fr": "Premier temps : la faiblesse. La tournure restrictive « ne… que » réduit l'homme à presque rien. Le roseau est une plante creuse, qui plie au moindre vent. Le superlatif « le plus faible de la nature » enfonce le clou : l'homme n'est pas le roi de la création, il en est la créature la plus fragile.",
+              "en": "First stage: weakness. The restrictive « ne… que » reduces man to almost nothing. The reed is a hollow plant that bends in the slightest wind. The superlative \"the weakest in nature\" drives the point home: man is not the lord of creation, he is its frailest creature."
+            },
+            {
+              "fr": "Deuxième temps : le renversement. Le point-virgule marque une pause, puis la conjonction « mais » retourne la phrase. Le nom « roseau » est repris, mais un seul adjectif change tout : « pensant ».",
+              "en": "Second stage: the reversal. The semicolon marks a pause, then the conjunction \"mais\" turns the sentence around. The noun \"roseau\" is repeated, but a single adjective changes everything: \"pensant\"."
+            },
+            {
+              "fr": "Troisième temps : la grandeur. Dans la suite du fragment, Pascal explique que l'univers pourrait écraser l'homme sans le moindre effort ; mais l'homme, lui, sait qu'il meurt, alors que l'univers n'en sait rien. Sa supériorité tient donc tout entière dans la pensée, c'est-à-dire dans la conscience. Pascal en tire une leçon : puisque notre dignité est dans la pensée, notre premier devoir est de bien penser.",
+              "en": "Third stage: greatness. In the rest of the fragment, Pascal explains that the universe could crush man without the slightest effort; but man knows that he is dying, whereas the universe knows nothing of it. His superiority therefore lies entirely in thought, that is, in consciousness. Pascal draws a lesson from this: since our dignity lies in thought, our first duty is to think well."
+            },
+            {
+              "fr": "Ce paradoxe résume la vision pascalienne de l'homme : un être à la fois misérable et grand, suspendu entre deux infinis. Sa faiblesse n'est pas une honte, puisqu'il est le seul à la connaître.",
+              "en": "This paradox sums up the Pascalian view of man: a being at once wretched and great, suspended between two infinities. His weakness is no disgrace, since he alone knows it."
+            },
+            {
+              "fr": "Quelle est la portée de ce texte aujourd'hui ? À l'heure où l'humanité mesure sa fragilité face au climat ou aux épidémies, la pensée reste notre seule vraie force : comprendre ce qui peut nous détruire, c'est déjà commencer à y faire face.",
+              "en": "What is the relevance of this text today? At a time when humanity is measuring its fragility in the face of climate change and epidemics, thought remains our only real strength: understanding what can destroy us is already beginning to face up to it."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why did Pascal never publish the Pensées himself?",
+              "options": [
+                "He died before finishing the book",
+                "The Church banned it",
+                "He wanted it to stay secret"
+              ],
+              "answer": "He died before finishing the book"
+            },
+            {
+              "q": "What does the restrictive « ne… que » do in the sentence?",
+              "options": [
+                "It reduces man to almost nothing",
+                "It praises man",
+                "It asks a question"
+              ],
+              "answer": "It reduces man to almost nothing"
+            },
+            {
+              "q": "According to the commentary, what makes man superior to the universe?",
+              "options": [
+                "He knows that he dies; the universe knows nothing",
+                "He is stronger than nature",
+                "He can live forever"
+              ],
+              "answer": "He knows that he dies; the universe knows nothing"
+            },
+            {
+              "q": "Which word turns the sentence around?",
+              "options": [
+                "« mais »",
+                "« nature »",
+                "« faible »"
+              ],
+              "answer": "« mais »"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

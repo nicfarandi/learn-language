@@ -1,0 +1,2472 @@
+{
+  "id": "u118",
+  "number": 118,
+  "title": "History through texts",
+  "summary": "French history told through its own texts: the Revolution, the five Republics and the Dreyfus affair, the wars of the twentieth century, May 68 and its slogans. Then sing the first verse and chorus of « La Marseillaise ».",
+  "canDo": [
+    "I can tell the story of the French Revolution, from the three estates to Bonaparte, and quote Sieyès and Olympe de Gouges.",
+    "I can tell the five Republics apart and explain the Dreyfus affair and « J'accuse…! ».",
+    "I can talk about the two world wars, the Occupation and the war in Algeria in accurate, neutral terms.",
+    "I can explain what happened in May 68, understand its slogans and read the words of « La Marseillaise »."
+  ],
+  "lessons": [
+    {
+      "id": "u118-l1",
+      "title": "Revolution",
+      "goal": "I can tell the story of the Revolution from 1789 to 1799 and read short texts from the time.",
+      "notes": [
+        {
+          "id": "u118-l1-n1",
+          "title": "Avant 1789 : trois ordres",
+          "body": "Sous l'**Ancien Régime**, la société est divisée en trois ordres : le **clergé**, la **noblesse** et le **tiers état**, c'est-à-dire l'immense majorité des Français, des paysans aux riches bourgeois. Les deux premiers ordres jouissent de **privilèges**, notamment fiscaux. En janvier 1789, l'abbé Sieyès publie un **pamphlet** qui connaît un immense succès : *Qu'est-ce que le tiers état ?*",
+          "examples": [
+            {
+              "fr": "Sous l'Ancien Régime, la société est divisée en trois ordres.",
+              "en": "Under the Ancien Régime, society is divided into three estates."
+            },
+            {
+              "fr": "« Qu'est-ce que le tiers état ? Tout. »",
+              "en": "\"What is the Third Estate? Everything.\""
+            },
+            {
+              "fr": "La noblesse et le clergé jouissaient de nombreux privilèges.",
+              "en": "The nobility and the clergy enjoyed many privileges."
+            }
+          ]
+        },
+        {
+          "id": "u118-l1-n2",
+          "title": "1789 : l'année où tout bascule",
+          "body": "En mai 1789, Louis XVI réunit les **états généraux** à Versailles. Le 17 juin, les députés du tiers se proclament Assemblée nationale, et le 20 juin ils prêtent le **serment du Jeu de paume** : ne pas se séparer avant d'avoir donné une constitution au royaume. Après la prise de la Bastille (14 juillet), l'Assemblée abolit les privilèges et les **droits féodaux** dans la **nuit du 4 août**, puis vote la Déclaration des droits de l'homme et du citoyen le 26 août.",
+          "examples": [
+            {
+              "fr": "En mai 1789, le roi réunit les états généraux à Versailles.",
+              "en": "In May 1789, the king summons the Estates General at Versailles."
+            },
+            {
+              "fr": "Dans la nuit du 4 août, l'Assemblée abolit les privilèges et les droits féodaux.",
+              "en": "On the night of 4 August, the Assembly abolishes privileges and feudal rights."
+            }
+          ]
+        },
+        {
+          "id": "u118-l1-n3",
+          "title": "De la royauté à Bonaparte",
+          "body": "En juin 1791, le roi tente de fuir et il est arrêté à Varennes : c'est la **fuite à Varennes**. La **royauté** est abolie le 21 septembre 1792 et Louis XVI est guillotiné le 21 janvier 1793 ; ses adversaires parlent de justice, ses partisans de **régicide**. En 1793-1794, pendant la **Terreur**, le **comité de salut public** fait exécuter des milliers de suspects, jusqu'à la chute de Robespierre (9 thermidor an II). En 1799, Bonaparte prend le pouvoir par un **coup d'État**.",
+          "examples": [
+            {
+              "fr": "La royauté est abolie le 21 septembre 1792.",
+              "en": "The monarchy is abolished on 21 September 1792."
+            },
+            {
+              "fr": "Pendant la Terreur, des milliers de suspects montent sur l'échafaud.",
+              "en": "During the Terror, thousands of suspects go to the scaffold."
+            },
+            {
+              "fr": "Le 18 brumaire an VIII, Bonaparte s'empare du pouvoir par un coup d'État.",
+              "en": "On 18 Brumaire Year VIII, Bonaparte seizes power in a coup."
+            }
+          ],
+          "more": "Le **calendrier républicain** (1793-1805) commence le 22 septembre 1792, premier jour de l'an I de la République. Ses mois portent des noms liés à la nature et aux saisons : *brumaire* (les brumes), *thermidor* (la chaleur), *germinal*, *floréal*…"
+        }
+      ],
+      "words": [
+        {
+          "id": "u118-l1-w1",
+          "fr": "l'Ancien Régime",
+          "en": "the Ancien Régime (France before 1789)",
+          "tip": "Masculin. Avec deux majuscules."
+        },
+        {
+          "id": "u118-l1-w2",
+          "fr": "les trois ordres",
+          "en": "the three estates (clergy, nobility, commons)",
+          "tip": "Le clergé, la noblesse, le tiers état."
+        },
+        {
+          "id": "u118-l1-w3",
+          "fr": "le clergé",
+          "en": "the clergy",
+          "tip": "Les prêtres, les évêques, les moines."
+        },
+        {
+          "id": "u118-l1-w4",
+          "fr": "la noblesse",
+          "en": "the nobility",
+          "tip": "Un noble, une famille noble."
+        },
+        {
+          "id": "u118-l1-w5",
+          "fr": "le tiers état",
+          "en": "the Third Estate (the commons)",
+          "tip": "Tiers = troisième."
+        },
+        {
+          "id": "u118-l1-w6",
+          "fr": "le privilège",
+          "en": "privilege",
+          "tip": "Les privilégiés."
+        },
+        {
+          "id": "u118-l1-w7",
+          "fr": "le pamphlet",
+          "en": "pamphlet, tract (often polemical)",
+          "tip": "Un texte court et violent contre quelqu'un ou quelque chose."
+        },
+        {
+          "id": "u118-l1-w8",
+          "fr": "les états généraux",
+          "en": "the Estates General",
+          "tip": "Assemblée des trois ordres, réunie par le roi."
+        },
+        {
+          "id": "u118-l1-w9",
+          "fr": "le serment du Jeu de paume",
+          "en": "the Tennis Court Oath",
+          "tip": "Le jeu de paume, ancêtre du tennis : on y joue dans une salle."
+        },
+        {
+          "id": "u118-l1-w10",
+          "fr": "les droits féodaux",
+          "en": "feudal rights, feudal dues",
+          "tip": "Ce que les paysans devaient aux seigneurs."
+        },
+        {
+          "id": "u118-l1-w11",
+          "fr": "la nuit du 4 août",
+          "en": "the night of 4 August (1789)",
+          "tip": "La nuit de l'abolition des privilèges."
+        },
+        {
+          "id": "u118-l1-w12",
+          "fr": "la fuite à Varennes",
+          "en": "the flight to Varennes (1791)",
+          "tip": "Le roi est reconnu et arrêté."
+        },
+        {
+          "id": "u118-l1-w13",
+          "fr": "la royauté",
+          "en": "monarchy, kingship",
+          "tip": "L'abolition de la royauté."
+        },
+        {
+          "id": "u118-l1-w14",
+          "fr": "le régicide",
+          "en": "regicide (killing a king)",
+          "tip": "Aussi : celui qui tue le roi."
+        },
+        {
+          "id": "u118-l1-w15",
+          "fr": "la Terreur",
+          "en": "the (Reign of) Terror",
+          "tip": "Avec une majuscule : 1793-1794."
+        },
+        {
+          "id": "u118-l1-w16",
+          "fr": "l'échafaud",
+          "en": "scaffold",
+          "tip": "Masculin. Monter sur l'échafaud."
+        },
+        {
+          "id": "u118-l1-w17",
+          "fr": "le comité de salut public",
+          "en": "the Committee of Public Safety",
+          "tip": "Le gouvernement de la Terreur."
+        },
+        {
+          "id": "u118-l1-w18",
+          "fr": "la loi des suspects",
+          "en": "the Law of Suspects (1793)",
+          "tip": "Elle permet d'arrêter les « ennemis de la Révolution »."
+        },
+        {
+          "id": "u118-l1-w19",
+          "fr": "le sans-culotte",
+          "en": "sans-culotte (radical Parisian revolutionary)",
+          "tip": "Il porte le pantalon du peuple, pas la culotte des nobles."
+        },
+        {
+          "id": "u118-l1-w20",
+          "fr": "le girondin / la girondine",
+          "en": "Girondin (moderate revolutionary)",
+          "tip": "Opposés aux montagnards, plus radicaux."
+        },
+        {
+          "id": "u118-l1-w21",
+          "fr": "l'émigré / l'émigrée",
+          "en": "émigré (noble who fled the Revolution)",
+          "tip": "À ne pas confondre avec « l'immigré »."
+        },
+        {
+          "id": "u118-l1-w22",
+          "fr": "le coup d'État",
+          "en": "coup d'état",
+          "tip": "Une prise du pouvoir par la force."
+        },
+        {
+          "id": "u118-l1-w23",
+          "fr": "le calendrier républicain",
+          "en": "the Republican calendar",
+          "tip": "Brumaire, thermidor, germinal…"
+        },
+        {
+          "id": "u118-l1-w24",
+          "fr": "le contre-révolutionnaire / la contre-révolutionnaire",
+          "en": "counter-revolutionary",
+          "tip": "L'adversaire de la Révolution."
+        },
+        {
+          "id": "u118-l1-w25",
+          "fr": "guillotiner",
+          "en": "to guillotine",
+          "tip": "La guillotine, du nom du docteur Guillotin."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u118-l1-s1",
+          "fr": "Sous l'Ancien Régime, la société est divisée en trois ordres : le clergé, la noblesse et le tiers état.",
+          "en": "Under the Ancien Régime, society is divided into three estates: the clergy, the nobility and the Third Estate.",
+          "note": "u118-l1-n1"
+        },
+        {
+          "id": "u118-l1-s2",
+          "fr": "La noblesse et le clergé jouissaient de nombreux privilèges, notamment fiscaux.",
+          "en": "The nobility and the clergy enjoyed many privileges, especially tax privileges.",
+          "note": "u118-l1-n1"
+        },
+        {
+          "id": "u118-l1-s3",
+          "fr": "En janvier 1789, l'abbé Sieyès publie un pamphlet qui connaît un immense succès.",
+          "en": "In January 1789, Abbé Sieyès publishes a pamphlet that is a huge success.",
+          "note": "u118-l1-n1"
+        },
+        {
+          "id": "u118-l1-s4",
+          "fr": "En mai 1789, le roi réunit les états généraux à Versailles.",
+          "en": "In May 1789, the king summons the Estates General at Versailles.",
+          "note": "u118-l1-n2"
+        },
+        {
+          "id": "u118-l1-s5",
+          "fr": "Le 20 juin, les députés prêtent le serment du Jeu de paume.",
+          "en": "On 20 June, the deputies take the Tennis Court Oath.",
+          "note": "u118-l1-n2"
+        },
+        {
+          "id": "u118-l1-s6",
+          "fr": "Dans la nuit du 4 août, l'Assemblée abolit les privilèges et les droits féodaux.",
+          "en": "On the night of 4 August, the Assembly abolishes privileges and feudal rights.",
+          "note": "u118-l1-n2"
+        },
+        {
+          "id": "u118-l1-s7",
+          "fr": "Le 14 juillet 1789, Louis XVI écrit « Rien » dans son journal de chasse.",
+          "en": "On 14 July 1789, Louis XVI writes \"Nothing\" in his hunting diary.",
+          "note": "u118-l1-n2"
+        },
+        {
+          "id": "u118-l1-s8",
+          "fr": "Arrêté à Varennes en juin 1791, le roi perd la confiance d'une grande partie du peuple.",
+          "en": "Arrested at Varennes in June 1791, the king loses the trust of much of the people.",
+          "note": "u118-l1-n3"
+        },
+        {
+          "id": "u118-l1-s9",
+          "fr": "La royauté est abolie le 21 septembre 1792.",
+          "en": "The monarchy is abolished on 21 September 1792.",
+          "note": "u118-l1-n3"
+        },
+        {
+          "id": "u118-l1-s10",
+          "fr": "Pendant la Terreur, des milliers de suspects montent sur l'échafaud.",
+          "en": "During the Terror, thousands of suspects go to the scaffold.",
+          "note": "u118-l1-n3"
+        },
+        {
+          "id": "u118-l1-s11",
+          "fr": "Beaucoup de nobles ont émigré pour échapper à la Révolution.",
+          "en": "Many nobles emigrated to escape the Revolution.",
+          "note": "u118-l1-n3"
+        },
+        {
+          "id": "u118-l1-s12",
+          "fr": "Le 18 brumaire an VIII, Bonaparte s'empare du pouvoir par un coup d'État.",
+          "en": "On 18 Brumaire Year VIII, Bonaparte seizes power in a coup.",
+          "note": "u118-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u118-l1-g1",
+          "prompt": "La noblesse jouissait de nombreux ___.",
+          "en": "The nobility enjoyed many privileges.",
+          "answer": "privilèges",
+          "options": [
+            "privilèges",
+            "privilège",
+            "priviléges"
+          ],
+          "why": "u118-l1-n1"
+        },
+        {
+          "id": "u118-l1-g2",
+          "prompt": "L'abbé Sieyès publie un ___ qui connaît un immense succès.",
+          "en": "Abbé Sieyès publishes a pamphlet that is a huge success.",
+          "answer": "pamphlet",
+          "options": [
+            "pamphlet",
+            "pamflet",
+            "pamphlette"
+          ],
+          "why": "u118-l1-n1"
+        },
+        {
+          "id": "u118-l1-g3",
+          "prompt": "Le roi réunit les états ___ à Versailles.",
+          "en": "The king summons the Estates General at Versailles.",
+          "answer": "généraux",
+          "options": [
+            "généraux",
+            "générals",
+            "générales"
+          ],
+          "why": "u118-l1-n2"
+        },
+        {
+          "id": "u118-l1-g4",
+          "prompt": "Les députés prêtent le serment du Jeu de ___.",
+          "en": "The deputies take the Tennis Court Oath.",
+          "answer": "paume",
+          "options": [
+            "paume",
+            "pomme",
+            "pôme"
+          ],
+          "why": "u118-l1-n2"
+        },
+        {
+          "id": "u118-l1-g5",
+          "prompt": "La royauté est ___ le 21 septembre 1792.",
+          "en": "The monarchy is abolished on 21 September 1792.",
+          "answer": "abolie",
+          "options": [
+            "abolie",
+            "aboli",
+            "abolis"
+          ],
+          "why": "u118-l1-n3"
+        },
+        {
+          "id": "u118-l1-g6",
+          "prompt": "Pendant la Terreur, des milliers de suspects montent sur l'___.",
+          "en": "During the Terror, thousands of suspects go to the scaffold.",
+          "answer": "échafaud",
+          "options": [
+            "échafaud",
+            "échafaut",
+            "échaffaud"
+          ],
+          "why": "u118-l1-n3"
+        },
+        {
+          "id": "u118-l1-g7",
+          "prompt": "Bonaparte s'empare du pouvoir par un ___ d'État.",
+          "en": "Bonaparte seizes power in a coup.",
+          "answer": "coup",
+          "options": [
+            "coup",
+            "cou",
+            "coût"
+          ],
+          "why": "u118-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u118-l1-v1",
+          "kind": "timeline",
+          "title": "La Révolution, de 1789 à 1799",
+          "points": [
+            {
+              "label": "mai 1789",
+              "fr": "Ouverture des états généraux à Versailles",
+              "en": "The Estates General open at Versailles"
+            },
+            {
+              "label": "20 juin 1789",
+              "fr": "Serment du Jeu de paume",
+              "en": "Tennis Court Oath"
+            },
+            {
+              "label": "14 juillet 1789",
+              "fr": "Prise de la Bastille",
+              "en": "Storming of the Bastille"
+            },
+            {
+              "label": "4 août 1789",
+              "fr": "Abolition des privilèges",
+              "en": "Privileges abolished"
+            },
+            {
+              "label": "26 août 1789",
+              "fr": "Déclaration des droits de l'homme et du citoyen",
+              "en": "Declaration of the Rights of Man and of the Citizen"
+            },
+            {
+              "label": "juin 1791",
+              "fr": "Fuite du roi, arrêté à Varennes",
+              "en": "The king flees and is arrested at Varennes"
+            },
+            {
+              "label": "21 sept. 1792",
+              "fr": "Abolition de la royauté",
+              "en": "Monarchy abolished"
+            },
+            {
+              "label": "21 janv. 1793",
+              "fr": "Exécution de Louis XVI",
+              "en": "Louis XVI executed"
+            },
+            {
+              "label": "1793-1794",
+              "fr": "La Terreur",
+              "en": "The Terror"
+            },
+            {
+              "label": "27 juil. 1794",
+              "fr": "Chute de Robespierre (9 thermidor an II)",
+              "en": "Fall of Robespierre"
+            },
+            {
+              "label": "9 nov. 1799",
+              "fr": "Coup d'État de Bonaparte (18 brumaire an VIII)",
+              "en": "Bonaparte's coup"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u118-l1-r1",
+          "kind": "culture",
+          "title": "Trois voix de la Révolution",
+          "source": "Written for the course, quoting Sieyès (1789) and Olympe de Gouges (1791)",
+          "intro": "Three short texts from the Revolution, with their context. The quotations are given in modern spelling.",
+          "lines": [
+            {
+              "fr": "En janvier 1789, l'abbé Sieyès publie un pamphlet qui s'ouvre sur trois questions restées célèbres :",
+              "en": "In January 1789, Abbé Sieyès publishes a pamphlet that opens with three questions that have stayed famous:"
+            },
+            {
+              "fr": "« Qu'est-ce que le tiers état ? Tout. Qu'a-t-il été jusqu'à présent dans l'ordre politique ? Rien. Que demande-t-il ? À y devenir quelque chose. »",
+              "en": "\"What is the Third Estate? Everything. What has it been until now in the political order? Nothing. What does it ask? To become something in it.\""
+            },
+            {
+              "fr": "Le 14 juillet 1789, jour de la prise de la Bastille, Louis XVI note un seul mot dans son journal : « Rien ». Il s'agit de son journal de chasse : ce jour-là, il n'a rien tué. Le mot est pourtant devenu le symbole d'un roi qui ne voit pas venir la révolution.",
+              "en": "On 14 July 1789, the day the Bastille was stormed, Louis XVI writes a single word in his diary: \"Nothing\". It is his hunting diary: that day he killed nothing. Yet the word has become the symbol of a king who does not see the revolution coming."
+            },
+            {
+              "fr": "En 1791, Olympe de Gouges répond à la Déclaration des droits de l'homme et du citoyen par une Déclaration des droits de la femme et de la citoyenne. Son article premier affirme :",
+              "en": "In 1791, Olympe de Gouges answers the Declaration of the Rights of Man and of the Citizen with a Declaration of the Rights of Woman and of the Female Citizen. Its first article states:"
+            },
+            {
+              "fr": "« La femme naît libre et demeure égale à l'homme en droits. »",
+              "en": "\"Woman is born free and remains equal to man in rights.\""
+            },
+            {
+              "fr": "Plus loin, elle écrit : « la femme a le droit de monter sur l'échafaud ; elle doit avoir également celui de monter à la Tribune ».",
+              "en": "Further on, she writes: \"woman has the right to mount the scaffold; she must equally have the right to mount the rostrum\"."
+            },
+            {
+              "fr": "Opposée aux montagnards de Robespierre, elle est guillotinée en novembre 1793. Les Françaises devront attendre 1944 pour obtenir le droit de vote.",
+              "en": "Opposed to Robespierre's Montagnards, she is guillotined in November 1793. Frenchwomen will have to wait until 1944 to get the vote."
+            }
+          ],
+          "questions": [
+            {
+              "q": "According to Sieyès, what has the Third Estate been in the political order?",
+              "options": [
+                "Nothing",
+                "Everything",
+                "Something"
+              ],
+              "answer": "Nothing"
+            },
+            {
+              "q": "Why did Louis XVI write \"Rien\" on 14 July 1789?",
+              "options": [
+                "He had killed nothing while hunting",
+                "Nothing had happened in Paris",
+                "He refused to comment on the Bastille"
+              ],
+              "answer": "He had killed nothing while hunting"
+            },
+            {
+              "q": "What does Olympe de Gouges demand for women?",
+              "options": [
+                "The same rights as men, including speaking in politics",
+                "The right not to be guillotined",
+                "A seat in the Estates General"
+              ],
+              "answer": "The same rights as men, including speaking in politics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u118-l2",
+      "title": "Republic",
+      "goal": "I can tell the five Republics apart and explain 1848, the Paris Commune and the Dreyfus affair.",
+      "notes": [
+        {
+          "id": "u118-l2-n1",
+          "title": "Cinq Républiques",
+          "body": "La France a connu cinq Républiques. Entre elles, d'autres régimes : l'Empire de Napoléon Ier, la **Restauration** de la monarchie (1814-1830), la monarchie de Juillet (1830-1848), puis le **Second Empire** de Napoléon III (1852-1870). La IVe République (1946-1958) souffre d'une forte **instabilité ministérielle** ; la Ve, fondée en 1958 par le général de Gaulle, renforce le pouvoir du président, élu au suffrage universel direct depuis la réforme de 1962.",
+          "examples": [
+            {
+              "fr": "La France a connu cinq Républiques depuis 1792.",
+              "en": "France has had five Republics since 1792."
+            },
+            {
+              "fr": "Sous la IVe République, l'instabilité ministérielle est chronique.",
+              "en": "Under the Fourth Republic, governments are chronically unstable."
+            }
+          ]
+        },
+        {
+          "id": "u118-l2-n2",
+          "title": "1848 : le vote et l'abolition",
+          "body": "La IIe République établit en 1848 le suffrage universel… masculin. Avant, le **suffrage** était **censitaire** : seuls les plus riches votaient. Elle abolit aussi l'esclavage dans les colonies par le décret du 27 avril 1848, préparé par l'**abolitionniste** Victor Schœlcher. Les femmes, elles, n'obtiennent le **droit de vote** qu'en 1944, et votent pour la première fois en 1945.",
+          "examples": [
+            {
+              "fr": "En 1848, la IIe République abolit l'esclavage dans les colonies.",
+              "en": "In 1848, the Second Republic abolishes slavery in the colonies."
+            },
+            {
+              "fr": "Les Françaises votent pour la première fois en 1945.",
+              "en": "Frenchwomen vote for the first time in 1945."
+            }
+          ]
+        },
+        {
+          "id": "u118-l2-n3",
+          "title": "La IIIe République : la Commune et Dreyfus",
+          "body": "La République est **proclamée** le 4 septembre 1870, après la défaite de Sedan. Au printemps 1871, après l'**insurrection** parisienne, les **communards** prennent le pouvoir à Paris ; la **Commune** est écrasée fin mai pendant la **Semaine sanglante**. En 1894, le capitaine Alfred Dreyfus, officier juif, est condamné à tort pour trahison et envoyé au **bagne** en Guyane. En 1898, Zola publie dans *L'Aurore* une **lettre ouverte** au président de la République, « J'accuse…! » : la France se déchire entre **dreyfusards** et antidreyfusards, sur fond d'**antisémitisme**. Dreyfus est réhabilité en 1906.",
+          "examples": [
+            {
+              "fr": "« Mon devoir est de parler, je ne veux pas être complice. » (Zola, « J'accuse…! », 1898)",
+              "en": "\"My duty is to speak out; I will not be an accomplice.\""
+            },
+            {
+              "fr": "La Commune est écrasée lors de la Semaine sanglante, fin mai 1871.",
+              "en": "The Commune is crushed during the Bloody Week, at the end of May 1871."
+            },
+            {
+              "fr": "Poursuivi pour diffamation, Zola doit s'exiler en Angleterre.",
+              "en": "Prosecuted for libel, Zola has to go into exile in England."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u118-l2-w1",
+          "fr": "la monarchie de Juillet",
+          "en": "the July Monarchy (1830-1848)",
+          "tip": "Le règne de Louis-Philippe."
+        },
+        {
+          "id": "u118-l2-w2",
+          "fr": "le Second Empire",
+          "en": "the Second Empire (1852-1870)",
+          "tip": "Le régime de Napoléon III."
+        },
+        {
+          "id": "u118-l2-w3",
+          "fr": "l'instabilité ministérielle",
+          "en": "governmental instability, frequent changes of government",
+          "tip": "Féminin. Sous la IVe République, une vingtaine de gouvernements en douze ans."
+        },
+        {
+          "id": "u118-l2-w4",
+          "fr": "le régime parlementaire",
+          "en": "parliamentary system",
+          "tip": "Le gouvernement dépend du Parlement."
+        },
+        {
+          "id": "u118-l2-w5",
+          "fr": "le septennat",
+          "en": "seven-year term (of office)",
+          "tip": "Le mandat du président de 1873 à 2002."
+        },
+        {
+          "id": "u118-l2-w6",
+          "fr": "le quinquennat",
+          "en": "five-year term (of office)",
+          "tip": "Adopté par référendum en 2000."
+        },
+        {
+          "id": "u118-l2-w7",
+          "fr": "l'abolitionniste",
+          "en": "abolitionist",
+          "tip": "Masculin ou féminin."
+        },
+        {
+          "id": "u118-l2-w8",
+          "fr": "le suffrage censitaire",
+          "en": "property-based suffrage",
+          "tip": "Avant 1848, seuls ceux qui payaient assez d'impôts (le cens) votaient."
+        },
+        {
+          "id": "u118-l2-w9",
+          "fr": "l'insurrection",
+          "en": "insurrection, uprising",
+          "tip": "Féminin. Les insurgés."
+        },
+        {
+          "id": "u118-l2-w10",
+          "fr": "le versaillais / la versaillaise",
+          "en": "Versaillais (soldier or supporter of the government against the Commune)",
+          "tip": "Le gouvernement s'était installé à Versailles."
+        },
+        {
+          "id": "u118-l2-w11",
+          "fr": "la Commune de Paris",
+          "en": "the Paris Commune (1871)",
+          "tip": "À ne pas confondre avec la commune, la ville."
+        },
+        {
+          "id": "u118-l2-w12",
+          "fr": "le communard / la communarde",
+          "en": "Communard",
+          "tip": "Un partisan de la Commune."
+        },
+        {
+          "id": "u118-l2-w13",
+          "fr": "la Semaine sanglante",
+          "en": "the Bloody Week (May 1871)",
+          "tip": "La répression de la Commune."
+        },
+        {
+          "id": "u118-l2-w14",
+          "fr": "réprimer",
+          "en": "to suppress, to put down",
+          "tip": "La répression."
+        },
+        {
+          "id": "u118-l2-w15",
+          "fr": "l'affaire Dreyfus",
+          "en": "the Dreyfus affair",
+          "tip": "Féminin. 1894-1906."
+        },
+        {
+          "id": "u118-l2-w16",
+          "fr": "le dreyfusard / la dreyfusarde",
+          "en": "Dreyfusard, supporter of Dreyfus",
+          "tip": "Contraire : l'antidreyfusard."
+        },
+        {
+          "id": "u118-l2-w17",
+          "fr": "l'antisémitisme",
+          "en": "antisemitism",
+          "tip": "Masculin. La haine des Juifs."
+        },
+        {
+          "id": "u118-l2-w18",
+          "fr": "condamner à tort",
+          "en": "to wrongly convict",
+          "tip": "À tort = de façon injuste, par erreur."
+        },
+        {
+          "id": "u118-l2-w19",
+          "fr": "le bagne",
+          "en": "penal colony",
+          "tip": "Le bagnard y purge sa peine."
+        },
+        {
+          "id": "u118-l2-w20",
+          "fr": "la révision",
+          "en": "review, retrial (of a court case)",
+          "tip": "Les dreyfusards réclament la révision du procès."
+        },
+        {
+          "id": "u118-l2-w21",
+          "fr": "la diffamation",
+          "en": "libel, defamation",
+          "tip": "Diffamer quelqu'un."
+        },
+        {
+          "id": "u118-l2-w22",
+          "fr": "l'intellectuel engagé / l'intellectuelle engagée",
+          "en": "politically committed intellectual",
+          "tip": "Le mot « intellectuel » se répand pendant l'affaire Dreyfus."
+        },
+        {
+          "id": "u118-l2-w23",
+          "fr": "l'erreur judiciaire",
+          "en": "miscarriage of justice",
+          "tip": "Féminin."
+        },
+        {
+          "id": "u118-l2-w24",
+          "fr": "la réforme constitutionnelle",
+          "en": "constitutional reform",
+          "tip": "Comme celle de 1962."
+        },
+        {
+          "id": "u118-l2-w25",
+          "fr": "l'homme providentiel",
+          "en": "the providential man, the man of destiny",
+          "tip": "Le sauveur qu'on attend dans une crise."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u118-l2-s1",
+          "fr": "La France a connu cinq Républiques depuis 1792.",
+          "en": "France has had five Republics since 1792.",
+          "note": "u118-l2-n1"
+        },
+        {
+          "id": "u118-l2-s2",
+          "fr": "Entre la Ire et la IIe République, la France a connu l'Empire, la Restauration et la monarchie de Juillet.",
+          "en": "Between the First and Second Republics, France had the Empire, the Restoration and the July Monarchy.",
+          "note": "u118-l2-n1"
+        },
+        {
+          "id": "u118-l2-s3",
+          "fr": "Sous la IVe République, l'instabilité ministérielle est chronique.",
+          "en": "Under the Fourth Republic, governments are chronically unstable.",
+          "note": "u118-l2-n1"
+        },
+        {
+          "id": "u118-l2-s4",
+          "fr": "En 2000, les Français ont remplacé le septennat par le quinquennat.",
+          "en": "In 2000, the French replaced the seven-year term with a five-year term.",
+          "note": "u118-l2-n1"
+        },
+        {
+          "id": "u118-l2-s5",
+          "fr": "En 1848, la IIe République abolit l'esclavage dans les colonies.",
+          "en": "In 1848, the Second Republic abolishes slavery in the colonies.",
+          "note": "u118-l2-n2"
+        },
+        {
+          "id": "u118-l2-s6",
+          "fr": "L'abolitionniste Victor Schœlcher a préparé le décret du 27 avril 1848.",
+          "en": "The abolitionist Victor Schœlcher drafted the decree of 27 April 1848.",
+          "note": "u118-l2-n2"
+        },
+        {
+          "id": "u118-l2-s7",
+          "fr": "Avant 1848, le suffrage censitaire réservait le vote aux plus riches.",
+          "en": "Before 1848, property-based suffrage kept the vote for the richest.",
+          "note": "u118-l2-n2"
+        },
+        {
+          "id": "u118-l2-s8",
+          "fr": "Le 4 septembre 1870, la République est proclamée à l'Hôtel de Ville de Paris.",
+          "en": "On 4 September 1870, the Republic is proclaimed at the Paris city hall.",
+          "note": "u118-l2-n3"
+        },
+        {
+          "id": "u118-l2-s9",
+          "fr": "Fin mai 1871, les versaillais écrasent la Commune lors de la Semaine sanglante.",
+          "en": "At the end of May 1871, the Versailles troops crush the Commune during the Bloody Week.",
+          "note": "u118-l2-n3"
+        },
+        {
+          "id": "u118-l2-s10",
+          "fr": "Condamné à tort, le capitaine Dreyfus est envoyé au bagne en Guyane.",
+          "en": "Wrongly convicted, Captain Dreyfus is sent to the penal colony in French Guiana.",
+          "note": "u118-l2-n3"
+        },
+        {
+          "id": "u118-l2-s11",
+          "fr": "Le 13 janvier 1898, Zola publie une lettre ouverte au président de la République.",
+          "en": "On 13 January 1898, Zola publishes an open letter to the President of the Republic.",
+          "note": "u118-l2-n3"
+        },
+        {
+          "id": "u118-l2-s12",
+          "fr": "Poursuivi pour diffamation, Zola doit s'exiler en Angleterre.",
+          "en": "Prosecuted for libel, Zola has to go into exile in England.",
+          "note": "u118-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u118-l2-g1",
+          "prompt": "La République est ___ le 4 septembre 1870.",
+          "en": "The Republic is proclaimed on 4 September 1870.",
+          "answer": "proclamée",
+          "options": [
+            "proclamée",
+            "proclamé",
+            "proclamer"
+          ],
+          "why": "u118-l2-n3"
+        },
+        {
+          "id": "u118-l2-g2",
+          "prompt": "Victor Schœlcher, grand ___, fait abolir l'esclavage.",
+          "en": "Victor Schœlcher, a great abolitionist, gets slavery abolished.",
+          "answer": "abolitionniste",
+          "options": [
+            "abolitionniste",
+            "abolitionnaire",
+            "aboliste"
+          ],
+          "why": "u118-l2-n2"
+        },
+        {
+          "id": "u118-l2-g3",
+          "prompt": "La Commune est écrasée lors de la Semaine ___.",
+          "en": "The Commune is crushed during the Bloody Week.",
+          "answer": "sanglante",
+          "options": [
+            "sanglante",
+            "sanglant",
+            "sanglantes"
+          ],
+          "why": "u118-l2-n3"
+        },
+        {
+          "id": "u118-l2-g4",
+          "prompt": "Le capitaine Dreyfus est envoyé au ___ en Guyane.",
+          "en": "Captain Dreyfus is sent to the penal colony in French Guiana.",
+          "answer": "bagne",
+          "options": [
+            "bagne",
+            "bâgne",
+            "bagnes"
+          ],
+          "why": "u118-l2-n3"
+        },
+        {
+          "id": "u118-l2-g5",
+          "prompt": "Zola publie une lettre ___ au président.",
+          "en": "Zola publishes an open letter to the president.",
+          "answer": "ouverte",
+          "options": [
+            "ouverte",
+            "ouvert",
+            "ouvrante"
+          ],
+          "why": "u118-l2-n3"
+        },
+        {
+          "id": "u118-l2-g6",
+          "prompt": "Poursuivi pour ___, Zola doit s'exiler.",
+          "en": "Prosecuted for libel, Zola has to go into exile.",
+          "answer": "diffamation",
+          "options": [
+            "diffamation",
+            "diffamement",
+            "défamation"
+          ],
+          "why": "u118-l2-n3"
+        },
+        {
+          "id": "u118-l2-g7",
+          "prompt": "Sous la IVe République, l'___ ministérielle est chronique.",
+          "en": "Under the Fourth Republic, governments are chronically unstable.",
+          "answer": "instabilité",
+          "options": [
+            "instabilité",
+            "instableté",
+            "inestabilité"
+          ],
+          "why": "u118-l2-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u118-l2-v1",
+          "kind": "table",
+          "title": "Les cinq Républiques",
+          "caption": "Entre la Ire et la IIe, puis entre la IIe et la IIIe : des empires et des monarchies.",
+          "head": [
+            "République",
+            "Dates",
+            "À retenir"
+          ],
+          "rows": [
+            [
+              "Ire",
+              "1792-1804",
+              "née de la Révolution ; finit avec l'Empire de Napoléon Ier"
+            ],
+            [
+              "IIe",
+              "1848-1852",
+              "suffrage universel masculin ; abolition de l'esclavage"
+            ],
+            [
+              "IIIe",
+              "1870-1940",
+              "école gratuite, obligatoire et laïque ; loi de 1905 ; affaire Dreyfus"
+            ],
+            [
+              "IVe",
+              "1946-1958",
+              "reconstruction ; instabilité ministérielle"
+            ],
+            [
+              "Ve",
+              "depuis 1958",
+              "président fort, élu au suffrage universel direct (réforme de 1962)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u118-l3",
+      "title": "Wars",
+      "goal": "I can talk about the two world wars, the Occupation and the war in Algeria in accurate, neutral terms.",
+      "notes": [
+        {
+          "id": "u118-l3-n1",
+          "title": "La Grande Guerre (1914-1918)",
+          "body": "Le 1er août 1914, la France décrète la **mobilisation générale** ; les partis politiques s'unissent dans l'**Union sacrée**. Sur le **front**, la guerre s'enlise : les **poilus** vivent dans les **tranchées**, sous les **obus**. La bataille de Verdun dure près de dix mois, en 1916. L'**armistice** est signé le 11 novembre 1918. Environ 1,4 million de soldats français sont morts : presque chaque commune a son **monument aux morts**.",
+          "examples": [
+            {
+              "fr": "Dans les tranchées, les poilus vivent dans la boue, sous les obus.",
+              "en": "In the trenches, the poilus live in the mud, under the shells."
+            },
+            {
+              "fr": "Presque chaque commune de France possède un monument aux morts.",
+              "en": "Almost every commune in France has a war memorial."
+            }
+          ]
+        },
+        {
+          "id": "u118-l3-n2",
+          "title": "1940-1944 : défaite, Occupation, Résistance",
+          "body": "En mai-juin 1940, c'est la **débâcle** : l'armée française s'effondre et des millions de civils fuient sur les routes. Le 18 juin, depuis Londres, le général de Gaulle lance à la BBC un appel à continuer le combat : c'est l'**appel du 18 Juin**. Le 22 juin, l'armistice est signé ; le **régime de Vichy** du maréchal Pétain choisit la **collaboration** avec l'occupant. Les 16 et 17 juillet 1942, la police française arrête plus de 13 000 Juifs à Paris : c'est la **rafle** du Vél' d'Hiv, étape de la **déportation**. Paris est libéré le 25 août 1944. En 1995, le président Jacques Chirac a reconnu la responsabilité de l'État français dans la déportation des Juifs.",
+          "examples": [
+            {
+              "fr": "« Quoi qu'il arrive, la flamme de la résistance française ne doit pas s'éteindre et ne s'éteindra pas. » (de Gaulle, 18 juin 1940)",
+              "en": "\"Whatever happens, the flame of French resistance must not and shall not go out.\""
+            },
+            {
+              "fr": "Le régime de Vichy choisit la voie de la collaboration avec l'occupant.",
+              "en": "The Vichy regime chooses the path of collaboration with the occupier."
+            },
+            {
+              "fr": "En 1995, le président Chirac reconnaît la responsabilité de l'État français dans la déportation des Juifs.",
+              "en": "In 1995, President Chirac acknowledges the responsibility of the French State in the deportation of the Jews."
+            }
+          ]
+        },
+        {
+          "id": "u118-l3-n3",
+          "title": "La décolonisation et la guerre d'Algérie",
+          "body": "Après 1945 vient la **décolonisation**. La guerre d'Indochine se termine en 1954 par la défaite de Diên Biên Phu. La guerre d'Algérie (1954-1962) s'achève avec les **accords d'Évian** (mars 1962) et l'indépendance de l'Algérie. Près d'un million de **rapatriés** quittent alors l'Algérie pour la France, ainsi que des **harkis**, ces Algériens qui avaient combattu dans l'armée française. Longtemps appelée « les événements », cette guerre n'a été officiellement nommée « guerre d'Algérie » par l'État qu'en 1999.",
+          "examples": [
+            {
+              "fr": "Les accords d'Évian, signés en mars 1962, mettent fin à la guerre d'Algérie.",
+              "en": "The Évian Accords, signed in March 1962, end the Algerian War."
+            },
+            {
+              "fr": "Le devoir de mémoire consiste à transmettre ces souvenirs aux jeunes générations.",
+              "en": "The duty of remembrance means passing these memories on to young generations."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u118-l3-w1",
+          "fr": "la Grande Guerre",
+          "en": "the Great War (1914-1918)",
+          "tip": "On disait aussi « la der des ders »."
+        },
+        {
+          "id": "u118-l3-w2",
+          "fr": "la mobilisation générale",
+          "en": "general mobilisation",
+          "tip": "Tous les hommes en âge de combattre sont appelés."
+        },
+        {
+          "id": "u118-l3-w3",
+          "fr": "l'Union sacrée",
+          "en": "the Sacred Union (political truce of 1914)",
+          "tip": "Féminin."
+        },
+        {
+          "id": "u118-l3-w4",
+          "fr": "le front",
+          "en": "the front (line)",
+          "tip": "Partir au front."
+        },
+        {
+          "id": "u118-l3-w5",
+          "fr": "la tranchée",
+          "en": "trench",
+          "tip": "Creuser une tranchée."
+        },
+        {
+          "id": "u118-l3-w6",
+          "fr": "le poilu",
+          "en": "poilu (French soldier of the First World War)",
+          "tip": "Littéralement : le poilu, le « courageux »."
+        },
+        {
+          "id": "u118-l3-w7",
+          "fr": "l'obus",
+          "en": "shell (artillery)",
+          "tip": "Masculin. Prononcer [ɔby]."
+        },
+        {
+          "id": "u118-l3-w8",
+          "fr": "l'armistice",
+          "en": "armistice",
+          "tip": "Masculin. Le 11 Novembre est un jour férié."
+        },
+        {
+          "id": "u118-l3-w9",
+          "fr": "le monument aux morts",
+          "en": "war memorial",
+          "tip": "Au centre de presque chaque village."
+        },
+        {
+          "id": "u118-l3-w10",
+          "fr": "la débâcle",
+          "en": "rout, collapse",
+          "tip": "La débâcle de 1940."
+        },
+        {
+          "id": "u118-l3-w11",
+          "fr": "l'appel du 18 Juin",
+          "en": "the Appeal of 18 June (1940)",
+          "tip": "Masculin. Lancé par de Gaulle à la BBC."
+        },
+        {
+          "id": "u118-l3-w12",
+          "fr": "la France libre",
+          "en": "Free France",
+          "tip": "Les Français qui continuent le combat depuis Londres."
+        },
+        {
+          "id": "u118-l3-w13",
+          "fr": "le régime de Vichy",
+          "en": "the Vichy regime (1940-1944)",
+          "tip": "Le gouvernement installé à Vichy, dirigé par Pétain."
+        },
+        {
+          "id": "u118-l3-w14",
+          "fr": "la collaboration",
+          "en": "collaboration (with the occupier)",
+          "tip": "Un collaborateur, au sens historique : un « collabo » (familier)."
+        },
+        {
+          "id": "u118-l3-w15",
+          "fr": "la ligne de démarcation",
+          "en": "demarcation line",
+          "tip": "Entre zone occupée et zone libre, jusqu'en 1942."
+        },
+        {
+          "id": "u118-l3-w16",
+          "fr": "la rafle",
+          "en": "roundup (mass arrest)",
+          "tip": "La rafle du Vél' d'Hiv."
+        },
+        {
+          "id": "u118-l3-w17",
+          "fr": "la déportation",
+          "en": "deportation (to the camps)",
+          "tip": "Les déportés."
+        },
+        {
+          "id": "u118-l3-w18",
+          "fr": "la Libération",
+          "en": "the Liberation (1944-1945)",
+          "tip": "Avec une majuscule dans ce sens."
+        },
+        {
+          "id": "u118-l3-w19",
+          "fr": "l'épuration",
+          "en": "purge (of collaborators after 1944)",
+          "tip": "Féminin."
+        },
+        {
+          "id": "u118-l3-w20",
+          "fr": "la décolonisation",
+          "en": "decolonisation",
+          "tip": "Les colonies deviennent indépendantes."
+        },
+        {
+          "id": "u118-l3-w21",
+          "fr": "les accords d'Évian",
+          "en": "the Évian Accords (1962)",
+          "tip": "Masculin pluriel."
+        },
+        {
+          "id": "u118-l3-w22",
+          "fr": "le rapatrié / la rapatriée",
+          "en": "repatriate (French person returning from Algeria in 1962)",
+          "tip": "On parle aussi de pieds-noirs."
+        },
+        {
+          "id": "u118-l3-w23",
+          "fr": "le harki",
+          "en": "harki (Algerian who served in the French army)",
+          "tip": "Un mot qui porte une histoire douloureuse."
+        },
+        {
+          "id": "u118-l3-w24",
+          "fr": "le devoir de mémoire",
+          "en": "duty of remembrance",
+          "tip": "Transmettre l'histoire pour ne pas oublier."
+        },
+        {
+          "id": "u118-l3-w25",
+          "fr": "s'enliser",
+          "en": "to get bogged down",
+          "tip": "La guerre s'enlise dans les tranchées."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u118-l3-s1",
+          "fr": "Le 1er août 1914, la France décrète la mobilisation générale.",
+          "en": "On 1 August 1914, France orders a general mobilisation.",
+          "note": "u118-l3-n1"
+        },
+        {
+          "id": "u118-l3-s2",
+          "fr": "Dans les tranchées, les poilus vivent dans la boue, sous les obus.",
+          "en": "In the trenches, the poilus live in the mud, under the shells.",
+          "note": "u118-l3-n1"
+        },
+        {
+          "id": "u118-l3-s3",
+          "fr": "À Verdun, en 1916, la bataille dure près de dix mois.",
+          "en": "At Verdun, in 1916, the battle lasts nearly ten months.",
+          "note": "u118-l3-n1"
+        },
+        {
+          "id": "u118-l3-s4",
+          "fr": "L'armistice est signé le 11 novembre 1918, à Rethondes.",
+          "en": "The armistice is signed on 11 November 1918, at Rethondes.",
+          "note": "u118-l3-n1"
+        },
+        {
+          "id": "u118-l3-s5",
+          "fr": "Presque chaque commune de France possède un monument aux morts.",
+          "en": "Almost every commune in France has a war memorial.",
+          "note": "u118-l3-n1"
+        },
+        {
+          "id": "u118-l3-s6",
+          "fr": "En juin 1940, la débâcle jette des millions de civils sur les routes.",
+          "en": "In June 1940, the rout sends millions of civilians onto the roads.",
+          "note": "u118-l3-n2"
+        },
+        {
+          "id": "u118-l3-s7",
+          "fr": "Le 18 juin 1940, depuis Londres, le général de Gaulle appelle à continuer le combat.",
+          "en": "On 18 June 1940, from London, General de Gaulle calls for the fight to go on.",
+          "note": "u118-l3-n2"
+        },
+        {
+          "id": "u118-l3-s8",
+          "fr": "Le régime de Vichy choisit la voie de la collaboration avec l'occupant.",
+          "en": "The Vichy regime chooses the path of collaboration with the occupier.",
+          "note": "u118-l3-n2"
+        },
+        {
+          "id": "u118-l3-s9",
+          "fr": "Les 16 et 17 juillet 1942, plus de treize mille Juifs sont arrêtés lors de la rafle du Vél' d'Hiv.",
+          "en": "On 16 and 17 July 1942, more than thirteen thousand Jews are arrested in the Vél' d'Hiv roundup.",
+          "note": "u118-l3-n2"
+        },
+        {
+          "id": "u118-l3-s10",
+          "fr": "Paris est libéré le 25 août 1944.",
+          "en": "Paris is liberated on 25 August 1944.",
+          "note": "u118-l3-n2"
+        },
+        {
+          "id": "u118-l3-s11",
+          "fr": "Les accords d'Évian, signés en mars 1962, mettent fin à la guerre d'Algérie.",
+          "en": "The Évian Accords, signed in March 1962, end the Algerian War.",
+          "note": "u118-l3-n3"
+        },
+        {
+          "id": "u118-l3-s12",
+          "fr": "Le devoir de mémoire consiste à transmettre ces souvenirs aux jeunes générations.",
+          "en": "The duty of remembrance means passing these memories on to young generations.",
+          "note": "u118-l3-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u118-l3-g1",
+          "prompt": "Dans les ___, les poilus vivent dans la boue.",
+          "en": "In the trenches, the poilus live in the mud.",
+          "answer": "tranchées",
+          "options": [
+            "tranchées",
+            "tranchés",
+            "trenchées"
+          ],
+          "why": "u118-l3-n1"
+        },
+        {
+          "id": "u118-l3-g2",
+          "prompt": "L'___ est signé le 11 novembre 1918.",
+          "en": "The armistice is signed on 11 November 1918.",
+          "answer": "armistice",
+          "options": [
+            "armistice",
+            "armistisse",
+            "armistices"
+          ],
+          "why": "u118-l3-n1"
+        },
+        {
+          "id": "u118-l3-g3",
+          "prompt": "Presque chaque commune possède un monument aux ___.",
+          "en": "Almost every commune has a war memorial.",
+          "answer": "morts",
+          "options": [
+            "morts",
+            "mort",
+            "morte"
+          ],
+          "why": "u118-l3-n1"
+        },
+        {
+          "id": "u118-l3-g4",
+          "prompt": "En juin 1940, la ___ jette des millions de civils sur les routes.",
+          "en": "In June 1940, the rout sends millions of civilians onto the roads.",
+          "answer": "débâcle",
+          "options": [
+            "débâcle",
+            "débacle",
+            "débâcles"
+          ],
+          "why": "u118-l3-n2"
+        },
+        {
+          "id": "u118-l3-g5",
+          "prompt": "Le régime de Vichy choisit la voie de la ___.",
+          "en": "The Vichy regime chooses the path of collaboration.",
+          "answer": "collaboration",
+          "options": [
+            "collaboration",
+            "collaborement",
+            "collaborance"
+          ],
+          "why": "u118-l3-n2"
+        },
+        {
+          "id": "u118-l3-g6",
+          "prompt": "Les accords d'Évian mettent ___ à la guerre d'Algérie.",
+          "en": "The Évian Accords end the Algerian War.",
+          "answer": "fin",
+          "options": [
+            "fin",
+            "faim",
+            "fins"
+          ],
+          "why": "u118-l3-n3"
+        },
+        {
+          "id": "u118-l3-g7",
+          "prompt": "Le ___ de mémoire consiste à transmettre ces souvenirs.",
+          "en": "The duty of remembrance means passing these memories on.",
+          "answer": "devoir",
+          "options": [
+            "devoir",
+            "devoire",
+            "devoirs"
+          ],
+          "why": "u118-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u118-l3-v1",
+          "kind": "timeline",
+          "title": "Les guerres du XXe siècle",
+          "points": [
+            {
+              "label": "1914",
+              "fr": "Mobilisation générale (1er août)",
+              "en": "General mobilisation"
+            },
+            {
+              "label": "1916",
+              "fr": "Bataille de Verdun",
+              "en": "Battle of Verdun"
+            },
+            {
+              "label": "1918",
+              "fr": "Armistice (11 novembre)",
+              "en": "Armistice"
+            },
+            {
+              "label": "1940",
+              "fr": "Débâcle ; appel du 18 Juin ; armistice du 22 juin ; régime de Vichy",
+              "en": "Rout; Appeal of 18 June; armistice; Vichy regime"
+            },
+            {
+              "label": "1942",
+              "fr": "Rafle du Vél' d'Hiv (16-17 juillet)",
+              "en": "Vél' d'Hiv roundup"
+            },
+            {
+              "label": "1944",
+              "fr": "Débarquement en Normandie (6 juin) ; libération de Paris (25 août)",
+              "en": "D-Day landings; liberation of Paris"
+            },
+            {
+              "label": "1945",
+              "fr": "Capitulation de l'Allemagne (8 mai)",
+              "en": "Germany surrenders"
+            },
+            {
+              "label": "1954",
+              "fr": "Diên Biên Phu ; début de la guerre d'Algérie (1er novembre)",
+              "en": "Dien Bien Phu; the Algerian War begins"
+            },
+            {
+              "label": "1962",
+              "fr": "Accords d'Évian ; indépendance de l'Algérie",
+              "en": "Évian Accords; Algerian independence"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u118-l3-r1",
+          "kind": "letter",
+          "title": "Lettre d'un poilu",
+          "source": "Written for the course",
+          "intro": "An original letter, written for the course in the style of the millions of letters soldiers sent home. Jules, from Vallonsec, writes to his wife from Verdun.",
+          "lines": [
+            {
+              "fr": "Verdun, le 12 mars 1916",
+              "en": "Verdun, 12 March 1916"
+            },
+            {
+              "fr": "Ma chère Marthe,",
+              "en": "My dear Marthe,"
+            },
+            {
+              "fr": "Je t'écris du fond d'une tranchée, à la lueur d'une bougie. Ne t'inquiète pas : je suis en bonne santé, et le moral tient, même si les nuits sont longues.",
+              "en": "I'm writing to you from the bottom of a trench, by candlelight. Don't worry: I'm in good health, and my spirits are holding up, even if the nights are long."
+            },
+            {
+              "fr": "Depuis dix jours, les obus tombent sans arrêt. La terre tremble, et quand le calme revient, on n'entend plus que la pluie. La boue est partout : dans nos bottes, dans notre pain, jusque dans nos rêves.",
+              "en": "For ten days the shells have been falling non-stop. The ground shakes, and when calm returns, all you can hear is the rain. The mud is everywhere: in our boots, in our bread, even in our dreams."
+            },
+            {
+              "fr": "Je ne peux pas t'en dire plus sur l'endroit où nous sommes : les lettres sont lues avant de partir.",
+              "en": "I can't tell you more about where we are: the letters are read before they leave."
+            },
+            {
+              "fr": "Hier, nous avons perdu Lucien, le fils du forgeron. Il était à côté de moi. Je n'arrive pas encore à l'écrire sans trembler. Si tu vois sa mère, dis-lui qu'il n'a pas souffert. Je ne sais pas si c'est vrai, mais dis-le-lui quand même.",
+              "en": "Yesterday we lost Lucien, the blacksmith's son. He was next to me. I still can't write it without trembling. If you see his mother, tell her he didn't suffer. I don't know if it's true, but tell her anyway."
+            },
+            {
+              "fr": "Les camarades sont de braves gars. Le soir, on partage le tabac et les nouvelles du pays. Raconte-moi tout : le jardin, les foins, les bêtises du petit. Tes lettres sont ce qui me fait tenir.",
+              "en": "The comrades are good lads. In the evening we share tobacco and news from home. Tell me everything: the garden, the haymaking, the little one's mischief. Your letters are what keeps me going."
+            },
+            {
+              "fr": "On dit que la guerre sera finie avant l'été. On le disait déjà en 1914. Je ne crois plus aux promesses, mais je crois en toi.",
+              "en": "They say the war will be over before the summer. They were already saying it in 1914. I don't believe in promises any more, but I believe in you."
+            },
+            {
+              "fr": "Embrasse le petit pour moi. Dis-lui que son papa pense à lui chaque jour, et qu'il rentrera pour lui apprendre à pêcher dans la rivière.",
+              "en": "Give the little one a kiss for me. Tell him his daddy thinks of him every day, and that he'll come home to teach him to fish in the river."
+            },
+            {
+              "fr": "Ton Jules, qui t'aime",
+              "en": "Your Jules, who loves you"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why can't Jules say exactly where he is?",
+              "options": [
+                "Letters are read before they are sent",
+                "He doesn't know the name of the place",
+                "Marthe asked him not to"
+              ],
+              "answer": "Letters are read before they are sent"
+            },
+            {
+              "q": "What does Jules ask Marthe to tell Lucien's mother?",
+              "options": [
+                "That Lucien did not suffer",
+                "That Lucien will be home soon",
+                "That Lucien was very brave"
+              ],
+              "answer": "That Lucien did not suffer"
+            },
+            {
+              "q": "What keeps Jules going?",
+              "options": [
+                "Marthe's letters",
+                "The promise that the war will end",
+                "The tobacco"
+              ],
+              "answer": "Marthe's letters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u118-l4",
+      "title": "May 68",
+      "goal": "I can explain what happened in May 1968, understand its slogans and discuss its legacy from several points of view.",
+      "notes": [
+        {
+          "id": "u118-l4-n1",
+          "title": "Une révolte étudiante",
+          "body": "Le mouvement naît à Nanterre, au printemps 1968. Le 3 mai, la police **évacue** la Sorbonne ; dans la nuit du 10 au 11 mai, des barricades s'élèvent dans le **Quartier latin**. Les étudiants **dépavent** les rues, les **CRS** répondent par des **gaz lacrymogènes**. La jeunesse **contestataire** remet en cause l'autorité : celle des professeurs, des parents, de l'État, et la **société de consommation**.",
+          "examples": [
+            {
+              "fr": "Le 3 mai, la police évacue la Sorbonne.",
+              "en": "On 3 May, the police clear the Sorbonne."
+            },
+            {
+              "fr": "Dans la nuit du 10 au 11 mai, des barricades s'élèvent dans le Quartier latin.",
+              "en": "On the night of 10 to 11 May, barricades go up in the Latin Quarter."
+            },
+            {
+              "fr": "Les étudiants dépavent les rues ; les CRS répondent par des gaz lacrymogènes.",
+              "en": "The students dig up the cobblestones; the riot police answer with tear gas."
+            }
+          ]
+        },
+        {
+          "id": "u118-l4-n2",
+          "title": "La plus grande grève de l'histoire de France",
+          "body": "À partir du 13 mai, une **grève générale** paralyse le pays : plusieurs millions de grévistes, des usines occupées. Le 27 mai, les **accords de Grenelle** augmentent le **SMIG** (le salaire minimum de l'époque) de 35 %. Le 30 mai, de Gaulle **dissout** l'Assemblée nationale, et une immense manifestation de soutien défile sur les Champs-Élysées. Les élections de juin sont un **raz-de-marée** pour les gaullistes. Moins d'un an plus tard, en avril 1969, de Gaulle démissionne après l'échec d'un référendum.",
+          "examples": [
+            {
+              "fr": "À partir du 13 mai, la grève générale paralyse le pays.",
+              "en": "From 13 May, the general strike paralyses the country."
+            },
+            {
+              "fr": "Le 30 mai, de Gaulle dissout l'Assemblée nationale.",
+              "en": "On 30 May, de Gaulle dissolves the National Assembly."
+            },
+            {
+              "fr": "Les élections de juin sont un raz-de-marée pour les gaullistes.",
+              "en": "The June elections are a landslide for the Gaullists."
+            }
+          ]
+        },
+        {
+          "id": "u118-l4-n3",
+          "title": "Les murs ont la parole",
+          "body": "Mai 68 est aussi une explosion de mots : des **slogans** peints sur les murs, des **tracts**, des affiches imprimées en **sérigraphie** par les étudiants des Beaux-Arts. Certains sont restés célèbres : « Il est interdit d'interdire », « Sous les pavés, la plage ! », « L'imagination au pouvoir ». L'héritage de Mai 68 reste débattu : pour les uns, une **libéralisation des mœurs** et une société plus libre ; pour les autres, un affaiblissement de l'autorité.",
+          "examples": [
+            {
+              "fr": "« Sous les pavés, la plage ! » : les slogans fleurissent sur les murs.",
+              "en": "\"Under the cobblestones, the beach!\": slogans spring up on the walls."
+            },
+            {
+              "fr": "Pour les uns, Mai 68 a libéré les mœurs ; pour les autres, il a affaibli l'autorité.",
+              "en": "For some, May 68 freed social attitudes; for others, it weakened authority."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u118-l4-w1",
+          "fr": "la contestation",
+          "en": "protest, challenge (to authority)",
+          "tip": "Contester l'ordre établi."
+        },
+        {
+          "id": "u118-l4-w2",
+          "fr": "contestataire",
+          "en": "protesting, anti-establishment",
+          "tip": "Un étudiant contestataire."
+        },
+        {
+          "id": "u118-l4-w3",
+          "fr": "le mouvement étudiant",
+          "en": "student movement",
+          "tip": "Né à Nanterre en 1968."
+        },
+        {
+          "id": "u118-l4-w4",
+          "fr": "l'émeute",
+          "en": "riot",
+          "tip": "Féminin. Un émeutier."
+        },
+        {
+          "id": "u118-l4-w5",
+          "fr": "le Quartier latin",
+          "en": "the Latin Quarter (Paris)",
+          "tip": "Le quartier des universités, autour de la Sorbonne."
+        },
+        {
+          "id": "u118-l4-w6",
+          "fr": "dépaver",
+          "en": "to dig up the paving stones",
+          "tip": "Le contraire de paver."
+        },
+        {
+          "id": "u118-l4-w7",
+          "fr": "le CRS",
+          "en": "riot police officer",
+          "tip": "Compagnies républicaines de sécurité."
+        },
+        {
+          "id": "u118-l4-w8",
+          "fr": "le gaz lacrymogène",
+          "en": "tear gas",
+          "tip": "Lacrymal : qui concerne les larmes."
+        },
+        {
+          "id": "u118-l4-w9",
+          "fr": "la matraque",
+          "en": "truncheon, baton",
+          "tip": "Matraquer."
+        },
+        {
+          "id": "u118-l4-w10",
+          "fr": "la grève générale",
+          "en": "general strike",
+          "tip": "Tous les secteurs s'arrêtent."
+        },
+        {
+          "id": "u118-l4-w11",
+          "fr": "l'occupation d'usine",
+          "en": "factory sit-in",
+          "tip": "Féminin. Les ouvriers occupent leur usine."
+        },
+        {
+          "id": "u118-l4-w12",
+          "fr": "les accords de Grenelle",
+          "en": "the Grenelle agreements (May 1968)",
+          "tip": "Négociés au ministère du Travail, rue de Grenelle."
+        },
+        {
+          "id": "u118-l4-w13",
+          "fr": "le SMIG",
+          "en": "guaranteed minimum wage (before 1970)",
+          "tip": "Remplacé par le SMIC en 1970."
+        },
+        {
+          "id": "u118-l4-w14",
+          "fr": "dissoudre",
+          "en": "to dissolve (an assembly)",
+          "tip": "Je dissous, il dissout, il a dissous."
+        },
+        {
+          "id": "u118-l4-w15",
+          "fr": "le raz-de-marée",
+          "en": "tidal wave; landslide (election)",
+          "tip": "Invariable : des raz-de-marée."
+        },
+        {
+          "id": "u118-l4-w16",
+          "fr": "le soixante-huitard / la soixante-huitarde",
+          "en": "sixty-eighter, veteran of May 68",
+          "tip": "Souvent ironique."
+        },
+        {
+          "id": "u118-l4-w17",
+          "fr": "la sérigraphie",
+          "en": "screen printing",
+          "tip": "Les affiches de Mai 68."
+        },
+        {
+          "id": "u118-l4-w18",
+          "fr": "le tract",
+          "en": "leaflet, flyer (political)",
+          "tip": "Distribuer des tracts."
+        },
+        {
+          "id": "u118-l4-w19",
+          "fr": "le mot d'ordre",
+          "en": "slogan, watchword, order",
+          "tip": "Le mot d'ordre de grève."
+        },
+        {
+          "id": "u118-l4-w20",
+          "fr": "le gauchisme",
+          "en": "leftism (far-left radicalism)",
+          "tip": "Le gauchiste. Mot souvent employé en 1968."
+        },
+        {
+          "id": "u118-l4-w21",
+          "fr": "la libéralisation des mœurs",
+          "en": "liberalisation of social attitudes",
+          "tip": "Les mœurs : les habitudes de vie, la morale."
+        },
+        {
+          "id": "u118-l4-w22",
+          "fr": "libertaire",
+          "en": "libertarian, anarchist-leaning",
+          "tip": "Un esprit libertaire."
+        },
+        {
+          "id": "u118-l4-w23",
+          "fr": "le gaullisme",
+          "en": "Gaullism",
+          "tip": "Le gaulliste."
+        },
+        {
+          "id": "u118-l4-w24",
+          "fr": "la chienlit",
+          "en": "chaos, mayhem (old-fashioned)",
+          "tip": "Mot rendu célèbre par de Gaulle en mai 1968."
+        },
+        {
+          "id": "u118-l4-w25",
+          "fr": "l'autogestion",
+          "en": "self-management (by workers)",
+          "tip": "Féminin. Un idéal de Mai 68."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u118-l4-s1",
+          "fr": "Le mouvement étudiant naît à Nanterre, au printemps 1968.",
+          "en": "The student movement is born at Nanterre, in the spring of 1968.",
+          "note": "u118-l4-n1"
+        },
+        {
+          "id": "u118-l4-s2",
+          "fr": "Dans la nuit du 10 au 11 mai, des barricades s'élèvent dans le Quartier latin.",
+          "en": "On the night of 10 to 11 May, barricades go up in the Latin Quarter.",
+          "note": "u118-l4-n1"
+        },
+        {
+          "id": "u118-l4-s3",
+          "fr": "Les étudiants dépavent les rues ; les CRS répondent par des gaz lacrymogènes.",
+          "en": "The students dig up the cobblestones; the riot police answer with tear gas.",
+          "note": "u118-l4-n1"
+        },
+        {
+          "id": "u118-l4-s4",
+          "fr": "La jeunesse contestataire critique la société de consommation.",
+          "en": "Anti-establishment youth criticises consumer society.",
+          "note": "u118-l4-n1"
+        },
+        {
+          "id": "u118-l4-s5",
+          "fr": "À partir du 13 mai, la grève générale paralyse le pays.",
+          "en": "From 13 May, the general strike paralyses the country.",
+          "note": "u118-l4-n2"
+        },
+        {
+          "id": "u118-l4-s6",
+          "fr": "Les accords de Grenelle augmentent le SMIG de trente-cinq pour cent.",
+          "en": "The Grenelle agreements raise the minimum wage by thirty-five per cent.",
+          "note": "u118-l4-n2"
+        },
+        {
+          "id": "u118-l4-s7",
+          "fr": "Le 30 mai, de Gaulle dissout l'Assemblée nationale.",
+          "en": "On 30 May, de Gaulle dissolves the National Assembly.",
+          "note": "u118-l4-n2"
+        },
+        {
+          "id": "u118-l4-s8",
+          "fr": "Les élections de juin sont un raz-de-marée pour les gaullistes.",
+          "en": "The June elections are a landslide for the Gaullists.",
+          "note": "u118-l4-n2"
+        },
+        {
+          "id": "u118-l4-s9",
+          "fr": "« Sous les pavés, la plage ! » : les slogans fleurissent sur les murs.",
+          "en": "\"Under the cobblestones, the beach!\": slogans spring up on the walls.",
+          "note": "u118-l4-n3"
+        },
+        {
+          "id": "u118-l4-s10",
+          "fr": "Les étudiants des Beaux-Arts impriment leurs affiches en sérigraphie.",
+          "en": "The art students print their posters by screen printing.",
+          "note": "u118-l4-n3"
+        },
+        {
+          "id": "u118-l4-s11",
+          "fr": "Pour le gouvernement, ces nuits de barricades sont des émeutes.",
+          "en": "For the government, these nights of barricades are riots.",
+          "note": "u118-l4-n1"
+        },
+        {
+          "id": "u118-l4-s12",
+          "fr": "Pour les uns, Mai 68 a libéré les mœurs ; pour les autres, il a affaibli l'autorité.",
+          "en": "For some, May 68 freed social attitudes; for others, it weakened authority.",
+          "note": "u118-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u118-l4-g1",
+          "prompt": "Le 3 mai, la police ___ la Sorbonne.",
+          "en": "On 3 May, the police clear the Sorbonne.",
+          "answer": "évacue",
+          "options": [
+            "évacue",
+            "évacuent",
+            "évacué"
+          ],
+          "why": "u118-l4-n1"
+        },
+        {
+          "id": "u118-l4-g2",
+          "prompt": "Les étudiants ___ les rues.",
+          "en": "The students dig up the cobblestones.",
+          "answer": "dépavent",
+          "options": [
+            "dépavent",
+            "dépave",
+            "dépavant"
+          ],
+          "why": "u118-l4-n1"
+        },
+        {
+          "id": "u118-l4-g3",
+          "prompt": "Les CRS répondent par des gaz ___.",
+          "en": "The riot police answer with tear gas.",
+          "answer": "lacrymogènes",
+          "options": [
+            "lacrymogènes",
+            "lacrymogène",
+            "lacrimogènes"
+          ],
+          "why": "u118-l4-n1"
+        },
+        {
+          "id": "u118-l4-g4",
+          "prompt": "La grève ___ paralyse le pays.",
+          "en": "The general strike paralyses the country.",
+          "answer": "générale",
+          "options": [
+            "générale",
+            "général",
+            "générales"
+          ],
+          "why": "u118-l4-n2"
+        },
+        {
+          "id": "u118-l4-g5",
+          "prompt": "Le 30 mai, de Gaulle ___ l'Assemblée nationale.",
+          "en": "On 30 May, de Gaulle dissolves the National Assembly.",
+          "answer": "dissout",
+          "options": [
+            "dissout",
+            "dissoud",
+            "dissolve"
+          ],
+          "why": "u118-l4-n2"
+        },
+        {
+          "id": "u118-l4-g6",
+          "prompt": "Les élections de juin sont un ___ pour les gaullistes.",
+          "en": "The June elections are a landslide for the Gaullists.",
+          "answer": "raz-de-marée",
+          "options": [
+            "raz-de-marée",
+            "ras-de-marée",
+            "raz-de-mer"
+          ],
+          "why": "u118-l4-n2"
+        },
+        {
+          "id": "u118-l4-g7",
+          "prompt": "Les slogans ___ sur les murs.",
+          "en": "Slogans spring up on the walls.",
+          "answer": "fleurissent",
+          "options": [
+            "fleurissent",
+            "fleurisent",
+            "fleurissant"
+          ],
+          "why": "u118-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u118-l4-v1",
+          "kind": "timeline",
+          "title": "Mai 68, semaine après semaine",
+          "points": [
+            {
+              "label": "22 mars",
+              "fr": "Nanterre : naissance du « mouvement du 22 Mars »",
+              "en": "Nanterre: the \"22 March Movement\" is born"
+            },
+            {
+              "label": "3 mai",
+              "fr": "La police évacue la Sorbonne",
+              "en": "The police clear the Sorbonne"
+            },
+            {
+              "label": "10-11 mai",
+              "fr": "Nuit des barricades au Quartier latin",
+              "en": "Night of the barricades in the Latin Quarter"
+            },
+            {
+              "label": "13 mai",
+              "fr": "Grève générale et grande manifestation",
+              "en": "General strike and huge demonstration"
+            },
+            {
+              "label": "27 mai",
+              "fr": "Accords de Grenelle",
+              "en": "Grenelle agreements"
+            },
+            {
+              "label": "30 mai",
+              "fr": "De Gaulle dissout l'Assemblée ; manifestation de soutien sur les Champs-Élysées",
+              "en": "De Gaulle dissolves the Assembly; support rally on the Champs-Élysées"
+            },
+            {
+              "label": "23 et 30 juin",
+              "fr": "Élections législatives : large victoire des gaullistes",
+              "en": "Parliamentary elections: big Gaullist victory"
+            },
+            {
+              "label": "avril 1969",
+              "fr": "De Gaulle démissionne après l'échec d'un référendum",
+              "en": "De Gaulle resigns after losing a referendum"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u118-l4-r1",
+          "kind": "dialogue",
+          "title": "Mai 68, deux souvenirs",
+          "source": "Written for the course",
+          "intro": "For her podcast, Olive interviews her grandparents. In 1968, Jean was a student in Paris; Monique worked in a textile factory in Vallonsec.",
+          "lines": [
+            {
+              "fr": "Papi, Mamie, pour mon podcast sur Mai 68, vous voulez bien me raconter ? Papi, tu étais étudiant à Paris, c'est ça ?",
+              "en": "Grandpa, Grandma, for my podcast about May 68, would you tell me about it? Grandpa, you were a student in Paris, right?",
+              "who": "Olive"
+            },
+            {
+              "fr": "Oui, en deuxième année de lettres à la Sorbonne. Le 3 mai, la police a évacué la cour, et tout est parti de là. Une semaine plus tard, c'était la nuit des barricades.",
+              "en": "Yes, in my second year of literature at the Sorbonne. On 3 May the police cleared the courtyard, and everything started from there. A week later came the night of the barricades.",
+              "who": "Jean"
+            },
+            {
+              "fr": "Tu as dépavé des rues, toi ?",
+              "en": "Did you dig up the streets?",
+              "who": "Olive"
+            },
+            {
+              "fr": "Disons que j'ai porté quelques pavés. On respirait les gaz lacrymogènes, on avait peur, mais on avait vingt ans et on croyait pouvoir tout changer.",
+              "en": "Let's say I carried a few cobblestones. We were breathing tear gas, we were scared, but we were twenty and we thought we could change everything.",
+              "who": "Jean"
+            },
+            {
+              "fr": "Moi, je n'étais pas à Paris. J'avais dix-neuf ans, je travaillais dans une usine textile, ici, à Vallonsec. Le 20 mai, on a voté la grève en assemblée générale et on a occupé l'usine pendant trois semaines.",
+              "en": "I wasn't in Paris. I was nineteen, I worked in a textile factory, here in Vallonsec. On 20 May we voted to strike in a general meeting and we occupied the factory for three weeks.",
+              "who": "Monique"
+            },
+            {
+              "fr": "Vous dormiez à l'usine ?",
+              "en": "You slept at the factory?",
+              "who": "Olive"
+            },
+            {
+              "fr": "À tour de rôle. Les commerçants nous apportaient à manger. Le grand-père de Basile, qui tenait déjà la boulangerie, nous donnait son pain invendu.",
+              "en": "In turns. The shopkeepers brought us food. Basile's grandfather, who already ran the bakery, gave us his unsold bread.",
+              "who": "Monique"
+            },
+            {
+              "fr": "Et qu'est-ce que vous avez obtenu ?",
+              "en": "And what did you get?",
+              "who": "Olive"
+            },
+            {
+              "fr": "Avec les accords de Grenelle, mon salaire a nettement augmenté. Pour nous, les ouvrières, c'était ça, Mai 68 : des droits concrets.",
+              "en": "With the Grenelle agreements my wages went up a lot. For us women workers, that was May 68: real rights.",
+              "who": "Monique"
+            },
+            {
+              "fr": "Pour nous, c'était aussi une révolte contre l'autorité : à la fac, à la maison, partout. « Il est interdit d'interdire », on l'écrivait sur les murs.",
+              "en": "For us it was also a revolt against authority: at university, at home, everywhere. \"It is forbidden to forbid\", we wrote it on the walls.",
+              "who": "Jean"
+            },
+            {
+              "fr": "Et les slogans, Mamie, tu les voyais aussi ?",
+              "en": "And the slogans, Grandma, did you see them too?",
+              "who": "Olive"
+            },
+            {
+              "fr": "Pas sur nos murs ! Ici, on parlait salaires et cadences, pas d'imagination au pouvoir. Mais on écoutait la radio tous les soirs pour savoir ce qui se passait à Paris.",
+              "en": "Not on our walls! Here we talked about wages and the pace of work, not imagination in power. But we listened to the radio every evening to find out what was happening in Paris.",
+              "who": "Monique"
+            },
+            {
+              "fr": "Et après ?",
+              "en": "And afterwards?",
+              "who": "Olive"
+            },
+            {
+              "fr": "Après, de Gaulle a dissous l'Assemblée, et les élections de juin ont été un raz-de-marée gaulliste. Beaucoup de Français voulaient que l'ordre revienne.",
+              "en": "Afterwards de Gaulle dissolved the Assembly, and the June elections were a Gaullist landslide. A lot of French people wanted order to return.",
+              "who": "Jean"
+            },
+            {
+              "fr": "Ton grand-père a été déçu. Moi, je retiens surtout que, pour la première fois, on nous avait écoutées.",
+              "en": "Your grandfather was disappointed. What I mostly remember is that, for the first time, people had listened to us.",
+              "who": "Monique"
+            },
+            {
+              "fr": "Alors, Mai 68, échec ou victoire ?",
+              "en": "So, May 68: failure or victory?",
+              "who": "Olive"
+            },
+            {
+              "fr": "Ça dépend à qui tu poses la question. C'est pour ça qu'on en débat encore aujourd'hui.",
+              "en": "It depends who you ask. That's why people still argue about it today.",
+              "who": "Jean"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where was Monique during May 68?",
+              "options": [
+                "In Vallonsec, occupying her factory",
+                "At the Sorbonne",
+                "On the Champs-Élysées"
+              ],
+              "answer": "In Vallonsec, occupying her factory"
+            },
+            {
+              "q": "What did May 68 mean above all for Monique?",
+              "options": [
+                "Concrete rights, such as a higher wage",
+                "A revolt against her parents",
+                "A holiday"
+              ],
+              "answer": "Concrete rights, such as a higher wage"
+            },
+            {
+              "q": "Why was Jean disappointed?",
+              "options": [
+                "The June elections were a Gaullist landslide",
+                "The Sorbonne closed for good",
+                "His wages went down"
+              ],
+              "answer": "The June elections were a Gaullist landslide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u118-l5",
+      "title": "La Marseillaise",
+      "goal": "I can read and understand the first verse and chorus of « La Marseillaise », explain its history and discuss the debate about its words.",
+      "notes": [
+        {
+          "id": "u118-l5-n1",
+          "title": "Un chant de guerre devenu hymne",
+          "body": "En avril 1792, la France vient de déclarer la guerre à l'Autriche. À Strasbourg, l'officier Rouget de Lisle écrit en une nuit un **chant de guerre** pour l'armée du Rhin. L'été suivant, les **fédérés** venus de Marseille le chantent en arrivant à Paris : on l'appelle désormais *la Marseillaise*. Hymne national en 1795, interdit sous la Restauration, il le redevient définitivement en 1879 ; la Constitution de 1958 le confirme dans son article 2.",
+          "examples": [
+            {
+              "fr": "C'était d'abord un chant de guerre pour l'armée du Rhin.",
+              "en": "It was first a war song for the Army of the Rhine."
+            },
+            {
+              "fr": "Les fédérés marseillais l'ont fait connaître à Paris pendant l'été 1792.",
+              "en": "The volunteers from Marseille made it known in Paris in the summer of 1792."
+            }
+          ]
+        },
+        {
+          "id": "u118-l5-n2",
+          "title": "Une langue du XVIIIe siècle",
+          "body": "Les paroles demandent quelques clés. « Contre nous de la tyrannie / L'**étendard** sanglant est levé » : l'ordre normal serait *l'étendard sanglant de la tyrannie est levé contre nous* ; c'est le drapeau des armées ennemies. **Mugir**, c'est pousser un cri sourd, comme un bœuf ; **égorger**, tuer en coupant la gorge ; les **compagnes** sont les épouses. « Qu'un sang **impur** **abreuve** nos **sillons** » est un subjonctif de souhait : que le sang des ennemis arrose nos champs.",
+          "examples": [
+            {
+              "fr": "L'étendard sanglant de la tyrannie désigne le drapeau des armées ennemies.",
+              "en": "The bloody banner of tyranny refers to the flag of the enemy armies."
+            },
+            {
+              "fr": "« Formez vos bataillons » : le refrain est un appel aux armes.",
+              "en": "\"Form your battalions\": the chorus is a call to arms."
+            }
+          ]
+        },
+        {
+          "id": "u118-l5-n3",
+          "title": "Un hymne débattu",
+          "body": "On **entonne** la Marseillaise lors des cérémonies officielles et avant les matchs des équipes de France, souvent **à l'unisson** et avec **ferveur**. Mais ses paroles, très **guerrières**, font régulièrement débat : certains voudraient les adoucir, d'autres y voient un document historique auquel il ne faut pas toucher. Les versions, elles, se sont multipliées : Berlioz en a écrit une **orchestration** en 1830, et la version reggae de Serge Gainsbourg, en 1979, a provoqué un **tollé**.",
+          "examples": [
+            {
+              "fr": "Avant le match, tout le stade entonne l'hymne à l'unisson.",
+              "en": "Before the match, the whole stadium strikes up the anthem in unison."
+            },
+            {
+              "fr": "En 1979, la version reggae de Gainsbourg a provoqué un tollé.",
+              "en": "In 1979, Gainsbourg's reggae version caused an outcry."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u118-l5-w1",
+          "fr": "le chant de guerre",
+          "en": "war song",
+          "tip": "Le premier titre de la Marseillaise."
+        },
+        {
+          "id": "u118-l5-w2",
+          "fr": "le fédéré / la fédérée",
+          "en": "fédéré (volunteer from the provinces, 1792)",
+          "tip": "Les fédérés marseillais."
+        },
+        {
+          "id": "u118-l5-w3",
+          "fr": "l'étendard",
+          "en": "banner, standard",
+          "tip": "Masculin. Un drapeau de guerre."
+        },
+        {
+          "id": "u118-l5-w4",
+          "fr": "sanglant(e)",
+          "en": "bloody, bloodstained",
+          "tip": "Une bataille sanglante."
+        },
+        {
+          "id": "u118-l5-w5",
+          "fr": "mugir",
+          "en": "to roar, to bellow (like cattle)",
+          "tip": "Le vent mugit, la vache mugit."
+        },
+        {
+          "id": "u118-l5-w6",
+          "fr": "féroce",
+          "en": "ferocious, fierce",
+          "tip": "Une bête féroce."
+        },
+        {
+          "id": "u118-l5-w7",
+          "fr": "égorger",
+          "en": "to slit the throat of",
+          "tip": "La gorge."
+        },
+        {
+          "id": "u118-l5-w8",
+          "fr": "la compagne",
+          "en": "companion, partner, wife (literary here)",
+          "tip": "Le compagnon, la compagne."
+        },
+        {
+          "id": "u118-l5-w9",
+          "fr": "aux armes",
+          "en": "to arms",
+          "tip": "Un appel au combat."
+        },
+        {
+          "id": "u118-l5-w10",
+          "fr": "le bataillon",
+          "en": "battalion",
+          "tip": "Une unité de l'armée."
+        },
+        {
+          "id": "u118-l5-w11",
+          "fr": "impur(e)",
+          "en": "impure",
+          "tip": "Contraire : pur."
+        },
+        {
+          "id": "u118-l5-w12",
+          "fr": "abreuver",
+          "en": "to water (animals); to soak",
+          "tip": "Un abreuvoir."
+        },
+        {
+          "id": "u118-l5-w13",
+          "fr": "le sillon",
+          "en": "furrow",
+          "tip": "Le sillon creusé par la charrue."
+        },
+        {
+          "id": "u118-l5-w14",
+          "fr": "la gloire",
+          "en": "glory",
+          "tip": "Le jour de gloire est arrivé."
+        },
+        {
+          "id": "u118-l5-w15",
+          "fr": "à tue-tête",
+          "en": "at the top of your voice",
+          "tip": "Chanter à tue-tête."
+        },
+        {
+          "id": "u118-l5-w16",
+          "fr": "à l'unisson",
+          "en": "in unison",
+          "tip": "Tous ensemble, d'une seule voix."
+        },
+        {
+          "id": "u118-l5-w17",
+          "fr": "la ferveur",
+          "en": "fervour",
+          "tip": "Chanter avec ferveur."
+        },
+        {
+          "id": "u118-l5-w18",
+          "fr": "guerrier / guerrière",
+          "en": "warlike, martial",
+          "tip": "Aussi un nom : un guerrier."
+        },
+        {
+          "id": "u118-l5-w19",
+          "fr": "martial(e)",
+          "en": "martial",
+          "tip": "Un air martial, une musique militaire."
+        },
+        {
+          "id": "u118-l5-w20",
+          "fr": "l'orchestration",
+          "en": "orchestration",
+          "tip": "Féminin."
+        },
+        {
+          "id": "u118-l5-w21",
+          "fr": "la controverse",
+          "en": "controversy",
+          "tip": "Susciter la controverse."
+        },
+        {
+          "id": "u118-l5-w22",
+          "fr": "sacrilège",
+          "en": "sacrilegious; sacrilege",
+          "tip": "Pour certains, toucher à l'hymne est sacrilège."
+        },
+        {
+          "id": "u118-l5-w23",
+          "fr": "le patriotisme",
+          "en": "patriotism",
+          "tip": "Le patriote aime sa patrie."
+        },
+        {
+          "id": "u118-l5-w24",
+          "fr": "adoucir",
+          "en": "to soften, to tone down",
+          "tip": "Adoucir des paroles trop dures."
+        },
+        {
+          "id": "u118-l5-w25",
+          "fr": "l'armée du Rhin",
+          "en": "the Army of the Rhine",
+          "tip": "Stationnée à Strasbourg en 1792."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u118-l5-s1",
+          "fr": "La Marseillaise a été écrite à Strasbourg en avril 1792 par Rouget de Lisle.",
+          "en": "La Marseillaise was written in Strasbourg in April 1792 by Rouget de Lisle.",
+          "note": "u118-l5-n1"
+        },
+        {
+          "id": "u118-l5-s2",
+          "fr": "C'était d'abord un chant de guerre pour l'armée du Rhin.",
+          "en": "It was first a war song for the Army of the Rhine.",
+          "note": "u118-l5-n1"
+        },
+        {
+          "id": "u118-l5-s3",
+          "fr": "Les fédérés marseillais l'ont fait connaître à Paris pendant l'été 1792.",
+          "en": "The volunteers from Marseille made it known in Paris in the summer of 1792.",
+          "note": "u118-l5-n1"
+        },
+        {
+          "id": "u118-l5-s4",
+          "fr": "L'étendard sanglant de la tyrannie désigne le drapeau des armées ennemies.",
+          "en": "The bloody banner of tyranny refers to the flag of the enemy armies.",
+          "note": "u118-l5-n2"
+        },
+        {
+          "id": "u118-l5-s5",
+          "fr": "Dans les campagnes, les soldats ennemis mugissent comme des bêtes féroces.",
+          "en": "In the countryside, the enemy soldiers roar like ferocious beasts.",
+          "note": "u118-l5-n2"
+        },
+        {
+          "id": "u118-l5-s6",
+          "fr": "« Formez vos bataillons » : le refrain est un appel aux armes.",
+          "en": "\"Form your battalions\": the chorus is a call to arms.",
+          "note": "u118-l5-n2"
+        },
+        {
+          "id": "u118-l5-s7",
+          "fr": "Le sang des ennemis doit abreuver les sillons des champs.",
+          "en": "The enemies' blood is to soak the furrows of the fields.",
+          "note": "u118-l5-n2"
+        },
+        {
+          "id": "u118-l5-s8",
+          "fr": "Avant le match, tout le stade entonne l'hymne à l'unisson.",
+          "en": "Before the match, the whole stadium strikes up the anthem in unison.",
+          "note": "u118-l5-n3"
+        },
+        {
+          "id": "u118-l5-s9",
+          "fr": "Certains jugent les paroles trop guerrières ; d'autres refusent d'y toucher.",
+          "en": "Some think the words are too warlike; others refuse to change them.",
+          "note": "u118-l5-n3"
+        },
+        {
+          "id": "u118-l5-s10",
+          "fr": "Pour certains, adoucir les paroles serait presque sacrilège : la controverse revient régulièrement.",
+          "en": "For some, softening the words would be almost sacrilege: the controversy comes back regularly.",
+          "note": "u118-l5-n3"
+        },
+        {
+          "id": "u118-l5-s11",
+          "fr": "En 1979, la version reggae de Gainsbourg a provoqué un tollé.",
+          "en": "In 1979, Gainsbourg's reggae version caused an outcry.",
+          "note": "u118-l5-n3"
+        },
+        {
+          "id": "u118-l5-s12",
+          "fr": "Berlioz en a écrit une orchestration en 1830.",
+          "en": "Berlioz wrote an orchestration of it in 1830.",
+          "note": "u118-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u118-l5-g1",
+          "prompt": "Contre nous de la tyrannie, l'étendard ___ est levé.",
+          "en": "Tyranny's bloody banner is raised against us.",
+          "answer": "sanglant",
+          "options": [
+            "sanglant",
+            "sanglante",
+            "sanglants"
+          ],
+          "why": "u118-l5-n2"
+        },
+        {
+          "id": "u118-l5-g2",
+          "prompt": "Entendez-vous mugir ces ___ soldats ?",
+          "en": "Do you hear those ferocious soldiers roar?",
+          "answer": "féroces",
+          "options": [
+            "féroces",
+            "féroce",
+            "férosses"
+          ],
+          "why": "u118-l5-n2"
+        },
+        {
+          "id": "u118-l5-g3",
+          "prompt": "Qu'un sang impur ___ nos sillons !",
+          "en": "Let impure blood soak our furrows!",
+          "answer": "abreuve",
+          "options": [
+            "abreuve",
+            "abreuvent",
+            "abreuvait"
+          ],
+          "why": "u118-l5-n2"
+        },
+        {
+          "id": "u118-l5-g4",
+          "prompt": "Aux armes, citoyens, formez vos ___ !",
+          "en": "To arms, citizens, form your battalions!",
+          "answer": "bataillons",
+          "options": [
+            "bataillons",
+            "bataillon",
+            "bataillions"
+          ],
+          "why": "u118-l5-n2"
+        },
+        {
+          "id": "u118-l5-g5",
+          "prompt": "Avant le match, le stade ___ l'hymne à l'unisson.",
+          "en": "Before the match, the stadium strikes up the anthem in unison.",
+          "answer": "entonne",
+          "options": [
+            "entonne",
+            "entonnent",
+            "entonné"
+          ],
+          "why": "u118-l5-n3"
+        },
+        {
+          "id": "u118-l5-g6",
+          "prompt": "La version reggae de Gainsbourg a provoqué un ___.",
+          "en": "Gainsbourg's reggae version caused an outcry.",
+          "answer": "tollé",
+          "options": [
+            "tollé",
+            "tolé",
+            "tollée"
+          ],
+          "why": "u118-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u118-l5-v1",
+          "kind": "timeline",
+          "title": "L'histoire de la Marseillaise",
+          "points": [
+            {
+              "label": "avril 1792",
+              "fr": "Rouget de Lisle écrit à Strasbourg un chant de guerre pour l'armée du Rhin",
+              "en": "Rouget de Lisle writes a war song for the Army of the Rhine in Strasbourg"
+            },
+            {
+              "label": "été 1792",
+              "fr": "Les fédérés de Marseille le chantent en arrivant à Paris",
+              "en": "Volunteers from Marseille sing it as they arrive in Paris"
+            },
+            {
+              "label": "1795",
+              "fr": "Il devient hymne national",
+              "en": "It becomes the national anthem"
+            },
+            {
+              "label": "1815-1830",
+              "fr": "Interdit sous la Restauration",
+              "en": "Banned under the Restoration"
+            },
+            {
+              "label": "1830",
+              "fr": "Orchestration de Berlioz",
+              "en": "Berlioz's orchestration"
+            },
+            {
+              "label": "1879",
+              "fr": "Il redevient définitivement hymne national",
+              "en": "It becomes the national anthem again, for good"
+            },
+            {
+              "label": "1958",
+              "fr": "La Constitution le confirme (article 2)",
+              "en": "The Constitution confirms it (article 2)"
+            },
+            {
+              "label": "1979",
+              "fr": "Version reggae de Serge Gainsbourg",
+              "en": "Serge Gainsbourg's reggae version"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u118-l5-r1",
+          "kind": "song",
+          "title": "La Marseillaise (premier couplet et refrain)",
+          "source": "Claude Joseph Rouget de Lisle, 1792",
+          "intro": "The first verse and the chorus of the French national anthem, the parts everyone sings. \"(bis)\" means the line is sung twice.",
+          "lines": [
+            {
+              "fr": "Allons enfants de la Patrie,",
+              "en": "Arise, children of the Fatherland,"
+            },
+            {
+              "fr": "Le jour de gloire est arrivé !",
+              "en": "The day of glory has come!"
+            },
+            {
+              "fr": "Contre nous de la tyrannie",
+              "en": "Against us, tyranny's"
+            },
+            {
+              "fr": "L'étendard sanglant est levé, (bis)",
+              "en": "Bloody banner is raised, (twice)"
+            },
+            {
+              "fr": "Entendez-vous dans les campagnes",
+              "en": "Do you hear, in the countryside,"
+            },
+            {
+              "fr": "Mugir ces féroces soldats ?",
+              "en": "Those ferocious soldiers roar?"
+            },
+            {
+              "fr": "Ils viennent jusque dans vos bras",
+              "en": "They come right into your arms"
+            },
+            {
+              "fr": "Égorger vos fils, vos compagnes !",
+              "en": "To slit the throats of your sons, your wives!"
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Aux armes, citoyens,",
+              "en": "To arms, citizens,"
+            },
+            {
+              "fr": "Formez vos bataillons,",
+              "en": "Form your battalions,"
+            },
+            {
+              "fr": "Marchons, marchons !",
+              "en": "Let's march, let's march!"
+            },
+            {
+              "fr": "Qu'un sang impur",
+              "en": "Let impure blood"
+            },
+            {
+              "fr": "Abreuve nos sillons !",
+              "en": "Soak our furrows!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Who is \"raising the bloody banner\" against the French?",
+              "options": [
+                "Tyranny: the enemy armies",
+                "The French army",
+                "The king of France"
+              ],
+              "answer": "Tyranny: the enemy armies"
+            },
+            {
+              "q": "What does the chorus call on citizens to do?",
+              "options": [
+                "Take up arms and march",
+                "Go home to their families",
+                "Make peace with the enemy"
+              ],
+              "answer": "Take up arms and march"
+            },
+            {
+              "q": "Why is the song called \"la Marseillaise\"?",
+              "options": [
+                "Volunteers from Marseille sang it as they arrived in Paris",
+                "It was written in Marseille",
+                "Rouget de Lisle was born in Marseille"
+              ],
+              "answer": "Volunteers from Marseille sang it as they arrived in Paris"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

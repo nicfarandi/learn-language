@@ -24,9 +24,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **C2** (Stage 8)
 
-- [ ] Unit 117: Literature III
-- [ ] Unit 118: History through texts
-- [ ] Unit 119: Thought and essays
 - [ ] Unit 120: Science writing
 - [ ] Unit 121: Economics and the world
 - [ ] Unit 122: Law, power, institutions
@@ -51,6 +48,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 119: Thought and essays — Montaigne, Pascal, Rousseau; le roseau pensant
+- [x] Unit 118: History through texts — Revolution, Republics, wars, May 68; La Marseillaise
+- [x] Unit 117: Literature III — Proust, Apollinaire, modern novels (pastiches); Le Pont Mirabeau
 - [x] Unit 116: Literature II — Hugo, Flaubert, Baudelaire, Zola; L'Albatros
 - [x] Unit 115: Literature I — Molière, La Fontaine, Voltaire; Le Bourgeois gentilhomme
 - [x] Unit 114: Rhetoric — metaphor, anaphora, antithesis, chiasmus; analysing a speech
