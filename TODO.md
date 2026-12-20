@@ -18,9 +18,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **B2** (Stage 6)
 
-- [ ] Unit 77: Politics and citizenship
-- [ ] Unit 78: Health and lifestyle
-- [ ] Unit 79: The francophone world
 - [ ] Unit 80: Listening like a native
 - [ ] Unit 81: Writing formally
 - [ ] Unit 82: Idioms II
@@ -91,6 +88,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 79: The francophone world — Québec, Belgium, Switzerland, Africa, the Caribbean
+- [x] Unit 78: Health and lifestyle — medicine, sport, food, wellbeing; the doctor's advice
+- [x] Unit 77: Politics and citizenship — institutions, elections, the EU, rights; how France votes
 - [x] Unit 76: Culture — cinema, books, painting; La chanson du cinéma and the Nouvelle Vague
 - [x] Unit 75: Society — education, equality, housing, cities; housing in Paris
 - [x] Unit 74: Science and technology — research, cause and effect, AI; computing timeline

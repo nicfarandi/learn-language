@@ -1,0 +1,1961 @@
+{
+  "id": "u77",
+  "number": 77,
+  "title": "Politics and citizenship",
+  "summary": "Describe the French state, from the President and Parliament to the town council, follow an election from the campaign to the count, talk about the European Union, and state your position on rights and duties, as Hugo votes in Vallonsec for the first time.",
+  "canDo": [
+    "I can describe how French institutions work: who is elected, who is appointed, and for how long.",
+    "I can follow an election: the campaign, the two rounds, the results and the turnout.",
+    "I can talk about the European Union and what being a member means.",
+    "I can state my position on a question of rights, and say whether I agree, disagree or doubt."
+  ],
+  "lessons": [
+    {
+      "id": "u77-l1",
+      "title": "Institutions",
+      "goal": "I can describe the French state: who is elected, who is appointed, and what each institution does.",
+      "notes": [
+        {
+          "id": "u77-l1-n1",
+          "title": "Describing an institution: the passive",
+          "body": "To say how people get their job, French uses the **passive**: *être* + past participle, with **par** for who does it. The participle agrees with the subject, like an adjective: *le Président est élu*, *les députées sont élues*.",
+          "examples": [
+            {
+              "fr": "Le Président de la République est élu pour cinq ans.",
+              "en": "The President of the Republic is elected for five years."
+            },
+            {
+              "fr": "Le Premier ministre est nommé par le Président.",
+              "en": "The Prime Minister is appointed by the President."
+            },
+            {
+              "fr": "Les députés sont élus directement par les électeurs.",
+              "en": "MPs are elected directly by the voters."
+            }
+          ]
+        },
+        {
+          "id": "u77-l1-n2",
+          "title": "Saying what an institution does",
+          "body": "Two set phrases help you describe any organisation. **Être chargé de** + noun or infinitive says what it is responsible for. **Se composer de** says what it is made of. Both are formal and very common in textbooks and the news.",
+          "examples": [
+            {
+              "fr": "Le gouvernement est chargé d'appliquer les lois.",
+              "en": "The government is responsible for applying the laws."
+            },
+            {
+              "fr": "Le Parlement se compose de deux chambres : l'Assemblée nationale et le Sénat.",
+              "en": "Parliament is made up of two houses: the National Assembly and the Senate."
+            },
+            {
+              "fr": "L'Assemblée nationale se compose de 577 députés.",
+              "en": "The National Assembly is made up of 577 MPs."
+            }
+          ],
+          "more": "A bill written by the government is a *projet de loi*; one written by MPs or senators is a *proposition de loi*. Both become a *loi* once Parliament has voted them."
+        },
+        {
+          "id": "u77-l1-n3",
+          "title": "Names of institutions: capitals and gender",
+          "body": "Only the main word of an institution takes a capital: *l'Assemblée nationale*, *le Premier ministre*, *le Sénat*. Learn the gender with the name: **l'Assemblée** and **la Constitution** are feminine, **le Sénat** and **le Parlement** masculine.",
+          "examples": [
+            {
+              "fr": "La Constitution de la Cinquième République date de 1958.",
+              "en": "The constitution of the Fifth Republic dates from 1958."
+            },
+            {
+              "fr": "Le Sénat se compose de 348 sénateurs.",
+              "en": "The Senate is made up of 348 senators."
+            },
+            {
+              "fr": "Le Président de la République travaille à l'Élysée.",
+              "en": "The President of the Republic works at the Élysée."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u77-l1-w1",
+          "fr": "le gouvernement",
+          "en": "government",
+          "tip": "Le gouvernement = the Prime Minister and the ministers."
+        },
+        {
+          "id": "u77-l1-w2",
+          "fr": "le Premier ministre",
+          "en": "Prime Minister",
+          "tip": "For a woman: la Première ministre."
+        },
+        {
+          "id": "u77-l1-w3",
+          "fr": "le / la ministre",
+          "en": "minister",
+          "tip": "La ministre de la Santé = the Health Minister."
+        },
+        {
+          "id": "u77-l1-w4",
+          "fr": "le Parlement",
+          "en": "Parliament",
+          "tip": "In France: the Assemblée nationale + the Sénat."
+        },
+        {
+          "id": "u77-l1-w5",
+          "fr": "l'Assemblée nationale",
+          "en": "the National Assembly",
+          "tip": "Feminine. It meets in the Palais Bourbon, in Paris."
+        },
+        {
+          "id": "u77-l1-w6",
+          "fr": "le Sénat",
+          "en": "the Senate",
+          "tip": "It meets in the Palais du Luxembourg, in Paris."
+        },
+        {
+          "id": "u77-l1-w7",
+          "fr": "le député / la députée",
+          "en": "MP, member of the National Assembly"
+        },
+        {
+          "id": "u77-l1-w8",
+          "fr": "le sénateur / la sénatrice",
+          "en": "senator"
+        },
+        {
+          "id": "u77-l1-w9",
+          "fr": "la loi",
+          "en": "law",
+          "tip": "Voter une loi = to pass a law."
+        },
+        {
+          "id": "u77-l1-w10",
+          "fr": "le projet de loi",
+          "en": "bill (draft law from the government)"
+        },
+        {
+          "id": "u77-l1-w11",
+          "fr": "la Constitution",
+          "en": "constitution",
+          "tip": "With a capital for a country's constitution."
+        },
+        {
+          "id": "u77-l1-w12",
+          "fr": "nommer",
+          "en": "to appoint; to name",
+          "tip": "Être nommé ministre = to be appointed minister."
+        },
+        {
+          "id": "u77-l1-w13",
+          "fr": "élire",
+          "en": "to elect",
+          "tip": "Like lire: j'élis, nous élisons; past participle élu."
+        },
+        {
+          "id": "u77-l1-w14",
+          "fr": "être chargé de",
+          "en": "to be responsible for",
+          "tip": "Followed by a noun or an infinitive."
+        },
+        {
+          "id": "u77-l1-w15",
+          "fr": "se composer de",
+          "en": "to be made up of",
+          "tip": "Le comité se compose de dix membres."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u77-l1-s1",
+          "fr": "Le Président de la République est élu pour cinq ans.",
+          "en": "The President of the Republic is elected for five years.",
+          "note": "u77-l1-n1"
+        },
+        {
+          "id": "u77-l1-s2",
+          "fr": "Le Premier ministre est nommé par le Président.",
+          "en": "The Prime Minister is appointed by the President.",
+          "note": "u77-l1-n1"
+        },
+        {
+          "id": "u77-l1-s3",
+          "fr": "Les députés sont élus directement par les électeurs.",
+          "en": "MPs are elected directly by the voters.",
+          "note": "u77-l1-n1"
+        },
+        {
+          "id": "u77-l1-s4",
+          "fr": "Les sénateurs, eux, sont élus pour six ans par des élus locaux.",
+          "en": "Senators, for their part, are elected for six years by local councillors.",
+          "note": "u77-l1-n1"
+        },
+        {
+          "id": "u77-l1-s5",
+          "fr": "Le Parlement se compose de deux chambres : l'Assemblée nationale et le Sénat.",
+          "en": "Parliament is made up of two houses: the National Assembly and the Senate.",
+          "note": "u77-l1-n2"
+        },
+        {
+          "id": "u77-l1-s6",
+          "fr": "Le gouvernement est chargé d'appliquer les lois.",
+          "en": "The government is responsible for applying the laws.",
+          "note": "u77-l1-n2"
+        },
+        {
+          "id": "u77-l1-s7",
+          "fr": "La ministre de la Santé a présenté un projet de loi sur l'hôpital.",
+          "en": "The Health Minister has presented a bill on hospitals."
+        },
+        {
+          "id": "u77-l1-s8",
+          "fr": "Le projet de loi doit être voté par les deux chambres.",
+          "en": "The bill has to be passed by both houses.",
+          "note": "u77-l1-n2"
+        },
+        {
+          "id": "u77-l1-s9",
+          "fr": "En cas de désaccord, c'est l'Assemblée nationale qui a le dernier mot.",
+          "en": "If they disagree, the National Assembly has the last word."
+        },
+        {
+          "id": "u77-l1-s10",
+          "fr": "La Constitution de la Cinquième République date de 1958.",
+          "en": "The constitution of the Fifth Republic dates from 1958.",
+          "note": "u77-l1-n3"
+        },
+        {
+          "id": "u77-l1-s11",
+          "fr": "Le Sénat se compose de 348 sénateurs.",
+          "en": "The Senate is made up of 348 senators.",
+          "note": "u77-l1-n3"
+        },
+        {
+          "id": "u77-l1-s12",
+          "fr": "Hugo a écrit à sa députée pour lui poser une question sur la gare.",
+          "en": "Hugo wrote to his MP to ask her a question about the station."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u77-l1-g1",
+          "prompt": "Le Président de la République est ___ pour cinq ans.",
+          "en": "The President of the Republic is elected for five years.",
+          "answer": "élu",
+          "options": [
+            "élu",
+            "élue",
+            "élus"
+          ],
+          "why": "u77-l1-n1"
+        },
+        {
+          "id": "u77-l1-g2",
+          "prompt": "Le Premier ministre est nommé ___ le Président.",
+          "en": "The Prime Minister is appointed by the President.",
+          "answer": "par",
+          "options": [
+            "par",
+            "à",
+            "en"
+          ],
+          "why": "u77-l1-n1"
+        },
+        {
+          "id": "u77-l1-g3",
+          "prompt": "Les députées sont ___ par les électeurs.",
+          "en": "The (women) MPs are elected by the voters.",
+          "answer": "élues",
+          "options": [
+            "élues",
+            "élus",
+            "élue"
+          ],
+          "why": "u77-l1-n1"
+        },
+        {
+          "id": "u77-l1-g4",
+          "prompt": "Le Parlement se ___ de deux chambres.",
+          "en": "Parliament is made up of two houses.",
+          "answer": "compose",
+          "options": [
+            "compose",
+            "composent",
+            "composé"
+          ],
+          "why": "u77-l1-n2"
+        },
+        {
+          "id": "u77-l1-g5",
+          "prompt": "Le gouvernement est ___ d'appliquer les lois.",
+          "en": "The government is responsible for applying the laws.",
+          "answer": "chargé",
+          "options": [
+            "chargé",
+            "chargée",
+            "charger"
+          ],
+          "why": "u77-l1-n2"
+        },
+        {
+          "id": "u77-l1-g6",
+          "prompt": "___ Sénat se compose de 348 sénateurs.",
+          "en": "The Senate is made up of 348 senators.",
+          "answer": "Le",
+          "options": [
+            "Le",
+            "La",
+            "Les"
+          ],
+          "why": "u77-l1-n3"
+        },
+        {
+          "id": "u77-l1-g7",
+          "prompt": "La ___ de la Cinquième République date de 1958.",
+          "en": "The constitution of the Fifth Republic dates from 1958.",
+          "answer": "Constitution",
+          "options": [
+            "Constitution",
+            "Constitutions",
+            "Constitutionnelle"
+          ],
+          "why": "u77-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u77-l1-v1",
+          "kind": "table",
+          "title": "Three powers",
+          "caption": "In France, as in most democracies, power is shared out so that no one holds it all.",
+          "head": [
+            "Le pouvoir",
+            "Qui ?",
+            "Son rôle"
+          ],
+          "rows": [
+            [
+              "exécutif",
+              "le Président, le gouvernement",
+              "appliquer les lois"
+            ],
+            [
+              "législatif",
+              "le Parlement : l'Assemblée nationale et le Sénat",
+              "voter les lois"
+            ],
+            [
+              "judiciaire",
+              "les juges, les tribunaux",
+              "faire respecter les lois"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u77-l2",
+      "title": "Elections",
+      "goal": "I can follow an election, from the campaign and the two rounds to the results.",
+      "notes": [
+        {
+          "id": "u77-l2-n1",
+          "title": "Two rounds",
+          "body": "Most French elections have **two rounds**. If a candidate gets **la majorité absolue**, more than half the votes, in the first round, they are elected at once. If not, the two candidates who came first meet again in a **second tour**, two weeks later.",
+          "examples": [
+            {
+              "fr": "Pour être élu au premier tour, il faut obtenir la majorité absolue.",
+              "en": "To be elected in the first round, you have to win an absolute majority."
+            },
+            {
+              "fr": "Sinon, les deux candidats arrivés en tête se retrouvent au second tour.",
+              "en": "Otherwise, the two leading candidates meet again in the second round."
+            },
+            {
+              "fr": "Le candidat qui obtient le plus de voix au second tour est élu.",
+              "en": "The candidate who wins the most votes in the second round is elected."
+            }
+          ]
+        },
+        {
+          "id": "u77-l2-n2",
+          "title": "Talking about results",
+          "body": "Use **obtenir** + a percentage **des voix** for a score, and **arriver en tête** for coming first. *Arriver* and verbs with *se*, like **s'abstenir**, take *être* in the passé composé, so the participle agrees: *elle est arrivée en tête*, *ils se sont abstenus*. French writes a space before %: *54 %*.",
+          "examples": [
+            {
+              "fr": "La candidate a obtenu 54 % des voix au second tour.",
+              "en": "The candidate won 54% of the vote in the second round."
+            },
+            {
+              "fr": "Madame Ferrand est arrivée en tête au premier tour.",
+              "en": "Madame Ferrand came first in the first round."
+            },
+            {
+              "fr": "Beaucoup de jeunes se sont abstenus cette fois-ci.",
+              "en": "A lot of young people didn't vote this time."
+            }
+          ]
+        },
+        {
+          "id": "u77-l2-n3",
+          "title": "Second or deuxième?",
+          "body": "In careful French, **second(e)** is used when there are only two: *le second tour*, *la Seconde Guerre mondiale*. **Deuxième** is used when there may be more: *le deuxième chapitre*. The *c* in second sounds like a *g*: [səgɔ̃].",
+          "examples": [
+            {
+              "fr": "Le second tour a lieu deux semaines après le premier.",
+              "en": "The second round takes place two weeks after the first."
+            },
+            {
+              "fr": "C'est la deuxième fois que Hugo vote cette année.",
+              "en": "It's the second time Hugo has voted this year."
+            }
+          ],
+          "more": "Many people use deuxième everywhere in everyday speech, but le second tour is the fixed expression for elections."
+        }
+      ],
+      "words": [
+        {
+          "id": "u77-l2-w1",
+          "fr": "la campagne électorale",
+          "en": "election campaign",
+          "tip": "La campagne alone can mean the countryside or a campaign."
+        },
+        {
+          "id": "u77-l2-w2",
+          "fr": "faire campagne",
+          "en": "to campaign",
+          "tip": "Elle fait campagne sur le marché."
+        },
+        {
+          "id": "u77-l2-w3",
+          "fr": "le candidat / la candidate",
+          "en": "candidate"
+        },
+        {
+          "id": "u77-l2-w4",
+          "fr": "le bureau de vote",
+          "en": "polling station",
+          "tip": "Often in a school or the town hall."
+        },
+        {
+          "id": "u77-l2-w5",
+          "fr": "l'isoloir",
+          "en": "voting booth",
+          "tip": "Masculine. From isoler, to isolate."
+        },
+        {
+          "id": "u77-l2-w6",
+          "fr": "l'urne",
+          "en": "ballot box",
+          "tip": "Feminine: une urne transparente."
+        },
+        {
+          "id": "u77-l2-w7",
+          "fr": "le bulletin de vote",
+          "en": "ballot paper"
+        },
+        {
+          "id": "u77-l2-w8",
+          "fr": "la carte électorale",
+          "en": "voter card"
+        },
+        {
+          "id": "u77-l2-w9",
+          "fr": "le premier tour",
+          "en": "first round"
+        },
+        {
+          "id": "u77-l2-w10",
+          "fr": "le second tour",
+          "en": "second round",
+          "tip": "Second sounds like [səgɔ̃]."
+        },
+        {
+          "id": "u77-l2-w11",
+          "fr": "la majorité absolue",
+          "en": "absolute majority (more than half)"
+        },
+        {
+          "id": "u77-l2-w12",
+          "fr": "arriver en tête",
+          "en": "to come first, to lead",
+          "tip": "Arriver takes être: elle est arrivée en tête."
+        },
+        {
+          "id": "u77-l2-w13",
+          "fr": "s'abstenir",
+          "en": "to abstain, not to vote",
+          "tip": "Like tenir: je m'abstiens, je me suis abstenu(e)."
+        },
+        {
+          "id": "u77-l2-w14",
+          "fr": "voter par procuration",
+          "en": "to vote by proxy",
+          "tip": "Someone you trust votes for you."
+        },
+        {
+          "id": "u77-l2-w15",
+          "fr": "le mandat",
+          "en": "term of office",
+          "tip": "Un mandat de cinq ans = a five-year term."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u77-l2-s1",
+          "fr": "La campagne électorale officielle commence environ deux semaines avant le premier tour.",
+          "en": "The official election campaign starts about two weeks before the first round."
+        },
+        {
+          "id": "u77-l2-s2",
+          "fr": "Trois candidats font campagne pour les élections à Vallonsec.",
+          "en": "Three candidates are campaigning for the election in Vallonsec."
+        },
+        {
+          "id": "u77-l2-s3",
+          "fr": "Pour être élu au premier tour, il faut obtenir la majorité absolue.",
+          "en": "To be elected in the first round, you have to win an absolute majority.",
+          "note": "u77-l2-n1"
+        },
+        {
+          "id": "u77-l2-s4",
+          "fr": "Sinon, les deux candidats arrivés en tête se retrouvent au second tour.",
+          "en": "Otherwise, the two leading candidates meet again in the second round.",
+          "note": "u77-l2-n1"
+        },
+        {
+          "id": "u77-l2-s5",
+          "fr": "Le second tour a lieu deux semaines après le premier.",
+          "en": "The second round takes place two weeks after the first.",
+          "note": "u77-l2-n3"
+        },
+        {
+          "id": "u77-l2-s6",
+          "fr": "Au bureau de vote, on prend plusieurs bulletins et on passe dans l'isoloir.",
+          "en": "At the polling station, you take several ballot papers and go into the booth."
+        },
+        {
+          "id": "u77-l2-s7",
+          "fr": "Ensuite, on glisse l'enveloppe dans l'urne et on signe la liste.",
+          "en": "Then you slip the envelope into the ballot box and sign the list."
+        },
+        {
+          "id": "u77-l2-s8",
+          "fr": "N'oubliez pas votre carte électorale et une pièce d'identité.",
+          "en": "Don't forget your voter card and some ID."
+        },
+        {
+          "id": "u77-l2-s9",
+          "fr": "La candidate a obtenu 54 % des voix au second tour.",
+          "en": "The candidate won 54% of the vote in the second round.",
+          "note": "u77-l2-n2"
+        },
+        {
+          "id": "u77-l2-s10",
+          "fr": "Madame Ferrand est arrivée en tête au premier tour.",
+          "en": "Madame Ferrand came first in the first round.",
+          "note": "u77-l2-n2"
+        },
+        {
+          "id": "u77-l2-s11",
+          "fr": "Beaucoup de jeunes se sont abstenus cette fois-ci.",
+          "en": "A lot of young people didn't vote this time.",
+          "note": "u77-l2-n2"
+        },
+        {
+          "id": "u77-l2-s12",
+          "fr": "Olive sera en voyage dimanche, alors elle votera par procuration.",
+          "en": "Olive will be away on Sunday, so she'll vote by proxy."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u77-l2-g1",
+          "prompt": "Le ___ tour a lieu deux semaines après le premier.",
+          "en": "The second round takes place two weeks after the first.",
+          "answer": "second",
+          "options": [
+            "second",
+            "seconde",
+            "secondes"
+          ],
+          "why": "u77-l2-n3"
+        },
+        {
+          "id": "u77-l2-g2",
+          "prompt": "Pour être élu au premier tour, il faut obtenir la majorité ___.",
+          "en": "To be elected in the first round, you need an absolute majority.",
+          "answer": "absolue",
+          "options": [
+            "absolue",
+            "absolu",
+            "absolus"
+          ],
+          "why": "u77-l2-n1"
+        },
+        {
+          "id": "u77-l2-g3",
+          "prompt": "Les deux candidats ___ en tête se retrouvent au second tour.",
+          "en": "The two leading candidates meet again in the second round.",
+          "answer": "arrivés",
+          "options": [
+            "arrivés",
+            "arrivé",
+            "arrivée"
+          ],
+          "why": "u77-l2-n1"
+        },
+        {
+          "id": "u77-l2-g4",
+          "prompt": "La candidate a obtenu 54 % des ___.",
+          "en": "The candidate won 54% of the vote.",
+          "answer": "voix",
+          "options": [
+            "voix",
+            "voie",
+            "voies"
+          ],
+          "why": "u77-l2-n2"
+        },
+        {
+          "id": "u77-l2-g5",
+          "prompt": "Madame Ferrand est ___ en tête au premier tour.",
+          "en": "Madame Ferrand came first in the first round.",
+          "answer": "arrivée",
+          "options": [
+            "arrivée",
+            "arrivé",
+            "arrivées"
+          ],
+          "why": "u77-l2-n2"
+        },
+        {
+          "id": "u77-l2-g6",
+          "prompt": "Beaucoup de jeunes se sont ___ cette fois-ci.",
+          "en": "A lot of young people didn't vote this time.",
+          "answer": "abstenus",
+          "options": [
+            "abstenus",
+            "abstenu",
+            "abstenir"
+          ],
+          "why": "u77-l2-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u77-l2-v1",
+          "kind": "timeline",
+          "title": "A presidential election",
+          "caption": "Two Sundays, two weeks apart.",
+          "points": [
+            {
+              "label": "Deux semaines avant",
+              "fr": "La campagne officielle commence.",
+              "en": "The official campaign starts."
+            },
+            {
+              "label": "Dimanche : premier tour",
+              "fr": "Tous les candidats. Une majorité absolue ? Alors c'est fini.",
+              "en": "All the candidates. An absolute majority? Then it's over."
+            },
+            {
+              "label": "20 heures",
+              "fr": "Les premiers résultats apparaissent à la télévision.",
+              "en": "The first results appear on television."
+            },
+            {
+              "label": "Deux semaines plus tard : second tour",
+              "fr": "Il ne reste que les deux candidats arrivés en tête.",
+              "en": "Only the two leading candidates are left."
+            },
+            {
+              "label": "Quelques jours après",
+              "fr": "Le nouveau mandat commence.",
+              "en": "The new term of office begins."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u77-l2-r1",
+          "kind": "dialogue",
+          "title": "Au bureau de vote",
+          "source": "Written for the course",
+          "intro": "Election Sunday in Vallonsec. Hugo, who registered at the town hall when he moved in, votes here for the first time. Monsieur Roux, the clerk who signed him up, is helping at the polling station.",
+          "lines": [
+            {
+              "fr": "Bonjour, monsieur. Votre pièce d'identité, s'il vous plaît.",
+              "en": "Good morning, sir. Your ID, please.",
+              "who": "Monsieur Roux"
+            },
+            {
+              "fr": "Voilà. Par contre, j'ai oublié ma carte électorale.",
+              "en": "Here you are. But I've forgotten my voter card.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Ce n'est pas grave, la pièce d'identité suffit. Vous êtes bien inscrit, rue des Lilas.",
+              "en": "It doesn't matter, the ID is enough. Yes, you're registered, rue des Lilas.",
+              "who": "Monsieur Roux"
+            },
+            {
+              "fr": "C'est la première fois que je vote ici. Qu'est-ce que je dois faire ?",
+              "en": "It's the first time I've voted here. What do I have to do?",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Prenez une enveloppe et au moins deux bulletins, puis passez dans l'isoloir.",
+              "en": "Take an envelope and at least two ballot papers, then go into the booth.",
+              "who": "Monsieur Roux"
+            },
+            {
+              "fr": "Pourquoi deux bulletins ? Je sais déjà pour qui je vote.",
+              "en": "Why two ballot papers? I already know who I'm voting for.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Comme ça, personne ne peut deviner votre choix. Le vote est secret.",
+              "en": "That way, nobody can guess your choice. The vote is secret.",
+              "who": "Monsieur Roux"
+            },
+            {
+              "fr": "Voilà, mon bulletin est dans l'enveloppe. Et maintenant ?",
+              "en": "There, my ballot paper's in the envelope. And now?",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Maintenant, glissez l'enveloppe dans l'urne.",
+              "en": "Now slip the envelope into the ballot box.",
+              "who": "Monsieur Roux"
+            },
+            {
+              "fr": "A voté !",
+              "en": "Has voted!",
+              "who": "La présidente du bureau"
+            },
+            {
+              "fr": "Il ne vous reste plus qu'à signer la liste, ici, à côté de votre nom.",
+              "en": "All that's left is to sign the list, here, next to your name.",
+              "who": "Monsieur Roux"
+            },
+            {
+              "fr": "Et les résultats, on les connaîtra quand ?",
+              "en": "And when will we know the results?",
+              "who": "Hugo"
+            },
+            {
+              "fr": "On compte les bulletins dès la fermeture du bureau. Revenez ce soir : c'est ouvert à tous !",
+              "en": "We count the ballots as soon as the polling station closes. Come back tonight: anyone can watch!",
+              "who": "Monsieur Roux"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What had Hugo forgotten?",
+              "options": [
+                "His voter card",
+                "His ID",
+                "His envelope"
+              ],
+              "answer": "His voter card"
+            },
+            {
+              "q": "Why should voters take at least two ballot papers?",
+              "options": [
+                "So nobody can guess their choice",
+                "In case they make a mistake",
+                "To vote for two candidates"
+              ],
+              "answer": "So nobody can guess their choice"
+            },
+            {
+              "q": "What does the head of the polling station say when the envelope goes in?",
+              "options": [
+                "A voté !",
+                "Merci !",
+                "Au suivant !"
+              ],
+              "answer": "A voté !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u77-l3",
+      "title": "The EU",
+      "goal": "I can talk about the European Union: its history, its institutions and what membership means.",
+      "notes": [
+        {
+          "id": "u77-l3-n1",
+          "title": "Belonging: adhérer à, faire partie de",
+          "body": "**Adhérer à** means to join an organisation: it is the moment you become a member. **Faire partie de** means to be part of it now. After **la plupart des**, the verb is plural: *la plupart des États membres font partie de la zone euro*.",
+          "examples": [
+            {
+              "fr": "La Croatie a adhéré à l'Union européenne en 2013.",
+              "en": "Croatia joined the European Union in 2013."
+            },
+            {
+              "fr": "La Suisse ne fait pas partie de l'Union européenne.",
+              "en": "Switzerland is not part of the European Union."
+            },
+            {
+              "fr": "La France fait partie des six pays fondateurs.",
+              "en": "France is one of the six founding countries."
+            }
+          ]
+        },
+        {
+          "id": "u77-l3-n2",
+          "title": "Acronyms",
+          "body": "French loves acronyms. They take the gender of their main noun: **l'UE** (l'Union européenne) is feminine, **l'ONU** (l'Organisation des Nations unies) too. Some are read letter by letter (*l'UE*: [ly.ø]), others as a word (*l'ONU*: [lɔny]).",
+          "examples": [
+            {
+              "fr": "L'UE compte vingt-sept États membres.",
+              "en": "The EU has twenty-seven member states."
+            },
+            {
+              "fr": "Le Royaume-Uni a quitté l'UE en 2020.",
+              "en": "The United Kingdom left the EU in 2020."
+            },
+            {
+              "fr": "L'ONU a son siège à New York.",
+              "en": "The UN has its headquarters in New York."
+            }
+          ]
+        },
+        {
+          "id": "u77-l3-n3",
+          "title": "How often: tous les… and chaque",
+          "body": "**Tous les** + a number + a plural noun says how often: *tous les cinq ans* (every five years). For a feminine noun, it becomes **toutes les**: *toutes les deux semaines*. **Chaque** + a singular noun means *each*.",
+          "examples": [
+            {
+              "fr": "Les eurodéputés sont élus tous les cinq ans.",
+              "en": "MEPs are elected every five years."
+            },
+            {
+              "fr": "Chaque État membre a un commissaire européen.",
+              "en": "Each member state has a European commissioner."
+            },
+            {
+              "fr": "Le conseil municipal de Vallonsec se réunit toutes les six semaines.",
+              "en": "Vallonsec town council meets every six weeks."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u77-l3-w1",
+          "fr": "l'Union européenne",
+          "en": "the European Union",
+          "tip": "Feminine. Short form: l'UE."
+        },
+        {
+          "id": "u77-l3-w2",
+          "fr": "l'État membre",
+          "en": "member state",
+          "tip": "Masculine. Plural: les États membres."
+        },
+        {
+          "id": "u77-l3-w3",
+          "fr": "le pays fondateur",
+          "en": "founding country"
+        },
+        {
+          "id": "u77-l3-w4",
+          "fr": "la zone euro",
+          "en": "the euro area, the eurozone"
+        },
+        {
+          "id": "u77-l3-w5",
+          "fr": "le Parlement européen",
+          "en": "the European Parliament",
+          "tip": "It meets in Strasbourg and Brussels."
+        },
+        {
+          "id": "u77-l3-w6",
+          "fr": "l'eurodéputé / l'eurodéputée",
+          "en": "MEP, Member of the European Parliament"
+        },
+        {
+          "id": "u77-l3-w7",
+          "fr": "la Commission européenne",
+          "en": "the European Commission",
+          "tip": "Based in Brussels."
+        },
+        {
+          "id": "u77-l3-w8",
+          "fr": "le / la commissaire",
+          "en": "commissioner",
+          "tip": "Also a police superintendent."
+        },
+        {
+          "id": "u77-l3-w9",
+          "fr": "le traité",
+          "en": "treaty",
+          "tip": "Le traité de Rome = the Treaty of Rome."
+        },
+        {
+          "id": "u77-l3-w10",
+          "fr": "l'élargissement",
+          "en": "enlargement",
+          "tip": "Masculine. From élargir, to widen."
+        },
+        {
+          "id": "u77-l3-w11",
+          "fr": "la libre circulation",
+          "en": "free movement",
+          "tip": "Of people, goods, services and money."
+        },
+        {
+          "id": "u77-l3-w12",
+          "fr": "adhérer à",
+          "en": "to join (an organisation)",
+          "tip": "J'adhère à une association."
+        },
+        {
+          "id": "u77-l3-w13",
+          "fr": "faire partie de",
+          "en": "to be part of, to belong to"
+        },
+        {
+          "id": "u77-l3-w14",
+          "fr": "la souveraineté",
+          "en": "sovereignty"
+        },
+        {
+          "id": "u77-l3-w15",
+          "fr": "l'ONU",
+          "en": "the UN",
+          "tip": "Feminine: l'Organisation des Nations unies."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u77-l3-s1",
+          "fr": "L'Union européenne compte aujourd'hui vingt-sept États membres.",
+          "en": "The European Union has twenty-seven member states today.",
+          "note": "u77-l3-n2"
+        },
+        {
+          "id": "u77-l3-s2",
+          "fr": "La France fait partie des six pays fondateurs.",
+          "en": "France is one of the six founding countries.",
+          "note": "u77-l3-n1"
+        },
+        {
+          "id": "u77-l3-s3",
+          "fr": "Le traité de Rome a été signé en 1957.",
+          "en": "The Treaty of Rome was signed in 1957."
+        },
+        {
+          "id": "u77-l3-s4",
+          "fr": "La Croatie a adhéré à l'Union européenne en 2013.",
+          "en": "Croatia joined the European Union in 2013.",
+          "note": "u77-l3-n1"
+        },
+        {
+          "id": "u77-l3-s5",
+          "fr": "Le Royaume-Uni a quitté l'UE en 2020.",
+          "en": "The United Kingdom left the EU in 2020.",
+          "note": "u77-l3-n2"
+        },
+        {
+          "id": "u77-l3-s6",
+          "fr": "La Suisse ne fait pas partie de l'Union européenne.",
+          "en": "Switzerland is not part of the European Union.",
+          "note": "u77-l3-n1"
+        },
+        {
+          "id": "u77-l3-s7",
+          "fr": "La plupart des États membres font partie de la zone euro.",
+          "en": "Most member states are part of the eurozone.",
+          "note": "u77-l3-n1"
+        },
+        {
+          "id": "u77-l3-s8",
+          "fr": "Les eurodéputés sont élus tous les cinq ans.",
+          "en": "MEPs are elected every five years.",
+          "note": "u77-l3-n3"
+        },
+        {
+          "id": "u77-l3-s9",
+          "fr": "Chaque État membre a un commissaire européen.",
+          "en": "Each member state has a European commissioner.",
+          "note": "u77-l3-n3"
+        },
+        {
+          "id": "u77-l3-s10",
+          "fr": "La Commission européenne propose les nouvelles lois européennes.",
+          "en": "The European Commission proposes new European laws."
+        },
+        {
+          "id": "u77-l3-s11",
+          "fr": "Grâce à la libre circulation, on peut travailler dans un autre État membre sans visa.",
+          "en": "Thanks to free movement, you can work in another member state without a visa."
+        },
+        {
+          "id": "u77-l3-s12",
+          "fr": "Pour certains, l'UE limite la souveraineté des États ; pour d'autres, elle les rend plus forts.",
+          "en": "For some, the EU limits the sovereignty of states; for others, it makes them stronger."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u77-l3-g1",
+          "prompt": "La Croatie a adhéré ___ l'Union européenne en 2013.",
+          "en": "Croatia joined the European Union in 2013.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "en"
+          ],
+          "why": "u77-l3-n1"
+        },
+        {
+          "id": "u77-l3-g2",
+          "prompt": "La Suisse ne fait pas partie ___ l'Union européenne.",
+          "en": "Switzerland is not part of the European Union.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "en"
+          ],
+          "why": "u77-l3-n1"
+        },
+        {
+          "id": "u77-l3-g3",
+          "prompt": "La plupart des États membres ___ partie de la zone euro.",
+          "en": "Most member states are part of the eurozone.",
+          "answer": "font",
+          "options": [
+            "font",
+            "fait",
+            "faisons"
+          ],
+          "why": "u77-l3-n1"
+        },
+        {
+          "id": "u77-l3-g4",
+          "prompt": "La France fait partie ___ six pays fondateurs.",
+          "en": "France is one of the six founding countries.",
+          "answer": "des",
+          "options": [
+            "des",
+            "du",
+            "aux"
+          ],
+          "why": "u77-l3-n1"
+        },
+        {
+          "id": "u77-l3-g5",
+          "prompt": "Les eurodéputés sont élus ___ les cinq ans.",
+          "en": "MEPs are elected every five years.",
+          "answer": "tous",
+          "options": [
+            "tous",
+            "toutes",
+            "chaque"
+          ],
+          "why": "u77-l3-n3"
+        },
+        {
+          "id": "u77-l3-g6",
+          "prompt": "___ État membre a un commissaire européen.",
+          "en": "Each member state has a European commissioner.",
+          "answer": "Chaque",
+          "options": [
+            "Chaque",
+            "Tous",
+            "Toutes"
+          ],
+          "why": "u77-l3-n3"
+        },
+        {
+          "id": "u77-l3-g7",
+          "prompt": "Le Royaume-Uni a quitté l'UE ___ 2020.",
+          "en": "The United Kingdom left the EU in 2020.",
+          "answer": "en",
+          "options": [
+            "en",
+            "au",
+            "à la"
+          ],
+          "why": "u77-l3-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u77-l3-v1",
+          "kind": "timeline",
+          "title": "From six countries to twenty-seven",
+          "points": [
+            {
+              "label": "1951",
+              "fr": "Six pays mettent en commun le charbon et l'acier.",
+              "en": "Six countries pool their coal and steel."
+            },
+            {
+              "label": "1957",
+              "fr": "Le traité de Rome crée la Communauté économique européenne.",
+              "en": "The Treaty of Rome creates the European Economic Community."
+            },
+            {
+              "label": "1979",
+              "fr": "Les citoyens élisent pour la première fois le Parlement européen.",
+              "en": "Citizens elect the European Parliament for the first time."
+            },
+            {
+              "label": "1992",
+              "fr": "Le traité de Maastricht crée l'Union européenne.",
+              "en": "The Maastricht Treaty creates the European Union."
+            },
+            {
+              "label": "2002",
+              "fr": "Les pièces et les billets en euros arrivent dans les poches.",
+              "en": "Euro coins and notes reach people's pockets."
+            },
+            {
+              "label": "2004",
+              "fr": "Dix pays adhèrent en même temps : c'est le plus grand élargissement.",
+              "en": "Ten countries join at once: the biggest enlargement."
+            },
+            {
+              "label": "2020",
+              "fr": "Le Royaume-Uni quitte l'UE.",
+              "en": "The United Kingdom leaves the EU."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u77-l4",
+      "title": "Rights",
+      "goal": "I can talk about rights and duties, and state my position: for, against, or in doubt.",
+      "notes": [
+        {
+          "id": "u77-l4-n1",
+          "title": "Stating a position",
+          "body": "Beyond *pour* and *contre*, use **être favorable à** (in favour of) and **être hostile à** (opposed to), both + a noun. **Être d'avis que** + indicative or conditional gives your opinion. With a pronoun, *à* + noun becomes **y**: *j'y suis favorable*.",
+          "examples": [
+            {
+              "fr": "Capucine est favorable au vote à seize ans.",
+              "en": "Capucine is in favour of voting at sixteen."
+            },
+            {
+              "fr": "Basile, lui, y est plutôt hostile.",
+              "en": "Basile, for his part, is rather against it."
+            },
+            {
+              "fr": "Olive est d'avis que le vote devrait être obligatoire, comme en Belgique.",
+              "en": "Olive thinks voting should be compulsory, as in Belgium."
+            }
+          ]
+        },
+        {
+          "id": "u77-l4-n2",
+          "title": "Sure or doubtful: indicative or subjunctive",
+          "body": "After *je pense que*, *je crois que*, use the indicative: you present it as true. After a negative (*je ne pense pas que*) or a doubt (*je doute que*), use the subjunctive.",
+          "examples": [
+            {
+              "fr": "Je pense que le droit de vote est essentiel.",
+              "en": "I think the right to vote is essential."
+            },
+            {
+              "fr": "Hugo ne pense pas que ce soit une bonne idée.",
+              "en": "Hugo doesn't think it's a good idea."
+            },
+            {
+              "fr": "Je doute que tout le monde soit d'accord sur ce sujet.",
+              "en": "I doubt everyone agrees on this subject."
+            }
+          ]
+        },
+        {
+          "id": "u77-l4-n3",
+          "title": "Rights and duties",
+          "body": "**Avoir le droit de** + infinitive: to have the right to. **Avoir le devoir de** + infinitive: to have the duty to. With a noun, use **le droit à**: *le droit à l'éducation*.",
+          "examples": [
+            {
+              "fr": "Tous les citoyens ont le droit de voter à dix-huit ans.",
+              "en": "All citizens have the right to vote at eighteen."
+            },
+            {
+              "fr": "Voter est un droit, mais c'est aussi un devoir de citoyen.",
+              "en": "Voting is a right, but it's also a citizen's duty."
+            },
+            {
+              "fr": "Chaque enfant a droit à l'éducation.",
+              "en": "Every child has a right to education."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u77-l4-w1",
+          "fr": "le citoyen / la citoyenne",
+          "en": "citizen"
+        },
+        {
+          "id": "u77-l4-w2",
+          "fr": "la citoyenneté",
+          "en": "citizenship"
+        },
+        {
+          "id": "u77-l4-w3",
+          "fr": "l'égalité",
+          "en": "equality",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u77-l4-w4",
+          "fr": "la fraternité",
+          "en": "fraternity, brotherhood"
+        },
+        {
+          "id": "u77-l4-w5",
+          "fr": "la devise",
+          "en": "motto",
+          "tip": "Also means a foreign currency."
+        },
+        {
+          "id": "u77-l4-w6",
+          "fr": "la laïcité",
+          "en": "secularism (separation of religion and state)",
+          "tip": "A key French idea: the state favours no religion."
+        },
+        {
+          "id": "u77-l4-w7",
+          "fr": "les droits de l'homme",
+          "en": "human rights",
+          "tip": "You also hear les droits humains."
+        },
+        {
+          "id": "u77-l4-w8",
+          "fr": "le devoir",
+          "en": "duty",
+          "tip": "Les devoirs (plural) are also homework."
+        },
+        {
+          "id": "u77-l4-w9",
+          "fr": "garantir",
+          "en": "to guarantee",
+          "tip": "Like finir: la loi garantit."
+        },
+        {
+          "id": "u77-l4-w10",
+          "fr": "le droit de vote",
+          "en": "the right to vote"
+        },
+        {
+          "id": "u77-l4-w11",
+          "fr": "la discrimination",
+          "en": "discrimination"
+        },
+        {
+          "id": "u77-l4-w12",
+          "fr": "le suffrage universel",
+          "en": "universal suffrage",
+          "tip": "Every adult citizen can vote."
+        },
+        {
+          "id": "u77-l4-w13",
+          "fr": "être favorable à",
+          "en": "to be in favour of",
+          "tip": "J'y suis favorable = I'm in favour of it."
+        },
+        {
+          "id": "u77-l4-w14",
+          "fr": "être hostile à",
+          "en": "to be opposed to, against",
+          "tip": "Stronger and more formal than être contre."
+        },
+        {
+          "id": "u77-l4-w15",
+          "fr": "être d'avis que",
+          "en": "to be of the opinion that, to think that"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u77-l4-s1",
+          "fr": "La devise de la République est « Liberté, Égalité, Fraternité ».",
+          "en": "The motto of the Republic is \"Liberty, Equality, Fraternity\"."
+        },
+        {
+          "id": "u77-l4-s2",
+          "fr": "La laïcité garantit la liberté de croire ou de ne pas croire.",
+          "en": "Secularism guarantees the freedom to believe or not to believe."
+        },
+        {
+          "id": "u77-l4-s3",
+          "fr": "En France, les femmes ont obtenu le droit de vote en 1944.",
+          "en": "In France, women won the right to vote in 1944.",
+          "note": "u77-l4-n3"
+        },
+        {
+          "id": "u77-l4-s4",
+          "fr": "Avec le suffrage universel, chaque citoyen adulte a le droit de voter.",
+          "en": "With universal suffrage, every adult citizen has the right to vote.",
+          "note": "u77-l4-n3"
+        },
+        {
+          "id": "u77-l4-s5",
+          "fr": "Voter est un droit, mais c'est aussi un devoir de citoyen.",
+          "en": "Voting is a right, but it's also a citizen's duty.",
+          "note": "u77-l4-n3"
+        },
+        {
+          "id": "u77-l4-s6",
+          "fr": "Capucine est favorable au vote à seize ans.",
+          "en": "Capucine is in favour of voting at sixteen.",
+          "note": "u77-l4-n1"
+        },
+        {
+          "id": "u77-l4-s7",
+          "fr": "Basile, lui, y est plutôt hostile.",
+          "en": "Basile, for his part, is rather against it.",
+          "note": "u77-l4-n1"
+        },
+        {
+          "id": "u77-l4-s8",
+          "fr": "Olive est d'avis que le vote devrait être obligatoire, comme en Belgique.",
+          "en": "Olive thinks voting should be compulsory, as in Belgium.",
+          "note": "u77-l4-n1"
+        },
+        {
+          "id": "u77-l4-s9",
+          "fr": "Hugo ne pense pas que ce soit une bonne idée.",
+          "en": "Hugo doesn't think it's a good idea.",
+          "note": "u77-l4-n2"
+        },
+        {
+          "id": "u77-l4-s10",
+          "fr": "Je doute que tout le monde soit d'accord sur ce sujet.",
+          "en": "I doubt everyone agrees on this subject.",
+          "note": "u77-l4-n2"
+        },
+        {
+          "id": "u77-l4-s11",
+          "fr": "La loi interdit toute discrimination au travail.",
+          "en": "The law forbids any discrimination at work."
+        },
+        {
+          "id": "u77-l4-s12",
+          "fr": "La citoyenneté européenne permet de voter aux élections municipales dans un autre pays de l'UE.",
+          "en": "European citizenship lets you vote in local elections in another EU country."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u77-l4-g1",
+          "prompt": "Capucine est favorable ___ vote à seize ans.",
+          "en": "Capucine is in favour of voting at sixteen.",
+          "answer": "au",
+          "options": [
+            "au",
+            "du",
+            "le"
+          ],
+          "why": "u77-l4-n1"
+        },
+        {
+          "id": "u77-l4-g2",
+          "prompt": "Basile est hostile ___ ce projet.",
+          "en": "Basile is opposed to this plan.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "why": "u77-l4-n1"
+        },
+        {
+          "id": "u77-l4-g3",
+          "prompt": "Olive est d'avis que le vote ___ être obligatoire.",
+          "en": "Olive thinks voting should be compulsory.",
+          "answer": "devrait",
+          "options": [
+            "devrait",
+            "devrais",
+            "devoir"
+          ],
+          "why": "u77-l4-n1"
+        },
+        {
+          "id": "u77-l4-g4",
+          "prompt": "Je pense que le droit de vote ___ essentiel.",
+          "en": "I think the right to vote is essential.",
+          "answer": "est",
+          "options": [
+            "est",
+            "soit",
+            "être"
+          ],
+          "why": "u77-l4-n2"
+        },
+        {
+          "id": "u77-l4-g5",
+          "prompt": "Hugo ne pense pas que ce ___ une bonne idée.",
+          "en": "Hugo doesn't think it's a good idea.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "être"
+          ],
+          "why": "u77-l4-n2"
+        },
+        {
+          "id": "u77-l4-g6",
+          "prompt": "Je doute que tout le monde ___ d'accord.",
+          "en": "I doubt everyone agrees.",
+          "answer": "soit",
+          "options": [
+            "soit",
+            "est",
+            "être"
+          ],
+          "why": "u77-l4-n2"
+        },
+        {
+          "id": "u77-l4-g7",
+          "prompt": "Tous les citoyens ont le droit ___ voter.",
+          "en": "All citizens have the right to vote.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "why": "u77-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u77-l4-v1",
+          "kind": "scale",
+          "title": "From for to against",
+          "from": "completely for",
+          "to": "completely against",
+          "caption": "How strongly you hold a position.",
+          "items": [
+            {
+              "fr": "J'y suis tout à fait favorable.",
+              "en": "I'm entirely in favour of it."
+            },
+            {
+              "fr": "Je suis plutôt pour.",
+              "en": "I'm rather for it."
+            },
+            {
+              "fr": "Je n'ai pas d'avis.",
+              "en": "I have no opinion."
+            },
+            {
+              "fr": "Je suis plutôt contre.",
+              "en": "I'm rather against it."
+            },
+            {
+              "fr": "J'y suis tout à fait hostile.",
+              "en": "I'm completely against it."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u77-l4-r1",
+          "kind": "culture",
+          "title": "Liberté, Égalité, Fraternité",
+          "source": "Written for the course",
+          "intro": "Where does the motto on every town hall come from, and when did all French adults get the vote?",
+          "lines": [
+            {
+              "fr": "La devise « Liberté, Égalité, Fraternité » est née pendant la Révolution française.",
+              "en": "The motto \"Liberty, Equality, Fraternity\" was born during the French Revolution."
+            },
+            {
+              "fr": "Aujourd'hui, elle est écrite dans la Constitution, et on la lit sur la façade de nombreuses mairies et écoles.",
+              "en": "Today it is written in the Constitution, and you can read it on the front of many town halls and schools."
+            },
+            {
+              "fr": "En 1789, la Déclaration des droits de l'homme et du citoyen affirme : « Les hommes naissent et demeurent libres et égaux en droits. »",
+              "en": "In 1789, the Declaration of the Rights of Man and of the Citizen states: \"Men are born and remain free and equal in rights.\""
+            },
+            {
+              "fr": "Pourtant, pendant longtemps, la moitié des adultes n'a pas eu le droit de vote : les femmes l'obtiennent seulement en 1944, et votent pour la première fois en 1945.",
+              "en": "And yet for a long time half the adults did not have the right to vote: women only won it in 1944, and voted for the first time in 1945."
+            },
+            {
+              "fr": "En 1905, une loi sépare les Églises et l'État : c'est la base de la laïcité.",
+              "en": "In 1905, a law separated the Churches and the State: it is the basis of secularism."
+            },
+            {
+              "fr": "Enfin, en 1974, l'âge du droit de vote passe de vingt et un à dix-huit ans.",
+              "en": "Finally, in 1974, the voting age went down from twenty-one to eighteen."
+            }
+          ],
+          "questions": [
+            {
+              "q": "When was the motto born?",
+              "options": [
+                "During the French Revolution",
+                "In 1905",
+                "In 1974"
+              ],
+              "answer": "During the French Revolution"
+            },
+            {
+              "q": "When did women in France vote for the first time?",
+              "options": [
+                "1945",
+                "1789",
+                "1905"
+              ],
+              "answer": "1945"
+            },
+            {
+              "q": "What happened in 1974?",
+              "options": [
+                "The voting age went down to 18",
+                "Women won the vote",
+                "The Churches and the State were separated"
+              ],
+              "answer": "The voting age went down to 18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u77-l5",
+      "title": "How France votes",
+      "goal": "I can read an article about the French electoral system and name the main elections.",
+      "notes": [
+        {
+          "id": "u77-l5-n1",
+          "title": "Election names: la présidentielle, les législatives",
+          "body": "In everyday French, the word *élection* is often dropped and the adjective becomes a noun. It keeps the gender of *élection*, feminine: **la présidentielle**, **les législatives**, **les municipales**, **les européennes**.",
+          "examples": [
+            {
+              "fr": "La présidentielle est le scrutin le plus suivi.",
+              "en": "The presidential election is the most closely followed vote."
+            },
+            {
+              "fr": "Les législatives ont lieu en général juste après la présidentielle.",
+              "en": "The general election usually takes place just after the presidential election."
+            },
+            {
+              "fr": "Aux municipales, on élit le conseil municipal, qui choisit le maire.",
+              "en": "In the local elections, people elect the town council, which chooses the mayor."
+            }
+          ]
+        },
+        {
+          "id": "u77-l5-n2",
+          "title": "Direct or indirect",
+          "body": "**Au suffrage direct**: the citizens vote for the person themselves. **Au suffrage indirect**: they vote for people who then choose. With the passive, *par* says who votes: *le maire est élu par le conseil municipal*.",
+          "examples": [
+            {
+              "fr": "Depuis 1962, le Président est élu au suffrage universel direct.",
+              "en": "Since 1962, the President has been elected by direct universal suffrage."
+            },
+            {
+              "fr": "Les sénateurs sont élus au suffrage indirect par les grands électeurs.",
+              "en": "Senators are elected by indirect suffrage, by the electoral college."
+            },
+            {
+              "fr": "Le maire est élu par le conseil municipal.",
+              "en": "The mayor is elected by the town council."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u77-l5-w1",
+          "fr": "le scrutin",
+          "en": "vote, poll, election",
+          "tip": "A formal word: le jour du scrutin = polling day."
+        },
+        {
+          "id": "u77-l5-w2",
+          "fr": "le suffrage direct",
+          "en": "direct suffrage, direct vote"
+        },
+        {
+          "id": "u77-l5-w3",
+          "fr": "le grand électeur / la grande électrice",
+          "en": "member of the electoral college (for the Senate)",
+          "tip": "Mostly local councillors."
+        },
+        {
+          "id": "u77-l5-w4",
+          "fr": "la présidentielle",
+          "en": "the presidential election"
+        },
+        {
+          "id": "u77-l5-w5",
+          "fr": "les législatives",
+          "en": "the general election (for the National Assembly)",
+          "tip": "Feminine plural."
+        },
+        {
+          "id": "u77-l5-w6",
+          "fr": "les municipales",
+          "en": "the local elections",
+          "tip": "Feminine plural."
+        },
+        {
+          "id": "u77-l5-w7",
+          "fr": "la circonscription",
+          "en": "constituency",
+          "tip": "France has 577, one per député."
+        },
+        {
+          "id": "u77-l5-w8",
+          "fr": "le conseil municipal",
+          "en": "town council"
+        },
+        {
+          "id": "u77-l5-w9",
+          "fr": "le conseiller municipal / la conseillère municipale",
+          "en": "town councillor"
+        },
+        {
+          "id": "u77-l5-w10",
+          "fr": "le / la maire",
+          "en": "mayor",
+          "tip": "Madame la maire or Madame le maire: both are heard."
+        },
+        {
+          "id": "u77-l5-w11",
+          "fr": "l'élu / l'élue",
+          "en": "elected official",
+          "tip": "From élire. Les élus locaux = local councillors."
+        },
+        {
+          "id": "u77-l5-w12",
+          "fr": "le référendum",
+          "en": "referendum"
+        },
+        {
+          "id": "u77-l5-w13",
+          "fr": "le dépouillement",
+          "en": "the count (of votes)",
+          "tip": "From dépouiller, to go through."
+        },
+        {
+          "id": "u77-l5-w14",
+          "fr": "le taux de participation",
+          "en": "turnout",
+          "tip": "The opposite: le taux d'abstention."
+        },
+        {
+          "id": "u77-l5-w15",
+          "fr": "le vote blanc",
+          "en": "blank vote",
+          "tip": "An empty envelope or a blank sheet."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u77-l5-s1",
+          "fr": "En France, les élections ont toujours lieu le dimanche.",
+          "en": "In France, elections always take place on a Sunday."
+        },
+        {
+          "id": "u77-l5-s2",
+          "fr": "La présidentielle est le scrutin le plus suivi.",
+          "en": "The presidential election is the most closely followed vote.",
+          "note": "u77-l5-n1"
+        },
+        {
+          "id": "u77-l5-s3",
+          "fr": "Depuis 1962, le Président est élu au suffrage universel direct.",
+          "en": "Since 1962, the President has been elected by direct universal suffrage.",
+          "note": "u77-l5-n2"
+        },
+        {
+          "id": "u77-l5-s4",
+          "fr": "Les législatives ont lieu en général juste après la présidentielle.",
+          "en": "The general election usually takes place just after the presidential election.",
+          "note": "u77-l5-n1"
+        },
+        {
+          "id": "u77-l5-s5",
+          "fr": "Chaque circonscription élit un député pour cinq ans.",
+          "en": "Each constituency elects one MP for five years."
+        },
+        {
+          "id": "u77-l5-s6",
+          "fr": "Les sénateurs sont élus au suffrage indirect par les grands électeurs.",
+          "en": "Senators are elected by indirect suffrage, by the electoral college.",
+          "note": "u77-l5-n2"
+        },
+        {
+          "id": "u77-l5-s7",
+          "fr": "Aux municipales, on élit le conseil municipal, qui choisit le maire.",
+          "en": "In the local elections, people elect the town council, which chooses the mayor.",
+          "note": "u77-l5-n1"
+        },
+        {
+          "id": "u77-l5-s8",
+          "fr": "Au conseil municipal, chaque conseiller municipal a une voix.",
+          "en": "On the town council, each councillor has one vote."
+        },
+        {
+          "id": "u77-l5-s9",
+          "fr": "Le dépouillement est public : tout le monde peut y assister.",
+          "en": "The count is public: anyone can watch it."
+        },
+        {
+          "id": "u77-l5-s10",
+          "fr": "Le taux de participation a baissé par rapport aux dernières élections.",
+          "en": "Turnout has fallen compared with the last election."
+        },
+        {
+          "id": "u77-l5-s11",
+          "fr": "Les votes blancs sont comptés à part.",
+          "en": "Blank votes are counted separately."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u77-l5-g1",
+          "prompt": "Le Président est élu au suffrage universel ___.",
+          "en": "The President is elected by direct universal suffrage.",
+          "answer": "direct",
+          "options": [
+            "direct",
+            "directe",
+            "directs"
+          ],
+          "why": "u77-l5-n2"
+        },
+        {
+          "id": "u77-l5-g2",
+          "prompt": "Les sénateurs sont élus au suffrage ___ par les grands électeurs.",
+          "en": "Senators are elected by indirect suffrage.",
+          "answer": "indirect",
+          "options": [
+            "indirect",
+            "indirecte",
+            "indirects"
+          ],
+          "why": "u77-l5-n2"
+        },
+        {
+          "id": "u77-l5-g3",
+          "prompt": "Le maire est élu ___ le conseil municipal.",
+          "en": "The mayor is elected by the town council.",
+          "answer": "par",
+          "options": [
+            "par",
+            "à",
+            "en"
+          ],
+          "why": "u77-l5-n2"
+        },
+        {
+          "id": "u77-l5-g4",
+          "prompt": "Les ___ ont lieu en général après la présidentielle.",
+          "en": "The general election usually takes place after the presidential election.",
+          "answer": "législatives",
+          "options": [
+            "législatives",
+            "législatifs",
+            "législative"
+          ],
+          "why": "u77-l5-n1"
+        },
+        {
+          "id": "u77-l5-g5",
+          "prompt": "Aux ___, on élit le conseil municipal.",
+          "en": "In the local elections, people elect the town council.",
+          "answer": "municipales",
+          "options": [
+            "municipales",
+            "municipaux",
+            "municipale"
+          ],
+          "why": "u77-l5-n1"
+        },
+        {
+          "id": "u77-l5-g6",
+          "prompt": "La ___ est le scrutin le plus suivi.",
+          "en": "The presidential election is the most closely followed vote.",
+          "answer": "présidentielle",
+          "options": [
+            "présidentielle",
+            "présidentiel",
+            "présidentielles"
+          ],
+          "why": "u77-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u77-l5-v1",
+          "kind": "table",
+          "title": "The institutions at a glance",
+          "caption": "Who sits where, how they get there, and for how long.",
+          "head": [
+            "Institution",
+            "Qui ?",
+            "Comment ?",
+            "Mandat"
+          ],
+          "rows": [
+            [
+              "le Président de la République",
+              "une personne",
+              "suffrage universel direct, deux tours",
+              "5 ans"
+            ],
+            [
+              "l'Assemblée nationale",
+              "577 députés",
+              "suffrage direct, deux tours",
+              "5 ans"
+            ],
+            [
+              "le Sénat",
+              "348 sénateurs",
+              "suffrage indirect : les grands électeurs",
+              "6 ans"
+            ],
+            [
+              "le gouvernement",
+              "le Premier ministre et les ministres",
+              "nommés par le Président",
+              "—"
+            ],
+            [
+              "le conseil municipal",
+              "les conseillers municipaux",
+              "élus par les habitants ; ils choisissent le maire",
+              "6 ans"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u77-l5-r1",
+          "kind": "culture",
+          "title": "Comment vote la France",
+          "source": "Written for the course",
+          "intro": "Plume wrote this guide for L'Écho de Vallonsec before the local elections, for readers who are voting for the first time. Who is elected directly, and who is not?",
+          "lines": [
+            {
+              "fr": "En France, on vote le dimanche, dans un bureau de vote souvent installé dans une école ou à la mairie.",
+              "en": "In France, people vote on Sunday, at a polling station often set up in a school or the town hall."
+            },
+            {
+              "fr": "Le vote n'est pas obligatoire, mais c'est un droit pour tous les citoyens français de dix-huit ans et plus, inscrits sur les listes électorales.",
+              "en": "Voting is not compulsory, but it is a right for all French citizens aged eighteen and over who are on the electoral roll."
+            },
+            {
+              "fr": "Le scrutin le plus suivi est la présidentielle. Depuis 1962, le Président de la République est élu au suffrage universel direct, et depuis 2002, pour cinq ans.",
+              "en": "The most closely followed vote is the presidential election. Since 1962, the President of the Republic has been elected by direct universal suffrage, and since 2002, for five years."
+            },
+            {
+              "fr": "Il ne peut pas faire plus de deux mandats de suite.",
+              "en": "He or she cannot serve more than two terms in a row."
+            },
+            {
+              "fr": "Le vote se fait en deux tours. Si un candidat obtient la majorité absolue au premier tour, il est élu.",
+              "en": "The vote takes place in two rounds. If a candidate wins an absolute majority in the first round, they are elected."
+            },
+            {
+              "fr": "Sinon, les deux candidats arrivés en tête se retrouvent au second tour, deux semaines plus tard.",
+              "en": "Otherwise, the two leading candidates meet again in the second round, two weeks later."
+            },
+            {
+              "fr": "Les législatives ont lieu en général juste après la présidentielle. Dans chacune des 577 circonscriptions, les électeurs choisissent leur député pour cinq ans, eux aussi en deux tours.",
+              "en": "The general election usually takes place just after the presidential election. In each of the 577 constituencies, voters choose their MP for five years, also in two rounds."
+            },
+            {
+              "fr": "Les sénateurs, eux, ne sont pas élus directement par les citoyens. Ils sont élus au suffrage indirect par les grands électeurs, pour la plupart des élus locaux.",
+              "en": "Senators, on the other hand, are not elected directly by citizens. They are elected by indirect suffrage by the electoral college, most of whom are local councillors."
+            },
+            {
+              "fr": "Le Sénat est renouvelé par moitié tous les trois ans.",
+              "en": "Half of the Senate is renewed every three years."
+            },
+            {
+              "fr": "Tous les six ans, les municipales permettent d'élire le conseil municipal, qui choisit ensuite le maire. Le maire est souvent l'élu que les Français connaissent le mieux.",
+              "en": "Every six years, the local elections choose the town council, which then chooses the mayor. The mayor is often the elected official French people know best."
+            },
+            {
+              "fr": "Le Président peut aussi poser une question directement aux citoyens par un référendum. En 2005, par exemple, les Français ont dit non à un projet de Constitution européenne.",
+              "en": "The President can also put a question directly to citizens in a referendum. In 2005, for example, the French said no to a draft European Constitution."
+            },
+            {
+              "fr": "Le soir du scrutin, à vingt heures, les premières estimations apparaissent à la télévision.",
+              "en": "On the evening of the vote, at eight o'clock, the first estimates appear on television."
+            },
+            {
+              "fr": "Dans chaque bureau, le dépouillement est public : n'importe quel électeur peut y assister.",
+              "en": "In each polling station, the count is public: any voter can watch."
+            },
+            {
+              "fr": "On calcule le taux de participation, et les votes blancs sont comptés à part.",
+              "en": "Turnout is calculated, and blank votes are counted separately."
+            },
+            {
+              "fr": "Alors, dimanche, n'oubliez pas : votre voix compte !",
+              "en": "So on Sunday, don't forget: your vote counts!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "For how long is the President elected?",
+              "options": [
+                "Five years",
+                "Six years",
+                "Seven years"
+              ],
+              "answer": "Five years"
+            },
+            {
+              "q": "Who chooses the mayor?",
+              "options": [
+                "The town council",
+                "All the town's voters directly",
+                "The President"
+              ],
+              "answer": "The town council"
+            },
+            {
+              "q": "How are senators elected?",
+              "options": [
+                "By the electoral college, mostly local councillors",
+                "Directly by all citizens",
+                "By the National Assembly"
+              ],
+              "answer": "By the electoral college, mostly local councillors"
+            },
+            {
+              "q": "What happens at eight o'clock on election night?",
+              "options": [
+                "The first estimates appear on TV",
+                "The polling stations open",
+                "The second round starts"
+              ],
+              "answer": "The first estimates appear on TV"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

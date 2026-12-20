@@ -1,0 +1,1869 @@
+{
+  "id": "u79",
+  "number": 79,
+  "title": "The francophone world",
+  "summary": "Travel the French-speaking world: Québec's words and accent, Belgian and Swiss numbers, French alongside other languages in Africa, the history and Creole of the Caribbean, and what 320 million speakers share.",
+  "canDo": [
+    "I can understand common words and familiar questions from Québec French.",
+    "I can understand Belgian and Swiss numbers and words, and say where each language is spoken.",
+    "I can talk about the place of French in Africa and the Caribbean, and some of their own words.",
+    "I can read and talk about the francophone world with rounded figures."
+  ],
+  "lessons": [
+    {
+      "id": "u79-l1",
+      "title": "Québec",
+      "goal": "I can understand everyday Québec French: its words, its meals and its familiar questions.",
+      "notes": [
+        {
+          "id": "u79-l1-n1",
+          "title": "Same language, other words",
+          "body": "Québec French has the same grammar as French from France, but some words differ. Québec also avoids English words: you say **la fin de semaine**, not *le week-end*, and stop signs say *ARRÊT*. Meals shift too: **le déjeuner** is breakfast, **le dîner** lunch, **le souper** dinner. Belgium and Switzerland use the same three words.",
+          "examples": [
+            {
+              "fr": "Au Québec, on prend souvent le souper vers dix-huit heures.",
+              "en": "In Québec, people often have dinner around six in the evening."
+            },
+            {
+              "fr": "Qu'est-ce que tu fais en fin de semaine ?",
+              "en": "What are you doing at the weekend?"
+            },
+            {
+              "fr": "Samedi, on va magasiner au centre-ville.",
+              "en": "On Saturday, we're going shopping downtown."
+            }
+          ]
+        },
+        {
+          "id": "u79-l1-n2",
+          "title": "Questions with -tu",
+          "body": "In familiar Québec speech, a little **-tu** after the verb turns a sentence into a yes/no question, whoever you're talking about: *c'est-tu loin ?* (is it far?). It is only spoken and informal; in writing, use *est-ce que*.",
+          "examples": [
+            {
+              "fr": "Tu veux-tu un café ?",
+              "en": "Do you want a coffee?"
+            },
+            {
+              "fr": "C'est-tu ton char, le rouge, là-bas ?",
+              "en": "Is that your car, the red one over there?"
+            },
+            {
+              "fr": "Ça te plaît-tu, Montréal ?",
+              "en": "Do you like Montréal?"
+            }
+          ]
+        },
+        {
+          "id": "u79-l1-n3",
+          "title": "The Québec accent: tu sounds like tsu",
+          "body": "In Québec, **t** and **d** before the sounds *i* and *u* are said with a little hiss: *tu* sounds like [tsy], *dire* like [dziʁ], *petit* like [ptsi]. Vowels are also often longer than in Paris. Once you know this, the accent is much easier to follow.",
+          "examples": [
+            {
+              "fr": "Tu es déjà allée au Québec ?",
+              "en": "Have you ever been to Québec? (said [tsy])"
+            },
+            {
+              "fr": "Il fait moins vingt : mets ta tuque !",
+              "en": "It's minus twenty: put your woolly hat on! (moins vingt, tuque: [tsyk])"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u79-l1-w1",
+          "fr": "le Québécois / la Québécoise",
+          "en": "Québecer, person from Québec",
+          "tip": "Capital letter for the people; québécois(e) for the adjective."
+        },
+        {
+          "id": "u79-l1-w2",
+          "fr": "le dépanneur",
+          "en": "corner shop, convenience store (Québec)",
+          "tip": "Short form: le dép. Open late."
+        },
+        {
+          "id": "u79-l1-w3",
+          "fr": "magasiner",
+          "en": "to go shopping (Québec)",
+          "tip": "In France: faire les magasins."
+        },
+        {
+          "id": "u79-l1-w4",
+          "fr": "la fin de semaine",
+          "en": "weekend (Québec)",
+          "tip": "En fin de semaine = at the weekend."
+        },
+        {
+          "id": "u79-l1-w5",
+          "fr": "le char",
+          "en": "car (Québec, familiar)",
+          "tip": "In France, un char is a tank or a carnival float."
+        },
+        {
+          "id": "u79-l1-w6",
+          "fr": "le chum",
+          "en": "boyfriend; mate (Québec, familiar)",
+          "tip": "Said [tʃɔm]."
+        },
+        {
+          "id": "u79-l1-w7",
+          "fr": "la blonde",
+          "en": "girlfriend (Québec, familiar)",
+          "tip": "Whatever the colour of her hair!"
+        },
+        {
+          "id": "u79-l1-w8",
+          "fr": "le souper",
+          "en": "dinner, evening meal (Québec, Belgium, Switzerland)"
+        },
+        {
+          "id": "u79-l1-w9",
+          "fr": "la tuque",
+          "en": "woolly hat, beanie (Québec)"
+        },
+        {
+          "id": "u79-l1-w10",
+          "fr": "c'est plate",
+          "en": "it's boring (Québec, familiar)",
+          "tip": "The final t is pronounced: [plat]."
+        },
+        {
+          "id": "u79-l1-w11",
+          "fr": "le sirop d'érable",
+          "en": "maple syrup"
+        },
+        {
+          "id": "u79-l1-w12",
+          "fr": "la cabane à sucre",
+          "en": "sugar shack",
+          "tip": "Where maple sap becomes syrup, in spring."
+        },
+        {
+          "id": "u79-l1-w13",
+          "fr": "la poutine",
+          "en": "poutine (chips with cheese curds and gravy)"
+        },
+        {
+          "id": "u79-l1-w14",
+          "fr": "l'anglicisme",
+          "en": "anglicism, English word used in French",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u79-l1-w15",
+          "fr": "présentement",
+          "en": "at present, currently",
+          "tip": "Very common in Québec; in France you hear actuellement."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u79-l1-s1",
+          "fr": "À Montréal, Léa achète son lait au dépanneur du coin.",
+          "en": "In Montréal, Léa buys her milk at the corner shop.",
+          "note": "u79-l1-n1"
+        },
+        {
+          "id": "u79-l1-s2",
+          "fr": "Samedi, on va magasiner au centre-ville.",
+          "en": "On Saturday, we're going shopping downtown.",
+          "note": "u79-l1-n1"
+        },
+        {
+          "id": "u79-l1-s3",
+          "fr": "Qu'est-ce que tu fais en fin de semaine ?",
+          "en": "What are you doing at the weekend?",
+          "note": "u79-l1-n1"
+        },
+        {
+          "id": "u79-l1-s4",
+          "fr": "Au Québec, on prend souvent le souper vers dix-huit heures.",
+          "en": "In Québec, people often have dinner around six in the evening.",
+          "note": "u79-l1-n1"
+        },
+        {
+          "id": "u79-l1-s5",
+          "fr": "Il pleut toute la fin de semaine, c'est plate !",
+          "en": "It's raining all weekend, it's so boring!",
+          "note": "u79-l1-n1"
+        },
+        {
+          "id": "u79-l1-s6",
+          "fr": "Au Québec, on évite les anglicismes : les panneaux disent « arrêt » et non « stop ».",
+          "en": "In Québec, people avoid anglicisms: the signs say \"arrêt\", not \"stop\".",
+          "note": "u79-l1-n1"
+        },
+        {
+          "id": "u79-l1-s7",
+          "fr": "Tu veux-tu un café ?",
+          "en": "Do you want a coffee?",
+          "note": "u79-l1-n2"
+        },
+        {
+          "id": "u79-l1-s8",
+          "fr": "C'est-tu ton char, le rouge, là-bas ?",
+          "en": "Is that your car, the red one over there?",
+          "note": "u79-l1-n2"
+        },
+        {
+          "id": "u79-l1-s9",
+          "fr": "Il fait moins vingt : mets ta tuque !",
+          "en": "It's minus twenty: put your woolly hat on!",
+          "note": "u79-l1-n3"
+        },
+        {
+          "id": "u79-l1-s10",
+          "fr": "Le chum d'Émilie nous emmène à la cabane à sucre dimanche.",
+          "en": "Émilie's boyfriend is taking us to the sugar shack on Sunday."
+        },
+        {
+          "id": "u79-l1-s11",
+          "fr": "Le Québec produit plus des deux tiers du sirop d'érable du monde.",
+          "en": "Québec produces more than two thirds of the world's maple syrup."
+        },
+        {
+          "id": "u79-l1-s12",
+          "fr": "La poutine, ce sont des frites avec du fromage en grains et une sauce brune.",
+          "en": "Poutine is chips with cheese curds and brown gravy."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u79-l1-g1",
+          "prompt": "Au Québec, on prend souvent le ___ vers dix-huit heures.",
+          "en": "In Québec, people often have dinner around six.",
+          "answer": "souper",
+          "options": [
+            "souper",
+            "soupé",
+            "soupe"
+          ],
+          "why": "u79-l1-n1"
+        },
+        {
+          "id": "u79-l1-g2",
+          "prompt": "Samedi, on va ___ au centre-ville.",
+          "en": "On Saturday, we're going shopping downtown.",
+          "answer": "magasiner",
+          "options": [
+            "magasiner",
+            "magasine",
+            "magasin"
+          ],
+          "why": "u79-l1-n1"
+        },
+        {
+          "id": "u79-l1-g3",
+          "prompt": "Léa achète son lait au ___ du coin.",
+          "en": "Léa buys her milk at the corner shop.",
+          "answer": "dépanneur",
+          "options": [
+            "dépanneur",
+            "dépanneuse",
+            "dépanner"
+          ],
+          "why": "u79-l1-n1"
+        },
+        {
+          "id": "u79-l1-g4",
+          "prompt": "Il pleut toute la fin de ___, c'est plate !",
+          "en": "It's raining all weekend, it's so boring!",
+          "answer": "semaine",
+          "options": [
+            "semaine",
+            "semaines",
+            "week"
+          ],
+          "why": "u79-l1-n1"
+        },
+        {
+          "id": "u79-l1-g5",
+          "prompt": "Tu veux-___ un café ?",
+          "en": "Do you want a coffee? (familiar Québec French)",
+          "answer": "tu",
+          "options": [
+            "tu",
+            "toi",
+            "te"
+          ],
+          "why": "u79-l1-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u79-l1-v1",
+          "kind": "table",
+          "title": "Three meals, two systems",
+          "caption": "The older names for meals live on in Québec, Belgium and Switzerland.",
+          "head": [
+            "",
+            "En France",
+            "Au Québec, en Belgique, en Suisse"
+          ],
+          "rows": [
+            [
+              "le matin",
+              "le petit-déjeuner",
+              "le déjeuner"
+            ],
+            [
+              "à midi",
+              "le déjeuner",
+              "le dîner"
+            ],
+            [
+              "le soir",
+              "le dîner",
+              "le souper"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u79-l1-r1",
+          "kind": "dialogue",
+          "title": "Une fin de semaine à Montréal",
+          "source": "Written for the course",
+          "intro": "In March, Léa spends a long weekend in Montréal with her friend Émilie, who grew up there. Every conversation brings a new surprise.",
+          "lines": [
+            {
+              "fr": "Pis, Léa, ta première fin de semaine à Montréal, ça te plaît-tu ?",
+              "en": "So, Léa, your first weekend in Montréal, are you enjoying it?",
+              "who": "Émilie"
+            },
+            {
+              "fr": "J'adore ! Mais je ne comprends pas tout. Ce matin, ton voisin m'a envoyée au « dépanneur ».",
+              "en": "I love it! But I don't understand everything. This morning your neighbour sent me to the \"dépanneur\".",
+              "who": "Léa"
+            },
+            {
+              "fr": "Le dépanneur, c'est la petite épicerie du coin. Elle est ouverte tard le soir.",
+              "en": "The dépanneur is the little corner shop. It's open late at night.",
+              "who": "Émilie"
+            },
+            {
+              "fr": "Ah, c'est pour ça qu'on y vendait du lait et des journaux ! Et ce soir, on dîne où ?",
+              "en": "Ah, that's why they sold milk and papers there! And tonight, where are we having dinner?",
+              "who": "Léa"
+            },
+            {
+              "fr": "Ce soir, on ne dîne pas, on soupe ! Ici, le dîner, c'est à midi.",
+              "en": "Tonight we're not having dîner, we're having souper! Here, dîner is at lunchtime.",
+              "who": "Émilie"
+            },
+            {
+              "fr": "D'accord… Alors demain matin, on prend le petit-déjeuner ensemble ?",
+              "en": "OK… So tomorrow morning, we'll have breakfast together?",
+              "who": "Léa"
+            },
+            {
+              "fr": "On déjeune ensemble, oui ! Après, on pourrait aller magasiner rue Sainte-Catherine.",
+              "en": "We'll have déjeuner together, yes! Afterwards, we could go shopping on rue Sainte-Catherine.",
+              "who": "Émilie"
+            },
+            {
+              "fr": "Avec plaisir. Je dois m'acheter un bonnet, il fait moins dix !",
+              "en": "With pleasure. I need to buy myself a woolly hat, it's minus ten!",
+              "who": "Léa"
+            },
+            {
+              "fr": "Une tuque, tu veux dire ! Et dimanche, mon chum nous emmène à la cabane à sucre.",
+              "en": "A tuque, you mean! And on Sunday, my boyfriend is taking us to the sugar shack.",
+              "who": "Émilie"
+            },
+            {
+              "fr": "Ton chum, c'est ton copain ? Et qu'est-ce qu'on mange, là-bas ?",
+              "en": "Your chum is your boyfriend? And what do you eat there?",
+              "who": "Léa"
+            },
+            {
+              "fr": "Des œufs, des fèves au lard, du jambon… avec du sirop d'érable sur tout !",
+              "en": "Eggs, baked beans, ham… with maple syrup on everything!",
+              "who": "Émilie"
+            },
+            {
+              "fr": "Sur tout ? Même sur le jambon ?",
+              "en": "On everything? Even on the ham?",
+              "who": "Léa"
+            },
+            {
+              "fr": "Même sur le jambon. Tu vas voir, c'est écœurant !",
+              "en": "Even on the ham. You'll see, it's écœurant!",
+              "who": "Émilie"
+            },
+            {
+              "fr": "Écœurant ? Ça ne donne pas très envie…",
+              "en": "Écœurant? That doesn't sound very tempting…",
+              "who": "Léa"
+            },
+            {
+              "fr": "Mais non ! Ici, « écœurant », ça veut dire génial !",
+              "en": "No! Here, \"écœurant\" means great!",
+              "who": "Émilie"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is a dépanneur?",
+              "options": [
+                "A small corner shop open late",
+                "A car mechanic",
+                "A restaurant"
+              ],
+              "answer": "A small corner shop open late"
+            },
+            {
+              "q": "When do people have dîner in Québec?",
+              "options": [
+                "At lunchtime",
+                "In the morning",
+                "In the evening"
+              ],
+              "answer": "At lunchtime"
+            },
+            {
+              "q": "What does écœurant mean in familiar Québec French?",
+              "options": [
+                "Great",
+                "Disgusting",
+                "Boring"
+              ],
+              "answer": "Great"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u79-l2",
+      "title": "Belgium and Switzerland",
+      "goal": "I can understand Belgian and Swiss numbers and words, and say where each language is spoken.",
+      "notes": [
+        {
+          "id": "u79-l2-n1",
+          "title": "Septante, huitante, nonante",
+          "body": "Belgium and Switzerland count more simply than France: **septante** (70) and **nonante** (90). In some Swiss cantons, like Vaud, Valais and Fribourg, you also hear **huitante** (80); Belgium keeps *quatre-vingts*. They work like *soixante*: *septante et un*, *septante-deux*.",
+          "examples": [
+            {
+              "fr": "Ça fait septante-cinq euros, s'il vous plaît.",
+              "en": "That's seventy-five euros, please."
+            },
+            {
+              "fr": "La grand-mère de Capucine vient de fêter ses nonante ans à Genève.",
+              "en": "Capucine's grandmother has just celebrated her ninetieth birthday in Geneva."
+            },
+            {
+              "fr": "À Lausanne, on entend souvent huitante au lieu de quatre-vingts.",
+              "en": "In Lausanne, you often hear huitante instead of quatre-vingts."
+            }
+          ]
+        },
+        {
+          "id": "u79-l2-n2",
+          "title": "Belgian habits: une fois, s'il vous plaît",
+          "body": "In Belgium, **une fois** at the end of a request makes it friendlier, a bit like *just*: *viens une fois ici*. It comes from Dutch. Belgians also say **s'il vous plaît** when handing you something, where the French say *voilà*. **À tantôt** means *see you later*.",
+          "examples": [
+            {
+              "fr": "Viens une fois ici, je vais te montrer quelque chose.",
+              "en": "Just come here, I'm going to show you something."
+            },
+            {
+              "fr": "Voici votre café, s'il vous plaît.",
+              "en": "Here's your coffee."
+            },
+            {
+              "fr": "Allez, à tantôt !",
+              "en": "Right, see you later!"
+            }
+          ]
+        },
+        {
+          "id": "u79-l2-n3",
+          "title": "Several languages, one country: en, à",
+          "body": "Belgium has three official languages: Dutch (**le néerlandais**), French and German. Switzerland has four national languages: German, French, Italian and Romansh. Use **en** with feminine regions (*en Wallonie*, *en Flandre*, *en Suisse romande*) and **à** with cities (*à Bruxelles*, *à Genève*).",
+          "examples": [
+            {
+              "fr": "Les Belges parlent néerlandais en Flandre et français en Wallonie.",
+              "en": "Belgians speak Dutch in Flanders and French in Wallonia."
+            },
+            {
+              "fr": "Bruxelles est officiellement bilingue : français et néerlandais.",
+              "en": "Brussels is officially bilingual: French and Dutch."
+            },
+            {
+              "fr": "Genève et Lausanne sont en Suisse romande.",
+              "en": "Geneva and Lausanne are in French-speaking Switzerland."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u79-l2-w1",
+          "fr": "septante",
+          "en": "seventy (Belgium, Switzerland)",
+          "tip": "Septante et un, septante-deux…"
+        },
+        {
+          "id": "u79-l2-w2",
+          "fr": "nonante",
+          "en": "ninety (Belgium, Switzerland)"
+        },
+        {
+          "id": "u79-l2-w3",
+          "fr": "huitante",
+          "en": "eighty (some Swiss cantons)",
+          "tip": "Belgium says quatre-vingts."
+        },
+        {
+          "id": "u79-l2-w4",
+          "fr": "le / la Belge",
+          "en": "Belgian (person)",
+          "tip": "Capital letter for the people; belge for the adjective."
+        },
+        {
+          "id": "u79-l2-w5",
+          "fr": "la Wallonie",
+          "en": "Wallonia (French-speaking southern Belgium)"
+        },
+        {
+          "id": "u79-l2-w6",
+          "fr": "la Flandre",
+          "en": "Flanders (Dutch-speaking northern Belgium)"
+        },
+        {
+          "id": "u79-l2-w7",
+          "fr": "la Suisse romande",
+          "en": "French-speaking Switzerland",
+          "tip": "Its people are les Romands."
+        },
+        {
+          "id": "u79-l2-w8",
+          "fr": "le néerlandais",
+          "en": "Dutch (language)"
+        },
+        {
+          "id": "u79-l2-w9",
+          "fr": "le GSM",
+          "en": "mobile phone (Belgium)",
+          "tip": "Said letter by letter: [ʒe.ɛs.ɛm]."
+        },
+        {
+          "id": "u79-l2-w10",
+          "fr": "le natel",
+          "en": "mobile phone (Switzerland)"
+        },
+        {
+          "id": "u79-l2-w11",
+          "fr": "la drache",
+          "en": "downpour (Belgium)",
+          "tip": "Il drache = it's pouring."
+        },
+        {
+          "id": "u79-l2-w12",
+          "fr": "le kot",
+          "en": "student room (Belgium)",
+          "tip": "Kotter = to live in a kot."
+        },
+        {
+          "id": "u79-l2-w13",
+          "fr": "le bourgmestre",
+          "en": "mayor (Belgium)",
+          "tip": "In France: le / la maire."
+        },
+        {
+          "id": "u79-l2-w14",
+          "fr": "la votation",
+          "en": "popular vote, referendum (Switzerland)"
+        },
+        {
+          "id": "u79-l2-w15",
+          "fr": "à tantôt",
+          "en": "see you later (Belgium)",
+          "tip": "In France: à tout à l'heure."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u79-l2-s1",
+          "fr": "Ça fait septante-cinq euros, s'il vous plaît.",
+          "en": "That's seventy-five euros, please.",
+          "note": "u79-l2-n1"
+        },
+        {
+          "id": "u79-l2-s2",
+          "fr": "La grand-mère de Capucine vient de fêter ses nonante ans à Genève.",
+          "en": "Capucine's grandmother has just celebrated her ninetieth birthday in Geneva.",
+          "note": "u79-l2-n1"
+        },
+        {
+          "id": "u79-l2-s3",
+          "fr": "À Lausanne, on entend souvent huitante au lieu de quatre-vingts.",
+          "en": "In Lausanne, you often hear huitante instead of quatre-vingts.",
+          "note": "u79-l2-n1"
+        },
+        {
+          "id": "u79-l2-s4",
+          "fr": "Viens une fois ici, je vais te montrer quelque chose.",
+          "en": "Just come here, I'm going to show you something.",
+          "note": "u79-l2-n2"
+        },
+        {
+          "id": "u79-l2-s5",
+          "fr": "Voici votre café, s'il vous plaît.",
+          "en": "Here's your coffee.",
+          "note": "u79-l2-n2"
+        },
+        {
+          "id": "u79-l2-s6",
+          "fr": "Allez, à tantôt ! Envoie-moi un message sur mon GSM.",
+          "en": "Right, see you later! Send me a message on my mobile.",
+          "note": "u79-l2-n2"
+        },
+        {
+          "id": "u79-l2-s7",
+          "fr": "Les Belges parlent néerlandais en Flandre et français en Wallonie.",
+          "en": "Belgians speak Dutch in Flanders and French in Wallonia.",
+          "note": "u79-l2-n3"
+        },
+        {
+          "id": "u79-l2-s8",
+          "fr": "Genève et Lausanne sont en Suisse romande.",
+          "en": "Geneva and Lausanne are in French-speaking Switzerland.",
+          "note": "u79-l2-n3"
+        },
+        {
+          "id": "u79-l2-s9",
+          "fr": "En Suisse, les citoyens votent plusieurs fois par an lors des votations.",
+          "en": "In Switzerland, citizens vote several times a year in popular votes."
+        },
+        {
+          "id": "u79-l2-s10",
+          "fr": "Le bourgmestre de Liège a ouvert la nouvelle piscine.",
+          "en": "The mayor of Liège opened the new swimming pool."
+        },
+        {
+          "id": "u79-l2-s11",
+          "fr": "Quelle drache ! Heureusement, j'ai pris mon parapluie.",
+          "en": "What a downpour! Luckily, I brought my umbrella."
+        },
+        {
+          "id": "u79-l2-s12",
+          "fr": "Pendant ses études à Louvain-la-Neuve, mon cousin habitait dans un kot.",
+          "en": "During his studies in Louvain-la-Neuve, my cousin lived in a student room."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u79-l2-g1",
+          "prompt": "Ça fait ___-cinq euros, s'il vous plaît.",
+          "en": "That's seventy-five euros, please. (Belgium)",
+          "answer": "septante",
+          "options": [
+            "septante",
+            "septantes",
+            "septième"
+          ],
+          "why": "u79-l2-n1"
+        },
+        {
+          "id": "u79-l2-g2",
+          "prompt": "La grand-mère de Capucine vient de fêter ses ___ ans.",
+          "en": "Capucine's grandmother has just turned ninety. (Switzerland)",
+          "answer": "nonante",
+          "options": [
+            "nonante",
+            "nonantes",
+            "neuvante"
+          ],
+          "why": "u79-l2-n1"
+        },
+        {
+          "id": "u79-l2-g3",
+          "prompt": "Mon grand-père a septante ___ un ans.",
+          "en": "My grandfather is seventy-one. (Belgium)",
+          "answer": "et",
+          "options": [
+            "et",
+            "de",
+            "à"
+          ],
+          "why": "u79-l2-n1"
+        },
+        {
+          "id": "u79-l2-g4",
+          "prompt": "Viens une ___ ici, je vais te montrer quelque chose.",
+          "en": "Just come here, I'm going to show you something. (Belgium)",
+          "answer": "fois",
+          "options": [
+            "fois",
+            "foi",
+            "foie"
+          ],
+          "why": "u79-l2-n2"
+        },
+        {
+          "id": "u79-l2-g5",
+          "prompt": "Les Belges parlent français ___ Wallonie.",
+          "en": "Belgians speak French in Wallonia.",
+          "answer": "en",
+          "options": [
+            "en",
+            "à",
+            "au"
+          ],
+          "why": "u79-l2-n3"
+        },
+        {
+          "id": "u79-l2-g6",
+          "prompt": "Genève et Lausanne sont ___ Suisse romande.",
+          "en": "Geneva and Lausanne are in French-speaking Switzerland.",
+          "answer": "en",
+          "options": [
+            "en",
+            "à la",
+            "au"
+          ],
+          "why": "u79-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u79-l2-v1",
+          "kind": "table",
+          "title": "Same number, different words",
+          "head": [
+            "",
+            "France",
+            "Belgique",
+            "Suisse romande"
+          ],
+          "rows": [
+            [
+              "70",
+              "soixante-dix",
+              "septante",
+              "septante"
+            ],
+            [
+              "80",
+              "quatre-vingts",
+              "quatre-vingts",
+              "huitante (dans certains cantons)"
+            ],
+            [
+              "90",
+              "quatre-vingt-dix",
+              "nonante",
+              "nonante"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u79-l3",
+      "title": "Africa",
+      "goal": "I can talk about French in Africa: where it is official, which languages live beside it, and some of its own words.",
+      "notes": [
+        {
+          "id": "u79-l3-n1",
+          "title": "Official language, mother tongue",
+          "body": "In many African countries, French is **la langue officielle**: the language of school, the law and the administration. But people's **langue maternelle**, the language they grew up with, is often another one, like Wolof, Lingala or Bambara. Many people are **plurilingues** and switch easily from one to another.",
+          "examples": [
+            {
+              "fr": "Au Sénégal, le français est la langue officielle, mais la plupart des gens parlent aussi wolof.",
+              "en": "In Senegal, French is the official language, but most people also speak Wolof."
+            },
+            {
+              "fr": "La langue maternelle de mon ami Moussa est le bambara, une langue du Mali.",
+              "en": "My friend Moussa's mother tongue is Bambara, a language of Mali."
+            },
+            {
+              "fr": "Au Cameroun, le français cohabite avec l'anglais et des centaines de langues locales.",
+              "en": "In Cameroon, French coexists with English and hundreds of local languages."
+            }
+          ]
+        },
+        {
+          "id": "u79-l3-n2",
+          "title": "New words, French rules",
+          "body": "African French creates words with ordinary French rules. **Cadeauter** is *cadeau* + *-er*, and is conjugated like *parler*. **Essencerie** is *essence* + *-erie*, like *boulangerie*. **S'enjailler**, from English *enjoy*, works like any verb with *se*: *nous nous sommes enjaillés*.",
+          "examples": [
+            {
+              "fr": "Ma tante m'a cadeauté un pagne pour mon anniversaire.",
+              "en": "My aunt gave me a wrap for my birthday."
+            },
+            {
+              "fr": "Arrête-toi à l'essencerie, on n'a presque plus d'essence.",
+              "en": "Stop at the petrol station, we've almost run out of petrol."
+            },
+            {
+              "fr": "Samedi, nous nous sommes bien enjaillés au mariage de mon cousin.",
+              "en": "On Saturday, we had a great time at my cousin's wedding."
+            }
+          ]
+        },
+        {
+          "id": "u79-l3-n3",
+          "title": "Describing a place or a role: où, dont",
+          "body": "To describe a country or a job in one sentence, use **où** for a place and **dont** for *whose* or *of which*: *un artiste dont le rôle est…*.",
+          "examples": [
+            {
+              "fr": "Le griot est un artiste dont le rôle est de garder la mémoire des familles.",
+              "en": "A griot is an artist whose role is to keep the memory of families."
+            },
+            {
+              "fr": "Le Sénégal, où le wolof est très parlé, est un pays francophone.",
+              "en": "Senegal, where Wolof is widely spoken, is a French-speaking country."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u79-l3-w1",
+          "fr": "la langue officielle",
+          "en": "official language"
+        },
+        {
+          "id": "u79-l3-w2",
+          "fr": "la langue maternelle",
+          "en": "mother tongue, first language"
+        },
+        {
+          "id": "u79-l3-w3",
+          "fr": "le locuteur / la locutrice",
+          "en": "speaker (of a language)"
+        },
+        {
+          "id": "u79-l3-w4",
+          "fr": "plurilingue",
+          "en": "multilingual",
+          "tip": "Same form for both genders."
+        },
+        {
+          "id": "u79-l3-w5",
+          "fr": "le wolof",
+          "en": "Wolof (language of Senegal)"
+        },
+        {
+          "id": "u79-l3-w6",
+          "fr": "cohabiter",
+          "en": "to coexist, to live side by side"
+        },
+        {
+          "id": "u79-l3-w7",
+          "fr": "le maquis",
+          "en": "open-air restaurant (Côte d'Ivoire)",
+          "tip": "In France: scrubland, or the wartime Resistance."
+        },
+        {
+          "id": "u79-l3-w8",
+          "fr": "le taxi-brousse",
+          "en": "bush taxi, shared minibus",
+          "tip": "Plural: les taxis-brousse."
+        },
+        {
+          "id": "u79-l3-w9",
+          "fr": "l'essencerie",
+          "en": "petrol station (Senegal)",
+          "tip": "Feminine. In France: la station-service."
+        },
+        {
+          "id": "u79-l3-w10",
+          "fr": "le pagne",
+          "en": "wrap, length of printed cloth"
+        },
+        {
+          "id": "u79-l3-w11",
+          "fr": "le griot",
+          "en": "griot (storyteller, singer and keeper of history)",
+          "tip": "A woman griot is often called une griotte."
+        },
+        {
+          "id": "u79-l3-w12",
+          "fr": "la tontine",
+          "en": "savings club (members take turns to collect the pot)"
+        },
+        {
+          "id": "u79-l3-w13",
+          "fr": "cadeauter",
+          "en": "to give (as a present) (West Africa)",
+          "tip": "Cadeauter quelque chose à quelqu'un."
+        },
+        {
+          "id": "u79-l3-w14",
+          "fr": "s'enjailler",
+          "en": "to have a great time (Côte d'Ivoire)",
+          "tip": "From English enjoy."
+        },
+        {
+          "id": "u79-l3-w15",
+          "fr": "la mégapole",
+          "en": "megacity",
+          "tip": "Kinshasa, Lagos, Le Caire…"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u79-l3-s1",
+          "fr": "Au Sénégal, le français est la langue officielle, mais la plupart des gens parlent aussi wolof.",
+          "en": "In Senegal, French is the official language, but most people also speak Wolof.",
+          "note": "u79-l3-n1"
+        },
+        {
+          "id": "u79-l3-s2",
+          "fr": "La langue maternelle de mon ami Moussa est le bambara, une langue du Mali.",
+          "en": "My friend Moussa's mother tongue is Bambara, a language of Mali.",
+          "note": "u79-l3-n1"
+        },
+        {
+          "id": "u79-l3-s3",
+          "fr": "À Abidjan, beaucoup de jeunes sont plurilingues.",
+          "en": "In Abidjan, many young people are multilingual.",
+          "note": "u79-l3-n1"
+        },
+        {
+          "id": "u79-l3-s4",
+          "fr": "Au Cameroun, le français cohabite avec l'anglais et des centaines de langues locales.",
+          "en": "In Cameroon, French coexists with English and hundreds of local languages.",
+          "note": "u79-l3-n1"
+        },
+        {
+          "id": "u79-l3-s5",
+          "fr": "Kinshasa, une immense mégapole, compte des millions de locuteurs du français.",
+          "en": "Kinshasa, a huge megacity, has millions of French speakers."
+        },
+        {
+          "id": "u79-l3-s6",
+          "fr": "Ma tante m'a cadeauté un pagne pour mon anniversaire.",
+          "en": "My aunt gave me a wrap for my birthday.",
+          "note": "u79-l3-n2"
+        },
+        {
+          "id": "u79-l3-s7",
+          "fr": "Arrête-toi à l'essencerie, on n'a presque plus d'essence.",
+          "en": "Stop at the petrol station, we've almost run out of petrol.",
+          "note": "u79-l3-n2"
+        },
+        {
+          "id": "u79-l3-s8",
+          "fr": "Samedi, nous nous sommes bien enjaillés au mariage de mon cousin.",
+          "en": "On Saturday, we had a great time at my cousin's wedding.",
+          "note": "u79-l3-n2"
+        },
+        {
+          "id": "u79-l3-s9",
+          "fr": "Ce soir, on mange du poisson braisé au maquis.",
+          "en": "Tonight we're eating grilled fish at the open-air restaurant."
+        },
+        {
+          "id": "u79-l3-s10",
+          "fr": "Le taxi-brousse part quand il est plein, pas avant !",
+          "en": "The bush taxi leaves when it's full, not before!"
+        },
+        {
+          "id": "u79-l3-s11",
+          "fr": "Le griot est un artiste dont le rôle est de garder la mémoire des familles.",
+          "en": "A griot is an artist whose role is to keep the memory of families.",
+          "note": "u79-l3-n3"
+        },
+        {
+          "id": "u79-l3-s12",
+          "fr": "Grâce à la tontine, chaque membre du groupe reçoit à son tour une grosse somme.",
+          "en": "Thanks to the savings club, each member of the group receives a large sum in turn."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u79-l3-g1",
+          "prompt": "Au Sénégal, le français est la langue ___.",
+          "en": "In Senegal, French is the official language.",
+          "answer": "officielle",
+          "options": [
+            "officielle",
+            "officiel",
+            "officielles"
+          ],
+          "why": "u79-l3-n1"
+        },
+        {
+          "id": "u79-l3-g2",
+          "prompt": "À Abidjan, beaucoup de jeunes sont ___.",
+          "en": "In Abidjan, many young people are multilingual.",
+          "answer": "plurilingues",
+          "options": [
+            "plurilingues",
+            "plurilingue",
+            "plurilinguisme"
+          ],
+          "why": "u79-l3-n1"
+        },
+        {
+          "id": "u79-l3-g3",
+          "prompt": "Ma tante m'a ___ un pagne pour mon anniversaire.",
+          "en": "My aunt gave me a wrap for my birthday.",
+          "answer": "cadeauté",
+          "options": [
+            "cadeauté",
+            "cadeauter",
+            "cadeau"
+          ],
+          "why": "u79-l3-n2"
+        },
+        {
+          "id": "u79-l3-g4",
+          "prompt": "Samedi, nous nous sommes bien ___ au mariage.",
+          "en": "On Saturday, we had a great time at the wedding.",
+          "answer": "enjaillés",
+          "options": [
+            "enjaillés",
+            "enjailler",
+            "enjaillons"
+          ],
+          "why": "u79-l3-n2"
+        },
+        {
+          "id": "u79-l3-g5",
+          "prompt": "Le griot est un artiste ___ le rôle est de garder la mémoire.",
+          "en": "A griot is an artist whose role is to keep the memory.",
+          "answer": "dont",
+          "options": [
+            "dont",
+            "que",
+            "où"
+          ],
+          "why": "u79-l3-n3"
+        },
+        {
+          "id": "u79-l3-g6",
+          "prompt": "Le Sénégal, ___ le wolof est très parlé, est un pays francophone.",
+          "en": "Senegal, where Wolof is widely spoken, is a French-speaking country.",
+          "answer": "où",
+          "options": [
+            "où",
+            "dont",
+            "que"
+          ],
+          "why": "u79-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u79-l3-v1",
+          "kind": "table",
+          "title": "French in five African countries",
+          "caption": "French rarely lives alone: it shares the street with other languages.",
+          "head": [
+            "Pays",
+            "Le français",
+            "Autres langues très parlées"
+          ],
+          "rows": [
+            [
+              "le Sénégal",
+              "langue officielle",
+              "le wolof"
+            ],
+            [
+              "la Côte d'Ivoire",
+              "langue officielle",
+              "le dioula, le baoulé"
+            ],
+            [
+              "la République démocratique du Congo",
+              "langue officielle",
+              "le lingala, le swahili"
+            ],
+            [
+              "le Cameroun",
+              "langue officielle, avec l'anglais",
+              "des centaines de langues locales"
+            ],
+            [
+              "le Maroc",
+              "pas officielle, mais très présente",
+              "l'arabe, l'amazighe"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u79-l3-r1",
+          "kind": "culture",
+          "title": "Léopold Sédar Senghor",
+          "source": "Written for the course",
+          "intro": "A poet who became a president: meet one of the founders of the francophone world.",
+          "lines": [
+            {
+              "fr": "Léopold Sédar Senghor est né au Sénégal en 1906.",
+              "en": "Léopold Sédar Senghor was born in Senegal in 1906."
+            },
+            {
+              "fr": "Étudiant à Paris dans les années 1930, il crée avec le Martiniquais Aimé Césaire le mouvement de la négritude, qui célèbre les cultures noires.",
+              "en": "As a student in Paris in the 1930s, he founded the négritude movement with Aimé Césaire from Martinique; it celebrates Black cultures."
+            },
+            {
+              "fr": "Poète reconnu, il devient en 1960 le premier président du Sénégal indépendant.",
+              "en": "A celebrated poet, he became the first president of independent Senegal in 1960."
+            },
+            {
+              "fr": "Il est aussi l'un des pères de la Francophonie : pour lui, le français devait être une langue partagée, pas une langue imposée.",
+              "en": "He is also one of the fathers of the Francophonie: for him, French should be a shared language, not an imposed one."
+            },
+            {
+              "fr": "En 1983, il devient le premier Africain élu à l'Académie française.",
+              "en": "In 1983, he became the first African elected to the Académie française."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Which movement did Senghor found with Aimé Césaire?",
+              "options": [
+                "Négritude",
+                "Surrealism",
+                "The Nouvelle Vague"
+              ],
+              "answer": "Négritude"
+            },
+            {
+              "q": "What did he become in 1960?",
+              "options": [
+                "The first president of independent Senegal",
+                "A member of the Académie française",
+                "A teacher in Paris"
+              ],
+              "answer": "The first president of independent Senegal"
+            },
+            {
+              "q": "What happened in 1983?",
+              "options": [
+                "He was elected to the Académie française",
+                "He was born",
+                "Senegal became independent"
+              ],
+              "answer": "He was elected to the Académie française"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u79-l4",
+      "title": "The Caribbean",
+      "goal": "I can talk about the French-speaking Caribbean: its history, its Creole, its music and its food.",
+      "notes": [
+        {
+          "id": "u79-l4-n1",
+          "title": "The historical present",
+          "body": "History books, museums and documentaries often tell the past in the **present tense**, to make it vivid: *en 1848, la France abolit l'esclavage*. In English you would use the past. Read it as a past event.",
+          "examples": [
+            {
+              "fr": "En 1804, Haïti devient le premier État noir indépendant.",
+              "en": "In 1804, Haiti became the first independent Black state."
+            },
+            {
+              "fr": "En 1848, la France abolit définitivement l'esclavage dans ses colonies.",
+              "en": "In 1848, France abolished slavery in its colonies for good."
+            },
+            {
+              "fr": "Dans les années 1930, Aimé Césaire invente le mot « négritude ».",
+              "en": "In the 1930s, Aimé Césaire coined the word \"négritude\"."
+            }
+          ]
+        },
+        {
+          "id": "u79-l4-n2",
+          "title": "Islands: en Martinique, en Haïti",
+          "body": "Large islands that take *la*, like Martinique and Guadeloupe, take **en**: *en Martinique*, *en Guadeloupe*. Haiti takes **en** too, with no article: *en Haïti*, *d'Haïti*. Small islands take *à*: *à Saint-Barthélemy*.",
+          "examples": [
+            {
+              "fr": "En Martinique, on parle français et créole.",
+              "en": "In Martinique, people speak French and Creole."
+            },
+            {
+              "fr": "Nous avons passé deux semaines en Haïti.",
+              "en": "We spent two weeks in Haiti."
+            },
+            {
+              "fr": "Le créole haïtien est une langue officielle d'Haïti, avec le français.",
+              "en": "Haitian Creole is an official language of Haiti, alongside French."
+            }
+          ]
+        },
+        {
+          "id": "u79-l4-n3",
+          "title": "Se + verb as a passive: ça se mange, ça se dit",
+          "body": "A verb with **se** often replaces the passive when you describe a habit or a rule: *les accras se mangent à l'apéritif* (accras are eaten as a snack). It is very useful for talking about local customs and words.",
+          "examples": [
+            {
+              "fr": "Les accras de morue se mangent à l'apéritif.",
+              "en": "Salt-cod fritters are eaten with pre-dinner drinks."
+            },
+            {
+              "fr": "Au Québec, « dépanneur » se dit pour une petite épicerie.",
+              "en": "In Québec, \"dépanneur\" is used for a small grocery shop."
+            },
+            {
+              "fr": "Le colombo se prépare avec un mélange d'épices venu d'Inde.",
+              "en": "Colombo is made with a spice mix that came from India."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u79-l4-w1",
+          "fr": "les Antilles",
+          "en": "the West Indies, the Caribbean islands",
+          "tip": "Feminine plural. Les Antilles françaises = Martinique, Guadeloupe…"
+        },
+        {
+          "id": "u79-l4-w2",
+          "fr": "l'outre-mer",
+          "en": "overseas France",
+          "tip": "Masculine. Les départements d'outre-mer."
+        },
+        {
+          "id": "u79-l4-w3",
+          "fr": "le créole",
+          "en": "Creole",
+          "tip": "A language born from French and African languages, among others."
+        },
+        {
+          "id": "u79-l4-w4",
+          "fr": "créolophone",
+          "en": "Creole-speaking"
+        },
+        {
+          "id": "u79-l4-w5",
+          "fr": "le zouk",
+          "en": "zouk (Caribbean dance music)",
+          "tip": "Made famous by the band Kassav' in the 1980s."
+        },
+        {
+          "id": "u79-l4-w6",
+          "fr": "la biguine",
+          "en": "beguine (Martinican dance and music)"
+        },
+        {
+          "id": "u79-l4-w7",
+          "fr": "les accras",
+          "en": "fritters (often salt cod)",
+          "tip": "Masculine plural: des accras de morue."
+        },
+        {
+          "id": "u79-l4-w8",
+          "fr": "le colombo",
+          "en": "Caribbean curry"
+        },
+        {
+          "id": "u79-l4-w9",
+          "fr": "l'esclavage",
+          "en": "slavery",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u79-l4-w10",
+          "fr": "l'abolition",
+          "en": "abolition",
+          "tip": "Feminine. Abolir = to abolish."
+        },
+        {
+          "id": "u79-l4-w11",
+          "fr": "la négritude",
+          "en": "négritude (movement celebrating Black identity)"
+        },
+        {
+          "id": "u79-l4-w12",
+          "fr": "la mangrove",
+          "en": "mangrove (swamp)"
+        },
+        {
+          "id": "u79-l4-w13",
+          "fr": "les alizés",
+          "en": "trade winds",
+          "tip": "Masculine plural."
+        },
+        {
+          "id": "u79-l4-w14",
+          "fr": "le métissage",
+          "en": "mixing (of peoples and cultures)"
+        },
+        {
+          "id": "u79-l4-w15",
+          "fr": "abolir",
+          "en": "to abolish",
+          "tip": "Like finir: la France abolit, a aboli."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u79-l4-s1",
+          "fr": "La Martinique et la Guadeloupe sont des départements français depuis 1946.",
+          "en": "Martinique and Guadeloupe have been French departments since 1946."
+        },
+        {
+          "id": "u79-l4-s2",
+          "fr": "En 1804, Haïti devient le premier État noir indépendant.",
+          "en": "In 1804, Haiti became the first independent Black state.",
+          "note": "u79-l4-n1"
+        },
+        {
+          "id": "u79-l4-s3",
+          "fr": "En 1848, la France abolit définitivement l'esclavage dans ses colonies.",
+          "en": "In 1848, France abolished slavery in its colonies for good.",
+          "note": "u79-l4-n1"
+        },
+        {
+          "id": "u79-l4-s4",
+          "fr": "Dans les années 1930, Aimé Césaire invente le mot « négritude ».",
+          "en": "In the 1930s, Aimé Césaire coined the word \"négritude\".",
+          "note": "u79-l4-n1"
+        },
+        {
+          "id": "u79-l4-s5",
+          "fr": "En Martinique, on parle français et créole.",
+          "en": "In Martinique, people speak French and Creole.",
+          "note": "u79-l4-n2"
+        },
+        {
+          "id": "u79-l4-s6",
+          "fr": "Le créole haïtien est une langue officielle d'Haïti, avec le français.",
+          "en": "Haitian Creole is an official language of Haiti, alongside French.",
+          "note": "u79-l4-n2"
+        },
+        {
+          "id": "u79-l4-s7",
+          "fr": "Les accras de morue se mangent à l'apéritif.",
+          "en": "Salt-cod fritters are eaten with pre-dinner drinks.",
+          "note": "u79-l4-n3"
+        },
+        {
+          "id": "u79-l4-s8",
+          "fr": "Le colombo se prépare avec un mélange d'épices venu d'Inde.",
+          "en": "Colombo is made with a spice mix that came from India.",
+          "note": "u79-l4-n3"
+        },
+        {
+          "id": "u79-l4-s9",
+          "fr": "Le groupe Kassav' a fait connaître le zouk dans le monde entier.",
+          "en": "The band Kassav' made zouk known all over the world."
+        },
+        {
+          "id": "u79-l4-s10",
+          "fr": "Dans les années 1930, la biguine était très à la mode à Paris.",
+          "en": "In the 1930s, the beguine was very fashionable in Paris."
+        },
+        {
+          "id": "u79-l4-s11",
+          "fr": "La mangrove protège les côtes contre les tempêtes.",
+          "en": "The mangrove protects the coasts from storms."
+        },
+        {
+          "id": "u79-l4-s12",
+          "fr": "Grâce aux alizés, il fait chaud, mais rarement étouffant.",
+          "en": "Thanks to the trade winds, it's hot, but rarely stifling."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u79-l4-g1",
+          "prompt": "En 1848, la France ___ définitivement l'esclavage.",
+          "en": "In 1848, France abolished slavery for good.",
+          "answer": "abolit",
+          "options": [
+            "abolit",
+            "abolir",
+            "abolie"
+          ],
+          "why": "u79-l4-n1"
+        },
+        {
+          "id": "u79-l4-g2",
+          "prompt": "En 1804, Haïti ___ le premier État noir indépendant.",
+          "en": "In 1804, Haiti became the first independent Black state.",
+          "answer": "devient",
+          "options": [
+            "devient",
+            "devenir",
+            "deviens"
+          ],
+          "why": "u79-l4-n1"
+        },
+        {
+          "id": "u79-l4-g3",
+          "prompt": "___ Martinique, on parle français et créole.",
+          "en": "In Martinique, people speak French and Creole.",
+          "answer": "En",
+          "options": [
+            "En",
+            "Au",
+            "À"
+          ],
+          "why": "u79-l4-n2"
+        },
+        {
+          "id": "u79-l4-g4",
+          "prompt": "Nous avons passé deux semaines ___ Haïti.",
+          "en": "We spent two weeks in Haiti.",
+          "answer": "en",
+          "options": [
+            "en",
+            "au",
+            "aux"
+          ],
+          "why": "u79-l4-n2"
+        },
+        {
+          "id": "u79-l4-g5",
+          "prompt": "Les accras de morue se ___ à l'apéritif.",
+          "en": "Salt-cod fritters are eaten with pre-dinner drinks.",
+          "answer": "mangent",
+          "options": [
+            "mangent",
+            "mange",
+            "manger"
+          ],
+          "why": "u79-l4-n3"
+        },
+        {
+          "id": "u79-l4-g6",
+          "prompt": "Au Québec, « dépanneur » se ___ pour une petite épicerie.",
+          "en": "In Québec, \"dépanneur\" is used for a small grocery shop.",
+          "answer": "dit",
+          "options": [
+            "dit",
+            "disent",
+            "dire"
+          ],
+          "why": "u79-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u79-l4-v1",
+          "kind": "timeline",
+          "title": "The French-speaking Caribbean",
+          "points": [
+            {
+              "label": "1635",
+              "fr": "La France s'installe en Martinique et en Guadeloupe.",
+              "en": "France settles in Martinique and Guadeloupe."
+            },
+            {
+              "label": "1804",
+              "fr": "Haïti devient indépendant.",
+              "en": "Haiti becomes independent."
+            },
+            {
+              "label": "1848",
+              "fr": "Abolition définitive de l'esclavage.",
+              "en": "Slavery is abolished for good."
+            },
+            {
+              "label": "Années 1930",
+              "fr": "Naissance de la négritude, avec Aimé Césaire.",
+              "en": "Négritude is born, with Aimé Césaire."
+            },
+            {
+              "label": "1946",
+              "fr": "La Martinique et la Guadeloupe deviennent des départements.",
+              "en": "Martinique and Guadeloupe become departments of France."
+            },
+            {
+              "label": "Années 1980",
+              "fr": "Le zouk de Kassav' fait danser le monde.",
+              "en": "Kassav's zouk gets the world dancing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u79-l5",
+      "title": "French around the world",
+      "goal": "I can read an article about the francophone world and talk about it with figures.",
+      "notes": [
+        {
+          "id": "u79-l5-n1",
+          "title": "Rounded figures and proportions",
+          "body": "To give a figure without being exact, use **environ** (about) or **près de** (nearly). For proportions, use **la moitié** (half), **le tiers** (a third), **le quart** (a quarter), or **un sur deux** (one in two). After a number of people, the verb is plural.",
+          "examples": [
+            {
+              "fr": "Selon l'OIF, environ 320 millions de personnes parlent français.",
+              "en": "According to the OIF, about 320 million people speak French."
+            },
+            {
+              "fr": "Plus d'un francophone sur deux vit en Afrique.",
+              "en": "More than one French speaker in two lives in Africa."
+            },
+            {
+              "fr": "Près d'un tiers des francophones vivent en Europe.",
+              "en": "Nearly a third of French speakers live in Europe."
+            }
+          ]
+        },
+        {
+          "id": "u79-l5-n2",
+          "title": "By when, and where: d'ici, se répartir",
+          "body": "**D'ici** + a date or time means *by* or *between now and*: *d'ici 2050*. **Se répartir** means *to be spread out, to be shared*: *les francophones se répartissent sur cinq continents*.",
+          "examples": [
+            {
+              "fr": "D'ici 2050, le nombre de francophones pourrait fortement augmenter.",
+              "en": "By 2050, the number of French speakers could rise sharply."
+            },
+            {
+              "fr": "Les francophones se répartissent sur les cinq continents.",
+              "en": "French speakers are spread across the five continents."
+            },
+            {
+              "fr": "Le travail se répartit entre trois équipes.",
+              "en": "The work is shared between three teams."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u79-l5-w1",
+          "fr": "la francophonie",
+          "en": "the French-speaking world",
+          "tip": "With a capital, la Francophonie is the organisation of French-speaking countries."
+        },
+        {
+          "id": "u79-l5-w2",
+          "fr": "le / la francophone",
+          "en": "French speaker",
+          "tip": "Also an adjective: un pays francophone."
+        },
+        {
+          "id": "u79-l5-w3",
+          "fr": "l'OIF",
+          "en": "the International Organisation of La Francophonie",
+          "tip": "Feminine: l'Organisation internationale de la Francophonie."
+        },
+        {
+          "id": "u79-l5-w4",
+          "fr": "répandu(e)",
+          "en": "widespread, widely spoken"
+        },
+        {
+          "id": "u79-l5-w5",
+          "fr": "le continent",
+          "en": "continent"
+        },
+        {
+          "id": "u79-l5-w6",
+          "fr": "la diversité",
+          "en": "diversity"
+        },
+        {
+          "id": "u79-l5-w7",
+          "fr": "la variété",
+          "en": "variety (of a language)",
+          "tip": "Le français du Québec est une variété de français."
+        },
+        {
+          "id": "u79-l5-w8",
+          "fr": "le dialecte",
+          "en": "dialect",
+          "tip": "Linguists prefer variété for French around the world."
+        },
+        {
+          "id": "u79-l5-w9",
+          "fr": "la norme",
+          "en": "standard, norm"
+        },
+        {
+          "id": "u79-l5-w10",
+          "fr": "enrichir",
+          "en": "to enrich",
+          "tip": "Like finir: les mots enrichissent la langue."
+        },
+        {
+          "id": "u79-l5-w11",
+          "fr": "la langue de travail",
+          "en": "working language"
+        },
+        {
+          "id": "u79-l5-w12",
+          "fr": "la croissance démographique",
+          "en": "population growth"
+        },
+        {
+          "id": "u79-l5-w13",
+          "fr": "d'ici",
+          "en": "by (a date), between now and",
+          "tip": "D'ici la fin de l'année = by the end of the year."
+        },
+        {
+          "id": "u79-l5-w14",
+          "fr": "se répartir",
+          "en": "to be spread out, to be shared out",
+          "tip": "Like partir: ils se répartissent."
+        },
+        {
+          "id": "u79-l5-w15",
+          "fr": "la richesse",
+          "en": "richness, wealth"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u79-l5-s1",
+          "fr": "Selon l'OIF, environ 320 millions de personnes parlent français.",
+          "en": "According to the OIF, about 320 million people speak French.",
+          "note": "u79-l5-n1"
+        },
+        {
+          "id": "u79-l5-s2",
+          "fr": "Plus d'un francophone sur deux vit en Afrique.",
+          "en": "More than one French speaker in two lives in Africa.",
+          "note": "u79-l5-n1"
+        },
+        {
+          "id": "u79-l5-s3",
+          "fr": "Les francophones se répartissent sur les cinq continents.",
+          "en": "French speakers are spread across the five continents.",
+          "note": "u79-l5-n2"
+        },
+        {
+          "id": "u79-l5-s4",
+          "fr": "D'ici 2050, le nombre de francophones pourrait fortement augmenter.",
+          "en": "By 2050, the number of French speakers could rise sharply.",
+          "note": "u79-l5-n2"
+        },
+        {
+          "id": "u79-l5-s5",
+          "fr": "Le français est très répandu en Afrique de l'Ouest.",
+          "en": "French is widely spoken in West Africa."
+        },
+        {
+          "id": "u79-l5-s6",
+          "fr": "Le français est une langue de travail de l'ONU et de l'Union européenne.",
+          "en": "French is a working language of the UN and the European Union."
+        },
+        {
+          "id": "u79-l5-s7",
+          "fr": "Chaque année, le 20 mars, on célèbre la Journée internationale de la Francophonie.",
+          "en": "Every year, on 20 March, the International Day of La Francophonie is celebrated."
+        },
+        {
+          "id": "u79-l5-s8",
+          "fr": "Il n'y a pas un français, mais des variétés de français.",
+          "en": "There isn't one French, but varieties of French."
+        },
+        {
+          "id": "u79-l5-s9",
+          "fr": "Pendant longtemps, le français de Paris a été la seule norme.",
+          "en": "For a long time, Paris French was the only standard."
+        },
+        {
+          "id": "u79-l5-s10",
+          "fr": "Les mots venus de toute la francophonie enrichissent la langue.",
+          "en": "Words from all over the French-speaking world enrich the language."
+        },
+        {
+          "id": "u79-l5-s11",
+          "fr": "Cette diversité fait la richesse du français.",
+          "en": "This diversity is what makes French so rich."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u79-l5-g1",
+          "prompt": "Environ 320 millions de personnes ___ français.",
+          "en": "About 320 million people speak French.",
+          "answer": "parlent",
+          "options": [
+            "parlent",
+            "parle",
+            "parler"
+          ],
+          "why": "u79-l5-n1"
+        },
+        {
+          "id": "u79-l5-g2",
+          "prompt": "Selon l'OIF, ___ 320 millions de personnes parlent français.",
+          "en": "According to the OIF, about 320 million people speak French.",
+          "answer": "environ",
+          "options": [
+            "environ",
+            "autour",
+            "presque de"
+          ],
+          "why": "u79-l5-n1"
+        },
+        {
+          "id": "u79-l5-g3",
+          "prompt": "Plus d'un francophone ___ deux vit en Afrique.",
+          "en": "More than one French speaker in two lives in Africa.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "de",
+            "pour"
+          ],
+          "why": "u79-l5-n1"
+        },
+        {
+          "id": "u79-l5-g4",
+          "prompt": "Les francophones se ___ sur les cinq continents.",
+          "en": "French speakers are spread across the five continents.",
+          "answer": "répartissent",
+          "options": [
+            "répartissent",
+            "répartit",
+            "répartir"
+          ],
+          "why": "u79-l5-n2"
+        },
+        {
+          "id": "u79-l5-g5",
+          "prompt": "___ 2050, le nombre de francophones pourrait fortement augmenter.",
+          "en": "By 2050, the number of French speakers could rise sharply.",
+          "answer": "D'ici",
+          "options": [
+            "D'ici",
+            "Depuis",
+            "Il y a"
+          ],
+          "why": "u79-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u79-l5-v1",
+          "kind": "bars",
+          "title": "Where French speakers live",
+          "unit": "%",
+          "caption": "Approximate share of the world's French speakers by region, rounded from OIF estimates (2022). More than half live in Africa.",
+          "items": [
+            {
+              "label": "Afrique",
+              "value": 62
+            },
+            {
+              "label": "Europe",
+              "value": 32
+            },
+            {
+              "label": "Amériques et Caraïbes",
+              "value": 5
+            },
+            {
+              "label": "Asie et Océanie",
+              "value": 1
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u79-l5-r1",
+          "kind": "culture",
+          "title": "Le français dans le monde",
+          "source": "Written for the course",
+          "intro": "Who speaks French today, and where? Read this article written for the International Day of La Francophonie, then answer the questions.",
+          "lines": [
+            {
+              "fr": "Le français n'appartient pas seulement à la France.",
+              "en": "French doesn't belong only to France."
+            },
+            {
+              "fr": "Selon l'Organisation internationale de la Francophonie (OIF), environ 320 millions de personnes le parlent aujourd'hui, et elles se répartissent sur les cinq continents.",
+              "en": "According to the International Organisation of La Francophonie (OIF), about 320 million people speak it today, spread across the five continents."
+            },
+            {
+              "fr": "Toujours selon l'OIF, c'est la cinquième langue la plus parlée au monde, et la deuxième langue étrangère la plus apprise, après l'anglais.",
+              "en": "Again according to the OIF, it is the fifth most spoken language in the world, and the second most learnt foreign language, after English."
+            },
+            {
+              "fr": "Plus d'un francophone sur deux vit en Afrique. La ville qui compte le plus de francophones n'est peut-être plus Paris, mais Kinshasa, en République démocratique du Congo.",
+              "en": "More than one French speaker in two lives in Africa. The city with the most French speakers may no longer be Paris, but Kinshasa, in the Democratic Republic of the Congo."
+            },
+            {
+              "fr": "Avec la croissance démographique du continent, le nombre de francophones pourrait fortement augmenter d'ici 2050.",
+              "en": "With the continent's population growth, the number of French speakers could rise sharply by 2050."
+            },
+            {
+              "fr": "En Europe, on parle français en France, bien sûr, mais aussi en Belgique, en Suisse, au Luxembourg et à Monaco.",
+              "en": "In Europe, French is spoken in France, of course, but also in Belgium, Switzerland, Luxembourg and Monaco."
+            },
+            {
+              "fr": "En Amérique, le Québec est le cœur de la francophonie, mais on trouve aussi des francophones en Acadie, en Ontario, en Louisiane et dans les Antilles.",
+              "en": "In America, Québec is the heart of the French-speaking world, but there are also French speakers in Acadia, Ontario, Louisiana and the Caribbean."
+            },
+            {
+              "fr": "En Afrique du Nord, au Maroc, en Algérie et en Tunisie, le français n'est pas langue officielle, mais il reste très présent dans les études, les affaires et les médias.",
+              "en": "In North Africa, in Morocco, Algeria and Tunisia, French is not an official language, but it is still very present in education, business and the media."
+            },
+            {
+              "fr": "Le français est aussi une langue de travail de l'ONU et de l'Union européenne, et l'une des deux langues officielles des Jeux olympiques.",
+              "en": "French is also a working language of the UN and the European Union, and one of the two official languages of the Olympic Games."
+            },
+            {
+              "fr": "Chaque année, le 20 mars, la Journée internationale de la Francophonie célèbre cette diversité.",
+              "en": "Every year, on 20 March, the International Day of La Francophonie celebrates this diversity."
+            },
+            {
+              "fr": "Car il n'y a pas un français, mais des variétés de français : une Québécoise soupe, un Belge compte en septante, un Ivoirien s'enjaille… et tous se comprennent.",
+              "en": "Because there isn't one French, but varieties of French: a woman from Québec has souper, a Belgian counts in septante, a man from Côte d'Ivoire s'enjaille… and they all understand each other."
+            },
+            {
+              "fr": "Pendant longtemps, le français de Paris a été la seule norme. Aujourd'hui, les dictionnaires accueillent chaque année des mots venus de toute la francophonie, qui enrichissent la langue commune.",
+              "en": "For a long time, Paris French was the only standard. Today, dictionaries take in words from all over the French-speaking world every year, enriching the shared language."
+            },
+            {
+              "fr": "Au fond, le français appartient à tous ceux qui le parlent.",
+              "en": "In the end, French belongs to everyone who speaks it."
+            }
+          ],
+          "questions": [
+            {
+              "q": "About how many people speak French, according to the OIF?",
+              "options": [
+                "320 million",
+                "32 million",
+                "3 billion"
+              ],
+              "answer": "320 million"
+            },
+            {
+              "q": "Where do more than half of French speakers live?",
+              "options": [
+                "In Africa",
+                "In Europe",
+                "In America"
+              ],
+              "answer": "In Africa"
+            },
+            {
+              "q": "When is the International Day of La Francophonie?",
+              "options": [
+                "20 March",
+                "14 July",
+                "1 January"
+              ],
+              "answer": "20 March"
+            },
+            {
+              "q": "Which of these is named as a French-speaking place in America?",
+              "options": [
+                "Louisiana",
+                "Mexico",
+                "Brazil"
+              ],
+              "answer": "Louisiana"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
