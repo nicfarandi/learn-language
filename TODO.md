@@ -18,10 +18,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **B2** (Stage 6)
 
-- [ ] Unit 80: Listening like a native
-- [ ] Unit 81: Writing formally
-- [ ] Unit 82: Idioms II
-- [ ] Unit 83: DELF B2
 
 **C1** (Stage 7)
 
@@ -88,6 +84,10 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 83: DELF B2 — the four papers, timing, strategies and a mock exam
+- [x] Unit 82: Idioms II — proverbs, false friends, feelings; Plaisir d'amour
+- [x] Unit 81: Writing formally — complaints, requests, essay plans; complaint letter
+- [x] Unit 80: Listening like a native — elisions, fillers, fast speech, slang basics
 - [x] Unit 79: The francophone world — Québec, Belgium, Switzerland, Africa, the Caribbean
 - [x] Unit 78: Health and lifestyle — medicine, sport, food, wellbeing; the doctor's advice
 - [x] Unit 77: Politics and citizenship — institutions, elections, the EU, rights; how France votes
