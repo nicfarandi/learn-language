@@ -21,9 +21,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **C1** (Stage 7)
 
-- [ ] Unit 96: Economy and finance
-- [ ] Unit 97: Law and justice
-- [ ] Unit 98: Medicine and ethics
 - [ ] Unit 99: Politics and geopolitics
 - [ ] Unit 100: Education and work
 - [ ] Unit 101: Science and environment
@@ -72,6 +69,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 98: Medicine and ethics — bioethics, public health, research; an ethics debate
+- [x] Unit 97: Law and justice — rights, trials, contracts, legal register; in court
+- [x] Unit 96: Economy and finance — data, crises, inflation, budgets; inflation explained
 - [x] Unit 95: Collocations — verb + noun, adjective + noun, natural phrasing
 - [x] Unit 94: Word building — prefixes, suffixes, word families, roots
 - [x] Unit 93: Debating — taking the floor, interrupting politely, countering, conceding; a heated meeting

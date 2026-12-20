@@ -1,0 +1,1912 @@
+{
+  "id": "u98",
+  "number": 98,
+  "title": "Medicine and ethics",
+  "summary": "Talk about bioethics, public health and medical research, and take part in an ethical debate without losing nuance. Then read a balanced article on the end-of-life debate.",
+  "canDo": [
+    "I can talk about the main questions of bioethics and what French law allows or forbids.",
+    "I can discuss public health issues and explain the aim of a health policy.",
+    "I can describe how a clinical trial works and report research results with caution.",
+    "I can weigh values against each other in an ethical debate and report each side's view neutrally."
+  ],
+  "lessons": [
+    {
+      "id": "u98-l1",
+      "title": "Bioethics",
+      "goal": "I can talk about the main questions of bioethics and the rules French law sets on them.",
+      "notes": [
+        {
+          "id": "u98-l1-n1",
+          "title": "Autoriser, interdire, encadrer : la langue de la loi",
+          "body": "Pour présenter ce que la loi permet, on emploie souvent le passif et la restriction **ne… que**. *La PMA est autorisée*, *la GPA est interdite*, *le don est soumis à des conditions strictes*. **Prohiber** est un synonyme soutenu d'interdire. **N'est possible que si** + indicatif pose une condition : *le prélèvement n'est possible que si la personne ne s'y est pas opposée*.\n\nIn short: legal texts use the passive (est autorisé, est interdit, est soumis à), prohiber (to prohibit) and ne… que si (only if).",
+          "examples": [
+            {
+              "fr": "En France, la gestation pour autrui est prohibée.",
+              "en": "In France, surrogacy is prohibited."
+            },
+            {
+              "fr": "Le don de gamètes est soumis à des règles strictes : il est anonyme et gratuit.",
+              "en": "Egg and sperm donation is subject to strict rules: it is anonymous and unpaid."
+            },
+            {
+              "fr": "Le prélèvement d'organes sur une personne décédée n'est possible que si elle ne s'y est pas opposée de son vivant.",
+              "en": "Organs can only be removed from a deceased person if they did not object to it during their lifetime."
+            }
+          ]
+        },
+        {
+          "id": "u98-l1-n2",
+          "title": "Les principes de la bioéthique à la française",
+          "body": "Le droit français repose sur quelques grands principes : la dignité de la personne, le consentement, la **gratuité** (on ne vend pas une partie de son corps : la loi refuse la **marchandisation du corps**) et, en principe, l'anonymat des dons. Pour le **don d'organes**, la loi pose depuis 1976 le **consentement présumé** : chacun est considéré comme **donneur**, sauf s'il s'est inscrit sur le **registre national des refus** ou l'a fait savoir à ses proches. Les lois de **bioéthique** (1994, 2004, 2011, 2021) sont réexaminées régulièrement.\n\nIn short: dignity, consent, no payment and anonymity; for organ donation, everyone is presumed to consent unless they have registered a refusal.",
+          "examples": [
+            {
+              "fr": "En France, on ne peut pas vendre son sang : le don du sang est bénévole et gratuit.",
+              "en": "In France you can't sell your blood: blood donation is voluntary and unpaid."
+            },
+            {
+              "fr": "Chacun est présumé donneur d'organes, sauf s'il a exprimé son refus.",
+              "en": "Everyone is presumed to be an organ donor unless they have stated their refusal."
+            },
+            {
+              "fr": "Le Comité consultatif national d'éthique, créé en 1983, rend des avis sur ces questions.",
+              "en": "The National Consultative Ethics Committee, set up in 1983, gives opinions on these questions."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u98-l1-w1",
+          "fr": "la bioéthique",
+          "en": "bioethics",
+          "tip": "L'éthique appliquée à la médecine et à la biologie."
+        },
+        {
+          "id": "u98-l1-w2",
+          "fr": "la procréation médicalement assistée",
+          "en": "assisted reproduction",
+          "tip": "On dit souvent la PMA. Les médecins disent aussi l'AMP."
+        },
+        {
+          "id": "u98-l1-w3",
+          "fr": "la gestation pour autrui",
+          "en": "surrogacy",
+          "tip": "La GPA : une femme porte un enfant pour d'autres. Interdite en France."
+        },
+        {
+          "id": "u98-l1-w4",
+          "fr": "le don d'organes",
+          "en": "organ donation",
+          "tip": "Un rein, un foie, un cœur…"
+        },
+        {
+          "id": "u98-l1-w5",
+          "fr": "le donneur / la donneuse",
+          "en": "donor",
+          "tip": "Un donneur de sang, d'organes."
+        },
+        {
+          "id": "u98-l1-w6",
+          "fr": "le receveur / la receveuse",
+          "en": "recipient",
+          "tip": "Celui qui reçoit l'organe ou le sang."
+        },
+        {
+          "id": "u98-l1-w7",
+          "fr": "le consentement présumé",
+          "en": "presumed consent",
+          "tip": "On est d'accord, sauf si on a dit le contraire."
+        },
+        {
+          "id": "u98-l1-w8",
+          "fr": "le registre national des refus",
+          "en": "national register of refusals (opt-out list)",
+          "tip": "Pour refuser le don de ses organes après sa mort."
+        },
+        {
+          "id": "u98-l1-w9",
+          "fr": "le don du sang",
+          "en": "blood donation",
+          "tip": "Bénévole, anonyme et gratuit en France."
+        },
+        {
+          "id": "u98-l1-w10",
+          "fr": "la gratuité",
+          "en": "being free of charge, no payment",
+          "tip": "Un principe du don en France."
+        },
+        {
+          "id": "u98-l1-w11",
+          "fr": "l'embryon",
+          "en": "embryo",
+          "tip": "Masculin. La recherche sur l'embryon est strictement encadrée."
+        },
+        {
+          "id": "u98-l1-w12",
+          "fr": "le clonage",
+          "en": "cloning",
+          "tip": "Le clonage reproductif est interdit en France."
+        },
+        {
+          "id": "u98-l1-w13",
+          "fr": "le génome",
+          "en": "genome",
+          "tip": "L'ensemble des gènes d'un être vivant."
+        },
+        {
+          "id": "u98-l1-w14",
+          "fr": "la thérapie génique",
+          "en": "gene therapy",
+          "tip": "Soigner en corrigeant ou en remplaçant un gène."
+        },
+        {
+          "id": "u98-l1-w15",
+          "fr": "l'eugénisme",
+          "en": "eugenics",
+          "tip": "Masculin. Vouloir « améliorer » l'espèce en sélectionnant les êtres humains."
+        },
+        {
+          "id": "u98-l1-w16",
+          "fr": "la marchandisation du corps",
+          "en": "commodification of the body",
+          "tip": "Le fait de traiter le corps humain comme une marchandise."
+        },
+        {
+          "id": "u98-l1-w17",
+          "fr": "le Comité consultatif national d'éthique",
+          "en": "National Consultative Ethics Committee",
+          "tip": "Le CCNE, créé en 1983, l'un des premiers comités de ce type au monde."
+        },
+        {
+          "id": "u98-l1-w18",
+          "fr": "l'accès aux origines",
+          "en": "right to know one's origins",
+          "tip": "Pour les enfants nés d'un don : connaître l'identité du donneur."
+        },
+        {
+          "id": "u98-l1-w19",
+          "fr": "le don de gamètes",
+          "en": "egg or sperm donation",
+          "tip": "Les gamètes : les ovocytes et les spermatozoïdes."
+        },
+        {
+          "id": "u98-l1-w20",
+          "fr": "prohiber",
+          "en": "to prohibit",
+          "tip": "Soutenu : interdire. Une pratique prohibée."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u98-l1-s1",
+          "fr": "En France, la gestation pour autrui est prohibée.",
+          "en": "In France, surrogacy is prohibited.",
+          "note": "u98-l1-n1"
+        },
+        {
+          "id": "u98-l1-s2",
+          "fr": "Le don de gamètes est soumis à des règles strictes : il est anonyme et gratuit.",
+          "en": "Egg and sperm donation is subject to strict rules: it is anonymous and unpaid.",
+          "note": "u98-l1-n1"
+        },
+        {
+          "id": "u98-l1-s3",
+          "fr": "Le prélèvement d'organes sur une personne décédée n'est possible que si elle ne s'y est pas opposée de son vivant.",
+          "en": "Organs can only be removed from a deceased person if they did not object to it during their lifetime.",
+          "note": "u98-l1-n1"
+        },
+        {
+          "id": "u98-l1-s4",
+          "fr": "Le clonage reproductif est interdit en France depuis 2004 : la loi le qualifie de « crime contre l'espèce humaine ».",
+          "en": "Reproductive cloning has been banned in France since 2004: the law calls it a 'crime against the human species'.",
+          "note": "u98-l1-n1"
+        },
+        {
+          "id": "u98-l1-s5",
+          "fr": "En France, on ne peut pas vendre son sang : le don du sang est bénévole et gratuit.",
+          "en": "In France you can't sell your blood: blood donation is voluntary and unpaid.",
+          "note": "u98-l1-n2"
+        },
+        {
+          "id": "u98-l1-s6",
+          "fr": "Chacun est présumé donneur d'organes, sauf s'il a exprimé son refus.",
+          "en": "Everyone is presumed to be an organ donor unless they have stated their refusal.",
+          "note": "u98-l1-n2"
+        },
+        {
+          "id": "u98-l1-s7",
+          "fr": "Le Comité consultatif national d'éthique, créé en 1983, rend des avis sur ces questions.",
+          "en": "The National Consultative Ethics Committee, set up in 1983, gives opinions on these questions.",
+          "note": "u98-l1-n2"
+        },
+        {
+          "id": "u98-l1-s8",
+          "fr": "Depuis 2021, la PMA est ouverte aux couples de femmes et aux femmes seules.",
+          "en": "Since 2021, assisted reproduction has been open to female couples and single women."
+        },
+        {
+          "id": "u98-l1-s9",
+          "fr": "Depuis 2022, les donneurs de gamètes doivent accepter que les enfants nés de leur don puissent connaître leur identité à leur majorité : c'est l'accès aux origines.",
+          "en": "Since 2022, egg and sperm donors must agree that children born from their donation may learn their identity when they come of age: this is the right to know one's origins."
+        },
+        {
+          "id": "u98-l1-s10",
+          "fr": "La thérapie génique consiste à corriger un gène défectueux.",
+          "en": "Gene therapy consists of correcting a faulty gene."
+        },
+        {
+          "id": "u98-l1-s11",
+          "fr": "Pour beaucoup, trier les embryons selon leur apparence ouvrirait la porte à l'eugénisme.",
+          "en": "For many people, sorting embryos by their appearance would open the door to eugenics."
+        },
+        {
+          "id": "u98-l1-s12",
+          "fr": "Un receveur attend parfois des années avant de recevoir un rein.",
+          "en": "A recipient sometimes waits years before receiving a kidney."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u98-l1-g1",
+          "prompt": "En France, la gestation pour autrui est ___.",
+          "en": "In France, surrogacy is prohibited.",
+          "answer": "prohibée",
+          "options": [
+            "prohibée",
+            "prohibé",
+            "prohibe"
+          ],
+          "why": "u98-l1-n1"
+        },
+        {
+          "id": "u98-l1-g2",
+          "prompt": "Le don de gamètes est soumis ___ des règles strictes.",
+          "en": "Egg and sperm donation is subject to strict rules.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "aux"
+          ],
+          "why": "u98-l1-n1"
+        },
+        {
+          "id": "u98-l1-g3",
+          "prompt": "Le prélèvement n'est possible ___ si la personne ne s'y est pas opposée.",
+          "en": "Removal is only possible if the person did not object.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qu'",
+            "pas"
+          ],
+          "why": "u98-l1-n1"
+        },
+        {
+          "id": "u98-l1-g4",
+          "prompt": "Chacun est ___ donneur d'organes, sauf refus exprimé.",
+          "en": "Everyone is presumed to be an organ donor, unless they have refused.",
+          "answer": "présumé",
+          "options": [
+            "présumé",
+            "présumée",
+            "présumer"
+          ],
+          "why": "u98-l1-n2"
+        },
+        {
+          "id": "u98-l1-g5",
+          "prompt": "On ne vend pas son sang : le don est ___.",
+          "en": "You don't sell your blood: donation is unpaid.",
+          "answer": "gratuit",
+          "options": [
+            "gratuit",
+            "gratuite",
+            "gratuité"
+          ],
+          "why": "u98-l1-n2"
+        },
+        {
+          "id": "u98-l1-g6",
+          "prompt": "Il s'est inscrit sur le registre national des ___.",
+          "en": "He signed up to the national register of refusals.",
+          "answer": "refus",
+          "options": [
+            "refus",
+            "refu",
+            "refuts"
+          ],
+          "why": "u98-l1-n2"
+        },
+        {
+          "id": "u98-l1-g7",
+          "prompt": "La loi refuse toute marchandisation ___ corps humain.",
+          "en": "The law rejects any commodification of the human body.",
+          "answer": "du",
+          "options": [
+            "du",
+            "de",
+            "au"
+          ],
+          "why": "u98-l1-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u98-l1-v1",
+          "kind": "timeline",
+          "title": "La bioéthique en France : quelques dates",
+          "caption": "Les grandes étapes du droit français, depuis le don d'organes jusqu'à la dernière loi de bioéthique.",
+          "points": [
+            {
+              "label": "1976",
+              "fr": "La loi Caillavet pose le consentement présumé au don d'organes.",
+              "en": "The Caillavet law establishes presumed consent to organ donation."
+            },
+            {
+              "label": "1982",
+              "fr": "Naissance d'Amandine, premier « bébé-éprouvette » français.",
+              "en": "Birth of Amandine, France's first 'test-tube baby'."
+            },
+            {
+              "label": "1983",
+              "fr": "Création du Comité consultatif national d'éthique.",
+              "en": "The National Consultative Ethics Committee is set up."
+            },
+            {
+              "label": "1994",
+              "fr": "Premières lois de bioéthique.",
+              "en": "The first bioethics laws."
+            },
+            {
+              "label": "2004",
+              "fr": "Le clonage reproductif devient un « crime contre l'espèce humaine ».",
+              "en": "Reproductive cloning becomes a 'crime against the human species'."
+            },
+            {
+              "label": "2021",
+              "fr": "La PMA est ouverte aux couples de femmes et aux femmes seules.",
+              "en": "Assisted reproduction is opened to female couples and single women."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u98-l2",
+      "title": "Public health",
+      "goal": "I can discuss public health issues and explain what a health policy is trying to achieve.",
+      "notes": [
+        {
+          "id": "u98-l2-n1",
+          "title": "Exprimer le but : afin que, de manière à, pour éviter que",
+          "body": "Une politique de santé a toujours un but. **Pour que** et **afin que** (plus soutenu) + subjonctif : *afin que chacun puisse se faire soigner*. Quand le sujet est le même, on préfère l'infinitif : **afin de, de manière à, de façon à** + infinitif. Pour un but négatif : **pour éviter que** + subjonctif.\n\nIn short: afin que / pour que + subjunctive; afin de / de manière à + infinitive; pour éviter que + subjunctive.",
+          "examples": [
+            {
+              "fr": "On vaccine largement afin que le virus cesse de circuler.",
+              "en": "People are vaccinated widely so that the virus stops circulating."
+            },
+            {
+              "fr": "Pendant la pandémie de 2020, la France a imposé un confinement de manière à ralentir la circulation du virus.",
+              "en": "During the 2020 pandemic, France imposed a lockdown so as to slow the spread of the virus."
+            },
+            {
+              "fr": "On isole les malades pour éviter que l'épidémie s'étende.",
+              "en": "Sick people are isolated to stop the epidemic from spreading."
+            }
+          ]
+        },
+        {
+          "id": "u98-l2-n2",
+          "title": "Les mots de l'épidémiologie",
+          "body": "Pour décrire la santé d'une population, on utilise quelques indicateurs. **La prévalence** est la part de la population qui a une maladie à un moment donné ; **l'incidence** est le nombre de nouveaux cas sur une période. **Le taux de mortalité** mesure les décès ; **l'espérance de vie** dit combien d'années on peut espérer vivre à la naissance. **L'immunité collective** est atteinte quand assez de personnes sont protégées pour freiner un virus.\n\nIn short: prevalence (all current cases), incidence (new cases), mortality rate, life expectancy, herd immunity.",
+          "examples": [
+            {
+              "fr": "En 2023, l'espérance de vie à la naissance atteignait environ 86 ans pour les femmes et 80 ans pour les hommes.",
+              "en": "In 2023, life expectancy at birth was about 86 for women and 80 for men."
+            },
+            {
+              "fr": "La prévalence de l'obésité a fortement augmenté en France depuis les années 1990.",
+              "en": "The prevalence of obesity has risen sharply in France since the 1990s."
+            }
+          ]
+        },
+        {
+          "id": "u98-l2-n3",
+          "title": "Les déserts médicaux",
+          "body": "Dans certaines zones rurales ou de banlieue, on manque de médecins : ce sont des **déserts médicaux**. Une des causes est historique : de 1971 à 2020, le **numerus clausus** limitait le nombre d'étudiants admis à poursuivre leurs études de médecine. Il a été supprimé, mais former un médecin prend une dizaine d'années.\n\nIn short: medical deserts are areas short of doctors, partly because the numerus clausus capped the number of medical students from 1971 to 2020.",
+          "examples": [
+            {
+              "fr": "Dans ce désert médical, il faut attendre six mois pour voir un ophtalmologiste.",
+              "en": "In this medical desert, you have to wait six months to see an eye specialist."
+            },
+            {
+              "fr": "Le numerus clausus a été supprimé à la rentrée 2020.",
+              "en": "The numerus clausus was abolished at the start of the 2020 academic year."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u98-l2-w1",
+          "fr": "la santé publique",
+          "en": "public health",
+          "tip": "Santé publique France est l'agence nationale chargée de la surveiller."
+        },
+        {
+          "id": "u98-l2-w2",
+          "fr": "l'épidémie",
+          "en": "epidemic",
+          "tip": "Féminin. Une épidémie de grippe, de rougeole."
+        },
+        {
+          "id": "u98-l2-w3",
+          "fr": "la pandémie",
+          "en": "pandemic",
+          "tip": "Une épidémie qui touche le monde entier."
+        },
+        {
+          "id": "u98-l2-w4",
+          "fr": "le confinement",
+          "en": "lockdown",
+          "tip": "Le verbe : confiner. Les confinements de 2020."
+        },
+        {
+          "id": "u98-l2-w5",
+          "fr": "la contagiosité",
+          "en": "contagiousness",
+          "tip": "La rougeole est d'une très grande contagiosité."
+        },
+        {
+          "id": "u98-l2-w6",
+          "fr": "la couverture vaccinale",
+          "en": "vaccination coverage",
+          "tip": "La part de la population vaccinée."
+        },
+        {
+          "id": "u98-l2-w7",
+          "fr": "l'immunité collective",
+          "en": "herd immunity",
+          "tip": "Féminin. Quand assez de personnes sont protégées."
+        },
+        {
+          "id": "u98-l2-w8",
+          "fr": "la vaccination obligatoire",
+          "en": "compulsory vaccination",
+          "tip": "Onze vaccins pour les enfants nés depuis 2018."
+        },
+        {
+          "id": "u98-l2-w9",
+          "fr": "l'espérance de vie",
+          "en": "life expectancy",
+          "tip": "Féminin. L'espérance de vie à la naissance."
+        },
+        {
+          "id": "u98-l2-w10",
+          "fr": "le taux de mortalité",
+          "en": "death rate, mortality rate",
+          "tip": "Le nombre de décès rapporté à la population."
+        },
+        {
+          "id": "u98-l2-w11",
+          "fr": "la mortalité infantile",
+          "en": "infant mortality",
+          "tip": "Les décès d'enfants de moins d'un an."
+        },
+        {
+          "id": "u98-l2-w12",
+          "fr": "la prévalence",
+          "en": "prevalence",
+          "tip": "Tous les cas à un moment donné."
+        },
+        {
+          "id": "u98-l2-w13",
+          "fr": "l'incidence",
+          "en": "incidence",
+          "tip": "Féminin. Les nouveaux cas sur une période."
+        },
+        {
+          "id": "u98-l2-w14",
+          "fr": "le désert médical",
+          "en": "medical desert (area short of doctors)",
+          "tip": "Au pluriel : des déserts médicaux."
+        },
+        {
+          "id": "u98-l2-w15",
+          "fr": "le numerus clausus",
+          "en": "cap on student numbers",
+          "tip": "Mot latin : « nombre fermé »."
+        },
+        {
+          "id": "u98-l2-w16",
+          "fr": "la campagne de prévention",
+          "en": "prevention campaign",
+          "tip": "Contre le tabac, l'alcool au volant…"
+        },
+        {
+          "id": "u98-l2-w17",
+          "fr": "endiguer",
+          "en": "to contain, to hold back",
+          "tip": "Au sens propre : retenir l'eau avec une digue."
+        },
+        {
+          "id": "u98-l2-w18",
+          "fr": "enrayer",
+          "en": "to halt, to check (the spread of)",
+          "tip": "Enrayer une épidémie : l'arrêter."
+        },
+        {
+          "id": "u98-l2-w19",
+          "fr": "l'obésité",
+          "en": "obesity",
+          "tip": "Féminin. L'adjectif : obèse."
+        },
+        {
+          "id": "u98-l2-w20",
+          "fr": "le tabagisme",
+          "en": "smoking, tobacco addiction",
+          "tip": "Le tabagisme passif : respirer la fumée des autres."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u98-l2-s1",
+          "fr": "On vaccine largement afin que le virus cesse de circuler.",
+          "en": "People are vaccinated widely so that the virus stops circulating.",
+          "note": "u98-l2-n1"
+        },
+        {
+          "id": "u98-l2-s2",
+          "fr": "Pendant la pandémie de 2020, la France a imposé un confinement de manière à ralentir la circulation du virus.",
+          "en": "During the 2020 pandemic, France imposed a lockdown so as to slow the spread of the virus.",
+          "note": "u98-l2-n1"
+        },
+        {
+          "id": "u98-l2-s3",
+          "fr": "On isole les malades pour éviter que l'épidémie s'étende.",
+          "en": "Sick people are isolated to stop the epidemic from spreading.",
+          "note": "u98-l2-n1"
+        },
+        {
+          "id": "u98-l2-s4",
+          "fr": "Ce virus est d'une grande contagiosité : il faut l'endiguer au plus vite.",
+          "en": "This virus is highly contagious: it must be contained as quickly as possible.",
+          "note": "u98-l2-n1"
+        },
+        {
+          "id": "u98-l2-s5",
+          "fr": "En 2023, l'espérance de vie à la naissance atteignait environ 86 ans pour les femmes et 80 ans pour les hommes.",
+          "en": "In 2023, life expectancy at birth was about 86 for women and 80 for men.",
+          "note": "u98-l2-n2"
+        },
+        {
+          "id": "u98-l2-s6",
+          "fr": "La prévalence de l'obésité a fortement augmenté en France depuis les années 1990.",
+          "en": "The prevalence of obesity has risen sharply in France since the 1990s.",
+          "note": "u98-l2-n2"
+        },
+        {
+          "id": "u98-l2-s7",
+          "fr": "Avec une bonne couverture vaccinale, on peut enrayer une épidémie de rougeole.",
+          "en": "With good vaccination coverage, a measles epidemic can be halted.",
+          "note": "u98-l2-n2"
+        },
+        {
+          "id": "u98-l2-s8",
+          "fr": "Dans ce désert médical, il faut attendre six mois pour voir un ophtalmologiste.",
+          "en": "In this medical desert, you have to wait six months to see an eye specialist.",
+          "note": "u98-l2-n3"
+        },
+        {
+          "id": "u98-l2-s9",
+          "fr": "Le numerus clausus a été supprimé à la rentrée 2020.",
+          "en": "The numerus clausus was abolished at the start of the 2020 academic year.",
+          "note": "u98-l2-n3"
+        },
+        {
+          "id": "u98-l2-s10",
+          "fr": "Depuis 2018, onze vaccins sont obligatoires pour les jeunes enfants.",
+          "en": "Since 2018, eleven vaccines have been compulsory for young children."
+        },
+        {
+          "id": "u98-l2-s11",
+          "fr": "Chaque année en novembre, la campagne de prévention « Mois sans tabac » aide les fumeurs à arrêter.",
+          "en": "Every November, the 'Tobacco-free month' prevention campaign helps smokers to quit."
+        },
+        {
+          "id": "u98-l2-s12",
+          "fr": "Le tabagisme reste la première cause de mortalité évitable en France.",
+          "en": "Smoking remains the leading cause of preventable death in France."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u98-l2-g1",
+          "prompt": "On vaccine afin que le virus ___ de circuler.",
+          "en": "People are vaccinated so that the virus stops circulating.",
+          "answer": "cesse",
+          "options": [
+            "cesse",
+            "cesser",
+            "cessera"
+          ],
+          "why": "u98-l2-n1"
+        },
+        {
+          "id": "u98-l2-g2",
+          "prompt": "On isole les malades pour éviter que l'épidémie ___.",
+          "en": "Sick people are isolated to stop the epidemic from spreading.",
+          "answer": "s'étende",
+          "options": [
+            "s'étende",
+            "s'étend",
+            "s'étendre"
+          ],
+          "why": "u98-l2-n1"
+        },
+        {
+          "id": "u98-l2-g3",
+          "prompt": "On a fermé les écoles de manière ___ ralentir le virus.",
+          "en": "Schools were closed so as to slow the virus.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "que"
+          ],
+          "why": "u98-l2-n1"
+        },
+        {
+          "id": "u98-l2-g4",
+          "prompt": "L'___ mesure le nombre de nouveaux cas sur une période.",
+          "en": "Incidence measures the number of new cases over a period.",
+          "answer": "incidence",
+          "options": [
+            "incidence",
+            "incidense",
+            "incidance"
+          ],
+          "why": "u98-l2-n2"
+        },
+        {
+          "id": "u98-l2-g5",
+          "prompt": "L'immunité ___ freine la circulation du virus.",
+          "en": "Herd immunity slows the spread of the virus.",
+          "answer": "collective",
+          "options": [
+            "collective",
+            "collectif",
+            "collectives"
+          ],
+          "why": "u98-l2-n2"
+        },
+        {
+          "id": "u98-l2-g6",
+          "prompt": "Dans ce ___ médical, il faut attendre six mois pour un rendez-vous.",
+          "en": "In this medical desert, you have to wait six months for an appointment.",
+          "answer": "désert",
+          "options": [
+            "désert",
+            "déserte",
+            "déserts"
+          ],
+          "why": "u98-l2-n3"
+        },
+        {
+          "id": "u98-l2-g7",
+          "prompt": "Le numerus clausus a été ___ à la rentrée 2020.",
+          "en": "The numerus clausus was abolished at the start of the 2020 academic year.",
+          "answer": "supprimé",
+          "options": [
+            "supprimé",
+            "supprimée",
+            "supprimer"
+          ],
+          "why": "u98-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u98-l2-v1",
+          "kind": "bars",
+          "title": "L'espérance de vie à la naissance en France",
+          "unit": "ans",
+          "caption": "Chiffres de l'INSEE, arrondis. En 2023 : environ 85,7 ans pour les femmes et 80,0 ans pour les hommes.",
+          "items": [
+            {
+              "label": "Femmes, 1950",
+              "value": 69
+            },
+            {
+              "label": "Hommes, 1950",
+              "value": 63
+            },
+            {
+              "label": "Femmes, 2023",
+              "value": 86
+            },
+            {
+              "label": "Hommes, 2023",
+              "value": 80
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u98-l3",
+      "title": "Research",
+      "goal": "I can describe how medical research is done and report its results with caution.",
+      "notes": [
+        {
+          "id": "u98-l3-n1",
+          "title": "Le vocabulaire de l'essai clinique",
+          "body": "Pour tester un traitement, on mène un **essai randomisé** : les participants sont répartis au hasard entre le groupe traité et le **groupe témoin**, qui reçoit un placebo ou le traitement habituel. **En double aveugle**, ni les patients ni les médecins ne savent qui reçoit quoi. Chaque **volontaire** doit donner son **consentement éclairé**, et un **comité d'éthique** doit approuver l'étude. Après **l'autorisation de mise sur le marché**, la **pharmacovigilance** surveille les effets secondaires.\n\nIn short: randomised, double-blind trials with a control group, informed consent and ethics approval, then marketing authorisation and pharmacovigilance.",
+          "examples": [
+            {
+              "fr": "Les patients ont été répartis au hasard entre le groupe traité et le groupe témoin.",
+              "en": "The patients were randomly divided between the treated group and the control group."
+            },
+            {
+              "fr": "Dans un essai en double aveugle, ni le patient ni le médecin ne connaissent le traitement reçu.",
+              "en": "In a double-blind trial, neither the patient nor the doctor knows which treatment is given."
+            },
+            {
+              "fr": "Aucun volontaire ne participe sans avoir donné son consentement éclairé.",
+              "en": "No volunteer takes part without having given informed consent."
+            }
+          ]
+        },
+        {
+          "id": "u98-l3-n2",
+          "title": "Rapporter des résultats avec prudence",
+          "body": "Un chercheur sérieux ne dit pas « c'est prouvé » trop vite. Il écrit : *les résultats suggèrent que…*, *cette étude tend à montrer que…*, ou *rien ne permet d'affirmer que* + subjonctif. Pour une conclusion solide, il faut la **reproductibilité** : d'autres équipes doivent retrouver le même résultat. Si une étude est truquée, la revue annonce sa **rétractation**.\n\nIn short: say 'the results suggest', 'rien ne permet d'affirmer que' (+ subjunctive); a result must be reproducible, and a fraudulent paper is retracted.",
+          "examples": [
+            {
+              "fr": "Rien ne permet d'affirmer que ce traitement soit efficace chez l'enfant.",
+              "en": "Nothing allows us to say that this treatment works in children."
+            },
+            {
+              "fr": "Ces résultats doivent être confirmés : la reproductibilité de l'étude n'est pas encore établie.",
+              "en": "These results need to be confirmed: the study has not yet been shown to be reproducible."
+            },
+            {
+              "fr": "La revue a annoncé la rétractation de l'article, dont les données avaient été falsifiées.",
+              "en": "The journal announced the retraction of the article, whose data had been falsified."
+            }
+          ]
+        },
+        {
+          "id": "u98-l3-n3",
+          "title": "L'éthique de la recherche",
+          "body": "Après les crimes des médecins nazis, le *Code de Nuremberg* (1947) a fait du consentement des sujets une règle absolue. Aujourd'hui, la recherche doit aussi respecter **l'intégrité scientifique** (ne pas **falsifier** de données), déclarer les **conflits d'intérêts** et passer par **l'évaluation par les pairs** avant toute publication. Pour **l'expérimentation animale**, la règle dite des « 3 R » demande de remplacer, réduire et raffiner.\n\nIn short: Nuremberg made consent compulsory; researchers must not falsify data, must declare conflicts of interest and must use animals as little and as gently as possible.",
+          "examples": [
+            {
+              "fr": "Le Code de Nuremberg, rédigé en 1947, impose le consentement volontaire des sujets.",
+              "en": "The Nuremberg Code, drawn up in 1947, requires the voluntary consent of subjects."
+            },
+            {
+              "fr": "Les auteurs doivent déclarer tout conflit d'intérêts avec l'industrie pharmaceutique.",
+              "en": "Authors must declare any conflict of interest with the pharmaceutical industry."
+            },
+            {
+              "fr": "L'expérimentation animale est encadrée par la règle des 3 R : remplacer, réduire, raffiner.",
+              "en": "Animal testing is governed by the 3 Rs rule: replace, reduce, refine."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u98-l3-w1",
+          "fr": "l'essai randomisé",
+          "en": "randomised trial",
+          "tip": "Masculin. Les participants sont répartis au hasard."
+        },
+        {
+          "id": "u98-l3-w2",
+          "fr": "en double aveugle",
+          "en": "double-blind",
+          "tip": "Ni le patient ni le médecin ne savent qui reçoit quoi."
+        },
+        {
+          "id": "u98-l3-w3",
+          "fr": "le groupe témoin",
+          "en": "control group",
+          "tip": "Au pluriel : les groupes témoins."
+        },
+        {
+          "id": "u98-l3-w4",
+          "fr": "le consentement éclairé",
+          "en": "informed consent",
+          "tip": "Donné après une information claire et complète."
+        },
+        {
+          "id": "u98-l3-w5",
+          "fr": "le volontaire / la volontaire",
+          "en": "volunteer",
+          "tip": "Un volontaire sain : une personne en bonne santé qui participe à un essai."
+        },
+        {
+          "id": "u98-l3-w6",
+          "fr": "le comité d'éthique",
+          "en": "ethics committee",
+          "tip": "Il doit approuver toute recherche sur l'être humain."
+        },
+        {
+          "id": "u98-l3-w7",
+          "fr": "l'autorisation de mise sur le marché",
+          "en": "marketing authorisation",
+          "tip": "L'AMM : sans elle, un médicament ne peut pas être vendu."
+        },
+        {
+          "id": "u98-l3-w8",
+          "fr": "la pharmacovigilance",
+          "en": "drug safety monitoring",
+          "tip": "La surveillance des effets secondaires après la mise sur le marché."
+        },
+        {
+          "id": "u98-l3-w9",
+          "fr": "la molécule",
+          "en": "molecule; active substance",
+          "tip": "Une nouvelle molécule contre le cancer."
+        },
+        {
+          "id": "u98-l3-w10",
+          "fr": "breveter",
+          "en": "to patent",
+          "tip": "Faire breveter une invention, une molécule."
+        },
+        {
+          "id": "u98-l3-w11",
+          "fr": "l'industrie pharmaceutique",
+          "en": "pharmaceutical industry",
+          "tip": "Féminin. On parle aussi des laboratoires pharmaceutiques."
+        },
+        {
+          "id": "u98-l3-w12",
+          "fr": "le cobaye",
+          "en": "guinea pig",
+          "tip": "Servir de cobaye : être testé comme un animal de laboratoire."
+        },
+        {
+          "id": "u98-l3-w13",
+          "fr": "l'expérimentation animale",
+          "en": "animal testing",
+          "tip": "Féminin. Encadrée par la règle des 3 R."
+        },
+        {
+          "id": "u98-l3-w14",
+          "fr": "l'intégrité scientifique",
+          "en": "research integrity",
+          "tip": "Féminin. L'honnêteté du chercheur."
+        },
+        {
+          "id": "u98-l3-w15",
+          "fr": "falsifier",
+          "en": "to falsify",
+          "tip": "Falsifier des données, des résultats."
+        },
+        {
+          "id": "u98-l3-w16",
+          "fr": "le conflit d'intérêts",
+          "en": "conflict of interest",
+          "tip": "Intérêts au pluriel."
+        },
+        {
+          "id": "u98-l3-w17",
+          "fr": "l'évaluation par les pairs",
+          "en": "peer review",
+          "tip": "Féminin. Des spécialistes relisent l'article avant sa publication."
+        },
+        {
+          "id": "u98-l3-w18",
+          "fr": "la reproductibilité",
+          "en": "reproducibility",
+          "tip": "Un résultat que d'autres équipes peuvent retrouver."
+        },
+        {
+          "id": "u98-l3-w19",
+          "fr": "la rétractation",
+          "en": "retraction (of a paper)",
+          "tip": "Le retrait officiel d'un article par la revue."
+        },
+        {
+          "id": "u98-l3-w20",
+          "fr": "le scandale sanitaire",
+          "en": "health scandal",
+          "tip": "Un médicament dangereux, du sang contaminé…"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u98-l3-s1",
+          "fr": "Les patients ont été répartis au hasard entre le groupe traité et le groupe témoin.",
+          "en": "The patients were randomly divided between the treated group and the control group.",
+          "note": "u98-l3-n1"
+        },
+        {
+          "id": "u98-l3-s2",
+          "fr": "Dans un essai en double aveugle, ni le patient ni le médecin ne connaissent le traitement reçu.",
+          "en": "In a double-blind trial, neither the patient nor the doctor knows which treatment is given.",
+          "note": "u98-l3-n1"
+        },
+        {
+          "id": "u98-l3-s3",
+          "fr": "Aucun volontaire ne participe sans avoir donné son consentement éclairé.",
+          "en": "No volunteer takes part without having given informed consent.",
+          "note": "u98-l3-n1"
+        },
+        {
+          "id": "u98-l3-s4",
+          "fr": "Une nouvelle molécule met souvent plus de dix ans à arriver en pharmacie.",
+          "en": "A new active substance often takes more than ten years to reach the pharmacy.",
+          "note": "u98-l3-n1"
+        },
+        {
+          "id": "u98-l3-s5",
+          "fr": "Rien ne permet d'affirmer que ce traitement soit efficace chez l'enfant.",
+          "en": "Nothing allows us to say that this treatment works in children.",
+          "note": "u98-l3-n2"
+        },
+        {
+          "id": "u98-l3-s6",
+          "fr": "Ces résultats doivent être confirmés : la reproductibilité de l'étude n'est pas encore établie.",
+          "en": "These results need to be confirmed: the study has not yet been shown to be reproducible.",
+          "note": "u98-l3-n2"
+        },
+        {
+          "id": "u98-l3-s7",
+          "fr": "La revue a annoncé la rétractation de l'article, dont les données avaient été falsifiées.",
+          "en": "The journal announced the retraction of the article, whose data had been falsified.",
+          "note": "u98-l3-n2"
+        },
+        {
+          "id": "u98-l3-s8",
+          "fr": "Le Code de Nuremberg, rédigé en 1947, impose le consentement volontaire des sujets.",
+          "en": "The Nuremberg Code, drawn up in 1947, requires the voluntary consent of subjects.",
+          "note": "u98-l3-n3"
+        },
+        {
+          "id": "u98-l3-s9",
+          "fr": "Les auteurs doivent déclarer tout conflit d'intérêts avec l'industrie pharmaceutique.",
+          "en": "Authors must declare any conflict of interest with the pharmaceutical industry.",
+          "note": "u98-l3-n3"
+        },
+        {
+          "id": "u98-l3-s10",
+          "fr": "L'expérimentation animale est encadrée par la règle des 3 R : remplacer, réduire, raffiner.",
+          "en": "Animal testing is governed by the 3 Rs rule: replace, reduce, refine.",
+          "note": "u98-l3-n3"
+        },
+        {
+          "id": "u98-l3-s11",
+          "fr": "Le Mediator, retiré du marché en 2009, reste l'un des grands scandales sanitaires français.",
+          "en": "Mediator, withdrawn from the market in 2009, remains one of France's great health scandals."
+        },
+        {
+          "id": "u98-l3-s12",
+          "fr": "« Je ne veux pas servir de cobaye », a dit le patient avant d'accepter l'essai.",
+          "en": "'I don't want to be a guinea pig,' the patient said before agreeing to the trial."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u98-l3-g1",
+          "prompt": "Les patients du groupe ___ ont reçu un placebo.",
+          "en": "The patients in the control group received a placebo.",
+          "answer": "témoin",
+          "options": [
+            "témoin",
+            "témoins",
+            "témoigné"
+          ],
+          "why": "u98-l3-n1"
+        },
+        {
+          "id": "u98-l3-g2",
+          "prompt": "Dans un essai en double ___, personne ne sait qui reçoit quoi.",
+          "en": "In a double-blind trial, nobody knows who receives what.",
+          "answer": "aveugle",
+          "options": [
+            "aveugle",
+            "aveugles",
+            "aveuglé"
+          ],
+          "why": "u98-l3-n1"
+        },
+        {
+          "id": "u98-l3-g3",
+          "prompt": "Chaque volontaire doit donner son consentement ___.",
+          "en": "Each volunteer must give informed consent.",
+          "answer": "éclairé",
+          "options": [
+            "éclairé",
+            "éclairée",
+            "éclairer"
+          ],
+          "why": "u98-l3-n1"
+        },
+        {
+          "id": "u98-l3-g4",
+          "prompt": "Les données de l'article avaient été ___.",
+          "en": "The article's data had been falsified.",
+          "answer": "falsifiées",
+          "options": [
+            "falsifiées",
+            "falsifiés",
+            "falsifier"
+          ],
+          "why": "u98-l3-n2"
+        },
+        {
+          "id": "u98-l3-g5",
+          "prompt": "La revue a annoncé la ___ de l'article.",
+          "en": "The journal announced the retraction of the article.",
+          "answer": "rétractation",
+          "options": [
+            "rétractation",
+            "rétractations",
+            "rétractassion"
+          ],
+          "why": "u98-l3-n2"
+        },
+        {
+          "id": "u98-l3-g6",
+          "prompt": "Les auteurs doivent déclarer tout ___ d'intérêts.",
+          "en": "Authors must declare any conflict of interest.",
+          "answer": "conflit",
+          "options": [
+            "conflit",
+            "conflits",
+            "confli"
+          ],
+          "why": "u98-l3-n3"
+        },
+        {
+          "id": "u98-l3-g7",
+          "prompt": "Avant publication, l'article passe par l'évaluation ___ les pairs.",
+          "en": "Before publication, the article goes through peer review.",
+          "answer": "par",
+          "options": [
+            "par",
+            "de",
+            "entre"
+          ],
+          "why": "u98-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u98-l3-v1",
+          "kind": "timeline",
+          "title": "Le long chemin d'un médicament",
+          "caption": "Du laboratoire à la pharmacie, il faut souvent plus de dix ans.",
+          "points": [
+            {
+              "label": "Recherche préclinique",
+              "fr": "On teste la molécule en laboratoire, sur des cellules puis sur des animaux.",
+              "en": "The substance is tested in the lab, on cells and then on animals."
+            },
+            {
+              "label": "Phase 1",
+              "fr": "Quelques dizaines de volontaires en bonne santé : on vérifie la tolérance.",
+              "en": "A few dozen healthy volunteers: checking that it is well tolerated."
+            },
+            {
+              "label": "Phase 2",
+              "fr": "Quelques centaines de patients : on cherche la bonne dose et un premier signe d'efficacité.",
+              "en": "A few hundred patients: finding the right dose and a first sign that it works."
+            },
+            {
+              "label": "Phase 3",
+              "fr": "Des milliers de patients, souvent en double aveugle, face à un placebo ou à un traitement existant.",
+              "en": "Thousands of patients, often double-blind, against a placebo or an existing treatment."
+            },
+            {
+              "label": "AMM",
+              "fr": "Les autorités accordent l'autorisation de mise sur le marché.",
+              "en": "The authorities grant marketing authorisation."
+            },
+            {
+              "label": "Phase 4",
+              "fr": "La pharmacovigilance surveille les effets secondaires une fois le médicament vendu.",
+              "en": "Drug safety monitoring tracks side effects once the medicine is on sale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u98-l4",
+      "title": "Debate",
+      "goal": "I can take part in an ethical debate, weigh values against each other and talk about changing the law.",
+      "notes": [
+        {
+          "id": "u98-l4-n1",
+          "title": "Défendre une valeur : au nom de, primer sur",
+          "body": "Dans un débat éthique, chacun s'appuie sur des valeurs. **Au nom de** + valeur dit ce qui justifie une position : *au nom de la liberté individuelle*. **Primer sur** dit qu'une valeur l'emporte sur une autre : *pour certains, l'intérêt général prime sur les choix de chacun*. Le **principe de précaution** demande d'agir avant d'avoir une certitude, quand le risque est grave. Pour un traitement, on pèse la **balance bénéfice-risque**.\n\nIn short: au nom de (in the name of), primer sur (to take precedence over), the precautionary principle, the benefit-risk balance.",
+          "examples": [
+            {
+              "fr": "Au nom de la liberté individuelle, certains refusent toute vaccination obligatoire.",
+              "en": "In the name of individual freedom, some people reject any compulsory vaccination."
+            },
+            {
+              "fr": "Pour d'autres, l'intérêt général doit primer sur les choix de chacun.",
+              "en": "For others, the general interest must take precedence over individual choices."
+            },
+            {
+              "fr": "Pour ce médicament, la balance bénéfice-risque reste favorable.",
+              "en": "For this medicine, the benefit-risk balance remains favourable."
+            }
+          ]
+        },
+        {
+          "id": "u98-l4-n2",
+          "title": "Les principes de l'éthique médicale",
+          "body": "En éthique médicale, on cite souvent quatre principes : le respect de l'autonomie du patient, la **bienfaisance** (faire le bien), la **non-malfaisance** (ne pas nuire) et la justice. On oppose souvent l'autonomie au **paternalisme** médical, où le médecin décide à la place du patient. Les adversaires d'une réforme invoquent parfois la **pente glissante** : une première exception en entraînerait d'autres. Ses partisans répondent qu'une loi bien rédigée fixe une **ligne rouge** qu'on ne peut pas **transgresser**.\n\nIn short: autonomy, beneficence, non-maleficence and justice; the slippery-slope argument against a reform, and the 'red line' reply.",
+          "examples": [
+            {
+              "fr": "« D'abord, ne pas nuire » : c'est le principe de non-malfaisance.",
+              "en": "'First, do no harm': that is the principle of non-maleficence."
+            },
+            {
+              "fr": "Selon l'argument de la pente glissante, une première exception ouvrirait la porte à toutes les autres.",
+              "en": "According to the slippery-slope argument, a first exception would open the door to all the others."
+            },
+            {
+              "fr": "Pour ses partisans, la loi fixe une ligne rouge qu'aucun médecin ne pourra transgresser.",
+              "en": "For its supporters, the law sets a red line that no doctor will be able to cross."
+            }
+          ]
+        },
+        {
+          "id": "u98-l4-n3",
+          "title": "Changer la loi : légiférer, légaliser, dépénaliser",
+          "body": "**Légiférer**, c'est faire des lois : *faut-il légiférer sur ce sujet ?* **Légaliser**, c'est rendre une pratique légale ; **dépénaliser**, c'est supprimer les peines prévues, sans forcément l'autoriser pleinement. Pour respecter les convictions des **soignants**, la loi leur accorde parfois une **clause de conscience** : un médecin peut refuser un acte contraire à ses convictions, à condition d'orienter le patient vers un **confrère**.\n\nIn short: légiférer (to legislate), légaliser (to legalise), dépénaliser (to decriminalise); the clause de conscience lets health workers refuse certain acts.",
+          "examples": [
+            {
+              "fr": "En 1975, la loi Veil a dépénalisé l'avortement en France.",
+              "en": "In 1975, the Veil law decriminalised abortion in France."
+            },
+            {
+              "fr": "Un médecin peut invoquer sa clause de conscience, mais il doit alors orienter la patiente vers un confrère.",
+              "en": "A doctor can invoke the conscience clause, but must then refer the patient to a colleague."
+            },
+            {
+              "fr": "Avant de légiférer, le gouvernement a consulté des soignants et des juristes.",
+              "en": "Before legislating, the government consulted health workers and lawyers."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u98-l4-w1",
+          "fr": "au nom de",
+          "en": "in the name of",
+          "tip": "Au nom de la liberté, de la loi, du peuple."
+        },
+        {
+          "id": "u98-l4-w2",
+          "fr": "primer sur",
+          "en": "to take precedence over",
+          "tip": "La sécurité prime sur le confort."
+        },
+        {
+          "id": "u98-l4-w3",
+          "fr": "le principe de précaution",
+          "en": "precautionary principle",
+          "tip": "Inscrit dans la Constitution française depuis 2005, pour l'environnement."
+        },
+        {
+          "id": "u98-l4-w4",
+          "fr": "la balance bénéfice-risque",
+          "en": "benefit-risk balance",
+          "tip": "Les avantages d'un traitement comparés à ses dangers."
+        },
+        {
+          "id": "u98-l4-w5",
+          "fr": "la liberté individuelle",
+          "en": "individual freedom",
+          "tip": "Celle de chaque personne."
+        },
+        {
+          "id": "u98-l4-w6",
+          "fr": "l'intérêt général",
+          "en": "general interest, public interest",
+          "tip": "Masculin. Ce qui est bon pour la société tout entière."
+        },
+        {
+          "id": "u98-l4-w7",
+          "fr": "le paternalisme",
+          "en": "paternalism",
+          "tip": "Le paternalisme médical : le médecin décide à la place du patient."
+        },
+        {
+          "id": "u98-l4-w8",
+          "fr": "la bienfaisance",
+          "en": "beneficence, doing good",
+          "tip": "En éthique médicale : agir pour le bien du patient."
+        },
+        {
+          "id": "u98-l4-w9",
+          "fr": "la non-malfaisance",
+          "en": "non-maleficence, doing no harm",
+          "tip": "Le vieux principe médical : « d'abord, ne pas nuire »."
+        },
+        {
+          "id": "u98-l4-w10",
+          "fr": "la pente glissante",
+          "en": "slippery slope",
+          "tip": "L'argument : une petite exception mènerait à de grandes dérives."
+        },
+        {
+          "id": "u98-l4-w11",
+          "fr": "la ligne rouge",
+          "en": "red line",
+          "tip": "Ce qu'on ne doit jamais franchir."
+        },
+        {
+          "id": "u98-l4-w12",
+          "fr": "transgresser",
+          "en": "to break, to cross (a rule, a limit)",
+          "tip": "Transgresser un interdit, une loi."
+        },
+        {
+          "id": "u98-l4-w13",
+          "fr": "le cas de conscience",
+          "en": "moral dilemma, matter of conscience",
+          "tip": "Une décision difficile, entre deux devoirs."
+        },
+        {
+          "id": "u98-l4-w14",
+          "fr": "légiférer",
+          "en": "to legislate",
+          "tip": "Je légifère, nous légiférons."
+        },
+        {
+          "id": "u98-l4-w15",
+          "fr": "légaliser",
+          "en": "to legalise",
+          "tip": "Le nom : la légalisation."
+        },
+        {
+          "id": "u98-l4-w16",
+          "fr": "dépénaliser",
+          "en": "to decriminalise",
+          "tip": "Le nom : la dépénalisation."
+        },
+        {
+          "id": "u98-l4-w17",
+          "fr": "la clause de conscience",
+          "en": "conscience clause",
+          "tip": "Le droit, pour un soignant, de refuser certains actes."
+        },
+        {
+          "id": "u98-l4-w18",
+          "fr": "le confrère / la consœur",
+          "en": "colleague (in a profession)",
+          "tip": "Entre médecins, avocats… : un confrère, une consœur."
+        },
+        {
+          "id": "u98-l4-w19",
+          "fr": "le soignant / la soignante",
+          "en": "health worker, carer",
+          "tip": "Les médecins, les infirmiers, les aides-soignants…"
+        },
+        {
+          "id": "u98-l4-w20",
+          "fr": "militer pour",
+          "en": "to campaign for",
+          "tip": "Militer pour une cause, dans une association."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u98-l4-s1",
+          "fr": "Au nom de la liberté individuelle, certains refusent toute vaccination obligatoire.",
+          "en": "In the name of individual freedom, some people reject any compulsory vaccination.",
+          "note": "u98-l4-n1"
+        },
+        {
+          "id": "u98-l4-s2",
+          "fr": "Pour d'autres, l'intérêt général doit primer sur les choix de chacun.",
+          "en": "For others, the general interest must take precedence over individual choices.",
+          "note": "u98-l4-n1"
+        },
+        {
+          "id": "u98-l4-s3",
+          "fr": "Pour ce médicament, la balance bénéfice-risque reste favorable.",
+          "en": "For this medicine, the benefit-risk balance remains favourable.",
+          "note": "u98-l4-n1"
+        },
+        {
+          "id": "u98-l4-s4",
+          "fr": "« D'abord, ne pas nuire » : c'est le principe de non-malfaisance.",
+          "en": "'First, do no harm': that is the principle of non-maleficence.",
+          "note": "u98-l4-n2"
+        },
+        {
+          "id": "u98-l4-s5",
+          "fr": "Selon l'argument de la pente glissante, une première exception ouvrirait la porte à toutes les autres.",
+          "en": "According to the slippery-slope argument, a first exception would open the door to all the others.",
+          "note": "u98-l4-n2"
+        },
+        {
+          "id": "u98-l4-s6",
+          "fr": "Pour ses partisans, la loi fixe une ligne rouge qu'aucun médecin ne pourra transgresser.",
+          "en": "For its supporters, the law sets a red line that no doctor will be able to cross.",
+          "note": "u98-l4-n2"
+        },
+        {
+          "id": "u98-l4-s7",
+          "fr": "Autrefois, le paternalisme médical laissait peu de place à l'avis du patient.",
+          "en": "In the past, medical paternalism left little room for the patient's opinion.",
+          "note": "u98-l4-n2"
+        },
+        {
+          "id": "u98-l4-s8",
+          "fr": "En 1975, la loi Veil a dépénalisé l'avortement en France.",
+          "en": "In 1975, the Veil law decriminalised abortion in France.",
+          "note": "u98-l4-n3"
+        },
+        {
+          "id": "u98-l4-s9",
+          "fr": "Un médecin peut invoquer sa clause de conscience, mais il doit alors orienter la patiente vers un confrère.",
+          "en": "A doctor can invoke the conscience clause, but must then refer the patient to a colleague.",
+          "note": "u98-l4-n3"
+        },
+        {
+          "id": "u98-l4-s10",
+          "fr": "Avant de légiférer, le gouvernement a consulté des soignants et des juristes.",
+          "en": "Before legislating, the government consulted health workers and lawyers.",
+          "note": "u98-l4-n3"
+        },
+        {
+          "id": "u98-l4-s11",
+          "fr": "Cette décision a posé un vrai cas de conscience à l'équipe médicale.",
+          "en": "This decision posed a real moral dilemma for the medical team."
+        },
+        {
+          "id": "u98-l4-s12",
+          "fr": "Plusieurs associations militent pour une meilleure prise en charge de la douleur.",
+          "en": "Several associations are campaigning for better pain management."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u98-l4-g1",
+          "prompt": "___ nom de la liberté individuelle, il refuse ce vaccin.",
+          "en": "In the name of individual freedom, he refuses this vaccine.",
+          "answer": "Au",
+          "options": [
+            "Au",
+            "À",
+            "En"
+          ],
+          "why": "u98-l4-n1"
+        },
+        {
+          "id": "u98-l4-g2",
+          "prompt": "Pour eux, l'intérêt général prime ___ la liberté de chacun.",
+          "en": "For them, the general interest takes precedence over each person's freedom.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "à",
+            "de"
+          ],
+          "why": "u98-l4-n1"
+        },
+        {
+          "id": "u98-l4-g3",
+          "prompt": "Pour ce traitement, la balance bénéfice-___ reste favorable.",
+          "en": "For this treatment, the benefit-risk balance remains favourable.",
+          "answer": "risque",
+          "options": [
+            "risque",
+            "risques",
+            "risqué"
+          ],
+          "why": "u98-l4-n1"
+        },
+        {
+          "id": "u98-l4-g4",
+          "prompt": "« D'abord, ne pas nuire » : c'est le principe de non-___.",
+          "en": "'First, do no harm': that's the principle of non-maleficence.",
+          "answer": "malfaisance",
+          "options": [
+            "malfaisance",
+            "malfaisence",
+            "malfesance"
+          ],
+          "why": "u98-l4-n2"
+        },
+        {
+          "id": "u98-l4-g5",
+          "prompt": "Aucun médecin ne pourra ___ cette ligne rouge.",
+          "en": "No doctor will be able to cross this red line.",
+          "answer": "transgresser",
+          "options": [
+            "transgresser",
+            "transgressé",
+            "transgresse"
+          ],
+          "why": "u98-l4-n2"
+        },
+        {
+          "id": "u98-l4-g6",
+          "prompt": "En 1975, la loi Veil a ___ l'avortement.",
+          "en": "In 1975, the Veil law decriminalised abortion.",
+          "answer": "dépénalisé",
+          "options": [
+            "dépénalisé",
+            "dépénalisée",
+            "dépénaliser"
+          ],
+          "why": "u98-l4-n3"
+        },
+        {
+          "id": "u98-l4-g7",
+          "prompt": "Ce médecin a invoqué sa clause de ___.",
+          "en": "This doctor invoked the conscience clause.",
+          "answer": "conscience",
+          "options": [
+            "conscience",
+            "consience",
+            "consciences"
+          ],
+          "why": "u98-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u98-l4-v1",
+          "kind": "scale",
+          "title": "De l'interdiction à la légalisation",
+          "from": "Interdit",
+          "to": "Légal",
+          "caption": "Tolérer : la loi interdit, mais on ne poursuit pas. Dépénaliser : on supprime les peines. Légaliser : la pratique devient légale, en général sous conditions.",
+          "items": [
+            {
+              "fr": "interdire et punir",
+              "en": "to ban and punish"
+            },
+            {
+              "fr": "tolérer",
+              "en": "to tolerate"
+            },
+            {
+              "fr": "dépénaliser",
+              "en": "to decriminalise"
+            },
+            {
+              "fr": "légaliser",
+              "en": "to legalise"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u98-l5",
+      "title": "An ethics debate",
+      "goal": "I can follow a balanced article on the end-of-life debate and report what each side says.",
+      "notes": [
+        {
+          "id": "u98-l5-n1",
+          "title": "L'incise : « … », explique-t-elle",
+          "body": "Dans un article, on cite les personnes avec une **incise** : un verbe de parole placé après ou au milieu de la citation, avec le sujet **inversé**. *« Donner la mort n'est pas un soin », résume un médecin.* Avec un pronom, on met un trait d'union, et un -t- entre deux voyelles : *explique-t-elle, conclut-il*. On varie les verbes : *explique, affirme, souligne, résume, insiste, s'inquiète*.\n\nIn short: after a quotation, put the speech verb first, then the subject: « … », résume un médecin / explique-t-elle.",
+          "examples": [
+            {
+              "fr": "« Donner la mort n'est pas un soin », résume un médecin.",
+              "en": "'Causing death is not care,' a doctor sums up."
+            },
+            {
+              "fr": "« Respecter la volonté du malade est la dernière forme de soin », explique une militante.",
+              "en": "'Respecting the patient's wishes is the last form of care,' a campaigner explains."
+            },
+            {
+              "fr": "« Il faut d'abord développer les soins palliatifs », insiste-t-il.",
+              "en": "'Palliative care must be developed first,' he insists."
+            }
+          ]
+        },
+        {
+          "id": "u98-l5-n2",
+          "title": "Les mots de la fin de vie",
+          "body": "La loi française distingue plusieurs situations. **L'acharnement thérapeutique** (en droit, **l'obstination déraisonnable**) est interdit. **La sédation profonde et continue** endort un patient en **phase terminale** jusqu'à son **décès**. **Les directives anticipées** disent à l'avance ce qu'on souhaite ; **la personne de confiance** parle pour le patient. **L'euthanasie** (un médecin provoque la mort) et **le suicide assisté** (le patient prend lui-même le produit) sont au cœur du débat sur **l'aide à mourir**.\n\nIn short: futile treatment is banned, deep continuous sedation is allowed, advance directives and a trusted person speak for the patient; euthanasia and assisted suicide are what the debate is about.",
+          "examples": [
+            {
+              "fr": "Il a rédigé ses directives anticipées et désigné sa fille comme personne de confiance.",
+              "en": "He wrote his advance directives and named his daughter as his trusted person."
+            },
+            {
+              "fr": "Les soins palliatifs cherchent à soulager la douleur, pas à guérir.",
+              "en": "Palliative care aims to relieve pain, not to cure."
+            },
+            {
+              "fr": "La loi interdit l'acharnement thérapeutique.",
+              "en": "The law bans futile medical treatment."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u98-l5-w1",
+          "fr": "la fin de vie",
+          "en": "end of life",
+          "tip": "Le débat sur la fin de vie."
+        },
+        {
+          "id": "u98-l5-w2",
+          "fr": "les soins palliatifs",
+          "en": "palliative care",
+          "tip": "Des soins qui soulagent quand on ne peut plus guérir."
+        },
+        {
+          "id": "u98-l5-w3",
+          "fr": "l'accompagnement",
+          "en": "support, care (for the dying and their families)",
+          "tip": "Masculin. L'accompagnement des malades et de leurs proches."
+        },
+        {
+          "id": "u98-l5-w4",
+          "fr": "soulager",
+          "en": "to relieve, to ease",
+          "tip": "Soulager la douleur. Le nom : le soulagement."
+        },
+        {
+          "id": "u98-l5-w5",
+          "fr": "incurable",
+          "en": "incurable",
+          "tip": "Une maladie incurable : qu'on ne peut pas guérir."
+        },
+        {
+          "id": "u98-l5-w6",
+          "fr": "le pronostic vital",
+          "en": "prognosis (whether the patient will survive)",
+          "tip": "Son pronostic vital est engagé : sa vie est en danger."
+        },
+        {
+          "id": "u98-l5-w7",
+          "fr": "la phase terminale",
+          "en": "terminal stage",
+          "tip": "La dernière étape d'une maladie mortelle."
+        },
+        {
+          "id": "u98-l5-w8",
+          "fr": "l'agonie",
+          "en": "death throes, final suffering",
+          "tip": "Féminin. Les derniers moments avant la mort."
+        },
+        {
+          "id": "u98-l5-w9",
+          "fr": "le décès",
+          "en": "death (formal)",
+          "tip": "Le mot administratif pour la mort : un acte de décès."
+        },
+        {
+          "id": "u98-l5-w10",
+          "fr": "les proches",
+          "en": "family and close friends",
+          "tip": "Ceux qui sont proches de quelqu'un : famille, amis."
+        },
+        {
+          "id": "u98-l5-w11",
+          "fr": "l'acharnement thérapeutique",
+          "en": "futile medical treatment",
+          "tip": "Masculin. Continuer des traitements inutiles à tout prix."
+        },
+        {
+          "id": "u98-l5-w12",
+          "fr": "l'obstination déraisonnable",
+          "en": "unreasonable obstinacy (legal term for futile treatment)",
+          "tip": "Féminin. Le terme de la loi pour l'acharnement thérapeutique."
+        },
+        {
+          "id": "u98-l5-w13",
+          "fr": "la sédation profonde et continue",
+          "en": "deep, continuous sedation",
+          "tip": "Prévue par la loi Claeys-Leonetti de 2016."
+        },
+        {
+          "id": "u98-l5-w14",
+          "fr": "les directives anticipées",
+          "en": "advance directives",
+          "tip": "Les volontés écrites d'un patient pour sa fin de vie."
+        },
+        {
+          "id": "u98-l5-w15",
+          "fr": "la personne de confiance",
+          "en": "trusted person (who speaks for the patient)",
+          "tip": "Choisie par le patient, elle parle en son nom s'il ne peut plus s'exprimer."
+        },
+        {
+          "id": "u98-l5-w16",
+          "fr": "l'euthanasie",
+          "en": "euthanasia",
+          "tip": "Féminin. Un médecin provoque la mort à la demande du patient."
+        },
+        {
+          "id": "u98-l5-w17",
+          "fr": "le suicide assisté",
+          "en": "assisted suicide",
+          "tip": "Le patient prend lui-même le produit qu'on lui a fourni."
+        },
+        {
+          "id": "u98-l5-w18",
+          "fr": "l'aide à mourir",
+          "en": "assistance in dying",
+          "tip": "Féminin. L'expression choisie par les textes débattus au Parlement."
+        },
+        {
+          "id": "u98-l5-w19",
+          "fr": "la convention citoyenne",
+          "en": "citizens' convention, citizens' assembly",
+          "tip": "Des citoyens tirés au sort qui étudient un sujet et donnent leur avis."
+        },
+        {
+          "id": "u98-l5-w20",
+          "fr": "mourir dans la dignité",
+          "en": "to die with dignity",
+          "tip": "Une expression souvent employée par les partisans de l'aide à mourir."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u98-l5-s1",
+          "fr": "« Donner la mort n'est pas un soin », résume un médecin.",
+          "en": "'Causing death is not care,' a doctor sums up.",
+          "note": "u98-l5-n1"
+        },
+        {
+          "id": "u98-l5-s2",
+          "fr": "« Il faut d'abord développer les soins palliatifs », insiste-t-il.",
+          "en": "'Palliative care must be developed first,' he insists.",
+          "note": "u98-l5-n1"
+        },
+        {
+          "id": "u98-l5-s3",
+          "fr": "Il a rédigé ses directives anticipées et désigné sa fille comme personne de confiance.",
+          "en": "He wrote his advance directives and named his daughter as his trusted person.",
+          "note": "u98-l5-n2"
+        },
+        {
+          "id": "u98-l5-s4",
+          "fr": "Les soins palliatifs cherchent à soulager la douleur, pas à guérir.",
+          "en": "Palliative care aims to relieve pain, not to cure.",
+          "note": "u98-l5-n2"
+        },
+        {
+          "id": "u98-l5-s5",
+          "fr": "La loi interdit l'acharnement thérapeutique, que les juristes appellent « obstination déraisonnable ».",
+          "en": "The law bans futile treatment, which lawyers call 'unreasonable obstinacy'.",
+          "note": "u98-l5-n2"
+        },
+        {
+          "id": "u98-l5-s6",
+          "fr": "Un patient en phase terminale peut demander une sédation profonde et continue jusqu'à son décès.",
+          "en": "A patient at the terminal stage can ask for deep, continuous sedation until death.",
+          "note": "u98-l5-n2"
+        },
+        {
+          "id": "u98-l5-s7",
+          "fr": "La Belgique et les Pays-Bas ont légalisé l'euthanasie en 2002.",
+          "en": "Belgium and the Netherlands legalised euthanasia in 2002."
+        },
+        {
+          "id": "u98-l5-s8",
+          "fr": "En Suisse, l'assistance au suicide est tolérée depuis longtemps.",
+          "en": "In Switzerland, assisted suicide has long been tolerated."
+        },
+        {
+          "id": "u98-l5-s9",
+          "fr": "Pour les partisans d'une évolution, chacun devrait pouvoir mourir dans la dignité.",
+          "en": "For those in favour of change, everyone should be able to die with dignity."
+        },
+        {
+          "id": "u98-l5-s10",
+          "fr": "Les opposants craignent que les plus fragiles se sentent un poids pour leurs proches.",
+          "en": "Opponents fear that the most vulnerable might feel a burden to their families."
+        },
+        {
+          "id": "u98-l5-s11",
+          "fr": "En 2023, une convention citoyenne s'est prononcée pour une aide à mourir sous conditions.",
+          "en": "In 2023, a citizens' convention came out in favour of assistance in dying under conditions."
+        },
+        {
+          "id": "u98-l5-s12",
+          "fr": "Les deux camps s'accordent au moins sur un point : l'accompagnement des malades en fin de vie doit progresser.",
+          "en": "The two sides agree on one point at least: support for patients at the end of life must improve."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u98-l5-g1",
+          "prompt": "« Donner la mort n'est pas un soin », ___ un médecin.",
+          "en": "'Causing death is not care,' a doctor sums up.",
+          "answer": "résume",
+          "options": [
+            "résume",
+            "résumé",
+            "il résume"
+          ],
+          "why": "u98-l5-n1"
+        },
+        {
+          "id": "u98-l5-g2",
+          "prompt": "« C'est une question de liberté », ___ une militante.",
+          "en": "'It's a question of freedom,' a campaigner says.",
+          "answer": "affirme",
+          "options": [
+            "affirme",
+            "affirme-t-elle",
+            "elle affirme"
+          ],
+          "why": "u98-l5-n1"
+        },
+        {
+          "id": "u98-l5-g3",
+          "prompt": "Elle a désigné sa fille comme personne de ___.",
+          "en": "She named her daughter as her trusted person.",
+          "answer": "confiance",
+          "options": [
+            "confiance",
+            "confiante",
+            "confidence"
+          ],
+          "why": "u98-l5-n2"
+        },
+        {
+          "id": "u98-l5-g4",
+          "prompt": "La loi interdit l'acharnement ___.",
+          "en": "The law bans futile medical treatment.",
+          "answer": "thérapeutique",
+          "options": [
+            "thérapeutique",
+            "thérapeutiques",
+            "thérapique"
+          ],
+          "why": "u98-l5-n2"
+        },
+        {
+          "id": "u98-l5-g5",
+          "prompt": "Son pronostic ___ est engagé à court terme.",
+          "en": "His life is at risk in the short term.",
+          "answer": "vital",
+          "options": [
+            "vital",
+            "vitale",
+            "vitaux"
+          ],
+          "why": "u98-l5-n2"
+        },
+        {
+          "id": "u98-l5-g6",
+          "prompt": "Les soins palliatifs cherchent à ___ la douleur.",
+          "en": "Palliative care aims to relieve pain.",
+          "answer": "soulager",
+          "options": [
+            "soulager",
+            "soulagé",
+            "soulage"
+          ],
+          "why": "u98-l5-n2"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u98-l5-r1",
+          "kind": "article",
+          "title": "Fin de vie : faut-il changer la loi ?",
+          "source": "Written for the course",
+          "intro": "Plume sums up the end-of-life debate for L'Écho de Vallonsec, as it stood in 2025. The law on this subject may change, so check the current situation. Notice how she gives each side its arguments and its own quotation.",
+          "lines": [
+            {
+              "fr": "Faut-il permettre à un malade incurable de demander à mourir ?",
+              "en": "Should an incurably ill patient be allowed to ask to die?"
+            },
+            {
+              "fr": "En France, la question divise depuis des années, et elle revient régulièrement devant le Parlement.",
+              "en": "In France, the question has divided opinion for years, and it keeps coming back before Parliament."
+            },
+            {
+              "fr": "Que dit la loi ? Depuis la loi Leonetti de 2005, l'acharnement thérapeutique, que les juristes appellent « obstination déraisonnable », est interdit : les traitements qui ne servent plus qu'à prolonger artificiellement la vie peuvent être arrêtés.",
+              "en": "What does the law say? Since the Leonetti law of 2005, futile treatment, which lawyers call 'unreasonable obstinacy', has been banned: treatments that only prolong life artificially can be stopped."
+            },
+            {
+              "fr": "La loi Claeys-Leonetti de 2016 va plus loin : un patient atteint d'une maladie grave et incurable, dont le pronostic vital est engagé à court terme et qui souffre malgré les traitements, peut demander une sédation profonde et continue jusqu'à son décès.",
+              "en": "The Claeys-Leonetti law of 2016 goes further: a patient with a serious, incurable illness, whose life is at risk in the short term and who is suffering despite treatment, can ask for deep, continuous sedation until death."
+            },
+            {
+              "fr": "Chacun peut aussi rédiger des directives anticipées, pour dire à l'avance ce qu'il souhaite, et désigner une personne de confiance qui parlera en son nom s'il ne peut plus s'exprimer.",
+              "en": "Everyone can also write advance directives, to say in advance what they want, and name a trusted person who will speak for them if they can no longer express themselves."
+            },
+            {
+              "fr": "En revanche, l'euthanasie, où un médecin provoque la mort à la demande du patient, et le suicide assisté, où le patient prend lui-même un produit mortel, ne sont pas autorisés.",
+              "en": "On the other hand, euthanasia, where a doctor causes death at the patient's request, and assisted suicide, where the patient takes a lethal substance themselves, are not permitted."
+            },
+            {
+              "fr": "Plusieurs pays voisins ont fait un autre choix : la Belgique et les Pays-Bas ont légalisé l'euthanasie en 2002, et la Suisse tolère depuis longtemps l'assistance au suicide.",
+              "en": "Several neighbouring countries have chosen differently: Belgium and the Netherlands legalised euthanasia in 2002, and Switzerland has long tolerated assisted suicide."
+            },
+            {
+              "fr": "En 2023, une convention citoyenne de 184 Français tirés au sort s'est prononcée, à environ trois quarts de ses membres, pour ouvrir une « aide active à mourir » sous conditions.",
+              "en": "In 2023, a citizens' convention of 184 French people drawn by lot came out, with about three quarters of its members, in favour of allowing 'active assistance in dying' under conditions."
+            },
+            {
+              "fr": "En mai 2025, l'Assemblée nationale a adopté en première lecture un texte créant une « aide à mourir », ainsi qu'un texte sur les soins palliatifs ; le débat parlementaire se poursuit.",
+              "en": "In May 2025, the National Assembly passed at first reading a bill creating 'assistance in dying', as well as a bill on palliative care; the parliamentary debate goes on."
+            },
+            {
+              "fr": "Pour les partisans d'une évolution, il s'agit avant tout de liberté : chacun devrait pouvoir choisir de mourir dans la dignité, plutôt que de subir une longue agonie.",
+              "en": "For those in favour of change, it is above all about freedom: everyone should be able to choose to die with dignity rather than endure a long, painful death."
+            },
+            {
+              "fr": "« Quand on ne peut plus soulager la souffrance, respecter la volonté du malade est la dernière forme de soin », explique une militante associative.",
+              "en": "'When suffering can no longer be relieved, respecting the patient's wishes is the last form of care,' explains a campaigner from an association."
+            },
+            {
+              "fr": "Les opposants, parmi lesquels de nombreux soignants en soins palliatifs, craignent au contraire que les personnes les plus fragiles se sentent un poids pour leurs proches.",
+              "en": "Opponents, including many palliative-care workers, fear on the contrary that the most vulnerable people might feel a burden to their families."
+            },
+            {
+              "fr": "« Donner la mort n'est pas un soin », résume un médecin. Pour eux, la priorité est l'accompagnement des malades, d'autant que l'accès aux soins palliatifs reste très inégal selon les territoires.",
+              "en": "'Causing death is not care,' a doctor sums up. For them, the priority is supporting patients, all the more since access to palliative care remains very unequal from one area to another."
+            },
+            {
+              "fr": "Entre ces deux positions, beaucoup cherchent un équilibre : comment respecter la volonté de chacun sans fragiliser les plus vulnérables ?",
+              "en": "Between these two positions, many are looking for a balance: how can everyone's wishes be respected without putting the most vulnerable at risk?"
+            },
+            {
+              "fr": "Sur un point au moins, les deux camps se rejoignent : avant de parler de mourir, il faut pouvoir être bien soigné.",
+              "en": "On one point at least, the two sides agree: before talking about dying, people must be able to get good care."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does the 2016 law allow?",
+              "options": [
+                "Deep, continuous sedation for some patients at the end of life",
+                "Euthanasia on request",
+                "Assisted suicide in hospital"
+              ],
+              "answer": "Deep, continuous sedation for some patients at the end of life"
+            },
+            {
+              "q": "Which countries legalised euthanasia in 2002, according to the article?",
+              "options": [
+                "Belgium and the Netherlands",
+                "Switzerland and Belgium",
+                "Spain and Portugal"
+              ],
+              "answer": "Belgium and the Netherlands"
+            },
+            {
+              "q": "What do opponents fear?",
+              "options": [
+                "That the most vulnerable might feel a burden to their families",
+                "That doctors will lose their jobs",
+                "That the reform will cost too much"
+              ],
+              "answer": "That the most vulnerable might feel a burden to their families"
+            },
+            {
+              "q": "What do both sides agree on, according to the article?",
+              "options": [
+                "People must be able to get good care first",
+                "The law should not change",
+                "Euthanasia should be legal"
+              ],
+              "answer": "People must be able to get good care first"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

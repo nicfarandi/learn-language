@@ -1,0 +1,1977 @@
+{
+  "id": "u96",
+  "number": 96,
+  "title": "Economy and finance",
+  "summary": "Read economic figures with a critical eye, tell the story of a crisis, explain inflation and present a budget debate without taking sides. Then read an article that explains inflation from Basile's bakery.",
+  "canDo": [
+    "I can present and interpret economic figures: GDP, growth, deficits, averages and medians.",
+    "I can explain how a financial crisis starts and spreads, and tell its story in the narrative present.",
+    "I can explain what inflation is, what causes it and how the central bank fights it.",
+    "I can present a debate on public finances neutrally, giving each side's arguments."
+  ],
+  "lessons": [
+    {
+      "id": "u96-l1",
+      "title": "Data",
+      "goal": "I can present economic figures precisely and read them with caution.",
+      "notes": [
+        {
+          "id": "u96-l1-n1",
+          "title": "Présenter un chiffre",
+          "body": "Pour donner un chiffre avec précision, on évite le simple verbe *être*. **S'élever à** donne un total : *la dette s'élève à 3 300 milliards d'euros*. **Afficher** présente un résultat : *l'économie affiche une croissance de 1 %*. **Se contracter** veut dire diminuer, quand on parle du PIB ou d'un marché. **En glissement annuel** compare avec la même période de l'année précédente.\n\nIn short: s'élever à gives a total, afficher shows a result, se contracter means to shrink, en glissement annuel means year on year.",
+          "examples": [
+            {
+              "fr": "En 2024, le PIB de la France s'élevait à environ 2 900 milliards d'euros.",
+              "en": "In 2024, France's GDP came to about 2,900 billion euros."
+            },
+            {
+              "fr": "Au dernier trimestre, l'économie a affiché une croissance de 0,1 %.",
+              "en": "In the last quarter, the economy showed growth of 0.1%."
+            },
+            {
+              "fr": "En glissement annuel, les prix ont augmenté de 2 %.",
+              "en": "Year on year, prices rose by 2%."
+            }
+          ],
+          "more": "Les nombres : la virgule sépare les décimales (0,1 %) et une espace sépare les milliers (2 900). Un milliard = mille millions. On met une espace avant le signe % : 2 %."
+        },
+        {
+          "id": "u96-l1-n2",
+          "title": "Lire les chiffres avec prudence",
+          "body": "Un chiffre seul ne dit pas tout. **En valeur absolue**, on compare des quantités ; **rapporté à** la population ou au PIB, on compare des proportions. **La moyenne** peut être tirée vers le haut par quelques valeurs extrêmes ; **la médiane** coupe la population en deux moitiés égales. Enfin, **une corrélation** (deux courbes qui évoluent ensemble) ne prouve pas que l'une est la cause de l'autre.\n\nIn short: compare in absolute and in relative terms, prefer the median to the average, and never take a correlation for a cause.",
+          "examples": [
+            {
+              "fr": "En valeur absolue, la dette augmente ; rapportée au PIB, elle peut pourtant baisser.",
+              "en": "In absolute terms, the debt is rising; as a share of GDP, though, it can fall."
+            },
+            {
+              "fr": "Le salaire médian est inférieur au salaire moyen, car quelques très hauts salaires tirent la moyenne vers le haut.",
+              "en": "The median salary is lower than the average salary, because a few very high salaries pull the average up."
+            },
+            {
+              "fr": "Une corrélation entre deux courbes ne prouve pas que l'une est la cause de l'autre.",
+              "en": "A correlation between two curves doesn't prove that one causes the other."
+            }
+          ],
+          "more": "À prix constants, on retire l'effet de l'inflation ; à prix courants, on le garde. Une croissance de 5 % à prix courants, avec 4 % d'inflation, ne représente qu'environ 1 % de croissance réelle."
+        }
+      ],
+      "words": [
+        {
+          "id": "u96-l1-w1",
+          "fr": "le PIB",
+          "en": "GDP (gross domestic product)",
+          "tip": "Le produit intérieur brut : la richesse produite en un an dans un pays. On dit « pé-i-bé »."
+        },
+        {
+          "id": "u96-l1-w2",
+          "fr": "le taux de croissance",
+          "en": "growth rate",
+          "tip": "Le taux de croissance du PIB, d'une année sur l'autre."
+        },
+        {
+          "id": "u96-l1-w3",
+          "fr": "la balance commerciale",
+          "en": "balance of trade",
+          "tip": "Les exportations moins les importations."
+        },
+        {
+          "id": "u96-l1-w4",
+          "fr": "le déficit",
+          "en": "deficit",
+          "tip": "Le contraire : l'excédent."
+        },
+        {
+          "id": "u96-l1-w5",
+          "fr": "l'excédent",
+          "en": "surplus",
+          "tip": "Masculin : un excédent commercial."
+        },
+        {
+          "id": "u96-l1-w6",
+          "fr": "déficitaire",
+          "en": "in deficit, loss-making",
+          "tip": "Une balance commerciale déficitaire. Le contraire : excédentaire."
+        },
+        {
+          "id": "u96-l1-w7",
+          "fr": "l'indicateur",
+          "en": "indicator",
+          "tip": "Masculin. Le chômage est un indicateur clé."
+        },
+        {
+          "id": "u96-l1-w8",
+          "fr": "la médiane",
+          "en": "median",
+          "tip": "La moitié des valeurs est au-dessus, l'autre au-dessous. L'adjectif : médian(e)."
+        },
+        {
+          "id": "u96-l1-w9",
+          "fr": "s'élever à",
+          "en": "to amount to, to come to",
+          "tip": "Pour un total : la facture s'élève à 500 euros."
+        },
+        {
+          "id": "u96-l1-w10",
+          "fr": "afficher",
+          "en": "to show, to post (a result)",
+          "tip": "L'entreprise affiche des bénéfices record."
+        },
+        {
+          "id": "u96-l1-w11",
+          "fr": "se contracter",
+          "en": "to shrink, to contract",
+          "tip": "Pour le PIB ou un marché."
+        },
+        {
+          "id": "u96-l1-w12",
+          "fr": "en glissement annuel",
+          "en": "year on year",
+          "tip": "Par rapport à la même période de l'année précédente."
+        },
+        {
+          "id": "u96-l1-w13",
+          "fr": "en valeur absolue",
+          "en": "in absolute terms",
+          "tip": "Le contraire : en valeur relative, en pourcentage."
+        },
+        {
+          "id": "u96-l1-w14",
+          "fr": "rapporté(e) à",
+          "en": "as a share of, relative to",
+          "tip": "S'accorde avec le nom : la dette, rapportée au PIB…"
+        },
+        {
+          "id": "u96-l1-w15",
+          "fr": "à prix constants",
+          "en": "in real terms (adjusted for inflation)",
+          "tip": "Le contraire : à prix courants."
+        },
+        {
+          "id": "u96-l1-w16",
+          "fr": "par habitant",
+          "en": "per head, per capita",
+          "tip": "Le PIB par habitant."
+        },
+        {
+          "id": "u96-l1-w17",
+          "fr": "le niveau de vie",
+          "en": "standard of living",
+          "tip": "Ce qu'on peut se payer avec son revenu."
+        },
+        {
+          "id": "u96-l1-w18",
+          "fr": "la corrélation",
+          "en": "correlation",
+          "tip": "Corrélation n'est pas causalité."
+        },
+        {
+          "id": "u96-l1-w19",
+          "fr": "la conjoncture",
+          "en": "economic situation, current climate",
+          "tip": "Une conjoncture favorable, difficile, incertaine."
+        },
+        {
+          "id": "u96-l1-w20",
+          "fr": "la quasi-totalité",
+          "en": "almost all, nearly all",
+          "tip": "Avec un trait d'union : la quasi-totalité des pays."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u96-l1-s1",
+          "fr": "En 2024, le PIB de la France s'élevait à environ 2 900 milliards d'euros.",
+          "en": "In 2024, France's GDP came to about 2,900 billion euros.",
+          "note": "u96-l1-n1"
+        },
+        {
+          "id": "u96-l1-s2",
+          "fr": "Au dernier trimestre, l'économie a affiché une croissance de 0,1 pour cent.",
+          "en": "In the last quarter, the economy showed growth of 0.1%.",
+          "note": "u96-l1-n1"
+        },
+        {
+          "id": "u96-l1-s3",
+          "fr": "En glissement annuel, les prix ont augmenté de 2 pour cent.",
+          "en": "Year on year, prices rose by 2%.",
+          "note": "u96-l1-n1"
+        },
+        {
+          "id": "u96-l1-s4",
+          "fr": "En 2020, à cause des confinements, le PIB de la France s'est fortement contracté.",
+          "en": "In 2020, because of the lockdowns, France's GDP shrank sharply.",
+          "note": "u96-l1-n1"
+        },
+        {
+          "id": "u96-l1-s5",
+          "fr": "En valeur absolue, la dette augmente ; rapportée au PIB, elle peut pourtant baisser.",
+          "en": "In absolute terms, the debt is rising; as a share of GDP, though, it can fall.",
+          "note": "u96-l1-n2"
+        },
+        {
+          "id": "u96-l1-s6",
+          "fr": "Le salaire médian est inférieur au salaire moyen, car quelques très hauts salaires tirent la moyenne vers le haut.",
+          "en": "The median salary is lower than the average salary, because a few very high salaries pull the average up.",
+          "note": "u96-l1-n2"
+        },
+        {
+          "id": "u96-l1-s7",
+          "fr": "Une corrélation entre deux courbes ne prouve pas que l'une est la cause de l'autre.",
+          "en": "A correlation between two curves doesn't prove that one causes the other.",
+          "note": "u96-l1-n2"
+        },
+        {
+          "id": "u96-l1-s8",
+          "fr": "Rapporté au nombre d'habitants, le PIB du Luxembourg est le plus élevé de l'Union européenne.",
+          "en": "Relative to the number of inhabitants, Luxembourg's GDP is the highest in the European Union.",
+          "note": "u96-l1-n2"
+        },
+        {
+          "id": "u96-l1-s9",
+          "fr": "À prix constants, le niveau de vie médian a peu progressé cette année.",
+          "en": "In real terms, the median standard of living rose little this year.",
+          "note": "u96-l1-n2"
+        },
+        {
+          "id": "u96-l1-s10",
+          "fr": "Depuis le milieu des années 2000, la balance commerciale de la France est déficitaire.",
+          "en": "Since the mid-2000s, France's balance of trade has been in deficit."
+        },
+        {
+          "id": "u96-l1-s11",
+          "fr": "L'Allemagne, elle, dégage depuis longtemps un important excédent commercial.",
+          "en": "Germany, for its part, has long run a large trade surplus."
+        },
+        {
+          "id": "u96-l1-s12",
+          "fr": "Le chômage est un indicateur que la quasi-totalité des économistes surveillent de près.",
+          "en": "Unemployment is an indicator that almost all economists watch closely."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u96-l1-g1",
+          "prompt": "En 2024, le déficit commercial ___ à environ 80 milliards d'euros.",
+          "en": "In 2024, the trade deficit came to about 80 billion euros.",
+          "answer": "s'élevait",
+          "options": [
+            "s'élevait",
+            "élevait",
+            "s'élevaient"
+          ],
+          "why": "u96-l1-n1"
+        },
+        {
+          "id": "u96-l1-g2",
+          "prompt": "Cette année, l'économie ___ une croissance de 1 %.",
+          "en": "This year, the economy is showing growth of 1%.",
+          "answer": "affiche",
+          "options": [
+            "affiche",
+            "s'affiche",
+            "s'élève"
+          ],
+          "why": "u96-l1-n1"
+        },
+        {
+          "id": "u96-l1-g3",
+          "prompt": "En 2020, le PIB s'est fortement ___.",
+          "en": "In 2020, GDP shrank sharply.",
+          "answer": "contracté",
+          "options": [
+            "contracté",
+            "contractée",
+            "contracter"
+          ],
+          "why": "u96-l1-n1"
+        },
+        {
+          "id": "u96-l1-g4",
+          "prompt": "Les prix ont augmenté de 2 % en glissement ___.",
+          "en": "Prices rose by 2% year on year.",
+          "answer": "annuel",
+          "options": [
+            "annuel",
+            "annuelle",
+            "d'année"
+          ],
+          "why": "u96-l1-n1"
+        },
+        {
+          "id": "u96-l1-g5",
+          "prompt": "La dette, ___ au PIB, a légèrement baissé.",
+          "en": "The debt, as a share of GDP, has fallen slightly.",
+          "answer": "rapportée",
+          "options": [
+            "rapportée",
+            "rapporté",
+            "rapportant"
+          ],
+          "why": "u96-l1-n2"
+        },
+        {
+          "id": "u96-l1-g6",
+          "prompt": "La moitié des salariés gagne moins que le salaire ___.",
+          "en": "Half of employees earn less than the median salary.",
+          "answer": "médian",
+          "options": [
+            "médian",
+            "médiane",
+            "médians"
+          ],
+          "why": "u96-l1-n2"
+        },
+        {
+          "id": "u96-l1-g7",
+          "prompt": "En valeur ___, la dette continue d'augmenter.",
+          "en": "In absolute terms, the debt keeps rising.",
+          "answer": "absolue",
+          "options": [
+            "absolue",
+            "absolu",
+            "absolument"
+          ],
+          "why": "u96-l1-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u96-l1-v1",
+          "kind": "table",
+          "title": "La France en quelques chiffres (2024)",
+          "caption": "Chiffres de l'INSEE et des Douanes pour 2024, arrondis. Ils changent chaque année : vérifiez toujours la date d'un chiffre.",
+          "head": [
+            "Indicateur",
+            "Valeur en 2024"
+          ],
+          "rows": [
+            [
+              "PIB",
+              "environ 2 900 milliards d'euros"
+            ],
+            [
+              "Taux de croissance",
+              "environ 1,1 %"
+            ],
+            [
+              "Inflation (moyenne de l'année)",
+              "2,0 %"
+            ],
+            [
+              "Taux de chômage (fin d'année)",
+              "environ 7,3 %"
+            ],
+            [
+              "Déficit public",
+              "5,8 % du PIB"
+            ],
+            [
+              "Dette publique",
+              "environ 113 % du PIB"
+            ],
+            [
+              "Balance commerciale (biens)",
+              "déficit d'environ 80 milliards d'euros"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u96-l2",
+      "title": "Crises",
+      "goal": "I can explain how a financial crisis starts and spreads, and tell its story.",
+      "notes": [
+        {
+          "id": "u96-l2-n1",
+          "title": "D'où vient la crise ? À la suite de, sous l'effet de, dans le sillage de",
+          "body": "Pour donner l'origine d'un événement avec un simple nom, la presse aime trois locutions. **À la suite de** + nom place un événement après un autre, qui l'a provoqué : *à la suite du krach*. **Sous l'effet de** insiste sur la force qui agit : *sous l'effet de la panique*. **Dans le sillage de** (le sillage, c'est la trace d'un bateau sur l'eau) dit qu'une chose suit une autre et en découle : *dans le sillage de la crise américaine*.\n\nIn short: à la suite de = following, as a result of; sous l'effet de = driven by; dans le sillage de = in the wake of.",
+          "examples": [
+            {
+              "fr": "À la suite du krach de 1929, des milliers de banques américaines ont fait faillite.",
+              "en": "Following the 1929 crash, thousands of American banks went bankrupt."
+            },
+            {
+              "fr": "Sous l'effet de la panique, les épargnants se sont précipités dans les banques pour retirer leur argent.",
+              "en": "Gripped by panic, savers rushed to the banks to withdraw their money."
+            },
+            {
+              "fr": "Dans le sillage de la crise américaine, l'Europe est entrée en récession.",
+              "en": "In the wake of the American crisis, Europe went into recession."
+            }
+          ]
+        },
+        {
+          "id": "u96-l2-n2",
+          "title": "Raconter une crise : le présent de narration",
+          "body": "Dans un récit historique, une chronologie ou un documentaire, on raconte souvent le passé **au présent** : c'est le présent de narration. Il rend les faits plus vivants : *en 1929, la Bourse de New York s'effondre*. Ce qui s'est passé avant se met alors au passé composé, et ce qui suit au futur : *la crise se propagera ensuite au monde entier*.\n\nIn short: history and timelines often tell the past in the present tense; what came before goes in the passé composé, what follows in the future.",
+          "examples": [
+            {
+              "fr": "Le 24 octobre 1929, la Bourse de New York s'effondre : c'est le « jeudi noir ».",
+              "en": "On 24 October 1929, the New York Stock Exchange collapses: it's 'Black Thursday'."
+            },
+            {
+              "fr": "En 2008, la banque Lehman Brothers fait faillite : elle a pris trop de risques sur l'immobilier américain.",
+              "en": "In 2008, Lehman Brothers bank goes bankrupt: it has taken too many risks on the American property market."
+            },
+            {
+              "fr": "En 1973, le prix du pétrole est multiplié par quatre : c'est le premier choc pétrolier.",
+              "en": "In 1973, the price of oil is multiplied by four: it's the first oil shock."
+            }
+          ]
+        },
+        {
+          "id": "u96-l2-n3",
+          "title": "Les étapes d'une crise financière",
+          "body": "Une crise suit souvent le même scénario. Au départ, il y a un **endettement** excessif : on **s'endette** pour acheter, en pensant que les prix monteront toujours. La **spéculation** fait grimper les prix : une **bulle spéculative** se forme, puis elle éclate. C'est le **krach**. La **panique** gagne les épargnants, les faillites s'enchaînent par **effet domino**, et la crise **se propage** à d'autres pays : c'est la **contagion**. Pour l'arrêter, les États **renflouent** les banques et lancent des **plans de relance**.\n\nIn short: debt and speculation, a bubble, a crash, panic, a domino effect, contagion, then bail-outs and stimulus packages.",
+          "examples": [
+            {
+              "fr": "Une bulle spéculative finit toujours par éclater.",
+              "en": "A speculative bubble always bursts in the end."
+            },
+            {
+              "fr": "Pour éviter l'effet domino, les États ont renfloué plusieurs grandes banques.",
+              "en": "To avoid a domino effect, governments bailed out several big banks."
+            },
+            {
+              "fr": "La crise s'est propagée d'un pays à l'autre : on a parlé de contagion.",
+              "en": "The crisis spread from one country to another: people spoke of contagion."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u96-l2-w1",
+          "fr": "le krach",
+          "en": "crash (on the stock market)",
+          "tip": "Mot d'origine allemande, prononcé comme « crac ». Un krach boursier."
+        },
+        {
+          "id": "u96-l2-w2",
+          "fr": "la bulle spéculative",
+          "en": "speculative bubble",
+          "tip": "Les prix montent bien au-delà de la valeur réelle… puis la bulle éclate."
+        },
+        {
+          "id": "u96-l2-w3",
+          "fr": "la spéculation",
+          "en": "speculation",
+          "tip": "Acheter pour revendre plus cher, en pariant sur la hausse."
+        },
+        {
+          "id": "u96-l2-w4",
+          "fr": "la panique",
+          "en": "panic",
+          "tip": "Une panique bancaire : tout le monde retire son argent en même temps."
+        },
+        {
+          "id": "u96-l2-w5",
+          "fr": "renflouer",
+          "en": "to bail out",
+          "tip": "Au sens propre : remettre un bateau à flot. Renflouer une banque, c'est lui donner de l'argent pour la sauver."
+        },
+        {
+          "id": "u96-l2-w6",
+          "fr": "le choc pétrolier",
+          "en": "oil shock",
+          "tip": "Les deux chocs pétroliers : 1973 et 1979."
+        },
+        {
+          "id": "u96-l2-w7",
+          "fr": "la dépression",
+          "en": "depression, slump",
+          "tip": "La Grande Dépression des années 1930. Le mot désigne aussi la maladie."
+        },
+        {
+          "id": "u96-l2-w8",
+          "fr": "le plan de relance",
+          "en": "stimulus package",
+          "tip": "L'État dépense pour relancer l'activité."
+        },
+        {
+          "id": "u96-l2-w9",
+          "fr": "la contagion",
+          "en": "contagion, spread",
+          "tip": "D'abord pour une maladie ; ici, une crise qui passe d'un pays à l'autre."
+        },
+        {
+          "id": "u96-l2-w10",
+          "fr": "l'effet domino",
+          "en": "domino effect",
+          "tip": "Masculin. Une faillite en entraîne une autre, qui en entraîne une autre…"
+        },
+        {
+          "id": "u96-l2-w11",
+          "fr": "s'endetter",
+          "en": "to get into debt",
+          "tip": "S'endetter pour acheter une maison."
+        },
+        {
+          "id": "u96-l2-w12",
+          "fr": "l'endettement",
+          "en": "debt, level of debt",
+          "tip": "Masculin. L'endettement des familles, des entreprises, des États."
+        },
+        {
+          "id": "u96-l2-w13",
+          "fr": "le créancier / la créancière",
+          "en": "creditor",
+          "tip": "Celui à qui on doit de l'argent. Le contraire : le débiteur."
+        },
+        {
+          "id": "u96-l2-w14",
+          "fr": "l'épargnant / l'épargnante",
+          "en": "saver",
+          "tip": "Celui qui met de l'argent de côté."
+        },
+        {
+          "id": "u96-l2-w15",
+          "fr": "à la suite de",
+          "en": "following, as a result of",
+          "tip": "À ne pas confondre avec « par la suite », qui veut dire ensuite."
+        },
+        {
+          "id": "u96-l2-w16",
+          "fr": "sous l'effet de",
+          "en": "under the effect of, driven by",
+          "tip": "Sous l'effet de la panique, de la hausse des prix…"
+        },
+        {
+          "id": "u96-l2-w17",
+          "fr": "dans le sillage de",
+          "en": "in the wake of",
+          "tip": "Le sillage : la trace que laisse un bateau sur l'eau."
+        },
+        {
+          "id": "u96-l2-w18",
+          "fr": "se propager",
+          "en": "to spread",
+          "tip": "Un incendie, une rumeur, une crise se propagent."
+        },
+        {
+          "id": "u96-l2-w19",
+          "fr": "le marasme",
+          "en": "slump, stagnation",
+          "tip": "Registre soutenu : l'économie est dans le marasme."
+        },
+        {
+          "id": "u96-l2-w20",
+          "fr": "ébranler",
+          "en": "to shake",
+          "tip": "La crise a ébranlé la confiance des épargnants."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u96-l2-s1",
+          "fr": "À la suite du krach de 1929, des milliers de banques américaines ont fait faillite.",
+          "en": "Following the 1929 crash, thousands of American banks went bankrupt.",
+          "note": "u96-l2-n1"
+        },
+        {
+          "id": "u96-l2-s2",
+          "fr": "Sous l'effet de la panique, les épargnants se sont précipités dans les banques pour retirer leur argent.",
+          "en": "Gripped by panic, savers rushed to the banks to withdraw their money.",
+          "note": "u96-l2-n1"
+        },
+        {
+          "id": "u96-l2-s3",
+          "fr": "Dans le sillage de la crise américaine, l'Europe est entrée en récession.",
+          "en": "In the wake of the American crisis, Europe went into recession.",
+          "note": "u96-l2-n1"
+        },
+        {
+          "id": "u96-l2-s4",
+          "fr": "Le 24 octobre 1929, la Bourse de New York s'effondre : c'est le « jeudi noir ».",
+          "en": "On 24 October 1929, the New York Stock Exchange collapses: it's 'Black Thursday'.",
+          "note": "u96-l2-n2"
+        },
+        {
+          "id": "u96-l2-s5",
+          "fr": "En 1973, le prix du pétrole est multiplié par quatre : c'est le premier choc pétrolier.",
+          "en": "In 1973, the price of oil is multiplied by four: it's the first oil shock.",
+          "note": "u96-l2-n2"
+        },
+        {
+          "id": "u96-l2-s6",
+          "fr": "En 2008, la banque Lehman Brothers fait faillite : elle a pris trop de risques sur l'immobilier américain.",
+          "en": "In 2008, Lehman Brothers bank goes bankrupt: it has taken too many risks on the American property market.",
+          "note": "u96-l2-n2"
+        },
+        {
+          "id": "u96-l2-s7",
+          "fr": "Une bulle spéculative finit toujours par éclater.",
+          "en": "A speculative bubble always bursts in the end.",
+          "note": "u96-l2-n3"
+        },
+        {
+          "id": "u96-l2-s8",
+          "fr": "Pour éviter l'effet domino, les États ont renfloué plusieurs grandes banques.",
+          "en": "To avoid a domino effect, governments bailed out several big banks.",
+          "note": "u96-l2-n3"
+        },
+        {
+          "id": "u96-l2-s9",
+          "fr": "La crise s'est propagée d'un pays à l'autre : on a parlé de contagion.",
+          "en": "The crisis spread from one country to another: people spoke of contagion.",
+          "note": "u96-l2-n3"
+        },
+        {
+          "id": "u96-l2-s10",
+          "fr": "En 2009, la France a adopté un plan de relance pour soutenir l'activité.",
+          "en": "In 2009, France adopted a stimulus package to support economic activity.",
+          "note": "u96-l2-n3"
+        },
+        {
+          "id": "u96-l2-s11",
+          "fr": "Les créanciers de la Grèce exigeaient des réformes en échange de leur aide.",
+          "en": "Greece's creditors demanded reforms in exchange for their help."
+        },
+        {
+          "id": "u96-l2-s12",
+          "fr": "La crise de la dette a ébranlé la confiance dans la zone euro.",
+          "en": "The debt crisis shook confidence in the euro area."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u96-l2-g1",
+          "prompt": "___ du krach, des milliers de banques ont fait faillite.",
+          "en": "Following the crash, thousands of banks went bankrupt.",
+          "answer": "À la suite",
+          "options": [
+            "À la suite",
+            "Par la suite",
+            "Suite"
+          ],
+          "why": "u96-l2-n1"
+        },
+        {
+          "id": "u96-l2-g2",
+          "prompt": "Sous l'___ de la panique, les épargnants ont retiré leur argent.",
+          "en": "Gripped by panic, savers withdrew their money.",
+          "answer": "effet",
+          "options": [
+            "effet",
+            "effets",
+            "éffet"
+          ],
+          "why": "u96-l2-n1"
+        },
+        {
+          "id": "u96-l2-g3",
+          "prompt": "Dans le ___ de la crise américaine, l'Europe est entrée en récession.",
+          "en": "In the wake of the American crisis, Europe went into recession.",
+          "answer": "sillage",
+          "options": [
+            "sillage",
+            "sillages",
+            "cillage"
+          ],
+          "why": "u96-l2-n1"
+        },
+        {
+          "id": "u96-l2-g4",
+          "prompt": "Le 24 octobre 1929, la Bourse de New York ___.",
+          "en": "(narrative present) On 24 October 1929, the New York Stock Exchange collapses.",
+          "answer": "s'effondre",
+          "options": [
+            "s'effondre",
+            "s'effondrer",
+            "effondre"
+          ],
+          "why": "u96-l2-n2"
+        },
+        {
+          "id": "u96-l2-g5",
+          "prompt": "En 2008, Lehman Brothers fait faillite : elle ___ trop de risques.",
+          "en": "In 2008, Lehman Brothers goes bankrupt: it has taken too many risks.",
+          "answer": "a pris",
+          "options": [
+            "a pris",
+            "a prise",
+            "ont pris"
+          ],
+          "why": "u96-l2-n2"
+        },
+        {
+          "id": "u96-l2-g6",
+          "prompt": "Les États ont ___ plusieurs grandes banques.",
+          "en": "Governments bailed out several big banks.",
+          "answer": "renfloué",
+          "options": [
+            "renfloué",
+            "renfloués",
+            "renflouer"
+          ],
+          "why": "u96-l2-n3"
+        },
+        {
+          "id": "u96-l2-g7",
+          "prompt": "Beaucoup de familles s'étaient ___ pour acheter une maison.",
+          "en": "Many families had got into debt to buy a house.",
+          "answer": "endettées",
+          "options": [
+            "endettées",
+            "endettés",
+            "endetté"
+          ],
+          "why": "u96-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u96-l2-v1",
+          "kind": "timeline",
+          "title": "Un siècle de crises",
+          "caption": "Quelques grandes crises économiques, racontées au présent de narration.",
+          "points": [
+            {
+              "label": "1929",
+              "fr": "Le jeudi 24 octobre, la Bourse de New York s'effondre. C'est le début de la Grande Dépression.",
+              "en": "On Thursday 24 October, the New York Stock Exchange collapses. The Great Depression begins."
+            },
+            {
+              "label": "1973",
+              "fr": "Premier choc pétrolier : le prix du pétrole est multiplié par quatre en quelques mois.",
+              "en": "First oil shock: the price of oil is multiplied by four in a few months."
+            },
+            {
+              "label": "2008",
+              "fr": "Le 15 septembre, la banque Lehman Brothers fait faillite ; la crise des subprimes devient mondiale.",
+              "en": "On 15 September, Lehman Brothers bank goes bankrupt; the subprime crisis goes global."
+            },
+            {
+              "label": "2010",
+              "fr": "Crise de la dette dans la zone euro : la Grèce reçoit un premier plan d'aide.",
+              "en": "Debt crisis in the euro area: Greece receives a first rescue package."
+            },
+            {
+              "label": "2020",
+              "fr": "Pandémie et confinements : le PIB de la France recule de plus de 7 %.",
+              "en": "Pandemic and lockdowns: France's GDP falls by more than 7%."
+            },
+            {
+              "label": "2022",
+              "fr": "Les prix de l'énergie flambent, aggravés par la guerre en Ukraine : l'inflation fait son retour en Europe.",
+              "en": "Energy prices soar, made worse by the war in Ukraine: inflation returns to Europe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u96-l3",
+      "title": "Inflation",
+      "goal": "I can explain what inflation is, what drives it and how the central bank responds.",
+      "notes": [
+        {
+          "id": "u96-l3-n1",
+          "title": "Inflation, déflation, stagflation",
+          "body": "**L'inflation** est une hausse générale et durable des prix ; on la mesure avec **l'indice des prix à la consommation**. Elle **érode** le pouvoir d'achat si les salaires ne suivent pas : c'est le **salaire réel** qui compte. **La déflation** est l'inverse, une baisse durable des prix, tout aussi dangereuse : on reporte ses achats, et l'économie ralentit. **La stagflation** combine inflation et stagnation, comme dans les années 1970.\n\nIn short: inflation is a lasting general rise in prices, deflation a lasting fall, stagflation is inflation plus stagnation; what matters is the real wage.",
+          "examples": [
+            {
+              "fr": "L'inflation érode les économies de ceux qui ont mis de l'argent de côté.",
+              "en": "Inflation erodes the savings of those who have put money aside."
+            },
+            {
+              "fr": "Si les salaires augmentent moins vite que les prix, le salaire réel baisse.",
+              "en": "If wages rise more slowly than prices, the real wage falls."
+            },
+            {
+              "fr": "En Allemagne, en 1923, l'hyperinflation était telle que les prix doublaient en quelques jours.",
+              "en": "In Germany in 1923, hyperinflation was so bad that prices doubled in a few days."
+            }
+          ]
+        },
+        {
+          "id": "u96-l3-n2",
+          "title": "Expliquer un mécanisme : dès lors que, pour peu que",
+          "body": "Pour montrer qu'une condition suffit à déclencher un effet, on a deux locutions soutenues. **Dès lors que** + indicatif veut dire « à partir du moment où » : *dès lors que l'énergie coûte plus cher, tout augmente*. **Pour peu que** + subjonctif veut dire « il suffit que » : *pour peu que les salaires soient indexés, la hausse continue*. Le verbe **se répercuter sur** décrit la chaîne : une hausse passe d'un prix à un autre.\n\nIn short: dès lors que (+ indicative) = as soon as, since; pour peu que (+ subjunctive) = if only, provided that; se répercuter sur = to be passed on to.",
+          "examples": [
+            {
+              "fr": "Dès lors que le prix de l'énergie augmente, la hausse se répercute sur tous les produits.",
+              "en": "As soon as the price of energy rises, the increase is passed on to every product."
+            },
+            {
+              "fr": "Pour peu que les salaires soient indexés sur les prix, on risque une spirale prix-salaires.",
+              "en": "If wages are tied to prices at all, there is a risk of a wage-price spiral."
+            },
+            {
+              "fr": "Les prix des matières premières se sont envolés, puis ils ont reflué.",
+              "en": "Commodity prices soared, then they fell back."
+            }
+          ]
+        },
+        {
+          "id": "u96-l3-n3",
+          "title": "La BCE et ses taux",
+          "body": "Dans la zone euro, c'est **la Banque centrale européenne** (BCE), à Francfort, qui mène **la politique monétaire**. Son objectif : une inflation de 2 % à moyen terme. Quand les prix s'envolent, elle **relève** ses **taux directeurs** : le crédit coûte plus cher, on emprunte et on dépense moins, et l'inflation finit par refluer.\n\nIn short: the ECB raises its key rates to make borrowing dearer and bring inflation back towards 2%.",
+          "examples": [
+            {
+              "fr": "Entre juillet 2022 et septembre 2023, la BCE a relevé ses taux directeurs dix fois de suite.",
+              "en": "Between July 2022 and September 2023, the ECB raised its key rates ten times in a row."
+            },
+            {
+              "fr": "Quand les taux montent, les entreprises rognent sur leurs investissements.",
+              "en": "When rates rise, companies cut back on their investments."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u96-l3-w1",
+          "fr": "la déflation",
+          "en": "deflation",
+          "tip": "Une baisse générale et durable des prix."
+        },
+        {
+          "id": "u96-l3-w2",
+          "fr": "l'hyperinflation",
+          "en": "hyperinflation",
+          "tip": "Féminin. L'Allemagne en 1923, le Zimbabwe dans les années 2000."
+        },
+        {
+          "id": "u96-l3-w3",
+          "fr": "la stagflation",
+          "en": "stagflation",
+          "tip": "Stagnation + inflation."
+        },
+        {
+          "id": "u96-l3-w4",
+          "fr": "l'indice des prix à la consommation",
+          "en": "consumer price index (CPI)",
+          "tip": "Masculin : l'indice. L'INSEE le calcule chaque mois."
+        },
+        {
+          "id": "u96-l3-w5",
+          "fr": "le coût de la vie",
+          "en": "cost of living",
+          "tip": "La hausse du coût de la vie."
+        },
+        {
+          "id": "u96-l3-w6",
+          "fr": "les matières premières",
+          "en": "raw materials, commodities",
+          "tip": "Le pétrole, le blé, le cuivre…"
+        },
+        {
+          "id": "u96-l3-w7",
+          "fr": "s'envoler",
+          "en": "to soar, to shoot up",
+          "tip": "Les prix s'envolent : plus imagé que « augmenter fortement »."
+        },
+        {
+          "id": "u96-l3-w8",
+          "fr": "refluer",
+          "en": "to fall back, to ebb",
+          "tip": "Comme la mer à marée basse : l'inflation reflue."
+        },
+        {
+          "id": "u96-l3-w9",
+          "fr": "se répercuter sur",
+          "en": "to be passed on to, to have a knock-on effect on",
+          "tip": "La hausse se répercute sur les prix de vente."
+        },
+        {
+          "id": "u96-l3-w10",
+          "fr": "éroder",
+          "en": "to erode, to wear away",
+          "tip": "L'inflation érode le pouvoir d'achat."
+        },
+        {
+          "id": "u96-l3-w11",
+          "fr": "rogner sur",
+          "en": "to cut back on",
+          "tip": "Rogner sur les loisirs, sur les dépenses."
+        },
+        {
+          "id": "u96-l3-w12",
+          "fr": "le salaire réel",
+          "en": "real wage",
+          "tip": "Le salaire une fois qu'on a retiré l'effet de l'inflation."
+        },
+        {
+          "id": "u96-l3-w13",
+          "fr": "indexer sur",
+          "en": "to index to, to tie to",
+          "tip": "Le SMIC est indexé sur les prix."
+        },
+        {
+          "id": "u96-l3-w14",
+          "fr": "la spirale prix-salaires",
+          "en": "wage-price spiral",
+          "tip": "Les prix montent, donc les salaires, donc les prix…"
+        },
+        {
+          "id": "u96-l3-w15",
+          "fr": "la Banque centrale européenne",
+          "en": "European Central Bank (ECB)",
+          "tip": "La BCE, créée en 1998, a son siège à Francfort."
+        },
+        {
+          "id": "u96-l3-w16",
+          "fr": "la politique monétaire",
+          "en": "monetary policy",
+          "tip": "Fixer les taux, agir sur la quantité de monnaie."
+        },
+        {
+          "id": "u96-l3-w17",
+          "fr": "le taux directeur",
+          "en": "key interest rate",
+          "tip": "Le taux auquel la banque centrale prête aux banques."
+        },
+        {
+          "id": "u96-l3-w18",
+          "fr": "relever",
+          "en": "to raise (a rate, a level)",
+          "tip": "Le contraire : abaisser. À ne pas confondre avec révéler."
+        },
+        {
+          "id": "u96-l3-w19",
+          "fr": "dès lors que",
+          "en": "as soon as, since",
+          "tip": "+ indicatif. Registre soutenu."
+        },
+        {
+          "id": "u96-l3-w20",
+          "fr": "pour peu que",
+          "en": "if only, provided that (even a little)",
+          "tip": "+ subjonctif."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u96-l3-s1",
+          "fr": "L'inflation érode les économies de ceux qui ont mis de l'argent de côté.",
+          "en": "Inflation erodes the savings of those who have put money aside.",
+          "note": "u96-l3-n1"
+        },
+        {
+          "id": "u96-l3-s2",
+          "fr": "Si les salaires augmentent moins vite que les prix, le salaire réel baisse.",
+          "en": "If wages rise more slowly than prices, the real wage falls.",
+          "note": "u96-l3-n1"
+        },
+        {
+          "id": "u96-l3-s3",
+          "fr": "En Allemagne, en 1923, l'hyperinflation était telle que les prix doublaient en quelques jours.",
+          "en": "In Germany in 1923, hyperinflation was so bad that prices doubled in a few days.",
+          "note": "u96-l3-n1"
+        },
+        {
+          "id": "u96-l3-s4",
+          "fr": "En 2022, l'inflation a atteint 5,2 pour cent en France, un niveau inédit depuis 1985.",
+          "en": "In 2022, inflation reached 5.2% in France, a level not seen since 1985.",
+          "note": "u96-l3-n1"
+        },
+        {
+          "id": "u96-l3-s5",
+          "fr": "La stagflation des années 1970 a suivi les chocs pétroliers.",
+          "en": "The stagflation of the 1970s followed the oil shocks.",
+          "note": "u96-l3-n1"
+        },
+        {
+          "id": "u96-l3-s6",
+          "fr": "Dès lors que le prix de l'énergie augmente, la hausse se répercute sur tous les produits.",
+          "en": "As soon as the price of energy rises, the increase is passed on to every product.",
+          "note": "u96-l3-n2"
+        },
+        {
+          "id": "u96-l3-s7",
+          "fr": "Pour peu que les salaires soient indexés sur les prix, on risque une spirale prix-salaires.",
+          "en": "If wages are tied to prices at all, there is a risk of a wage-price spiral.",
+          "note": "u96-l3-n2"
+        },
+        {
+          "id": "u96-l3-s8",
+          "fr": "Les prix des matières premières se sont envolés, puis ils ont reflué.",
+          "en": "Commodity prices soared, then they fell back.",
+          "note": "u96-l3-n2"
+        },
+        {
+          "id": "u96-l3-s9",
+          "fr": "Le SMIC est indexé sur les prix : il est relevé automatiquement dès que les prix ont augmenté d'au moins 2 pour cent depuis sa dernière hausse.",
+          "en": "The minimum wage is tied to prices: it is raised automatically as soon as prices have risen by at least 2% since its last increase.",
+          "note": "u96-l3-n2"
+        },
+        {
+          "id": "u96-l3-s10",
+          "fr": "Entre juillet 2022 et septembre 2023, la BCE a relevé ses taux directeurs dix fois de suite.",
+          "en": "Between July 2022 and September 2023, the ECB raised its key rates ten times in a row.",
+          "note": "u96-l3-n3"
+        },
+        {
+          "id": "u96-l3-s11",
+          "fr": "Quand les taux montent, les entreprises rognent sur leurs investissements.",
+          "en": "When rates rise, companies cut back on their investments.",
+          "note": "u96-l3-n3"
+        },
+        {
+          "id": "u96-l3-s12",
+          "fr": "Selon les sondages de 2022, le coût de la vie était devenu la première préoccupation des Français.",
+          "en": "According to the 2022 polls, the cost of living had become the French public's main concern."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u96-l3-g1",
+          "prompt": "Dès lors que l'énergie ___ plus cher, tout augmente.",
+          "en": "As soon as energy costs more, everything goes up.",
+          "answer": "coûte",
+          "options": [
+            "coûte",
+            "coûter",
+            "coûté"
+          ],
+          "why": "u96-l3-n2"
+        },
+        {
+          "id": "u96-l3-g2",
+          "prompt": "Pour peu que les salaires ___ indexés, la hausse continue.",
+          "en": "If wages are indexed at all, the rise goes on.",
+          "answer": "soient",
+          "options": [
+            "soient",
+            "sont",
+            "seront"
+          ],
+          "why": "u96-l3-n2"
+        },
+        {
+          "id": "u96-l3-g3",
+          "prompt": "La hausse du prix du pétrole se répercute ___ le prix des billets d'avion.",
+          "en": "The rise in the price of oil is passed on to the price of plane tickets.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "à",
+            "dans"
+          ],
+          "why": "u96-l3-n2"
+        },
+        {
+          "id": "u96-l3-g4",
+          "prompt": "Si les prix augmentent plus vite que les salaires, le salaire ___ baisse.",
+          "en": "If prices rise faster than wages, the real wage falls.",
+          "answer": "réel",
+          "options": [
+            "réel",
+            "réelle",
+            "réal"
+          ],
+          "why": "u96-l3-n1"
+        },
+        {
+          "id": "u96-l3-g5",
+          "prompt": "La BCE a ___ ses taux pour freiner l'inflation.",
+          "en": "The ECB raised its rates to curb inflation.",
+          "answer": "relevé",
+          "options": [
+            "relevé",
+            "relevés",
+            "relever"
+          ],
+          "why": "u96-l3-n3"
+        },
+        {
+          "id": "u96-l3-g6",
+          "prompt": "Après le pic de 2022, l'inflation a peu à peu ___.",
+          "en": "After the 2022 peak, inflation gradually fell back.",
+          "answer": "reflué",
+          "options": [
+            "reflué",
+            "refluée",
+            "refluer"
+          ],
+          "why": "u96-l3-n3"
+        },
+        {
+          "id": "u96-l3-g7",
+          "prompt": "Avec la hausse des taux, beaucoup de familles rognent ___ leurs loisirs.",
+          "en": "With rising rates, many families are cutting back on leisure.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "de",
+            "à"
+          ],
+          "why": "u96-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u96-l3-v1",
+          "kind": "bars",
+          "title": "L'inflation en France, 2019–2024",
+          "unit": "%",
+          "caption": "Hausse moyenne des prix à la consommation sur l'année, d'après l'INSEE, chiffres arrondis. La BCE vise 2 %.",
+          "items": [
+            {
+              "label": "2019",
+              "value": 1.1
+            },
+            {
+              "label": "2020",
+              "value": 0.5
+            },
+            {
+              "label": "2021",
+              "value": 1.6
+            },
+            {
+              "label": "2022",
+              "value": 5.2
+            },
+            {
+              "label": "2023",
+              "value": 4.9
+            },
+            {
+              "label": "2024",
+              "value": 2.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u96-l4",
+      "title": "Budgets",
+      "goal": "I can talk about public finances and present a budget debate without taking sides.",
+      "notes": [
+        {
+          "id": "u96-l4-n1",
+          "title": "Le budget de l'État",
+          "body": "Chaque automne, le gouvernement présente un projet de **loi de finances**, que le Parlement vote pour l'année suivante. Les recettes viennent surtout des impôts : **la TVA** (au taux normal de 20 %) est la première recette fiscale de l'État, devant **l'impôt sur le revenu**. Quand les dépenses dépassent les recettes, on **creuse le déficit**, et la **dette publique** augmente, avec ses **intérêts**. **La Cour des comptes** contrôle l'usage de l'argent public.\n\nIn short: the budget act is voted every autumn; VAT is the State's biggest tax; deficits add to the debt, and the Cour des comptes keeps watch.",
+          "examples": [
+            {
+              "fr": "En principe, le Parlement vote la loi de finances avant la fin de l'année.",
+              "en": "In principle, Parliament passes the budget act before the end of the year."
+            },
+            {
+              "fr": "La TVA est la première recette fiscale de l'État.",
+              "en": "VAT is the State's biggest source of tax revenue."
+            },
+            {
+              "fr": "La Cour des comptes alerte régulièrement sur le poids croissant de la dette.",
+              "en": "The Court of Audit regularly warns about the growing burden of the debt."
+            }
+          ]
+        },
+        {
+          "id": "u96-l4-n2",
+          "title": "Présenter un débat sans prendre parti",
+          "body": "Pour rester neutre, on donne la parole aux deux camps avec des verbes d'opinion, sans dire qui a raison. **Les partisans de** l'austérité estiment que…, **leurs détracteurs** répondent que… On peut aussi écrire **pour certains…, pour d'autres…**. On évite les adjectifs qui jugent (*absurde, génial*), et on laisse le lecteur **trancher**.\n\nIn short: give each side its own verb of opinion, avoid judging adjectives, and let the reader decide.",
+          "examples": [
+            {
+              "fr": "Les partisans de l'austérité estiment qu'il faut d'abord réduire la dette.",
+              "en": "Supporters of austerity believe that the debt must be reduced first."
+            },
+            {
+              "fr": "Leurs détracteurs répondent que trop de rigueur freine la croissance.",
+              "en": "Their critics reply that too much belt-tightening holds back growth."
+            },
+            {
+              "fr": "Pour certains, il faut geler les dépenses ; pour d'autres, il faut d'abord lutter contre la fraude fiscale.",
+              "en": "For some, spending must be frozen; for others, tax fraud must be tackled first."
+            }
+          ]
+        },
+        {
+          "id": "u96-l4-n3",
+          "title": "Quand bien même : même si (soutenu)",
+          "body": "**Quand bien même** + conditionnel exprime une concession forte : même dans ce cas, le résultat ne changerait pas. Les deux verbes sont au conditionnel, alors qu'après *même si* on met l'imparfait : *même si l'État gelait ses dépenses, la dette continuerait d'augmenter*.\n\nIn short: quand bien même + conditional = even if (formal); after même si, use the imperfect.",
+          "examples": [
+            {
+              "fr": "Quand bien même l'État gèlerait ses dépenses, la dette continuerait d'augmenter.",
+              "en": "Even if the State froze its spending, the debt would keep rising."
+            },
+            {
+              "fr": "Quand bien même Basile augmenterait ses prix, il ne couvrirait pas la hausse de ses factures.",
+              "en": "Even if Basile raised his prices, he wouldn't cover the rise in his bills."
+            },
+            {
+              "fr": "Même si l'État gelait ses dépenses, la dette continuerait d'augmenter.",
+              "en": "Even if the State froze its spending, the debt would keep rising."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u96-l4-w1",
+          "fr": "la loi de finances",
+          "en": "budget act",
+          "tip": "Votée chaque année par le Parlement."
+        },
+        {
+          "id": "u96-l4-w2",
+          "fr": "les finances publiques",
+          "en": "public finances",
+          "tip": "Toujours au pluriel dans ce sens."
+        },
+        {
+          "id": "u96-l4-w3",
+          "fr": "les dépenses publiques",
+          "en": "public spending",
+          "tip": "Celles de l'État, des collectivités locales et de la Sécurité sociale."
+        },
+        {
+          "id": "u96-l4-w4",
+          "fr": "la dette publique",
+          "en": "public debt, national debt",
+          "tip": "Fin 2024, en France : environ 113 % du PIB."
+        },
+        {
+          "id": "u96-l4-w5",
+          "fr": "les intérêts de la dette",
+          "en": "interest on the debt",
+          "tip": "Ce que l'État paie chaque année à ses créanciers."
+        },
+        {
+          "id": "u96-l4-w6",
+          "fr": "la TVA",
+          "en": "VAT",
+          "tip": "La taxe sur la valeur ajoutée. Taux normal : 20 %."
+        },
+        {
+          "id": "u96-l4-w7",
+          "fr": "l'impôt sur le revenu",
+          "en": "income tax",
+          "tip": "Masculin. Moins d'un foyer sur deux le paie."
+        },
+        {
+          "id": "u96-l4-w8",
+          "fr": "les prélèvements obligatoires",
+          "en": "taxes and social contributions",
+          "tip": "Impôts et cotisations : environ 43 % du PIB en France."
+        },
+        {
+          "id": "u96-l4-w9",
+          "fr": "la fiscalité",
+          "en": "taxation, tax system",
+          "tip": "Une réforme de la fiscalité."
+        },
+        {
+          "id": "u96-l4-w10",
+          "fr": "le contribuable / la contribuable",
+          "en": "taxpayer",
+          "tip": "Celui qui paie des impôts."
+        },
+        {
+          "id": "u96-l4-w11",
+          "fr": "l'austérité",
+          "en": "austerity",
+          "tip": "Féminin. Une politique d'austérité réduit fortement les dépenses."
+        },
+        {
+          "id": "u96-l4-w12",
+          "fr": "creuser le déficit",
+          "en": "to widen the deficit",
+          "tip": "Le contraire : réduire le déficit."
+        },
+        {
+          "id": "u96-l4-w13",
+          "fr": "la niche fiscale",
+          "en": "tax break",
+          "tip": "Une réduction d'impôt réservée à certains contribuables."
+        },
+        {
+          "id": "u96-l4-w14",
+          "fr": "la fraude fiscale",
+          "en": "tax fraud, tax evasion",
+          "tip": "Illégale, à la différence de l'optimisation fiscale."
+        },
+        {
+          "id": "u96-l4-w15",
+          "fr": "équilibrer",
+          "en": "to balance",
+          "tip": "Équilibrer le budget : autant de recettes que de dépenses."
+        },
+        {
+          "id": "u96-l4-w16",
+          "fr": "geler",
+          "en": "to freeze",
+          "tip": "Geler les dépenses, les salaires. Je gèle, nous gelons."
+        },
+        {
+          "id": "u96-l4-w17",
+          "fr": "le détracteur / la détractrice",
+          "en": "critic, detractor",
+          "tip": "Les détracteurs d'une réforme."
+        },
+        {
+          "id": "u96-l4-w18",
+          "fr": "quand bien même",
+          "en": "even if (formal)",
+          "tip": "+ conditionnel."
+        },
+        {
+          "id": "u96-l4-w19",
+          "fr": "la Cour des comptes",
+          "en": "Court of Audit",
+          "tip": "Créée en 1807, elle contrôle les comptes publics."
+        },
+        {
+          "id": "u96-l4-w20",
+          "fr": "trancher",
+          "en": "to decide, to settle",
+          "tip": "C'est au Parlement de trancher."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u96-l4-s1",
+          "fr": "En principe, le Parlement vote la loi de finances avant la fin de l'année.",
+          "en": "In principle, Parliament passes the budget act before the end of the year.",
+          "note": "u96-l4-n1"
+        },
+        {
+          "id": "u96-l4-s2",
+          "fr": "La TVA est la première recette fiscale de l'État.",
+          "en": "VAT is the State's biggest source of tax revenue.",
+          "note": "u96-l4-n1"
+        },
+        {
+          "id": "u96-l4-s3",
+          "fr": "La Cour des comptes alerte régulièrement sur le poids croissant de la dette.",
+          "en": "The Court of Audit regularly warns about the growing burden of the debt.",
+          "note": "u96-l4-n1"
+        },
+        {
+          "id": "u96-l4-s4",
+          "fr": "Fin 2024, la dette publique de la France atteignait environ 113 pour cent du PIB.",
+          "en": "At the end of 2024, France's public debt stood at about 113% of GDP.",
+          "note": "u96-l4-n1"
+        },
+        {
+          "id": "u96-l4-s5",
+          "fr": "Les partisans de l'austérité estiment qu'il faut d'abord réduire la dette.",
+          "en": "Supporters of austerity believe that the debt must be reduced first.",
+          "note": "u96-l4-n2"
+        },
+        {
+          "id": "u96-l4-s6",
+          "fr": "Leurs détracteurs répondent que trop de rigueur freine la croissance.",
+          "en": "Their critics reply that too much belt-tightening holds back growth.",
+          "note": "u96-l4-n2"
+        },
+        {
+          "id": "u96-l4-s7",
+          "fr": "Pour certains, il faut geler les dépenses ; pour d'autres, il faut d'abord lutter contre la fraude fiscale.",
+          "en": "For some, spending must be frozen; for others, tax fraud must be tackled first.",
+          "note": "u96-l4-n2"
+        },
+        {
+          "id": "u96-l4-s8",
+          "fr": "Entre réduire les dépenses et augmenter les impôts, c'est au Parlement de trancher.",
+          "en": "Between cutting spending and raising taxes, it's for Parliament to decide.",
+          "note": "u96-l4-n2"
+        },
+        {
+          "id": "u96-l4-s9",
+          "fr": "Quand bien même l'État gèlerait ses dépenses, la dette continuerait d'augmenter.",
+          "en": "Even if the State froze its spending, the debt would keep rising.",
+          "note": "u96-l4-n3"
+        },
+        {
+          "id": "u96-l4-s10",
+          "fr": "Quand bien même Basile augmenterait ses prix, il ne couvrirait pas la hausse de ses factures.",
+          "en": "Even if Basile raised his prices, he wouldn't cover the rise in his bills.",
+          "note": "u96-l4-n3"
+        },
+        {
+          "id": "u96-l4-s11",
+          "fr": "Les prélèvements obligatoires représentent environ 43 pour cent du PIB, l'un des taux les plus élevés d'Europe.",
+          "en": "Taxes and social contributions make up about 43% of GDP, one of the highest rates in Europe."
+        },
+        {
+          "id": "u96-l4-s12",
+          "fr": "Chaque année, la Cour des comptes publie un rapport sur la situation des finances publiques.",
+          "en": "Every year, the Court of Audit publishes a report on the state of the public finances."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u96-l4-g1",
+          "prompt": "Le Parlement vote la loi de ___ chaque automne.",
+          "en": "Parliament passes the budget act every autumn.",
+          "answer": "finances",
+          "options": [
+            "finances",
+            "finance",
+            "financement"
+          ],
+          "why": "u96-l4-n1"
+        },
+        {
+          "id": "u96-l4-g2",
+          "prompt": "Si les dépenses dépassent les recettes, on ___ le déficit.",
+          "en": "If spending exceeds revenue, the deficit widens.",
+          "answer": "creuse",
+          "options": [
+            "creuse",
+            "creuser",
+            "creusent"
+          ],
+          "why": "u96-l4-n1"
+        },
+        {
+          "id": "u96-l4-g3",
+          "prompt": "Les partisans de l'austérité ___ qu'il faut réduire la dette.",
+          "en": "Supporters of austerity believe the debt must be reduced.",
+          "answer": "estiment",
+          "options": [
+            "estiment",
+            "estime",
+            "estimant"
+          ],
+          "why": "u96-l4-n2"
+        },
+        {
+          "id": "u96-l4-g4",
+          "prompt": "Leurs ___ répondent que la rigueur freine la croissance.",
+          "en": "Their critics reply that belt-tightening holds back growth.",
+          "answer": "détracteurs",
+          "options": [
+            "détracteurs",
+            "détracteur",
+            "détracteures"
+          ],
+          "why": "u96-l4-n2"
+        },
+        {
+          "id": "u96-l4-g5",
+          "prompt": "C'est au Parlement de ___.",
+          "en": "It's for Parliament to decide.",
+          "answer": "trancher",
+          "options": [
+            "trancher",
+            "tranche",
+            "tranché"
+          ],
+          "why": "u96-l4-n2"
+        },
+        {
+          "id": "u96-l4-g6",
+          "prompt": "Quand bien même l'État ___ ses dépenses, la dette augmenterait.",
+          "en": "Even if the State froze its spending, the debt would rise.",
+          "answer": "gèlerait",
+          "options": [
+            "gèlerait",
+            "gelait",
+            "gèle"
+          ],
+          "why": "u96-l4-n3"
+        },
+        {
+          "id": "u96-l4-g7",
+          "prompt": "Même si l'État ___ ses dépenses, la dette continuerait d'augmenter.",
+          "en": "Even if the State froze its spending, the debt would keep rising.",
+          "answer": "gelait",
+          "options": [
+            "gelait",
+            "gèlerait",
+            "gèle"
+          ],
+          "why": "u96-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u96-l4-v1",
+          "kind": "table",
+          "title": "Les règles européennes et la France",
+          "caption": "Limites fixées par le traité de Maastricht (1992) et reprises dans les règles budgétaires européennes. Chiffres de l'INSEE pour 2024, arrondis.",
+          "head": [
+            "",
+            "Limite européenne",
+            "France, 2024"
+          ],
+          "rows": [
+            [
+              "Déficit public",
+              "3 % du PIB",
+              "5,8 % du PIB"
+            ],
+            [
+              "Dette publique",
+              "60 % du PIB",
+              "environ 113 % du PIB"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u96-l5",
+      "title": "Inflation explained",
+      "goal": "I can follow a popular-science article on inflation and explain who wins and who loses.",
+      "notes": [
+        {
+          "id": "u96-l5-n1",
+          "title": "Vulgariser : rendre une notion simple",
+          "body": "Un bon article de vulgarisation part d'un exemple concret (la baguette de Basile), pose la question du lecteur (*mais de quoi parle-t-on exactement ?*), puis reformule avec des mots simples. Pour annoncer une explication claire : **en clair**, **concrètement**, *autrement dit*, *pour le dire simplement*. Une image aide aussi : *avec le même billet de dix euros, on achète moins de choses*.\n\nIn short: start from a concrete case, ask the reader's question, then rephrase simply with en clair, concrètement or autrement dit.",
+          "examples": [
+            {
+              "fr": "En clair, avec le même billet de dix euros, on achète moins de choses qu'avant.",
+              "en": "Put simply, with the same ten-euro note, you buy fewer things than before."
+            },
+            {
+              "fr": "Concrètement, l'inflation n'est pas la même pour tous.",
+              "en": "In practice, inflation isn't the same for everyone."
+            },
+            {
+              "fr": "Mais de quoi parle-t-on exactement ?",
+              "en": "But what exactly are we talking about?"
+            }
+          ]
+        },
+        {
+          "id": "u96-l5-n2",
+          "title": "Passer d'un acteur à l'autre : quant à, eux, à l'inverse",
+          "body": "Pour passer d'un groupe à un autre, l'article utilise **quant à** + nom (*quant à la BCE, elle…*), le pronom tonique de reprise (*les prix, eux, ne redescendent pas*) et **à l'inverse** pour une situation opposée. Attention à l'orthographe : *quant à* s'écrit avec un **t**, comme *quantité*.\n\nIn short: quant à (as for), a stressed pronoun (eux, elle) and à l'inverse help an article move from one group to another.",
+          "examples": [
+            {
+              "fr": "Quant à la BCE, elle a relevé ses taux pour freiner la demande.",
+              "en": "As for the ECB, it raised its rates to curb demand."
+            },
+            {
+              "fr": "Les prix, eux, ne redescendent pas.",
+              "en": "Prices themselves aren't coming down."
+            },
+            {
+              "fr": "À l'inverse, un emprunteur à taux fixe voit le poids de sa dette diminuer.",
+              "en": "On the other hand, a fixed-rate borrower sees the weight of their debt shrink."
+            }
+          ]
+        },
+        {
+          "id": "u96-l5-n3",
+          "title": "Qui paie l'inflation ?",
+          "body": "L'inflation ne touche pas tout le monde de la même façon. **Les ménages** modestes y perdent le plus, car l'énergie et l'alimentation pèsent lourd dans leur budget. **Les épargnants** y perdent si leur **placement** rapporte moins que la hausse des prix. **L'emprunteur** qui a un **prêt à taux fixe**, lui, y gagne : sa dette pèse de moins en moins. Pour protéger les ménages, l'État a créé un **bouclier tarifaire** sur le gaz et l'électricité.\n\nIn short: low-income households and savers lose, fixed-rate borrowers gain, and the tariff shield limited energy bills.",
+          "examples": [
+            {
+              "fr": "Les ménages modestes sont les premiers perdants.",
+              "en": "Low-income households are the first to lose out."
+            },
+            {
+              "fr": "Les épargnants y perdent quand leur placement rapporte moins que l'inflation.",
+              "en": "Savers lose out when their investment earns less than inflation."
+            },
+            {
+              "fr": "Le bouclier tarifaire a limité la hausse des factures des ménages.",
+              "en": "The tariff shield limited the rise in households' bills."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u96-l5-w1",
+          "fr": "le bouclier tarifaire",
+          "en": "tariff shield, energy price cap",
+          "tip": "Mis en place par l'État en 2021-2022 pour limiter la hausse du gaz et de l'électricité."
+        },
+        {
+          "id": "u96-l5-w2",
+          "fr": "les ménages",
+          "en": "households",
+          "tip": "Un ménage : les personnes qui vivent dans un même logement."
+        },
+        {
+          "id": "u96-l5-w3",
+          "fr": "l'emprunteur / l'emprunteuse",
+          "en": "borrower",
+          "tip": "Celui qui emprunte de l'argent à une banque."
+        },
+        {
+          "id": "u96-l5-w4",
+          "fr": "le prêt à taux fixe",
+          "en": "fixed-rate loan",
+          "tip": "Le contraire : le prêt à taux variable."
+        },
+        {
+          "id": "u96-l5-w5",
+          "fr": "amortir",
+          "en": "to cushion, to absorb (a shock)",
+          "tip": "Amortir le choc. Aussi : rembourser peu à peu un emprunt."
+        },
+        {
+          "id": "u96-l5-w6",
+          "fr": "absorber",
+          "en": "to absorb, to take on",
+          "tip": "L'entreprise absorbe une partie de la hausse."
+        },
+        {
+          "id": "u96-l5-w7",
+          "fr": "le rattrapage",
+          "en": "catching up",
+          "tip": "Le rattrapage des salaires sur les prix."
+        },
+        {
+          "id": "u96-l5-w8",
+          "fr": "s'emballer",
+          "en": "to spiral out of control, to race",
+          "tip": "Les prix, un moteur, un cheval peuvent s'emballer."
+        },
+        {
+          "id": "u96-l5-w9",
+          "fr": "le prix à la pompe",
+          "en": "price at the pump",
+          "tip": "Le prix de l'essence et du gazole à la station-service."
+        },
+        {
+          "id": "u96-l5-w10",
+          "fr": "le carburant",
+          "en": "fuel",
+          "tip": "L'essence, le gazole…"
+        },
+        {
+          "id": "u96-l5-w11",
+          "fr": "en clair",
+          "en": "put simply, in plain terms",
+          "tip": "Pour annoncer une explication simple."
+        },
+        {
+          "id": "u96-l5-w12",
+          "fr": "concrètement",
+          "en": "in practice, in concrete terms",
+          "tip": "Concrètement, qu'est-ce que ça change ?"
+        },
+        {
+          "id": "u96-l5-w13",
+          "fr": "les céréales",
+          "en": "cereals, grain",
+          "tip": "Le blé, le maïs, le riz… Aussi : les céréales du petit déjeuner."
+        },
+        {
+          "id": "u96-l5-w14",
+          "fr": "les produits de première nécessité",
+          "en": "basic necessities",
+          "tip": "La nourriture, l'hygiène, l'énergie."
+        },
+        {
+          "id": "u96-l5-w15",
+          "fr": "la planche à billets",
+          "en": "the printing press (creating money)",
+          "tip": "Faire tourner la planche à billets : créer beaucoup de monnaie."
+        },
+        {
+          "id": "u96-l5-w16",
+          "fr": "l'épargne",
+          "en": "savings",
+          "tip": "Féminin. Le verbe : épargner."
+        },
+        {
+          "id": "u96-l5-w17",
+          "fr": "le perdant / la perdante",
+          "en": "loser",
+          "tip": "Les gagnants et les perdants d'une crise."
+        },
+        {
+          "id": "u96-l5-w18",
+          "fr": "l'économiste",
+          "en": "economist",
+          "tip": "Masculin ou féminin : un ou une économiste."
+        },
+        {
+          "id": "u96-l5-w19",
+          "fr": "le placement",
+          "en": "investment (of savings)",
+          "tip": "Un placement sûr, un placement qui rapporte 3 %."
+        },
+        {
+          "id": "u96-l5-w20",
+          "fr": "la répercussion",
+          "en": "knock-on effect, repercussion",
+          "tip": "Le verbe : se répercuter sur."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u96-l5-s1",
+          "fr": "En clair, avec le même billet de dix euros, on achète moins de choses qu'avant.",
+          "en": "Put simply, with the same ten-euro note, you buy fewer things than before.",
+          "note": "u96-l5-n1"
+        },
+        {
+          "id": "u96-l5-s2",
+          "fr": "Concrètement, l'inflation n'est pas la même pour tous.",
+          "en": "In practice, inflation isn't the same for everyone.",
+          "note": "u96-l5-n1"
+        },
+        {
+          "id": "u96-l5-s3",
+          "fr": "En février 2022, la guerre en Ukraine a fait flamber les prix de l'énergie et des céréales.",
+          "en": "In February 2022, the war in Ukraine sent energy and cereal prices soaring."
+        },
+        {
+          "id": "u96-l5-s4",
+          "fr": "Au printemps 2022, le prix à la pompe a dépassé deux euros le litre.",
+          "en": "In spring 2022, the price at the pump went above two euros a litre."
+        },
+        {
+          "id": "u96-l5-s5",
+          "fr": "Les répercussions se sont fait sentir jusque sur les produits de première nécessité.",
+          "en": "The knock-on effects reached even basic necessities."
+        },
+        {
+          "id": "u96-l5-s6",
+          "fr": "Certains économistes accusent la planche à billets.",
+          "en": "Some economists blame the printing press."
+        },
+        {
+          "id": "u96-l5-s7",
+          "fr": "Quant à la BCE, elle a relevé ses taux pour éviter que les prix s'emballent.",
+          "en": "As for the ECB, it raised its rates to stop prices spiralling.",
+          "note": "u96-l5-n2"
+        },
+        {
+          "id": "u96-l5-s8",
+          "fr": "Les prix, eux, ne redescendent pas.",
+          "en": "Prices themselves aren't coming down.",
+          "note": "u96-l5-n2"
+        },
+        {
+          "id": "u96-l5-s9",
+          "fr": "À l'inverse, un emprunteur à taux fixe voit le poids de sa dette diminuer.",
+          "en": "On the other hand, a fixed-rate borrower sees the weight of their debt shrink.",
+          "note": "u96-l5-n2"
+        },
+        {
+          "id": "u96-l5-s10",
+          "fr": "Les épargnants y perdent quand leur placement rapporte moins que l'inflation.",
+          "en": "Savers lose out when their investment earns less than inflation.",
+          "note": "u96-l5-n3"
+        },
+        {
+          "id": "u96-l5-s11",
+          "fr": "Le bouclier tarifaire a limité la hausse des factures des ménages.",
+          "en": "The tariff shield limited the rise in households' bills.",
+          "note": "u96-l5-n3"
+        },
+        {
+          "id": "u96-l5-s12",
+          "fr": "Basile a absorbé une partie de la hausse pour aider ses clients à amortir le choc.",
+          "en": "Basile absorbed part of the increase to help his customers cushion the shock."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u96-l5-g1",
+          "prompt": "___, avec dix euros, on achète moins de choses qu'avant.",
+          "en": "Put simply, with ten euros you buy fewer things than before.",
+          "answer": "En clair",
+          "options": [
+            "En clair",
+            "Au clair",
+            "Clairement que"
+          ],
+          "why": "u96-l5-n1"
+        },
+        {
+          "id": "u96-l5-g2",
+          "prompt": "___ la BCE, elle a relevé ses taux.",
+          "en": "As for the ECB, it raised its rates.",
+          "answer": "Quant à",
+          "options": [
+            "Quant à",
+            "Quand à",
+            "Tant à"
+          ],
+          "why": "u96-l5-n2"
+        },
+        {
+          "id": "u96-l5-g3",
+          "prompt": "Les prix, ___, ne redescendent pas.",
+          "en": "Prices themselves aren't coming down.",
+          "answer": "eux",
+          "options": [
+            "eux",
+            "ils",
+            "leur"
+          ],
+          "why": "u96-l5-n2"
+        },
+        {
+          "id": "u96-l5-g4",
+          "prompt": "À l'___, un emprunteur à taux fixe y gagne.",
+          "en": "On the other hand, a fixed-rate borrower gains.",
+          "answer": "inverse",
+          "options": [
+            "inverse",
+            "inversé",
+            "inversement"
+          ],
+          "why": "u96-l5-n2"
+        },
+        {
+          "id": "u96-l5-g5",
+          "prompt": "Un emprunteur qui a signé un prêt à taux ___ y gagne.",
+          "en": "A borrower who signed a fixed-rate loan gains.",
+          "answer": "fixe",
+          "options": [
+            "fixe",
+            "fix",
+            "fixes"
+          ],
+          "why": "u96-l5-n3"
+        },
+        {
+          "id": "u96-l5-g6",
+          "prompt": "Les ménages modestes sont les premiers ___.",
+          "en": "Low-income households are the first to lose out.",
+          "answer": "perdants",
+          "options": [
+            "perdants",
+            "perdus",
+            "perdantes"
+          ],
+          "why": "u96-l5-n3"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u96-l5-r1",
+          "kind": "article",
+          "title": "L'inflation, comment ça marche ?",
+          "source": "Written for the course",
+          "intro": "Plume explains inflation for L'Écho de Vallonsec, starting from Basile's bakery. Notice how she moves from a concrete case to the mechanism, then to who wins and who loses.",
+          "lines": [
+            {
+              "fr": "Chez Basile, la baguette est passée de 1,10 euro à 1,30 euro en deux ans.",
+              "en": "At Basile's, the baguette has gone from 1.10 euros to 1.30 euros in two years."
+            },
+            {
+              "fr": "« Je n'avais pas le choix, explique le boulanger. Ma facture d'électricité a triplé, et le prix de la farine s'est envolé. »",
+              "en": "'I had no choice,' the baker explains. 'My electricity bill tripled, and the price of flour shot up.'"
+            },
+            {
+              "fr": "Comme lui, des millions de Français ont redécouvert un mot qu'on croyait oublié : l'inflation.",
+              "en": "Like him, millions of French people have rediscovered a word they thought was forgotten: inflation."
+            },
+            {
+              "fr": "Mais de quoi parle-t-on exactement ?",
+              "en": "But what exactly are we talking about?"
+            },
+            {
+              "fr": "En clair, il y a inflation lorsque les prix augmentent de façon générale et durable : avec le même billet de dix euros, on achète moins de choses qu'avant.",
+              "en": "Put simply, there is inflation when prices rise across the board and for a long time: with the same ten-euro note, you buy fewer things than before."
+            },
+            {
+              "fr": "L'INSEE la mesure chaque mois grâce à l'indice des prix à la consommation, qui suit le prix d'un très grand nombre de produits et de services.",
+              "en": "INSEE measures it every month with the consumer price index, which tracks the prices of a very large number of goods and services."
+            },
+            {
+              "fr": "D'où vient la poussée de 2022 ? Les causes sont multiples.",
+              "en": "Where did the 2022 surge come from? There are many causes."
+            },
+            {
+              "fr": "Au sortir de la pandémie, la demande repart plus vite que la production, et les usines manquent de pièces et de matières premières.",
+              "en": "As the pandemic ends, demand picks up faster than production, and factories run short of parts and raw materials."
+            },
+            {
+              "fr": "Puis, en février 2022, la guerre en Ukraine fait flamber les prix de l'énergie et des céréales.",
+              "en": "Then, in February 2022, the war in Ukraine sends energy and cereal prices soaring."
+            },
+            {
+              "fr": "Les répercussions se font sentir de proche en proche : le carburant d'abord, avec un prix à la pompe qui dépasse deux euros le litre, puis le transport, les engrais et enfin les produits de première nécessité.",
+              "en": "The knock-on effects spread step by step: fuel first, with the price at the pump going above two euros a litre, then transport, fertiliser and finally basic necessities."
+            },
+            {
+              "fr": "Au printemps 2023, les prix de l'alimentation avaient augmenté de près de 16 % en un an.",
+              "en": "By spring 2023, food prices had risen by almost 16% in a year."
+            },
+            {
+              "fr": "Certains économistes estiment aussi que les banques centrales avaient trop fait tourner la planche à billets pendant la crise sanitaire.",
+              "en": "Some economists also believe that central banks had run the printing presses too hard during the health crisis."
+            },
+            {
+              "fr": "Qui y perd, qui y gagne ? Concrètement, l'inflation n'est pas la même pour tous.",
+              "en": "Who loses and who wins? In practice, inflation isn't the same for everyone."
+            },
+            {
+              "fr": "Les ménages modestes, qui consacrent une plus grande part de leur budget à l'énergie et à l'alimentation, sont les premiers perdants.",
+              "en": "Low-income households, who spend a bigger share of their budget on energy and food, are the first to lose out."
+            },
+            {
+              "fr": "Les épargnants aussi : quand un placement rapporte moins que la hausse des prix, l'épargne perd de sa valeur.",
+              "en": "So are savers: when an investment earns less than the rise in prices, savings lose value."
+            },
+            {
+              "fr": "À l'inverse, un emprunteur qui a signé un prêt à taux fixe voit le poids de sa dette diminuer, puisque ses remboursements ne bougent pas alors que les prix augmentent.",
+              "en": "On the other hand, a borrower who signed a fixed-rate loan sees the weight of their debt shrink, since their repayments stay the same while prices rise."
+            },
+            {
+              "fr": "Pour limiter les dégâts, l'État a mis en place un bouclier tarifaire, qui a plafonné la hausse des factures de gaz et d'électricité des ménages en 2022 et 2023.",
+              "en": "To limit the damage, the State set up a tariff shield, which capped the rise in households' gas and electricity bills in 2022 and 2023."
+            },
+            {
+              "fr": "Quant à la BCE, elle a relevé ses taux pour freiner la demande et éviter que les prix s'emballent, au risque de ralentir l'économie.",
+              "en": "As for the ECB, it raised its rates to curb demand and stop prices spiralling, at the risk of slowing the economy."
+            },
+            {
+              "fr": "L'inflation a fini par refluer : elle est retombée à 2 % en moyenne en 2024.",
+              "en": "Inflation finally fell back: it was down to 2% on average in 2024."
+            },
+            {
+              "fr": "Mais les prix, eux, ne redescendent pas : une inflation plus faible signifie seulement qu'ils augmentent moins vite.",
+              "en": "But prices themselves aren't coming down: lower inflation only means that they are rising more slowly."
+            },
+            {
+              "fr": "Les entreprises ont dû absorber une partie des hausses, et le rattrapage des salaires se fait lentement.",
+              "en": "Companies have had to absorb part of the increases, and wages are catching up slowly."
+            },
+            {
+              "fr": "« Je ne baisserai pas mes prix, conclut Basile, mais je ne les augmenterai plus cette année. Il faut que mes clients puissent amortir le choc. »",
+              "en": "'I won't lower my prices,' Basile concludes, 'but I won't raise them again this year. My customers need to be able to absorb the shock.'"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why did Basile raise his prices?",
+              "options": [
+                "His electricity bill tripled and flour became much dearer",
+                "He wanted bigger profits",
+                "The town hall asked him to"
+              ],
+              "answer": "His electricity bill tripled and flour became much dearer"
+            },
+            {
+              "q": "According to the article, what happened in February 2022?",
+              "options": [
+                "The war in Ukraine sent energy and cereal prices soaring",
+                "The ECB cut its rates",
+                "The tariff shield came to an end"
+              ],
+              "answer": "The war in Ukraine sent energy and cereal prices soaring"
+            },
+            {
+              "q": "Who gains from inflation, according to the article?",
+              "options": [
+                "A borrower with a fixed-rate loan",
+                "A saver whose investment earns little",
+                "A low-income household"
+              ],
+              "answer": "A borrower with a fixed-rate loan"
+            },
+            {
+              "q": "What does lower inflation in 2024 mean for prices?",
+              "options": [
+                "They are still rising, but more slowly",
+                "They are going back down",
+                "They are frozen by law"
+              ],
+              "answer": "They are still rising, but more slowly"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

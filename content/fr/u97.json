@@ -1,0 +1,1963 @@
+{
+  "id": "u97",
+  "number": 97,
+  "title": "Law and justice",
+  "summary": "Talk about fundamental rights, follow a criminal trial, understand a contract and the set phrases of legal French. Then sit in on a hearing at the tribunal correctionnel.",
+  "canDo": [
+    "I can talk about fundamental rights and the institutions that protect them.",
+    "I can explain how a criminal trial works in France and who does what.",
+    "I can understand the obligations in a contract and talk about signing, changing and ending one.",
+    "I can read the set phrases of legal French and say them in everyday French."
+  ],
+  "lessons": [
+    {
+      "id": "u97-l1",
+      "title": "Rights",
+      "goal": "I can talk about fundamental rights and understand the general style of legal texts.",
+      "notes": [
+        {
+          "id": "u97-l1-n1",
+          "title": "La langue des textes de loi : toute personne, nul, quiconque",
+          "body": "Les textes juridiques parlent de tout le monde à la fois, au **présent** de vérité générale. **Toute personne** + verbe au singulier : *toute personne a droit au respect de sa vie privée*. **Nul** (sans article, avec *ne*) veut dire « personne » : *nul n'est censé ignorer la loi*. **Quiconque** veut dire « toute personne qui » : *quiconque enfreint la loi s'expose à une sanction*.\n\nIn short: toute personne (everyone), nul ne (no one) and quiconque (whoever) all take a singular verb in the present.",
+          "examples": [
+            {
+              "fr": "Toute personne a droit au respect de sa vie privée.",
+              "en": "Everyone has the right to respect for their private life."
+            },
+            {
+              "fr": "Nul n'est censé ignorer la loi.",
+              "en": "Ignorance of the law is no excuse. (literally: no one is supposed to be unaware of the law)"
+            },
+            {
+              "fr": "Quiconque porte atteinte à la vie privée d'autrui peut être poursuivi en justice.",
+              "en": "Anyone who invades someone else's privacy can be taken to court."
+            }
+          ],
+          "more": "Nul s'accorde : nulle au féminin (nulle n'est mieux placée qu'elle). Dans la langue courante, on dit plutôt personne ne… ou tout le monde."
+        },
+        {
+          "id": "u97-l1-n2",
+          "title": "Avoir droit à, avoir le droit de, être en droit de",
+          "body": "**Avoir droit à** + nom : ce qu'on peut recevoir ou exiger (*avoir droit à un avocat*). **Avoir le droit de** + infinitif : ce qu'on peut faire (*avoir le droit de se taire*). **Être en droit de** + infinitif, plus soutenu, veut dire qu'on est légitime à faire quelque chose : *vous êtes en droit d'exiger une réponse*. Pour l'usage d'un droit, on dit **jouir de** : *jouir de la liberté d'association*.\n\nIn short: avoir droit à + noun, avoir le droit de + verb, être en droit de + verb (to be entitled to), jouir de (to enjoy a right).",
+          "examples": [
+            {
+              "fr": "Toute personne interrogée par la police a droit à un avocat et a le droit de se taire.",
+              "en": "Anyone questioned by the police is entitled to a lawyer and has the right to remain silent."
+            },
+            {
+              "fr": "Vous êtes en droit d'exiger une réponse de l'administration.",
+              "en": "You are entitled to demand an answer from the authorities."
+            },
+            {
+              "fr": "En France, les citoyens jouissent de la liberté d'association depuis la loi de 1901.",
+              "en": "In France, citizens have enjoyed freedom of association since the 1901 law."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u97-l1-w1",
+          "fr": "le respect de la vie privée",
+          "en": "respect for private life, privacy",
+          "tip": "Un droit garanti par le Code civil et par la Convention européenne."
+        },
+        {
+          "id": "u97-l1-w2",
+          "fr": "la liberté d'association",
+          "en": "freedom of association",
+          "tip": "Créer une association, en France, relève de la loi de 1901."
+        },
+        {
+          "id": "u97-l1-w3",
+          "fr": "la Déclaration des droits de l'homme et du citoyen",
+          "en": "Declaration of the Rights of Man and of the Citizen",
+          "tip": "Adoptée le 26 août 1789. On dit aussi la DDHC."
+        },
+        {
+          "id": "u97-l1-w4",
+          "fr": "la Convention européenne des droits de l'homme",
+          "en": "European Convention on Human Rights",
+          "tip": "Signée en 1950 ; la Cour qui l'applique siège à Strasbourg."
+        },
+        {
+          "id": "u97-l1-w5",
+          "fr": "le Défenseur des droits",
+          "en": "the Rights Defender (French ombudsman)",
+          "tip": "Une autorité indépendante créée en 2011, à qui l'on peut s'adresser gratuitement."
+        },
+        {
+          "id": "u97-l1-w6",
+          "fr": "le Conseil constitutionnel",
+          "en": "Constitutional Council",
+          "tip": "Il vérifie que les lois respectent la Constitution."
+        },
+        {
+          "id": "u97-l1-w7",
+          "fr": "fondamental(e)",
+          "en": "fundamental",
+          "tip": "Les droits fondamentaux. Pluriel : fondamentaux, fondamentales."
+        },
+        {
+          "id": "u97-l1-w8",
+          "fr": "inaliénable",
+          "en": "inalienable",
+          "tip": "Un droit inaliénable : on ne peut ni le vendre ni y renoncer."
+        },
+        {
+          "id": "u97-l1-w9",
+          "fr": "jouir de",
+          "en": "to enjoy (a right, a freedom)",
+          "tip": "Jouir d'une liberté, d'un droit."
+        },
+        {
+          "id": "u97-l1-w10",
+          "fr": "porter atteinte à",
+          "en": "to infringe, to undermine",
+          "tip": "Porter atteinte à la vie privée, à la dignité de quelqu'un."
+        },
+        {
+          "id": "u97-l1-w11",
+          "fr": "bafouer",
+          "en": "to flout, to trample on",
+          "tip": "Des droits bafoués."
+        },
+        {
+          "id": "u97-l1-w12",
+          "fr": "enfreindre",
+          "en": "to break, to infringe (a rule, a law)",
+          "tip": "Se conjugue comme peindre : il enfreint, ils enfreignent."
+        },
+        {
+          "id": "u97-l1-w13",
+          "fr": "quiconque",
+          "en": "whoever, anyone who",
+          "tip": "Pronom soutenu ; verbe au singulier."
+        },
+        {
+          "id": "u97-l1-w14",
+          "fr": "nul / nulle",
+          "en": "no one (formal)",
+          "tip": "Sans article, avec ne : nul n'est censé ignorer la loi."
+        },
+        {
+          "id": "u97-l1-w15",
+          "fr": "l'État de droit",
+          "en": "rule of law",
+          "tip": "Masculin. Un État où chacun, même le pouvoir, doit respecter la loi."
+        },
+        {
+          "id": "u97-l1-w16",
+          "fr": "la censure",
+          "en": "censorship",
+          "tip": "La censure d'un livre, d'un film, d'un article."
+        },
+        {
+          "id": "u97-l1-w17",
+          "fr": "le recours",
+          "en": "appeal, legal remedy",
+          "tip": "Former un recours ; épuiser tous les recours."
+        },
+        {
+          "id": "u97-l1-w18",
+          "fr": "la CNIL",
+          "en": "French data protection authority",
+          "tip": "La Commission nationale de l'informatique et des libertés, créée en 1978."
+        },
+        {
+          "id": "u97-l1-w19",
+          "fr": "les libertés publiques",
+          "en": "civil liberties",
+          "tip": "Les libertés garanties par l'État : expression, réunion, association…"
+        },
+        {
+          "id": "u97-l1-w20",
+          "fr": "le justiciable",
+          "en": "person subject to the law, litigant",
+          "tip": "Tout citoyen qui peut avoir affaire à la justice."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u97-l1-s1",
+          "fr": "Toute personne a droit au respect de sa vie privée.",
+          "en": "Everyone has the right to respect for their private life.",
+          "note": "u97-l1-n1"
+        },
+        {
+          "id": "u97-l1-s2",
+          "fr": "Nul n'est censé ignorer la loi.",
+          "en": "Ignorance of the law is no excuse.",
+          "note": "u97-l1-n1"
+        },
+        {
+          "id": "u97-l1-s3",
+          "fr": "Quiconque porte atteinte à la vie privée d'autrui peut être poursuivi en justice.",
+          "en": "Anyone who invades someone else's privacy can be taken to court.",
+          "note": "u97-l1-n1"
+        },
+        {
+          "id": "u97-l1-s4",
+          "fr": "La présomption d'innocence figure déjà dans la Déclaration de 1789 : tout accusé est innocent tant qu'il n'a pas été déclaré coupable.",
+          "en": "The presumption of innocence already appears in the 1789 Declaration: every accused person is innocent until declared guilty.",
+          "note": "u97-l1-n1"
+        },
+        {
+          "id": "u97-l1-s5",
+          "fr": "Toute personne interrogée par la police a droit à un avocat et a le droit de se taire.",
+          "en": "Anyone questioned by the police is entitled to a lawyer and has the right to remain silent.",
+          "note": "u97-l1-n2"
+        },
+        {
+          "id": "u97-l1-s6",
+          "fr": "Vous êtes en droit d'exiger une réponse de l'administration.",
+          "en": "You are entitled to demand an answer from the authorities.",
+          "note": "u97-l1-n2"
+        },
+        {
+          "id": "u97-l1-s7",
+          "fr": "En France, les citoyens jouissent de la liberté d'association depuis la loi de 1901.",
+          "en": "In France, citizens have enjoyed freedom of association since the 1901 law.",
+          "note": "u97-l1-n2"
+        },
+        {
+          "id": "u97-l1-s8",
+          "fr": "Adoptée le 26 août 1789, la Déclaration des droits de l'homme et du citoyen fonde encore nos libertés publiques.",
+          "en": "Adopted on 26 August 1789, the Declaration of the Rights of Man and of the Citizen still underpins our civil liberties."
+        },
+        {
+          "id": "u97-l1-s9",
+          "fr": "Dans un État de droit, même le gouvernement doit respecter la loi.",
+          "en": "Under the rule of law, even the government must obey the law."
+        },
+        {
+          "id": "u97-l1-s10",
+          "fr": "Depuis 2010, un justiciable peut demander au Conseil constitutionnel si une loi respecte ses droits.",
+          "en": "Since 2010, a litigant can ask the Constitutional Council whether a law respects their rights."
+        },
+        {
+          "id": "u97-l1-s11",
+          "fr": "Quand tous les recours ont été épuisés en France, on peut saisir la Cour européenne des droits de l'homme.",
+          "en": "When every remedy has been exhausted in France, you can take a case to the European Court of Human Rights."
+        },
+        {
+          "id": "u97-l1-s12",
+          "fr": "Ce journaliste dénonce la censure de son article : selon lui, sa liberté d'expression a été bafouée.",
+          "en": "This journalist is denouncing the censorship of his article: in his view, his freedom of expression has been trampled on."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u97-l1-g1",
+          "prompt": "___ n'est censé ignorer la loi.",
+          "en": "Ignorance of the law is no excuse.",
+          "answer": "Nul",
+          "options": [
+            "Nul",
+            "Nulle",
+            "Le nul"
+          ],
+          "why": "u97-l1-n1"
+        },
+        {
+          "id": "u97-l1-g2",
+          "prompt": "Toute personne ___ droit au respect de sa vie privée.",
+          "en": "Everyone has the right to respect for their private life.",
+          "answer": "a",
+          "options": [
+            "a",
+            "ont",
+            "à"
+          ],
+          "why": "u97-l1-n1"
+        },
+        {
+          "id": "u97-l1-g3",
+          "prompt": "___ enfreint la loi s'expose à une sanction.",
+          "en": "Whoever breaks the law faces a penalty.",
+          "answer": "Quiconque",
+          "options": [
+            "Quiconque",
+            "Qui que",
+            "N'importe qui"
+          ],
+          "why": "u97-l1-n1"
+        },
+        {
+          "id": "u97-l1-g4",
+          "prompt": "Vous êtes en ___ d'exiger une réponse.",
+          "en": "You are entitled to demand an answer.",
+          "answer": "droit",
+          "options": [
+            "droit",
+            "droits",
+            "le droit"
+          ],
+          "why": "u97-l1-n2"
+        },
+        {
+          "id": "u97-l1-g5",
+          "prompt": "En garde à vue, on a droit ___ un avocat.",
+          "en": "In police custody, you are entitled to a lawyer.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "why": "u97-l1-n2"
+        },
+        {
+          "id": "u97-l1-g6",
+          "prompt": "On a le droit ___ se taire.",
+          "en": "You have the right to remain silent.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "why": "u97-l1-n2"
+        },
+        {
+          "id": "u97-l1-g7",
+          "prompt": "Les citoyens jouissent ___ la liberté d'association.",
+          "en": "Citizens enjoy freedom of association.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "par"
+          ],
+          "why": "u97-l1-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u97-l1-v1",
+          "kind": "table",
+          "title": "Qui protège nos droits ?",
+          "caption": "Quatre institutions à connaître, avec leur date de création.",
+          "head": [
+            "Institution",
+            "Son rôle"
+          ],
+          "rows": [
+            [
+              "Le Conseil constitutionnel (1958)",
+              "Vérifie que les lois respectent la Constitution ; tout justiciable peut le faire saisir depuis 2010."
+            ],
+            [
+              "La Cour européenne des droits de l'homme (Strasbourg)",
+              "Applique la Convention de 1950, une fois les recours épuisés dans le pays."
+            ],
+            [
+              "La CNIL (1978)",
+              "Protège les données personnelles et la vie privée."
+            ],
+            [
+              "Le Défenseur des droits (2011)",
+              "Aide gratuitement les victimes de discrimination et les usagers en conflit avec un service public."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u97-l2",
+      "title": "Trials",
+      "goal": "I can explain how a criminal trial works in France, who does what and which penalties apply.",
+      "notes": [
+        {
+          "id": "u97-l2-n1",
+          "title": "Qui juge quoi ?",
+          "body": "En France, on distingue trois types d'infractions. Une *contravention* (un léger excès de vitesse) va devant le tribunal de police. Un **délit** (un vol, un délit de fuite) est jugé par le **tribunal correctionnel** : la personne jugée s'appelle **le prévenu**. Un **crime** (un meurtre) est jugé par la **cour d'assises**, où des citoyens tirés au sort, les **jurés**, siègent à côté des juges professionnels : la personne jugée s'appelle **l'accusé**.\n\nIn short: contraventions, délits (tribunal correctionnel, le prévenu) and crimes (cour d'assises with a jury, l'accusé).",
+          "examples": [
+            {
+              "fr": "Le prévenu comparaît devant le tribunal correctionnel pour un vol.",
+              "en": "The defendant appears before the criminal court for theft."
+            },
+            {
+              "fr": "En première instance, six jurés tirés au sort siègent à la cour d'assises aux côtés de trois magistrats.",
+              "en": "At first instance, six jurors drawn by lot sit in the cour d'assises alongside three judges."
+            },
+            {
+              "fr": "Le meurtre est un crime ; le vol simple est un délit.",
+              "en": "Murder is a crime; simple theft is a délit (a lesser offence)."
+            }
+          ],
+          "more": "Depuis 2023, la plupart des crimes punis de quinze ou vingt ans de prison sont jugés par une cour criminelle départementale : cinq magistrats professionnels, sans jurés."
+        },
+        {
+          "id": "u97-l2-n2",
+          "title": "Le déroulement d'une audience",
+          "body": "Pendant **l'audience**, la parole circule dans un ordre précis. La victime, constituée **partie civile**, demande réparation. **Le procureur**, qui représente la société, prononce son réquisitoire et demande une peine : il *requiert*. L'avocat de la défense répond par sa **plaidoirie**. Le prévenu parle toujours en dernier. Puis le tribunal rend son **verdict** : il condamne, ou il **relaxe** le prévenu ; en cour d'assises, on **acquitte** l'accusé. Chacun peut ensuite **faire appel**. On dit « Madame la Présidente » ou « Monsieur le Président », jamais « Votre Honneur ».\n\nIn short: civil party, prosecutor, defence plea, the defendant speaks last, then the verdict; relaxer (tribunal correctionnel) and acquitter (cour d'assises) both mean to acquit.",
+          "examples": [
+            {
+              "fr": "Le procureur a requis deux ans de prison avec sursis.",
+              "en": "The prosecutor called for a two-year suspended sentence."
+            },
+            {
+              "fr": "Après une longue plaidoirie, l'avocate a obtenu la relaxe de son client.",
+              "en": "After a long plea, the lawyer got her client acquitted."
+            },
+            {
+              "fr": "L'accusé a été acquitté faute de preuves.",
+              "en": "The accused was acquitted for lack of evidence."
+            }
+          ]
+        },
+        {
+          "id": "u97-l2-n3",
+          "title": "Être passible de, encourir : parler des peines",
+          "body": "Pour dire quelle peine la loi prévoit, on emploie **être passible de** + peine (*ce délit est passible de trois ans de prison*) ou **encourir** une peine (*il encourt la perpétuité*). Une peine **avec sursis** ne sera exécutée que si la personne commet une nouvelle infraction dans les années qui suivent ; le contraire est une peine *ferme*.\n\nIn short: être passible de / encourir = to be liable to; avec sursis = suspended; ferme = to be served.",
+          "examples": [
+            {
+              "fr": "Le délit de fuite est passible de trois ans de prison et de 75 000 euros d'amende.",
+              "en": "Failing to stop after an accident carries up to three years in prison and a 75,000-euro fine."
+            },
+            {
+              "fr": "Pour ce crime, l'accusé encourt la réclusion criminelle à perpétuité.",
+              "en": "For this crime, the accused faces life imprisonment."
+            },
+            {
+              "fr": "Elle a été condamnée à six mois de prison avec sursis.",
+              "en": "She was given a six-month suspended prison sentence."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u97-l2-w1",
+          "fr": "le tribunal correctionnel",
+          "en": "criminal court (for délits)",
+          "tip": "Il juge les délits : vols, violences, délits routiers…"
+        },
+        {
+          "id": "u97-l2-w2",
+          "fr": "la cour d'assises",
+          "en": "criminal court with a jury (for crimes)",
+          "tip": "Une par département, avec des jurés populaires."
+        },
+        {
+          "id": "u97-l2-w3",
+          "fr": "le juré / la jurée",
+          "en": "juror",
+          "tip": "Un citoyen tiré au sort sur les listes électorales."
+        },
+        {
+          "id": "u97-l2-w4",
+          "fr": "le prévenu / la prévenue",
+          "en": "defendant (before the tribunal correctionnel)",
+          "tip": "Devant la cour d'assises, on parle de l'accusé."
+        },
+        {
+          "id": "u97-l2-w5",
+          "fr": "l'accusé / l'accusée",
+          "en": "the accused (before the cour d'assises)",
+          "tip": "L'accusé est présumé innocent jusqu'au verdict."
+        },
+        {
+          "id": "u97-l2-w6",
+          "fr": "requérir",
+          "en": "to call for (a sentence)",
+          "tip": "Se conjugue comme acquérir : je requiers, il a requis. Le nom : les réquisitions."
+        },
+        {
+          "id": "u97-l2-w7",
+          "fr": "la partie civile",
+          "en": "civil party (the victim in a criminal case)",
+          "tip": "La victime se constitue partie civile pour obtenir réparation."
+        },
+        {
+          "id": "u97-l2-w8",
+          "fr": "la plaidoirie",
+          "en": "plea, speech for the defence",
+          "tip": "Le verbe : plaider."
+        },
+        {
+          "id": "u97-l2-w9",
+          "fr": "l'audience",
+          "en": "hearing",
+          "tip": "Féminin. L'audience est publique, sauf exception."
+        },
+        {
+          "id": "u97-l2-w10",
+          "fr": "le verdict",
+          "en": "verdict",
+          "tip": "On dit « rendre un verdict »."
+        },
+        {
+          "id": "u97-l2-w11",
+          "fr": "acquitter",
+          "en": "to acquit (in the cour d'assises)",
+          "tip": "Le nom : l'acquittement."
+        },
+        {
+          "id": "u97-l2-w12",
+          "fr": "relaxer",
+          "en": "to acquit (in the tribunal correctionnel)",
+          "tip": "Le nom : la relaxe. Rien à voir avec se relaxer, se détendre."
+        },
+        {
+          "id": "u97-l2-w13",
+          "fr": "avec sursis",
+          "en": "suspended (sentence)",
+          "tip": "Le contraire : ferme. Six mois avec sursis."
+        },
+        {
+          "id": "u97-l2-w14",
+          "fr": "faire appel",
+          "en": "to appeal",
+          "tip": "Faire appel d'un jugement : demander qu'on le rejuge."
+        },
+        {
+          "id": "u97-l2-w15",
+          "fr": "le juge d'instruction",
+          "en": "investigating judge",
+          "tip": "Il mène l'enquête dans les affaires graves ou complexes."
+        },
+        {
+          "id": "u97-l2-w16",
+          "fr": "être passible de",
+          "en": "to be liable to, to carry (a penalty)",
+          "tip": "Ce délit est passible d'une amende."
+        },
+        {
+          "id": "u97-l2-w17",
+          "fr": "encourir",
+          "en": "to face, to incur (a penalty)",
+          "tip": "Se conjugue comme courir : il encourt, il a encouru."
+        },
+        {
+          "id": "u97-l2-w18",
+          "fr": "le délit",
+          "en": "offence (more serious than a contravention)",
+          "tip": "Un délit est jugé par le tribunal correctionnel."
+        },
+        {
+          "id": "u97-l2-w19",
+          "fr": "le crime",
+          "en": "serious crime (felony)",
+          "tip": "En droit français, seulement les infractions les plus graves : meurtre, viol, vol à main armée…"
+        },
+        {
+          "id": "u97-l2-w20",
+          "fr": "la perpétuité",
+          "en": "life (sentence)",
+          "tip": "Être condamné à perpétuité, à la prison à vie."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u97-l2-s1",
+          "fr": "Le prévenu comparaît devant le tribunal correctionnel pour un vol.",
+          "en": "The defendant appears before the criminal court for theft.",
+          "note": "u97-l2-n1"
+        },
+        {
+          "id": "u97-l2-s2",
+          "fr": "En première instance, six jurés tirés au sort siègent à la cour d'assises aux côtés de trois magistrats.",
+          "en": "At first instance, six jurors drawn by lot sit in the cour d'assises alongside three judges.",
+          "note": "u97-l2-n1"
+        },
+        {
+          "id": "u97-l2-s3",
+          "fr": "Le meurtre est un crime ; le vol simple est un délit.",
+          "en": "Murder is a crime; simple theft is a délit (a lesser offence).",
+          "note": "u97-l2-n1"
+        },
+        {
+          "id": "u97-l2-s4",
+          "fr": "Hors récidive, le tribunal correctionnel peut prononcer jusqu'à dix ans de prison.",
+          "en": "Except for repeat offences, the criminal court can hand down up to ten years in prison.",
+          "note": "u97-l2-n1"
+        },
+        {
+          "id": "u97-l2-s5",
+          "fr": "Le procureur a requis deux ans de prison avec sursis.",
+          "en": "The prosecutor called for a two-year suspended sentence.",
+          "note": "u97-l2-n2"
+        },
+        {
+          "id": "u97-l2-s6",
+          "fr": "Après une longue plaidoirie, l'avocate a obtenu la relaxe de son client.",
+          "en": "After a long plea, the lawyer got her client acquitted.",
+          "note": "u97-l2-n2"
+        },
+        {
+          "id": "u97-l2-s7",
+          "fr": "L'accusé a été acquitté faute de preuves.",
+          "en": "The accused was acquitted for lack of evidence.",
+          "note": "u97-l2-n2"
+        },
+        {
+          "id": "u97-l2-s8",
+          "fr": "Le délit de fuite est passible de trois ans de prison et de 75 000 euros d'amende.",
+          "en": "Failing to stop after an accident carries up to three years in prison and a 75,000-euro fine.",
+          "note": "u97-l2-n3"
+        },
+        {
+          "id": "u97-l2-s9",
+          "fr": "Pour ce crime, l'accusé encourt la réclusion criminelle à perpétuité.",
+          "en": "For this crime, the accused faces life imprisonment.",
+          "note": "u97-l2-n3"
+        },
+        {
+          "id": "u97-l2-s10",
+          "fr": "Elle a été condamnée à six mois de prison avec sursis.",
+          "en": "She was given a six-month suspended prison sentence.",
+          "note": "u97-l2-n3"
+        },
+        {
+          "id": "u97-l2-s11",
+          "fr": "Dans les affaires les plus graves ou les plus complexes, un juge d'instruction mène l'enquête.",
+          "en": "In the most serious or complex cases, an investigating judge leads the investigation."
+        },
+        {
+          "id": "u97-l2-s12",
+          "fr": "En France, la peine de mort a été abolie en 1981.",
+          "en": "In France, the death penalty was abolished in 1981."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u97-l2-g1",
+          "prompt": "Un délit est jugé par le tribunal ___.",
+          "en": "A délit is tried by the tribunal correctionnel.",
+          "answer": "correctionnel",
+          "options": [
+            "correctionnel",
+            "correctionnelle",
+            "correctionel"
+          ],
+          "why": "u97-l2-n1"
+        },
+        {
+          "id": "u97-l2-g2",
+          "prompt": "Six ___ tirés au sort siègent à côté des magistrats.",
+          "en": "Six jurors drawn by lot sit alongside the judges.",
+          "answer": "jurés",
+          "options": [
+            "jurés",
+            "jurées",
+            "jurys"
+          ],
+          "why": "u97-l2-n1"
+        },
+        {
+          "id": "u97-l2-g3",
+          "prompt": "Le procureur a ___ deux ans de prison avec sursis.",
+          "en": "The prosecutor called for a two-year suspended sentence.",
+          "answer": "requis",
+          "options": [
+            "requis",
+            "requit",
+            "requéri"
+          ],
+          "why": "u97-l2-n2"
+        },
+        {
+          "id": "u97-l2-g4",
+          "prompt": "Faute de preuves, l'accusé a été ___.",
+          "en": "For lack of evidence, the accused was acquitted.",
+          "answer": "acquitté",
+          "options": [
+            "acquitté",
+            "acquittée",
+            "acquitter"
+          ],
+          "why": "u97-l2-n2"
+        },
+        {
+          "id": "u97-l2-g5",
+          "prompt": "Le prévenu a décidé de faire ___ du jugement.",
+          "en": "The defendant decided to appeal against the judgment.",
+          "answer": "appel",
+          "options": [
+            "appel",
+            "appeler",
+            "l'appel"
+          ],
+          "why": "u97-l2-n2"
+        },
+        {
+          "id": "u97-l2-g6",
+          "prompt": "Ce délit est passible ___ trois ans de prison.",
+          "en": "This offence carries up to three years in prison.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "why": "u97-l2-n3"
+        },
+        {
+          "id": "u97-l2-g7",
+          "prompt": "Pour ce crime, l'accusé ___ la perpétuité.",
+          "en": "For this crime, the accused faces life imprisonment.",
+          "answer": "encourt",
+          "options": [
+            "encourt",
+            "encoure",
+            "encourre"
+          ],
+          "why": "u97-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u97-l2-v1",
+          "kind": "timeline",
+          "title": "Le chemin d'une affaire pénale",
+          "caption": "Pour un délit jugé par le tribunal correctionnel, en simplifiant.",
+          "points": [
+            {
+              "label": "1. L'infraction",
+              "fr": "Un délit est commis, une plainte est déposée.",
+              "en": "An offence is committed and a complaint is filed."
+            },
+            {
+              "label": "2. L'enquête",
+              "fr": "La police ou la gendarmerie rassemble des preuves ; un suspect peut être placé en garde à vue.",
+              "en": "The police or gendarmerie gather evidence; a suspect may be held in custody."
+            },
+            {
+              "label": "3. Les poursuites",
+              "fr": "Le procureur décide de poursuivre ou de classer l'affaire.",
+              "en": "The prosecutor decides whether to prosecute or to drop the case."
+            },
+            {
+              "label": "4. L'audience",
+              "fr": "Partie civile, réquisitoire, plaidoirie : le prévenu parle en dernier.",
+              "en": "Civil party, prosecutor's speech, defence plea: the defendant speaks last."
+            },
+            {
+              "label": "5. Le jugement",
+              "fr": "Le tribunal condamne ou relaxe le prévenu.",
+              "en": "The court convicts or acquits the defendant."
+            },
+            {
+              "label": "6. L'appel",
+              "fr": "Chaque partie peut faire appel, en principe dans les dix jours.",
+              "en": "Each party can appeal, normally within ten days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u97-l3",
+      "title": "Contracts",
+      "goal": "I can understand the obligations in a contract and talk about signing, changing and ending one.",
+      "notes": [
+        {
+          "id": "u97-l3-n1",
+          "title": "Être tenu de, incomber à : dire les obligations",
+          "body": "Un contrat crée des obligations pour **les parties**. **Être tenu de** + infinitif veut dire être obligé de : *le locataire est tenu de payer le loyer*. **Incomber à** quelqu'un veut dire être sa responsabilité : *les réparations incombent au bailleur*. **Honorer** un engagement, c'est le respecter ; **manquer à** ses obligations, c'est ne pas les respecter. Depuis 1804, le **Code civil** pose ce principe : un contrat légalement formé « tient lieu de loi » à ceux qui l'ont conclu.\n\nIn short: être tenu de (to be required to), incomber à (to fall to), honorer (to honour), manquer à (to fail in).",
+          "examples": [
+            {
+              "fr": "Le locataire est tenu de payer son loyer à la date prévue.",
+              "en": "The tenant is required to pay the rent on the agreed date."
+            },
+            {
+              "fr": "Les grosses réparations incombent au bailleur.",
+              "en": "Major repairs are the landlord's responsibility."
+            },
+            {
+              "fr": "Si l'une des parties manque à ses obligations, l'autre peut demander des dommages et intérêts.",
+              "en": "If one of the parties fails in its obligations, the other can claim damages."
+            }
+          ]
+        },
+        {
+          "id": "u97-l3-n2",
+          "title": "Signer, modifier, rompre un contrat",
+          "body": "On **paraphe** chaque page (on y met ses initiales), puis on signe la dernière, souvent après la mention « **lu et approuvé** », une habitude plus qu'une obligation. Pour modifier un contrat, on signe un **avenant**. Un contrat qui se renouvelle tout seul l'est par **tacite reconduction**. Pour y mettre fin, on demande sa **résiliation**. En cas de litige, on cherche d'abord un accord **à l'amiable**, avant d'aller en justice. Une **clause abusive**, qui déséquilibre le contrat au détriment du consommateur, est réputée non écrite.\n\nIn short: initial each page, sign, change the contract with an avenant, end it with a résiliation, and settle à l'amiable if you can.",
+          "examples": [
+            {
+              "fr": "Merci de parapher chaque page et de signer la dernière.",
+              "en": "Please initial each page and sign the last one."
+            },
+            {
+              "fr": "Le contrat est renouvelé chaque année par tacite reconduction.",
+              "en": "The contract is renewed every year automatically."
+            },
+            {
+              "fr": "Après des mois de litige, les deux parties ont trouvé un accord à l'amiable.",
+              "en": "After months of dispute, the two parties reached an out-of-court settlement."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u97-l3-w1",
+          "fr": "les parties",
+          "en": "the parties (to a contract)",
+          "tip": "Les deux parties signent le contrat."
+        },
+        {
+          "id": "u97-l3-w2",
+          "fr": "le cocontractant / la cocontractante",
+          "en": "other party to a contract",
+          "tip": "Celui avec qui on a signé."
+        },
+        {
+          "id": "u97-l3-w3",
+          "fr": "le bailleur / la bailleresse",
+          "en": "landlord, lessor",
+          "tip": "Dans un bail, le propriétaire. L'autre partie : le locataire."
+        },
+        {
+          "id": "u97-l3-w4",
+          "fr": "le signataire",
+          "en": "signatory",
+          "tip": "Masculin ou féminin : le ou la signataire."
+        },
+        {
+          "id": "u97-l3-w5",
+          "fr": "parapher",
+          "en": "to initial",
+          "tip": "Le nom : le paraphe, les initiales en bas de chaque page."
+        },
+        {
+          "id": "u97-l3-w6",
+          "fr": "lu et approuvé",
+          "en": "read and approved",
+          "tip": "La mention qu'on écrit souvent avant sa signature."
+        },
+        {
+          "id": "u97-l3-w7",
+          "fr": "en bonne et due forme",
+          "en": "in due form, properly",
+          "tip": "Un contrat signé en bonne et due forme."
+        },
+        {
+          "id": "u97-l3-w8",
+          "fr": "l'avenant",
+          "en": "amendment (to a contract)",
+          "tip": "Masculin. Un avenant modifie le contrat sans le refaire."
+        },
+        {
+          "id": "u97-l3-w9",
+          "fr": "la tacite reconduction",
+          "en": "automatic renewal",
+          "tip": "Le contrat se renouvelle si personne ne s'y oppose."
+        },
+        {
+          "id": "u97-l3-w10",
+          "fr": "la résiliation",
+          "en": "termination, cancellation",
+          "tip": "Le verbe : résilier un contrat."
+        },
+        {
+          "id": "u97-l3-w11",
+          "fr": "la clause abusive",
+          "en": "unfair clause",
+          "tip": "Elle déséquilibre le contrat au détriment du consommateur."
+        },
+        {
+          "id": "u97-l3-w12",
+          "fr": "nul et non avenu",
+          "en": "null and void",
+          "tip": "Un contrat nul et non avenu n'a aucune valeur."
+        },
+        {
+          "id": "u97-l3-w13",
+          "fr": "les dommages et intérêts",
+          "en": "damages (money awarded)",
+          "tip": "Toujours au pluriel. On écrit aussi dommages-intérêts."
+        },
+        {
+          "id": "u97-l3-w14",
+          "fr": "à l'amiable",
+          "en": "amicably, out of court",
+          "tip": "Un règlement à l'amiable."
+        },
+        {
+          "id": "u97-l3-w15",
+          "fr": "être tenu(e) de",
+          "en": "to be required to",
+          "tip": "+ infinitif."
+        },
+        {
+          "id": "u97-l3-w16",
+          "fr": "incomber à",
+          "en": "to fall to, to be the responsibility of",
+          "tip": "Surtout à la troisième personne : cela incombe au vendeur."
+        },
+        {
+          "id": "u97-l3-w17",
+          "fr": "honorer",
+          "en": "to honour, to meet (a commitment)",
+          "tip": "Honorer un contrat, une dette, une promesse."
+        },
+        {
+          "id": "u97-l3-w18",
+          "fr": "manquer à",
+          "en": "to fail in, to break (an obligation)",
+          "tip": "Manquer à ses obligations, à sa parole."
+        },
+        {
+          "id": "u97-l3-w19",
+          "fr": "le Code civil",
+          "en": "Civil Code",
+          "tip": "Promulgué en 1804, sous Napoléon Bonaparte."
+        },
+        {
+          "id": "u97-l3-w20",
+          "fr": "le préjudice moral",
+          "en": "emotional harm, non-material damage",
+          "tip": "Le contraire : le préjudice matériel."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u97-l3-s1",
+          "fr": "Le locataire est tenu de payer son loyer à la date prévue.",
+          "en": "The tenant is required to pay the rent on the agreed date.",
+          "note": "u97-l3-n1"
+        },
+        {
+          "id": "u97-l3-s2",
+          "fr": "Les grosses réparations incombent au bailleur.",
+          "en": "Major repairs are the landlord's responsibility.",
+          "note": "u97-l3-n1"
+        },
+        {
+          "id": "u97-l3-s3",
+          "fr": "Si l'une des parties manque à ses obligations, l'autre peut demander des dommages et intérêts.",
+          "en": "If one of the parties fails in its obligations, the other can claim damages.",
+          "note": "u97-l3-n1"
+        },
+        {
+          "id": "u97-l3-s4",
+          "fr": "Le tribunal lui a accordé des dommages et intérêts pour préjudice moral.",
+          "en": "The court awarded her damages for emotional harm.",
+          "note": "u97-l3-n1"
+        },
+        {
+          "id": "u97-l3-s5",
+          "fr": "Merci de parapher chaque page et de signer la dernière.",
+          "en": "Please initial each page and sign the last one.",
+          "note": "u97-l3-n2"
+        },
+        {
+          "id": "u97-l3-s6",
+          "fr": "Le contrat est renouvelé chaque année par tacite reconduction.",
+          "en": "The contract is renewed every year automatically.",
+          "note": "u97-l3-n2"
+        },
+        {
+          "id": "u97-l3-s7",
+          "fr": "Après des mois de litige, les deux parties ont trouvé un accord à l'amiable.",
+          "en": "After months of dispute, the two parties reached an out-of-court settlement.",
+          "note": "u97-l3-n2"
+        },
+        {
+          "id": "u97-l3-s8",
+          "fr": "Le bailleur et la locataire ont signé un avenant pour modifier le montant du loyer.",
+          "en": "The landlord and the tenant signed an amendment to change the amount of the rent.",
+          "note": "u97-l3-n2"
+        },
+        {
+          "id": "u97-l3-s9",
+          "fr": "Une clause abusive est réputée non écrite.",
+          "en": "An unfair clause is deemed never to have been written.",
+          "note": "u97-l3-n2"
+        },
+        {
+          "id": "u97-l3-s10",
+          "fr": "Le juge a déclaré le contrat nul et non avenu.",
+          "en": "The judge declared the contract null and void.",
+          "note": "u97-l3-n2"
+        },
+        {
+          "id": "u97-l3-s11",
+          "fr": "Le contrat a été signé en bonne et due forme par les deux parties.",
+          "en": "The contract was properly signed by both parties."
+        },
+        {
+          "id": "u97-l3-s12",
+          "fr": "Chaque signataire doit recevoir un exemplaire du contrat.",
+          "en": "Each signatory must receive a copy of the contract."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u97-l3-g1",
+          "prompt": "Le locataire est ___ de payer son loyer à temps.",
+          "en": "The tenant is required to pay the rent on time.",
+          "answer": "tenu",
+          "options": [
+            "tenu",
+            "tenus",
+            "tenant"
+          ],
+          "why": "u97-l3-n1"
+        },
+        {
+          "id": "u97-l3-g2",
+          "prompt": "Les grosses réparations incombent ___ bailleur.",
+          "en": "Major repairs fall to the landlord.",
+          "answer": "au",
+          "options": [
+            "au",
+            "le",
+            "du"
+          ],
+          "why": "u97-l3-n1"
+        },
+        {
+          "id": "u97-l3-g3",
+          "prompt": "Il a manqué ___ ses obligations.",
+          "en": "He failed in his obligations.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "sur"
+          ],
+          "why": "u97-l3-n1"
+        },
+        {
+          "id": "u97-l3-g4",
+          "prompt": "Chaque cocontractant doit ___ ses engagements.",
+          "en": "Each party must honour its commitments.",
+          "answer": "honorer",
+          "options": [
+            "honorer",
+            "honoré",
+            "honore"
+          ],
+          "why": "u97-l3-n1"
+        },
+        {
+          "id": "u97-l3-g5",
+          "prompt": "Merci de ___ chaque page.",
+          "en": "Please initial each page.",
+          "answer": "parapher",
+          "options": [
+            "parapher",
+            "paraphé",
+            "paraphez"
+          ],
+          "why": "u97-l3-n2"
+        },
+        {
+          "id": "u97-l3-g6",
+          "prompt": "Le contrat est renouvelé par tacite ___.",
+          "en": "The contract is renewed automatically.",
+          "answer": "reconduction",
+          "options": [
+            "reconduction",
+            "reconduite",
+            "reconduire"
+          ],
+          "why": "u97-l3-n2"
+        },
+        {
+          "id": "u97-l3-g7",
+          "prompt": "Les deux parties ont trouvé un accord à l'___.",
+          "en": "The two parties reached an out-of-court settlement.",
+          "answer": "amiable",
+          "options": [
+            "amiable",
+            "aimable",
+            "amicale"
+          ],
+          "why": "u97-l3-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u97-l3-v1",
+          "kind": "table",
+          "title": "Le bail d'habitation en bref",
+          "caption": "Principales règles de la loi du 6 juillet 1989 pour une résidence principale louée par un particulier, résumées.",
+          "head": [
+            "",
+            "Logement vide",
+            "Logement meublé"
+          ],
+          "rows": [
+            [
+              "Durée du bail",
+              "3 ans",
+              "1 an"
+            ],
+            [
+              "Préavis du locataire",
+              "3 mois (1 mois en zone tendue)",
+              "1 mois"
+            ],
+            [
+              "Dépôt de garantie",
+              "1 mois de loyer hors charges au maximum",
+              "2 mois de loyer hors charges au maximum"
+            ],
+            [
+              "Renouvellement",
+              "par tacite reconduction",
+              "par tacite reconduction"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u97-l4",
+      "title": "Legal register",
+      "goal": "I can read the set phrases of contracts and court decisions and say them in everyday French.",
+      "notes": [
+        {
+          "id": "u97-l4-n1",
+          "title": "Renvoyer à ce qui a déjà été nommé : ledit, susmentionné, ci-après",
+          "body": "Le langage juridique veut éviter toute ambiguïté : il répète ou renvoie avec précision. **Ledit, ladite, lesdits, lesdites** (= le… dont on vient de parler) s'écrivent en un seul mot et s'accordent : *ledit logement*, *audit bailleur* (à + ledit). **Susmentionné(e)** veut dire mentionné plus haut. **Ci-après dénommé** donne un nom court à une partie : *M. Martin, ci-après dénommé « le bailleur »*.\n\nIn short: ledit / ladite (the said), susmentionné (above-mentioned) and ci-après dénommé (hereinafter called) avoid any ambiguity.",
+          "examples": [
+            {
+              "fr": "Mme Lefèvre, ci-après dénommée « la locataire », s'engage à occuper ledit logement à titre de résidence principale.",
+              "en": "Mrs Lefèvre, hereinafter called 'the tenant', undertakes to occupy the said property as her main residence."
+            },
+            {
+              "fr": "Le bailleur remettra les clés à la locataire susmentionnée le 1er mars.",
+              "en": "The landlord will hand over the keys to the above-mentioned tenant on 1 March."
+            },
+            {
+              "fr": "Lesdites clauses s'appliquent à compter de la signature.",
+              "en": "The said clauses apply as from the signature."
+            }
+          ]
+        },
+        {
+          "id": "u97-l4-n2",
+          "title": "Les locutions du droit",
+          "body": "Quelques locutions reviennent sans cesse. **En vertu de** = en application de (*en vertu de l'article 3*). **À compter de** = à partir de (une date). **Sous peine de** = sinon, on risque (*sous peine de nullité*). **Nonobstant** = malgré, très soutenu. **Sauf stipulation contraire** = sauf si le contrat dit autre chose. À l'oral, on dirait simplement *selon, à partir de, sinon, malgré, sauf si*.\n\nIn short: en vertu de (under), à compter de (as from), sous peine de (on pain of), nonobstant (notwithstanding), sauf stipulation contraire (unless otherwise agreed).",
+          "examples": [
+            {
+              "fr": "En vertu de l'article 3, le loyer est payable le 5 de chaque mois.",
+              "en": "Under article 3, the rent is payable on the 5th of each month."
+            },
+            {
+              "fr": "La demande doit être signée, sous peine de nullité.",
+              "en": "The application must be signed, or it will be void."
+            },
+            {
+              "fr": "Nonobstant toute clause contraire, le locataire peut résilier le bail à tout moment.",
+              "en": "Notwithstanding any clause to the contrary, the tenant may terminate the lease at any time."
+            }
+          ]
+        },
+        {
+          "id": "u97-l4-n3",
+          "title": "Lire une décision de justice",
+          "body": "Une **juridiction** (un tribunal, une cour) **statue** sur une affaire : elle tranche. Un tribunal rend un **jugement** ; une cour (cour d'appel, Cour de cassation) rend un *arrêt*. Si elle rejette la demande, elle **déboute** le demandeur. On peut ensuite **se pourvoir en cassation** : la **Cour de cassation** ne rejuge pas les faits, elle vérifie que le droit a été bien appliqué. Ses décisions font **jurisprudence**. Ses arrêts commençaient autrefois par « **Attendu que** » ; depuis 2019, elle rédige en style direct.\n\nIn short: a court rules (statue) and can dismiss a claim (débouter); the Cour de cassation checks the law, not the facts, and its rulings form case law.",
+          "examples": [
+            {
+              "fr": "Le tribunal a débouté la société de toutes ses demandes.",
+              "en": "The court dismissed all the company's claims."
+            },
+            {
+              "fr": "Le défendeur a décidé de se pourvoir en cassation.",
+              "en": "The defendant decided to appeal to the Cour de cassation."
+            },
+            {
+              "fr": "Cet arrêt de la Cour de cassation a fait jurisprudence.",
+              "en": "This ruling by the Cour de cassation set a precedent."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u97-l4-w1",
+          "fr": "ci-après dénommé(e)",
+          "en": "hereinafter called",
+          "tip": "Sert à donner un nom court à une partie."
+        },
+        {
+          "id": "u97-l4-w2",
+          "fr": "ledit / ladite",
+          "en": "the said, the aforementioned",
+          "tip": "En un seul mot ; pluriel : lesdits, lesdites ; à + ledit = audit."
+        },
+        {
+          "id": "u97-l4-w3",
+          "fr": "susmentionné(e)",
+          "en": "above-mentioned",
+          "tip": "En un seul mot."
+        },
+        {
+          "id": "u97-l4-w4",
+          "fr": "il est convenu ce qui suit",
+          "en": "it is agreed as follows",
+          "tip": "La formule qui ouvre les articles d'un contrat."
+        },
+        {
+          "id": "u97-l4-w5",
+          "fr": "stipuler",
+          "en": "to stipulate, to state (in a contract)",
+          "tip": "Le contrat stipule que… Le nom : la stipulation."
+        },
+        {
+          "id": "u97-l4-w6",
+          "fr": "à compter de",
+          "en": "as from, starting from",
+          "tip": "À compter du 1er mars."
+        },
+        {
+          "id": "u97-l4-w7",
+          "fr": "sous peine de",
+          "en": "on pain of, or else risk",
+          "tip": "Sous peine de nullité, d'amende, de sanctions."
+        },
+        {
+          "id": "u97-l4-w8",
+          "fr": "nonobstant",
+          "en": "notwithstanding",
+          "tip": "Très soutenu : malgré."
+        },
+        {
+          "id": "u97-l4-w9",
+          "fr": "sauf stipulation contraire",
+          "en": "unless otherwise agreed",
+          "tip": "Sauf si le contrat prévoit autre chose."
+        },
+        {
+          "id": "u97-l4-w10",
+          "fr": "en foi de quoi",
+          "en": "in witness whereof",
+          "tip": "Formule finale avant les signatures."
+        },
+        {
+          "id": "u97-l4-w11",
+          "fr": "attendu que",
+          "en": "whereas",
+          "tip": "Formule des anciens jugements et arrêts."
+        },
+        {
+          "id": "u97-l4-w12",
+          "fr": "la juridiction",
+          "en": "court, jurisdiction",
+          "tip": "Un tribunal ou une cour, dans la langue du droit."
+        },
+        {
+          "id": "u97-l4-w13",
+          "fr": "le défendeur / la défenderesse",
+          "en": "defendant (in a civil case)",
+          "tip": "La partie attaquée. L'autre partie : le demandeur."
+        },
+        {
+          "id": "u97-l4-w14",
+          "fr": "statuer",
+          "en": "to rule, to give a ruling",
+          "tip": "Le tribunal statue sur la demande."
+        },
+        {
+          "id": "u97-l4-w15",
+          "fr": "débouter",
+          "en": "to dismiss (someone's claim)",
+          "tip": "Débouter quelqu'un de sa demande."
+        },
+        {
+          "id": "u97-l4-w16",
+          "fr": "le jugement",
+          "en": "judgment (from a tribunal)",
+          "tip": "Une cour, elle, rend un arrêt."
+        },
+        {
+          "id": "u97-l4-w17",
+          "fr": "la jurisprudence",
+          "en": "case law",
+          "tip": "Faire jurisprudence : servir d'exemple pour les affaires suivantes."
+        },
+        {
+          "id": "u97-l4-w18",
+          "fr": "la Cour de cassation",
+          "en": "France's highest court (for civil and criminal cases)",
+          "tip": "Elle siège à Paris, au palais de justice de l'île de la Cité."
+        },
+        {
+          "id": "u97-l4-w19",
+          "fr": "se pourvoir en cassation",
+          "en": "to appeal to the Cour de cassation",
+          "tip": "Le nom : le pourvoi en cassation."
+        },
+        {
+          "id": "u97-l4-w20",
+          "fr": "le magistrat / la magistrate",
+          "en": "judge or prosecutor",
+          "tip": "Les juges et les procureurs sont des magistrats."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u97-l4-s1",
+          "fr": "Mme Lefèvre, ci-après dénommée « la locataire », s'engage à occuper ledit logement à titre de résidence principale.",
+          "en": "Mrs Lefèvre, hereinafter called 'the tenant', undertakes to occupy the said property as her main residence.",
+          "note": "u97-l4-n1"
+        },
+        {
+          "id": "u97-l4-s2",
+          "fr": "Le bailleur remettra les clés à la locataire susmentionnée le 1er mars.",
+          "en": "The landlord will hand over the keys to the above-mentioned tenant on 1 March.",
+          "note": "u97-l4-n1"
+        },
+        {
+          "id": "u97-l4-s3",
+          "fr": "Lesdites clauses s'appliquent à compter de la signature.",
+          "en": "The said clauses apply as from the signature.",
+          "note": "u97-l4-n1"
+        },
+        {
+          "id": "u97-l4-s4",
+          "fr": "L'article 3 stipule que le loyer est payable le 5 de chaque mois.",
+          "en": "Article 3 stipulates that the rent is payable on the 5th of each month.",
+          "note": "u97-l4-n2"
+        },
+        {
+          "id": "u97-l4-s5",
+          "fr": "La demande doit être signée, sous peine de nullité.",
+          "en": "The application must be signed, or it will be void.",
+          "note": "u97-l4-n2"
+        },
+        {
+          "id": "u97-l4-s6",
+          "fr": "Nonobstant toute clause contraire, le locataire peut résilier le bail à tout moment.",
+          "en": "Notwithstanding any clause to the contrary, the tenant may terminate the lease at any time.",
+          "note": "u97-l4-n2"
+        },
+        {
+          "id": "u97-l4-s7",
+          "fr": "Sauf stipulation contraire, les charges sont payées avec le loyer.",
+          "en": "Unless otherwise agreed, service charges are paid with the rent.",
+          "note": "u97-l4-n2"
+        },
+        {
+          "id": "u97-l4-s8",
+          "fr": "Il est convenu ce qui suit : le loyer est fixé à 650 euros par mois.",
+          "en": "It is agreed as follows: the rent is set at 650 euros a month.",
+          "note": "u97-l4-n2"
+        },
+        {
+          "id": "u97-l4-s9",
+          "fr": "En foi de quoi, les parties ont signé le présent contrat en deux exemplaires.",
+          "en": "In witness whereof, the parties have signed this contract in two copies.",
+          "note": "u97-l4-n2"
+        },
+        {
+          "id": "u97-l4-s10",
+          "fr": "Le tribunal a débouté la société de toutes ses demandes.",
+          "en": "The court dismissed all the company's claims.",
+          "note": "u97-l4-n3"
+        },
+        {
+          "id": "u97-l4-s11",
+          "fr": "Le défendeur a décidé de se pourvoir en cassation.",
+          "en": "The defendant decided to appeal to the Cour de cassation.",
+          "note": "u97-l4-n3"
+        },
+        {
+          "id": "u97-l4-s12",
+          "fr": "Cet arrêt de la Cour de cassation a fait jurisprudence.",
+          "en": "This ruling by the Cour de cassation set a precedent.",
+          "note": "u97-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u97-l4-g1",
+          "prompt": "La locataire s'engage à entretenir ___ logement.",
+          "en": "The tenant undertakes to look after the said property.",
+          "answer": "ledit",
+          "options": [
+            "ledit",
+            "le dit",
+            "ladite"
+          ],
+          "why": "u97-l4-n1"
+        },
+        {
+          "id": "u97-l4-g2",
+          "prompt": "Les clés seront remises à la locataire ___.",
+          "en": "The keys will be handed over to the above-mentioned tenant.",
+          "answer": "susmentionnée",
+          "options": [
+            "susmentionnée",
+            "susmentionné",
+            "susmentionnés"
+          ],
+          "why": "u97-l4-n1"
+        },
+        {
+          "id": "u97-l4-g3",
+          "prompt": "M. Martin, ci-après ___ « le bailleur », possède l'appartement.",
+          "en": "Mr Martin, hereinafter called 'the landlord', owns the flat.",
+          "answer": "dénommé",
+          "options": [
+            "dénommé",
+            "dénommée",
+            "dénommer"
+          ],
+          "why": "u97-l4-n1"
+        },
+        {
+          "id": "u97-l4-g4",
+          "prompt": "Le loyer est dû ___ compter du 1er mars.",
+          "en": "The rent is due as from 1 March.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "au"
+          ],
+          "why": "u97-l4-n2"
+        },
+        {
+          "id": "u97-l4-g5",
+          "prompt": "La demande doit être signée, sous ___ de nullité.",
+          "en": "The application must be signed, or it will be void.",
+          "answer": "peine",
+          "options": [
+            "peine",
+            "peines",
+            "penne"
+          ],
+          "why": "u97-l4-n2"
+        },
+        {
+          "id": "u97-l4-g6",
+          "prompt": "Le tribunal a ___ la société de toutes ses demandes.",
+          "en": "The court dismissed all the company's claims.",
+          "answer": "débouté",
+          "options": [
+            "débouté",
+            "déboutée",
+            "débouter"
+          ],
+          "why": "u97-l4-n3"
+        },
+        {
+          "id": "u97-l4-g7",
+          "prompt": "Le défendeur a décidé de se ___ en cassation.",
+          "en": "The defendant decided to appeal to the Cour de cassation.",
+          "answer": "pourvoir",
+          "options": [
+            "pourvoir",
+            "pourvoit",
+            "pourvu"
+          ],
+          "why": "u97-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u97-l4-v1",
+          "kind": "table",
+          "title": "Langue courante, langue juridique",
+          "caption": "Les mêmes idées, dans deux registres. Le registre juridique est plus long, mais il ne laisse aucune place au doute.",
+          "head": [
+            "Langue courante",
+            "Langue juridique"
+          ],
+          "rows": [
+            [
+              "à partir du 1er mars",
+              "à compter du 1er mars"
+            ],
+            [
+              "selon l'article 3",
+              "en vertu de l'article 3"
+            ],
+            [
+              "malgré cette clause",
+              "nonobstant cette clause"
+            ],
+            [
+              "sauf si le contrat dit autre chose",
+              "sauf stipulation contraire"
+            ],
+            [
+              "sinon, le contrat ne vaut rien",
+              "sous peine de nullité"
+            ],
+            [
+              "ce logement",
+              "ledit logement"
+            ],
+            [
+              "donc, nous signons",
+              "en foi de quoi, les parties ont signé"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u97-l5",
+      "title": "In court",
+      "goal": "I can follow a hearing in a French criminal court and use its set phrases.",
+      "notes": [
+        {
+          "id": "u97-l5-n1",
+          "title": "Les formules de l'audience",
+          "body": "L'audience suit des rituels de langage. On s'adresse aux juges avec « Madame la Présidente » ou « Monsieur le Président », au procureur avec « Monsieur le Procureur ». Le prévenu **comparaît** (libre ou détenu) et s'avance **à la barre** ; on lui demande de **décliner son identité**. Le témoin **prête serment** de dire toute la vérité. À la fin, le tribunal juge tout de suite ou **met l'affaire en délibéré**, puis la présidente lève l'audience. La **greffière** note tout ce qui se dit.\n\nIn short: the set phrases of a hearing – addressing the judge, coming to the bar, stating your identity, taking the oath, reserving judgment.",
+          "examples": [
+            {
+              "fr": "Monsieur, veuillez décliner votre identité.",
+              "en": "Sir, please state your identity."
+            },
+            {
+              "fr": "Madame, levez la main droite et dites « Je le jure ».",
+              "en": "Madam, raise your right hand and say 'I swear'."
+            },
+            {
+              "fr": "Le tribunal met l'affaire en délibéré : décision dans quinze jours.",
+              "en": "The court reserves its judgment: decision in two weeks."
+            }
+          ]
+        },
+        {
+          "id": "u97-l5-n2",
+          "title": "Il vous est reproché de… : les tournures du tribunal",
+          "body": "Le langage judiciaire aime les tournures impersonnelles et l'infinitif passé. **Il vous est reproché d'avoir** + participe passé présente l'accusation : *il vous est reproché d'avoir pris la fuite*. **La parole est à…** donne la parole à quelqu'un. Le procureur présente ses **réquisitions** au présent : *je requiers six mois de suspension de permis*.\n\nIn short: il vous est reproché d'avoir… (you are accused of having…), la parole est à… (the floor goes to…), je requiers… (I call for…).",
+          "examples": [
+            {
+              "fr": "Il vous est reproché d'avoir heurté une camionnette, puis d'avoir pris la fuite.",
+              "en": "You are accused of having hit a van, then driven off."
+            },
+            {
+              "fr": "La parole est à la partie civile.",
+              "en": "The civil party has the floor."
+            },
+            {
+              "fr": "Je requiers mille euros d'amende, dont cinq cents avec sursis.",
+              "en": "I call for a fine of a thousand euros, five hundred of it suspended."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u97-l5-w1",
+          "fr": "le délit de fuite",
+          "en": "failing to stop after an accident, hit-and-run",
+          "tip": "Quitter les lieux d'un accident pour échapper à ses responsabilités."
+        },
+        {
+          "id": "u97-l5-w2",
+          "fr": "heurter",
+          "en": "to hit, to crash into",
+          "tip": "Le h est aspiré : je heurte, et non « j'heurte »."
+        },
+        {
+          "id": "u97-l5-w3",
+          "fr": "comparaître",
+          "en": "to appear (in court)",
+          "tip": "Comparaître libre ou détenu. Se conjugue comme paraître."
+        },
+        {
+          "id": "u97-l5-w4",
+          "fr": "la barre",
+          "en": "the bar (where you stand in court)",
+          "tip": "S'avancer à la barre, appeler un témoin à la barre."
+        },
+        {
+          "id": "u97-l5-w5",
+          "fr": "décliner son identité",
+          "en": "to state one's identity",
+          "tip": "Dire son nom, son âge, sa profession, son adresse."
+        },
+        {
+          "id": "u97-l5-w6",
+          "fr": "reconnaître les faits",
+          "en": "to admit the facts",
+          "tip": "Le contraire : nier les faits."
+        },
+        {
+          "id": "u97-l5-w7",
+          "fr": "se constituer partie civile",
+          "en": "to join the case as a civil party",
+          "tip": "Pour que la victime puisse demander réparation."
+        },
+        {
+          "id": "u97-l5-w8",
+          "fr": "prêter serment",
+          "en": "to take the oath",
+          "tip": "Le témoin jure de dire toute la vérité, rien que la vérité."
+        },
+        {
+          "id": "u97-l5-w9",
+          "fr": "les réquisitions",
+          "en": "the prosecutor's submissions",
+          "tip": "Toujours au pluriel dans ce sens."
+        },
+        {
+          "id": "u97-l5-w10",
+          "fr": "le casier judiciaire",
+          "en": "criminal record",
+          "tip": "Un casier judiciaire vierge : sans aucune condamnation."
+        },
+        {
+          "id": "u97-l5-w11",
+          "fr": "la circonstance atténuante",
+          "en": "mitigating circumstance",
+          "tip": "Le contraire : la circonstance aggravante."
+        },
+        {
+          "id": "u97-l5-w12",
+          "fr": "la clémence",
+          "en": "leniency",
+          "tip": "Faire preuve de clémence."
+        },
+        {
+          "id": "u97-l5-w13",
+          "fr": "la récidive",
+          "en": "reoffending",
+          "tip": "Être en récidive : commettre à nouveau la même infraction."
+        },
+        {
+          "id": "u97-l5-w14",
+          "fr": "le retrait de points",
+          "en": "loss of points (on a driving licence)",
+          "tip": "Un permis français compte douze points."
+        },
+        {
+          "id": "u97-l5-w15",
+          "fr": "la suspension de permis",
+          "en": "driving ban",
+          "tip": "Pendant une suspension, on n'a plus le droit de conduire."
+        },
+        {
+          "id": "u97-l5-w16",
+          "fr": "mettre en délibéré",
+          "en": "to reserve judgment",
+          "tip": "Le tribunal rendra sa décision plus tard."
+        },
+        {
+          "id": "u97-l5-w17",
+          "fr": "le greffier / la greffière",
+          "en": "court clerk",
+          "tip": "Il ou elle note tout ce qui se dit pendant l'audience."
+        },
+        {
+          "id": "u97-l5-w18",
+          "fr": "s'affoler",
+          "en": "to panic",
+          "tip": "Pas de panique, ne t'affole pas !"
+        },
+        {
+          "id": "u97-l5-w19",
+          "fr": "la camionnette",
+          "en": "van",
+          "tip": "Une petite camionnette de livraison."
+        },
+        {
+          "id": "u97-l5-w20",
+          "fr": "la plaque d'immatriculation",
+          "en": "number plate",
+          "tip": "On dit souvent la plaque, tout court."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u97-l5-s1",
+          "fr": "Monsieur, veuillez décliner votre identité.",
+          "en": "Sir, please state your identity.",
+          "note": "u97-l5-n1"
+        },
+        {
+          "id": "u97-l5-s2",
+          "fr": "Le prévenu comparaît libre devant le tribunal.",
+          "en": "The defendant appears before the court on bail.",
+          "note": "u97-l5-n1"
+        },
+        {
+          "id": "u97-l5-s3",
+          "fr": "Le témoin a prêté serment avant de parler.",
+          "en": "The witness took the oath before speaking.",
+          "note": "u97-l5-n1"
+        },
+        {
+          "id": "u97-l5-s4",
+          "fr": "Le tribunal met l'affaire en délibéré : décision dans quinze jours.",
+          "en": "The court reserves its judgment: decision in two weeks.",
+          "note": "u97-l5-n1"
+        },
+        {
+          "id": "u97-l5-s5",
+          "fr": "Il vous est reproché d'avoir heurté une camionnette, puis d'avoir pris la fuite.",
+          "en": "You are accused of having hit a van, then driven off.",
+          "note": "u97-l5-n2"
+        },
+        {
+          "id": "u97-l5-s6",
+          "fr": "Je requiers mille euros d'amende, dont cinq cents avec sursis.",
+          "en": "I call for a fine of a thousand euros, five hundred of it suspended.",
+          "note": "u97-l5-n2"
+        },
+        {
+          "id": "u97-l5-s7",
+          "fr": "Reconnaissez-vous les faits ?",
+          "en": "Do you admit the facts?"
+        },
+        {
+          "id": "u97-l5-s8",
+          "fr": "Je me suis affolé : j'avais peur de perdre mon permis.",
+          "en": "I panicked: I was afraid of losing my licence."
+        },
+        {
+          "id": "u97-l5-s9",
+          "fr": "Basile s'est constitué partie civile pour être remboursé des réparations.",
+          "en": "Basile joined the case as a civil party to be repaid for the repairs."
+        },
+        {
+          "id": "u97-l5-s10",
+          "fr": "Le prévenu a un casier judiciaire vierge : c'est une circonstance atténuante.",
+          "en": "The defendant has a clean record: that's a mitigating circumstance."
+        },
+        {
+          "id": "u97-l5-s11",
+          "fr": "L'avocate a demandé au tribunal de faire preuve de clémence.",
+          "en": "The lawyer asked the court to show leniency."
+        },
+        {
+          "id": "u97-l5-s12",
+          "fr": "Le délit de fuite entraîne un retrait de six points sur le permis.",
+          "en": "Failing to stop after an accident means losing six points on your licence."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u97-l5-g1",
+          "prompt": "Monsieur, veuillez ___ votre identité.",
+          "en": "Sir, please state your identity.",
+          "answer": "décliner",
+          "options": [
+            "décliner",
+            "déclinez",
+            "décliné"
+          ],
+          "why": "u97-l5-n1"
+        },
+        {
+          "id": "u97-l5-g2",
+          "prompt": "Le témoin a ___ serment.",
+          "en": "The witness took the oath.",
+          "answer": "prêté",
+          "options": [
+            "prêté",
+            "prêter",
+            "prêtés"
+          ],
+          "why": "u97-l5-n1"
+        },
+        {
+          "id": "u97-l5-g3",
+          "prompt": "Le tribunal met l'affaire en ___.",
+          "en": "The court reserves its judgment.",
+          "answer": "délibéré",
+          "options": [
+            "délibéré",
+            "délibérer",
+            "délibérés"
+          ],
+          "why": "u97-l5-n1"
+        },
+        {
+          "id": "u97-l5-g4",
+          "prompt": "Il vous est reproché d'___ pris la fuite.",
+          "en": "You are accused of having driven off.",
+          "answer": "avoir",
+          "options": [
+            "avoir",
+            "être",
+            "avez"
+          ],
+          "why": "u97-l5-n2"
+        },
+        {
+          "id": "u97-l5-g5",
+          "prompt": "La parole est ___ la partie civile.",
+          "en": "The civil party has the floor.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "why": "u97-l5-n2"
+        },
+        {
+          "id": "u97-l5-g6",
+          "prompt": "Le procureur : « Je ___ six mois de suspension de permis. »",
+          "en": "The prosecutor: 'I call for a six-month driving ban.'",
+          "answer": "requiers",
+          "options": [
+            "requiers",
+            "requière",
+            "requiert"
+          ],
+          "why": "u97-l5-n2"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u97-l5-r1",
+          "kind": "dialogue",
+          "title": "Au tribunal correctionnel",
+          "source": "Written for the course",
+          "intro": "Plume follows a hearing for L'Écho de Vallonsec. A young delivery driver is on trial for driving off after hitting the van of Basile's bakery. Notice who speaks, in what order, and the set phrases of the court.",
+          "lines": [
+            {
+              "fr": "Affaire Roussel. Le prévenu comparaît libre. Monsieur, avancez-vous à la barre, s'il vous plaît.",
+              "en": "The Roussel case. The defendant appears on bail. Sir, please come forward to the bar.",
+              "who": "La greffière"
+            },
+            {
+              "fr": "Monsieur, veuillez décliner votre identité.",
+              "en": "Sir, please state your identity.",
+              "who": "La présidente"
+            },
+            {
+              "fr": "Maxime Roussel, vingt-quatre ans, livreur. J'habite à Vallonsec.",
+              "en": "Maxime Roussel, twenty-four, delivery driver. I live in Vallonsec.",
+              "who": "Le prévenu"
+            },
+            {
+              "fr": "Il vous est reproché d'avoir, le 12 février dernier, vers vingt-trois heures, heurté la camionnette d'une boulangerie garée rue des Tanneurs, puis d'avoir pris la fuite sans vous arrêter. Reconnaissez-vous les faits ?",
+              "en": "You are accused of having, last 12 February at around 11 p.m., hit a bakery's van parked in rue des Tanneurs, then driven off without stopping. Do you admit the facts?",
+              "who": "La présidente"
+            },
+            {
+              "fr": "Oui, Madame la Présidente, je reconnais les faits.",
+              "en": "Yes, Madam President, I admit the facts.",
+              "who": "Le prévenu"
+            },
+            {
+              "fr": "Pourquoi ne vous êtes-vous pas arrêté ?",
+              "en": "Why didn't you stop?",
+              "who": "La présidente"
+            },
+            {
+              "fr": "Je me suis affolé. J'avais peur de perdre mon permis, et sans permis, je perds mon travail.",
+              "en": "I panicked. I was afraid of losing my licence, and without a licence I lose my job.",
+              "who": "Le prévenu"
+            },
+            {
+              "fr": "Vous vous êtes pourtant présenté de vous-même à la gendarmerie le surlendemain.",
+              "en": "And yet you went to the gendarmerie of your own accord two days later.",
+              "who": "La présidente"
+            },
+            {
+              "fr": "Oui. Je n'arrivais plus à dormir. Je voulais assumer.",
+              "en": "Yes. I couldn't sleep any more. I wanted to own up.",
+              "who": "Le prévenu"
+            },
+            {
+              "fr": "La parole est à la partie civile. Monsieur, vous vous êtes constitué partie civile : que demandez-vous ?",
+              "en": "The civil party has the floor. Sir, you have joined the case as a civil party: what are you asking for?",
+              "who": "La présidente"
+            },
+            {
+              "fr": "La camionnette est restée trois semaines au garage, et j'ai dû en louer une autre pour livrer la cantine de l'école. Je demande le remboursement des réparations et de la location.",
+              "en": "The van spent three weeks at the garage, and I had to hire another one to deliver to the school canteen. I'm asking to be repaid for the repairs and the hire.",
+              "who": "Basile"
+            },
+            {
+              "fr": "Le tribunal entend maintenant le témoin. Madame, vous allez prêter serment de dire toute la vérité, rien que la vérité. Levez la main droite et dites « Je le jure ».",
+              "en": "The court will now hear the witness. Madam, you are going to swear to tell the whole truth and nothing but the truth. Raise your right hand and say 'I swear'.",
+              "who": "La présidente"
+            },
+            {
+              "fr": "Je le jure.",
+              "en": "I swear.",
+              "who": "Olive"
+            },
+            {
+              "fr": "Qu'avez-vous vu ?",
+              "en": "What did you see?",
+              "who": "La présidente"
+            },
+            {
+              "fr": "Je rentrais du cinéma. J'ai entendu un grand bruit, puis une voiture blanche est repartie très vite. J'ai eu le temps de noter le début de la plaque d'immatriculation.",
+              "en": "I was coming home from the cinema. I heard a loud bang, then a white car drove off very fast. I had time to note the start of the number plate.",
+              "who": "Olive"
+            },
+            {
+              "fr": "Monsieur le Procureur, vos réquisitions.",
+              "en": "Mr Prosecutor, your submissions.",
+              "who": "La présidente"
+            },
+            {
+              "fr": "Le délit de fuite est passible de trois ans de prison. Le prévenu a un casier judiciaire vierge et il s'est présenté de lui-même : ce sont des circonstances atténuantes. Mais fuir, c'est laisser la victime seule face aux conséquences. Je requiers mille euros d'amende, dont cinq cents avec sursis, et six mois de suspension de permis.",
+              "en": "Failing to stop carries up to three years in prison. The defendant has a clean record and he came forward of his own accord: these are mitigating circumstances. But running away means leaving the victim alone with the consequences. I call for a fine of a thousand euros, five hundred of it suspended, and a six-month driving ban.",
+              "who": "Le procureur"
+            },
+            {
+              "fr": "Madame la Présidente, mon client a commis une faute, il ne le nie pas. Avec le retrait de points automatique, il perdra de toute façon six points. Une suspension de permis lui ferait perdre son emploi. Je vous demande de faire preuve de clémence : il n'y a aucun risque de récidive.",
+              "en": "Madam President, my client made a mistake; he doesn't deny it. With the automatic loss of points, he will lose six points anyway. A driving ban would cost him his job. I ask you to show leniency: there is no risk of him reoffending.",
+              "who": "L'avocate"
+            },
+            {
+              "fr": "Monsieur Roussel, vous avez la parole en dernier.",
+              "en": "Mr Roussel, you have the last word.",
+              "who": "La présidente"
+            },
+            {
+              "fr": "Je voudrais m'excuser auprès du boulanger. Je regrette, vraiment.",
+              "en": "I'd like to apologise to the baker. I'm truly sorry.",
+              "who": "Le prévenu"
+            },
+            {
+              "fr": "Le tribunal met l'affaire en délibéré. Décision dans quinze jours. L'audience est levée.",
+              "en": "The court reserves its judgment. Decision in two weeks. The hearing is closed.",
+              "who": "La présidente"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is Maxime Roussel accused of?",
+              "options": [
+                "Hitting a van and driving off without stopping",
+                "Stealing a delivery van",
+                "Driving without a licence"
+              ],
+              "answer": "Hitting a van and driving off without stopping"
+            },
+            {
+              "q": "Why did he drive off, according to him?",
+              "options": [
+                "He panicked, afraid of losing his licence and his job",
+                "He didn't notice the accident",
+                "He was late for a delivery"
+              ],
+              "answer": "He panicked, afraid of losing his licence and his job"
+            },
+            {
+              "q": "Which mitigating circumstances does the prosecutor mention?",
+              "options": [
+                "A clean record and coming forward of his own accord",
+                "His young age and his family",
+                "A written apology to the victim"
+              ],
+              "answer": "A clean record and coming forward of his own accord"
+            },
+            {
+              "q": "How does the hearing end?",
+              "options": [
+                "The court reserves its judgment for two weeks",
+                "He is acquitted on the spot",
+                "He is sent to prison"
+              ],
+              "answer": "The court reserves its judgment for two weeks"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
