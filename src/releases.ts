@@ -3,6 +3,17 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.9.0',
+    released: '2026-12-20 20:00',
+    title: 'More words, units 1–6',
+    notes: [
+      'Units 1 to 6 each get a new fifth lesson with about 15 more everyday words: goodbyes and good wishes, jobs, classroom things, fruit and meals, shop quantities, and the wider family and pets.',
+      'Each new lesson has something to read or sing: a chat on the stairs, a job chat, Léa’s school bag, the market song, a morning at Basile’s stall, Hugo’s family album. Plus tables and a chart.',
+      'If you are further on, “Continue” takes you back to these new lessons first; everything you have done stays open.',
+      '“Listen” on a story or song now plays it line by line in the recorded voice.',
+    ],
+  },
+  {
     version: '0.8.0',
     released: '2026-12-20 19:00',
     title: 'Stories, songs and pictures',

@@ -790,6 +790,472 @@
           "why": "u03-l4-n1"
         }
       ]
+    },
+    {
+      "id": "u03-l5",
+      "title": "More words: classroom and office",
+      "goal": "Name school and office things with the right article, and say what you need in class.",
+      "notes": [
+        {
+          "id": "u03-l5-n1",
+          "title": "Every word comes with its article",
+          "body": "Each classroom and office word has an article: **le** or **la** for *the*, **l'** before a vowel sound, and **un** or **une** for *a*. Learn the word and its article together, such as *le crayon* or *la gomme*. The article tells you the gender, so you know which word to use.",
+          "examples": [
+            {
+              "fr": "Le crayon, s'il te plaît.",
+              "en": "The pencil, please. (to a friend)"
+            },
+            {
+              "fr": "La gomme, monsieur ?",
+              "en": "The eraser, sir?"
+            },
+            {
+              "fr": "L'écran, madame ?",
+              "en": "The screen, madam?"
+            }
+          ]
+        },
+        {
+          "id": "u03-l5-n2",
+          "title": "More than one: les and des",
+          "body": "For *the* with more than one thing, use **les**, whatever the gender: *les crayons*, *les feuilles*. For *some*, use **des**, as you learned in Unit 3, lesson 3: *des feutres*. **Les ciseaux** (scissors) is always plural, so it always takes **les**.",
+          "examples": [
+            {
+              "fr": "Les crayons, s'il te plaît.",
+              "en": "The pencils, please."
+            },
+            {
+              "fr": "Des feutres, madame ?",
+              "en": "Some felt-tip pens, madam?"
+            },
+            {
+              "fr": "Les ciseaux, monsieur ?",
+              "en": "The scissors, sir?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u03-l5-w1",
+          "fr": "le crayon",
+          "en": "pencil",
+          "tip": "Masculine. Plural: les crayons."
+        },
+        {
+          "id": "u03-l5-w2",
+          "fr": "le feutre",
+          "en": "felt-tip pen"
+        },
+        {
+          "id": "u03-l5-w3",
+          "fr": "le tableau",
+          "en": "board / blackboard"
+        },
+        {
+          "id": "u03-l5-w4",
+          "fr": "la gomme",
+          "en": "eraser"
+        },
+        {
+          "id": "u03-l5-w5",
+          "fr": "la règle",
+          "en": "ruler"
+        },
+        {
+          "id": "u03-l5-w6",
+          "fr": "la trousse",
+          "en": "pencil case"
+        },
+        {
+          "id": "u03-l5-w7",
+          "fr": "la feuille",
+          "en": "sheet of paper",
+          "tip": "Also a leaf on a tree."
+        },
+        {
+          "id": "u03-l5-w8",
+          "fr": "les ciseaux",
+          "en": "scissors",
+          "tip": "Always plural, always with les."
+        },
+        {
+          "id": "u03-l5-w9",
+          "fr": "le papier",
+          "en": "paper"
+        },
+        {
+          "id": "u03-l5-w10",
+          "fr": "l'écran",
+          "en": "screen",
+          "tip": "Masculine, even though it ends in -n."
+        },
+        {
+          "id": "u03-l5-w11",
+          "fr": "le cartable",
+          "en": "school bag",
+          "tip": "The bag children carry to school."
+        },
+        {
+          "id": "u03-l5-w12",
+          "fr": "le clavier",
+          "en": "keyboard"
+        },
+        {
+          "id": "u03-l5-w13",
+          "fr": "l'imprimante",
+          "en": "printer",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u03-l5-w14",
+          "fr": "le dossier",
+          "en": "folder / file"
+        },
+        {
+          "id": "u03-l5-w15",
+          "fr": "la corbeille",
+          "en": "waste bin",
+          "tip": "Where you throw paper away."
+        },
+        {
+          "id": "u03-l5-w16",
+          "fr": "la salle de classe",
+          "en": "classroom",
+          "tip": "Salle is feminine, so the article is la."
+        },
+        {
+          "id": "u03-l5-w17",
+          "fr": "le mur",
+          "en": "wall"
+        },
+        {
+          "id": "u03-l5-w18",
+          "fr": "le tiroir",
+          "en": "drawer"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u03-l5-s1",
+          "fr": "Le crayon, s'il te plaît.",
+          "en": "The pencil, please. (to a friend)",
+          "note": "u03-l5-n1"
+        },
+        {
+          "id": "u03-l5-s2",
+          "fr": "La gomme, monsieur ?",
+          "en": "The eraser, sir?",
+          "note": "u03-l5-n1"
+        },
+        {
+          "id": "u03-l5-s3",
+          "fr": "L'écran, madame ?",
+          "en": "The screen, madam?",
+          "note": "u03-l5-n1"
+        },
+        {
+          "id": "u03-l5-s4",
+          "fr": "C'est un feutre.",
+          "en": "It's a felt-tip pen.",
+          "note": "u03-l5-n1"
+        },
+        {
+          "id": "u03-l5-s5",
+          "fr": "Voilà la règle, Marc.",
+          "en": "Here's the ruler, Marc.",
+          "note": "u03-l5-n1"
+        },
+        {
+          "id": "u03-l5-s6",
+          "fr": "Les ciseaux, madame ?",
+          "en": "The scissors, madam?",
+          "note": "u03-l5-n2"
+        },
+        {
+          "id": "u03-l5-s7",
+          "fr": "Des crayons et des feuilles.",
+          "en": "Some pencils and some sheets of paper.",
+          "note": "u03-l5-n2"
+        },
+        {
+          "id": "u03-l5-s8",
+          "fr": "Le cartable est fatigué !",
+          "en": "The school bag is tired!",
+          "note": "u03-l5-n1"
+        },
+        {
+          "id": "u03-l5-s9",
+          "fr": "C'est le clavier, Paul.",
+          "en": "It's the keyboard, Paul.",
+          "note": "u03-l5-n1"
+        },
+        {
+          "id": "u03-l5-s10",
+          "fr": "Voilà la salle de classe.",
+          "en": "Here's the classroom.",
+          "note": "u03-l5-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u03-l5-g1",
+          "prompt": "___ crayon, s'il te plaît.",
+          "en": "The pencil, please. (to a friend)",
+          "answer": "Le",
+          "options": [
+            "Le",
+            "La"
+          ],
+          "why": "u03-l5-n1"
+        },
+        {
+          "id": "u03-l5-g2",
+          "prompt": "___ gomme, monsieur ?",
+          "en": "The eraser, sir?",
+          "answer": "La",
+          "options": [
+            "La",
+            "Le"
+          ],
+          "why": "u03-l5-n1"
+        },
+        {
+          "id": "u03-l5-g3",
+          "prompt": "___ ciseaux, madame ?",
+          "en": "The scissors, madam?",
+          "answer": "Les",
+          "options": [
+            "Les",
+            "Le"
+          ],
+          "why": "u03-l5-n2"
+        },
+        {
+          "id": "u03-l5-g4",
+          "prompt": "Voilà ___ règle, Marc.",
+          "en": "Here's the ruler, Marc.",
+          "answer": "la",
+          "options": [
+            "la",
+            "le"
+          ],
+          "why": "u03-l5-n1"
+        },
+        {
+          "id": "u03-l5-g5",
+          "prompt": "C'est ___ cartable.",
+          "en": "It's the school bag.",
+          "answer": "le",
+          "options": [
+            "le",
+            "la"
+          ],
+          "why": "u03-l5-n1"
+        },
+        {
+          "id": "u03-l5-g6",
+          "prompt": "___ papier, s'il vous plaît.",
+          "en": "The paper, please.",
+          "answer": "Le",
+          "options": [
+            "Le",
+            "Les"
+          ],
+          "why": "u03-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u03-l5-v1",
+          "kind": "table",
+          "title": "le, la or les?",
+          "caption": "The article goes in front of the word. Le for a masculine thing, la for a feminine one, les for more than one.",
+          "head": [
+            "Article",
+            "Object",
+            "English"
+          ],
+          "rows": [
+            [
+              "le",
+              "le crayon",
+              "the pencil"
+            ],
+            [
+              "le",
+              "le feutre",
+              "the felt-tip pen"
+            ],
+            [
+              "le",
+              "le tableau",
+              "the board"
+            ],
+            [
+              "la",
+              "la gomme",
+              "the eraser"
+            ],
+            [
+              "la",
+              "la règle",
+              "the ruler"
+            ],
+            [
+              "la",
+              "la trousse",
+              "the pencil case"
+            ],
+            [
+              "la",
+              "la feuille",
+              "the sheet of paper"
+            ],
+            [
+              "les",
+              "les ciseaux",
+              "the scissors"
+            ],
+            [
+              "les",
+              "les feutres",
+              "the felt-tip pens"
+            ],
+            [
+              "les",
+              "les crayons",
+              "the pencils"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u03-l5-r1",
+          "kind": "story",
+          "title": "Léa's school bag",
+          "source": "Written for the course",
+          "intro": "Léa is a student, and her school bag is full of things. Paul comes to say hello. Read what happens.",
+          "lines": [
+            {
+              "fr": "Léa est étudiante.",
+              "en": "Léa is a student."
+            },
+            {
+              "fr": "Elle est contente.",
+              "en": "She is happy."
+            },
+            {
+              "fr": "Voilà la salle de classe.",
+              "en": "Here is the classroom."
+            },
+            {
+              "fr": "Voilà le cartable.",
+              "en": "Here is the school bag."
+            },
+            {
+              "fr": "Voilà un cahier, un stylo et une règle.",
+              "en": "Here are a notebook, a pen and a ruler."
+            },
+            {
+              "fr": "Voilà une trousse et des crayons.",
+              "en": "Here are a pencil case and some pencils."
+            },
+            {
+              "fr": "Voilà aussi les ciseaux.",
+              "en": "Here are the scissors too."
+            },
+            {
+              "fr": "Le cartable est fatigué !",
+              "en": "The school bag is tired!"
+            },
+            {
+              "who": "Léa",
+              "fr": "Ça va, cartable ?",
+              "en": "How are you, school bag?"
+            },
+            {
+              "who": "Le cartable",
+              "fr": "Pas mal, merci !",
+              "en": "Not bad, thanks!"
+            },
+            {
+              "who": "Paul",
+              "fr": "Bonjour, Léa ! Ça va ?",
+              "en": "Hello, Léa! How are you?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Très bien, merci ! Et toi ?",
+              "en": "Very well, thanks! And you?"
+            },
+            {
+              "who": "Paul",
+              "fr": "Pas mal. Qu'est-ce que c'est ?",
+              "en": "Not bad. What is it?"
+            },
+            {
+              "who": "Léa",
+              "fr": "C'est le cartable.",
+              "en": "It's the school bag."
+            },
+            {
+              "who": "Paul",
+              "fr": "Voilà le stylo, Léa.",
+              "en": "Here's the pen, Léa."
+            },
+            {
+              "who": "Léa",
+              "fr": "Merci, Paul !",
+              "en": "Thanks, Paul!"
+            },
+            {
+              "who": "Paul",
+              "fr": "De rien. Au revoir !",
+              "en": "You're welcome. Goodbye!"
+            },
+            {
+              "who": "Léa",
+              "fr": "Au revoir, Paul !",
+              "en": "Goodbye, Paul!"
+            },
+            {
+              "fr": "Le cartable est content.",
+              "en": "The school bag is happy."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is Léa?",
+              "options": [
+                "A teacher",
+                "A student",
+                "A shop assistant"
+              ],
+              "answer": "A student"
+            },
+            {
+              "q": "How does the school bag feel at the start?",
+              "options": [
+                "Tired",
+                "Happy",
+                "Hungry"
+              ],
+              "answer": "Tired"
+            },
+            {
+              "q": "What does Paul give Léa?",
+              "options": [
+                "A pen",
+                "A ruler",
+                "A pair of scissors"
+              ],
+              "answer": "A pen"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

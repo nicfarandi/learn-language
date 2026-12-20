@@ -11,10 +11,14 @@ const clips = new Map(
     .map((m) => [JSON.parse(m[1]) as string, m[2]]),
 );
 
-/** Every French text the app can play: the same list scripts/make_audio.py records. */
-function clipTexts(): string[] {
+/**
+ * Every French text the app can play in drills: the same list scripts/make_audio.py records. Recordings
+ * stop after A2 (unit 35) to keep the app small; later units use the phone's French voice.
+ */
+const LAST_RECORDED_UNIT = 35;
+function clipTexts(upTo = Infinity): string[] {
   const out = new Set<string>();
-  for (const u of UNITS) {
+  for (const u of UNITS.filter((x) => x.number <= upTo)) {
     for (const l of u.lessons) {
       l.words.forEach((w) => out.add(w.fr.trim()));
       l.notes.forEach((n) => n.examples.forEach((e) => out.add(e.fr.trim())));
@@ -26,7 +30,7 @@ function clipTexts(): string[] {
 }
 
 it('has a recorded clip for every French word and sentence (run scripts/make_audio.py after adding content)', () => {
-  const missing = clipTexts().filter((t) => !clips.has(t));
+  const missing = clipTexts(LAST_RECORDED_UNIT).filter((t) => !clips.has(t));
   expect(missing).toEqual([]);
 });
 

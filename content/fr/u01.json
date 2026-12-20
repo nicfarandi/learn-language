@@ -704,6 +704,388 @@
           "why": "u01-l4-n2"
         }
       ]
+    },
+    {
+      "id": "u01-l5",
+      "title": "More words: goodbyes and good wishes",
+      "goal": "Say hello and goodbye for every moment of the day and the week, and wish someone well.",
+      "notes": [
+        {
+          "id": "u01-l5-n1",
+          "title": "Which goodbye?",
+          "body": "Choose your goodbye by when you will see the person next. **à demain** means *see you tomorrow*, and **à tout à l'heure** means *see you later today*. **à plus** is a casual *see you later* for friends.",
+          "examples": [
+            {
+              "fr": "À demain, madame.",
+              "en": "See you tomorrow, madam."
+            },
+            {
+              "fr": "À tout à l'heure !",
+              "en": "See you later!"
+            },
+            {
+              "fr": "À plus, Paul !",
+              "en": "See you, Paul!"
+            }
+          ]
+        },
+        {
+          "id": "u01-l5-n2",
+          "title": "Bon or bonne?",
+          "body": "French often wishes someone a good time. **Bon** and **bonne** both mean *good*. Use **bonne** (feminine) with feminine nouns such as *journée* (day), *soirée* (evening), *nuit* (night) and *semaine* (week). Use **bon** (masculine) with *week-end* and *appétit*.",
+          "examples": [
+            {
+              "fr": "Bonne journée, madame !",
+              "en": "Have a good day, madam!"
+            },
+            {
+              "fr": "Bon week-end, Léa !",
+              "en": "Have a good weekend, Léa!"
+            },
+            {
+              "fr": "Bonne nuit, monsieur.",
+              "en": "Good night, sir."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u01-l5-w2",
+          "fr": "à demain",
+          "en": "see you tomorrow"
+        },
+        {
+          "id": "u01-l5-w3",
+          "fr": "à tout à l'heure",
+          "en": "see you later (today)",
+          "tip": "Later the same day."
+        },
+        {
+          "id": "u01-l5-w4",
+          "fr": "à plus",
+          "en": "see you later",
+          "tip": "Casual. Use it with friends."
+        },
+        {
+          "id": "u01-l5-w5",
+          "fr": "bonne journée",
+          "en": "have a good day"
+        },
+        {
+          "id": "u01-l5-w6",
+          "fr": "bonne soirée",
+          "en": "have a good evening"
+        },
+        {
+          "id": "u01-l5-w7",
+          "fr": "bonne nuit",
+          "en": "good night"
+        },
+        {
+          "id": "u01-l5-w8",
+          "fr": "bon week-end",
+          "en": "have a good weekend",
+          "tip": "Say it on a Friday, or before a weekend."
+        },
+        {
+          "id": "u01-l5-w9",
+          "fr": "bon appétit",
+          "en": "enjoy your meal",
+          "tip": "Said before you start eating."
+        },
+        {
+          "id": "u01-l5-w10",
+          "fr": "bonne chance",
+          "en": "good luck"
+        },
+        {
+          "id": "u01-l5-w12",
+          "fr": "joyeux Noël",
+          "en": "merry Christmas"
+        },
+        {
+          "id": "u01-l5-w13",
+          "fr": "bienvenue",
+          "en": "welcome"
+        },
+        {
+          "id": "u01-l5-w14",
+          "fr": "comment allez-vous ?",
+          "en": "how are you? (polite)",
+          "tip": "The polite form of ça va ?"
+        },
+        {
+          "id": "u01-l5-w15",
+          "fr": "le voisin",
+          "en": "neighbour (man)",
+          "tip": "Feminine: la voisine."
+        },
+        {
+          "id": "u01-l5-w17",
+          "fr": "bonne semaine",
+          "en": "have a good week",
+          "tip": "Often said on a Monday."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u01-l5-s1",
+          "fr": "À plus, Paul !",
+          "en": "See you later, Paul!",
+          "note": "u01-l5-n1"
+        },
+        {
+          "id": "u01-l5-s2",
+          "fr": "À demain, monsieur.",
+          "en": "See you tomorrow, sir.",
+          "note": "u01-l5-n1"
+        },
+        {
+          "id": "u01-l5-s3",
+          "fr": "À tout à l'heure !",
+          "en": "See you later!",
+          "note": "u01-l5-n1"
+        },
+        {
+          "id": "u01-l5-s4",
+          "fr": "Bonne journée, madame !",
+          "en": "Have a good day, madam!",
+          "note": "u01-l5-n2"
+        },
+        {
+          "id": "u01-l5-s5",
+          "fr": "Bonne soirée, monsieur.",
+          "en": "Have a good evening, sir.",
+          "note": "u01-l5-n2"
+        },
+        {
+          "id": "u01-l5-s6",
+          "fr": "Bonne nuit, Léa !",
+          "en": "Good night, Léa!",
+          "note": "u01-l5-n2"
+        },
+        {
+          "id": "u01-l5-s7",
+          "fr": "Bon week-end !",
+          "en": "Have a good weekend!",
+          "note": "u01-l5-n2"
+        },
+        {
+          "id": "u01-l5-s8",
+          "fr": "Bon appétit, madame !",
+          "en": "Enjoy your meal, madam!",
+          "note": "u01-l5-n2"
+        },
+        {
+          "id": "u01-l5-s9",
+          "fr": "Bienvenue, Paul !",
+          "en": "Welcome, Paul!"
+        },
+        {
+          "id": "u01-l5-s10",
+          "fr": "Comment allez-vous ?",
+          "en": "How are you? (polite)"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u01-l5-g1",
+          "prompt": "Bonne ___, Paul !",
+          "en": "Good luck, Paul!",
+          "answer": "chance",
+          "options": [
+            "chance",
+            "nuit"
+          ],
+          "why": "u01-l5-n2"
+        },
+        {
+          "id": "u01-l5-g2",
+          "prompt": "Bonne ___, madame !",
+          "en": "Have a good day, madam!",
+          "answer": "journée",
+          "options": [
+            "journée",
+            "soirée"
+          ],
+          "why": "u01-l5-n2"
+        },
+        {
+          "id": "u01-l5-g3",
+          "prompt": "Bon ___ !",
+          "en": "Have a good weekend!",
+          "answer": "week-end",
+          "options": [
+            "week-end",
+            "journée"
+          ],
+          "why": "u01-l5-n2"
+        },
+        {
+          "id": "u01-l5-g4",
+          "prompt": "Bon ___ !",
+          "en": "Enjoy your meal!",
+          "answer": "appétit",
+          "options": [
+            "appétit",
+            "bonne"
+          ],
+          "why": "u01-l5-n2"
+        },
+        {
+          "id": "u01-l5-g5",
+          "prompt": "Bonne ___, Léa !",
+          "en": "Good night, Léa!",
+          "answer": "nuit",
+          "options": [
+            "nuit",
+            "chance"
+          ],
+          "why": "u01-l5-n2"
+        },
+        {
+          "id": "u01-l5-g6",
+          "prompt": "À ___ !",
+          "en": "See you later, today!",
+          "answer": "tout à l'heure",
+          "options": [
+            "tout à l'heure",
+            "demain"
+          ],
+          "why": "u01-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u01-l5-v1",
+          "kind": "table",
+          "title": "Which goodbye, when?",
+          "caption": "Match the words to the moment.",
+          "head": [
+            "When",
+            "Say",
+            "English"
+          ],
+          "rows": [
+            [
+              "Arriving, morning or afternoon",
+              "Bonjour",
+              "Hello"
+            ],
+            [
+              "Arriving, evening",
+              "Bonsoir",
+              "Good evening"
+            ],
+            [
+              "Leaving, later today",
+              "À tout à l'heure",
+              "See you later"
+            ],
+            [
+              "Leaving, tomorrow",
+              "À demain",
+              "See you tomorrow"
+            ],
+            [
+              "Leaving for the weekend",
+              "Bon week-end",
+              "Have a good weekend"
+            ],
+            [
+              "Going to bed",
+              "Bonne nuit",
+              "Good night"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u01-l5-r1",
+          "kind": "dialogue",
+          "title": "On the stairs",
+          "source": "Written for the course",
+          "intro": "Léa meets her neighbour, Madame Roux, on the stairs of their building.",
+          "lines": [
+            {
+              "who": "Léa",
+              "fr": "Bonjour, madame !",
+              "en": "Hello, madam!"
+            },
+            {
+              "who": "Madame Roux",
+              "fr": "Bonjour ! Ça va ?",
+              "en": "Hello! How are you?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Ça va bien, merci. Et vous ?",
+              "en": "I'm well, thanks. And you?"
+            },
+            {
+              "who": "Madame Roux",
+              "fr": "Pas mal, merci.",
+              "en": "Not bad, thanks."
+            },
+            {
+              "who": "Léa",
+              "fr": "Pardon, madame !",
+              "en": "Sorry, madam!"
+            },
+            {
+              "who": "Madame Roux",
+              "fr": "Ça va ! Bonne journée !",
+              "en": "It's fine! Have a good day!"
+            },
+            {
+              "who": "Léa",
+              "fr": "Merci. Bon week-end, madame !",
+              "en": "Thanks. Have a good weekend, madam!"
+            },
+            {
+              "who": "Madame Roux",
+              "fr": "Merci ! À demain.",
+              "en": "Thanks! See you tomorrow."
+            },
+            {
+              "who": "Léa",
+              "fr": "Au revoir, madame !",
+              "en": "Goodbye, madam!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why does Léa say sorry?",
+              "options": [
+                "She bumped into Madame Roux.",
+                "She is late for work.",
+                "She did not hear the question."
+              ],
+              "answer": "She bumped into Madame Roux."
+            },
+            {
+              "q": "What does Madame Roux wish Léa?",
+              "options": [
+                "A good day",
+                "A good night",
+                "A good weekend"
+              ],
+              "answer": "A good day"
+            },
+            {
+              "q": "How does the conversation end?",
+              "options": [
+                "With see you tomorrow, and goodbye",
+                "With good night",
+                "With welcome"
+              ],
+              "answer": "With see you tomorrow, and goodbye"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

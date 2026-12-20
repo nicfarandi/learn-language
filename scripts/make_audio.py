@@ -17,14 +17,27 @@ MANIFEST = os.path.join(ROOT, 'src', 'audio', 'clips.ts')
 VOICE, SPEED = 'ff_siwis', 0.92
 
 
-def texts():
+# Recordings stop after A2 to keep the app small; later units use the phone's French voice.
+LAST_RECORDED_UNIT = 35
+
+
+def texts(up_to=None, readings=False):
+    """Every French text of units up to `up_to` (all when None). With `readings`, also the lines of stories,
+    dialogues, poems and songs, and the French in visuals."""
     seen = []
-    for f in sorted(glob.glob(os.path.join(ROOT, 'content', 'fr', 'u*.json'))):
+    files = sorted(glob.glob(os.path.join(ROOT, 'content', 'fr', 'u*.json')), key=lambda f: int(re.sub(r'\D', '', os.path.basename(f))))
+    for f in files:
+        if up_to is not None and int(re.sub(r'\D', '', os.path.basename(f))) > up_to:
+            continue
         for lesson in json.load(open(f, encoding='utf-8'))['lessons']:
             items = [w['fr'] for w in lesson['words']]
             items += [e['fr'] for n in lesson['notes'] for e in n['examples']]
             items += [s['fr'] for s in lesson['sentences']]
             items += [g['prompt'].replace('___', g['answer']) for g in lesson['gaps']]
+            if readings:
+                items += [line['fr'] for r in lesson.get('readings', []) for line in r['lines'] if line['fr'].strip()]
+                for v in lesson.get('visuals', []):
+                    items += [x['fr'] for x in v.get('points', []) + v.get('items', []) if 'fr' in x]
             for t in items:
                 if t.strip() not in seen:
                     seen.append(t.strip())
@@ -52,7 +65,7 @@ def main(model_dir):
     from kokoro_onnx import Kokoro
     kokoro = Kokoro(os.path.join(model_dir, 'kokoro-v1.0.onnx'), os.path.join(model_dir, 'voices-v1.0.bin'))
     os.makedirs(OUT, exist_ok=True)
-    all_texts = texts()
+    all_texts = texts(LAST_RECORDED_UNIT, readings=True)
     wanted = {key(t) + '.m4a' for t in all_texts}
     for t in all_texts:
         dest = os.path.join(OUT, key(t) + '.m4a')

@@ -799,6 +799,419 @@
           "why": "u02-l4-n1"
         }
       ]
+    },
+    {
+      "id": "u02-l5",
+      "title": "More words: jobs and study",
+      "goal": "Say what I do for work or study, for a man or a woman.",
+      "notes": [
+        {
+          "id": "u02-l5-n1",
+          "title": "Job names for a man and a woman",
+          "body": "Many job names change for a woman, like nationalities. Most add **-e**: *avocat* becomes *avocate*. Some change more: **-eur** becomes **-euse** or **-rice**, **-ien** becomes **-ienne**, and **-ier** becomes **-ière**. Names ending in **-iste** stay the same for both. Add **-s** for more than one.",
+          "examples": [
+            {
+              "fr": "Paul est musicien.",
+              "en": "Paul is a musician."
+            },
+            {
+              "fr": "Léa est musicienne.",
+              "en": "Léa is a musician. (woman)"
+            },
+            {
+              "fr": "Elle est actrice.",
+              "en": "She is an actress."
+            }
+          ]
+        },
+        {
+          "id": "u02-l5-n2",
+          "title": "No article after être",
+          "body": "Say the job straight after **être**, with no *un* or *une*: *je suis dentiste*, not *je suis un dentiste*. School students have their own words too: **lycéen** (about 15 to 18) and **collégien** (about 11 to 15). For a woman, add **-ne**.",
+          "examples": [
+            {
+              "fr": "Je suis dentiste.",
+              "en": "I'm a dentist."
+            },
+            {
+              "fr": "Nous sommes lycéens.",
+              "en": "We are high-school students."
+            },
+            {
+              "fr": "Elles sont collégiennes.",
+              "en": "They are middle-school pupils. (women)"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u02-l5-w1",
+          "fr": "un acteur / une actrice",
+          "en": "actor / actress"
+        },
+        {
+          "id": "u02-l5-w2",
+          "fr": "un chanteur / une chanteuse",
+          "en": "singer"
+        },
+        {
+          "id": "u02-l5-w3",
+          "fr": "un musicien / une musicienne",
+          "en": "musician"
+        },
+        {
+          "id": "u02-l5-w4",
+          "fr": "un coiffeur / une coiffeuse",
+          "en": "hairdresser"
+        },
+        {
+          "id": "u02-l5-w5",
+          "fr": "un pharmacien / une pharmacienne",
+          "en": "pharmacist"
+        },
+        {
+          "id": "u02-l5-w6",
+          "fr": "un avocat / une avocate",
+          "en": "lawyer"
+        },
+        {
+          "id": "u02-l5-w7",
+          "fr": "un journaliste / une journaliste",
+          "en": "journalist",
+          "tip": "The same word for a man and a woman."
+        },
+        {
+          "id": "u02-l5-w8",
+          "fr": "un dentiste / une dentiste",
+          "en": "dentist",
+          "tip": "The same word for a man and a woman."
+        },
+        {
+          "id": "u02-l5-w9",
+          "fr": "un policier / une policière",
+          "en": "police officer"
+        },
+        {
+          "id": "u02-l5-w10",
+          "fr": "un facteur / une factrice",
+          "en": "postal worker",
+          "tip": "The person who delivers the post."
+        },
+        {
+          "id": "u02-l5-w11",
+          "fr": "un jardinier / une jardinière",
+          "en": "gardener"
+        },
+        {
+          "id": "u02-l5-w12",
+          "fr": "un retraité / une retraitée",
+          "en": "retired person"
+        },
+        {
+          "id": "u02-l5-w13",
+          "fr": "un lycéen / une lycéenne",
+          "en": "high-school student",
+          "tip": "About 15 to 18 years old."
+        },
+        {
+          "id": "u02-l5-w14",
+          "fr": "un collégien / une collégienne",
+          "en": "middle-school pupil",
+          "tip": "About 11 to 15 years old."
+        },
+        {
+          "id": "u02-l5-w15",
+          "fr": "un stagiaire / une stagiaire",
+          "en": "trainee / intern",
+          "tip": "The same word for a man and a woman."
+        },
+        {
+          "id": "u02-l5-w16",
+          "fr": "un apprenti / une apprentie",
+          "en": "apprentice",
+          "tip": "Someone who learns a job while working."
+        },
+        {
+          "id": "u02-l5-w17",
+          "fr": "tu fais quoi ?",
+          "en": "what do you do? (for work)",
+          "tip": "Learn it as one phrase. Answer with je suis + the job."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u02-l5-s1",
+          "fr": "Je suis dentiste.",
+          "en": "I'm a dentist.",
+          "note": "u02-l5-n2"
+        },
+        {
+          "id": "u02-l5-s2",
+          "fr": "Elle est actrice.",
+          "en": "She is an actress.",
+          "note": "u02-l5-n1"
+        },
+        {
+          "id": "u02-l5-s3",
+          "fr": "Paul est musicien.",
+          "en": "Paul is a musician.",
+          "note": "u02-l5-n1"
+        },
+        {
+          "id": "u02-l5-s4",
+          "fr": "Léa est musicienne.",
+          "en": "Léa is a musician. (woman)",
+          "note": "u02-l5-n1"
+        },
+        {
+          "id": "u02-l5-s5",
+          "fr": "Tu es pharmacien ?",
+          "en": "Are you a pharmacist? (to a man)",
+          "note": "u02-l5-n2"
+        },
+        {
+          "id": "u02-l5-s6",
+          "fr": "Nous sommes lycéens.",
+          "en": "We are high-school students.",
+          "note": "u02-l5-n2"
+        },
+        {
+          "id": "u02-l5-s7",
+          "fr": "Elles sont collégiennes.",
+          "en": "They are middle-school pupils. (women)",
+          "note": "u02-l5-n2"
+        },
+        {
+          "id": "u02-l5-s8",
+          "fr": "Tu fais quoi ?",
+          "en": "What do you do?"
+        },
+        {
+          "id": "u02-l5-s9",
+          "fr": "Je suis stagiaire.",
+          "en": "I'm a trainee.",
+          "note": "u02-l5-n2"
+        },
+        {
+          "id": "u02-l5-s10",
+          "fr": "Il est chanteur. Et elle ?",
+          "en": "He is a singer. And she?",
+          "note": "u02-l5-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u02-l5-g1",
+          "prompt": "Je suis ___.",
+          "en": "I'm a dentist.",
+          "answer": "dentiste",
+          "options": [
+            "dentiste",
+            "un dentiste"
+          ],
+          "why": "u02-l5-n2"
+        },
+        {
+          "id": "u02-l5-g2",
+          "prompt": "Elle est ___.",
+          "en": "She is a singer.",
+          "answer": "chanteuse",
+          "options": [
+            "chanteuse",
+            "chanteur"
+          ],
+          "why": "u02-l5-n1"
+        },
+        {
+          "id": "u02-l5-g3",
+          "prompt": "Léa est ___.",
+          "en": "Léa is an actress.",
+          "answer": "actrice",
+          "options": [
+            "actrice",
+            "acteur"
+          ],
+          "why": "u02-l5-n1"
+        },
+        {
+          "id": "u02-l5-g4",
+          "prompt": "Nous sommes ___.",
+          "en": "We are trainees.",
+          "answer": "stagiaires",
+          "options": [
+            "stagiaires",
+            "stagiaire"
+          ],
+          "why": "u02-l5-n1"
+        },
+        {
+          "id": "u02-l5-g5",
+          "prompt": "Tu es ___ ?",
+          "en": "Are you a pharmacist? (to a man)",
+          "answer": "pharmacien",
+          "options": [
+            "pharmacien",
+            "un pharmacien"
+          ],
+          "why": "u02-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u02-l5-v1",
+          "kind": "table",
+          "title": "Job names: a man and a woman",
+          "caption": "Most job names change for a woman. Names ending in -iste stay the same.",
+          "head": [
+            "English",
+            "A man",
+            "A woman"
+          ],
+          "rows": [
+            [
+              "actor / actress",
+              "un acteur",
+              "une actrice"
+            ],
+            [
+              "singer",
+              "un chanteur",
+              "une chanteuse"
+            ],
+            [
+              "musician",
+              "un musicien",
+              "une musicienne"
+            ],
+            [
+              "hairdresser",
+              "un coiffeur",
+              "une coiffeuse"
+            ],
+            [
+              "pharmacist",
+              "un pharmacien",
+              "une pharmacienne"
+            ],
+            [
+              "lawyer",
+              "un avocat",
+              "une avocate"
+            ],
+            [
+              "police officer",
+              "un policier",
+              "une policière"
+            ],
+            [
+              "gardener",
+              "un jardinier",
+              "une jardinière"
+            ],
+            [
+              "dentist",
+              "un dentiste",
+              "une dentiste"
+            ],
+            [
+              "journalist",
+              "un journaliste",
+              "une journaliste"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u02-l5-r1",
+          "kind": "dialogue",
+          "title": "Tu fais quoi ?",
+          "source": "Written for the course",
+          "intro": "At a party, Léa meets Marc and asks what he does. Later, Paul arrives. Listen for the job words.",
+          "lines": [
+            {
+              "who": "Marc",
+              "fr": "Bonjour, je m'appelle Marc.",
+              "en": "Hello, I'm Marc."
+            },
+            {
+              "who": "Léa",
+              "fr": "Enchantée, je m'appelle Léa.",
+              "en": "Nice to meet you, I'm Léa."
+            },
+            {
+              "who": "Marc",
+              "fr": "Tu fais quoi, Léa ?",
+              "en": "What do you do, Léa?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Je suis journaliste. Et toi ?",
+              "en": "I'm a journalist. And you?"
+            },
+            {
+              "who": "Marc",
+              "fr": "Je suis dentiste.",
+              "en": "I'm a dentist."
+            },
+            {
+              "who": "Léa",
+              "fr": "Ah, très bien !",
+              "en": "Oh, very good!"
+            },
+            {
+              "who": "Paul",
+              "fr": "Salut ! Je suis lycéen.",
+              "en": "Hi! I'm a high-school student."
+            },
+            {
+              "who": "Léa",
+              "fr": "Salut, Paul !",
+              "en": "Hi, Paul!"
+            },
+            {
+              "who": "Paul",
+              "fr": "Tu es actrice, Léa ?",
+              "en": "Are you an actress, Léa?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Non, je suis journaliste !",
+              "en": "No, I am a journalist!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is Léa's job?",
+              "options": [
+                "A journalist",
+                "A dentist",
+                "A singer"
+              ],
+              "answer": "A journalist"
+            },
+            {
+              "q": "What does Marc do?",
+              "options": [
+                "A dentist",
+                "A pharmacist",
+                "A student"
+              ],
+              "answer": "A dentist"
+            },
+            {
+              "q": "Who is a high-school student?",
+              "options": [
+                "Paul",
+                "Marc",
+                "Léa"
+              ],
+              "answer": "Paul"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

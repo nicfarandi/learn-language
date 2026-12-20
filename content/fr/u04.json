@@ -805,6 +805,455 @@
           "why": "u04-l4-n2"
         }
       ]
+    },
+    {
+      "id": "u04-l5",
+      "title": "More words: market and meals",
+      "goal": "Name fruit, vegetables and meals, and say enjoy your meal.",
+      "notes": [
+        {
+          "id": "u04-l5-n1",
+          "title": "The article tells you the gender",
+          "body": "Learn every food word with its article, because the article shows the gender. Words ending in **-e** are often feminine (*la banane*, *la poire*, *la soupe*), but not always: *le citron* and *le concombre* are masculine. **Les pâtes** (pasta) is always plural, so it always takes **les**.",
+          "examples": [
+            {
+              "fr": "Voici une banane, madame.",
+              "en": "Here is a banana, madam."
+            },
+            {
+              "fr": "Tu manges une cerise, Paul ?",
+              "en": "Are you eating a cherry, Paul?"
+            },
+            {
+              "fr": "Les pâtes sont délicieuses !",
+              "en": "The pasta is delicious!"
+            }
+          ]
+        },
+        {
+          "id": "u04-l5-n2",
+          "title": "Breakfast, lunch and dinner",
+          "body": "The three meals are **le petit-déjeuner** (breakfast), **le déjeuner** (lunch) and **le dîner** (dinner). Each one takes **le**. Say *le matin* for breakfast, *à midi* for lunch and *le soir* for dinner. Say **bon appétit** to someone before you eat, like *enjoy your meal*.",
+          "examples": [
+            {
+              "fr": "Le petit-déjeuner, c'est le matin.",
+              "en": "Breakfast is in the morning."
+            },
+            {
+              "fr": "Le déjeuner, c'est à midi.",
+              "en": "Lunch is at noon."
+            },
+            {
+              "fr": "Bon appétit, monsieur !",
+              "en": "Enjoy your meal, sir!"
+            }
+          ]
+        },
+        {
+          "id": "u04-l5-n3",
+          "title": "Reminder: some, and not any",
+          "body": "Use **du** (masculine) or **de la** (feminine) for *some*: **du** riz, **de la** soupe. After **ne … pas** it is just **de**: je ne mange **pas de** concombre.",
+          "examples": [
+            {
+              "fr": "Je mange du riz le soir.",
+              "en": "I eat rice in the evening."
+            },
+            {
+              "fr": "Je ne mange pas de concombre.",
+              "en": "I don't eat cucumber."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u04-l5-w1",
+          "fr": "le marché",
+          "en": "market",
+          "tip": "Where you buy fruit and vegetables from stalls."
+        },
+        {
+          "id": "u04-l5-w2",
+          "fr": "la banane",
+          "en": "banana"
+        },
+        {
+          "id": "u04-l5-w3",
+          "fr": "le citron",
+          "en": "lemon"
+        },
+        {
+          "id": "u04-l5-w4",
+          "fr": "le raisin",
+          "en": "grape",
+          "tip": "Usually said in the plural: les raisins."
+        },
+        {
+          "id": "u04-l5-w5",
+          "fr": "la poire",
+          "en": "pear"
+        },
+        {
+          "id": "u04-l5-w6",
+          "fr": "la cerise",
+          "en": "cherry"
+        },
+        {
+          "id": "u04-l5-w7",
+          "fr": "l'oignon",
+          "en": "onion",
+          "tip": "Masculine, written l' before a vowel."
+        },
+        {
+          "id": "u04-l5-w8",
+          "fr": "la pomme de terre",
+          "en": "potato",
+          "tip": "Literally 'apple of the earth'."
+        },
+        {
+          "id": "u04-l5-w9",
+          "fr": "le concombre",
+          "en": "cucumber",
+          "tip": "Feminine-looking ending, but masculine: le concombre."
+        },
+        {
+          "id": "u04-l5-w10",
+          "fr": "le riz",
+          "en": "rice"
+        },
+        {
+          "id": "u04-l5-w11",
+          "fr": "les pâtes",
+          "en": "pasta",
+          "tip": "Always plural: les pâtes."
+        },
+        {
+          "id": "u04-l5-w12",
+          "fr": "la soupe",
+          "en": "soup"
+        },
+        {
+          "id": "u04-l5-w13",
+          "fr": "le miel",
+          "en": "honey"
+        },
+        {
+          "id": "u04-l5-w14",
+          "fr": "le petit-déjeuner",
+          "en": "breakfast",
+          "tip": "The morning meal."
+        },
+        {
+          "id": "u04-l5-w15",
+          "fr": "le déjeuner",
+          "en": "lunch",
+          "tip": "The midday meal in France."
+        },
+        {
+          "id": "u04-l5-w16",
+          "fr": "le dîner",
+          "en": "dinner",
+          "tip": "The evening meal."
+        },
+        {
+          "id": "u04-l5-w17",
+          "fr": "délicieux(se)",
+          "en": "delicious",
+          "tip": "Délicieux for a man or a thing (le, un), délicieuse for a woman or a feminine thing (la, une)."
+        },
+        {
+          "id": "u04-l5-w18",
+          "fr": "bon appétit",
+          "en": "enjoy your meal",
+          "tip": "Said before you start eating, or to someone about to eat."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u04-l5-s1",
+          "fr": "Voici une banane, madame.",
+          "en": "Here is a banana, madam.",
+          "note": "u04-l5-n1"
+        },
+        {
+          "id": "u04-l5-s2",
+          "fr": "Tu manges une cerise, Paul ?",
+          "en": "Are you eating a cherry, Paul?",
+          "note": "u04-l5-n1"
+        },
+        {
+          "id": "u04-l5-s3",
+          "fr": "Je mange une poire le matin.",
+          "en": "I eat a pear in the morning.",
+          "note": "u04-l5-n1"
+        },
+        {
+          "id": "u04-l5-s4",
+          "fr": "Le petit-déjeuner, c'est le matin.",
+          "en": "Breakfast is in the morning.",
+          "note": "u04-l5-n2"
+        },
+        {
+          "id": "u04-l5-s5",
+          "fr": "Le déjeuner, c'est à midi.",
+          "en": "Lunch is at noon.",
+          "note": "u04-l5-n2"
+        },
+        {
+          "id": "u04-l5-s6",
+          "fr": "Le dîner, c'est le soir.",
+          "en": "Dinner is in the evening.",
+          "note": "u04-l5-n2"
+        },
+        {
+          "id": "u04-l5-s7",
+          "fr": "Je ne mange pas de concombre.",
+          "en": "I don't eat any cucumber.",
+          "note": "u04-l5-n3"
+        },
+        {
+          "id": "u04-l5-s8",
+          "fr": "Les pâtes sont délicieuses !",
+          "en": "The pasta is delicious!",
+          "note": "u04-l5-n1"
+        },
+        {
+          "id": "u04-l5-s9",
+          "fr": "Voici le marché, monsieur.",
+          "en": "Here is the market, sir."
+        },
+        {
+          "id": "u04-l5-s10",
+          "fr": "Bon appétit, monsieur !",
+          "en": "Enjoy your meal, sir!",
+          "note": "u04-l5-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u04-l5-g1",
+          "prompt": "___ banane, madame ?",
+          "en": "Banana, madam?",
+          "answer": "La",
+          "options": [
+            "La",
+            "Le"
+          ],
+          "why": "u04-l5-n1"
+        },
+        {
+          "id": "u04-l5-g2",
+          "prompt": "Le petit-déjeuner, c'est le ___.",
+          "en": "Breakfast is in the morning.",
+          "answer": "matin",
+          "options": [
+            "matin",
+            "midi"
+          ],
+          "why": "u04-l5-n2"
+        },
+        {
+          "id": "u04-l5-g3",
+          "prompt": "Je mange ___ riz le soir.",
+          "en": "I eat some rice in the evening.",
+          "answer": "du",
+          "options": [
+            "du",
+            "de la"
+          ],
+          "why": "u04-l5-n3"
+        },
+        {
+          "id": "u04-l5-g4",
+          "prompt": "Je ne mange pas ___ concombre.",
+          "en": "I don't eat any cucumber.",
+          "answer": "de",
+          "options": [
+            "de",
+            "du"
+          ],
+          "why": "u04-l5-n3"
+        },
+        {
+          "id": "u04-l5-g5",
+          "prompt": "___ pâtes sont délicieuses.",
+          "en": "The pasta is delicious.",
+          "answer": "Les",
+          "options": [
+            "Les",
+            "La"
+          ],
+          "why": "u04-l5-n1"
+        },
+        {
+          "id": "u04-l5-g6",
+          "prompt": "Le déjeuner, c'est à ___.",
+          "en": "Lunch is at noon.",
+          "answer": "midi",
+          "options": [
+            "midi",
+            "minuit"
+          ],
+          "why": "u04-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u04-l5-v1",
+          "kind": "table",
+          "title": "The three meals of the day",
+          "caption": "Times are rough. In France, lunch is often the main meal of the day.",
+          "head": [
+            "Meal",
+            "When",
+            "Foods"
+          ],
+          "rows": [
+            [
+              "le petit-déjeuner (breakfast)",
+              "le matin",
+              "du pain, un croissant, du thé"
+            ],
+            [
+              "le déjeuner (lunch)",
+              "à midi",
+              "de la viande, des légumes, une poire"
+            ],
+            [
+              "le dîner (dinner)",
+              "le soir",
+              "de la soupe, du riz, des pâtes"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u04-l5-r1",
+          "kind": "song",
+          "title": "La chanson du marché",
+          "source": "Written for the course",
+          "intro": "A short market song. Sing the refrain after the first stanza and at the end. Each stanza is separated by a blank line.",
+          "lines": [
+            {
+              "fr": "Voici le marché, voici le marché !",
+              "en": "Here is the market, here is the market!"
+            },
+            {
+              "fr": "Une banane, un citron, du raisin.",
+              "en": "A banana, a lemon, some grapes."
+            },
+            {
+              "fr": "La poire, la cerise : c'est bon !",
+              "en": "The pear, the cherry: that's good!"
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Bon appétit ! Bon appétit !",
+              "en": "Enjoy your meal! Enjoy your meal!"
+            },
+            {
+              "fr": "Je mange, tu manges, c'est délicieux !",
+              "en": "I eat, you eat, it's delicious!"
+            },
+            {
+              "fr": "Le marché est beau, le marché est grand.",
+              "en": "The market is beautiful, the market is big."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "L'oignon, la pomme de terre,",
+              "en": "Onion, potato,"
+            },
+            {
+              "fr": "Le concombre et le riz.",
+              "en": "Cucumber and rice."
+            },
+            {
+              "fr": "Des pâtes, de la soupe,",
+              "en": "Pasta, some soup,"
+            },
+            {
+              "fr": "Du miel, c'est bon aussi !",
+              "en": "Honey, that's good too!"
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Un, deux, trois cerises !",
+              "en": "One, two, three cherries!"
+            },
+            {
+              "fr": "Quatre bananes, cinq oignons,",
+              "en": "Four bananas, five onions,"
+            },
+            {
+              "fr": "Six pommes, sept poires :",
+              "en": "Six apples, seven pears:"
+            },
+            {
+              "fr": "Huit, neuf, dix, c'est le marché !",
+              "en": "Eight, nine, ten, it's the market!"
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Bon appétit ! Bon appétit !",
+              "en": "Enjoy your meal! Enjoy your meal!"
+            },
+            {
+              "fr": "Je mange, tu manges, c'est délicieux !",
+              "en": "I eat, you eat, it's delicious!"
+            },
+            {
+              "fr": "Le marché est beau, le marché est grand.",
+              "en": "The market is beautiful, the market is big."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is the song about?",
+              "options": [
+                "A school day",
+                "Fruit, vegetables and food at the market",
+                "A holiday by the sea",
+                "Learning the colours"
+              ],
+              "answer": "Fruit, vegetables and food at the market"
+            },
+            {
+              "q": "What does bon appétit mean?",
+              "options": [
+                "Good morning",
+                "Enjoy your meal",
+                "Thank you very much",
+                "See you soon"
+              ],
+              "answer": "Enjoy your meal"
+            },
+            {
+              "q": "Which things are counted in the last stanza?",
+              "options": [
+                "Cherries, bananas, onions, apples and pears",
+                "Days and months",
+                "Cups and glasses",
+                "Tables and chairs"
+              ],
+              "answer": "Cherries, bananas, onions, apples and pears"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

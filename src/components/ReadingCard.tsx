@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import type { Reading, ReadingQuestion } from '../content/types';
-import { sayFrench } from '../services/audio';
+import { sayFrench, sayFrenchLines } from '../services/audio';
 import { cardShadow, fonts, radius, spacing, sz, touchTarget, typography, usePalette, useStyles, type Palette } from '../theme';
 import { BookIcon, SpeakerIcon } from './Icons';
 import { Pressable3D } from './ui/Pressable3D';
@@ -54,7 +54,7 @@ export function ReadingCard({ reading }: { reading: Reading }) {
           accessibilityLabel={english ? 'Hide the English' : 'Show the English'} accessibilityState={{ selected: english }} faceStyle={s.tool}>
           <Text style={s.toolText}>{english ? 'Hide English' : 'Show English'}</Text>
         </Pressable3D>
-        <Pressable3D onPress={() => sayFrench(reading.lines.filter((l) => l.fr.trim()).map((l) => l.fr).join(' '))}
+        <Pressable3D onPress={() => { sayFrenchLines(reading.lines.filter((l) => l.fr.trim()).map((l) => l.fr)); }}
           face={p.primary} edgeColor={p.primaryEdge} radius={999} accessibilityLabel="Listen to it all" faceStyle={s.tool}>
           <View style={s.row}>
             <SpeakerIcon size={sz(20)} color={p.primaryText} />

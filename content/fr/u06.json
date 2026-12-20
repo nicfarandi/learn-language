@@ -803,6 +803,442 @@
           "why": "u06-l4-n1"
         }
       ]
+    },
+    {
+      "id": "u06-l5",
+      "title": "More words: wider family and pets",
+      "goal": "Name your wider family and your pets, and say who has what, using mon, ma and mes.",
+      "notes": [
+        {
+          "id": "u06-l5-n1",
+          "title": "Family words come in pairs",
+          "body": "Many family words have one form for a man and one for a woman, and they are often two different words: **l'oncle** / **la tante**, **le neveu** / **la nièce**, **le petit-fils** / **la petite-fille**. Only **cousin** just adds an **-e** for a woman: **un cousin**, **une cousine**. Learn each pair together, with its article.",
+          "examples": [
+            {
+              "fr": "Mon oncle est jeune.",
+              "en": "My uncle is young."
+            },
+            {
+              "fr": "Ma nièce a un chaton.",
+              "en": "My niece has a kitten."
+            },
+            {
+              "fr": "Mon cousin et ma cousine.",
+              "en": "My cousin (a boy) and my cousin (a girl)."
+            }
+          ]
+        },
+        {
+          "id": "u06-l5-n2",
+          "title": "Grandparents",
+          "body": "**Le grand-père** is *grandfather*, and **les grands-parents** is *grandparents*. In the plural, both parts take an **-s**: *grands-parents*, not *grand-parents*. Use **mon**, **ma** or **mes** before them, as you learnt in Unit 6, lesson 3.",
+          "examples": [
+            {
+              "fr": "Mon grand-père est vieux.",
+              "en": "My grandfather is old."
+            },
+            {
+              "fr": "Mes grands-parents ont un cheval.",
+              "en": "My grandparents have a horse."
+            },
+            {
+              "fr": "Mon petit-fils a un chiot.",
+              "en": "My grandson has a puppy."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u06-l5-w1",
+          "fr": "la famille",
+          "en": "family",
+          "tip": "Use it for all your relatives together."
+        },
+        {
+          "id": "u06-l5-w2",
+          "fr": "le grand-père",
+          "en": "grandfather"
+        },
+        {
+          "id": "u06-l5-w3",
+          "fr": "les grands-parents",
+          "en": "grandparents",
+          "tip": "Both parts take an -s in the plural."
+        },
+        {
+          "id": "u06-l5-w4",
+          "fr": "l'oncle",
+          "en": "uncle",
+          "tip": "L' because the word starts with a vowel."
+        },
+        {
+          "id": "u06-l5-w5",
+          "fr": "la tante",
+          "en": "aunt"
+        },
+        {
+          "id": "u06-l5-w6",
+          "fr": "un(e) cousin(e)",
+          "en": "cousin",
+          "tip": "Un cousin is a boy, une cousine is a girl."
+        },
+        {
+          "id": "u06-l5-w7",
+          "fr": "le mari",
+          "en": "husband"
+        },
+        {
+          "id": "u06-l5-w8",
+          "fr": "le fils",
+          "en": "son"
+        },
+        {
+          "id": "u06-l5-w9",
+          "fr": "le neveu",
+          "en": "nephew"
+        },
+        {
+          "id": "u06-l5-w10",
+          "fr": "la nièce",
+          "en": "niece"
+        },
+        {
+          "id": "u06-l5-w11",
+          "fr": "le petit-fils",
+          "en": "grandson"
+        },
+        {
+          "id": "u06-l5-w12",
+          "fr": "la petite-fille",
+          "en": "granddaughter"
+        },
+        {
+          "id": "u06-l5-w13",
+          "fr": "le bébé",
+          "en": "baby",
+          "tip": "Works for a boy or a girl."
+        },
+        {
+          "id": "u06-l5-w14",
+          "fr": "un animal",
+          "en": "animal / pet",
+          "tip": "Un animal de compagnie means a pet."
+        },
+        {
+          "id": "u06-l5-w15",
+          "fr": "un chiot",
+          "en": "puppy"
+        },
+        {
+          "id": "u06-l5-w16",
+          "fr": "un chaton",
+          "en": "kitten"
+        },
+        {
+          "id": "u06-l5-w17",
+          "fr": "un lapin",
+          "en": "rabbit"
+        },
+        {
+          "id": "u06-l5-w18",
+          "fr": "un cheval",
+          "en": "horse"
+        },
+        {
+          "id": "u06-l5-w19",
+          "fr": "un album",
+          "en": "album",
+          "tip": "Un album de famille is a family photo album."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u06-l5-s1",
+          "fr": "Ma famille est grande.",
+          "en": "My family is big."
+        },
+        {
+          "id": "u06-l5-s2",
+          "fr": "Mon grand-père a un chat.",
+          "en": "My grandfather has a cat.",
+          "note": "u06-l5-n2"
+        },
+        {
+          "id": "u06-l5-s3",
+          "fr": "Mes grands-parents ont un cheval.",
+          "en": "My grandparents have a horse.",
+          "note": "u06-l5-n2"
+        },
+        {
+          "id": "u06-l5-s4",
+          "fr": "Mon oncle est jeune.",
+          "en": "My uncle is young.",
+          "note": "u06-l5-n1"
+        },
+        {
+          "id": "u06-l5-s5",
+          "fr": "Tu as une cousine, Léa ?",
+          "en": "Do you have a cousin, Léa? (a girl)",
+          "note": "u06-l5-n1"
+        },
+        {
+          "id": "u06-l5-s6",
+          "fr": "Mon fils a dix ans.",
+          "en": "My son is ten."
+        },
+        {
+          "id": "u06-l5-s7",
+          "fr": "Ma nièce a un chaton.",
+          "en": "My niece has a kitten.",
+          "note": "u06-l5-n1"
+        },
+        {
+          "id": "u06-l5-s8",
+          "fr": "Voici ma petite-fille !",
+          "en": "Here is my granddaughter!",
+          "note": "u06-l5-n1"
+        },
+        {
+          "id": "u06-l5-s9",
+          "fr": "Voici mon album, madame.",
+          "en": "Here is my album, madam."
+        },
+        {
+          "id": "u06-l5-s10",
+          "fr": "Tu as un animal, Paul ?",
+          "en": "Do you have a pet, Paul?"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u06-l5-g1",
+          "prompt": "Mon ___ a un chiot.",
+          "en": "My grandson has a puppy.",
+          "answer": "petit-fils",
+          "options": [
+            "petit-fils",
+            "petite-fille"
+          ],
+          "why": "u06-l5-n1"
+        },
+        {
+          "id": "u06-l5-g2",
+          "prompt": "Ma ___ est très gentille.",
+          "en": "My aunt is very kind.",
+          "answer": "tante",
+          "options": [
+            "tante",
+            "oncle"
+          ],
+          "why": "u06-l5-n1"
+        },
+        {
+          "id": "u06-l5-g3",
+          "prompt": "Mes ___ sont gentils.",
+          "en": "My grandparents are kind.",
+          "answer": "grands-parents",
+          "options": [
+            "grands-parents",
+            "grand-parents"
+          ],
+          "why": "u06-l5-n2"
+        },
+        {
+          "id": "u06-l5-g4",
+          "prompt": "Ma ___ a un lapin.",
+          "en": "My niece has a rabbit.",
+          "answer": "nièce",
+          "options": [
+            "nièce",
+            "neveu"
+          ],
+          "why": "u06-l5-n1"
+        },
+        {
+          "id": "u06-l5-g5",
+          "prompt": "Mon cousin et ___ cousine.",
+          "en": "My cousin (a boy) and my cousin (a girl).",
+          "answer": "ma",
+          "options": [
+            "ma",
+            "mon"
+          ],
+          "why": "u06-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u06-l5-v1",
+          "kind": "table",
+          "title": "Hugo's family tree",
+          "caption": "Read it from Hugo's side: mon, ma and mes all mean my.",
+          "head": [
+            "Who",
+            "Français",
+            "English"
+          ],
+          "rows": [
+            [
+              "Grandfather",
+              "mon grand-père",
+              "my grandfather"
+            ],
+            [
+              "Father",
+              "mon père",
+              "my father"
+            ],
+            [
+              "Mother",
+              "ma mère",
+              "my mother"
+            ],
+            [
+              "Uncle",
+              "mon oncle",
+              "my uncle"
+            ],
+            [
+              "Aunt",
+              "ma tante",
+              "my aunt"
+            ],
+            [
+              "Cousin (a boy)",
+              "mon cousin",
+              "my cousin"
+            ],
+            [
+              "Cousin (a girl)",
+              "ma cousine",
+              "my cousin"
+            ],
+            [
+              "Son",
+              "mon fils",
+              "my son"
+            ],
+            [
+              "Nephew",
+              "mon neveu",
+              "my nephew"
+            ],
+            [
+              "Niece",
+              "ma nièce",
+              "my niece"
+            ],
+            [
+              "Grandson",
+              "mon petit-fils",
+              "my grandson"
+            ],
+            [
+              "Granddaughter",
+              "ma petite-fille",
+              "my granddaughter"
+            ],
+            [
+              "Baby",
+              "mon bébé",
+              "my baby"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u06-l5-r1",
+          "kind": "story",
+          "title": "Hugo's family album",
+          "source": "Written for the course",
+          "intro": "Hugo shows his family album to his friend Léa.",
+          "lines": [
+            {
+              "fr": "Voici mon album de famille, Léa !",
+              "en": "Here is my family album, Léa!"
+            },
+            {
+              "fr": "C'est mon grand-père. Il est vieux et gentil.",
+              "en": "This is my grandfather. He is old and kind."
+            },
+            {
+              "fr": "Voici mon oncle. Il a une voiture.",
+              "en": "Here is my uncle. He has a car."
+            },
+            {
+              "fr": "Voici ma tante. Elle a un chien.",
+              "en": "Here is my aunt. She has a dog."
+            },
+            {
+              "fr": "Voici mon cousin. Il a dix ans.",
+              "en": "Here is my cousin. He is ten."
+            },
+            {
+              "fr": "Ma cousine a un chiot.",
+              "en": "My cousin, a girl, has a puppy."
+            },
+            {
+              "fr": "Voici le bébé, ma nièce ! Elle est petite.",
+              "en": "Here is the baby, my niece! She is small."
+            },
+            {
+              "fr": "Et voici mes grands-parents.",
+              "en": "And here are my grandparents."
+            },
+            {
+              "fr": "Mes grands-parents ont un cheval.",
+              "en": "My grandparents have a horse."
+            },
+            {
+              "fr": "Et voici mon père et ma mère.",
+              "en": "And here are my father and my mother."
+            },
+            {
+              "fr": "Nous sommes une grande famille !",
+              "en": "We are a big family!"
+            },
+            {
+              "fr": "Léa est contente.",
+              "en": "Léa is happy."
+            },
+            {
+              "fr": "Et toi, tu as une grande famille ?",
+              "en": "And you, do you have a big family?"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Which relative has a puppy?",
+              "options": [
+                "Hugo's cousin (a girl)",
+                "Hugo's uncle",
+                "Hugo's aunt"
+              ],
+              "answer": "Hugo's cousin (a girl)"
+            },
+            {
+              "q": "What does Hugo's aunt have?",
+              "options": [
+                "A dog",
+                "A horse",
+                "A puppy"
+              ],
+              "answer": "A dog"
+            },
+            {
+              "q": "How old is Hugo's cousin (the boy)?",
+              "options": [
+                "Six",
+                "Ten",
+                "Twelve"
+              ],
+              "answer": "Ten"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

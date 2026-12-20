@@ -852,6 +852,373 @@
           "why": "u05-l4-n2"
         }
       ]
+    },
+    {
+      "id": "u05-l5",
+      "title": "More words: quantities and the till",
+      "goal": "Ask for an amount of food or drink, and understand the total at the till.",
+      "notes": [
+        {
+          "id": "u05-l5-n1",
+          "title": "Amount words need de",
+          "body": "Words for an amount, like **un kilo**, **un litre**, **une bouteille** and **un paquet**, are followed by **de** and then the thing you buy: *un kilo **de** pommes*. Before a vowel, **de** becomes **d'**: *une bouteille **d'**eau*. Do not use *des*, *du* or *de la* after these words.",
+          "examples": [
+            {
+              "fr": "Un kilo de pommes, s'il vous plaît.",
+              "en": "One kilo of apples, please."
+            },
+            {
+              "fr": "Une bouteille d'eau, madame ?",
+              "en": "A bottle of water, madam?"
+            },
+            {
+              "fr": "Un litre de lait, s'il vous plaît.",
+              "en": "One litre of milk, please."
+            }
+          ]
+        },
+        {
+          "id": "u05-l5-n2",
+          "title": "Two or more: add -s to the amount word",
+          "body": "After **deux** or any bigger number, add **-s** to the amount word: *deux kilos*, *trois paquets*, *deux sachets*. The thing after **de** keeps its own form, so *deux kilos **de** pommes* still says *pommes*.",
+          "examples": [
+            {
+              "fr": "Deux kilos de pommes.",
+              "en": "Two kilos of apples."
+            },
+            {
+              "fr": "Trois paquets de sucre, monsieur.",
+              "en": "Three packets of sugar, sir."
+            },
+            {
+              "fr": "Deux sachets de thé, madame.",
+              "en": "Two tea bags, madam."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u05-l5-w1",
+          "fr": "un kilo",
+          "en": "kilo (kilogram)",
+          "tip": "Followed by de: un kilo de pommes. Plural: deux kilos."
+        },
+        {
+          "id": "u05-l5-w2",
+          "fr": "un demi-kilo",
+          "en": "half a kilo",
+          "tip": "Demi means half. Un demi-kilo de viande."
+        },
+        {
+          "id": "u05-l5-w3",
+          "fr": "un litre",
+          "en": "litre",
+          "tip": "Followed by de: un litre de lait."
+        },
+        {
+          "id": "u05-l5-w4",
+          "fr": "une bouteille",
+          "en": "bottle",
+          "tip": "Une bouteille d'eau: the d' comes before a vowel."
+        },
+        {
+          "id": "u05-l5-w5",
+          "fr": "un paquet",
+          "en": "packet, pack",
+          "tip": "Un paquet de sucre = a packet of sugar."
+        },
+        {
+          "id": "u05-l5-w6",
+          "fr": "une boîte",
+          "en": "tin, can, box",
+          "tip": "Said 'bwat'. Une boîte de thé = a tin of tea."
+        },
+        {
+          "id": "u05-l5-w7",
+          "fr": "un sachet",
+          "en": "tea bag, small packet",
+          "tip": "Un sachet de thé = a tea bag."
+        },
+        {
+          "id": "u05-l5-w8",
+          "fr": "une douzaine",
+          "en": "a dozen (twelve)",
+          "tip": "Une douzaine de verres = a dozen glasses."
+        },
+        {
+          "id": "u05-l5-w9",
+          "fr": "un morceau",
+          "en": "piece, bit",
+          "tip": "Un morceau de fromage = a piece of cheese."
+        },
+        {
+          "id": "u05-l5-w10",
+          "fr": "le sucre",
+          "en": "sugar"
+        },
+        {
+          "id": "u05-l5-w11",
+          "fr": "le sel",
+          "en": "salt",
+          "tip": "The l is said, the e is silent: 'sel'."
+        },
+        {
+          "id": "u05-l5-w12",
+          "fr": "la caisse",
+          "en": "till, checkout",
+          "tip": "Où est la caisse ? = Where is the till?"
+        },
+        {
+          "id": "u05-l5-w13",
+          "fr": "le total",
+          "en": "total",
+          "tip": "Le total, c'est combien ? = What's the total?"
+        },
+        {
+          "id": "u05-l5-w14",
+          "fr": "C'est tout ?",
+          "en": "Is that all?",
+          "tip": "Said by the shop assistant after the last item."
+        },
+        {
+          "id": "u05-l5-w15",
+          "fr": "Et avec ça ?",
+          "en": "Anything else?",
+          "tip": "Literally 'and with that?'"
+        },
+        {
+          "id": "u05-l5-w16",
+          "fr": "Vous désirez ?",
+          "en": "What would you like?",
+          "tip": "What a shop assistant asks first."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u05-l5-s1",
+          "fr": "Un kilo de pommes, s'il vous plaît.",
+          "en": "One kilo of apples, please.",
+          "note": "u05-l5-n1"
+        },
+        {
+          "id": "u05-l5-s2",
+          "fr": "Une bouteille d'eau, madame ?",
+          "en": "A bottle of water, madam?",
+          "note": "u05-l5-n1"
+        },
+        {
+          "id": "u05-l5-s3",
+          "fr": "Une boîte de thé, s'il te plaît.",
+          "en": "A tin of tea, please. (to a friend)",
+          "note": "u05-l5-n1"
+        },
+        {
+          "id": "u05-l5-s4",
+          "fr": "Deux kilos de pommes.",
+          "en": "Two kilos of apples.",
+          "note": "u05-l5-n2"
+        },
+        {
+          "id": "u05-l5-s5",
+          "fr": "Trois paquets de sucre, monsieur.",
+          "en": "Three packets of sugar, sir.",
+          "note": "u05-l5-n2"
+        },
+        {
+          "id": "u05-l5-s6",
+          "fr": "Deux sachets de thé, madame.",
+          "en": "Two tea bags, madam.",
+          "note": "u05-l5-n2"
+        },
+        {
+          "id": "u05-l5-s7",
+          "fr": "Un morceau de fromage, s'il vous plaît.",
+          "en": "A piece of cheese, please.",
+          "note": "u05-l5-n1"
+        },
+        {
+          "id": "u05-l5-s8",
+          "fr": "Une douzaine de verres, s'il te plaît.",
+          "en": "A dozen glasses, please. (to a friend)",
+          "note": "u05-l5-n1"
+        },
+        {
+          "id": "u05-l5-s9",
+          "fr": "Un litre de lait, s'il vous plaît.",
+          "en": "One litre of milk, please."
+        },
+        {
+          "id": "u05-l5-s10",
+          "fr": "Où est la caisse, monsieur ?",
+          "en": "Where is the till, sir?"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u05-l5-g1",
+          "prompt": "Un kilo ___ pommes, s'il vous plaît.",
+          "en": "One kilo of apples, please.",
+          "answer": "de",
+          "options": [
+            "de",
+            "des"
+          ],
+          "why": "u05-l5-n1"
+        },
+        {
+          "id": "u05-l5-g2",
+          "prompt": "Une ___ d'eau, madame ?",
+          "en": "A bottle of water, madam?",
+          "answer": "bouteille",
+          "options": [
+            "bouteille",
+            "paquet"
+          ],
+          "why": "u05-l5-n1"
+        },
+        {
+          "id": "u05-l5-g3",
+          "prompt": "Deux ___ de pommes.",
+          "en": "Two kilos of apples.",
+          "answer": "kilos",
+          "options": [
+            "kilos",
+            "kilo"
+          ],
+          "why": "u05-l5-n2"
+        },
+        {
+          "id": "u05-l5-g4",
+          "prompt": "Trois ___ de sucre, monsieur.",
+          "en": "Three packets of sugar, sir.",
+          "answer": "paquets",
+          "options": [
+            "paquets",
+            "paquet"
+          ],
+          "why": "u05-l5-n2"
+        },
+        {
+          "id": "u05-l5-g5",
+          "prompt": "Une douzaine ___ verres, s'il te plaît.",
+          "en": "A dozen glasses, please. (to a friend)",
+          "answer": "de",
+          "options": [
+            "de",
+            "d'"
+          ],
+          "why": "u05-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u05-l5-v1",
+          "kind": "bars",
+          "title": "Léa's basket: what it costs",
+          "caption": "Léa buys three things at the stall: apples, water and sugar. Total: 7 euros. (Made-up prices.)",
+          "unit": "euros",
+          "items": [
+            {
+              "label": "un kilo de pommes (apples)",
+              "value": 3
+            },
+            {
+              "label": "une bouteille d'eau (water)",
+              "value": 2
+            },
+            {
+              "label": "un paquet de sucre (sugar)",
+              "value": 2
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u05-l5-r1",
+          "kind": "dialogue",
+          "title": "Saturday morning at the stall",
+          "source": "Written for the course",
+          "intro": "On Saturday morning, Léa buys food at Basile's stall. Read the dialogue, then answer the questions.",
+          "lines": [
+            {
+              "who": "Basile",
+              "fr": "Bonjour, madame ! Vous désirez ?",
+              "en": "Hello, madam! What would you like?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Bonjour, monsieur. Un kilo de pommes, s'il vous plaît.",
+              "en": "Hello, sir. One kilo of apples, please."
+            },
+            {
+              "who": "Basile",
+              "fr": "Voilà. Et avec ça ?",
+              "en": "Here you are. Anything else?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Une bouteille d'eau et un paquet de sucre, s'il vous plaît.",
+              "en": "A bottle of water and a packet of sugar, please."
+            },
+            {
+              "who": "Basile",
+              "fr": "C'est tout ?",
+              "en": "Is that all?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui, c'est tout. Le total, c'est combien ?",
+              "en": "Yes, that's all. What's the total?"
+            },
+            {
+              "who": "Basile",
+              "fr": "Ça fait sept euros, madame.",
+              "en": "That comes to seven euros, madam."
+            },
+            {
+              "who": "Léa",
+              "fr": "Voilà ! Merci, monsieur. Au revoir !",
+              "en": "Here you are! Thank you, sir. Goodbye!"
+            },
+            {
+              "who": "Basile",
+              "fr": "Au revoir, madame !",
+              "en": "Goodbye, madam!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "How much is Léa's shopping in total?",
+              "options": [
+                "3 euros",
+                "7 euros",
+                "9 euros"
+              ],
+              "answer": "7 euros"
+            },
+            {
+              "q": "What does Basile ask after the first item?",
+              "options": [
+                "Anything else?",
+                "How much is it?",
+                "Do you want a bag?"
+              ],
+              "answer": "Anything else?"
+            },
+            {
+              "q": "How many packets of sugar does Léa buy?",
+              "options": [
+                "One",
+                "Two",
+                "Three"
+              ],
+              "answer": "One"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
