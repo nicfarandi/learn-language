@@ -3,37 +3,26 @@
 New ideas land in **To do**, move to **In progress** while built, and finish in **Done** with a one-line
 summary. One line per card.
 
-**Content push (Dec 2026):** the whole course to C2 is being written module by module, in the order below.
-How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `planning/LEVELS.md` and
-`planning/OUTLINE.md`. One push to `main` per finished module.
+**Content push (Dec 2026): done.** Every unit from A1 to C2 (0–129) is written and on `main`. How content is
+made: `planning/CONTENT-WORKFLOW.md`. Plan: `planning/LEVELS.md` and `planning/OUTLINE.md`.
 
 ## To do
-
-
-**Step 0 — A1–A2 top-up** (lesson 5 in units 1–34, `planning/OUTLINE.md`)
-
-
-**B1** (Stage 5)
-
-
-**B2** (Stage 6)
-
-
-**C1** (Stage 7)
-
-
-**C2** (Stage 8)
 
 
 **Other ideas**
 
 - [ ] Timed DELF A2 practice exams (unit 35, block 5): full listening / reading / writing / speaking papers, marked per part
-- [ ] Longer stories (100–250 words) for story lessons: needs a story format beyond 2–8-word sentences
 - [ ] Re-record audio with Google Chirp 3 HD, one voice per character — *waiting on you: add a Google Cloud key (the in-chat form couldn't open; see the session reply for where)*
-- [ ] Checkpoint at the end of each unit (15 mixed exercises, 90 % to unlock the next unit)
-- [ ] Library: grammar rules and phrases next to the Words tab
 
 ## In progress
+
+- [ ] Anki-style flashcards: per-card ease, card browser (search, suspend, reset), sentence and reverse cards, stats and forecast, undo
+- [ ] Name the objects: picture exercise (see the picture, name it in French) and pictures for more concrete words
+- [ ] Level variations: exercise types per level (dictation from B1, register and tense rewriting from B2, the word that fits the nuance at C1–C2)
+- [ ] Start at your level: level picker and placement test; checkpoint at the end of each unit (15 mixed exercises, 90 % to unlock the next unit)
+- [ ] Library: grammar rules, phrases, readings and pictures from every finished lesson, next to Words
+- [ ] Visuals for A1–A2: a timeline, table, scale or chart in every lesson of units 0–35 that has none
+- [ ] Audit against the official levels (CEFR, Inventaire des contenus clés, DELF/DALF) with references; research what keeps learners engaged
 
 
 ## Done
