@@ -13,8 +13,8 @@ score, practised in the app as timed mock exams.
 
 | Stage | Level | Units | New words | Words known by the end | Exam | Hours* |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1–2 | A1 | 0–18 (done) | ~490 now → **~750** | ~750 | DELF A1 | ~100 |
-| 3–4 | A2 | 19–35 (done) | ~410 now → **~1,050** | **~1,800** | DELF A2 | ~250 |
+| 1–2 | A1 | 0–18 (done) | 797 | 797 | DELF A1 | ~100 |
+| 3–4 | A2 | 19–35 (done) | 705 | **1,502** (plan ~1,800; B1 adds the rest) | DELF A2 | ~250 |
 | 5 | B1 | 36–55 | ~1,100 | ~2,900 | DELF B1 | ~400 |
 | 6 | B2 | 56–83 | ~2,100 | ~5,000 | DELF B2 | ~600 |
 | 7 | C1 | 84–109 | ~2,800 | ~7,800 | DALF C1 | ~800 |

@@ -3,6 +3,16 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.14.0',
+    released: '2026-12-21 01:00',
+    title: 'More words, units 31–34: A1–A2 complete',
+    notes: [
+      'Units 31 to 34 each get a new fifth lesson: describing people and places, holidays and celebrations, films and books, and the news.',
+      'Visit Léa’s grandmother’s house in the country, sing À la claire fontaine, argue about a film with Léa and Hugo, and read the news story about Basile’s prize-winning baguette.',
+      'That finishes the extra word lessons: A1 and A2 now teach about 1,500 words, up from about 900, every one recorded.',
+    ],
+  },
+  {
     version: '0.13.0',
     released: '2026-12-21 00:00',
     title: 'More words, units 25–30',

@@ -827,6 +827,504 @@
           "why": "u33-l4-n1"
         }
       ]
+    },
+    {
+      "id": "u33-l5",
+      "title": "More words: films and books",
+      "goal": "Talk about a film or a book: say what you liked, what was boring, and why you recommend it.",
+      "notes": [
+        {
+          "id": "u33-l5-n1",
+          "title": "Opinion adjectives: masculine and feminine",
+          "body": "Opinion adjectives follow the pattern of *intéressant* (Unit 28). Add **-e** for a feminine noun: *une histoire ennuyeuse*. Words ending in **-ant** change to **-ante**: *passionnant → passionnante*. Words ending in **-eux** change to **-euse**: *ennuyeux → ennuyeuse*. *Drôle* is the same for both genders.",
+          "examples": [
+            {
+              "fr": "Ce livre est passionnant.",
+              "en": "This book is gripping."
+            },
+            {
+              "fr": "Cette histoire est émouvante.",
+              "en": "This story is moving."
+            },
+            {
+              "fr": "Le film est drôle.",
+              "en": "The film is funny."
+            }
+          ]
+        },
+        {
+          "id": "u33-l5-n2",
+          "title": "Words about films and books",
+          "body": "Learn these words with their article. **La bande-annonce** (trailer), **la critique** (review), **la séance** (screening), **le scénario** (script), **le personnage** (character) and **le chapitre** (chapter) are all about films and books. **Les sous-titres** (subtitles) is always plural.",
+          "examples": [
+            {
+              "fr": "Regarde la bande-annonce avant le film.",
+              "en": "Watch the trailer before the film."
+            },
+            {
+              "fr": "Le personnage habite dans une petite ville.",
+              "en": "The character lives in a small town."
+            },
+            {
+              "fr": "Le film a des sous-titres français.",
+              "en": "The film has French subtitles."
+            }
+          ]
+        },
+        {
+          "id": "u33-l5-n3",
+          "title": "Recommending and agreeing",
+          "body": "**Je te recommande** (I recommend to you) is for a friend. **Je vous recommande** is for someone you say *vous* to. To agree, say **je suis d'accord**. To disagree, say **je ne suis pas d'accord**, and add **pas du tout** (not at all) for a strong no.",
+          "examples": [
+            {
+              "fr": "Je te recommande ce livre.",
+              "en": "I recommend this book to you."
+            },
+            {
+              "fr": "Je vous recommande la séance de vingt heures.",
+              "en": "I recommend the 8 pm screening to you."
+            },
+            {
+              "fr": "Je ne suis pas d'accord, pas du tout.",
+              "en": "I don't agree, not at all."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u33-l5-w1",
+          "fr": "passionnant(e)",
+          "en": "gripping, exciting",
+          "tip": "Un livre passionnant = a gripping book. Feminine: passionnante."
+        },
+        {
+          "id": "u33-l5-w2",
+          "fr": "ennuyeux(se)",
+          "en": "boring",
+          "tip": "Une histoire ennuyeuse = a boring story."
+        },
+        {
+          "id": "u33-l5-w3",
+          "fr": "nul(le)",
+          "en": "rubbish, useless (informal)",
+          "tip": "C'est nul ! = that's rubbish! Feminine: nulle."
+        },
+        {
+          "id": "u33-l5-w4",
+          "fr": "émouvant(e)",
+          "en": "moving, touching",
+          "tip": "A film that makes you feel something. Feminine: émouvante."
+        },
+        {
+          "id": "u33-l5-w6",
+          "fr": "effrayant(e)",
+          "en": "frightening, scary",
+          "tip": "Un film effrayant = a scary film. Feminine: effrayante."
+        },
+        {
+          "id": "u33-l5-w7",
+          "fr": "décevant(e)",
+          "en": "disappointing",
+          "tip": "Une fin décevante = a disappointing ending. Feminine: décevante."
+        },
+        {
+          "id": "u33-l5-w8",
+          "fr": "surprenant(e)",
+          "en": "surprising",
+          "tip": "Ce n'est pas surprenant = it's not surprising."
+        },
+        {
+          "id": "u33-l5-w9",
+          "fr": "recommander",
+          "en": "to recommend",
+          "tip": "Je te recommande… = I recommend… (to a friend)."
+        },
+        {
+          "id": "u33-l5-w10",
+          "fr": "la bande-annonce",
+          "en": "trailer",
+          "tip": "Plural: les bandes-annonces."
+        },
+        {
+          "id": "u33-l5-w11",
+          "fr": "les sous-titres",
+          "en": "subtitles",
+          "tip": "Always plural. Un film avec des sous-titres = a film with subtitles."
+        },
+        {
+          "id": "u33-l5-w12",
+          "fr": "le scénario",
+          "en": "script, screenplay, plot outline",
+          "tip": "Le scénario est simple = the story outline is simple."
+        },
+        {
+          "id": "u33-l5-w13",
+          "fr": "l'intrigue",
+          "en": "plot (of a story)",
+          "tip": "L'intrigue is feminine. Only the story's events, not the script."
+        },
+        {
+          "id": "u33-l5-w14",
+          "fr": "le personnage",
+          "en": "character (in a film or book)",
+          "tip": "Le personnage est gentil = the character is kind."
+        },
+        {
+          "id": "u33-l5-w15",
+          "fr": "le réalisateur / la réalisatrice",
+          "en": "film director",
+          "tip": "The person who directs the film. Both forms are used."
+        },
+        {
+          "id": "u33-l5-w16",
+          "fr": "la séance",
+          "en": "screening, showing (at the cinema)",
+          "tip": "La séance commence à vingt heures = the screening starts at 8 pm."
+        },
+        {
+          "id": "u33-l5-w17",
+          "fr": "la comédie",
+          "en": "comedy (film or play)",
+          "tip": "Une comédie is a funny film. Don't mix it up with le comédien (actor)."
+        },
+        {
+          "id": "u33-l5-w18",
+          "fr": "le suspense",
+          "en": "suspense",
+          "tip": "Un film plein de suspense = a film full of suspense."
+        },
+        {
+          "id": "u33-l5-w19",
+          "fr": "la critique",
+          "en": "review (a written opinion)",
+          "tip": "Lire la critique = to read the review. Feminine, even with a man as writer."
+        },
+        {
+          "id": "u33-l5-w20",
+          "fr": "le chapitre",
+          "en": "chapter",
+          "tip": "Le premier chapitre = the first chapter."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u33-l5-s1",
+          "fr": "Ce livre est passionnant.",
+          "en": "This book is gripping.",
+          "note": "u33-l5-n1"
+        },
+        {
+          "id": "u33-l5-s2",
+          "fr": "Le film est très ennuyeux.",
+          "en": "The film is very boring.",
+          "note": "u33-l5-n1"
+        },
+        {
+          "id": "u33-l5-s3",
+          "fr": "C'est nul, ce film !",
+          "en": "That film is rubbish!",
+          "note": "u33-l5-n1"
+        },
+        {
+          "id": "u33-l5-s4",
+          "fr": "Cette histoire est vraiment émouvante.",
+          "en": "This story is really moving.",
+          "note": "u33-l5-n1"
+        },
+        {
+          "id": "u33-l5-s5",
+          "fr": "Le film est drôle, et les acteurs sont bons.",
+          "en": "The film is funny, and the actors are good.",
+          "note": "u33-l5-n1"
+        },
+        {
+          "id": "u33-l5-s6",
+          "fr": "C'est un film effrayant pour les enfants.",
+          "en": "It's a frightening film for children.",
+          "note": "u33-l5-n1"
+        },
+        {
+          "id": "u33-l5-s7",
+          "fr": "La fin est décevante.",
+          "en": "The ending is disappointing.",
+          "note": "u33-l5-n1"
+        },
+        {
+          "id": "u33-l5-s8",
+          "fr": "Je te recommande ce livre.",
+          "en": "I recommend this book to you.",
+          "note": "u33-l5-n3"
+        },
+        {
+          "id": "u33-l5-s9",
+          "fr": "Regarde la bande-annonce avant le film.",
+          "en": "Watch the trailer before the film.",
+          "note": "u33-l5-n2"
+        },
+        {
+          "id": "u33-l5-s10",
+          "fr": "Le film est en anglais avec des sous-titres français.",
+          "en": "The film is in English with French subtitles.",
+          "note": "u33-l5-n2"
+        },
+        {
+          "id": "u33-l5-s11",
+          "fr": "Le personnage habite dans une petite ville.",
+          "en": "The character lives in a small town.",
+          "note": "u33-l5-n2"
+        },
+        {
+          "id": "u33-l5-s12",
+          "fr": "Je ne suis pas d'accord, pas du tout.",
+          "en": "I don't agree, not at all.",
+          "note": "u33-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u33-l5-g1",
+          "prompt": "Ce livre est très ___.",
+          "en": "This book is very gripping.",
+          "answer": "passionnant",
+          "options": [
+            "passionnant",
+            "passionnante",
+            "passionner"
+          ],
+          "why": "u33-l5-n1"
+        },
+        {
+          "id": "u33-l5-g2",
+          "prompt": "Cette histoire est très ___.",
+          "en": "This story is very boring.",
+          "answer": "ennuyeuse",
+          "options": [
+            "ennuyeuse",
+            "ennuyeux",
+            "ennuyé"
+          ],
+          "why": "u33-l5-n1"
+        },
+        {
+          "id": "u33-l5-g3",
+          "prompt": "C'est une ___ très drôle.",
+          "en": "It's a very funny comedy.",
+          "answer": "comédie",
+          "options": [
+            "comédie",
+            "comédien",
+            "comédies"
+          ],
+          "why": "u33-l5-n2"
+        },
+        {
+          "id": "u33-l5-g4",
+          "prompt": "Tu lis la ___ avant d'acheter le livre ?",
+          "en": "Do you read the review before buying the book?",
+          "answer": "critique",
+          "options": [
+            "critique",
+            "critiquer",
+            "critiques"
+          ],
+          "why": "u33-l5-n2"
+        },
+        {
+          "id": "u33-l5-g5",
+          "prompt": "Le film a des ___ français.",
+          "en": "The film has French subtitles.",
+          "answer": "sous-titres",
+          "options": [
+            "sous-titres",
+            "sous-titre",
+            "bandes-annonces"
+          ],
+          "why": "u33-l5-n2"
+        },
+        {
+          "id": "u33-l5-g6",
+          "prompt": "Le ___ de ce film est très drôle.",
+          "en": "The character in this film is very funny.",
+          "answer": "personnage",
+          "options": [
+            "personnage",
+            "personnages",
+            "personne"
+          ],
+          "why": "u33-l5-n2"
+        },
+        {
+          "id": "u33-l5-g7",
+          "prompt": "La ___ commence à vingt heures.",
+          "en": "The screening starts at 8 pm.",
+          "answer": "séance",
+          "options": [
+            "séance",
+            "salle",
+            "soirée"
+          ],
+          "why": "u33-l5-n2"
+        },
+        {
+          "id": "u33-l5-g8",
+          "prompt": "Je te ___ ce film, il est génial.",
+          "en": "I recommend this film to you, it's brilliant.",
+          "answer": "recommande",
+          "options": [
+            "recommande",
+            "recommandes",
+            "recommander"
+          ],
+          "why": "u33-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u33-l5-v1",
+          "kind": "scale",
+          "title": "From rubbish to brilliant",
+          "caption": "Opinion words from the weakest to the strongest. Read from left to right.",
+          "from": "nul (rubbish)",
+          "to": "génial (brilliant)",
+          "items": [
+            {
+              "fr": "nul",
+              "en": "rubbish"
+            },
+            {
+              "fr": "ennuyeux",
+              "en": "boring"
+            },
+            {
+              "fr": "pas mal",
+              "en": "not bad"
+            },
+            {
+              "fr": "intéressant",
+              "en": "interesting"
+            },
+            {
+              "fr": "passionnant",
+              "en": "gripping"
+            },
+            {
+              "fr": "génial",
+              "en": "brilliant"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u33-l5-r1",
+          "kind": "dialogue",
+          "title": "Léa and Hugo leave the cinema",
+          "source": "Written for the course",
+          "intro": "Léa and Hugo have just seen a film together. They don't agree about it, and Hugo has a book to recommend.",
+          "lines": [
+            {
+              "who": "Léa",
+              "fr": "Alors, qu'est-ce que tu penses du film ?",
+              "en": "So, what do you think of the film?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "À mon avis, c'est nul. Le scénario est ennuyeux.",
+              "en": "In my opinion, it's rubbish. The script is boring."
+            },
+            {
+              "who": "Léa",
+              "fr": "Quoi ? Je trouve que c'est un film passionnant !",
+              "en": "What? I find it a gripping film!"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Pas d'accord. La fin est décevante.",
+              "en": "I don't agree. The ending is disappointing."
+            },
+            {
+              "who": "Léa",
+              "fr": "D'accord, la fin est décevante, mais le personnage est très drôle.",
+              "en": "All right, the ending is disappointing, but the character is very funny."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je trouve qu'il n'est pas drôle du tout.",
+              "en": "I find that he isn't funny at all."
+            },
+            {
+              "who": "Léa",
+              "fr": "Tu n'as pas aimé la musique ?",
+              "en": "Didn't you like the music?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Si, la musique est belle. Mais l'histoire est trop courte.",
+              "en": "Yes, the music is beautiful. But the story is too short."
+            },
+            {
+              "who": "Léa",
+              "fr": "Moi, je trouve que l'histoire est émouvante.",
+              "en": "I find the story moving."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Émouvante ? Non, pas du tout. Moi, je trouve ça ennuyeux.",
+              "en": "Moving? No, not at all. I find it boring."
+            },
+            {
+              "who": "Léa",
+              "fr": "Bon, on n'est pas d'accord. C'est la vie !",
+              "en": "Well, we don't agree. That's life!"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui. Mais je te recommande le livre, il est génial.",
+              "en": "Yes. But I recommend the book to you, it's brilliant."
+            },
+            {
+              "who": "Léa",
+              "fr": "D'accord, je vais le lire !",
+              "en": "OK, I'll read it!"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Tu vas adorer le livre, je pense.",
+              "en": "I think you're going to love the book."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does Hugo think of the film?",
+              "options": [
+                "It is boring and the ending is disappointing.",
+                "It is gripping and very moving.",
+                "It is a scary film for children."
+              ],
+              "answer": "It is boring and the ending is disappointing."
+            },
+            {
+              "q": "What do Léa and Hugo agree about?",
+              "options": [
+                "The ending is disappointing.",
+                "The music is bad.",
+                "The book is boring."
+              ],
+              "answer": "The ending is disappointing."
+            },
+            {
+              "q": "What does Hugo suggest at the end?",
+              "options": [
+                "Reading the book.",
+                "Watching the film again.",
+                "Going to another cinema."
+              ],
+              "answer": "Reading the book."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

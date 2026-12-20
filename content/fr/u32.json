@@ -803,6 +803,464 @@
           "why": "u32-l4-n2"
         }
       ]
+    },
+    {
+      "id": "u32-l5",
+      "title": "More words: holidays and celebrations",
+      "goal": "You can name French holidays, say what people do on them, and wish someone well.",
+      "notes": [
+        {
+          "id": "u32-l5-n1",
+          "title": "Wishing and celebrating: souhaiter and fêter",
+          "body": "*Souhaiter* means to wish, and *fêter* means to celebrate. Both are regular **-er** verbs, so they follow the usual pattern: *je souhaite*, *nous fêtons*, *ils fêtent*. You do not need *à* before a wish, you just say what you wish someone.",
+          "examples": [
+            {
+              "fr": "Je souhaite une bonne année à mes amis.",
+              "en": "I wish my friends a happy new year."
+            },
+            {
+              "fr": "Nous fêtons Noël en famille.",
+              "en": "We celebrate Christmas as a family."
+            },
+            {
+              "fr": "Ils fêtent l'anniversaire de Léa.",
+              "en": "They are celebrating Léa's birthday."
+            }
+          ]
+        },
+        {
+          "id": "u32-l5-n2",
+          "title": "Every noun has an article, and adjectives agree",
+          "body": "Each holiday noun has its article: **le** or **un** for masculine, **la** or **une** for feminine. Words like *traditionnel* change their ending to match: *une chanson traditionnelle*, with the feminine *-elle* ending.",
+          "examples": [
+            {
+              "fr": "un jour férié, le drapeau, du muguet",
+              "en": "a public holiday, the flag, some lily of the valley (all masculine)"
+            },
+            {
+              "fr": "une fève, la crêpe, la galette des rois",
+              "en": "a bean charm, the pancake, the king cake (feminine)"
+            },
+            {
+              "fr": "une chanson traditionnelle",
+              "en": "a traditional song (the adjective agrees with a feminine noun)"
+            }
+          ]
+        },
+        {
+          "id": "u32-l5-n3",
+          "title": "Pâques and Noël have no article after à",
+          "body": "After *à*, the names of the big holidays are used without an article: *à Pâques* (at Easter), *à Noël* (at Christmas). Do not say *à la Pâques*. For the date of a holiday, use *le* with the day and month: *le 14 juillet*.",
+          "examples": [
+            {
+              "fr": "À Pâques, il y a des œufs en chocolat.",
+              "en": "At Easter, there are chocolate eggs."
+            },
+            {
+              "fr": "À Noël, Basile fait une bûche au chocolat.",
+              "en": "At Christmas, Basile makes a chocolate log cake."
+            },
+            {
+              "fr": "Le 14 juillet, il y a un défilé.",
+              "en": "On 14 July, there is a parade."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u32-l5-w1",
+          "fr": "le jour férié",
+          "en": "public holiday",
+          "tip": "A day off by law. Shops are often closed."
+        },
+        {
+          "id": "u32-l5-w2",
+          "fr": "la fête nationale",
+          "en": "national holiday",
+          "tip": "In France, 14 July is la fête nationale."
+        },
+        {
+          "id": "u32-l5-w3",
+          "fr": "le feu d'artifice",
+          "en": "fireworks",
+          "tip": "Plural: les feux d'artifice."
+        },
+        {
+          "id": "u32-l5-w4",
+          "fr": "le défilé",
+          "en": "parade, procession",
+          "tip": "People walk or march in the street."
+        },
+        {
+          "id": "u32-l5-w5",
+          "fr": "le réveillon",
+          "en": "the big dinner on Christmas Eve or New Year's Eve",
+          "tip": "A late family meal."
+        },
+        {
+          "id": "u32-l5-w6",
+          "fr": "Pâques",
+          "en": "Easter",
+          "tip": "No article: à Pâques."
+        },
+        {
+          "id": "u32-l5-w7",
+          "fr": "la galette des rois",
+          "en": "king cake, eaten on 6 January",
+          "tip": "A flat cake with a hidden fève."
+        },
+        {
+          "id": "u32-l5-w8",
+          "fr": "souhaiter",
+          "en": "to wish",
+          "tip": "souhaiter une bonne année: to wish a happy new year."
+        },
+        {
+          "id": "u32-l5-w9",
+          "fr": "fêter",
+          "en": "to celebrate",
+          "tip": "Regular -er verb: nous fêtons."
+        },
+        {
+          "id": "u32-l5-w10",
+          "fr": "le sapin",
+          "en": "Christmas tree, fir tree"
+        },
+        {
+          "id": "u32-l5-w11",
+          "fr": "la crêpe",
+          "en": "pancake, crêpe",
+          "tip": "A thin French pancake."
+        },
+        {
+          "id": "u32-l5-w12",
+          "fr": "le muguet",
+          "en": "lily of the valley",
+          "tip": "Given on 1 May for good luck."
+        },
+        {
+          "id": "u32-l5-w13",
+          "fr": "le drapeau",
+          "en": "flag",
+          "tip": "Plural: les drapeaux."
+        },
+        {
+          "id": "u32-l5-w14",
+          "fr": "la bûche",
+          "en": "log, Yule log cake",
+          "tip": "La bûche de Noël is a chocolate roll cake."
+        },
+        {
+          "id": "u32-l5-w15",
+          "fr": "un vœu",
+          "en": "a wish",
+          "tip": "Faire un vœu: to make a wish."
+        },
+        {
+          "id": "u32-l5-w16",
+          "fr": "la fève",
+          "en": "bean, the small charm hidden in the galette"
+        },
+        {
+          "id": "u32-l5-w17",
+          "fr": "le roi",
+          "en": "king",
+          "tip": "The person who finds the fève is king for the day."
+        },
+        {
+          "id": "u32-l5-w18",
+          "fr": "le couplet",
+          "en": "verse (of a song)"
+        },
+        {
+          "id": "u32-l5-w19",
+          "fr": "le refrain",
+          "en": "chorus (of a song)"
+        },
+        {
+          "id": "u32-l5-w20",
+          "fr": "traditionnel(le)",
+          "en": "traditional",
+          "tip": "une chanson traditionnelle, une fête traditionnelle."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u32-l5-s1",
+          "fr": "En France, le 14 juillet est la fête nationale.",
+          "en": "In France, 14 July is the national holiday.",
+          "note": "u32-l5-n2"
+        },
+        {
+          "id": "u32-l5-s2",
+          "fr": "Le 14 juillet, il y a un défilé dans la ville.",
+          "en": "On 14 July, there is a parade in the town.",
+          "note": "u32-l5-n3"
+        },
+        {
+          "id": "u32-l5-s3",
+          "fr": "Le soir, on regarde le feu d'artifice.",
+          "en": "In the evening, we watch the fireworks."
+        },
+        {
+          "id": "u32-l5-s4",
+          "fr": "À Noël, Basile fait une bûche au chocolat.",
+          "en": "At Christmas, Basile makes a chocolate log cake.",
+          "note": "u32-l5-n3"
+        },
+        {
+          "id": "u32-l5-s5",
+          "fr": "Notre sapin est dans la maison.",
+          "en": "Our Christmas tree is in the house."
+        },
+        {
+          "id": "u32-l5-s6",
+          "fr": "Le 25 décembre est un jour férié.",
+          "en": "25 December is a public holiday.",
+          "note": "u32-l5-n2"
+        },
+        {
+          "id": "u32-l5-s7",
+          "fr": "Le réveillon est le dîner du 24 décembre.",
+          "en": "The réveillon is the dinner on 24 December."
+        },
+        {
+          "id": "u32-l5-s8",
+          "fr": "À Pâques, il y a des œufs en chocolat.",
+          "en": "At Easter, there are chocolate eggs.",
+          "note": "u32-l5-n3"
+        },
+        {
+          "id": "u32-l5-s9",
+          "fr": "Le 1er mai, on offre du muguet.",
+          "en": "On 1 May, people give lily of the valley."
+        },
+        {
+          "id": "u32-l5-s10",
+          "fr": "Je souhaite une bonne année à mes amis.",
+          "en": "I wish my friends a happy new year.",
+          "note": "u32-l5-n1"
+        },
+        {
+          "id": "u32-l5-s11",
+          "fr": "Nous fêtons Noël en famille.",
+          "en": "We celebrate Christmas as a family.",
+          "note": "u32-l5-n1"
+        },
+        {
+          "id": "u32-l5-s12",
+          "fr": "Dans la galette des rois, il y a une fève.",
+          "en": "In the king cake, there is a bean.",
+          "note": "u32-l5-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u32-l5-g1",
+          "prompt": "Le 25 décembre est un ___ férié.",
+          "en": "25 December is a public holiday.",
+          "answer": "jour",
+          "options": [
+            "jour",
+            "jours",
+            "journée"
+          ],
+          "why": "u32-l5-n2"
+        },
+        {
+          "id": "u32-l5-g2",
+          "prompt": "À ___, il y a des œufs en chocolat.",
+          "en": "At Easter, there are chocolate eggs.",
+          "answer": "Pâques",
+          "options": [
+            "Pâques",
+            "Pâque",
+            "Pâte"
+          ],
+          "why": "u32-l5-n3"
+        },
+        {
+          "id": "u32-l5-g3",
+          "prompt": "Dans la galette des rois, il y a une ___.",
+          "en": "There is a bean in the king cake.",
+          "answer": "fève",
+          "options": [
+            "fève",
+            "fèves",
+            "fête"
+          ],
+          "why": "u32-l5-n2"
+        },
+        {
+          "id": "u32-l5-g4",
+          "prompt": "Le 1er mai, on offre du ___.",
+          "en": "On 1 May, people give lily of the valley.",
+          "answer": "muguet",
+          "options": [
+            "muguet",
+            "muguets",
+            "muguette"
+          ],
+          "why": "u32-l5-n2"
+        },
+        {
+          "id": "u32-l5-g5",
+          "prompt": "Je ___ une bonne année à mes amis.",
+          "en": "I wish my friends a happy new year.",
+          "answer": "souhaite",
+          "options": [
+            "souhaite",
+            "souhaiter",
+            "souhaites"
+          ],
+          "why": "u32-l5-n1"
+        },
+        {
+          "id": "u32-l5-g6",
+          "prompt": "Nous ___ Noël en famille.",
+          "en": "We celebrate Christmas as a family.",
+          "answer": "fêtons",
+          "options": [
+            "fêtons",
+            "fêtent",
+            "fêtez"
+          ],
+          "why": "u32-l5-n1"
+        },
+        {
+          "id": "u32-l5-g7",
+          "prompt": "Le 14 juillet, il y a un ___ dans la rue.",
+          "en": "On 14 July, there is a parade in the street.",
+          "answer": "défilé",
+          "options": [
+            "défilé",
+            "défiler",
+            "défilés"
+          ],
+          "why": "u32-l5-n2"
+        },
+        {
+          "id": "u32-l5-g8",
+          "prompt": "C'est une chanson ___.",
+          "en": "It is a traditional song.",
+          "answer": "traditionnelle",
+          "options": [
+            "traditionnelle",
+            "traditionnel",
+            "traditionnels"
+          ],
+          "why": "u32-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u32-l5-v1",
+          "kind": "timeline",
+          "title": "The French holiday year",
+          "caption": "Some public holidays and celebrations, in date order.",
+          "points": [
+            {
+              "label": "1 January",
+              "fr": "Le 1er janvier, on souhaite une bonne année.",
+              "en": "1 January: people wish each other a happy new year."
+            },
+            {
+              "label": "6 January",
+              "fr": "Le 6 janvier, on mange la galette des rois.",
+              "en": "6 January: everyone eats the galette des rois."
+            },
+            {
+              "label": "Easter",
+              "fr": "À Pâques, il y a des œufs en chocolat.",
+              "en": "Easter: there are chocolate eggs."
+            },
+            {
+              "label": "1 May",
+              "fr": "Le 1er mai, on offre du muguet.",
+              "en": "1 May: people give lily of the valley."
+            },
+            {
+              "label": "14 July",
+              "fr": "Le 14 juillet, il y a un défilé et un feu d'artifice.",
+              "en": "14 July: a parade and fireworks."
+            },
+            {
+              "label": "25 December",
+              "fr": "Le 25 décembre, on fête Noël avec le sapin.",
+              "en": "25 December: Christmas, with the tree."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u32-l5-r1",
+          "kind": "song",
+          "title": "À la claire fontaine",
+          "source": "Traditional French song",
+          "intro": "One of the oldest French songs, sung in France and in Québec. The first verse is about a walk and a swim, and the chorus is a promise of love. Read it aloud.",
+          "lines": [
+            {
+              "fr": "À la claire fontaine,",
+              "en": "By the clear fountain,"
+            },
+            {
+              "fr": "M'en allant promener,",
+              "en": "As I went out for a walk,"
+            },
+            {
+              "fr": "J'ai trouvé l'eau si belle",
+              "en": "I found the water so beautiful"
+            },
+            {
+              "fr": "Que je m'y suis baigné.",
+              "en": "That I bathed in it."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Il y a longtemps que je t'aime,",
+              "en": "I have loved you for a long time,"
+            },
+            {
+              "fr": "Jamais je ne t'oublierai.",
+              "en": "I will never forget you."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does the singer find in the fountain?",
+              "options": [
+                "Clear, beautiful water",
+                "Fish",
+                "Flowers"
+              ],
+              "answer": "Clear, beautiful water"
+            },
+            {
+              "q": "What does the singer do in the water?",
+              "options": [
+                "Bathes",
+                "Sings",
+                "Eats"
+              ],
+              "answer": "Bathes"
+            },
+            {
+              "q": "What does the chorus say?",
+              "options": [
+                "I have loved you for a long time, and I will never forget you.",
+                "I am going home today.",
+                "The fountain is empty."
+              ],
+              "answer": "I have loved you for a long time, and I will never forget you."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -838,6 +838,477 @@
           "why": "u31-l4-n1"
         }
       ]
+    },
+    {
+      "id": "u31-l5",
+      "title": "More words: Describing people and places",
+      "goal": "Describe what someone is like and how they look, and say where a person comes from, with the words of character and appearance.",
+      "notes": [
+        {
+          "id": "u31-l5-n1",
+          "title": "Adjectives for people: the -eux and -e endings",
+          "body": "Adjectives agree with the person. Most add **-e** for a woman: *poli* becomes *polie*, *patient* becomes *patiente*. Adjectives ending in **-eux** change to **-euse** for a woman: *généreux* becomes *généreuse*. Words that already end in **-e**, like *timide*, *drôle* and *honnête*, do not change at all. *Célèbre* is the same for a man and a woman.",
+          "examples": [
+            {
+              "fr": "Mon frère est généreux. Ma sœur est généreuse.",
+              "en": "My brother is generous. My sister is generous."
+            },
+            {
+              "fr": "Il est timide. Elle est timide aussi.",
+              "en": "He is shy. She is shy too."
+            },
+            {
+              "fr": "Paris est une ville célèbre.",
+              "en": "Paris is a famous city."
+            }
+          ]
+        },
+        {
+          "id": "u31-l5-n2",
+          "title": "Avoir for looks, être for character",
+          "body": "For hair, a beard or other looks, use **avoir**: *il a une barbe*. For character and mood, use **être**: *elle est timide*. The word for hair is always plural in French, **les cheveux**, so the adjective after it takes the plural too: *les cheveux frisés*, not *frisé*.",
+          "examples": [
+            {
+              "fr": "Léa a les cheveux frisés.",
+              "en": "Léa has curly hair."
+            },
+            {
+              "fr": "Mon grand-père a une barbe blanche.",
+              "en": "My grandfather has a white beard."
+            },
+            {
+              "fr": "Elle est timide, mais elle est très gentille.",
+              "en": "She is shy, but she is very kind."
+            }
+          ]
+        },
+        {
+          "id": "u31-l5-n3",
+          "title": "Ma ville natale: the town where you were born",
+          "body": "**La ville natale** is the town where a person was born, (you also hear *mon pays natal*, my home country). To say where someone was born, you can also use **où** with a town: *la ville où je suis né* (a man speaking). A place that many people know is **célèbre**.",
+          "examples": [
+            {
+              "fr": "Ma ville natale est petite et calme.",
+              "en": "My hometown is small and quiet."
+            },
+            {
+              "fr": "C'est la ville où je suis né.",
+              "en": "It is the town where I was born. (a man speaking)"
+            },
+            {
+              "fr": "Basile parle souvent de sa ville natale.",
+              "en": "Basile often talks about his hometown."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u31-l5-w1",
+          "fr": "la ville natale",
+          "en": "hometown (the town where you were born)",
+          "tip": "Ma ville natale = my hometown. Natale is feminine, like ville."
+        },
+        {
+          "id": "u31-l5-w2",
+          "fr": "célèbre",
+          "en": "famous",
+          "tip": "The same for a man or a woman: une ville célèbre."
+        },
+        {
+          "id": "u31-l5-w3",
+          "fr": "le caractère",
+          "en": "character, temperament",
+          "tip": "Il a bon caractère = he has a good temper."
+        },
+        {
+          "id": "u31-l5-w4",
+          "fr": "la personnalité",
+          "en": "personality",
+          "tip": "Sounds like 'pair-so-na-lee-tay'. Une forte personnalité = a strong personality."
+        },
+        {
+          "id": "u31-l5-w5",
+          "fr": "généreux(se)",
+          "en": "generous",
+          "tip": "Il donne beaucoup : il est généreux = he gives a lot."
+        },
+        {
+          "id": "u31-l5-w6",
+          "fr": "curieux(se)",
+          "en": "curious, nosy",
+          "tip": "Un enfant curieux = a curious child."
+        },
+        {
+          "id": "u31-l5-w7",
+          "fr": "sérieux(se)",
+          "en": "serious, reliable",
+          "tip": "Il est très sérieux = he is very serious. Sounds like 'say-ree-uh'."
+        },
+        {
+          "id": "u31-l5-w8",
+          "fr": "drôle",
+          "en": "funny",
+          "tip": "The same for a man or a woman: il est drôle, elle est drôle."
+        },
+        {
+          "id": "u31-l5-w9",
+          "fr": "timide",
+          "en": "shy",
+          "tip": "The same for a man or a woman. Sounds like 'tee-meed'."
+        },
+        {
+          "id": "u31-l5-w10",
+          "fr": "les cheveux",
+          "en": "hair",
+          "tip": "Always plural: les cheveux courts = short hair."
+        },
+        {
+          "id": "u31-l5-w11",
+          "fr": "frisé(e)",
+          "en": "curly",
+          "tip": "Les cheveux frisés = curly hair. Sounds like 'free-zay'."
+        },
+        {
+          "id": "u31-l5-w12",
+          "fr": "la barbe",
+          "en": "beard",
+          "tip": "Il a une barbe = he has a beard."
+        },
+        {
+          "id": "u31-l5-w13",
+          "fr": "mince",
+          "en": "slim, thin",
+          "tip": "The same for a man or a woman: une personne mince."
+        },
+        {
+          "id": "u31-l5-w14",
+          "fr": "bavard(e)",
+          "en": "chatty, talkative",
+          "tip": "Une voisine bavarde = a chatty neighbour."
+        },
+        {
+          "id": "u31-l5-w15",
+          "fr": "poli(e)",
+          "en": "polite",
+          "tip": "Il est poli, elle est polie = he is polite, she is polite."
+        },
+        {
+          "id": "u31-l5-w16",
+          "fr": "patient(e)",
+          "en": "patient",
+          "tip": "Être patient = to be patient. Sounds like 'pa-see-on'."
+        },
+        {
+          "id": "u31-l5-w17",
+          "fr": "honnête",
+          "en": "honest",
+          "tip": "The same for a man or a woman. Sounds like 'o-net'."
+        },
+        {
+          "id": "u31-l5-w18",
+          "fr": "paresseux(se)",
+          "en": "lazy",
+          "tip": "Un chat paresseux = a lazy cat."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u31-l5-s1",
+          "fr": "Ma ville natale est petite et calme.",
+          "en": "My hometown is small and quiet.",
+          "note": "u31-l5-n3"
+        },
+        {
+          "id": "u31-l5-s2",
+          "fr": "Mon voisin est très généreux.",
+          "en": "My neighbour is very generous.",
+          "note": "u31-l5-n1"
+        },
+        {
+          "id": "u31-l5-s3",
+          "fr": "Ma sœur est curieuse et drôle.",
+          "en": "My sister is curious and funny.",
+          "note": "u31-l5-n1"
+        },
+        {
+          "id": "u31-l5-s4",
+          "fr": "Le professeur est sérieux et patient.",
+          "en": "The teacher is serious and patient.",
+          "note": "u31-l5-n1"
+        },
+        {
+          "id": "u31-l5-s5",
+          "fr": "Léa a les cheveux frisés.",
+          "en": "Léa has curly hair.",
+          "note": "u31-l5-n2"
+        },
+        {
+          "id": "u31-l5-s6",
+          "fr": "Mon grand-père a une barbe blanche.",
+          "en": "My grandfather has a white beard.",
+          "note": "u31-l5-n2"
+        },
+        {
+          "id": "u31-l5-s7",
+          "fr": "Ce chat est paresseux, mais il est gentil.",
+          "en": "This cat is lazy, but it is kind.",
+          "note": "u31-l5-n1"
+        },
+        {
+          "id": "u31-l5-s8",
+          "fr": "Ma voisine est bavarde, mais elle est honnête.",
+          "en": "My neighbour is chatty, but she is honest.",
+          "note": "u31-l5-n1"
+        },
+        {
+          "id": "u31-l5-s9",
+          "fr": "Il est timide, mais il est très poli.",
+          "en": "He is shy, but he is very polite.",
+          "note": "u31-l5-n1"
+        },
+        {
+          "id": "u31-l5-s10",
+          "fr": "Mon cousin est mince et grand.",
+          "en": "My cousin is slim and tall."
+        },
+        {
+          "id": "u31-l5-s11",
+          "fr": "Paris est une ville célèbre.",
+          "en": "Paris is a famous city.",
+          "note": "u31-l5-n1"
+        },
+        {
+          "id": "u31-l5-s12",
+          "fr": "Le village où j'habite est calme.",
+          "en": "The village where I live is quiet.",
+          "note": "u31-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u31-l5-g1",
+          "prompt": "Mon voisin est très ___.",
+          "en": "My neighbour is very generous.",
+          "answer": "généreux",
+          "options": [
+            "généreux",
+            "généreuse",
+            "généreusement"
+          ],
+          "why": "u31-l5-n1"
+        },
+        {
+          "id": "u31-l5-g2",
+          "prompt": "Ma sœur est très ___.",
+          "en": "My sister is very generous.",
+          "answer": "généreuse",
+          "options": [
+            "généreuse",
+            "généreux",
+            "généreusement"
+          ],
+          "why": "u31-l5-n1"
+        },
+        {
+          "id": "u31-l5-g3",
+          "prompt": "Léa a les cheveux ___.",
+          "en": "Léa has curly hair.",
+          "answer": "frisés",
+          "options": [
+            "frisés",
+            "frisé",
+            "frisées"
+          ],
+          "why": "u31-l5-n2"
+        },
+        {
+          "id": "u31-l5-g4",
+          "prompt": "Mon grand-père ___ une barbe blanche.",
+          "en": "My grandfather has a white beard.",
+          "answer": "a",
+          "options": [
+            "a",
+            "est",
+            "fait"
+          ],
+          "why": "u31-l5-n2"
+        },
+        {
+          "id": "u31-l5-g5",
+          "prompt": "Le chat est très ___.",
+          "en": "The cat is very lazy.",
+          "answer": "paresseux",
+          "options": [
+            "paresseux",
+            "paresseuse",
+            "paresseusement"
+          ],
+          "why": "u31-l5-n1"
+        },
+        {
+          "id": "u31-l5-g6",
+          "prompt": "Ma ___ natale est petite et calme.",
+          "en": "My hometown is small and quiet.",
+          "answer": "ville",
+          "options": [
+            "ville",
+            "village",
+            "pays"
+          ],
+          "why": "u31-l5-n3"
+        },
+        {
+          "id": "u31-l5-g7",
+          "prompt": "Le professeur est ___ et patient.",
+          "en": "The teacher is serious and patient.",
+          "answer": "sérieux",
+          "options": [
+            "sérieux",
+            "sérieuse",
+            "sérieusement"
+          ],
+          "why": "u31-l5-n1"
+        },
+        {
+          "id": "u31-l5-g8",
+          "prompt": "Paris est une ville ___.",
+          "en": "Paris is a famous city.",
+          "answer": "célèbre",
+          "options": [
+            "célèbre",
+            "célébrité",
+            "célèbres"
+          ],
+          "why": "u31-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u31-l5-v1",
+          "kind": "table",
+          "title": "qui, que or où?",
+          "caption": "Look at the word after it. If it is a person or thing doing the action, use qui. If the action is done to it, use que. If it is a place or a time, use où.",
+          "head": [
+            "Word",
+            "Use it when",
+            "Example"
+          ],
+          "rows": [
+            [
+              "qui",
+              "the next part is the one doing the action",
+              "Le chien qui court est à Léa."
+            ],
+            [
+              "que",
+              "the next part has the thing the action is done to",
+              "La chanson que tu aimes est belle."
+            ],
+            [
+              "où",
+              "it is a place or a time",
+              "Le village où j'habite est calme."
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u31-l5-r1",
+          "kind": "story",
+          "title": "My grandmother's house",
+          "source": "Written for the course",
+          "intro": "Léa remembers the summers she spent at her grandmother's house in the countryside.",
+          "lines": [
+            {
+              "fr": "Quand j'étais petite, je passais tous les étés chez ma grand-mère.",
+              "en": "When I was little, I spent every summer at my grandmother's."
+            },
+            {
+              "fr": "Sa maison était à la campagne, dans un village où il y avait une boulangerie.",
+              "en": "Her house was in the countryside, in a village where there was a bakery."
+            },
+            {
+              "fr": "C'était une grande maison blanche avec un jardin plein de fleurs.",
+              "en": "It was a big white house with a garden full of flowers."
+            },
+            {
+              "fr": "Devant la porte, il y avait un arbre que j'aimais beaucoup.",
+              "en": "In front of the door, there was a tree that I loved very much."
+            },
+            {
+              "fr": "Le matin, ma grand-mère préparait le café dans la cuisine, la pièce où on parlait le plus.",
+              "en": "In the morning, my grandmother made coffee in the kitchen, the room where people talked the most."
+            },
+            {
+              "fr": "Elle avait un chien qui courait dans le jardin et qui s'appelait Pompon.",
+              "en": "She had a dog that ran in the garden and was called Pompon."
+            },
+            {
+              "fr": "Après le déjeuner, nous allions au grenier. Le grenier, c'était la pièce que j'aimais le plus.",
+              "en": "After lunch, we went up to the attic. The attic was the room I loved most."
+            },
+            {
+              "fr": "Il y avait de vieux livres, des jouets et des photos de mon grand-père.",
+              "en": "There were old books, toys and photos of my grandfather."
+            },
+            {
+              "fr": "Je passais souvent du temps près de la petite fenêtre qui était toujours ouverte.",
+              "en": "I often spent time near the little window that was always open."
+            },
+            {
+              "fr": "Le soir, on mangeait dans le jardin, sous le grand arbre.",
+              "en": "In the evening, we ate in the garden, under the big tree."
+            },
+            {
+              "fr": "Ma grand-mère me chantait des chansons, et moi, je l'écoutais.",
+              "en": "My grandmother sang songs to me, and I listened to her."
+            },
+            {
+              "fr": "Un soir d'été, il faisait très chaud, et nous avons mangé des cerises.",
+              "en": "One summer evening it was very hot, and we ate cherries."
+            },
+            {
+              "fr": "Aujourd'hui, la maison n'est plus à ma grand-mère, mais je me souviens de tout.",
+              "en": "Today the house is no longer my grandmother's, but I remember everything."
+            },
+            {
+              "fr": "C'est mon plus beau souvenir.",
+              "en": "It is my most beautiful memory."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where was the grandmother's house?",
+              "options": [
+                "In a big city",
+                "In the countryside",
+                "By the sea"
+              ],
+              "answer": "In the countryside"
+            },
+            {
+              "q": "What was in the attic?",
+              "options": [
+                "Old books, toys and photos",
+                "Bicycles and cars",
+                "Cherries and bread"
+              ],
+              "answer": "Old books, toys and photos"
+            },
+            {
+              "q": "What did they eat one summer evening?",
+              "options": [
+                "Cherries",
+                "Soup",
+                "A chocolate cake"
+              ],
+              "answer": "Cherries"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
