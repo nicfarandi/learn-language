@@ -790,6 +790,412 @@
           "why": "u07-l4-n1"
         }
       ]
+    },
+    {
+      "id": "u07-l5",
+      "title": "More words: everyday verbs",
+      "goal": "Say what you sing, dance, draw and cook, and how you move, with regular -er verbs.",
+      "notes": [
+        {
+          "id": "u07-l5-n1",
+          "title": "The same pattern, new verbs",
+          "body": "These verbs follow the **parler** pattern. Drop **-er** to get the stem (*chant-*, *dans-*), then add the ending: **je chante**, **tu danses**, **il / elle dessine**, **ils / elles sautent**. The noun **le dessin** (drawing) comes from the same root as **dessiner**.",
+          "examples": [
+            {
+              "fr": "Je chante bien.",
+              "en": "I sing well."
+            },
+            {
+              "fr": "Tu danses ici ?",
+              "en": "Do you dance here?"
+            },
+            {
+              "fr": "Elles dessinent ici.",
+              "en": "They draw here. (women)"
+            }
+          ]
+        },
+        {
+          "id": "u07-l5-n2",
+          "title": "No small word after the verb",
+          "body": "Many French verbs take the thing straight after them. English often needs a small word such as *to*, *at* or *for*. French does not: you say *je pousse la porte* (I push the door) and *elle salue Paul* (she greets Paul), with no word between. Put the article before the thing: **le**, **la** or **les**.",
+          "examples": [
+            {
+              "fr": "Je pousse la porte.",
+              "en": "I push the door."
+            },
+            {
+              "fr": "Tu tires le tapis ?",
+              "en": "Are you pulling the rug?"
+            },
+            {
+              "fr": "Elle salue Paul.",
+              "en": "She greets Paul."
+            }
+          ]
+        },
+        {
+          "id": "u07-l5-n3",
+          "title": "Not, and how you do it",
+          "body": "Put **ne … pas** around the verb to say no: *je ne danse pas*. Adverbs such as **vite** (quickly), **doucement** (gently) and **partout** (everywhere) come straight after the verb, like the English words in *speak quickly*.",
+          "examples": [
+            {
+              "fr": "Je ne danse pas.",
+              "en": "I don't dance."
+            },
+            {
+              "fr": "Tu parles vite.",
+              "en": "You speak quickly."
+            },
+            {
+              "fr": "Je chante partout.",
+              "en": "I sing everywhere."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u07-l5-w1",
+          "fr": "chanter",
+          "en": "to sing",
+          "tip": "Regular -er verb. Drop -er to get chant-."
+        },
+        {
+          "id": "u07-l5-w2",
+          "fr": "danser",
+          "en": "to dance"
+        },
+        {
+          "id": "u07-l5-w3",
+          "fr": "dessiner",
+          "en": "to draw"
+        },
+        {
+          "id": "u07-l5-w4",
+          "fr": "cuisiner",
+          "en": "to cook"
+        },
+        {
+          "id": "u07-l5-w5",
+          "fr": "sauter",
+          "en": "to jump"
+        },
+        {
+          "id": "u07-l5-w6",
+          "fr": "pousser",
+          "en": "to push"
+        },
+        {
+          "id": "u07-l5-w7",
+          "fr": "tirer",
+          "en": "to pull"
+        },
+        {
+          "id": "u07-l5-w8",
+          "fr": "réparer",
+          "en": "to repair"
+        },
+        {
+          "id": "u07-l5-w9",
+          "fr": "saluer",
+          "en": "to greet (say hello to)"
+        },
+        {
+          "id": "u07-l5-w10",
+          "fr": "glisser",
+          "en": "to slide"
+        },
+        {
+          "id": "u07-l5-w11",
+          "fr": "le tapis",
+          "en": "rug, mat"
+        },
+        {
+          "id": "u07-l5-w12",
+          "fr": "le dessin",
+          "en": "drawing",
+          "tip": "Same root as dessiner."
+        },
+        {
+          "id": "u07-l5-w13",
+          "fr": "vite",
+          "en": "quickly",
+          "tip": "Sounds like 'veet'."
+        },
+        {
+          "id": "u07-l5-w14",
+          "fr": "doucement",
+          "en": "gently, softly"
+        },
+        {
+          "id": "u07-l5-w15",
+          "fr": "partout",
+          "en": "everywhere"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u07-l5-s1",
+          "fr": "Je chante bien.",
+          "en": "I sing well.",
+          "note": "u07-l5-n1"
+        },
+        {
+          "id": "u07-l5-s2",
+          "fr": "Tu danses ici ?",
+          "en": "Do you dance here?",
+          "note": "u07-l5-n1"
+        },
+        {
+          "id": "u07-l5-s3",
+          "fr": "Léa dessine la porte.",
+          "en": "Léa draws the door.",
+          "note": "u07-l5-n1"
+        },
+        {
+          "id": "u07-l5-s4",
+          "fr": "Ils sautent très vite.",
+          "en": "They jump very quickly.",
+          "note": "u07-l5-n3"
+        },
+        {
+          "id": "u07-l5-s5",
+          "fr": "Je pousse la porte.",
+          "en": "I push the door.",
+          "note": "u07-l5-n2"
+        },
+        {
+          "id": "u07-l5-s6",
+          "fr": "Tu tires le tapis ?",
+          "en": "Are you pulling the rug?",
+          "note": "u07-l5-n2"
+        },
+        {
+          "id": "u07-l5-s7",
+          "fr": "Il répare la table.",
+          "en": "He repairs the table.",
+          "note": "u07-l5-n2"
+        },
+        {
+          "id": "u07-l5-s8",
+          "fr": "Elle salue Paul.",
+          "en": "She greets Paul.",
+          "note": "u07-l5-n2"
+        },
+        {
+          "id": "u07-l5-s9",
+          "fr": "Tu chantes doucement.",
+          "en": "You sing softly.",
+          "note": "u07-l5-n3"
+        },
+        {
+          "id": "u07-l5-s10",
+          "fr": "Je chante partout !",
+          "en": "I sing everywhere!",
+          "note": "u07-l5-n3"
+        },
+        {
+          "id": "u07-l5-s11",
+          "fr": "Le dessin est très bien.",
+          "en": "The drawing is very good.",
+          "note": "u07-l5-n1"
+        },
+        {
+          "id": "u07-l5-s12",
+          "fr": "Je ne danse pas.",
+          "en": "I don't dance.",
+          "note": "u07-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u07-l5-g1",
+          "prompt": "Je ___ bien.",
+          "en": "I sing well.",
+          "answer": "chante",
+          "options": [
+            "chante",
+            "chantes"
+          ],
+          "why": "u07-l5-n1"
+        },
+        {
+          "id": "u07-l5-g2",
+          "prompt": "Tu ___ ici ?",
+          "en": "Do you dance here?",
+          "answer": "danses",
+          "options": [
+            "danses",
+            "danse"
+          ],
+          "why": "u07-l5-n1"
+        },
+        {
+          "id": "u07-l5-g3",
+          "prompt": "Ils ___ la porte.",
+          "en": "They push the door.",
+          "answer": "poussent",
+          "options": [
+            "poussent",
+            "pousse"
+          ],
+          "why": "u07-l5-n2"
+        },
+        {
+          "id": "u07-l5-g4",
+          "prompt": "Elle ___ Paul.",
+          "en": "She greets Paul.",
+          "answer": "salue",
+          "options": [
+            "salue",
+            "saluer"
+          ],
+          "why": "u07-l5-n2"
+        },
+        {
+          "id": "u07-l5-g5",
+          "prompt": "Je ne ___ pas.",
+          "en": "I don't dance.",
+          "answer": "danse",
+          "options": [
+            "danse",
+            "danses"
+          ],
+          "why": "u07-l5-n3"
+        },
+        {
+          "id": "u07-l5-g6",
+          "prompt": "Le ___ est très bien.",
+          "en": "The drawing is very good.",
+          "answer": "dessin",
+          "options": [
+            "dessin",
+            "dessine"
+          ],
+          "why": "u07-l5-n1"
+        },
+        {
+          "id": "u07-l5-g7",
+          "prompt": "Nous ___ ici.",
+          "en": "We cook here.",
+          "answer": "cuisinons",
+          "options": [
+            "cuisinons",
+            "cuisinez"
+          ],
+          "why": "u07-l5-n1"
+        },
+        {
+          "id": "u07-l5-g8",
+          "prompt": "Ils ___ vite.",
+          "en": "They slide quickly.",
+          "answer": "glissent",
+          "options": [
+            "glissent",
+            "glisse"
+          ],
+          "why": "u07-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u07-l5-v1",
+          "kind": "table",
+          "title": "chanter (to sing): one pattern",
+          "caption": "Drop -er, then add the ending. The -ent is silent, so ils chantent sounds like il chante.",
+          "head": [
+            "Subject",
+            "chanter (to sing)"
+          ],
+          "rows": [
+            [
+              "je",
+              "chante"
+            ],
+            [
+              "tu",
+              "chantes"
+            ],
+            [
+              "il / elle",
+              "chante"
+            ],
+            [
+              "nous",
+              "chantons"
+            ],
+            [
+              "vous",
+              "chantez"
+            ],
+            [
+              "ils / elles",
+              "chantent"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u07-l5-r1",
+          "kind": "song",
+          "title": "Frère Jacques",
+          "source": "Traditional French song",
+          "intro": "A traditional song that French children learn young. Brother Jacques is still asleep, and the bells call him to the morning service. Sing it slowly at first, then faster.",
+          "lines": [
+            {
+              "fr": "Frère Jacques, frère Jacques,",
+              "en": "Brother Jacques, brother Jacques,"
+            },
+            {
+              "fr": "Dormez-vous ? Dormez-vous ?",
+              "en": "Are you sleeping? Are you sleeping?"
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Sonnez les matines, sonnez les matines,",
+              "en": "Ring the morning bells, ring the morning bells,"
+            },
+            {
+              "fr": "Ding, daing, dong. Ding, daing, dong.",
+              "en": "Ding, daing, dong. Ding, daing, dong."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is the song asking Brother Jacques?",
+              "options": [
+                "Are you sleeping?",
+                "Are you hungry?",
+                "Where do you live?"
+              ],
+              "answer": "Are you sleeping?"
+            },
+            {
+              "q": "What should he ring?",
+              "options": [
+                "The morning bells",
+                "The door",
+                "A phone"
+              ],
+              "answer": "The morning bells"
+            },
+            {
+              "q": "What does \"ding, daing, dong\" imitate?",
+              "options": [
+                "The sound of bells",
+                "A cat's voice",
+                "A car horn"
+              ],
+              "answer": "The sound of bells"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -813,6 +813,434 @@
           "why": "u09-l4-n2"
         }
       ]
+    },
+    {
+      "id": "u09-l5",
+      "title": "More words: around town",
+      "goal": "Name shops and places in town, and ask the way to them.",
+      "notes": [
+        {
+          "id": "u09-l5-n1",
+          "title": "Shops ending in -erie are feminine",
+          "body": "Many shop words end in **-erie**. They are **feminine**, so use **une** for *a* and **la** for *the*: *une boucherie*, *la librairie*. To say you are going to a shop, use **à la**: *à la boucherie*. Before a vowel, use **à l'**.",
+          "examples": [
+            {
+              "fr": "La boucherie est près de la place.",
+              "en": "The butcher's is near the square."
+            },
+            {
+              "fr": "Je vais à la librairie.",
+              "en": "I am going to the bookshop."
+            },
+            {
+              "fr": "L'épicerie est à gauche.",
+              "en": "The grocery shop is on the left."
+            }
+          ]
+        },
+        {
+          "id": "u09-l5-n2",
+          "title": "Tourner and traverser: turn and cross",
+          "body": "**Tourner** means *to turn*, and **traverser** means *to cross*. When you talk to a friend, use the **tu** form: *tu tournes*, *tu traverses*. Say **tourner à gauche** for *turn left* and **tourner à droite** for *turn right*.",
+          "examples": [
+            {
+              "fr": "Tu tournes à droite, près du pont.",
+              "en": "You turn right, near the bridge."
+            },
+            {
+              "fr": "Tu traverses la place ?",
+              "en": "Are you crossing the square?"
+            },
+            {
+              "fr": "Je traverse le pont.",
+              "en": "I cross the bridge."
+            }
+          ]
+        },
+        {
+          "id": "u09-l5-n3",
+          "title": "Masculine places: un pont, un théâtre, un feu",
+          "body": "Some places are **masculine**: *un pont* (bridge), *un théâtre* (theatre), *un feu* (traffic light). Use **le** for them. To say you are going there, use **au**: *au théâtre*.",
+          "examples": [
+            {
+              "fr": "Le pont est beau.",
+              "en": "The bridge is nice."
+            },
+            {
+              "fr": "Le théâtre est grand.",
+              "en": "The theatre is big."
+            },
+            {
+              "fr": "Je vais au théâtre ce soir.",
+              "en": "I am going to the theatre tonight."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u09-l5-w1",
+          "fr": "une place",
+          "en": "a square",
+          "tip": "Feminine. An open space in a town."
+        },
+        {
+          "id": "u09-l5-w2",
+          "fr": "un pont",
+          "en": "a bridge",
+          "tip": "Masculine. Over a river."
+        },
+        {
+          "id": "u09-l5-w3",
+          "fr": "une mairie",
+          "en": "a town hall",
+          "tip": "Feminine. Where the mayor works."
+        },
+        {
+          "id": "u09-l5-w4",
+          "fr": "une fontaine",
+          "en": "a fountain",
+          "tip": "Feminine. Water comes out of it."
+        },
+        {
+          "id": "u09-l5-w5",
+          "fr": "un théâtre",
+          "en": "a theatre",
+          "tip": "Masculine. Au théâtre means to the theatre."
+        },
+        {
+          "id": "u09-l5-w6",
+          "fr": "une boucherie",
+          "en": "a butcher's shop",
+          "tip": "Feminine. Meat is sold here."
+        },
+        {
+          "id": "u09-l5-w7",
+          "fr": "une pâtisserie",
+          "en": "a cake shop",
+          "tip": "Feminine. Cakes and sweet things."
+        },
+        {
+          "id": "u09-l5-w8",
+          "fr": "une épicerie",
+          "en": "a grocery shop",
+          "tip": "Feminine. Food and everyday things."
+        },
+        {
+          "id": "u09-l5-w9",
+          "fr": "une librairie",
+          "en": "a bookshop",
+          "tip": "Feminine. Books are sold here."
+        },
+        {
+          "id": "u09-l5-w10",
+          "fr": "une fromagerie",
+          "en": "a cheese shop",
+          "tip": "Feminine. Cheese is sold here."
+        },
+        {
+          "id": "u09-l5-w11",
+          "fr": "un fleuriste / une fleuriste",
+          "en": "a florist",
+          "tip": "The same form for a man or a woman."
+        },
+        {
+          "id": "u09-l5-w12",
+          "fr": "un feu",
+          "en": "a traffic light",
+          "tip": "Un feu rouge is a red light. Un feu vert is a green light."
+        },
+        {
+          "id": "u09-l5-w13",
+          "fr": "un arrêt",
+          "en": "a bus stop",
+          "tip": "Masculine. The place where the bus stops."
+        },
+        {
+          "id": "u09-l5-w14",
+          "fr": "un trottoir",
+          "en": "a pavement",
+          "tip": "Masculine. Walk on it, not on the road."
+        },
+        {
+          "id": "u09-l5-w15",
+          "fr": "une avenue",
+          "en": "an avenue",
+          "tip": "Feminine. A wide road with trees."
+        },
+        {
+          "id": "u09-l5-w16",
+          "fr": "une cathédrale",
+          "en": "a cathedral",
+          "tip": "Feminine. A very big church."
+        },
+        {
+          "id": "u09-l5-w17",
+          "fr": "tourner",
+          "en": "to turn",
+          "tip": "Tu tournes means you turn."
+        },
+        {
+          "id": "u09-l5-w18",
+          "fr": "traverser",
+          "en": "to cross",
+          "tip": "Tu traverses means you cross."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u09-l5-s1",
+          "fr": "La mairie est à droite.",
+          "en": "The town hall is on the right."
+        },
+        {
+          "id": "u09-l5-s2",
+          "fr": "Le pont est loin.",
+          "en": "The bridge is far."
+        },
+        {
+          "id": "u09-l5-s3",
+          "fr": "La fontaine est près de la place.",
+          "en": "The fountain is near the square."
+        },
+        {
+          "id": "u09-l5-s4",
+          "fr": "Une boucherie, une épicerie et une librairie.",
+          "en": "A butcher's, a grocery shop and a bookshop.",
+          "note": "u09-l5-n1"
+        },
+        {
+          "id": "u09-l5-s5",
+          "fr": "Je vais à la pâtisserie.",
+          "en": "I am going to the cake shop.",
+          "note": "u09-l5-n1"
+        },
+        {
+          "id": "u09-l5-s6",
+          "fr": "Tu vas à la fromagerie, madame ?",
+          "en": "Are you going to the cheese shop, madam?",
+          "note": "u09-l5-n1"
+        },
+        {
+          "id": "u09-l5-s7",
+          "fr": "Le fleuriste est à gauche.",
+          "en": "The florist is on the left."
+        },
+        {
+          "id": "u09-l5-s8",
+          "fr": "Le feu est vert.",
+          "en": "The traffic light is green.",
+          "note": "u09-l5-n3"
+        },
+        {
+          "id": "u09-l5-s9",
+          "fr": "Tu tournes à droite, près du pont.",
+          "en": "You turn right, near the bridge.",
+          "note": "u09-l5-n2"
+        },
+        {
+          "id": "u09-l5-s10",
+          "fr": "L'arrêt est près de l'avenue.",
+          "en": "The bus stop is near the avenue."
+        },
+        {
+          "id": "u09-l5-s11",
+          "fr": "La cathédrale est grande et belle.",
+          "en": "The cathedral is big and beautiful."
+        },
+        {
+          "id": "u09-l5-s12",
+          "fr": "Pardon, où est le théâtre ?",
+          "en": "Excuse me, where is the theatre?",
+          "note": "u09-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u09-l5-g1",
+          "prompt": "Je vais ___ boucherie.",
+          "en": "I am going to the butcher's.",
+          "answer": "à la",
+          "options": [
+            "à la",
+            "au"
+          ],
+          "why": "u09-l5-n1"
+        },
+        {
+          "id": "u09-l5-g2",
+          "prompt": "___ librairie est loin.",
+          "en": "The bookshop is far.",
+          "answer": "La",
+          "options": [
+            "La",
+            "Le"
+          ],
+          "why": "u09-l5-n1"
+        },
+        {
+          "id": "u09-l5-g3",
+          "prompt": "Tu ___ la place ?",
+          "en": "Are you crossing the square?",
+          "answer": "traverses",
+          "options": [
+            "traverses",
+            "traverse"
+          ],
+          "why": "u09-l5-n2"
+        },
+        {
+          "id": "u09-l5-g4",
+          "prompt": "Tu tournes à ___, près de la fontaine.",
+          "en": "You turn right, near the fountain.",
+          "answer": "droite",
+          "options": [
+            "droite",
+            "droit"
+          ],
+          "why": "u09-l5-n2"
+        },
+        {
+          "id": "u09-l5-g5",
+          "prompt": "Le ___ est rouge.",
+          "en": "The traffic light is red.",
+          "answer": "feu",
+          "options": [
+            "feu",
+            "feux"
+          ],
+          "why": "u09-l5-n3"
+        },
+        {
+          "id": "u09-l5-g6",
+          "prompt": "___ théâtre est grand.",
+          "en": "The theatre is big.",
+          "answer": "Le",
+          "options": [
+            "Le",
+            "La"
+          ],
+          "why": "u09-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u09-l5-v1",
+          "kind": "table",
+          "title": "Where do you buy…?",
+          "caption": "Find the shop, then the things you buy there.",
+          "head": [
+            "Shop",
+            "What you buy there"
+          ],
+          "rows": [
+            [
+              "une boucherie",
+              "de la viande"
+            ],
+            [
+              "une fromagerie",
+              "du fromage"
+            ],
+            [
+              "une pâtisserie",
+              "des gâteaux"
+            ],
+            [
+              "une épicerie",
+              "des légumes"
+            ],
+            [
+              "une librairie",
+              "des livres"
+            ],
+            [
+              "un fleuriste",
+              "des fleurs"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u09-l5-r1",
+          "kind": "dialogue",
+          "title": "Excuse me, where is the town hall?",
+          "source": "Written for the course",
+          "intro": "Plume is new in town. She asks Léa the way to the town hall, and to the cake shop.",
+          "lines": [
+            {
+              "who": "Plume",
+              "fr": "Pardon, Léa. Où est la mairie ?",
+              "en": "Excuse me, Léa. Where is the town hall?"
+            },
+            {
+              "who": "Léa",
+              "fr": "La mairie est près de la place. Tu vas tout droit.",
+              "en": "The town hall is near the square. Go straight ahead."
+            },
+            {
+              "who": "Plume",
+              "fr": "Et la pâtisserie ? Elle est où ?",
+              "en": "And the cake shop? Where is it?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Elle est à droite, près de la fontaine.",
+              "en": "It is on the right, near the fountain."
+            },
+            {
+              "who": "Plume",
+              "fr": "Je traverse la place ?",
+              "en": "So I cross the square?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui. Tu traverses la place, et tu tournes à droite.",
+              "en": "Yes. You cross the square, and you turn right."
+            },
+            {
+              "who": "Plume",
+              "fr": "Merci ! Je vais à la pâtisserie, et à la mairie.",
+              "en": "Thank you! I am going to the cake shop, and to the town hall."
+            },
+            {
+              "who": "Léa",
+              "fr": "C'est bien ! À bientôt, Plume.",
+              "en": "That's good! See you soon, Plume."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where is the cake shop?",
+              "options": [
+                "On the right, near the fountain",
+                "On the left, near the bridge",
+                "Far from the square"
+              ],
+              "answer": "On the right, near the fountain"
+            },
+            {
+              "q": "What does Plume cross?",
+              "options": [
+                "The square",
+                "The bridge",
+                "The car park"
+              ],
+              "answer": "The square"
+            },
+            {
+              "q": "Where is Plume going after the cake shop?",
+              "options": [
+                "To the town hall",
+                "To the station",
+                "Home"
+              ],
+              "answer": "To the town hall"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

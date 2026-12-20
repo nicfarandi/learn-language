@@ -12,7 +12,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **Step 0 — A1–A2 top-up** (lesson 5 in units 1–34, `planning/OUTLINE.md`)
 
-- [ ] Top-up: More words, units 7–12
 - [ ] Top-up: More words, units 13–18
 - [ ] Top-up: More words, units 19–24
 - [ ] Top-up: More words, units 25–30
@@ -137,6 +136,7 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Top-up units 7–12: lesson 5 in each (101 words): everyday verbs (+ Frère Jacques), seasons and time (+ poem), the town, furniture and chores, nature (+ poem), the restaurant; dialogues, stories, timelines, tables, a scale; recorded
 - [x] Top-up units 1–6: lesson 5 in each (102 words): goodbyes and wishes, jobs, classroom things, market and meals (+ song), quantities, wider family; dialogues, a story, tables, a chart; recorded
 - [x] App: readings (story, dialogue, poem, song, letter, article, culture) and visuals (timeline, table, scale, bars) in lessons; outline, board and hand-over doc for the content push
 - [x] Flashcards: new Cards tab with every finished word, memory levels (New → Level 1–5 → Long-term), reviews after 1, 3, 7, 16, 35 days, Again/Hard/Good/Easy, new cards a day, French/English/mix, your own cards

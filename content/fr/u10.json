@@ -801,6 +801,433 @@
           "why": "u10-l4-n2"
         }
       ]
+    },
+    {
+      "id": "u10-l5",
+      "title": "Furniture and chores",
+      "goal": "Name the furniture of a flat, say what is clean or dirty, and say what you tidy, clean or sweep.",
+      "notes": [
+        {
+          "id": "u10-l5-n1",
+          "title": "Chore verbs: ranger, nettoyer, balayer",
+          "body": "**Ranger** (to tidy up), **nettoyer** (to clean) and **balayer** (to sweep) are regular **-er** verbs, so they follow the pattern you know from *parler*. In *nettoyer*, the **y** changes to **i** before a silent ending: *je nettoie*, *il nettoie*. The **y** stays in the *nous* form: *nous nettoyons*.",
+          "examples": [
+            {
+              "fr": "Hugo range sa chambre.",
+              "en": "Hugo tidies his bedroom."
+            },
+            {
+              "fr": "Je nettoie la table basse.",
+              "en": "I clean the coffee table."
+            },
+            {
+              "fr": "Nous nettoyons la cuisine.",
+              "en": "We clean the kitchen."
+            }
+          ]
+        },
+        {
+          "id": "u10-l5-n2",
+          "title": "Propre and sale do not change for a woman",
+          "body": "**Propre** (clean) and **sale** (dirty) have one form for a masculine and a feminine noun. Only the plural changes: add **-s** when the noun is plural. So *la baignoire est propre* and *le lavabo est propre* both use **propre**.",
+          "examples": [
+            {
+              "fr": "Le placard est propre.",
+              "en": "The cupboard is clean."
+            },
+            {
+              "fr": "Le rideau est sale.",
+              "en": "The curtain is dirty."
+            },
+            {
+              "fr": "Les fenêtres sont sales.",
+              "en": "The windows are dirty."
+            }
+          ]
+        },
+        {
+          "id": "u10-l5-n3",
+          "title": "Armoire or placard?",
+          "body": "An **armoire** is a wardrobe that stands in the room, so it is feminine: *l'armoire*. A **placard** is a cupboard built into the wall, so it is masculine: *le placard*. Use *une armoire* or *un placard* when you first name one, and *il y a* to say it is there.",
+          "examples": [
+            {
+              "fr": "Mes livres sont dans l'armoire.",
+              "en": "My books are in the wardrobe."
+            },
+            {
+              "fr": "Le stylo est dans le placard.",
+              "en": "The pen is in the cupboard."
+            },
+            {
+              "fr": "Il y a une armoire dans la chambre.",
+              "en": "There is a wardrobe in the bedroom."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u10-l5-w1",
+          "fr": "l'armoire",
+          "en": "wardrobe",
+          "tip": "A wardrobe you can move. Feminine."
+        },
+        {
+          "id": "u10-l5-w2",
+          "fr": "le placard",
+          "en": "cupboard",
+          "tip": "Built into the wall."
+        },
+        {
+          "id": "u10-l5-w3",
+          "fr": "la table basse",
+          "en": "coffee table",
+          "tip": "Low table for the sofa. Literally 'low table'."
+        },
+        {
+          "id": "u10-l5-w4",
+          "fr": "l'étagère",
+          "en": "shelf"
+        },
+        {
+          "id": "u10-l5-w6",
+          "fr": "le miroir",
+          "en": "mirror"
+        },
+        {
+          "id": "u10-l5-w7",
+          "fr": "le rideau",
+          "en": "curtain",
+          "tip": "Plural: les rideaux."
+        },
+        {
+          "id": "u10-l5-w8",
+          "fr": "le four",
+          "en": "oven"
+        },
+        {
+          "id": "u10-l5-w9",
+          "fr": "la baignoire",
+          "en": "bath",
+          "tip": "The bath you lie in."
+        },
+        {
+          "id": "u10-l5-w10",
+          "fr": "le lavabo",
+          "en": "washbasin",
+          "tip": "The sink in the bathroom."
+        },
+        {
+          "id": "u10-l5-w11",
+          "fr": "la machine à laver",
+          "en": "washing machine",
+          "tip": "Literally 'machine to wash'."
+        },
+        {
+          "id": "u10-l5-w12",
+          "fr": "le plafond",
+          "en": "ceiling"
+        },
+        {
+          "id": "u10-l5-w13",
+          "fr": "la poubelle",
+          "en": "bin",
+          "tip": "Where you put the rubbish."
+        },
+        {
+          "id": "u10-l5-w14",
+          "fr": "ranger",
+          "en": "to tidy up, to put away",
+          "tip": "Je range ma chambre = I tidy my room."
+        },
+        {
+          "id": "u10-l5-w15",
+          "fr": "nettoyer",
+          "en": "to clean"
+        },
+        {
+          "id": "u10-l5-w16",
+          "fr": "balayer",
+          "en": "to sweep",
+          "tip": "Balayer le sol = to sweep the floor."
+        },
+        {
+          "id": "u10-l5-w17",
+          "fr": "propre",
+          "en": "clean",
+          "tip": "The same for a masculine or feminine noun."
+        },
+        {
+          "id": "u10-l5-w18",
+          "fr": "sale",
+          "en": "dirty",
+          "tip": "The same for a masculine or feminine noun."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u10-l5-s1",
+          "fr": "Il y a un four et un frigo.",
+          "en": "There is an oven and a fridge."
+        },
+        {
+          "id": "u10-l5-s2",
+          "fr": "Le placard est propre.",
+          "en": "The cupboard is clean.",
+          "note": "u10-l5-n2"
+        },
+        {
+          "id": "u10-l5-s3",
+          "fr": "Le rideau est sale.",
+          "en": "The curtain is dirty.",
+          "note": "u10-l5-n2"
+        },
+        {
+          "id": "u10-l5-s4",
+          "fr": "Mes livres sont dans l'armoire.",
+          "en": "My books are in the wardrobe.",
+          "note": "u10-l5-n3"
+        },
+        {
+          "id": "u10-l5-s5",
+          "fr": "Hugo range sa chambre.",
+          "en": "Hugo tidies his bedroom.",
+          "note": "u10-l5-n1"
+        },
+        {
+          "id": "u10-l5-s6",
+          "fr": "Je nettoie la table basse.",
+          "en": "I clean the coffee table.",
+          "note": "u10-l5-n1"
+        },
+        {
+          "id": "u10-l5-s7",
+          "fr": "Tu balaies la cuisine ?",
+          "en": "Do you sweep the kitchen?",
+          "note": "u10-l5-n1"
+        },
+        {
+          "id": "u10-l5-s8",
+          "fr": "Il y a un miroir dans la salle de bains.",
+          "en": "There is a mirror in the bathroom."
+        },
+        {
+          "id": "u10-l5-s9",
+          "fr": "La baignoire est blanche.",
+          "en": "The bath is white."
+        },
+        {
+          "id": "u10-l5-s10",
+          "fr": "Nous avons une machine à laver.",
+          "en": "We have a washing machine."
+        },
+        {
+          "id": "u10-l5-s11",
+          "fr": "La poubelle est devant la porte.",
+          "en": "The bin is in front of the door."
+        },
+        {
+          "id": "u10-l5-s12",
+          "fr": "Le lavabo est sale, Paul ?",
+          "en": "Is the washbasin dirty, Paul?",
+          "note": "u10-l5-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u10-l5-g1",
+          "prompt": "Il y a ___ armoire dans la chambre.",
+          "en": "There is a wardrobe in the bedroom.",
+          "answer": "une",
+          "options": [
+            "une",
+            "un"
+          ],
+          "why": "u10-l5-n3"
+        },
+        {
+          "id": "u10-l5-g2",
+          "prompt": "La baignoire est ___.",
+          "en": "The bath is clean.",
+          "answer": "propre",
+          "options": [
+            "propre",
+            "propres"
+          ],
+          "why": "u10-l5-n2"
+        },
+        {
+          "id": "u10-l5-g3",
+          "prompt": "Les fenêtres sont ___.",
+          "en": "The windows are dirty.",
+          "answer": "sales",
+          "options": [
+            "sales",
+            "sale"
+          ],
+          "why": "u10-l5-n2"
+        },
+        {
+          "id": "u10-l5-g4",
+          "prompt": "Hugo ___ sa chambre.",
+          "en": "Hugo tidies his bedroom.",
+          "answer": "range",
+          "options": [
+            "range",
+            "rangent"
+          ],
+          "why": "u10-l5-n1"
+        },
+        {
+          "id": "u10-l5-g5",
+          "prompt": "Je ___ la table basse.",
+          "en": "I clean the coffee table.",
+          "answer": "nettoie",
+          "options": [
+            "nettoie",
+            "nettoye"
+          ],
+          "why": "u10-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u10-l5-v1",
+          "kind": "table",
+          "title": "Rooms and their furniture",
+          "caption": "Learn each room together with the things you find in it.",
+          "head": [
+            "Room",
+            "Things in it"
+          ],
+          "rows": [
+            [
+              "la chambre",
+              "le lit, l'armoire, le placard, le miroir"
+            ],
+            [
+              "le salon",
+              "le canapé, la table basse, le tapis, le rideau"
+            ],
+            [
+              "la cuisine",
+              "le four, le frigo, la table"
+            ],
+            [
+              "la salle de bains",
+              "la baignoire, le lavabo, la machine à laver"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u10-l5-r1",
+          "kind": "story",
+          "title": "Moving in",
+          "source": "Written for the course",
+          "intro": "Hugo has just moved in. Minou the cat walks round with him and looks at every room.",
+          "lines": [
+            {
+              "fr": "Aujourd'hui, Hugo habite ici.",
+              "en": "Today, Hugo lives here."
+            },
+            {
+              "fr": "Minou regarde la cuisine.",
+              "en": "Minou looks at the kitchen."
+            },
+            {
+              "fr": "Il y a un four et un frigo.",
+              "en": "There is an oven and a fridge."
+            },
+            {
+              "fr": "La table est près de la fenêtre.",
+              "en": "The table is near the window."
+            },
+            {
+              "fr": "Hugo range ses livres dans l'armoire.",
+              "en": "Hugo puts his books in the wardrobe."
+            },
+            {
+              "fr": "Le placard est petit et propre.",
+              "en": "The cupboard is small and clean."
+            },
+            {
+              "fr": "Le salon est grand.",
+              "en": "The living room is big."
+            },
+            {
+              "fr": "Il y a un canapé, un tapis et une table basse.",
+              "en": "There is a sofa, a rug and a coffee table."
+            },
+            {
+              "fr": "Au mur, il y a un miroir.",
+              "en": "On the wall, there is a mirror."
+            },
+            {
+              "fr": "Le rideau est sale.",
+              "en": "The curtain is dirty."
+            },
+            {
+              "fr": "Hugo nettoie le rideau.",
+              "en": "Hugo cleans the curtain."
+            },
+            {
+              "fr": "La salle de bains est blanche.",
+              "en": "The bathroom is white."
+            },
+            {
+              "fr": "La baignoire est propre, et le lavabo est sale.",
+              "en": "The bath is clean, and the washbasin is dirty."
+            },
+            {
+              "fr": "Dans la chambre, il y a un lit.",
+              "en": "In the bedroom, there is a bed."
+            },
+            {
+              "fr": "Hugo est fatigué et content.",
+              "en": "Hugo is tired and happy."
+            },
+            {
+              "fr": "Demain, Hugo balaie la cuisine.",
+              "en": "Tomorrow, Hugo sweeps the kitchen."
+            },
+            {
+              "fr": "Minou aime bien la maison.",
+              "en": "Minou likes the house."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where does Hugo put his books?",
+              "options": [
+                "In the wardrobe",
+                "In the bathroom",
+                "On the sofa"
+              ],
+              "answer": "In the wardrobe"
+            },
+            {
+              "q": "What is dirty in the story?",
+              "options": [
+                "The curtain and the washbasin",
+                "The bed and the sofa",
+                "The oven and the fridge"
+              ],
+              "answer": "The curtain and the washbasin"
+            },
+            {
+              "q": "What does Hugo do tomorrow?",
+              "options": [
+                "He sweeps the kitchen",
+                "He buys a bed",
+                "He cooks in the bath"
+              ],
+              "answer": "He sweeps the kitchen"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

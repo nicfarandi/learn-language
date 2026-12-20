@@ -859,6 +859,442 @@
           "why": "u08-l4-n1"
         }
       ]
+    },
+    {
+      "id": "u08-l5",
+      "title": "More words: seasons and time",
+      "goal": "Name the four seasons, ask someone to wait a moment, and talk about the days around today.",
+      "notes": [
+        {
+          "id": "u08-l5-n1",
+          "title": "Seasons are masculine",
+          "body": "The four seasons are all **masculine**: **le printemps** (spring), **l'été** (summer), **l'automne** (autumn) and **l'hiver** (winter). The word for *season* itself, **la saison**, is feminine. Use **c'est** to name a season, and **est** to describe it. In English you say *in spring*. French uses a small word with seasons too, which you will learn later in the course.",
+          "examples": [
+            {
+              "fr": "C'est le printemps.",
+              "en": "It's spring."
+            },
+            {
+              "fr": "L'été est beau.",
+              "en": "Summer is beautiful."
+            },
+            {
+              "fr": "L'automne est une belle saison.",
+              "en": "Autumn is a beautiful season."
+            }
+          ]
+        },
+        {
+          "id": "u08-l5-n2",
+          "title": "The days around today",
+          "body": "Five days in a row, from the past to the future: **avant-hier** (the day before yesterday), **hier** (yesterday), **aujourd'hui** (today), **demain** (tomorrow) and **après-demain** (the day after tomorrow). *Avant-hier* and *après-demain* are one word each, joined with a hyphen.",
+          "examples": [
+            {
+              "fr": "Aujourd'hui mardi, avant-hier dimanche.",
+              "en": "Today Tuesday, the day before yesterday Sunday."
+            },
+            {
+              "fr": "Après-demain, c'est mercredi.",
+              "en": "The day after tomorrow is Wednesday."
+            },
+            {
+              "fr": "Demain, c'est le premier mai.",
+              "en": "Tomorrow is the first of May."
+            }
+          ]
+        },
+        {
+          "id": "u08-l5-n3",
+          "title": "Une or un for short moments",
+          "body": "To ask someone to wait a moment, say **une minute** (one minute), **une seconde** (one second) or **un instant** (a moment). *Minute* and *seconde* are feminine, so they take **une**. *Instant* is masculine, so it takes **un**.",
+          "examples": [
+            {
+              "fr": "Une minute, madame.",
+              "en": "One minute, madam."
+            },
+            {
+              "fr": "Un instant, monsieur.",
+              "en": "Just a moment, sir."
+            },
+            {
+              "fr": "Une seconde, s'il vous plaît.",
+              "en": "One second, please."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u08-l5-w1",
+          "fr": "le printemps",
+          "en": "spring",
+          "tip": "Masculine, like all four seasons."
+        },
+        {
+          "id": "u08-l5-w2",
+          "fr": "l'été",
+          "en": "summer",
+          "tip": "Masculine: l'été est beau."
+        },
+        {
+          "id": "u08-l5-w3",
+          "fr": "l'automne",
+          "en": "autumn, fall"
+        },
+        {
+          "id": "u08-l5-w4",
+          "fr": "l'hiver",
+          "en": "winter"
+        },
+        {
+          "id": "u08-l5-w5",
+          "fr": "la saison",
+          "en": "season",
+          "tip": "Feminine, unlike the seasons themselves."
+        },
+        {
+          "id": "u08-l5-w6",
+          "fr": "l'instant",
+          "en": "moment, instant",
+          "tip": "Un instant = just a moment."
+        },
+        {
+          "id": "u08-l5-w7",
+          "fr": "une minute",
+          "en": "minute"
+        },
+        {
+          "id": "u08-l5-w8",
+          "fr": "une seconde",
+          "en": "second (of time)"
+        },
+        {
+          "id": "u08-l5-w9",
+          "fr": "la fin",
+          "en": "the end"
+        },
+        {
+          "id": "u08-l5-w10",
+          "fr": "avant-hier",
+          "en": "the day before yesterday"
+        },
+        {
+          "id": "u08-l5-w11",
+          "fr": "après-demain",
+          "en": "the day after tomorrow"
+        },
+        {
+          "id": "u08-l5-w12",
+          "fr": "la matinée",
+          "en": "the morning (the whole morning)",
+          "tip": "Le matin is the time; la matinée is the whole morning."
+        },
+        {
+          "id": "u08-l5-w13",
+          "fr": "l'horloge",
+          "en": "clock (on a wall)"
+        },
+        {
+          "id": "u08-l5-w14",
+          "fr": "le calendrier",
+          "en": "calendar"
+        },
+        {
+          "id": "u08-l5-w15",
+          "fr": "la date",
+          "en": "date",
+          "tip": "La date, c'est le 3 mars."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u08-l5-s1",
+          "fr": "C'est le printemps.",
+          "en": "It's spring.",
+          "note": "u08-l5-n1"
+        },
+        {
+          "id": "u08-l5-s2",
+          "fr": "L'été est beau.",
+          "en": "Summer is beautiful.",
+          "note": "u08-l5-n1"
+        },
+        {
+          "id": "u08-l5-s3",
+          "fr": "L'automne est une belle saison.",
+          "en": "Autumn is a beautiful season.",
+          "note": "u08-l5-n1"
+        },
+        {
+          "id": "u08-l5-s4",
+          "fr": "La fin de l'été, c'est septembre.",
+          "en": "Summer ends in September.",
+          "note": "u08-l5-n1"
+        },
+        {
+          "id": "u08-l5-s5",
+          "fr": "Aujourd'hui mardi, avant-hier dimanche.",
+          "en": "Today Tuesday, the day before yesterday Sunday.",
+          "note": "u08-l5-n2"
+        },
+        {
+          "id": "u08-l5-s6",
+          "fr": "Après-demain, c'est mercredi.",
+          "en": "The day after tomorrow is Wednesday.",
+          "note": "u08-l5-n2"
+        },
+        {
+          "id": "u08-l5-s7",
+          "fr": "Demain, c'est le premier mai.",
+          "en": "Tomorrow is the first of May.",
+          "note": "u08-l5-n2"
+        },
+        {
+          "id": "u08-l5-s8",
+          "fr": "Un instant, monsieur.",
+          "en": "Just a moment, sir.",
+          "note": "u08-l5-n3"
+        },
+        {
+          "id": "u08-l5-s9",
+          "fr": "Une seconde, s'il vous plaît.",
+          "en": "One second, please.",
+          "note": "u08-l5-n3"
+        },
+        {
+          "id": "u08-l5-s10",
+          "fr": "Voici l'horloge et le calendrier.",
+          "en": "Here is the clock and the calendar."
+        },
+        {
+          "id": "u08-l5-s11",
+          "fr": "La matinée est belle, monsieur.",
+          "en": "The morning is beautiful, sir."
+        },
+        {
+          "id": "u08-l5-s12",
+          "fr": "La date, c'est le 3 mars.",
+          "en": "The date is 3 March."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u08-l5-g1",
+          "prompt": "Le ___ est beau.",
+          "en": "Spring is beautiful.",
+          "answer": "printemps",
+          "options": [
+            "printemps",
+            "saison"
+          ],
+          "why": "u08-l5-n1"
+        },
+        {
+          "id": "u08-l5-g2",
+          "prompt": "___ est beau, madame.",
+          "en": "Summer is beautiful, madam.",
+          "answer": "L'été",
+          "options": [
+            "L'été",
+            "La été"
+          ],
+          "why": "u08-l5-n1"
+        },
+        {
+          "id": "u08-l5-g3",
+          "prompt": "___, c'est mercredi.",
+          "en": "The day after tomorrow is Wednesday.",
+          "answer": "Après-demain",
+          "options": [
+            "Après-demain",
+            "Avant-hier"
+          ],
+          "why": "u08-l5-n2"
+        },
+        {
+          "id": "u08-l5-g4",
+          "prompt": "___ minute, madame.",
+          "en": "One minute, madam.",
+          "answer": "Une",
+          "options": [
+            "Une",
+            "Un"
+          ],
+          "why": "u08-l5-n3"
+        },
+        {
+          "id": "u08-l5-g5",
+          "prompt": "Une ___, s'il vous plaît.",
+          "en": "One second, please.",
+          "answer": "seconde",
+          "options": [
+            "seconde",
+            "second"
+          ],
+          "why": "u08-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u08-l5-v1",
+          "kind": "timeline",
+          "title": "One day, from morning to night",
+          "caption": "Each part of the day has its own word. Read the French line, then the English.",
+          "points": [
+            {
+              "label": "07:00",
+              "fr": "Le matin, je mange du pain.",
+              "en": "In the morning, I eat some bread."
+            },
+            {
+              "label": "12:00",
+              "fr": "Il est midi.",
+              "en": "It's noon."
+            },
+            {
+              "label": "15:00",
+              "fr": "L'après-midi, j'écoute de la musique.",
+              "en": "In the afternoon, I listen to music."
+            },
+            {
+              "label": "20:00",
+              "fr": "Le soir, je regarde des films.",
+              "en": "In the evening, I watch films."
+            },
+            {
+              "label": "23:00",
+              "fr": "La nuit, je ne travaille pas.",
+              "en": "At night, I don't work."
+            },
+            {
+              "label": "00:00",
+              "fr": "Il est minuit.",
+              "en": "It's midnight."
+            }
+          ]
+        },
+        {
+          "id": "u08-l5-v2",
+          "kind": "table",
+          "title": "The four seasons and their months",
+          "caption": "Each season lasts about three months in France.",
+          "head": [
+            "Season",
+            "English",
+            "Months"
+          ],
+          "rows": [
+            [
+              "le printemps",
+              "spring",
+              "mars, avril, mai"
+            ],
+            [
+              "l'été",
+              "summer",
+              "juin, juillet, août"
+            ],
+            [
+              "l'automne",
+              "autumn",
+              "septembre, octobre, novembre"
+            ],
+            [
+              "l'hiver",
+              "winter",
+              "décembre, janvier, février"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u08-l5-r1",
+          "kind": "poem",
+          "title": "Les saisons",
+          "source": "Written for the course",
+          "intro": "A short poem about the four seasons and the end of a day. Read it line by line, then answer the questions.",
+          "lines": [
+            {
+              "fr": "C'est le printemps,",
+              "en": "It is spring,"
+            },
+            {
+              "fr": "le matin est beau.",
+              "en": "the morning is lovely."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "C'est l'été,",
+              "en": "It is summer,"
+            },
+            {
+              "fr": "je bois un café.",
+              "en": "I drink a coffee."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "C'est l'automne,",
+              "en": "It is autumn,"
+            },
+            {
+              "fr": "la fin de l'été.",
+              "en": "the end of summer."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "C'est l'hiver,",
+              "en": "It is winter,"
+            },
+            {
+              "fr": "il est minuit,",
+              "en": "it is midnight,"
+            },
+            {
+              "fr": "et demain… le printemps !",
+              "en": "and tomorrow… spring!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Which season is in the first stanza?",
+              "options": [
+                "Spring",
+                "Summer",
+                "Winter"
+              ],
+              "answer": "Spring"
+            },
+            {
+              "q": "What does the poet drink in the second stanza?",
+              "options": [
+                "A coffee",
+                "Some milk",
+                "Some water"
+              ],
+              "answer": "A coffee"
+            },
+            {
+              "q": "What does the last line say?",
+              "options": [
+                "Tomorrow, it's spring.",
+                "Midnight in summer.",
+                "The end of autumn."
+              ],
+              "answer": "Tomorrow, it's spring."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

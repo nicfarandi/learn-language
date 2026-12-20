@@ -830,6 +830,461 @@
           "why": "u12-l4-n1"
         }
       ]
+    },
+    {
+      "id": "u12-l5",
+      "title": "Ordering a full meal",
+      "goal": "Order a starter, a main course and a dessert, then ask for the bill and leave a small tip.",
+      "notes": [
+        {
+          "id": "u12-l5-n1",
+          "title": "Ordering a dish",
+          "body": "Use **je prends** (I'll have) to choose a dish, then say the dish with its article: *je prends le poulet*. The same words work for a starter or a dessert. Add **s'il vous plaît** at the end.",
+          "examples": [
+            {
+              "fr": "Je prends le poisson, s'il vous plaît.",
+              "en": "I'll have the fish, please."
+            },
+            {
+              "fr": "Je prends une salade.",
+              "en": "I'll have a salad."
+            },
+            {
+              "fr": "Je prends la soupe du jour.",
+              "en": "I'll have today's soup."
+            }
+          ]
+        },
+        {
+          "id": "u12-l5-n2",
+          "title": "The three courses",
+          "body": "A French meal has three courses, in this order: **l'entrée** (starter), **le plat** (main course) and **le dessert** (dessert). To say which course a dish belongs to, start with the course and use **c'est** (it is): *l'entrée, c'est la soupe*.",
+          "examples": [
+            {
+              "fr": "L'entrée, c'est la soupe.",
+              "en": "The starter is the soup."
+            },
+            {
+              "fr": "Le plat, c'est le poulet avec des frites.",
+              "en": "The main course is the chicken with chips."
+            },
+            {
+              "fr": "Le dessert, c'est une glace ou un gâteau.",
+              "en": "For dessert, it's an ice cream or a cake."
+            }
+          ]
+        },
+        {
+          "id": "u12-l5-n3",
+          "title": "The table and the tip",
+          "body": "**La serviette** (napkin), **la fourchette** (fork), **le couteau** (knife) and **la cuillère** (spoon) are on the table. In France the service is usually included in the bill, so the tip is small: a few coins, **un petit pourboire**.",
+          "examples": [
+            {
+              "fr": "Voici la serviette, madame.",
+              "en": "Here is the napkin, madam."
+            },
+            {
+              "fr": "Voici la fourchette et le couteau.",
+              "en": "Here are the fork and the knife."
+            },
+            {
+              "fr": "Voici le pourboire, monsieur.",
+              "en": "Here is the tip, sir."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u12-l5-w1",
+          "fr": "le menu",
+          "en": "the menu (the list of dishes)"
+        },
+        {
+          "id": "u12-l5-w2",
+          "fr": "l'entrée",
+          "en": "starter",
+          "tip": "Literally 'the entry'."
+        },
+        {
+          "id": "u12-l5-w3",
+          "fr": "le plat",
+          "en": "main course",
+          "tip": "Also means 'dish' or 'plate of food'."
+        },
+        {
+          "id": "u12-l5-w4",
+          "fr": "le dessert",
+          "en": "dessert"
+        },
+        {
+          "id": "u12-l5-w5",
+          "fr": "le serveur",
+          "en": "waiter",
+          "tip": "A waitress is la serveuse."
+        },
+        {
+          "id": "u12-l5-w6",
+          "fr": "commander",
+          "en": "to order (food or drink)"
+        },
+        {
+          "id": "u12-l5-w7",
+          "fr": "le pourboire",
+          "en": "tip",
+          "tip": "Small in France: a few coins or euros."
+        },
+        {
+          "id": "u12-l5-w8",
+          "fr": "la serviette",
+          "en": "napkin"
+        },
+        {
+          "id": "u12-l5-w9",
+          "fr": "la fourchette",
+          "en": "fork"
+        },
+        {
+          "id": "u12-l5-w10",
+          "fr": "le couteau",
+          "en": "knife"
+        },
+        {
+          "id": "u12-l5-w11",
+          "fr": "la cuillère",
+          "en": "spoon"
+        },
+        {
+          "id": "u12-l5-w12",
+          "fr": "l'assiette",
+          "en": "plate"
+        },
+        {
+          "id": "u12-l5-w13",
+          "fr": "les frites",
+          "en": "chips (fries)",
+          "tip": "Plural. The s is silent."
+        },
+        {
+          "id": "u12-l5-w14",
+          "fr": "le gâteau",
+          "en": "cake"
+        },
+        {
+          "id": "u12-l5-w15",
+          "fr": "le poulet",
+          "en": "chicken"
+        },
+        {
+          "id": "u12-l5-w16",
+          "fr": "le jus d'orange",
+          "en": "orange juice"
+        },
+        {
+          "id": "u12-l5-w17",
+          "fr": "la glace",
+          "en": "ice cream",
+          "tip": "Also means 'ice' and 'mirror'."
+        },
+        {
+          "id": "u12-l5-w18",
+          "fr": "la bière",
+          "en": "beer"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u12-l5-s1",
+          "fr": "Bonjour, monsieur. Le menu, s'il vous plaît.",
+          "en": "Hello, sir. The menu, please."
+        },
+        {
+          "id": "u12-l5-s2",
+          "fr": "Voici le menu, madame.",
+          "en": "Here is the menu, madam."
+        },
+        {
+          "id": "u12-l5-s3",
+          "fr": "Vous commandez, monsieur ?",
+          "en": "Are you ready to order, sir?",
+          "note": "u12-l5-n1"
+        },
+        {
+          "id": "u12-l5-s4",
+          "fr": "Je voudrais commander, s'il vous plaît.",
+          "en": "I would like to order, please.",
+          "note": "u12-l5-n1"
+        },
+        {
+          "id": "u12-l5-s5",
+          "fr": "L'entrée, c'est la soupe.",
+          "en": "The starter is the soup.",
+          "note": "u12-l5-n2"
+        },
+        {
+          "id": "u12-l5-s6",
+          "fr": "Je prends le poulet avec des frites.",
+          "en": "I'll have the chicken with chips.",
+          "note": "u12-l5-n1"
+        },
+        {
+          "id": "u12-l5-s7",
+          "fr": "Le dessert, c'est une glace ou un gâteau.",
+          "en": "For dessert, it's an ice cream or a cake.",
+          "note": "u12-l5-n2"
+        },
+        {
+          "id": "u12-l5-s8",
+          "fr": "Voici la fourchette et le couteau.",
+          "en": "Here are the fork and the knife.",
+          "note": "u12-l5-n3"
+        },
+        {
+          "id": "u12-l5-s9",
+          "fr": "Voici la serviette, madame.",
+          "en": "Here is the napkin, madam.",
+          "note": "u12-l5-n3"
+        },
+        {
+          "id": "u12-l5-s10",
+          "fr": "Voici le pourboire, monsieur.",
+          "en": "Here is the tip, sir.",
+          "note": "u12-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u12-l5-g1",
+          "prompt": "Je ___ le poulet, s'il vous plaît.",
+          "en": "I'll have the chicken, please.",
+          "answer": "prends",
+          "options": [
+            "prends",
+            "prend"
+          ],
+          "why": "u12-l5-n1"
+        },
+        {
+          "id": "u12-l5-g2",
+          "prompt": "L'___, c'est la soupe.",
+          "en": "The starter is the soup.",
+          "answer": "entrée",
+          "options": [
+            "entrée",
+            "dessert"
+          ],
+          "why": "u12-l5-n2"
+        },
+        {
+          "id": "u12-l5-g3",
+          "prompt": "Le ___, c'est une glace.",
+          "en": "For dessert, it's an ice cream.",
+          "answer": "dessert",
+          "options": [
+            "dessert",
+            "plat"
+          ],
+          "why": "u12-l5-n2"
+        },
+        {
+          "id": "u12-l5-g4",
+          "prompt": "Je voudrais ___, s'il vous plaît.",
+          "en": "I would like to order, please.",
+          "answer": "commander",
+          "options": [
+            "commander",
+            "commandé"
+          ],
+          "why": "u12-l5-n1"
+        },
+        {
+          "id": "u12-l5-g5",
+          "prompt": "Voici le ___, monsieur.",
+          "en": "Here is the tip, sir.",
+          "answer": "pourboire",
+          "options": [
+            "pourboire",
+            "plat"
+          ],
+          "why": "u12-l5-n3"
+        },
+        {
+          "id": "u12-l5-g6",
+          "prompt": "Voici la ___ et le couteau.",
+          "en": "Here are the fork and the knife.",
+          "answer": "fourchette",
+          "options": [
+            "fourchette",
+            "cuillère"
+          ],
+          "why": "u12-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u12-l5-v1",
+          "kind": "table",
+          "title": "Le menu du midi",
+          "caption": "Prices in euros. Pick one dish from each course.",
+          "head": [
+            "Course",
+            "Dish",
+            "Price"
+          ],
+          "rows": [
+            [
+              "L'entrée",
+              "La soupe du jour",
+              "6 euros"
+            ],
+            [
+              "L'entrée",
+              "Une salade verte",
+              "7 euros"
+            ],
+            [
+              "Le plat",
+              "Le poulet et les frites",
+              "18 euros"
+            ],
+            [
+              "Le plat",
+              "Le poisson du jour",
+              "21 euros"
+            ],
+            [
+              "Le plat",
+              "Le steak frites",
+              "24 euros"
+            ],
+            [
+              "Le plat",
+              "Le plateau du chef",
+              "69 euros"
+            ],
+            [
+              "Le dessert",
+              "Une glace (deux boules)",
+              "5 euros"
+            ],
+            [
+              "Le dessert",
+              "La tarte aux pommes",
+              "7 euros"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u12-l5-r1",
+          "kind": "dialogue",
+          "title": "Lunch on the square",
+          "source": "Written for the course",
+          "intro": "Hugo and Léa sit down for lunch at the café on the square. Noisette, the waiter, takes the whole order: starter, main course, dessert and the bill.",
+          "lines": [
+            {
+              "who": "Noisette",
+              "fr": "Bonjour ! Vous êtes deux ?",
+              "en": "Hello! Are you two?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui, deux, s'il vous plaît.",
+              "en": "Yes, two, please."
+            },
+            {
+              "who": "Noisette",
+              "fr": "Voici le menu.",
+              "en": "Here is the menu."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Merci. Je prends la soupe, s'il vous plaît.",
+              "en": "Thanks. I'll have the soup, please."
+            },
+            {
+              "who": "Léa",
+              "fr": "Moi, une salade.",
+              "en": "Me, a salad."
+            },
+            {
+              "who": "Noisette",
+              "fr": "Et le plat ?",
+              "en": "And the main course?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je prends le poulet avec des frites.",
+              "en": "I'll have the chicken with chips."
+            },
+            {
+              "who": "Léa",
+              "fr": "Moi, le poisson, s'il vous plaît.",
+              "en": "Me, the fish, please."
+            },
+            {
+              "who": "Noisette",
+              "fr": "Très bien. Et le dessert ?",
+              "en": "Very good. And dessert?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Un gâteau, s'il vous plaît.",
+              "en": "A cake, please."
+            },
+            {
+              "who": "Léa",
+              "fr": "Une glace, s'il vous plaît.",
+              "en": "An ice cream, please."
+            },
+            {
+              "who": "Noisette",
+              "fr": "Voilà. Bon appétit !",
+              "en": "Here you are. Enjoy your meal!"
+            },
+            {
+              "who": "Léa",
+              "fr": "L'addition, s'il vous plaît.",
+              "en": "The bill, please."
+            },
+            {
+              "who": "Noisette",
+              "fr": "Voici l'addition. Merci ! Au revoir !",
+              "en": "Here is the bill. Thank you! Goodbye!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does Hugo order as a starter?",
+              "options": [
+                "the soup",
+                "the salad",
+                "the cake"
+              ],
+              "answer": "the soup"
+            },
+            {
+              "q": "What does Léa order for dessert?",
+              "options": [
+                "an ice cream",
+                "a cake",
+                "nothing"
+              ],
+              "answer": "an ice cream"
+            },
+            {
+              "q": "Who asks for the bill?",
+              "options": [
+                "Léa",
+                "Hugo",
+                "Noisette"
+              ],
+              "answer": "Léa"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

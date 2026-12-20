@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'content', 'fr', 'phonetics.json')
 
 # Checked by hand: whole texts espeak gets wrong.
-OVERRIDES = {'bon week-end': 'bɔ̃ wikɛnd', 'à plus': 'a plys', 'Bon week-end !': 'bɔ̃ wikɛnd'}
+OVERRIDES = {'bon week-end': 'bɔ̃ wikɛnd', 'à plus': 'a plys', 'Bon week-end !': 'bɔ̃ wikɛnd', 'avant-hier': 'avɑ̃tjɛʁ'}
 
 # English loanwords espeak reads in English: respelled so it reads them the French way.
 RESPELL = {'dos': 'dô', "qu'hier": 'kièr', 'e-mail': 'imèle', 'week-end': 'ouikènde', 'foot': 'foute', 'pull': 'pule', 'sport': 'spore', 'tennis': 'ténisse', 'sandwich': 'sandouitch'}

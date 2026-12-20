@@ -3,6 +3,16 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.10.0',
+    released: '2026-12-20 21:00',
+    title: 'More words, units 7–12',
+    notes: [
+      'Units 7 to 12 each get a new fifth lesson: everyday verbs, seasons and time, the town, furniture and chores, nature, and eating out.',
+      'Sing along to Frère Jacques, read two little poems about the seasons and a sunny day, help Plume find the town hall, move in with Hugo and order lunch from Noisette.',
+      'New pictures: a day from morning to night, the four seasons, where to buy what, a weather scale from very cold to very hot, and a restaurant menu.',
+    ],
+  },
+  {
     version: '0.9.0',
     released: '2026-12-20 20:00',
     title: 'More words, units 1–6',

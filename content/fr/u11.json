@@ -785,6 +785,443 @@
           "why": "u11-l4-n1"
         }
       ]
+    },
+    {
+      "id": "u11-l5",
+      "title": "More words: nature and weather",
+      "goal": "Name the parts of nature and say how the weather is, from very cold to very hot.",
+      "notes": [
+        {
+          "id": "u11-l5-n1",
+          "title": "Nature words: le, la, l' and plurals",
+          "body": "Every nature word has a gender, so learn its article with it: **la** forêt, **le** lac, **la** colline. Before a vowel or a silent *h*, use **l'** for both genders: *l'oiseau*, *l'herbe*, *l'étoile*. For more than one, use **les**: *les oiseaux*. For one new thing, use **un** or **une**: *un nuage*, *une vague*.",
+          "examples": [
+            {
+              "fr": "Le lac est très beau.",
+              "en": "The lake is very beautiful."
+            },
+            {
+              "fr": "L'herbe est verte, Paul.",
+              "en": "The grass is green, Paul."
+            },
+            {
+              "fr": "Les oiseaux sont beaux.",
+              "en": "The birds are beautiful."
+            }
+          ]
+        },
+        {
+          "id": "u11-l5-n2",
+          "title": "Dans, sur and avec",
+          "body": "Use **dans** (*in*) for something you are inside, such as a forest. Use **sur** (*on*) for something on top of a surface, such as sand or a hill. Use **avec** (*with*) to say who you are with.",
+          "examples": [
+            {
+              "fr": "Les oiseaux sont dans la forêt.",
+              "en": "The birds are in the forest."
+            },
+            {
+              "fr": "Il y a un nuage sur la colline.",
+              "en": "A cloud is over the hill."
+            },
+            {
+              "fr": "Je vais au lac avec Léa.",
+              "en": "I'm going to the lake with Léa."
+            }
+          ]
+        },
+        {
+          "id": "u11-l5-n3",
+          "title": "Très and the weather",
+          "body": "Put **très** (*very*) before an adjective to make it stronger: *très chaud*. After **il fait**, the adjective stays masculine, because *il* is not a person: *il fait chaud*, *il fait doux*, never *chaude* or *douce*. The scale in this lesson shows how the weather goes from cold to hot.",
+          "examples": [
+            {
+              "fr": "Il fait très chaud, Paul !",
+              "en": "It's very hot, Paul!"
+            },
+            {
+              "fr": "Il fait doux ce soir.",
+              "en": "It's mild tonight."
+            },
+            {
+              "fr": "Il fait très froid, madame.",
+              "en": "It's very cold, madam."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u11-l5-w1",
+          "fr": "la forêt",
+          "en": "forest"
+        },
+        {
+          "id": "u11-l5-w2",
+          "fr": "la rivière",
+          "en": "river"
+        },
+        {
+          "id": "u11-l5-w3",
+          "fr": "l'oiseau",
+          "en": "bird",
+          "tip": "Masculine, even though it starts with l'."
+        },
+        {
+          "id": "u11-l5-w4",
+          "fr": "le lac",
+          "en": "lake"
+        },
+        {
+          "id": "u11-l5-w5",
+          "fr": "la colline",
+          "en": "hill"
+        },
+        {
+          "id": "u11-l5-w6",
+          "fr": "le nuage",
+          "en": "cloud"
+        },
+        {
+          "id": "u11-l5-w7",
+          "fr": "l'orage",
+          "en": "storm",
+          "tip": "Masculine: un orage."
+        },
+        {
+          "id": "u11-l5-w8",
+          "fr": "l'herbe",
+          "en": "grass",
+          "tip": "Feminine, even with l'."
+        },
+        {
+          "id": "u11-l5-w9",
+          "fr": "le sable",
+          "en": "sand"
+        },
+        {
+          "id": "u11-l5-w10",
+          "fr": "la vague",
+          "en": "wave"
+        },
+        {
+          "id": "u11-l5-w11",
+          "fr": "l'étoile",
+          "en": "star",
+          "tip": "Feminine: l'étoile."
+        },
+        {
+          "id": "u11-l5-w12",
+          "fr": "la lune",
+          "en": "moon"
+        },
+        {
+          "id": "u11-l5-w13",
+          "fr": "le ruisseau",
+          "en": "stream",
+          "tip": "A small river."
+        },
+        {
+          "id": "u11-l5-w14",
+          "fr": "le rocher",
+          "en": "rock"
+        },
+        {
+          "id": "u11-l5-w15",
+          "fr": "le brouillard",
+          "en": "fog"
+        },
+        {
+          "id": "u11-l5-w16",
+          "fr": "doux(ce)",
+          "en": "mild, soft",
+          "tip": "Il fait doux: it is mild."
+        },
+        {
+          "id": "u11-l5-w17",
+          "fr": "gris(e)",
+          "en": "grey"
+        },
+        {
+          "id": "u11-l5-w18",
+          "fr": "la chaleur",
+          "en": "heat",
+          "tip": "Feminine. J'aime la chaleur."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u11-l5-s1",
+          "fr": "Les oiseaux sont dans la forêt.",
+          "en": "The birds are in the forest.",
+          "note": "u11-l5-n2"
+        },
+        {
+          "id": "u11-l5-s2",
+          "fr": "Le lac est très beau.",
+          "en": "The lake is very beautiful.",
+          "note": "u11-l5-n1"
+        },
+        {
+          "id": "u11-l5-s3",
+          "fr": "Il y a un nuage sur la colline.",
+          "en": "A cloud is over the hill.",
+          "note": "u11-l5-n2"
+        },
+        {
+          "id": "u11-l5-s4",
+          "fr": "L'herbe est verte, Paul.",
+          "en": "The grass is green, Paul.",
+          "note": "u11-l5-n1"
+        },
+        {
+          "id": "u11-l5-s5",
+          "fr": "Je vais au lac avec Léa.",
+          "en": "I'm going to the lake with Léa.",
+          "note": "u11-l5-n2"
+        },
+        {
+          "id": "u11-l5-s6",
+          "fr": "Nous jouons sur le sable.",
+          "en": "We play on the sand.",
+          "note": "u11-l5-n2"
+        },
+        {
+          "id": "u11-l5-s7",
+          "fr": "Il fait très chaud, Paul !",
+          "en": "It's very hot, Paul!",
+          "note": "u11-l5-n3"
+        },
+        {
+          "id": "u11-l5-s8",
+          "fr": "J'aime la chaleur.",
+          "en": "I like the heat."
+        },
+        {
+          "id": "u11-l5-s9",
+          "fr": "Un orage, ce soir !",
+          "en": "A storm, tonight!",
+          "note": "u11-l5-n1"
+        },
+        {
+          "id": "u11-l5-s10",
+          "fr": "La lune est belle ce soir.",
+          "en": "The moon is beautiful tonight.",
+          "note": "u11-l5-n1"
+        },
+        {
+          "id": "u11-l5-s11",
+          "fr": "Le rocher est gris.",
+          "en": "The rock is grey.",
+          "note": "u11-l5-n1"
+        },
+        {
+          "id": "u11-l5-s12",
+          "fr": "Le ruisseau est petit, la rivière est grande.",
+          "en": "The stream is small, the river is big."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u11-l5-g1",
+          "prompt": "Les ___ sont dans la forêt.",
+          "en": "The birds are in the forest.",
+          "answer": "oiseaux",
+          "options": [
+            "oiseaux",
+            "oiseau"
+          ],
+          "why": "u11-l5-n1"
+        },
+        {
+          "id": "u11-l5-g2",
+          "prompt": "Nous jouons ___ le sable.",
+          "en": "We play on the sand.",
+          "answer": "sur",
+          "options": [
+            "sur",
+            "dans"
+          ],
+          "why": "u11-l5-n2"
+        },
+        {
+          "id": "u11-l5-g3",
+          "prompt": "___ lac est très beau.",
+          "en": "The lake is very beautiful.",
+          "answer": "Le",
+          "options": [
+            "Le",
+            "La"
+          ],
+          "why": "u11-l5-n1"
+        },
+        {
+          "id": "u11-l5-g4",
+          "prompt": "Il y a un ___ sur la colline.",
+          "en": "A cloud is over the hill.",
+          "answer": "nuage",
+          "options": [
+            "nuage",
+            "nuages"
+          ],
+          "why": "u11-l5-n1"
+        },
+        {
+          "id": "u11-l5-g5",
+          "prompt": "Il fait très ___, Paul !",
+          "en": "It's very hot, Paul!",
+          "answer": "chaud",
+          "options": [
+            "chaud",
+            "chaude"
+          ],
+          "why": "u11-l5-n3"
+        },
+        {
+          "id": "u11-l5-g6",
+          "prompt": "Il fait ___ ce soir.",
+          "en": "It's mild tonight.",
+          "answer": "doux",
+          "options": [
+            "doux",
+            "douce"
+          ],
+          "why": "u11-l5-n3"
+        },
+        {
+          "id": "u11-l5-g7",
+          "prompt": "___ orage, ce soir !",
+          "en": "A storm, tonight!",
+          "answer": "Un",
+          "options": [
+            "Un",
+            "Une"
+          ],
+          "why": "u11-l5-n1"
+        },
+        {
+          "id": "u11-l5-g8",
+          "prompt": "___ lune est belle ce soir.",
+          "en": "The moon is beautiful tonight.",
+          "answer": "La",
+          "options": [
+            "La",
+            "Le"
+          ],
+          "why": "u11-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u11-l5-v1",
+          "kind": "scale",
+          "title": "From very cold to very hot",
+          "caption": "Weather phrases from the coldest to the hottest. Doux and bon sit in the middle.",
+          "from": "il fait très froid",
+          "to": "il fait très chaud",
+          "items": [
+            {
+              "fr": "Il fait très froid.",
+              "en": "It is very cold."
+            },
+            {
+              "fr": "Il fait froid.",
+              "en": "It is cold."
+            },
+            {
+              "fr": "Il fait doux.",
+              "en": "It is mild."
+            },
+            {
+              "fr": "Il fait bon.",
+              "en": "It is pleasantly warm."
+            },
+            {
+              "fr": "Il fait chaud.",
+              "en": "It is hot."
+            },
+            {
+              "fr": "Il fait très chaud.",
+              "en": "It is very hot."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u11-l5-r1",
+          "kind": "poem",
+          "title": "Il fait beau",
+          "source": "Written for the course",
+          "intro": "A short poem about a sunny day, a hill and a lake. Read it aloud, then answer the questions.",
+          "lines": [
+            {
+              "fr": "Il fait beau aujourd'hui.",
+              "en": "The weather is nice today."
+            },
+            {
+              "fr": "Un oiseau est dans le jardin.",
+              "en": "A bird is in the garden."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Il fait chaud sur la colline.",
+              "en": "It is hot on the hill."
+            },
+            {
+              "fr": "L'herbe est verte, le lac est bleu.",
+              "en": "The grass is green, the lake is blue."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Il fait doux ce soir sur le sable,",
+              "en": "It is mild tonight on the sand,"
+            },
+            {
+              "fr": "je suis content, avec Léa.",
+              "en": "I am happy, with Léa."
+            },
+            {
+              "fr": "Il fait beau, il fait beau.",
+              "en": "It's nice, it's nice."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where is the bird in the poem?",
+              "options": [
+                "In the garden.",
+                "On the sea.",
+                "In the house."
+              ],
+              "answer": "In the garden."
+            },
+            {
+              "q": "What colour is the lake?",
+              "options": [
+                "Green",
+                "Blue",
+                "Grey"
+              ],
+              "answer": "Blue"
+            },
+            {
+              "q": "Who is the speaker with at the end?",
+              "options": [
+                "Léa",
+                "Paul",
+                "Minou"
+              ],
+              "answer": "Léa"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
