@@ -21,9 +21,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **C1** (Stage 7)
 
-- [ ] Unit 105: French society today
-- [ ] Unit 106: Spoken French
-- [ ] Unit 107: Humour and implicit meaning
 - [ ] Unit 108: Idioms III
 - [ ] Unit 109: DALF C1
 
@@ -63,6 +60,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 107: Humour and implicit meaning — irony, understatement, puns; a comic story
+- [x] Unit 106: Spoken French — slang, verlan, youth language, informal grammar
+- [x] Unit 105: French society today — laïcité, immigration, the regions, the welfare state
 - [x] Unit 104: Philosophy and ideas — freedom, happiness, progress; Voltaire, Candide
 - [x] Unit 103: Arts and heritage — painting, architecture, film criticism; the Impressionists
 - [x] Unit 102: Media and information — fake news, the press, social networks, advertising

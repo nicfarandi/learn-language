@@ -1,0 +1,2002 @@
+{
+  "id": "u105",
+  "number": 105,
+  "title": "French society today",
+  "summary": "Understand how French society is organised and debated: laïcité and the 1905 law, immigration and nationality, the regions, the welfare state, and the symbols of the Republic.",
+  "canDo": [
+    "I can explain what the 1905 law says, who must be neutral and where the exceptions are.",
+    "I can talk about immigration and nationality with precise words (immigré, étranger, droit du sol).",
+    "I can describe France's communes, départements and regions, and the place of regional languages.",
+    "I can explain how French social protection is funded and what the Republic's symbols mean."
+  ],
+  "lessons": [
+    {
+      "id": "u105-l1",
+      "title": "Laïcité",
+      "goal": "Je peux expliquer ce que dit la loi de 1905, qui doit être neutre, et où se trouvent les exceptions.",
+      "notes": [
+        {
+          "id": "u105-l1-n1",
+          "title": "La loi de 1905",
+          "body": "La **loi du 9 décembre 1905** organise la **séparation des Églises et de l'État**. Son article 1 dit : « La République assure la **liberté de conscience**. » Son article 2 dit : « La République ne reconnaît, ne salarie ni ne **subventionne** aucun **culte**. » L'État ne choisit donc aucune religion : il protège la liberté de croire, de ne pas croire ou de changer de religion, dans les limites de l'**ordre public**. In short: the 1905 law separates religions from the State, which protects every belief but pays for none.",
+          "examples": [
+            {
+              "fr": "Depuis 1905, l'État ne subventionne aucun culte.",
+              "en": "Since 1905, the State has funded no religion."
+            },
+            {
+              "fr": "La liberté de conscience permet aussi d'être athée.",
+              "en": "Freedom of conscience also means you can be an atheist."
+            },
+            {
+              "fr": "Chacun est libre de se convertir ou de quitter sa religion.",
+              "en": "Everyone is free to convert or to leave their religion."
+            }
+          ]
+        },
+        {
+          "id": "u105-l1-n2",
+          "title": "Qui doit être neutre ?",
+          "body": "La **neutralité** s'impose à l'État et à ses **agents publics** : un professeur de l'école publique ou un employé de mairie ne montre pas sa religion au travail. Les usagers des services publics, eux, sont libres de montrer leur foi, sauf les élèves des écoles, collèges et lycées publics : depuis la loi de 2004, ils ne peuvent pas porter de **signes religieux ostensibles**. Le **prosélytisme** (chercher à convertir les autres) n'a pas sa place à l'école. In short: public servants must stay neutral; users are free, except pupils in state schools since 2004.",
+          "examples": [
+            {
+              "fr": "Au guichet de la mairie, l'agent public doit rester neutre.",
+              "en": "At the town hall counter, the public servant must remain neutral."
+            },
+            {
+              "fr": "Une usagère peut porter un signe religieux à la mairie.",
+              "en": "A member of the public may wear a religious symbol at the town hall."
+            },
+            {
+              "fr": "À l'école publique, les signes religieux ostensibles sont interdits depuis 2004.",
+              "en": "In state schools, conspicuous religious symbols have been banned since 2004."
+            }
+          ]
+        },
+        {
+          "id": "u105-l1-n3",
+          "title": "Exceptions et débats",
+          "body": "La laïcité française a ses exceptions. En **Alsace-Moselle**, allemande en 1905, le **concordat** de 1801 s'applique toujours : l'État y rémunère les prêtres, les pasteurs et les rabbins. Ailleurs, les églises construites avant 1905 appartiennent à l'État ou aux communes, qui entretiennent ces **lieux de culte**. La loi de 1905 permet aussi de payer des **aumôneries** dans les hôpitaux ou les prisons. Enfin, la laïcité reste un sujet de débat : tout le monde n'en fixe pas les limites au même endroit. In short: Alsace-Moselle keeps the 1801 concordat, pre-1905 churches are public property, chaplaincies can be funded, and laïcité is still debated.",
+          "examples": [
+            {
+              "fr": "En Alsace-Moselle, le concordat de 1801 s'applique toujours.",
+              "en": "In Alsace-Moselle, the 1801 concordat still applies."
+            },
+            {
+              "fr": "La commune entretient cette église, construite avant 1905.",
+              "en": "The commune maintains this church, built before 1905."
+            },
+            {
+              "fr": "Au collège, on étudie le fait religieux en cours d'histoire, sans prosélytisme.",
+              "en": "At secondary school, religion is studied as a fact of society in history lessons, without trying to convert anyone."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u105-l1-w1",
+          "fr": "la séparation des Églises et de l'État",
+          "en": "the separation of the Churches and the State"
+        },
+        {
+          "id": "u105-l1-w2",
+          "fr": "le culte",
+          "en": "worship; religion (as organised practice)",
+          "tip": "Le libre exercice des cultes: the freedom to practise religions."
+        },
+        {
+          "id": "u105-l1-w3",
+          "fr": "la croyance",
+          "en": "belief"
+        },
+        {
+          "id": "u105-l1-w4",
+          "fr": "croyant(e)",
+          "en": "religious, believer"
+        },
+        {
+          "id": "u105-l1-w5",
+          "fr": "athée",
+          "en": "atheist"
+        },
+        {
+          "id": "u105-l1-w6",
+          "fr": "pratiquant(e)",
+          "en": "practising (a religion)"
+        },
+        {
+          "id": "u105-l1-w7",
+          "fr": "le fidèle / la fidèle",
+          "en": "believer, worshipper (member of a faith)"
+        },
+        {
+          "id": "u105-l1-w8",
+          "fr": "la liberté de conscience",
+          "en": "freedom of conscience"
+        },
+        {
+          "id": "u105-l1-w9",
+          "fr": "le signe religieux",
+          "en": "religious symbol"
+        },
+        {
+          "id": "u105-l1-w10",
+          "fr": "ostensible",
+          "en": "conspicuous, plainly visible",
+          "tip": "The 2004 law bans symbols worn ostensiblement (conspicuously)."
+        },
+        {
+          "id": "u105-l1-w11",
+          "fr": "le prosélytisme",
+          "en": "proselytising, trying to convert others"
+        },
+        {
+          "id": "u105-l1-w12",
+          "fr": "le lieu de culte",
+          "en": "place of worship"
+        },
+        {
+          "id": "u105-l1-w13",
+          "fr": "l'agent public",
+          "en": "public servant (State, town hall, hospital…)"
+        },
+        {
+          "id": "u105-l1-w14",
+          "fr": "l'aumônerie",
+          "en": "chaplaincy",
+          "tip": "The final -e is silent: [o-mo-nʁi]."
+        },
+        {
+          "id": "u105-l1-w15",
+          "fr": "subventionner",
+          "en": "to subsidise, to fund"
+        },
+        {
+          "id": "u105-l1-w16",
+          "fr": "le concordat",
+          "en": "concordat (agreement between a state and a Church)"
+        },
+        {
+          "id": "u105-l1-w17",
+          "fr": "l'ordre public",
+          "en": "public order, law and order"
+        },
+        {
+          "id": "u105-l1-w18",
+          "fr": "le fait religieux",
+          "en": "religion as a social and historical fact"
+        },
+        {
+          "id": "u105-l1-w19",
+          "fr": "le blasphème",
+          "en": "blasphemy"
+        },
+        {
+          "id": "u105-l1-w20",
+          "fr": "se convertir",
+          "en": "to convert (to a religion)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u105-l1-s1",
+          "fr": "La loi de 1905 organise la séparation des Églises et de l'État.",
+          "en": "The 1905 law organises the separation of the Churches and the State.",
+          "note": "u105-l1-n1"
+        },
+        {
+          "id": "u105-l1-s2",
+          "fr": "La République ne reconnaît, ne salarie ni ne subventionne aucun culte.",
+          "en": "The Republic neither recognises, nor pays, nor subsidises any religion.",
+          "note": "u105-l1-n1"
+        },
+        {
+          "id": "u105-l1-s3",
+          "fr": "La liberté de conscience protège aussi bien les croyants que les athées.",
+          "en": "Freedom of conscience protects believers and atheists alike.",
+          "note": "u105-l1-n1"
+        },
+        {
+          "id": "u105-l1-s4",
+          "fr": "Le libre exercice des cultes n'est limité que par l'ordre public.",
+          "en": "The free practice of religion is limited only by public order.",
+          "note": "u105-l1-n1"
+        },
+        {
+          "id": "u105-l1-s5",
+          "fr": "Ma grand-mère est croyante, mais peu pratiquante.",
+          "en": "My grandmother is a believer, but she rarely practises.",
+          "note": "u105-l1-n1"
+        },
+        {
+          "id": "u105-l1-s6",
+          "fr": "Au guichet de la mairie, l'agent public doit rester neutre.",
+          "en": "At the town hall counter, the public servant must remain neutral.",
+          "note": "u105-l1-n2"
+        },
+        {
+          "id": "u105-l1-s7",
+          "fr": "La neutralité concerne l'État et ses agents, pas les usagers.",
+          "en": "Neutrality applies to the State and its staff, not to members of the public.",
+          "note": "u105-l1-n2"
+        },
+        {
+          "id": "u105-l1-s8",
+          "fr": "Depuis 2004, les élèves des écoles publiques ne peuvent pas porter de signes religieux ostensibles.",
+          "en": "Since 2004, pupils in state schools may not wear conspicuous religious symbols.",
+          "note": "u105-l1-n2"
+        },
+        {
+          "id": "u105-l1-s9",
+          "fr": "Le prosélytisme n'a pas sa place à l'école publique.",
+          "en": "Proselytising has no place in state schools.",
+          "note": "u105-l1-n2"
+        },
+        {
+          "id": "u105-l1-s10",
+          "fr": "En Alsace-Moselle, le concordat de 1801 s'applique toujours.",
+          "en": "In Alsace-Moselle, the 1801 concordat still applies.",
+          "note": "u105-l1-n3"
+        },
+        {
+          "id": "u105-l1-s11",
+          "fr": "La commune entretient ce lieu de culte, construit avant 1905.",
+          "en": "The commune maintains this place of worship, built before 1905.",
+          "note": "u105-l1-n3"
+        },
+        {
+          "id": "u105-l1-s12",
+          "fr": "En France, le blasphème n'est pas un délit : on peut critiquer une religion, mais pas inciter à la haine contre ses fidèles.",
+          "en": "In France, blasphemy is not an offence: you may criticise a religion, but not incite hatred against its followers.",
+          "note": "u105-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u105-l1-g1",
+          "prompt": "La République ne reconnaît, ne salarie ___ ne subventionne aucun culte.",
+          "en": "The Republic neither recognises, nor pays, nor subsidises any religion.",
+          "answer": "ni",
+          "options": [
+            "ni",
+            "pas",
+            "non"
+          ],
+          "why": "u105-l1-n1"
+        },
+        {
+          "id": "u105-l1-g2",
+          "prompt": "La République assure la liberté ___ conscience.",
+          "en": "The Republic guarantees freedom of conscience.",
+          "answer": "de",
+          "options": [
+            "de",
+            "du",
+            "la"
+          ],
+          "why": "u105-l1-n1"
+        },
+        {
+          "id": "u105-l1-g3",
+          "prompt": "Chacun est libre de ___ ou de quitter sa religion.",
+          "en": "Everyone is free to convert or to leave their religion.",
+          "answer": "se convertir",
+          "options": [
+            "se convertir",
+            "convertir",
+            "se converti"
+          ],
+          "why": "u105-l1-n1"
+        },
+        {
+          "id": "u105-l1-g4",
+          "prompt": "Ma grand-mère est croyante, mais peu ___.",
+          "en": "My grandmother is a believer, but she rarely practises.",
+          "answer": "pratiquante",
+          "options": [
+            "pratiquante",
+            "pratiquant",
+            "pratiquantes"
+          ],
+          "why": "u105-l1-n1"
+        },
+        {
+          "id": "u105-l1-g5",
+          "prompt": "L'agent public doit respecter le principe de ___.",
+          "en": "The public servant must respect the principle of neutrality.",
+          "answer": "neutralité",
+          "options": [
+            "neutralité",
+            "neutre",
+            "neutralement"
+          ],
+          "why": "u105-l1-n2"
+        },
+        {
+          "id": "u105-l1-g6",
+          "prompt": "Depuis 2004, les signes religieux ___ sont interdits à l'école publique.",
+          "en": "Since 2004, conspicuous religious symbols have been banned in state schools.",
+          "answer": "ostensibles",
+          "options": [
+            "ostensibles",
+            "ostensible",
+            "ostensiblement"
+          ],
+          "why": "u105-l1-n2"
+        },
+        {
+          "id": "u105-l1-g7",
+          "prompt": "En France, le blasphème n'est pas ___ délit.",
+          "en": "In France, blasphemy is not an offence.",
+          "answer": "un",
+          "options": [
+            "un",
+            "une",
+            "de"
+          ],
+          "why": "u105-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u105-l1-v1",
+          "kind": "timeline",
+          "title": "La laïcité, étape par étape",
+          "caption": "Les grandes dates, de la Révolution à aujourd'hui.",
+          "points": [
+            {
+              "label": "1789",
+              "fr": "Article 10 de la Déclaration des droits de l'homme : nul ne doit être inquiété pour ses opinions, « même religieuses ».",
+              "en": "Article 10 of the Declaration of the Rights of Man: no one may be troubled for their opinions, \"even religious ones\"."
+            },
+            {
+              "label": "1801",
+              "fr": "Concordat entre Bonaparte et le pape : l'État paie le clergé catholique.",
+              "en": "Concordat between Bonaparte and the Pope: the State pays the Catholic clergy."
+            },
+            {
+              "label": "1881–1882",
+              "fr": "Lois Jules Ferry : l'école publique devient gratuite, obligatoire et laïque.",
+              "en": "Jules Ferry laws: state primary school becomes free, compulsory and secular."
+            },
+            {
+              "label": "1905",
+              "fr": "Loi de séparation des Églises et de l'État.",
+              "en": "Law separating the Churches and the State."
+            },
+            {
+              "label": "1946",
+              "fr": "La Constitution déclare la République « laïque ».",
+              "en": "The Constitution declares the Republic \"secular\"."
+            },
+            {
+              "label": "1958",
+              "fr": "Article 1 de la Constitution : la République « respecte toutes les croyances ».",
+              "en": "Article 1 of the Constitution: the Republic \"respects all beliefs\"."
+            },
+            {
+              "label": "2004",
+              "fr": "Loi sur les signes religieux ostensibles à l'école publique.",
+              "en": "Law on conspicuous religious symbols in state schools."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u105-l1-r1",
+          "kind": "culture",
+          "title": "Ce que disent les textes",
+          "source": "Loi du 9 décembre 1905 ; Constitution du 4 octobre 1958, article 1",
+          "intro": "The founding texts of French secularism, quoted exactly. Notice what the State promises, and what it refuses to do.",
+          "lines": [
+            {
+              "fr": "Loi de 1905, article 1 : « La République assure la liberté de conscience. Elle garantit le libre exercice des cultes sous les seules restrictions édictées ci-après dans l'intérêt de l'ordre public. »",
+              "en": "1905 law, article 1: \"The Republic ensures freedom of conscience. It guarantees the free practice of religions, subject only to the restrictions set out below in the interest of public order.\""
+            },
+            {
+              "fr": "Loi de 1905, article 2 : « La République ne reconnaît, ne salarie ni ne subventionne aucun culte. »",
+              "en": "1905 law, article 2: \"The Republic neither recognises, nor pays, nor subsidises any religion.\""
+            },
+            {
+              "fr": "Constitution de 1958, article 1 : « La France est une République indivisible, laïque, démocratique et sociale. »",
+              "en": "1958 Constitution, article 1: \"France is an indivisible, secular, democratic and social Republic.\""
+            },
+            {
+              "fr": "La suite de l'article : « Elle assure l'égalité devant la loi de tous les citoyens sans distinction d'origine, de race ou de religion. Elle respecte toutes les croyances. »",
+              "en": "The article goes on: \"It ensures the equality of all citizens before the law, without distinction of origin, race or religion. It respects all beliefs.\""
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is the only limit the 1905 law puts on the practice of religion?",
+              "options": [
+                "Public order",
+                "The opinion of the mayor",
+                "The number of believers"
+              ],
+              "answer": "Public order"
+            },
+            {
+              "q": "What does the State refuse to do, according to article 2?",
+              "options": [
+                "Recognise, pay or fund any religion",
+                "Allow people to be atheists",
+                "Protect places of worship"
+              ],
+              "answer": "Recognise, pay or fund any religion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u105-l2",
+      "title": "Immigration",
+      "goal": "Je peux parler de l'immigration avec des mots précis et des faits vérifiés.",
+      "notes": [
+        {
+          "id": "u105-l2-n1",
+          "title": "Les mots justes",
+          "body": "Les mots comptent. Pour l'Insee (l'institut de la statistique), un **immigré** est une personne née étrangère à l'étranger et qui vit en France. Un étranger, lui, n'a pas la nationalité française. Les deux ne se recouvrent pas : un immigré **naturalisé** devient français, mais reste immigré dans les statistiques ; un enfant né en France de parents étrangers peut être étranger sans être immigré. In short: an immigrant is someone born abroad as a foreigner; a foreigner lacks French nationality; the two groups overlap but differ.",
+          "examples": [
+            {
+              "fr": "Un immigré naturalisé est français, mais il reste immigré pour l'Insee.",
+              "en": "A naturalised immigrant is French, but remains an immigrant for the statistics office."
+            },
+            {
+              "fr": "Elle a obtenu un titre de séjour de dix ans.",
+              "en": "She got a ten-year residence permit."
+            },
+            {
+              "fr": "Environ un habitant sur dix est immigré, selon l'Insee.",
+              "en": "About one resident in ten is an immigrant, according to the statistics office."
+            }
+          ],
+          "more": "**Intégration** ou **assimilation** ? L'assimilation demande d'adopter entièrement la culture du pays d'accueil ; l'intégration permet de garder une part de sa culture d'origine tout en participant pleinement à la société. Le choix du mot est déjà une prise de position dans le débat."
+        },
+        {
+          "id": "u105-l2-n2",
+          "title": "Devenir français",
+          "body": "On devient français de plusieurs façons. Par le **droit du sang** : un enfant dont un parent est français est français. Par le **droit du sol** : un enfant né en France de parents étrangers devient français à sa majorité, s'il a vécu en France au moins cinq ans depuis ses onze ans ; s'il a un parent lui-même né en France, il est français dès la naissance. Enfin, un adulte peut demander la **naturalisation**. In short: French nationality comes through a French parent, through birth in France (usually at 18), or by naturalisation.",
+          "examples": [
+            {
+              "fr": "Né à Lyon de parents marocains, Karim est devenu français à dix-huit ans.",
+              "en": "Born in Lyon to Moroccan parents, Karim became French at eighteen."
+            },
+            {
+              "fr": "La France combine le droit du sol et le droit du sang.",
+              "en": "France combines birthright citizenship and citizenship by descent."
+            },
+            {
+              "fr": "Après sa naturalisation, elle a pu voter pour la première fois.",
+              "en": "After her naturalisation, she was able to vote for the first time."
+            }
+          ]
+        },
+        {
+          "id": "u105-l2-n3",
+          "title": "Asile et regroupement familial",
+          "body": "Un **demandeur d'asile** fuit des persécutions et demande la protection de la France. Si l'Ofpra (l'office chargé de l'asile) accepte sa demande, il obtient le statut de **réfugié**. Le **droit d'asile** est inscrit dans le préambule de la Constitution de 1946. Le **regroupement familial**, organisé depuis 1976, permet à un étranger installé en France de faire venir sa famille, sous conditions de ressources et de logement. In short: asylum seekers can become refugees; asylum is written into the 1946 preamble; family reunification lets settled foreigners bring their family.",
+          "examples": [
+            {
+              "fr": "« Tout homme persécuté en raison de son action en faveur de la liberté a droit d'asile sur les territoires de la République. »",
+              "en": "\"Anyone persecuted because of their action in favour of freedom has the right of asylum on the territories of the Republic.\" (1946 preamble)"
+            },
+            {
+              "fr": "Sa demande d'asile a été acceptée : elle a obtenu le statut de réfugié.",
+              "en": "Her asylum application was accepted: she was granted refugee status."
+            },
+            {
+              "fr": "Grâce au regroupement familial, ses enfants l'ont rejoint en France.",
+              "en": "Thanks to family reunification, his children joined him in France."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u105-l2-w1",
+          "fr": "l'immigré / l'immigrée",
+          "en": "immigrant",
+          "tip": "For the Insee: born a foreigner abroad, now living in France."
+        },
+        {
+          "id": "u105-l2-w2",
+          "fr": "l'immigration",
+          "en": "immigration"
+        },
+        {
+          "id": "u105-l2-w3",
+          "fr": "le pays d'origine",
+          "en": "country of origin"
+        },
+        {
+          "id": "u105-l2-w4",
+          "fr": "le pays d'accueil",
+          "en": "host country"
+        },
+        {
+          "id": "u105-l2-w5",
+          "fr": "la naturalisation",
+          "en": "naturalisation (becoming a citizen)"
+        },
+        {
+          "id": "u105-l2-w6",
+          "fr": "le titre de séjour",
+          "en": "residence permit"
+        },
+        {
+          "id": "u105-l2-w7",
+          "fr": "le droit du sol",
+          "en": "birthright citizenship (by place of birth)"
+        },
+        {
+          "id": "u105-l2-w8",
+          "fr": "le droit du sang",
+          "en": "citizenship by descent (through a parent)"
+        },
+        {
+          "id": "u105-l2-w9",
+          "fr": "le demandeur d'asile / la demandeuse d'asile",
+          "en": "asylum seeker"
+        },
+        {
+          "id": "u105-l2-w10",
+          "fr": "le statut de réfugié",
+          "en": "refugee status"
+        },
+        {
+          "id": "u105-l2-w11",
+          "fr": "le droit d'asile",
+          "en": "right of asylum"
+        },
+        {
+          "id": "u105-l2-w12",
+          "fr": "le regroupement familial",
+          "en": "family reunification"
+        },
+        {
+          "id": "u105-l2-w13",
+          "fr": "la vague d'immigration",
+          "en": "wave of immigration"
+        },
+        {
+          "id": "u105-l2-w14",
+          "fr": "le descendant / la descendante",
+          "en": "descendant"
+        },
+        {
+          "id": "u105-l2-w15",
+          "fr": "l'intégration",
+          "en": "integration"
+        },
+        {
+          "id": "u105-l2-w16",
+          "fr": "l'assimilation",
+          "en": "assimilation"
+        },
+        {
+          "id": "u105-l2-w17",
+          "fr": "le brassage",
+          "en": "mixing, intermingling (of peoples, cultures)"
+        },
+        {
+          "id": "u105-l2-w18",
+          "fr": "le solde migratoire",
+          "en": "net migration"
+        },
+        {
+          "id": "u105-l2-w19",
+          "fr": "l'apport",
+          "en": "contribution"
+        },
+        {
+          "id": "u105-l2-w20",
+          "fr": "le sans-papiers / la sans-papiers",
+          "en": "undocumented migrant",
+          "tip": "Invariable: des sans-papiers."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u105-l2-s1",
+          "fr": "Pour l'Insee, un immigré est une personne née étrangère à l'étranger.",
+          "en": "For the statistics office, an immigrant is a person born a foreigner abroad.",
+          "note": "u105-l2-n1"
+        },
+        {
+          "id": "u105-l2-s2",
+          "fr": "Elle a quitté son pays d'origine à vingt ans pour faire ses études.",
+          "en": "She left her country of origin at twenty to study.",
+          "note": "u105-l2-n1"
+        },
+        {
+          "id": "u105-l2-s3",
+          "fr": "La France est un pays d'accueil depuis le XIXe siècle.",
+          "en": "France has been a host country since the nineteenth century.",
+          "note": "u105-l2-n1"
+        },
+        {
+          "id": "u105-l2-s4",
+          "fr": "Les sans-papiers vivent en France sans titre de séjour.",
+          "en": "Undocumented migrants live in France without a residence permit.",
+          "note": "u105-l2-n1"
+        },
+        {
+          "id": "u105-l2-s5",
+          "fr": "Le solde migratoire est la différence entre les arrivées et les départs.",
+          "en": "Net migration is the difference between arrivals and departures.",
+          "note": "u105-l2-n1"
+        },
+        {
+          "id": "u105-l2-s6",
+          "fr": "Beaucoup de Français ont un grand-parent immigré : la France est un pays de brassage.",
+          "en": "Many French people have an immigrant grandparent: France is a country where peoples mix.",
+          "note": "u105-l2-n1"
+        },
+        {
+          "id": "u105-l2-s7",
+          "fr": "Les historiens étudient l'apport des immigrés à l'économie française.",
+          "en": "Historians study the contribution of immigrants to the French economy.",
+          "note": "u105-l2-n1"
+        },
+        {
+          "id": "u105-l2-s8",
+          "fr": "Faut-il parler d'intégration ou d'assimilation ? Le débat est ancien.",
+          "en": "Should we talk about integration or assimilation? The debate is an old one.",
+          "note": "u105-l2-n1"
+        },
+        {
+          "id": "u105-l2-s9",
+          "fr": "La France combine le droit du sol et le droit du sang.",
+          "en": "France combines birthright citizenship and citizenship by descent.",
+          "note": "u105-l2-n2"
+        },
+        {
+          "id": "u105-l2-s10",
+          "fr": "Ce descendant d'immigrés italiens a obtenu sa naturalisation à trente ans.",
+          "en": "This descendant of Italian immigrants was naturalised at thirty.",
+          "note": "u105-l2-n2"
+        },
+        {
+          "id": "u105-l2-s11",
+          "fr": "Sa demande d'asile a été acceptée : elle a obtenu le statut de réfugié.",
+          "en": "Her asylum application was accepted: she was granted refugee status.",
+          "note": "u105-l2-n3"
+        },
+        {
+          "id": "u105-l2-s12",
+          "fr": "Le regroupement familial existe en France depuis 1976.",
+          "en": "Family reunification has existed in France since 1976.",
+          "note": "u105-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u105-l2-g1",
+          "prompt": "Pour l'Insee, un immigré est une personne née étrangère ___ l'étranger.",
+          "en": "For the statistics office, an immigrant is born a foreigner abroad.",
+          "answer": "à",
+          "options": [
+            "à",
+            "en",
+            "de"
+          ],
+          "why": "u105-l2-n1"
+        },
+        {
+          "id": "u105-l2-g2",
+          "prompt": "Sans titre de ___, il est difficile de trouver un travail déclaré.",
+          "en": "Without a residence permit, it is hard to find a legal job.",
+          "answer": "séjour",
+          "options": [
+            "séjour",
+            "séjours",
+            "séjourner"
+          ],
+          "why": "u105-l2-n1"
+        },
+        {
+          "id": "u105-l2-g3",
+          "prompt": "La France combine le droit du sol et le droit ___ sang.",
+          "en": "France combines birthright citizenship and citizenship by descent.",
+          "answer": "du",
+          "options": [
+            "du",
+            "de",
+            "le"
+          ],
+          "why": "u105-l2-n2"
+        },
+        {
+          "id": "u105-l2-g4",
+          "prompt": "Un enfant né en France de parents étrangers peut devenir français à sa ___.",
+          "en": "A child born in France to foreign parents can become French when they come of age.",
+          "answer": "majorité",
+          "options": [
+            "majorité",
+            "majeur",
+            "majorités"
+          ],
+          "why": "u105-l2-n2"
+        },
+        {
+          "id": "u105-l2-g5",
+          "prompt": "Après ___ naturalisation, elle a pu voter.",
+          "en": "After her naturalisation, she was able to vote.",
+          "answer": "sa",
+          "options": [
+            "sa",
+            "son",
+            "ses"
+          ],
+          "why": "u105-l2-n2"
+        },
+        {
+          "id": "u105-l2-g6",
+          "prompt": "Les ___ d'asile attendent souvent plusieurs mois une réponse.",
+          "en": "Asylum seekers often wait several months for an answer.",
+          "answer": "demandeurs",
+          "options": [
+            "demandeurs",
+            "demandeur",
+            "demandé"
+          ],
+          "why": "u105-l2-n3"
+        },
+        {
+          "id": "u105-l2-g7",
+          "prompt": "Grâce au regroupement ___, ses enfants l'ont rejoint en France.",
+          "en": "Thanks to family reunification, his children joined him in France.",
+          "answer": "familial",
+          "options": [
+            "familial",
+            "familiale",
+            "famille"
+          ],
+          "why": "u105-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u105-l2-v1",
+          "kind": "timeline",
+          "title": "Les grandes vagues d'immigration",
+          "caption": "Simplifié : chaque période a aussi connu d'autres arrivées.",
+          "points": [
+            {
+              "label": "Fin du XIXe s.",
+              "fr": "Des Belges et des Italiens viennent travailler dans les usines et les mines.",
+              "en": "Belgians and Italians come to work in factories and mines."
+            },
+            {
+              "label": "Années 1920",
+              "fr": "Après la Grande Guerre, la France manque de bras : Italiens, Polonais et Espagnols arrivent.",
+              "en": "After the Great War, France is short of workers: Italians, Poles and Spaniards arrive."
+            },
+            {
+              "label": "1939",
+              "fr": "La Retirada : près d'un demi-million de républicains espagnols fuient vers la France.",
+              "en": "The Retirada: nearly half a million Spanish Republicans flee to France."
+            },
+            {
+              "label": "1945–1975",
+              "fr": "Les Trente Glorieuses : Algériens, Portugais, Marocains et Tunisiens viennent travailler dans l'industrie et le bâtiment.",
+              "en": "The post-war boom: Algerians, Portuguese, Moroccans and Tunisians come to work in industry and construction."
+            },
+            {
+              "label": "1974",
+              "fr": "La France suspend l'immigration de travail.",
+              "en": "France suspends labour immigration."
+            },
+            {
+              "label": "1976",
+              "fr": "Le regroupement familial est organisé par décret.",
+              "en": "Family reunification is set out by decree."
+            },
+            {
+              "label": "Depuis 1990",
+              "fr": "Les origines se diversifient : Afrique subsaharienne, Asie, Europe de l'Est.",
+              "en": "Origins become more varied: sub-Saharan Africa, Asia, Eastern Europe."
+            }
+          ]
+        },
+        {
+          "id": "u105-l2-v2",
+          "kind": "bars",
+          "title": "Où sont nés les immigrés vivant en France ?",
+          "caption": "Insee, 2023, chiffres arrondis.",
+          "unit": "%",
+          "items": [
+            {
+              "label": "Afrique",
+              "value": 48
+            },
+            {
+              "label": "Europe",
+              "value": 32
+            },
+            {
+              "label": "Asie",
+              "value": 14
+            },
+            {
+              "label": "Amériques, Océanie",
+              "value": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u105-l3",
+      "title": "Les régions",
+      "goal": "Je peux décrire l'organisation territoriale de la France et parler des identités régionales.",
+      "notes": [
+        {
+          "id": "u105-l3-n1",
+          "title": "Une République décentralisée",
+          "body": "La France a longtemps été un pays très **centralisé** : presque tout se décidait à Paris. Aujourd'hui encore, on appelle **jacobin** quelqu'un qui défend un État central fort. Depuis les lois de **décentralisation** de 1982, les **collectivités territoriales** (communes, départements, régions) gèrent elles-mêmes une partie des affaires locales. Depuis 2003, la Constitution le dit : « Son organisation est décentralisée. » In short: France was very centralised; since 1982, local authorities run part of local affairs, and since 2003 the Constitution calls the Republic decentralised.",
+          "examples": [
+            {
+              "fr": "Depuis 1986, les conseillers régionaux sont élus au suffrage universel.",
+              "en": "Since 1986, regional councillors have been elected by universal suffrage."
+            },
+            {
+              "fr": "Le préfet représente l'État dans le département.",
+              "en": "The prefect represents the State in the département."
+            },
+            {
+              "fr": "Ce ministre est un vrai jacobin : pour lui, tout doit se décider à Paris.",
+              "en": "This minister is a real centralist: for him, everything must be decided in Paris."
+            }
+          ]
+        },
+        {
+          "id": "u105-l3-n2",
+          "title": "La carte de France",
+          "body": "La France compte environ 35 000 **communes**, 101 **départements** (créés en 1790) et 18 **régions** : 13 dans l'**Hexagone**, Corse comprise, et 5 en outre-mer. En 2016, une **fusion** a réduit le nombre de régions de l'Hexagone de 22 à 13 ; ce nouveau **découpage** a parfois fâché les habitants. Chaque département a un **chef-lieu**, où se trouve la préfecture. Les communes se regroupent aussi en **intercommunalités** pour gérer ensemble l'eau, les déchets ou les transports. In short: about 35,000 communes, 101 départements and 18 regions; in 2016, mergers cut mainland regions from 22 to 13.",
+          "examples": [
+            {
+              "fr": "En 2016, l'Alsace, la Lorraine et la Champagne-Ardenne ont fusionné dans la région Grand Est.",
+              "en": "In 2016, Alsace, Lorraine and Champagne-Ardenne merged into the Grand Est region."
+            },
+            {
+              "fr": "Le chef-lieu du Jura est Lons-le-Saunier.",
+              "en": "The administrative centre of the Jura is Lons-le-Saunier."
+            },
+            {
+              "fr": "Notre village fait partie d'une intercommunalité de vingt communes.",
+              "en": "Our village belongs to a grouping of twenty communes."
+            }
+          ]
+        },
+        {
+          "id": "u105-l3-n3",
+          "title": "Langues et identités régionales",
+          "body": "Le français est la langue de la République (article 2 de la Constitution). Mais depuis 2008, l'article 75-1 ajoute : « Les langues régionales appartiennent au patrimoine de la France. » On parle encore le **breton**, l'**occitan**, le basque, l'alsacien, le corse ou le créole. Attention : le mot **patois** peut sembler méprisant ; dites plutôt « langue régionale ». Le **régionalisme** défend ces cultures, et parfois plus d'autonomie. In short: French is the language of the Republic, but regional languages have been part of France's heritage since 2008; avoid 'patois', which can sound dismissive.",
+          "examples": [
+            {
+              "fr": "« Les langues régionales appartiennent au patrimoine de la France. »",
+              "en": "\"Regional languages belong to the heritage of France.\" (Constitution, article 75-1)"
+            },
+            {
+              "fr": "Ma grand-mère parlait occitan avec ses voisins, mais jamais à l'école.",
+              "en": "My grandmother spoke Occitan with her neighbours, but never at school."
+            },
+            {
+              "fr": "Dans le Midi, l'accent et le terroir font partie de l'identité locale.",
+              "en": "In the South of France, the accent and the local traditions are part of local identity."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u105-l3-w1",
+          "fr": "l'Hexagone",
+          "en": "mainland France (the Hexagon)",
+          "tip": "From the country's six-sided shape on the map."
+        },
+        {
+          "id": "u105-l3-w2",
+          "fr": "la collectivité territoriale",
+          "en": "local authority"
+        },
+        {
+          "id": "u105-l3-w3",
+          "fr": "le conseil régional",
+          "en": "regional council"
+        },
+        {
+          "id": "u105-l3-w4",
+          "fr": "le conseil départemental",
+          "en": "departmental council"
+        },
+        {
+          "id": "u105-l3-w5",
+          "fr": "le préfet / la préfète",
+          "en": "prefect (the State's representative)"
+        },
+        {
+          "id": "u105-l3-w6",
+          "fr": "la décentralisation",
+          "en": "decentralisation"
+        },
+        {
+          "id": "u105-l3-w7",
+          "fr": "le centralisme",
+          "en": "centralism"
+        },
+        {
+          "id": "u105-l3-w8",
+          "fr": "jacobin(e)",
+          "en": "centralist (in the Jacobin tradition)"
+        },
+        {
+          "id": "u105-l3-w9",
+          "fr": "la langue régionale",
+          "en": "regional language"
+        },
+        {
+          "id": "u105-l3-w10",
+          "fr": "le breton",
+          "en": "Breton (language)"
+        },
+        {
+          "id": "u105-l3-w11",
+          "fr": "l'occitan",
+          "en": "Occitan (language)"
+        },
+        {
+          "id": "u105-l3-w12",
+          "fr": "le patois",
+          "en": "local dialect",
+          "tip": "Can sound condescending: prefer langue régionale."
+        },
+        {
+          "id": "u105-l3-w13",
+          "fr": "le Midi",
+          "en": "the South of France"
+        },
+        {
+          "id": "u105-l3-w14",
+          "fr": "le terroir",
+          "en": "local area and its traditions (food, wine, know-how)"
+        },
+        {
+          "id": "u105-l3-w15",
+          "fr": "le régionalisme",
+          "en": "regionalism"
+        },
+        {
+          "id": "u105-l3-w16",
+          "fr": "l'intercommunalité",
+          "en": "grouping of communes"
+        },
+        {
+          "id": "u105-l3-w17",
+          "fr": "le chef-lieu",
+          "en": "administrative centre (of a département)",
+          "tip": "Plural: des chefs-lieux."
+        },
+        {
+          "id": "u105-l3-w18",
+          "fr": "la fusion",
+          "en": "merger"
+        },
+        {
+          "id": "u105-l3-w19",
+          "fr": "le découpage",
+          "en": "division, (map of) boundaries"
+        },
+        {
+          "id": "u105-l3-w20",
+          "fr": "l'attachement",
+          "en": "attachment"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u105-l3-s1",
+          "fr": "Dans l'Hexagone, on compte treize régions, dont la Corse.",
+          "en": "In mainland France there are thirteen regions, including Corsica.",
+          "note": "u105-l3-n2"
+        },
+        {
+          "id": "u105-l3-s2",
+          "fr": "Le conseil régional s'occupe notamment des lycées et des trains régionaux.",
+          "en": "The regional council is responsible for upper secondary schools and regional trains, among other things.",
+          "note": "u105-l3-n1"
+        },
+        {
+          "id": "u105-l3-s3",
+          "fr": "Le conseil départemental gère les collèges et une grande partie de l'aide sociale.",
+          "en": "The departmental council runs lower secondary schools and much of social assistance.",
+          "note": "u105-l3-n1"
+        },
+        {
+          "id": "u105-l3-s4",
+          "fr": "Le préfet représente l'État dans le département.",
+          "en": "The prefect represents the State in the département.",
+          "note": "u105-l3-n1"
+        },
+        {
+          "id": "u105-l3-s5",
+          "fr": "Avec la décentralisation, les élus locaux ont obtenu plus de pouvoirs.",
+          "en": "With decentralisation, local elected officials gained more powers.",
+          "note": "u105-l3-n1"
+        },
+        {
+          "id": "u105-l3-s6",
+          "fr": "Ce ministre est un vrai jacobin : pour lui, tout doit se décider à Paris.",
+          "en": "This minister is a real centralist: for him, everything must be decided in Paris.",
+          "note": "u105-l3-n1"
+        },
+        {
+          "id": "u105-l3-s7",
+          "fr": "Les adversaires du centralisme réclament plus de libertés locales.",
+          "en": "Opponents of centralism call for more local freedom.",
+          "note": "u105-l3-n1"
+        },
+        {
+          "id": "u105-l3-s8",
+          "fr": "En 2016, la fusion des régions a créé de grandes régions comme le Grand Est.",
+          "en": "In 2016, the merger of regions created large regions such as the Grand Est.",
+          "note": "u105-l3-n2"
+        },
+        {
+          "id": "u105-l3-s9",
+          "fr": "Le nouveau découpage a fâché certains Alsaciens, très attachés à leur région.",
+          "en": "The new boundaries angered some Alsatians, who are very attached to their region.",
+          "note": "u105-l3-n2"
+        },
+        {
+          "id": "u105-l3-s10",
+          "fr": "Ma grand-mère parlait occitan avec ses voisins, mais jamais à l'école.",
+          "en": "My grandmother spoke Occitan with her neighbours, but never at school.",
+          "note": "u105-l3-n3"
+        },
+        {
+          "id": "u105-l3-s11",
+          "fr": "À Quimper, des écoles enseignent en breton dès la maternelle.",
+          "en": "In Quimper, some schools teach in Breton from nursery school on.",
+          "note": "u105-l3-n3"
+        },
+        {
+          "id": "u105-l3-s12",
+          "fr": "Dans le Midi, l'attachement au terroir reste très fort.",
+          "en": "In the South of France, attachment to local traditions remains very strong.",
+          "note": "u105-l3-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u105-l3-g1",
+          "prompt": "Le préfet représente l'État ___ le département.",
+          "en": "The prefect represents the State in the département.",
+          "answer": "dans",
+          "options": [
+            "dans",
+            "en",
+            "à"
+          ],
+          "why": "u105-l3-n1"
+        },
+        {
+          "id": "u105-l3-g2",
+          "prompt": "Ce ministre est très ___ : pour lui, tout doit se décider à Paris.",
+          "en": "This minister is very centralist: for him, everything must be decided in Paris.",
+          "answer": "jacobin",
+          "options": [
+            "jacobin",
+            "jacobine",
+            "jacobins"
+          ],
+          "why": "u105-l3-n1"
+        },
+        {
+          "id": "u105-l3-g3",
+          "prompt": "Les ___ territoriales gèrent une partie des affaires locales.",
+          "en": "Local authorities run part of local affairs.",
+          "answer": "collectivités",
+          "options": [
+            "collectivités",
+            "collectivité",
+            "collectifs"
+          ],
+          "why": "u105-l3-n1"
+        },
+        {
+          "id": "u105-l3-g4",
+          "prompt": "Depuis 2016, l'Hexagone compte treize ___.",
+          "en": "Since 2016, mainland France has had thirteen regions.",
+          "answer": "régions",
+          "options": [
+            "régions",
+            "région",
+            "régionales"
+          ],
+          "why": "u105-l3-n2"
+        },
+        {
+          "id": "u105-l3-g5",
+          "prompt": "Le ___ du Jura est Lons-le-Saunier.",
+          "en": "The administrative centre of the Jura is Lons-le-Saunier.",
+          "answer": "chef-lieu",
+          "options": [
+            "chef-lieu",
+            "chef-lieux",
+            "chefs-lieu"
+          ],
+          "why": "u105-l3-n2"
+        },
+        {
+          "id": "u105-l3-g6",
+          "prompt": "Le nouveau découpage a fâché les habitants, très attachés ___ leur région.",
+          "en": "The new boundaries angered the inhabitants, who are very attached to their region.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "why": "u105-l3-n2"
+        },
+        {
+          "id": "u105-l3-g7",
+          "prompt": "Les langues régionales appartiennent ___ patrimoine de la France.",
+          "en": "Regional languages belong to the heritage of France.",
+          "answer": "au",
+          "options": [
+            "au",
+            "du",
+            "le"
+          ],
+          "why": "u105-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u105-l3-v1",
+          "kind": "table",
+          "title": "Qui fait quoi ?",
+          "caption": "Quelques compétences de chaque niveau (liste simplifiée).",
+          "head": [
+            "Niveau",
+            "Assemblée",
+            "Exemples de compétences"
+          ],
+          "rows": [
+            [
+              "Commune",
+              "conseil municipal (le maire)",
+              "écoles primaires, état civil, urbanisme"
+            ],
+            [
+              "Intercommunalité",
+              "conseil communautaire",
+              "déchets, eau, transports locaux"
+            ],
+            [
+              "Département",
+              "conseil départemental",
+              "collèges, RSA, routes départementales"
+            ],
+            [
+              "Région",
+              "conseil régional",
+              "lycées, trains régionaux, développement économique"
+            ],
+            [
+              "État",
+              "Parlement et gouvernement (le préfet dans chaque département)",
+              "défense, justice, police, diplômes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u105-l4",
+      "title": "L'État-providence",
+      "goal": "Je peux expliquer comment fonctionne la protection sociale en France et en présenter les débats.",
+      "notes": [
+        {
+          "id": "u105-l4-n1",
+          "title": "Née en 1945",
+          "body": "La **Sécurité sociale** est créée par les ordonnances d'octobre 1945, dans l'esprit du programme du Conseil national de la Résistance. L'idée : protéger chacun, tout au long de la vie, contre les grands risques (maladie, accidents du travail, vieillesse, charges de famille). On parle d'**État-providence** quand l'État organise ainsi la **protection sociale**. Familièrement, on dit **la Sécu**. In short: social security was created in October 1945, in the spirit of the Resistance programme; the welfare state protects people against life's big risks.",
+          "examples": [
+            {
+              "fr": "La Sécu a été créée en 1945, à la Libération.",
+              "en": "Social security was created in 1945, at the Liberation."
+            },
+            {
+              "fr": "Grâce à la Sécu, une grande partie de mes soins est remboursée.",
+              "en": "Thanks to social security, most of my medical care is reimbursed."
+            },
+            {
+              "fr": "L'État-providence protège contre la maladie, le chômage et la vieillesse.",
+              "en": "The welfare state protects against illness, unemployment and old age."
+            }
+          ]
+        },
+        {
+          "id": "u105-l4-n2",
+          "title": "Cotiser et redistribuer",
+          "body": "La protection sociale est financée surtout par les **cotisations sociales**, prises sur les salaires, et par des impôts comme la **CSG** (créée en 1991). Les retraites fonctionnent **par répartition** : les **cotisants** d'aujourd'hui paient les pensions des retraités d'aujourd'hui. Avec les impôts, ces **prélèvements obligatoires** permettent une **redistribution** : c'est la **solidarité nationale**. In short: welfare is funded by wage contributions and taxes such as the CSG; pensions are pay-as-you-go, so today's workers pay today's pensions.",
+          "examples": [
+            {
+              "fr": "Dans un système par répartition, les actifs paient les retraites des retraités.",
+              "en": "In a pay-as-you-go system, people in work pay the pensions of the retired."
+            },
+            {
+              "fr": "La CSG est prélevée sur presque tous les revenus.",
+              "en": "The CSG is levied on almost all income."
+            },
+            {
+              "fr": "La redistribution réduit les inégalités de revenus.",
+              "en": "Redistribution reduces income inequality."
+            }
+          ]
+        },
+        {
+          "id": "u105-l4-n3",
+          "title": "Des aides et des débats",
+          "body": "Les **prestations sociales** sont nombreuses : **allocations familiales** versées par la **CAF**, **aide au logement**, **RSA** pour les personnes sans ressources. Le RSA joue le rôle de **filet de sécurité**. Mais beaucoup d'**ayants droit** ne demandent pas les aides : c'est le **non-recours**. Et le déficit de la Sécu, le « **trou de la Sécu** », fait débat : faut-il cotiser plus, dépenser moins ou réformer le système ? Les réponses dépendent des choix politiques de chacun. In short: there are many benefits (child benefit, housing aid, RSA); many entitled people don't claim them; how to handle the deficit is a political debate.",
+          "examples": [
+            {
+              "fr": "Le RSA a remplacé le RMI en 2009.",
+              "en": "The RSA replaced the RMI in 2009."
+            },
+            {
+              "fr": "Le non-recours prive des milliers de familles d'aides auxquelles elles ont droit.",
+              "en": "Non-take-up deprives thousands of families of benefits they are entitled to."
+            },
+            {
+              "fr": "Chaque gouvernement promet de combler le trou de la Sécu.",
+              "en": "Every government promises to plug the social security deficit."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u105-l4-w1",
+          "fr": "l'État-providence",
+          "en": "welfare state"
+        },
+        {
+          "id": "u105-l4-w2",
+          "fr": "la protection sociale",
+          "en": "social protection, welfare"
+        },
+        {
+          "id": "u105-l4-w3",
+          "fr": "la Sécu",
+          "en": "social security (familiar)",
+          "tip": "Short for la Sécurité sociale."
+        },
+        {
+          "id": "u105-l4-w4",
+          "fr": "les prestations sociales",
+          "en": "social benefits"
+        },
+        {
+          "id": "u105-l4-w5",
+          "fr": "les allocations familiales",
+          "en": "child benefit"
+        },
+        {
+          "id": "u105-l4-w6",
+          "fr": "le RSA",
+          "en": "minimum income benefit (revenu de solidarité active)"
+        },
+        {
+          "id": "u105-l4-w7",
+          "fr": "la retraite par répartition",
+          "en": "pay-as-you-go pension system"
+        },
+        {
+          "id": "u105-l4-w8",
+          "fr": "le cotisant / la cotisante",
+          "en": "contributor (who pays social contributions)"
+        },
+        {
+          "id": "u105-l4-w9",
+          "fr": "la solidarité nationale",
+          "en": "national solidarity"
+        },
+        {
+          "id": "u105-l4-w10",
+          "fr": "le filet de sécurité",
+          "en": "safety net"
+        },
+        {
+          "id": "u105-l4-w11",
+          "fr": "l'aide au logement",
+          "en": "housing benefit"
+        },
+        {
+          "id": "u105-l4-w12",
+          "fr": "le trou de la Sécu",
+          "en": "the social security deficit (familiar)"
+        },
+        {
+          "id": "u105-l4-w13",
+          "fr": "la redistribution",
+          "en": "redistribution"
+        },
+        {
+          "id": "u105-l4-w14",
+          "fr": "les cotisations sociales",
+          "en": "social contributions (taken from wages)"
+        },
+        {
+          "id": "u105-l4-w15",
+          "fr": "la CSG",
+          "en": "general social contribution (a tax on almost all income)"
+        },
+        {
+          "id": "u105-l4-w16",
+          "fr": "le reste à charge",
+          "en": "out-of-pocket cost"
+        },
+        {
+          "id": "u105-l4-w17",
+          "fr": "universel(le)",
+          "en": "universal"
+        },
+        {
+          "id": "u105-l4-w18",
+          "fr": "le non-recours",
+          "en": "non-take-up (of benefits)"
+        },
+        {
+          "id": "u105-l4-w19",
+          "fr": "l'ayant droit",
+          "en": "person entitled, beneficiary",
+          "tip": "Plural: les ayants droit."
+        },
+        {
+          "id": "u105-l4-w20",
+          "fr": "la CAF",
+          "en": "family allowance office (caisse d'allocations familiales)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u105-l4-s1",
+          "fr": "La Sécurité sociale a été créée en 1945, à la Libération.",
+          "en": "Social security was created in 1945, at the Liberation.",
+          "note": "u105-l4-n1"
+        },
+        {
+          "id": "u105-l4-s2",
+          "fr": "L'État-providence protège contre la maladie, le chômage et la vieillesse.",
+          "en": "The welfare state protects against illness, unemployment and old age.",
+          "note": "u105-l4-n1"
+        },
+        {
+          "id": "u105-l4-s3",
+          "fr": "Avec la Sécu et une mutuelle, son reste à charge est très faible.",
+          "en": "With social security and top-up insurance, her out-of-pocket costs are very low.",
+          "note": "u105-l4-n1"
+        },
+        {
+          "id": "u105-l4-s4",
+          "fr": "L'aide au logement est versée par la CAF.",
+          "en": "Housing benefit is paid by the family allowance office.",
+          "note": "u105-l4-n3"
+        },
+        {
+          "id": "u105-l4-s5",
+          "fr": "La Sécurité sociale compte aujourd'hui cinq branches, dont la famille et la retraite.",
+          "en": "Social security now has five branches, including family and pensions.",
+          "note": "u105-l4-n1"
+        },
+        {
+          "id": "u105-l4-s6",
+          "fr": "En France, l'assurance maladie est presque universelle.",
+          "en": "In France, health insurance is almost universal.",
+          "note": "u105-l4-n1"
+        },
+        {
+          "id": "u105-l4-s7",
+          "fr": "Dans un système par répartition, les cotisants paient les pensions des retraités.",
+          "en": "In a pay-as-you-go system, contributors pay the pensions of the retired.",
+          "note": "u105-l4-n2"
+        },
+        {
+          "id": "u105-l4-s8",
+          "fr": "Les cotisations sociales financent une grande partie de la protection sociale.",
+          "en": "Social contributions fund a large part of social protection.",
+          "note": "u105-l4-n2"
+        },
+        {
+          "id": "u105-l4-s9",
+          "fr": "Pour ses défenseurs, la redistribution est une forme de solidarité nationale.",
+          "en": "For its supporters, redistribution is a form of national solidarity.",
+          "note": "u105-l4-n2"
+        },
+        {
+          "id": "u105-l4-s10",
+          "fr": "Les allocations familiales sont versées par la CAF dès le deuxième enfant.",
+          "en": "Child benefit is paid by the family allowance office from the second child on.",
+          "note": "u105-l4-n3"
+        },
+        {
+          "id": "u105-l4-s11",
+          "fr": "Le RSA sert de filet de sécurité aux personnes sans ressources.",
+          "en": "The RSA acts as a safety net for people with no income.",
+          "note": "u105-l4-n3"
+        },
+        {
+          "id": "u105-l4-s12",
+          "fr": "À cause du non-recours, des ayants droit ne touchent pas les prestations sociales prévues.",
+          "en": "Because of non-take-up, some entitled people do not receive the benefits intended for them.",
+          "note": "u105-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u105-l4-g1",
+          "prompt": "La Sécurité sociale a été créée ___ 1945.",
+          "en": "Social security was created in 1945.",
+          "answer": "en",
+          "options": [
+            "en",
+            "à",
+            "dans"
+          ],
+          "why": "u105-l4-n1"
+        },
+        {
+          "id": "u105-l4-g2",
+          "prompt": "Dans un système par ___, les actifs paient les pensions des retraités.",
+          "en": "In a pay-as-you-go system, people in work pay the pensions of the retired.",
+          "answer": "répartition",
+          "options": [
+            "répartition",
+            "répartir",
+            "réparti"
+          ],
+          "why": "u105-l4-n2"
+        },
+        {
+          "id": "u105-l4-g3",
+          "prompt": "La CSG est prélevée sur presque tous les ___.",
+          "en": "The CSG is levied on almost all income.",
+          "answer": "revenus",
+          "options": [
+            "revenus",
+            "revenu",
+            "revenues"
+          ],
+          "why": "u105-l4-n2"
+        },
+        {
+          "id": "u105-l4-g4",
+          "prompt": "Les cotisations ___ sont prises sur les salaires.",
+          "en": "Social contributions are taken from wages.",
+          "answer": "sociales",
+          "options": [
+            "sociales",
+            "sociaux",
+            "social"
+          ],
+          "why": "u105-l4-n2"
+        },
+        {
+          "id": "u105-l4-g5",
+          "prompt": "Les allocations familiales sont versées ___ la CAF.",
+          "en": "Child benefit is paid by the family allowance office.",
+          "answer": "par",
+          "options": [
+            "par",
+            "de",
+            "en"
+          ],
+          "why": "u105-l4-n3"
+        },
+        {
+          "id": "u105-l4-g6",
+          "prompt": "Le RSA sert de filet de ___ aux personnes sans ressources.",
+          "en": "The RSA acts as a safety net for people with no income.",
+          "answer": "sécurité",
+          "options": [
+            "sécurité",
+            "sécurisé",
+            "sûr"
+          ],
+          "why": "u105-l4-n3"
+        },
+        {
+          "id": "u105-l4-g7",
+          "prompt": "Ne pas demander une aide à laquelle on a droit, c'est le ___.",
+          "en": "Not claiming a benefit you are entitled to is called non-take-up.",
+          "answer": "non-recours",
+          "options": [
+            "non-recours",
+            "non-recourir",
+            "non-recourt"
+          ],
+          "why": "u105-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u105-l4-v1",
+          "kind": "table",
+          "title": "Les cinq branches de la Sécurité sociale",
+          "caption": "La branche autonomie existe depuis 2021.",
+          "head": [
+            "Branche",
+            "Ce qu'elle couvre",
+            "Exemple"
+          ],
+          "rows": [
+            [
+              "Maladie",
+              "les soins et les médicaments",
+              "le remboursement d'une consultation"
+            ],
+            [
+              "Accidents du travail et maladies professionnelles",
+              "les risques liés au travail",
+              "une blessure sur un chantier"
+            ],
+            [
+              "Vieillesse",
+              "les retraites",
+              "la pension de retraite"
+            ],
+            [
+              "Famille",
+              "les charges de famille, le logement",
+              "les allocations familiales, les aides au logement"
+            ],
+            [
+              "Autonomie",
+              "la perte d'autonomie, le handicap",
+              "l'aide aux personnes âgées dépendantes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u105-l5",
+      "title": "Les valeurs de la République",
+      "goal": "Je peux comprendre un reportage sur une cérémonie de citoyenneté et présenter les symboles de la République.",
+      "notes": [
+        {
+          "id": "u105-l5-n1",
+          "title": "Ce que dit la Constitution",
+          "body": "L'article 1 de la Constitution de 1958 définit la France comme une République **indivisible** (la loi est la même pour tous, sur tout le territoire), **laïque**, démocratique et sociale. L'article 2 fixe les symboles : la langue (le français), l'**emblème** (le **drapeau tricolore**), l'**hymne national** (La Marseillaise), la devise (« Liberté, Égalité, Fraternité ») et le **principe** : « gouvernement du peuple, par le peuple et pour le peuple ». In short: article 1 defines the Republic; article 2 sets its language, flag, anthem, motto and principle.",
+          "examples": [
+            {
+              "fr": "La France est une République indivisible, laïque, démocratique et sociale.",
+              "en": "France is an indivisible, secular, democratic and social Republic."
+            },
+            {
+              "fr": "L'emblème national est le drapeau tricolore, bleu, blanc, rouge.",
+              "en": "The national emblem is the tricolour flag, blue, white and red."
+            },
+            {
+              "fr": "Son principe est : gouvernement du peuple, par le peuple et pour le peuple.",
+              "en": "Its principle is: government of the people, by the people and for the people."
+            }
+          ]
+        },
+        {
+          "id": "u105-l5-n2",
+          "title": "Le style du compte rendu officiel",
+          "body": "Pour raconter un événement officiel, la presse aime le **passif** (*être* + participe passé), qui met l'accent sur l'action plutôt que sur la personne qui agit : « le décret **est publié** au Journal officiel ». Elle utilise aussi des participes en tête de phrase pour aller vite : « **Née** au Brésil, Rosa vit en France depuis douze ans. » Attention à l'accord du participe avec le sujet. In short: official reports favour the passive and opening participles; make the participle agree with the subject.",
+          "examples": [
+            {
+              "fr": "Leur nom avait été publié au Journal officiel.",
+              "en": "Their names had been published in the Journal officiel."
+            },
+            {
+              "fr": "Née au Brésil, Rosa vit à Vallonsec depuis douze ans.",
+              "en": "Born in Brazil, Rosa has lived in Vallonsec for twelve years."
+            },
+            {
+              "fr": "La cérémonie a été ouverte par le sous-préfet.",
+              "en": "The ceremony was opened by the sub-prefect."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u105-l5-w1",
+          "fr": "la cérémonie d'accueil",
+          "en": "welcome ceremony"
+        },
+        {
+          "id": "u105-l5-w2",
+          "fr": "le décret",
+          "en": "decree"
+        },
+        {
+          "id": "u105-l5-w3",
+          "fr": "le Journal officiel",
+          "en": "official gazette (where laws and decrees are published)"
+        },
+        {
+          "id": "u105-l5-w4",
+          "fr": "le sous-préfet / la sous-préfète",
+          "en": "sub-prefect (the State's representative in part of a département)"
+        },
+        {
+          "id": "u105-l5-w5",
+          "fr": "les droits et devoirs",
+          "en": "rights and duties"
+        },
+        {
+          "id": "u105-l5-w6",
+          "fr": "Marianne",
+          "en": "Marianne (the woman who symbolises the Republic)"
+        },
+        {
+          "id": "u105-l5-w7",
+          "fr": "le buste",
+          "en": "bust (sculpture)"
+        },
+        {
+          "id": "u105-l5-w8",
+          "fr": "l'allégorie",
+          "en": "allegory"
+        },
+        {
+          "id": "u105-l5-w9",
+          "fr": "l'emblème",
+          "en": "emblem"
+        },
+        {
+          "id": "u105-l5-w10",
+          "fr": "le drapeau tricolore",
+          "en": "the tricolour flag"
+        },
+        {
+          "id": "u105-l5-w11",
+          "fr": "l'hymne national",
+          "en": "national anthem",
+          "tip": "The h is silent and mute: l'hymne, [imn]."
+        },
+        {
+          "id": "u105-l5-w12",
+          "fr": "la prise de la Bastille",
+          "en": "the storming of the Bastille"
+        },
+        {
+          "id": "u105-l5-w13",
+          "fr": "indivisible",
+          "en": "indivisible"
+        },
+        {
+          "id": "u105-l5-w14",
+          "fr": "laïque",
+          "en": "secular"
+        },
+        {
+          "id": "u105-l5-w15",
+          "fr": "l'appartenance",
+          "en": "belonging"
+        },
+        {
+          "id": "u105-l5-w16",
+          "fr": "la patrie",
+          "en": "homeland, fatherland"
+        },
+        {
+          "id": "u105-l5-w17",
+          "fr": "le principe",
+          "en": "principle"
+        },
+        {
+          "id": "u105-l5-w18",
+          "fr": "un à un",
+          "en": "one by one"
+        },
+        {
+          "id": "u105-l5-w19",
+          "fr": "le vivre-ensemble",
+          "en": "living together, social harmony"
+        },
+        {
+          "id": "u105-l5-w20",
+          "fr": "la nation",
+          "en": "nation"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u105-l5-s1",
+          "fr": "Leur nom avait été publié au Journal officiel, dans un décret de naturalisation.",
+          "en": "Their names had been published in the Journal officiel, in a naturalisation decree.",
+          "note": "u105-l5-n2"
+        },
+        {
+          "id": "u105-l5-s2",
+          "fr": "La cérémonie d'accueil a lieu à la préfecture.",
+          "en": "The welcome ceremony takes place at the prefecture.",
+          "note": "u105-l5-n2"
+        },
+        {
+          "id": "u105-l5-s3",
+          "fr": "Chaque nouveau citoyen reçoit la charte des droits et devoirs du citoyen français.",
+          "en": "Each new citizen receives the charter of the rights and duties of the French citizen.",
+          "note": "u105-l5-n2"
+        },
+        {
+          "id": "u105-l5-s4",
+          "fr": "Derrière l'estrade, on voyait le buste de Marianne et le drapeau tricolore.",
+          "en": "Behind the platform you could see the bust of Marianne and the tricolour flag.",
+          "note": "u105-l5-n1"
+        },
+        {
+          "id": "u105-l5-s5",
+          "fr": "Marianne est une allégorie de la République.",
+          "en": "Marianne is an allegory of the Republic.",
+          "note": "u105-l5-n1"
+        },
+        {
+          "id": "u105-l5-s6",
+          "fr": "La Marseillaise est l'hymne national depuis 1879.",
+          "en": "La Marseillaise has been the national anthem since 1879.",
+          "note": "u105-l5-n1"
+        },
+        {
+          "id": "u105-l5-s7",
+          "fr": "Le 14 Juillet rappelle la prise de la Bastille, en 1789.",
+          "en": "The 14th of July commemorates the storming of the Bastille, in 1789.",
+          "note": "u105-l5-n1"
+        },
+        {
+          "id": "u105-l5-s8",
+          "fr": "Indivisible veut dire que la loi est la même pour tous, partout.",
+          "en": "Indivisible means that the law is the same for everyone, everywhere.",
+          "note": "u105-l5-n1"
+        },
+        {
+          "id": "u105-l5-s9",
+          "fr": "Très émue, Rosa avait les larmes aux yeux pendant ce moment solennel.",
+          "en": "Deeply moved, Rosa had tears in her eyes during this solemn moment.",
+          "note": "u105-l5-n2"
+        },
+        {
+          "id": "u105-l5-s10",
+          "fr": "Un à un, les nouveaux citoyens ont été appelés par le sous-préfet.",
+          "en": "One by one, the new citizens were called up by the sub-prefect.",
+          "note": "u105-l5-n2"
+        },
+        {
+          "id": "u105-l5-s11",
+          "fr": "Pour elle, l'appartenance à la nation passe par le vivre-ensemble au quotidien.",
+          "en": "For her, belonging to the nation comes through living together day to day.",
+          "note": "u105-l5-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u105-l5-g1",
+          "prompt": "Leur nom avait été ___ au Journal officiel.",
+          "en": "Their names had been published in the Journal officiel.",
+          "answer": "publié",
+          "options": [
+            "publié",
+            "publier",
+            "publiait"
+          ],
+          "why": "u105-l5-n2"
+        },
+        {
+          "id": "u105-l5-g2",
+          "prompt": "___ au Brésil, Rosa vit à Vallonsec depuis douze ans.",
+          "en": "Born in Brazil, Rosa has lived in Vallonsec for twelve years.",
+          "answer": "Née",
+          "options": [
+            "Née",
+            "Né",
+            "Naître"
+          ],
+          "why": "u105-l5-n2"
+        },
+        {
+          "id": "u105-l5-g3",
+          "prompt": "La cérémonie a été ouverte ___ le sous-préfet.",
+          "en": "The ceremony was opened by the sub-prefect.",
+          "answer": "par",
+          "options": [
+            "par",
+            "de",
+            "à"
+          ],
+          "why": "u105-l5-n2"
+        },
+        {
+          "id": "u105-l5-g4",
+          "prompt": "L'emblème national est le drapeau ___.",
+          "en": "The national emblem is the tricolour flag.",
+          "answer": "tricolore",
+          "options": [
+            "tricolore",
+            "tricolores",
+            "tricolor"
+          ],
+          "why": "u105-l5-n1"
+        },
+        {
+          "id": "u105-l5-g5",
+          "prompt": "La France est une République ___, laïque, démocratique et sociale.",
+          "en": "France is an indivisible, secular, democratic and social Republic.",
+          "answer": "indivisible",
+          "options": [
+            "indivisible",
+            "indivisibles",
+            "indivisiblement"
+          ],
+          "why": "u105-l5-n1"
+        },
+        {
+          "id": "u105-l5-g6",
+          "prompt": "Le 14 Juillet rappelle la ___ de la Bastille.",
+          "en": "The 14th of July commemorates the storming of the Bastille.",
+          "answer": "prise",
+          "options": [
+            "prise",
+            "pris",
+            "prix"
+          ],
+          "why": "u105-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u105-l5-v1",
+          "kind": "table",
+          "title": "Les symboles de la République",
+          "caption": "La langue, l'emblème, l'hymne, la devise et le principe figurent dans l'article 2 de la Constitution.",
+          "head": [
+            "Symbole",
+            "Depuis",
+            "À savoir"
+          ],
+          "rows": [
+            [
+              "La devise « Liberté, Égalité, Fraternité »",
+              "la Révolution",
+              "écrite sur les mairies et les écoles"
+            ],
+            [
+              "Le drapeau tricolore",
+              "1794",
+              "bleu, blanc, rouge"
+            ],
+            [
+              "La Marseillaise",
+              "1792 (hymne national en 1795, puis en 1879)",
+              "écrite par Rouget de Lisle"
+            ],
+            [
+              "Le 14 Juillet",
+              "fête nationale depuis 1880",
+              "rappelle 1789 et la fête de la Fédération de 1790"
+            ],
+            [
+              "Marianne",
+              "la Révolution",
+              "son buste est dans les mairies"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u105-l5-r1",
+          "kind": "article",
+          "title": "Bienvenue dans la citoyenneté française",
+          "source": "Written for the course",
+          "intro": "Plume reports for L'Écho de Vallonsec on a ceremony where forty people receive French nationality. Notice how the speech explains each word of article 1.",
+          "lines": [
+            {
+              "fr": "Mardi soir, dans le grand salon de la préfecture, quarante personnes attendaient en silence. Toutes venaient d'être naturalisées : leur nom avait été publié quelques semaines plus tôt au Journal officiel, dans un décret de naturalisation.",
+              "en": "On Tuesday evening, in the great hall of the prefecture, forty people waited in silence. All of them had just been naturalised: their names had been published a few weeks earlier in the Journal officiel, in a naturalisation decree."
+            },
+            {
+              "fr": "Parmi elles, Rosa Mendes, infirmière à Vallonsec. Née au Brésil, elle vit en France depuis douze ans.",
+              "en": "Among them was Rosa Mendes, a nurse in Vallonsec. Born in Brazil, she has lived in France for twelve years."
+            },
+            {
+              "fr": "Derrière l'estrade, le buste de Marianne et le drapeau tricolore. Le sous-préfet a ouvert la cérémonie d'accueil par un discours sur les valeurs de la République.",
+              "en": "Behind the platform stood the bust of Marianne and the tricolour flag. The sub-prefect opened the welcome ceremony with a speech on the values of the Republic."
+            },
+            {
+              "fr": "Il a d'abord rappelé l'article 1 de la Constitution : la France est une République « indivisible, laïque, démocratique et sociale ».",
+              "en": "He first recalled article 1 of the Constitution: France is an \"indivisible, secular, democratic and social\" Republic."
+            },
+            {
+              "fr": "« Indivisible, cela veut dire que la loi est la même pour tous, partout. Laïque, que l'État n'impose aucune religion et respecte toutes les croyances. Démocratique, que le pouvoir vient du peuple. Sociale, que la nation n'abandonne pas les plus fragiles. »",
+              "en": "\"Indivisible means that the law is the same for everyone, everywhere. Secular, that the State imposes no religion and respects all beliefs. Democratic, that power comes from the people. Social, that the nation does not abandon the most vulnerable.\""
+            },
+            {
+              "fr": "Il a ensuite présenté les symboles : la devise, le drapeau, La Marseillaise, écrite en 1792 par Rouget de Lisle, et le 14 Juillet, fête nationale depuis 1880.",
+              "en": "He then presented the symbols: the motto, the flag, La Marseillaise, written in 1792 by Rouget de Lisle, and the 14th of July, national holiday since 1880."
+            },
+            {
+              "fr": "Un à un, les nouveaux citoyens ont été appelés. Chacun a reçu son décret et la charte des droits et devoirs du citoyen français.",
+              "en": "One by one, the new citizens were called up. Each received their decree and the charter of the rights and duties of the French citizen."
+            },
+            {
+              "fr": "Kofi Mensah, professeur de mathématiques né au Ghana, a pris la parole au nom du groupe : « Dans ma tête, je suis devenu français bien avant aujourd'hui. Mais ce papier change une chose : maintenant, je peux voter. »",
+              "en": "Kofi Mensah, a maths teacher born in Ghana, spoke on behalf of the group: \"In my head, I became French long before today. But this piece of paper changes one thing: now I can vote.\""
+            },
+            {
+              "fr": "Puis tout le monde s'est levé pour l'hymne national. Certains connaissaient les paroles par cœur ; d'autres lisaient le texte distribué à l'entrée.",
+              "en": "Then everyone stood for the national anthem. Some knew the words by heart; others read the text handed out at the door."
+            },
+            {
+              "fr": "Rosa, elle, avait les larmes aux yeux. « Ma mère m'a appelée ce matin depuis São Paulo. Elle m'a dit : tu ne perds rien, tu gagnes une patrie de plus. »",
+              "en": "Rosa had tears in her eyes. \"My mother called me this morning from São Paulo. She told me: you lose nothing, you gain one more homeland.\""
+            },
+            {
+              "fr": "À la sortie, autour d'un verre, on parlait portugais, anglais, arabe et surtout français.",
+              "en": "On the way out, over a drink, people spoke Portuguese, English, Arabic and, above all, French."
+            },
+            {
+              "fr": "« Les symboles, c'est solennel et c'est beau, a conclu Rosa. Mais ce qui compte, c'est le vivre-ensemble, tous les jours, à l'hôpital comme à la boulangerie. »",
+              "en": "\"The symbols are solemn and beautiful,\" Rosa concluded. \"But what matters is living together, every day, at the hospital as well as at the bakery.\""
+            },
+            {
+              "fr": "Plume, pour L'Écho de Vallonsec",
+              "en": "Plume, for L'Écho de Vallonsec"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where had the new citizens' names been published?",
+              "options": [
+                "In the Journal officiel",
+                "In L'Écho de Vallonsec",
+                "On the town hall door"
+              ],
+              "answer": "In the Journal officiel"
+            },
+            {
+              "q": "According to the speech, what does \"laïque\" mean?",
+              "options": [
+                "The State imposes no religion and respects all beliefs",
+                "Religion is banned in public",
+                "Everyone must share the same faith"
+              ],
+              "answer": "The State imposes no religion and respects all beliefs"
+            },
+            {
+              "q": "What does naturalisation change for Kofi?",
+              "options": [
+                "He can now vote",
+                "He can now work in France",
+                "He can now speak French"
+              ],
+              "answer": "He can now vote"
+            },
+            {
+              "q": "What did Rosa's mother tell her?",
+              "options": [
+                "She loses nothing and gains a homeland",
+                "She must give up her Brazilian roots",
+                "She should come back to Brazil"
+              ],
+              "answer": "She loses nothing and gains a homeland"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2008 @@
+{
+  "id": "u106",
+  "number": 106,
+  "title": "Spoken French",
+  "summary": "Understand French as it is really spoken: slang (la thune, le taf), verlan (meuf, relou, chelou), today's youth language (wesh, avoir le seum, askip), the grammar of informal speech, and a conversation between teenagers.",
+  "canDo": [
+    "I can recognise common slang and verlan words in films, series and conversation, and judge their register.",
+    "I can understand today's youth expressions and where they come from (Arabic, West African French, English).",
+    "I can recognise spoken grammar: questions like Il est où ?, detached subjects, and reaction words like tu m'étonnes.",
+    "I can follow a conversation between teenagers and notice when they switch to standard French."
+  ],
+  "lessons": [
+    {
+      "id": "u106-l1",
+      "title": "L'argot",
+      "goal": "Je peux reconnaître les mots d'argot les plus courants et savoir avec qui on peut les utiliser.",
+      "notes": [
+        {
+          "id": "u106-l1-n1",
+          "title": "Familier, argotique, vulgaire",
+          "body": "L'argot est un vocabulaire parallèle qui remplace des mots courants : *la thune* pour l'argent, *le flic* pour le policier, *le taf* pour le travail. Beaucoup de ces mots sont devenus simplement **familiers** : on les entend partout, dans les films comme au café, mais on ne les écrit pas dans une lettre ou un devoir. Quelques mots sont **vulgaires** : il faut les reconnaître, pas les utiliser avec n'importe qui. In short: slang replaces everyday words; much of it is now simply informal, some is vulgar: recognise it, and use it with care.",
+          "examples": [
+            {
+              "fr": "J'ai plus de thune, je peux pas sortir ce soir.",
+              "en": "I'm out of cash, I can't go out tonight."
+            },
+            {
+              "fr": "Les flics ont bloqué la rue toute la nuit.",
+              "en": "The cops blocked the street all night."
+            },
+            {
+              "fr": "Mon frère a trouvé un taf dans un resto.",
+              "en": "My brother found a job in a restaurant."
+            }
+          ]
+        },
+        {
+          "id": "u106-l1-n2",
+          "title": "D'où vient l'argot ?",
+          "body": "L'argot emprunte à beaucoup de langues. À l'arabe, souvent par l'armée coloniale en Afrique du Nord puis par l'immigration : *le toubib* (le médecin), *le bled* (le village perdu, ou le pays d'origine de la famille), *le clebs* (le chien). Le verbe *kiffer*, que vous connaissez, vient aussi de l'arabe. L'argot détourne aussi des mots français : *la bécane* (la moto, puis l'ordinateur), *le bahut* (le lycée). In short: slang borrows from Arabic and other languages, and gives old French words new meanings.",
+          "examples": [
+            {
+              "fr": "Il a de la fièvre, il faut appeler le toubib.",
+              "en": "He has a temperature, we need to call the doctor."
+            },
+            {
+              "fr": "Ils habitent un petit bled perdu, sans boulangerie.",
+              "en": "They live in a tiny village in the middle of nowhere, with no bakery."
+            },
+            {
+              "fr": "Mon clebs aboie dès qu'on sonne.",
+              "en": "My dog barks as soon as someone rings the bell."
+            }
+          ]
+        },
+        {
+          "id": "u106-l1-n3",
+          "title": "Le corps et les émotions",
+          "body": "Beaucoup d'expressions familières décrivent ce qu'on ressent : *avoir la dalle* (avoir très faim), *avoir la trouille* (avoir peur), *se marrer* (rire, bien s'amuser), *se casser* (partir, souvent brusquement). Attention : *se casser* est assez impoli ; *casse-toi !* est une façon brutale de dire « va-t'en ». In short: informal expressions for hunger, fear, laughing and leaving; casse-toi! is rude.",
+          "examples": [
+            {
+              "fr": "J'ai la dalle, on mange quand ?",
+              "en": "I'm starving, when are we eating?"
+            },
+            {
+              "fr": "Il a la trouille de prendre l'avion.",
+              "en": "He's scared stiff of flying."
+            },
+            {
+              "fr": "Samedi, je me suis bien marré avec mes potes.",
+              "en": "On Saturday I had a great laugh with my mates."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u106-l1-w1",
+          "fr": "la thune",
+          "en": "cash, money (slang)",
+          "tip": "Also spelled la tune. Je n'ai plus une thune: I'm broke."
+        },
+        {
+          "id": "u106-l1-w2",
+          "fr": "le taf",
+          "en": "job, work (slang)",
+          "tip": "Verb: taffer, to work."
+        },
+        {
+          "id": "u106-l1-w3",
+          "fr": "le pote",
+          "en": "mate, friend (familiar)"
+        },
+        {
+          "id": "u106-l1-w4",
+          "fr": "la bouffe",
+          "en": "food, grub (familiar)"
+        },
+        {
+          "id": "u106-l1-w5",
+          "fr": "le flic",
+          "en": "cop (familiar)"
+        },
+        {
+          "id": "u106-l1-w6",
+          "fr": "la nana",
+          "en": "girl, woman (familiar, a bit dated)"
+        },
+        {
+          "id": "u106-l1-w7",
+          "fr": "le gosse",
+          "en": "kid (familiar)",
+          "tip": "In Québec this word has a vulgar meaning: avoid it there."
+        },
+        {
+          "id": "u106-l1-w8",
+          "fr": "le bahut",
+          "en": "school, upper secondary school (slang)"
+        },
+        {
+          "id": "u106-l1-w9",
+          "fr": "se casser",
+          "en": "to clear off, to leave (familiar, rude)"
+        },
+        {
+          "id": "u106-l1-w10",
+          "fr": "se marrer",
+          "en": "to have a laugh (familiar)"
+        },
+        {
+          "id": "u106-l1-w11",
+          "fr": "marrant(e)",
+          "en": "funny (familiar)"
+        },
+        {
+          "id": "u106-l1-w12",
+          "fr": "avoir la dalle",
+          "en": "to be starving (familiar)"
+        },
+        {
+          "id": "u106-l1-w13",
+          "fr": "avoir la trouille",
+          "en": "to be scared (familiar)"
+        },
+        {
+          "id": "u106-l1-w14",
+          "fr": "la baston",
+          "en": "fight, punch-up (slang)"
+        },
+        {
+          "id": "u106-l1-w15",
+          "fr": "la clope",
+          "en": "cigarette, fag (familiar)"
+        },
+        {
+          "id": "u106-l1-w16",
+          "fr": "le toubib",
+          "en": "doctor (familiar, from Arabic)"
+        },
+        {
+          "id": "u106-l1-w17",
+          "fr": "le bled",
+          "en": "village in the middle of nowhere; home country (familiar, from Arabic)"
+        },
+        {
+          "id": "u106-l1-w18",
+          "fr": "le clebs",
+          "en": "dog, mutt (slang, from Arabic)",
+          "tip": "The final s is pronounced: [klɛps]."
+        },
+        {
+          "id": "u106-l1-w19",
+          "fr": "balèze",
+          "en": "strong, hefty; brilliant (at something) (familiar)"
+        },
+        {
+          "id": "u106-l1-w20",
+          "fr": "la bécane",
+          "en": "bike, motorbike; computer (familiar)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u106-l1-s1",
+          "fr": "J'ai plus de thune, je peux pas sortir ce soir.",
+          "en": "I'm out of cash, I can't go out tonight.",
+          "note": "u106-l1-n1"
+        },
+        {
+          "id": "u106-l1-s2",
+          "fr": "Mon frère a trouvé un taf dans un resto.",
+          "en": "My brother found a job in a restaurant.",
+          "note": "u106-l1-n1"
+        },
+        {
+          "id": "u106-l1-s3",
+          "fr": "Elle est marrante, cette nana.",
+          "en": "She's funny, that girl.",
+          "note": "u106-l1-n1"
+        },
+        {
+          "id": "u106-l1-s4",
+          "fr": "Deux flics sont venus après la baston devant le bar.",
+          "en": "Two cops came after the fight outside the bar.",
+          "note": "u106-l1-n1"
+        },
+        {
+          "id": "u106-l1-s5",
+          "fr": "Ses gosses vont au même bahut que ma fille.",
+          "en": "His kids go to the same school as my daughter.",
+          "note": "u106-l1-n1"
+        },
+        {
+          "id": "u106-l1-s6",
+          "fr": "Il est balèze en maths, ce gamin.",
+          "en": "That kid is brilliant at maths.",
+          "note": "u106-l1-n1"
+        },
+        {
+          "id": "u106-l1-s7",
+          "fr": "La bouffe était bonne, mais il y avait trop de monde.",
+          "en": "The food was good, but there were too many people.",
+          "note": "u106-l1-n1"
+        },
+        {
+          "id": "u106-l1-s8",
+          "fr": "Le toubib m'a dit d'arrêter la clope.",
+          "en": "The doctor told me to stop smoking.",
+          "note": "u106-l1-n2"
+        },
+        {
+          "id": "u106-l1-s9",
+          "fr": "Il vit dans un bled perdu, avec son clebs et sa vieille bécane.",
+          "en": "He lives in a village in the middle of nowhere, with his dog and his old motorbike.",
+          "note": "u106-l1-n2"
+        },
+        {
+          "id": "u106-l1-s10",
+          "fr": "Il a la trouille de prendre l'avion.",
+          "en": "He's scared stiff of flying.",
+          "note": "u106-l1-n3"
+        },
+        {
+          "id": "u106-l1-s11",
+          "fr": "J'ai la dalle, on mange quand ?",
+          "en": "I'm starving, when are we eating?",
+          "note": "u106-l1-n3"
+        },
+        {
+          "id": "u106-l1-s12",
+          "fr": "Elle s'est cassée sans dire au revoir.",
+          "en": "She cleared off without saying goodbye.",
+          "note": "u106-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u106-l1-g1",
+          "prompt": "Le ___ m'a dit d'arrêter la clope.",
+          "en": "The doctor told me to stop smoking.",
+          "answer": "toubib",
+          "options": [
+            "toubib",
+            "toubibs"
+          ],
+          "why": "u106-l1-n2"
+        },
+        {
+          "id": "u106-l1-g2",
+          "prompt": "Il vit dans un ___ perdu, sans boulangerie.",
+          "en": "He lives in a village in the middle of nowhere, with no bakery.",
+          "answer": "bled",
+          "options": [
+            "bled",
+            "bleds"
+          ],
+          "why": "u106-l1-n2"
+        },
+        {
+          "id": "u106-l1-g3",
+          "prompt": "Il a la ___ de prendre l'avion.",
+          "en": "He's scared stiff of flying.",
+          "answer": "trouille",
+          "options": [
+            "trouille",
+            "trouillard",
+            "trouiller"
+          ],
+          "why": "u106-l1-n3"
+        },
+        {
+          "id": "u106-l1-g4",
+          "prompt": "J'ai la ___, on mange quand ?",
+          "en": "I'm starving, when are we eating?",
+          "answer": "dalle",
+          "options": [
+            "dalle",
+            "dalles",
+            "dallé"
+          ],
+          "why": "u106-l1-n3"
+        },
+        {
+          "id": "u106-l1-g5",
+          "prompt": "Elle s'est ___ sans dire au revoir.",
+          "en": "She cleared off without saying goodbye.",
+          "answer": "cassée",
+          "options": [
+            "cassée",
+            "cassé",
+            "casser"
+          ],
+          "why": "u106-l1-n3"
+        },
+        {
+          "id": "u106-l1-g6",
+          "prompt": "Samedi, je me suis bien ___ avec mes potes.",
+          "en": "On Saturday I had a great laugh with my mates.",
+          "answer": "marré",
+          "options": [
+            "marré",
+            "marrer",
+            "marrant"
+          ],
+          "why": "u106-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u106-l1-v1",
+          "kind": "table",
+          "title": "Trois façons de dire la même chose",
+          "caption": "Le registre familier est partout à l'oral ; l'argot est plus marqué.",
+          "head": [
+            "Courant",
+            "Familier",
+            "Argot"
+          ],
+          "rows": [
+            [
+              "l'argent",
+              "le fric",
+              "la thune"
+            ],
+            [
+              "le travail",
+              "le boulot",
+              "le taf"
+            ],
+            [
+              "l'ami",
+              "le copain",
+              "le pote"
+            ],
+            [
+              "l'enfant",
+              "le gamin",
+              "le gosse"
+            ],
+            [
+              "le policier",
+              "le flic",
+              "le keuf (en verlan)"
+            ],
+            [
+              "le lycée",
+              "le lycée",
+              "le bahut"
+            ],
+            [
+              "avoir faim",
+              "avoir très faim",
+              "avoir la dalle"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u106-l2",
+      "title": "Le verlan",
+      "goal": "Je peux reconnaître les mots de verlan les plus courants et comprendre comment ils se forment.",
+      "notes": [
+        {
+          "id": "u106-l2-n1",
+          "title": "L'envers à l'endroit",
+          "body": "Le **verlan** inverse les syllabes d'un mot : *l'envers* devient *verlan*, *fou* devient *ouf*, *bizarre* devient *zarbi*. Pour un mot d'une syllabe, on ajoute d'abord un son « e » à la fin, puis on inverse : *femme* (« fa-meu ») devient *meuf*, *mec* devient *keum*, *flic* devient *keuf*. Le verlan existe depuis longtemps, mais il s'est répandu dans les banlieues dans les années 1970 et 1980, puis chez tous les jeunes. In short: verlan swaps syllables; one-syllable words get an extra 'e' sound first; it spread from the suburbs in the 1970s and 80s.",
+          "examples": [
+            {
+              "fr": "C'est ouf, ce concert !",
+              "en": "This concert is insane!"
+            },
+            {
+              "fr": "Il est trop zarbi, ce keum.",
+              "en": "That guy is really weird."
+            },
+            {
+              "fr": "Mon reuf a ramené sa meuf à la teuf.",
+              "en": "My brother brought his girlfriend to the party."
+            }
+          ]
+        },
+        {
+          "id": "u106-l2-n2",
+          "title": "Courant ou démodé ?",
+          "body": "Le verlan bouge vite. Certains mots sont entrés dans la langue familière de tous : *meuf*, *relou*, *chelou*, *ouf*, *vénère*. D'autres sont démodés et font sourire : *laisse béton* (laisse tomber), popularisé par une chanson de 1977, ou *ripou* (pourri, pour un policier corrompu), rendu célèbre par un film de 1984. Et certains mots sont inversés une deuxième fois : *meuf* devient *feumeu*. In short: some verlan words are now mainstream, some are dated (laisse béton, ripou), and some get flipped again.",
+          "examples": [
+            {
+              "fr": "Arrête, t'es relou avec tes questions !",
+              "en": "Stop it, you're so annoying with your questions!"
+            },
+            {
+              "fr": "Laisse béton, c'est pas grave.",
+              "en": "Forget it, it doesn't matter."
+            },
+            {
+              "fr": "Dans le film, les deux policiers sont des ripoux.",
+              "en": "In the film, the two police officers are crooked."
+            }
+          ]
+        },
+        {
+          "id": "u106-l2-n3",
+          "title": "Des verbes qui ne bougent pas",
+          "body": "Les verbes en verlan se conjuguent peu : on garde la même forme. *Téma* (mater, regarder), *pécho* (choper, attraper, obtenir) et *tèj* (jeter) s'utilisent surtout à l'impératif, à l'infinitif ou après *avoir* et *se faire* : *téma !*, *il a pécho des places*, *il s'est fait tèj*. Ce sont des mots très familiers. In short: verlan verbs barely change form; they are very informal.",
+          "examples": [
+            {
+              "fr": "Téma la taille de sa voiture !",
+              "en": "Check out the size of his car!"
+            },
+            {
+              "fr": "J'ai réussi à pécho deux places pour le match.",
+              "en": "I managed to get hold of two tickets for the match."
+            },
+            {
+              "fr": "Il s'est fait tèj par sa copine.",
+              "en": "He got dumped by his girlfriend."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u106-l2-w1",
+          "fr": "la meuf",
+          "en": "girl, woman; girlfriend (verlan of femme)"
+        },
+        {
+          "id": "u106-l2-w2",
+          "fr": "le keum",
+          "en": "guy, bloke (verlan of mec)"
+        },
+        {
+          "id": "u106-l2-w3",
+          "fr": "le keuf",
+          "en": "cop (verlan of flic)"
+        },
+        {
+          "id": "u106-l2-w4",
+          "fr": "relou",
+          "en": "annoying, a pain (verlan of lourd)"
+        },
+        {
+          "id": "u106-l2-w5",
+          "fr": "chelou",
+          "en": "dodgy, weird (verlan of louche)"
+        },
+        {
+          "id": "u106-l2-w6",
+          "fr": "ouf",
+          "en": "crazy, insane (verlan of fou)",
+          "tip": "Un truc de ouf: something amazing."
+        },
+        {
+          "id": "u106-l2-w7",
+          "fr": "vénère",
+          "en": "angry, wound up (verlan of énervé)"
+        },
+        {
+          "id": "u106-l2-w8",
+          "fr": "zarbi",
+          "en": "weird (verlan of bizarre, a bit dated)"
+        },
+        {
+          "id": "u106-l2-w9",
+          "fr": "téma",
+          "en": "look!, check out (verlan of mater)"
+        },
+        {
+          "id": "u106-l2-w10",
+          "fr": "chanmé",
+          "en": "great, awesome (verlan of méchant)"
+        },
+        {
+          "id": "u106-l2-w11",
+          "fr": "la teuf",
+          "en": "party (verlan of fête)"
+        },
+        {
+          "id": "u106-l2-w12",
+          "fr": "pécho",
+          "en": "to get hold of; to pull (someone) (verlan of choper)"
+        },
+        {
+          "id": "u106-l2-w13",
+          "fr": "cimer",
+          "en": "thanks (verlan of merci)"
+        },
+        {
+          "id": "u106-l2-w14",
+          "fr": "le reuf",
+          "en": "brother (verlan of frère)"
+        },
+        {
+          "id": "u106-l2-w15",
+          "fr": "la reum",
+          "en": "mum (verlan of mère)"
+        },
+        {
+          "id": "u106-l2-w16",
+          "fr": "la reus",
+          "en": "sister (verlan of sœur)"
+        },
+        {
+          "id": "u106-l2-w17",
+          "fr": "laisse béton",
+          "en": "forget it (verlan of laisse tomber, dated)"
+        },
+        {
+          "id": "u106-l2-w18",
+          "fr": "ripou",
+          "en": "crooked, corrupt (verlan of pourri, dated)",
+          "tip": "Plural: des ripoux."
+        },
+        {
+          "id": "u106-l2-w19",
+          "fr": "à donf",
+          "en": "flat out, full blast (from à fond)"
+        },
+        {
+          "id": "u106-l2-w20",
+          "fr": "se faire tèj",
+          "en": "to get dumped, to get kicked out (from jeter)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u106-l2-s1",
+          "fr": "C'est ouf, ce concert !",
+          "en": "This concert is insane!",
+          "note": "u106-l2-n1"
+        },
+        {
+          "id": "u106-l2-s2",
+          "fr": "Mon reuf a ramené sa meuf à la teuf.",
+          "en": "My brother brought his girlfriend to the party.",
+          "note": "u106-l2-n1"
+        },
+        {
+          "id": "u106-l2-s3",
+          "fr": "Les keufs sont arrivés à deux heures du matin.",
+          "en": "The cops turned up at two in the morning.",
+          "note": "u106-l2-n1"
+        },
+        {
+          "id": "u106-l2-s4",
+          "fr": "Il est chelou, ce keum : il porte des lunettes de soleil la nuit.",
+          "en": "That guy is dodgy: he wears sunglasses at night.",
+          "note": "u106-l2-n1"
+        },
+        {
+          "id": "u106-l2-s5",
+          "fr": "C'est zarbi, ce film : j'ai rien compris.",
+          "en": "This film is weird: I didn't understand a thing.",
+          "note": "u106-l2-n1"
+        },
+        {
+          "id": "u106-l2-s6",
+          "fr": "Arrête, t'es relou avec tes questions !",
+          "en": "Stop it, you're so annoying with your questions!",
+          "note": "u106-l2-n2"
+        },
+        {
+          "id": "u106-l2-s7",
+          "fr": "Laisse béton, c'est pas grave.",
+          "en": "Forget it, it doesn't matter.",
+          "note": "u106-l2-n2"
+        },
+        {
+          "id": "u106-l2-s8",
+          "fr": "Cimer pour hier soir, c'était chanmé.",
+          "en": "Thanks for last night, it was awesome.",
+          "note": "u106-l2-n2"
+        },
+        {
+          "id": "u106-l2-s9",
+          "fr": "Il met la musique à donf et ma reum devient vénère.",
+          "en": "He plays the music full blast and my mum gets wound up.",
+          "note": "u106-l2-n2"
+        },
+        {
+          "id": "u106-l2-s10",
+          "fr": "Ma reus m'a prêté son vélo.",
+          "en": "My sister lent me her bike.",
+          "note": "u106-l2-n2"
+        },
+        {
+          "id": "u106-l2-s11",
+          "fr": "Téma la taille de sa voiture !",
+          "en": "Check out the size of his car!",
+          "note": "u106-l2-n3"
+        },
+        {
+          "id": "u106-l2-s12",
+          "fr": "Il s'est fait tèj par sa copine.",
+          "en": "He got dumped by his girlfriend.",
+          "note": "u106-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u106-l2-g1",
+          "prompt": "En verlan, « fête » devient « ___ ».",
+          "en": "In verlan, fête becomes teuf.",
+          "answer": "teuf",
+          "options": [
+            "teuf",
+            "fêteu",
+            "tefê"
+          ],
+          "why": "u106-l2-n1"
+        },
+        {
+          "id": "u106-l2-g2",
+          "prompt": "En verlan, « mère » devient « ___ ».",
+          "en": "In verlan, mère becomes reum.",
+          "answer": "reum",
+          "options": [
+            "reum",
+            "mèreu",
+            "rèm"
+          ],
+          "why": "u106-l2-n1"
+        },
+        {
+          "id": "u106-l2-g3",
+          "prompt": "En verlan, « bizarre » devient « ___ ».",
+          "en": "In verlan, bizarre becomes zarbi.",
+          "answer": "zarbi",
+          "options": [
+            "zarbi",
+            "zarrebi",
+            "rarbi"
+          ],
+          "why": "u106-l2-n1"
+        },
+        {
+          "id": "u106-l2-g4",
+          "prompt": "Mon reuf a ramené ___ meuf à la teuf.",
+          "en": "My brother brought his girlfriend to the party.",
+          "answer": "sa",
+          "options": [
+            "sa",
+            "son",
+            "ses"
+          ],
+          "why": "u106-l2-n1"
+        },
+        {
+          "id": "u106-l2-g5",
+          "prompt": "Les ___ sont arrivés à deux heures du matin.",
+          "en": "The cops turned up at two in the morning.",
+          "answer": "keufs",
+          "options": [
+            "keufs",
+            "keuf"
+          ],
+          "why": "u106-l2-n1"
+        },
+        {
+          "id": "u106-l2-g6",
+          "prompt": "Téma la taille ___ sa voiture !",
+          "en": "Check out the size of his car!",
+          "answer": "de",
+          "options": [
+            "de",
+            "du",
+            "à"
+          ],
+          "why": "u106-l2-n3"
+        },
+        {
+          "id": "u106-l2-g7",
+          "prompt": "Il s'est ___ tèj par sa copine.",
+          "en": "He got dumped by his girlfriend.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "faite",
+            "faits"
+          ],
+          "why": "u106-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u106-l2-v1",
+          "kind": "table",
+          "title": "Le verlan, mot à mot",
+          "caption": "« Courant » : on l'entend partout aujourd'hui. « Daté » : il fait sourire.",
+          "head": [
+            "Verlan",
+            "Mot d'origine",
+            "Sens",
+            "Aujourd'hui"
+          ],
+          "rows": [
+            [
+              "ouf",
+              "fou",
+              "fou, incroyable",
+              "courant"
+            ],
+            [
+              "meuf",
+              "femme",
+              "fille, copine",
+              "courant"
+            ],
+            [
+              "relou",
+              "lourd",
+              "pénible",
+              "courant"
+            ],
+            [
+              "chelou",
+              "louche",
+              "bizarre, suspect",
+              "courant"
+            ],
+            [
+              "vénère",
+              "énervé",
+              "en colère",
+              "courant"
+            ],
+            [
+              "la teuf",
+              "la fête",
+              "la fête",
+              "courant"
+            ],
+            [
+              "cimer",
+              "merci",
+              "merci",
+              "courant"
+            ],
+            [
+              "zarbi",
+              "bizarre",
+              "bizarre",
+              "un peu daté"
+            ],
+            [
+              "laisse béton",
+              "laisse tomber",
+              "laisse tomber",
+              "daté"
+            ],
+            [
+              "ripou",
+              "pourri",
+              "corrompu",
+              "daté"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u106-l3",
+      "title": "Le parler des jeunes",
+      "goal": "Je peux comprendre les mots des adolescents d'aujourd'hui, savoir d'où ils viennent et quand ne pas les utiliser.",
+      "notes": [
+        {
+          "id": "u106-l3-n1",
+          "title": "Des mots venus d'ailleurs",
+          "body": "Le parler des jeunes, né en grande partie dans les quartiers populaires, mélange les langues des familles et d'Internet. De l'arabe viennent *wesh*, *wallah*, *miskine*, *le seum*, *la hess* ou *cheh*. Du français d'Afrique de l'Ouest vient *la go*. De l'anglais des réseaux viennent *le crush*, *chiller*, *ghoster* ou *cringe*. Ces mots passent ensuite dans le langage de presque tous les adolescents. In short: youth speech mixes Arabic, West African French and online English, and these words spread to most teenagers.",
+          "examples": [
+            {
+              "fr": "Wesh, frérot, ça va ?",
+              "en": "Hey bro, how's it going?"
+            },
+            {
+              "fr": "J'ai le seum, on a perdu le match à la dernière minute.",
+              "en": "I'm gutted, we lost the match in the last minute."
+            },
+            {
+              "fr": "Ce clip est trop cringe.",
+              "en": "This video is so cringeworthy."
+            }
+          ]
+        },
+        {
+          "id": "u106-l3-n2",
+          "title": "Raccourcis et sigles",
+          "body": "Les jeunes raccourcissent tout, à l'oral comme dans les messages : *askip* (à ce qu'il paraît), *jpp* (j'en peux plus). Ils détournent aussi des sigles : la *PLS*, c'est la position latérale de sécurité des secouristes ; *être en PLS*, c'est être effondré, de tristesse ou de honte. *En mode* introduit une attitude : *en mode vacances*, *en mode « je m'en fiche »*. In short: shortened forms (askip, jpp), borrowed acronyms (être en PLS) and en mode + attitude.",
+          "examples": [
+            {
+              "fr": "Askip, le prof de maths est malade demain.",
+              "en": "Apparently the maths teacher is off sick tomorrow."
+            },
+            {
+              "fr": "Jpp de ces devoirs, on en a tous les soirs !",
+              "en": "I can't take this homework any more, we get it every night!"
+            },
+            {
+              "fr": "Après la fin de la série, j'étais en PLS.",
+              "en": "After the series finale, I was a total wreck."
+            }
+          ]
+        },
+        {
+          "id": "u106-l3-n3",
+          "title": "Un code, pas une faute",
+          "body": "Ces mots montrent qu'on appartient à un groupe. Les utiliser quand on n'en fait pas partie, avec un adulte ou un examinateur, peut sembler ridicule ou déplacé. Pour un apprenant, l'objectif est surtout de les **comprendre** dans les films, les séries et la rue. Attention aussi au sens : *boloss* est une insulte, et *wallah* veut dire « par Dieu ». In short: these words signal belonging; understand them first, and use them with care.",
+          "examples": [
+            {
+              "fr": "Wallah, je te jure que c'est vrai !",
+              "en": "I swear to God, it's true!"
+            },
+            {
+              "fr": "Quel boloss, il a encore oublié son sac !",
+              "en": "What a loser, he's forgotten his bag again!"
+            },
+            {
+              "fr": "Miskine, elle a raté son train.",
+              "en": "Poor thing, she missed her train."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u106-l3-w1",
+          "fr": "wesh",
+          "en": "hey, yo; what? (from Arabic)"
+        },
+        {
+          "id": "u106-l3-w2",
+          "fr": "le frérot",
+          "en": "bro, little brother (familiar)"
+        },
+        {
+          "id": "u106-l3-w3",
+          "fr": "le daron / la daronne",
+          "en": "dad / mum (slang)",
+          "tip": "Mes darons: my parents."
+        },
+        {
+          "id": "u106-l3-w4",
+          "fr": "avoir le seum",
+          "en": "to be gutted, to be bitter (from Arabic)"
+        },
+        {
+          "id": "u106-l3-w5",
+          "fr": "en mode",
+          "en": "like, in … mode (en mode vacances)"
+        },
+        {
+          "id": "u106-l3-w6",
+          "fr": "askip",
+          "en": "apparently (from à ce qu'il paraît)"
+        },
+        {
+          "id": "u106-l3-w7",
+          "fr": "jpp",
+          "en": "I can't take it any more (j'en peux plus)"
+        },
+        {
+          "id": "u106-l3-w8",
+          "fr": "cheh",
+          "en": "serves you right! (from Arabic)"
+        },
+        {
+          "id": "u106-l3-w9",
+          "fr": "la hess",
+          "en": "hard times, being broke (from Arabic)"
+        },
+        {
+          "id": "u106-l3-w10",
+          "fr": "bader",
+          "en": "to feel down, to be on a downer"
+        },
+        {
+          "id": "u106-l3-w11",
+          "fr": "stylé(e)",
+          "en": "cool, stylish"
+        },
+        {
+          "id": "u106-l3-w12",
+          "fr": "chiller",
+          "en": "to chill, to relax"
+        },
+        {
+          "id": "u106-l3-w13",
+          "fr": "le crush",
+          "en": "crush (person you secretly like)"
+        },
+        {
+          "id": "u106-l3-w14",
+          "fr": "ghoster",
+          "en": "to ghost (stop answering someone)"
+        },
+        {
+          "id": "u106-l3-w15",
+          "fr": "cringe",
+          "en": "cringeworthy, embarrassing",
+          "tip": "Invariable: des vidéos cringe."
+        },
+        {
+          "id": "u106-l3-w16",
+          "fr": "être en PLS",
+          "en": "to be a wreck, to be devastated"
+        },
+        {
+          "id": "u106-l3-w17",
+          "fr": "le boloss",
+          "en": "loser, idiot (insult)"
+        },
+        {
+          "id": "u106-l3-w18",
+          "fr": "la go",
+          "en": "girl (from West African French)"
+        },
+        {
+          "id": "u106-l3-w19",
+          "fr": "wallah",
+          "en": "I swear (to God) (from Arabic)"
+        },
+        {
+          "id": "u106-l3-w20",
+          "fr": "miskine",
+          "en": "poor thing (from Arabic)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u106-l3-s1",
+          "fr": "Wesh, frérot, ça va ?",
+          "en": "Hey bro, how's it going?",
+          "note": "u106-l3-n1"
+        },
+        {
+          "id": "u106-l3-s2",
+          "fr": "La go là-bas, c'est le crush de Malo.",
+          "en": "That girl over there is Malo's crush.",
+          "note": "u106-l3-n1"
+        },
+        {
+          "id": "u106-l3-s3",
+          "fr": "J'ai le seum, on a perdu le match à la dernière minute.",
+          "en": "I'm gutted, we lost the match in the last minute.",
+          "note": "u106-l3-n1"
+        },
+        {
+          "id": "u106-l3-s4",
+          "fr": "Ce week-end, on chille chez moi, en mode jeux vidéo.",
+          "en": "This weekend we're chilling at mine, video-game mode.",
+          "note": "u106-l3-n2"
+        },
+        {
+          "id": "u106-l3-s5",
+          "fr": "Elle m'a ghosté : plus aucune réponse depuis une semaine.",
+          "en": "She ghosted me: no reply at all for a week.",
+          "note": "u106-l3-n1"
+        },
+        {
+          "id": "u106-l3-s6",
+          "fr": "T'as oublié ton parapluie ? Cheh !",
+          "en": "You forgot your umbrella? Serves you right!",
+          "note": "u106-l3-n1"
+        },
+        {
+          "id": "u106-l3-s7",
+          "fr": "C'est la hess, j'ai même pas de quoi payer le bus.",
+          "en": "Things are tough, I can't even afford the bus.",
+          "note": "u106-l3-n1"
+        },
+        {
+          "id": "u106-l3-s8",
+          "fr": "Il est trop stylé, ton blouson !",
+          "en": "Your jacket is so cool!",
+          "note": "u106-l3-n1"
+        },
+        {
+          "id": "u106-l3-s9",
+          "fr": "Askip, le prof de maths est malade demain.",
+          "en": "Apparently the maths teacher is off sick tomorrow.",
+          "note": "u106-l3-n2"
+        },
+        {
+          "id": "u106-l3-s10",
+          "fr": "Après la fin de la série, j'étais en PLS.",
+          "en": "After the series finale, I was a total wreck.",
+          "note": "u106-l3-n2"
+        },
+        {
+          "id": "u106-l3-s11",
+          "fr": "Depuis qu'il a raté son permis, il bade.",
+          "en": "Since he failed his driving test, he's been feeling down.",
+          "note": "u106-l3-n2"
+        },
+        {
+          "id": "u106-l3-s12",
+          "fr": "Mes darons veulent pas que je sorte ce soir.",
+          "en": "My parents don't want me to go out tonight.",
+          "note": "u106-l3-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u106-l3-g1",
+          "prompt": "J'ai ___ seum, on a perdu le match.",
+          "en": "I'm gutted, we lost the match.",
+          "answer": "le",
+          "options": [
+            "le",
+            "la"
+          ],
+          "why": "u106-l3-n1"
+        },
+        {
+          "id": "u106-l3-g2",
+          "prompt": "Elle m'a ___ : plus aucune réponse depuis une semaine.",
+          "en": "She ghosted me: no reply at all for a week.",
+          "answer": "ghosté",
+          "options": [
+            "ghosté",
+            "ghoster",
+            "ghoste"
+          ],
+          "why": "u106-l3-n1"
+        },
+        {
+          "id": "u106-l3-g3",
+          "prompt": "Il est trop ___, ton blouson !",
+          "en": "Your jacket is so cool!",
+          "answer": "stylé",
+          "options": [
+            "stylé",
+            "stylée",
+            "stylés"
+          ],
+          "why": "u106-l3-n1"
+        },
+        {
+          "id": "u106-l3-g4",
+          "prompt": "Ce week-end, on ___ chez moi.",
+          "en": "This weekend we're chilling at mine.",
+          "answer": "chille",
+          "options": [
+            "chille",
+            "chiller",
+            "chillé"
+          ],
+          "why": "u106-l3-n2"
+        },
+        {
+          "id": "u106-l3-g5",
+          "prompt": "Après la fin de la série, j'étais ___ PLS.",
+          "en": "After the series finale, I was a total wreck.",
+          "answer": "en",
+          "options": [
+            "en",
+            "dans",
+            "à"
+          ],
+          "why": "u106-l3-n2"
+        },
+        {
+          "id": "u106-l3-g6",
+          "prompt": "Mes ___ veulent pas que je sorte ce soir.",
+          "en": "My parents don't want me to go out tonight.",
+          "answer": "darons",
+          "options": [
+            "darons",
+            "daronne",
+            "daron"
+          ],
+          "why": "u106-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u106-l3-v1",
+          "kind": "table",
+          "title": "D'où viennent ces mots ?",
+          "caption": "Le parler des jeunes change vite : certains de ces mots vieilliront.",
+          "head": [
+            "Mot",
+            "Origine",
+            "Sens"
+          ],
+          "rows": [
+            [
+              "wesh",
+              "arabe",
+              "salut, hé"
+            ],
+            [
+              "wallah",
+              "arabe (« par Dieu »)",
+              "je te jure"
+            ],
+            [
+              "le seum",
+              "arabe (« poison »)",
+              "la rage, la déception"
+            ],
+            [
+              "miskine",
+              "arabe",
+              "le pauvre, la pauvre"
+            ],
+            [
+              "la go",
+              "français de Côte d'Ivoire",
+              "la fille"
+            ],
+            [
+              "le crush",
+              "anglais",
+              "la personne qu'on aime en secret"
+            ],
+            [
+              "ghoster",
+              "anglais",
+              "ne plus répondre à quelqu'un"
+            ],
+            [
+              "askip",
+              "« à ce qu'il paraît »",
+              "apparemment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u106-l4",
+      "title": "La grammaire de l'oral",
+      "goal": "Je peux reconnaître les tournures de l'oral familier : questions, phrases détachées, petits mots de réaction.",
+      "notes": [
+        {
+          "id": "u106-l4-n1",
+          "title": "Les questions à l'oral",
+          "body": "À l'oral familier, on garde l'ordre sujet + verbe et on place le mot interrogatif à la fin : *Tu vas où ?*, *C'est quoi, ce truc ?*, *Il est où, ton frère ?* On ajoute souvent une formule pour insister : *ou quoi ?*, *comment ça se fait ?* À l'écrit soigné, on dirait : *Où vas-tu ?*, *Qu'est-ce que c'est ?*, *Où est ton frère ?* In short: spoken questions keep subject–verb order and put the question word last.",
+          "examples": [
+            {
+              "fr": "Il est où, ton frère ?",
+              "en": "Where's your brother?"
+            },
+            {
+              "fr": "C'est quoi, ce bruit ?",
+              "en": "What's that noise?"
+            },
+            {
+              "fr": "T'es sourd ou quoi ?",
+              "en": "Are you deaf or what?"
+            }
+          ]
+        },
+        {
+          "id": "u106-l4-n2",
+          "title": "Détacher, raccourcir, avaler",
+          "body": "À l'oral, on annonce d'abord le thème, puis on le reprend avec un pronom : *Moi, je trouve ça nul*, *Ton frère, il est où ?* On avale aussi des sons : *t'façon* (de toute façon), *m'enfin* (mais enfin), *pis* (puis), *y a pas moyen* (il n'y a pas moyen). Après *comment ça se fait que*, l'oral met souvent l'indicatif là où l'écrit demande le subjonctif. In short: spoken French puts the topic first and picks it up with a pronoun, and swallows sounds.",
+          "examples": [
+            {
+              "fr": "Moi, je trouve ça nul, t'façon.",
+              "en": "Me, I think it's rubbish anyway."
+            },
+            {
+              "fr": "On a mangé, pis on est allés au ciné.",
+              "en": "We ate, then we went to the cinema."
+            },
+            {
+              "fr": "Nan, y a pas moyen, je bouge pas d'ici.",
+              "en": "No, no way, I'm not moving from here."
+            }
+          ]
+        },
+        {
+          "id": "u106-l4-n3",
+          "title": "Les petits mots de la conversation",
+          "body": "Pour réagir : *tu m'étonnes* (évidemment, je te comprends), *j'avoue* (c'est vrai, je reconnais), *c'est pas faux* (tu n'as pas tort… ou, pour rire, « je n'ai rien compris »), *ça le fait* (ça convient, ça marche). Pour nuancer : *en vrai* (honnêtement), *limite* (presque). Pour prendre l'autre à témoin : *t'as vu ?*, *je te jure*. In short: little words to react, nuance and get the other person on your side.",
+          "examples": [
+            {
+              "fr": "— Il fait chaud ! — Tu m'étonnes, on est en août.",
+              "en": "\"It's hot!\" \"Tell me about it, it's August.\""
+            },
+            {
+              "fr": "En vrai, ton idée est pas mal.",
+              "en": "Honestly, your idea isn't bad."
+            },
+            {
+              "fr": "Il était limite en retard, t'as vu ?",
+              "en": "He was almost late, did you see?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u106-l4-w1",
+          "fr": "pis",
+          "en": "then, and then (spoken form of puis)"
+        },
+        {
+          "id": "u106-l4-w2",
+          "fr": "nan",
+          "en": "no, nah (spoken)"
+        },
+        {
+          "id": "u106-l4-w3",
+          "fr": "bon ben",
+          "en": "well then, right (spoken)"
+        },
+        {
+          "id": "u106-l4-w4",
+          "fr": "c'est quoi",
+          "en": "what is (spoken question)"
+        },
+        {
+          "id": "u106-l4-w5",
+          "fr": "il est où",
+          "en": "where is (spoken question)"
+        },
+        {
+          "id": "u106-l4-w6",
+          "fr": "comment ça se fait",
+          "en": "how come"
+        },
+        {
+          "id": "u106-l4-w7",
+          "fr": "tu m'étonnes",
+          "en": "tell me about it, you bet"
+        },
+        {
+          "id": "u106-l4-w8",
+          "fr": "t'façon",
+          "en": "anyway (spoken form of de toute façon)"
+        },
+        {
+          "id": "u106-l4-w9",
+          "fr": "m'enfin",
+          "en": "come on now, for goodness' sake (spoken)"
+        },
+        {
+          "id": "u106-l4-w10",
+          "fr": "en vrai",
+          "en": "honestly, actually (familiar)"
+        },
+        {
+          "id": "u106-l4-w11",
+          "fr": "limite",
+          "en": "almost, borderline (familiar)"
+        },
+        {
+          "id": "u106-l4-w12",
+          "fr": "j'avoue",
+          "en": "true, I admit it (familiar)"
+        },
+        {
+          "id": "u106-l4-w13",
+          "fr": "ça le fait",
+          "en": "that works, that's fine (familiar)"
+        },
+        {
+          "id": "u106-l4-w14",
+          "fr": "t'as vu",
+          "en": "you see?, did you see? (familiar)"
+        },
+        {
+          "id": "u106-l4-w15",
+          "fr": "ou quoi",
+          "en": "or what? (at the end of a question)"
+        },
+        {
+          "id": "u106-l4-w16",
+          "fr": "vas-y",
+          "en": "go on; come on (impatience)",
+          "tip": "Vas-y, arrête !: come on, stop it!"
+        },
+        {
+          "id": "u106-l4-w17",
+          "fr": "c'est pas faux",
+          "en": "fair point; (joking) I didn't understand"
+        },
+        {
+          "id": "u106-l4-w18",
+          "fr": "je te jure",
+          "en": "I swear, honestly"
+        },
+        {
+          "id": "u106-l4-w19",
+          "fr": "ça va pas, la tête ?",
+          "en": "are you out of your mind?"
+        },
+        {
+          "id": "u106-l4-w20",
+          "fr": "y a pas moyen",
+          "en": "no way (spoken)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u106-l4-s1",
+          "fr": "Il est où, ton frère ?",
+          "en": "Where's your brother?",
+          "note": "u106-l4-n1"
+        },
+        {
+          "id": "u106-l4-s2",
+          "fr": "C'est quoi, ce bruit ?",
+          "en": "What's that noise?",
+          "note": "u106-l4-n1"
+        },
+        {
+          "id": "u106-l4-s3",
+          "fr": "T'es sourd ou quoi ?",
+          "en": "Are you deaf or what?",
+          "note": "u106-l4-n1"
+        },
+        {
+          "id": "u106-l4-s4",
+          "fr": "Comment ça se fait que t'es pas venu ?",
+          "en": "How come you didn't come?",
+          "note": "u106-l4-n2"
+        },
+        {
+          "id": "u106-l4-s5",
+          "fr": "Moi, je trouve ça nul, t'façon.",
+          "en": "Me, I think it's rubbish anyway.",
+          "note": "u106-l4-n2"
+        },
+        {
+          "id": "u106-l4-s6",
+          "fr": "On a mangé, pis on est allés au ciné.",
+          "en": "We ate, then we went to the cinema.",
+          "note": "u106-l4-n2"
+        },
+        {
+          "id": "u106-l4-s7",
+          "fr": "Bon ben, on y va ?",
+          "en": "Right then, shall we go?",
+          "note": "u106-l4-n2"
+        },
+        {
+          "id": "u106-l4-s8",
+          "fr": "M'enfin, qu'est-ce que tu fabriques ?",
+          "en": "For goodness' sake, what are you up to?",
+          "note": "u106-l4-n2"
+        },
+        {
+          "id": "u106-l4-s9",
+          "fr": "— Il fait chaud ! — Tu m'étonnes, on est en août.",
+          "en": "\"It's hot!\" \"Tell me about it, it's August.\"",
+          "note": "u106-l4-n3"
+        },
+        {
+          "id": "u106-l4-s10",
+          "fr": "En vrai, ton idée est pas mal.",
+          "en": "Honestly, your idea isn't bad.",
+          "note": "u106-l4-n3"
+        },
+        {
+          "id": "u106-l4-s11",
+          "fr": "— On se retrouve à huit heures ? — Ça le fait.",
+          "en": "\"Shall we meet at eight?\" \"That works.\"",
+          "note": "u106-l4-n3"
+        },
+        {
+          "id": "u106-l4-s12",
+          "fr": "Ça va pas, la tête ? Tu vas tomber !",
+          "en": "Are you out of your mind? You'll fall!",
+          "note": "u106-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u106-l4-g1",
+          "prompt": "Il est ___, ton frère ?",
+          "en": "Where's your brother?",
+          "answer": "où",
+          "options": [
+            "où",
+            "ou"
+          ],
+          "why": "u106-l4-n1"
+        },
+        {
+          "id": "u106-l4-g2",
+          "prompt": "C'est ___, ce bruit ?",
+          "en": "What's that noise?",
+          "answer": "quoi",
+          "options": [
+            "quoi",
+            "que",
+            "qu'est"
+          ],
+          "why": "u106-l4-n1"
+        },
+        {
+          "id": "u106-l4-g3",
+          "prompt": "T'es sourd ou ___ ?",
+          "en": "Are you deaf or what?",
+          "answer": "quoi",
+          "options": [
+            "quoi",
+            "que",
+            "qui"
+          ],
+          "why": "u106-l4-n1"
+        },
+        {
+          "id": "u106-l4-g4",
+          "prompt": "Ton frère, ___ est où ?",
+          "en": "Your brother, where is he?",
+          "answer": "il",
+          "options": [
+            "il",
+            "le",
+            "son"
+          ],
+          "why": "u106-l4-n2"
+        },
+        {
+          "id": "u106-l4-g5",
+          "prompt": "On a mangé, ___ on est allés au ciné.",
+          "en": "We ate, then we went to the cinema.",
+          "answer": "pis",
+          "options": [
+            "pis",
+            "pas",
+            "peu"
+          ],
+          "why": "u106-l4-n2"
+        },
+        {
+          "id": "u106-l4-g6",
+          "prompt": "Nan, y a pas ___, je bouge pas d'ici.",
+          "en": "No, no way, I'm not moving from here.",
+          "answer": "moyen",
+          "options": [
+            "moyen",
+            "moyens",
+            "moyenne"
+          ],
+          "why": "u106-l4-n2"
+        },
+        {
+          "id": "u106-l4-g7",
+          "prompt": "— Il fait chaud ! — Tu ___, on est en août.",
+          "en": "\"It's hot!\" \"Tell me about it, it's August.\"",
+          "answer": "m'étonnes",
+          "options": [
+            "m'étonnes",
+            "m'étonne",
+            "t'étonnes"
+          ],
+          "why": "u106-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u106-l4-v1",
+          "kind": "table",
+          "title": "À l'oral, à l'écrit",
+          "caption": "Les deux colonnes sont du français correct, mais pas dans les mêmes situations.",
+          "head": [
+            "À l'oral familier",
+            "À l'écrit soigné"
+          ],
+          "rows": [
+            [
+              "T'es où ?",
+              "Où es-tu ?"
+            ],
+            [
+              "C'est quoi, ce truc ?",
+              "Qu'est-ce que c'est ?"
+            ],
+            [
+              "Ton frère, il est où ?",
+              "Où est ton frère ?"
+            ],
+            [
+              "On y va ?",
+              "Y allons-nous ?"
+            ],
+            [
+              "Y a pas moyen.",
+              "Il n'y a pas moyen."
+            ],
+            [
+              "Faut partir.",
+              "Il faut partir."
+            ],
+            [
+              "T'façon, c'est trop tard.",
+              "De toute façon, il est trop tard."
+            ]
+          ]
+        },
+        {
+          "id": "u106-l4-v2",
+          "kind": "scale",
+          "title": "Pour réagir, du plus neutre au plus familier",
+          "from": "Neutre",
+          "to": "Très familier",
+          "items": [
+            {
+              "fr": "Vous avez raison.",
+              "en": "You're right."
+            },
+            {
+              "fr": "C'est vrai.",
+              "en": "That's true."
+            },
+            {
+              "fr": "C'est clair.",
+              "en": "Definitely."
+            },
+            {
+              "fr": "J'avoue.",
+              "en": "True, I admit it."
+            },
+            {
+              "fr": "Tu m'étonnes !",
+              "en": "Tell me about it!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u106-l5",
+      "title": "Des ados qui parlent",
+      "goal": "Je peux suivre une conversation entre adolescents et repérer quand ils changent de registre.",
+      "notes": [
+        {
+          "id": "u106-l5-n1",
+          "title": "Changer de registre",
+          "body": "Tout le monde change de registre selon la personne en face. Entre amis, les ados parlent vite, avec de l'argot, du verlan et des phrases courtes. Devant un adulte qu'ils connaissent peu, ils passent au français standard, parfois même trop soutenu : *nous y réfléchirons* au lieu de *on verra*. Savoir passer d'un registre à l'autre, c'est une vraie compétence. In short: speakers switch register with the listener; switching well is a skill.",
+          "examples": [
+            {
+              "fr": "Merci beaucoup, nous y réfléchirons.",
+              "en": "Thank you very much, we'll think about it."
+            },
+            {
+              "fr": "Bah quoi ? Je m'adapte, c'est tout.",
+              "en": "So what? I adapt, that's all."
+            },
+            {
+              "fr": "T'as parlé comme un ministre, frérot.",
+              "en": "You talked like a government minister, bro."
+            }
+          ]
+        },
+        {
+          "id": "u106-l5-n2",
+          "title": "L'école, version ado",
+          "body": "La vie scolaire a son propre vocabulaire familier : *la cantoche* (la cantine), *l'exo* (l'exercice), *la dissert* (la dissertation), *le contrôle* (l'interrogation écrite), *le prof* (le professeur). On raccourcit les mots longs et on en change la fin. In short: school life has its own informal words, often shortened.",
+          "examples": [
+            {
+              "fr": "J'ai eu six à la dissert de français.",
+              "en": "I got six in the French essay."
+            },
+            {
+              "fr": "Tu me montres les exos ? J'ai rien pigé.",
+              "en": "Will you show me the exercises? I didn't get any of it."
+            },
+            {
+              "fr": "Avec mon bulletin, c'est pas gagné.",
+              "en": "With my school report, it's far from certain."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u106-l5-w1",
+          "fr": "la cantoche",
+          "en": "canteen (slang for la cantine)"
+        },
+        {
+          "id": "u106-l5-w2",
+          "fr": "l'exo",
+          "en": "exercise (familiar)"
+        },
+        {
+          "id": "u106-l5-w3",
+          "fr": "la dissert",
+          "en": "essay (familiar for la dissertation)"
+        },
+        {
+          "id": "u106-l5-w4",
+          "fr": "le contrôle",
+          "en": "test (at school)"
+        },
+        {
+          "id": "u106-l5-w5",
+          "fr": "le prof / la prof",
+          "en": "teacher (familiar)"
+        },
+        {
+          "id": "u106-l5-w6",
+          "fr": "c'est pas gagné",
+          "en": "it's far from certain"
+        },
+        {
+          "id": "u106-l5-w7",
+          "fr": "zapper",
+          "en": "to forget completely; to skip"
+        },
+        {
+          "id": "u106-l5-w8",
+          "fr": "c'est abusé",
+          "en": "that's too much, that's unfair (familiar)"
+        },
+        {
+          "id": "u106-l5-w9",
+          "fr": "à l'arrache",
+          "en": "at the last minute, in a rush (familiar)"
+        },
+        {
+          "id": "u106-l5-w10",
+          "fr": "le délire",
+          "en": "thing, vibe, in-joke (familiar)",
+          "tip": "C'est quoi ce délire ?: what's all this about?"
+        },
+        {
+          "id": "u106-l5-w11",
+          "fr": "ça passe",
+          "en": "it's OK, that works (familiar)"
+        },
+        {
+          "id": "u106-l5-w12",
+          "fr": "chambrer",
+          "en": "to tease, to wind up (familiar)"
+        },
+        {
+          "id": "u106-l5-w13",
+          "fr": "mort de rire",
+          "en": "I'm dying (of laughter) (familiar)"
+        },
+        {
+          "id": "u106-l5-w14",
+          "fr": "ptdr",
+          "en": "lol (pété de rire, texting)"
+        },
+        {
+          "id": "u106-l5-w15",
+          "fr": "osef",
+          "en": "who cares (texting; from a vulgar phrase)"
+        },
+        {
+          "id": "u106-l5-w16",
+          "fr": "la story",
+          "en": "story (on social media)"
+        },
+        {
+          "id": "u106-l5-w17",
+          "fr": "liker",
+          "en": "to like (on social media)"
+        },
+        {
+          "id": "u106-l5-w18",
+          "fr": "trop chou",
+          "en": "so cute (familiar)"
+        },
+        {
+          "id": "u106-l5-w19",
+          "fr": "bah quoi",
+          "en": "so what?, what? (spoken)"
+        },
+        {
+          "id": "u106-l5-w20",
+          "fr": "se taper la honte",
+          "en": "to embarrass yourself (familiar)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u106-l5-s1",
+          "fr": "J'ai zappé de réviser, du coup je fais ça à l'arrache.",
+          "en": "I completely forgot to revise, so I'm doing it at the last minute.",
+          "note": "u106-l5-n2"
+        },
+        {
+          "id": "u106-l5-s2",
+          "fr": "C'est quoi ce délire ? T'es là un dimanche ?",
+          "en": "What's all this about? You're here on a Sunday?",
+          "note": "u106-l5-n1"
+        },
+        {
+          "id": "u106-l5-s3",
+          "fr": "J'ai eu six à la dissert de français.",
+          "en": "I got six in the French essay.",
+          "note": "u106-l5-n2"
+        },
+        {
+          "id": "u106-l5-s4",
+          "fr": "Avec mon bulletin, c'est pas gagné.",
+          "en": "With my school report, it's far from certain.",
+          "note": "u106-l5-n2"
+        },
+        {
+          "id": "u106-l5-s5",
+          "fr": "Il a liké toutes ses stories depuis lundi.",
+          "en": "He's liked all her stories since Monday.",
+          "note": "u106-l5-n1"
+        },
+        {
+          "id": "u106-l5-s6",
+          "fr": "J'ai liké une story d'il y a trois semaines : je me suis tapé la honte.",
+          "en": "I liked a story from three weeks ago: I totally embarrassed myself.",
+          "note": "u106-l5-n1"
+        },
+        {
+          "id": "u106-l5-s7",
+          "fr": "C'est abusé, vous me chambrez depuis tout à l'heure.",
+          "en": "That's not fair, you've been winding me up all this time.",
+          "note": "u106-l5-n1"
+        },
+        {
+          "id": "u106-l5-s8",
+          "fr": "Ça passe, mais tu me dois un pain au chocolat.",
+          "en": "OK, but you owe me a pain au chocolat.",
+          "note": "u106-l5-n1"
+        },
+        {
+          "id": "u106-l5-s9",
+          "fr": "Pas à la cantoche, chez Basile !",
+          "en": "Not at the canteen, at Basile's!",
+          "note": "u106-l5-n2"
+        },
+        {
+          "id": "u106-l5-s10",
+          "fr": "Merci beaucoup, nous y réfléchirons.",
+          "en": "Thank you very much, we'll think about it.",
+          "note": "u106-l5-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u106-l5-g1",
+          "prompt": "J'ai ___ de réviser, du coup je fais ça à l'arrache.",
+          "en": "I completely forgot to revise, so I'm doing it at the last minute.",
+          "answer": "zappé",
+          "options": [
+            "zappé",
+            "zapper",
+            "zappée"
+          ],
+          "why": "u106-l5-n2"
+        },
+        {
+          "id": "u106-l5-g2",
+          "prompt": "J'ai eu six à la ___ de français.",
+          "en": "I got six in the French essay.",
+          "answer": "dissert",
+          "options": [
+            "dissert",
+            "disserte",
+            "disserts"
+          ],
+          "why": "u106-l5-n2"
+        },
+        {
+          "id": "u106-l5-g3",
+          "prompt": "Il a ___ toutes ses stories depuis lundi.",
+          "en": "He's liked all her stories since Monday.",
+          "answer": "liké",
+          "options": [
+            "liké",
+            "liker",
+            "likée"
+          ],
+          "why": "u106-l5-n1"
+        },
+        {
+          "id": "u106-l5-g4",
+          "prompt": "C'est abusé, vous me ___ depuis tout à l'heure.",
+          "en": "That's not fair, you've been winding me up all this time.",
+          "answer": "chambrez",
+          "options": [
+            "chambrez",
+            "chambrer",
+            "chambré"
+          ],
+          "why": "u106-l5-n1"
+        },
+        {
+          "id": "u106-l5-g5",
+          "prompt": "Je me suis ___ la honte devant tout le monde.",
+          "en": "I embarrassed myself in front of everyone.",
+          "answer": "tapé",
+          "options": [
+            "tapé",
+            "taper",
+            "tapée"
+          ],
+          "why": "u106-l5-n1"
+        },
+        {
+          "id": "u106-l5-g6",
+          "prompt": "Ça ___, mais tu me dois un pain au chocolat.",
+          "en": "OK, but you owe me a pain au chocolat.",
+          "answer": "passe",
+          "options": [
+            "passe",
+            "passes",
+            "passé"
+          ],
+          "why": "u106-l5-n1"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u106-l5-r1",
+          "kind": "dialogue",
+          "title": "Dimanche à la médiathèque",
+          "source": "Written for the course",
+          "intro": "The médiathèque is now open on Sunday afternoons. Three lycée pupils, Inès, Malo and Yanis, are meant to be revising. Listen to how they talk to each other, then to Capucine.",
+          "lines": [
+            {
+              "who": "Malo",
+              "fr": "Wesh, Inès ! T'es là un dimanche ? C'est quoi ce délire ?",
+              "en": "Hey, Inès! You're here on a Sunday? What's all this about?"
+            },
+            {
+              "who": "Inès",
+              "fr": "Bah, contrôle de maths demain. J'ai zappé de réviser, du coup je fais ça à l'arrache.",
+              "en": "Well, maths test tomorrow. I completely forgot to revise, so I'm doing it at the last minute."
+            },
+            {
+              "who": "Malo",
+              "fr": "Le contrôle… J'avais complètement zappé. Jpp.",
+              "en": "The test… I'd totally forgotten. I can't take it any more."
+            },
+            {
+              "who": "Yanis",
+              "fr": "Moi, j'ai le seum. J'ai eu six à la dissert de français. Six ! Le prof a écrit « hors sujet ».",
+              "en": "I'm gutted. I got six in the French essay. Six! The teacher wrote \"off topic\"."
+            },
+            {
+              "who": "Inès",
+              "fr": "Cheh ! Fallait lire le livre au lieu de regarder le résumé.",
+              "en": "Serves you right! You should've read the book instead of watching the summary."
+            },
+            {
+              "who": "Yanis",
+              "fr": "T'es relou, sérieux. En vrai, je l'ai lu… enfin, la moitié.",
+              "en": "You're so annoying, seriously. Honestly, I did read it… well, half of it."
+            },
+            {
+              "who": "Malo",
+              "fr": "Tu m'étonnes. Bon, et samedi, la teuf chez Léo, vous venez ?",
+              "en": "Tell me about it. Anyway, Saturday, the party at Léo's, are you coming?"
+            },
+            {
+              "who": "Inès",
+              "fr": "Askip, ses darons seront là. Ça va être chelou.",
+              "en": "Apparently his parents will be there. It's going to be weird."
+            },
+            {
+              "who": "Malo",
+              "fr": "Nan, ils partent pour le week-end. Ça va être ouf, y aura un DJ et tout.",
+              "en": "Nah, they're away for the weekend. It's going to be amazing, there'll be a DJ and everything."
+            },
+            {
+              "who": "Yanis",
+              "fr": "Ça le fait. Mais faut que je demande à ma daronne, et avec mon bulletin, c'est pas gagné.",
+              "en": "Sounds good. But I have to ask my mum, and with my school report, it's far from certain."
+            },
+            {
+              "who": "Inès",
+              "fr": "Et ton crush, elle vient ?",
+              "en": "And your crush, is she coming?"
+            },
+            {
+              "who": "Yanis",
+              "fr": "Quel crush ? J'ai pas de crush.",
+              "en": "What crush? I haven't got a crush."
+            },
+            {
+              "who": "Malo",
+              "fr": "Il est en PLS, téma ! Il a liké toutes ses stories depuis lundi.",
+              "en": "He's a wreck, look at him! He's liked all her stories since Monday."
+            },
+            {
+              "who": "Yanis",
+              "fr": "N'importe quoi ! Bon, j'avoue, j'en ai liké une d'il y a trois semaines. Je me suis tapé la honte. C'est abusé, vous me chambrez depuis tout à l'heure.",
+              "en": "Rubbish! OK, I admit it, I liked one from three weeks ago. I totally embarrassed myself. That's not fair, you've been winding me up all this time."
+            },
+            {
+              "who": "Inès",
+              "fr": "Oh, trop chou, il rougit !",
+              "en": "Aw, so cute, he's blushing!"
+            },
+            {
+              "who": "Malo",
+              "fr": "Bref. Inès, tu me montres les exos ? J'ai rien pigé au cours de jeudi.",
+              "en": "Anyway. Inès, will you show me the exercises? I didn't get anything in Thursday's lesson."
+            },
+            {
+              "who": "Inès",
+              "fr": "Ça passe, mais tu me dois un pain au chocolat. Chez Basile, pas à la cantoche.",
+              "en": "OK, but you owe me a pain au chocolat. From Basile's, not the canteen."
+            },
+            {
+              "who": "Malo",
+              "fr": "Cimer, t'es la meilleure. Wallah, je te le paie demain.",
+              "en": "Thanks, you're the best. I swear, I'll buy it for you tomorrow."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Bonjour, les jeunes ! Tout se passe bien ? Vous avez besoin d'aide ?",
+              "en": "Hello, you lot! Everything OK? Do you need any help?"
+            },
+            {
+              "who": "Inès",
+              "fr": "Bonjour, madame. Oui, merci, tout va bien. Nous révisons pour un contrôle de mathématiques.",
+              "en": "Hello. Yes, thank you, everything's fine. We're revising for a maths test."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Très bien. L'atelier d'écriture commence à quinze heures, si cela vous intéresse.",
+              "en": "Very good. The writing workshop starts at three, if you're interested."
+            },
+            {
+              "who": "Malo",
+              "fr": "Merci beaucoup, nous y réfléchirons.",
+              "en": "Thank you very much, we'll think about it."
+            },
+            {
+              "who": "Yanis",
+              "fr": "« Nous y réfléchirons » ? Mort de rire ! T'as parlé comme un ministre, frérot.",
+              "en": "\"We'll think about it\"? I'm dying! You talked like a government minister, bro."
+            },
+            {
+              "who": "Malo",
+              "fr": "Bah quoi ? Je sais parler, moi. Je m'adapte, c'est tout.",
+              "en": "So what? I know how to talk. I adapt, that's all."
+            },
+            {
+              "who": "Inès",
+              "fr": "Ptdr. Allez, osef, on bosse. Les équations vont pas se résoudre toutes seules.",
+              "en": "Lol. Come on, who cares, let's work. The equations won't solve themselves."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why is Inès at the médiathèque on a Sunday?",
+              "options": [
+                "She forgot to revise for a maths test",
+                "She works there",
+                "She is waiting for the writing workshop"
+              ],
+              "answer": "She forgot to revise for a maths test"
+            },
+            {
+              "q": "Why did Yanis get a bad mark?",
+              "options": [
+                "His essay was off topic",
+                "He handed it in late",
+                "He copied a friend"
+              ],
+              "answer": "His essay was off topic"
+            },
+            {
+              "q": "What does Inès ask for in return for her help?",
+              "options": [
+                "A pain au chocolat from Basile's",
+                "Money",
+                "A ticket to the party"
+              ],
+              "answer": "A pain au chocolat from Basile's"
+            },
+            {
+              "q": "Why does Yanis laugh at Malo at the end?",
+              "options": [
+                "Malo answered Capucine in very formal French",
+                "Malo forgot Capucine's name",
+                "Malo spoke English"
+              ],
+              "answer": "Malo answered Capucine in very formal French"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
