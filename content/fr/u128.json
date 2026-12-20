@@ -1,0 +1,2255 @@
+{
+  "id": "u128",
+  "number": 128,
+  "title": "Review",
+  "summary": "The course's last review: the trickiest grammar (pronominal agreement, après que, quel que), the most confused words, spelling traps, the faults and virtues of style, and a final story in which Minou brings all the characters together one last summer evening in Vallonsec.",
+  "canDo": [
+    "I can agree past participles of pronominal verbs correctly, even with se succéder or s'arroger.",
+    "I can tell apart confusing pairs of words such as imminent and éminent, or infraction and effraction.",
+    "I can avoid the most common spelling traps and spot faults of style such as pleonasms and solecisms.",
+    "I can read a literary story in the passé simple and follow all the course's characters one last time."
+  ],
+  "lessons": [
+    {
+      "id": "u128-l1",
+      "title": "Les pièges de la grammaire",
+      "goal": "Je peux accorder sans faute le participe passé des verbes pronominaux et éviter les grands pièges de la grammaire française.",
+      "notes": [
+        {
+          "id": "u128-l1-n1",
+          "title": "Les verbes toujours pronominaux",
+          "body": "Certains verbes n'existent qu'à la forme pronominale : *s'évertuer*, *se récrier*, *se méprendre*, *se repentir*, *se targuer*, *s'éprendre*, *se démener*, *s'enorgueillir*, *se rebiffer*… Leur participe passé **s'accorde toujours avec le sujet** : *elles se sont évertuées*, *ils se sont mépris*. Une exception célèbre : **s'arroger**, qui a un complément d'objet direct. Le participe s'accorde avec ce COD s'il est placé **avant** : *les droits qu'elle s'est arrogés* ; s'il est placé après, il ne s'accorde pas : *elle s'est arrogé le droit de décider*.",
+          "examples": [
+            {
+              "fr": "Elles se sont évertuées à convaincre le jury.",
+              "en": "They strove to convince the jury."
+            },
+            {
+              "fr": "Ils se sont mépris sur ses intentions.",
+              "en": "They were mistaken about his intentions."
+            },
+            {
+              "fr": "Les privilèges qu'il s'est arrogés ont choqué tout le monde.",
+              "en": "The privileges he claimed for himself shocked everyone."
+            }
+          ]
+        },
+        {
+          "id": "u128-l1-n2",
+          "title": "Quand le pronom est un complément indirect",
+          "body": "Avec *se succéder*, *se plaire*, *se nuire*, *se parler*, *se sourire*, le pronom *se* signifie « à soi » ou « l'un à l'autre » (*succéder à*, *plaire à*, *nuire à*) : c'est un complément indirect, et le participe reste **invariable**. *Les orateurs se sont succédé. Elles se sont plu.* De même, **s'ensuivre** s'emploie souvent à la forme impersonnelle, avec un participe invariable : *il s'est ensuivi une dispute* (on dit aussi *il s'en est suivi*).",
+          "examples": [
+            {
+              "fr": "Les orateurs se sont succédé à la tribune pendant trois heures.",
+              "en": "The speakers followed one another on the podium for three hours."
+            },
+            {
+              "fr": "Elles se sont plu dès la première rencontre.",
+              "en": "They took to each other from the very first meeting."
+            },
+            {
+              "fr": "Il s'est ensuivi une longue querelle.",
+              "en": "A long quarrel ensued."
+            }
+          ]
+        },
+        {
+          "id": "u128-l1-n3",
+          "title": "Trois pièges classiques",
+          "body": "**Après que** exprime un fait accompli : il se construit avec l'**indicatif**, comme *une fois que* : *après qu'elle est partie* (et non *soit partie*). **Quel que** s'écrit en deux mots devant *être* et s'accorde avec le sujet : *quelles que soient tes raisons* ; **quelque**, en un mot, signifie « environ » devant un nombre et reste alors invariable : *quelque deux cents personnes*. **Tout**, adverbe (« tout à fait »), est invariable, sauf devant un adjectif féminin qui commence par une consonne ou un *h* aspiré : *elles sont tout étonnées*, mais *toutes honteuses*.",
+          "examples": [
+            {
+              "fr": "Après qu'elle s'est repentie, tout le monde lui a pardonné.",
+              "en": "After she had repented, everyone forgave her."
+            },
+            {
+              "fr": "Quelles que soient tes raisons, ne te dédis pas.",
+              "en": "Whatever your reasons, don't go back on your word."
+            },
+            {
+              "fr": "Elles sont restées tout étonnées, puis toutes honteuses.",
+              "en": "They were completely astonished, then thoroughly ashamed."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u128-l1-w1",
+          "fr": "se méprendre sur",
+          "en": "to be mistaken about"
+        },
+        {
+          "id": "u128-l1-w2",
+          "fr": "s'arroger",
+          "en": "to claim for oneself, to arrogate"
+        },
+        {
+          "id": "u128-l1-w3",
+          "fr": "s'évertuer à",
+          "en": "to strive to"
+        },
+        {
+          "id": "u128-l1-w4",
+          "fr": "s'ingénier à",
+          "en": "to go out of one's way to, to contrive to"
+        },
+        {
+          "id": "u128-l1-w5",
+          "fr": "se targuer de",
+          "en": "to pride oneself on, to boast of"
+        },
+        {
+          "id": "u128-l1-w6",
+          "fr": "se complaire dans",
+          "en": "to wallow in, to take pleasure in"
+        },
+        {
+          "id": "u128-l1-w7",
+          "fr": "se repentir de",
+          "en": "to repent of"
+        },
+        {
+          "id": "u128-l1-w8",
+          "fr": "se récrier",
+          "en": "to exclaim in protest"
+        },
+        {
+          "id": "u128-l1-w9",
+          "fr": "se morfondre",
+          "en": "to mope, to languish"
+        },
+        {
+          "id": "u128-l1-w10",
+          "fr": "s'empresser de",
+          "en": "to hasten to"
+        },
+        {
+          "id": "u128-l1-w11",
+          "fr": "se formaliser de",
+          "en": "to take offence at"
+        },
+        {
+          "id": "u128-l1-w12",
+          "fr": "se prévaloir de",
+          "en": "to invoke, to take advantage of"
+        },
+        {
+          "id": "u128-l1-w13",
+          "fr": "s'accommoder de",
+          "en": "to put up with, to make do with"
+        },
+        {
+          "id": "u128-l1-w14",
+          "fr": "se dédire",
+          "en": "to go back on one's word"
+        },
+        {
+          "id": "u128-l1-w15",
+          "fr": "s'enorgueillir de",
+          "en": "to take pride in"
+        },
+        {
+          "id": "u128-l1-w16",
+          "fr": "s'éprendre de",
+          "en": "to fall in love with"
+        },
+        {
+          "id": "u128-l1-w17",
+          "fr": "s'en remettre à",
+          "en": "to leave it to, to rely on"
+        },
+        {
+          "id": "u128-l1-w18",
+          "fr": "se résoudre à",
+          "en": "to bring oneself to"
+        },
+        {
+          "id": "u128-l1-w19",
+          "fr": "se démener",
+          "en": "to go to great lengths, to bustle about"
+        },
+        {
+          "id": "u128-l1-w20",
+          "fr": "s'époumoner",
+          "en": "to shout oneself hoarse"
+        },
+        {
+          "id": "u128-l1-w21",
+          "fr": "se pâmer",
+          "en": "to swoon"
+        },
+        {
+          "id": "u128-l1-w22",
+          "fr": "s'ébrouer",
+          "en": "to shake oneself (of an animal)"
+        },
+        {
+          "id": "u128-l1-w23",
+          "fr": "se rengorger",
+          "en": "to puff oneself up, to strut"
+        },
+        {
+          "id": "u128-l1-w24",
+          "fr": "s'entre-déchirer",
+          "en": "to tear each other apart"
+        },
+        {
+          "id": "u128-l1-w25",
+          "fr": "se rebiffer",
+          "en": "to rebel, to bristle",
+          "tip": "Familiar."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u128-l1-s1",
+          "fr": "Elles se sont évertuées à convaincre le jury.",
+          "en": "They strove to convince the jury.",
+          "note": "u128-l1-n1"
+        },
+        {
+          "id": "u128-l1-s2",
+          "fr": "Ils se sont mépris sur ses intentions.",
+          "en": "They were mistaken about his intentions.",
+          "note": "u128-l1-n1"
+        },
+        {
+          "id": "u128-l1-s3",
+          "fr": "Les privilèges qu'il s'est arrogés ont choqué tout le monde.",
+          "en": "The privileges he claimed for himself shocked everyone.",
+          "note": "u128-l1-n1"
+        },
+        {
+          "id": "u128-l1-s4",
+          "fr": "Elle s'est arrogé le droit de tout décider.",
+          "en": "She claimed the right to decide everything.",
+          "note": "u128-l1-n1"
+        },
+        {
+          "id": "u128-l1-s5",
+          "fr": "Les deux familles se sont entre-déchirées pour un héritage.",
+          "en": "The two families tore each other apart over an inheritance.",
+          "note": "u128-l1-n1"
+        },
+        {
+          "id": "u128-l1-s6",
+          "fr": "Basile s'est rebiffé quand on a critiqué ses croissants.",
+          "en": "Basile bristled when someone criticised his croissants.",
+          "note": "u128-l1-n1"
+        },
+        {
+          "id": "u128-l1-s7",
+          "fr": "Les orateurs se sont succédé à la tribune pendant trois heures.",
+          "en": "The speakers followed one another on the podium for three hours.",
+          "note": "u128-l1-n2"
+        },
+        {
+          "id": "u128-l1-s8",
+          "fr": "Elles se sont plu dès la première rencontre.",
+          "en": "They took to each other from the very first meeting.",
+          "note": "u128-l1-n2"
+        },
+        {
+          "id": "u128-l1-s9",
+          "fr": "Il s'est ensuivi une longue querelle.",
+          "en": "A long quarrel ensued.",
+          "note": "u128-l1-n2"
+        },
+        {
+          "id": "u128-l1-s10",
+          "fr": "Après qu'elle s'est repentie, tout le monde lui a pardonné.",
+          "en": "After she had repented, everyone forgave her.",
+          "note": "u128-l1-n3"
+        },
+        {
+          "id": "u128-l1-s11",
+          "fr": "Quelles que soient tes raisons, ne te dédis pas.",
+          "en": "Whatever your reasons, don't go back on your word.",
+          "note": "u128-l1-n3"
+        },
+        {
+          "id": "u128-l1-s12",
+          "fr": "Quelque deux cents personnes se sont empressées de signer la pétition.",
+          "en": "Some two hundred people hastened to sign the petition.",
+          "note": "u128-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u128-l1-g1",
+          "prompt": "Elles se sont ___ à convaincre le jury.",
+          "en": "They strove to convince the jury.",
+          "answer": "évertuées",
+          "options": [
+            "évertuées",
+            "évertué",
+            "évertués"
+          ],
+          "why": "u128-l1-n1"
+        },
+        {
+          "id": "u128-l1-g2",
+          "prompt": "Les privilèges qu'il s'est ___ ont choqué tout le monde.",
+          "en": "The privileges he claimed for himself shocked everyone.",
+          "answer": "arrogés",
+          "options": [
+            "arrogés",
+            "arrogé",
+            "arrogées"
+          ],
+          "why": "u128-l1-n1"
+        },
+        {
+          "id": "u128-l1-g3",
+          "prompt": "Elle s'est ___ le droit de tout décider.",
+          "en": "She claimed the right to decide everything.",
+          "answer": "arrogé",
+          "options": [
+            "arrogé",
+            "arrogée",
+            "arrogés"
+          ],
+          "why": "u128-l1-n1"
+        },
+        {
+          "id": "u128-l1-g4",
+          "prompt": "Les orateurs se sont ___ à la tribune.",
+          "en": "The speakers followed one another on the podium.",
+          "answer": "succédé",
+          "options": [
+            "succédé",
+            "succédés",
+            "succédées"
+          ],
+          "why": "u128-l1-n2"
+        },
+        {
+          "id": "u128-l1-g5",
+          "prompt": "Elles se sont ___ dès la première rencontre.",
+          "en": "They took to each other from the very first meeting.",
+          "answer": "plu",
+          "options": [
+            "plu",
+            "plues",
+            "plus"
+          ],
+          "why": "u128-l1-n2"
+        },
+        {
+          "id": "u128-l1-g6",
+          "prompt": "Après qu'elle ___ partie, la fête a continué.",
+          "en": "After she had left, the party went on.",
+          "answer": "est",
+          "options": [
+            "est",
+            "soit",
+            "fût"
+          ],
+          "why": "u128-l1-n3"
+        },
+        {
+          "id": "u128-l1-g7",
+          "prompt": "___ que soient tes raisons, ne te dédis pas.",
+          "en": "Whatever your reasons, don't go back on your word.",
+          "answer": "Quelles",
+          "options": [
+            "Quelles",
+            "Quelques",
+            "Quelle"
+          ],
+          "why": "u128-l1-n3"
+        },
+        {
+          "id": "u128-l1-g8",
+          "prompt": "Elle est restée ___ étonnée.",
+          "en": "She was completely astonished.",
+          "answer": "tout",
+          "options": [
+            "tout",
+            "toute",
+            "toutes"
+          ],
+          "why": "u128-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u128-l1-v1",
+          "kind": "table",
+          "title": "Accorder ou non ?",
+          "caption": "Le participe passé des verbes pronominaux, en sept cas.",
+          "head": [
+            "Cas",
+            "Exemple",
+            "Accord ?"
+          ],
+          "rows": [
+            [
+              "s'évertuer (toujours pronominal)",
+              "Elles se sont évertuées à…",
+              "oui, avec le sujet"
+            ],
+            [
+              "se méprendre (toujours pronominal)",
+              "Ils se sont mépris.",
+              "oui, avec le sujet"
+            ],
+            [
+              "s'arroger, COD après",
+              "Elle s'est arrogé ce droit.",
+              "non"
+            ],
+            [
+              "s'arroger, COD avant",
+              "les droits qu'elle s'est arrogés",
+              "oui, avec le COD"
+            ],
+            [
+              "se succéder (succéder à)",
+              "Ils se sont succédé.",
+              "non"
+            ],
+            [
+              "se plaire (plaire à)",
+              "Elles se sont plu.",
+              "non"
+            ],
+            [
+              "s'ensuivre (impersonnel)",
+              "Il s'est ensuivi une dispute.",
+              "non"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u128-l2",
+      "title": "Les mots qu'on confond",
+      "goal": "Je peux distinguer les paronymes les plus trompeurs et choisir le mot exact.",
+      "notes": [
+        {
+          "id": "u128-l2-n1",
+          "title": "Des sosies trompeurs",
+          "body": "Les **paronymes** sont des mots qui se ressemblent par la forme et le son, mais pas par le sens. Un savant est *éminent* (remarquable) ; un danger est **imminent** (sur le point d'arriver). Le cambrioleur entre par *effraction* (en forçant) ; l'automobiliste commet une **infraction** (il viole une règle). Une **collision** est un choc ; une **collusion**, une entente secrète. Un volcan entre en **éruption** (sortie violente) ; quelqu'un fait **irruption** dans une pièce (entrée brusque).",
+          "examples": [
+            {
+              "fr": "Un orage est imminent : rentrons vite.",
+              "en": "A storm is about to break: let's hurry home."
+            },
+            {
+              "fr": "Les journalistes ont fait irruption dans la salle du conseil.",
+              "en": "The journalists burst into the council chamber."
+            },
+            {
+              "fr": "L'enquête a révélé une collusion entre l'entreprise et un élu.",
+              "en": "The investigation revealed collusion between the company and an elected official."
+            }
+          ]
+        },
+        {
+          "id": "u128-l2-n2",
+          "title": "Le sens fait la différence",
+          "body": "La **prolongation** s'étend dans le temps (*la prolongation d'un délai*, *les prolongations d'un match*) ; le *prolongement* s'étend dans l'espace (*dans le prolongement de la rue*) ou désigne une suite. L'**acception** est le sens d'un mot ; l'**acceptation**, le fait d'accepter. L'**inclinaison** est une pente ; l'**inclination**, un penchant. On **perpètre** un crime (on le commet) ; on **perpétue** une tradition (on la fait durer). On **recouvre** la santé ou la vue (on les retrouve) ; on *recouvre* un livre (avec *recouvrir*, on le couvre).",
+          "examples": [
+            {
+              "fr": "Le juge a accordé une prolongation du délai.",
+              "en": "The judge granted an extension of the deadline."
+            },
+            {
+              "fr": "Dans quelle acception employez-vous ce mot ?",
+              "en": "In what sense are you using this word?"
+            },
+            {
+              "fr": "Ces chansons perpétuent une tradition vieille de trois siècles.",
+              "en": "These songs keep alive a three-hundred-year-old tradition."
+            }
+          ]
+        },
+        {
+          "id": "u128-l2-n3",
+          "title": "Encore quelques pièges",
+          "body": "On **inflige** une peine ou une sanction à quelqu'un, et l'État peut accorder l'**amnistie** (l'effacement d'une peine), à ne pas confondre avec l'*armistice* (la fin des combats) ; une mauvaise nouvelle nous **afflige** (nous attriste). Les rats **infestent** une cave (ils l'envahissent) ; un microbe **infecte** une plaie (il la contamine). On *évoque* un souvenir (on le rappelle) ; on **invoque** un argument ou un saint (on s'en réclame, on l'appelle à l'aide). Le vent **effleure** l'eau (la touche à peine) ; la roche **affleure** (apparaît à la surface). Une végétation est *luxuriante* (abondante) ; un personnage **luxurieux** est porté sur la luxure. Le péché **originel** remonte aux origines ; une idée *originale* est nouvelle. L'enfant **prodigue** a dilapidé son bien ; l'enfant *prodige* est un génie précoce.",
+          "examples": [
+            {
+              "fr": "Le tribunal lui a infligé une lourde amende.",
+              "en": "The court imposed a heavy fine on him."
+            },
+            {
+              "fr": "La nouvelle de son départ nous a profondément affligés.",
+              "en": "The news of her departure deeply saddened us."
+            },
+            {
+              "fr": "Pour justifier son retard, il a invoqué une panne de réveil.",
+              "en": "To justify his lateness, he cited a broken alarm clock."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u128-l2-w1",
+          "fr": "imminent(e)",
+          "en": "imminent, about to happen"
+        },
+        {
+          "id": "u128-l2-w2",
+          "fr": "l'infraction",
+          "en": "offence, breach (of a rule)",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u128-l2-w3",
+          "fr": "la collision",
+          "en": "collision, crash"
+        },
+        {
+          "id": "u128-l2-w4",
+          "fr": "la collusion",
+          "en": "collusion, secret agreement"
+        },
+        {
+          "id": "u128-l2-w5",
+          "fr": "l'éruption",
+          "en": "eruption",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u128-l2-w6",
+          "fr": "l'irruption",
+          "en": "bursting in",
+          "tip": "Feminine. Faire irruption."
+        },
+        {
+          "id": "u128-l2-w7",
+          "fr": "la prolongation",
+          "en": "extension (in time)",
+          "tip": "Football: les prolongations (extra time)."
+        },
+        {
+          "id": "u128-l2-w8",
+          "fr": "l'amnistie",
+          "en": "amnesty",
+          "tip": "Feminine. Not l'armistice (end of fighting)."
+        },
+        {
+          "id": "u128-l2-w9",
+          "fr": "l'acception",
+          "en": "sense, meaning (of a word)",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u128-l2-w10",
+          "fr": "l'acceptation",
+          "en": "acceptance",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u128-l2-w11",
+          "fr": "l'inclinaison",
+          "en": "slope, tilt, angle",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u128-l2-w12",
+          "fr": "l'inclination",
+          "en": "inclination, liking",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u128-l2-w13",
+          "fr": "perpétrer",
+          "en": "to perpetrate, to commit (a crime)"
+        },
+        {
+          "id": "u128-l2-w14",
+          "fr": "perpétuer",
+          "en": "to perpetuate, to keep alive"
+        },
+        {
+          "id": "u128-l2-w15",
+          "fr": "recouvrer",
+          "en": "to recover, to regain",
+          "tip": "Not recouvrir (to cover)."
+        },
+        {
+          "id": "u128-l2-w16",
+          "fr": "infliger",
+          "en": "to inflict, to impose"
+        },
+        {
+          "id": "u128-l2-w17",
+          "fr": "affliger",
+          "en": "to grieve, to distress"
+        },
+        {
+          "id": "u128-l2-w18",
+          "fr": "infester",
+          "en": "to infest"
+        },
+        {
+          "id": "u128-l2-w19",
+          "fr": "infecter",
+          "en": "to infect"
+        },
+        {
+          "id": "u128-l2-w20",
+          "fr": "invoquer",
+          "en": "to invoke, to cite"
+        },
+        {
+          "id": "u128-l2-w21",
+          "fr": "effleurer",
+          "en": "to brush against, to touch lightly"
+        },
+        {
+          "id": "u128-l2-w22",
+          "fr": "affleurer",
+          "en": "to come to the surface, to show"
+        },
+        {
+          "id": "u128-l2-w23",
+          "fr": "luxurieux / luxurieuse",
+          "en": "lustful",
+          "tip": "Not luxuriant (lush)."
+        },
+        {
+          "id": "u128-l2-w24",
+          "fr": "originel / originelle",
+          "en": "original (from the origin), primal",
+          "tip": "Le péché originel."
+        },
+        {
+          "id": "u128-l2-w25",
+          "fr": "prodigue",
+          "en": "prodigal, extravagant",
+          "tip": "L'enfant prodigue; not prodige (child genius)."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u128-l2-s1",
+          "fr": "Un orage est imminent : rentrons vite.",
+          "en": "A storm is about to break: let's hurry home.",
+          "note": "u128-l2-n1"
+        },
+        {
+          "id": "u128-l2-s2",
+          "fr": "Griller un feu rouge est une infraction au Code de la route.",
+          "en": "Running a red light is a traffic offence.",
+          "note": "u128-l2-n1"
+        },
+        {
+          "id": "u128-l2-s3",
+          "fr": "La collision entre les deux voitures n'a fait aucun blessé.",
+          "en": "Nobody was injured in the collision between the two cars.",
+          "note": "u128-l2-n1"
+        },
+        {
+          "id": "u128-l2-s4",
+          "fr": "Les journalistes ont fait irruption dans la salle du conseil.",
+          "en": "The journalists burst into the council chamber.",
+          "note": "u128-l2-n1"
+        },
+        {
+          "id": "u128-l2-s5",
+          "fr": "L'éruption du Vésuve a enseveli Pompéi en 79.",
+          "en": "The eruption of Vesuvius buried Pompeii in AD 79.",
+          "note": "u128-l2-n1"
+        },
+        {
+          "id": "u128-l2-s6",
+          "fr": "La piste cyclable sera construite dans le prolongement de la rue.",
+          "en": "The cycle lane will be built as a continuation of the street.",
+          "note": "u128-l2-n2"
+        },
+        {
+          "id": "u128-l2-s7",
+          "fr": "Dans quelle acception employez-vous ce mot ?",
+          "en": "In what sense are you using this word?",
+          "note": "u128-l2-n2"
+        },
+        {
+          "id": "u128-l2-s8",
+          "fr": "Après des mois de soins, elle a recouvré la santé.",
+          "en": "After months of treatment, she recovered her health.",
+          "note": "u128-l2-n2"
+        },
+        {
+          "id": "u128-l2-s9",
+          "fr": "L'inclinaison du toit permet à la neige de glisser.",
+          "en": "The slope of the roof lets the snow slide off.",
+          "note": "u128-l2-n2"
+        },
+        {
+          "id": "u128-l2-s10",
+          "fr": "Le crime a été perpétré en pleine nuit.",
+          "en": "The crime was committed in the middle of the night.",
+          "note": "u128-l2-n2"
+        },
+        {
+          "id": "u128-l2-s11",
+          "fr": "Le tribunal lui a infligé une lourde amende.",
+          "en": "The court imposed a heavy fine on him.",
+          "note": "u128-l2-n3"
+        },
+        {
+          "id": "u128-l2-s12",
+          "fr": "Pour justifier son retard, il a invoqué une panne de réveil.",
+          "en": "To justify his lateness, he cited a broken alarm clock.",
+          "note": "u128-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u128-l2-g1",
+          "prompt": "Un orage est ___ : rentrons vite.",
+          "en": "A storm is about to break.",
+          "answer": "imminent",
+          "options": [
+            "imminent",
+            "éminent",
+            "immanent"
+          ],
+          "why": "u128-l2-n1"
+        },
+        {
+          "id": "u128-l2-g2",
+          "prompt": "Les journalistes ont fait ___ dans la salle du conseil.",
+          "en": "The journalists burst into the council chamber.",
+          "answer": "irruption",
+          "options": [
+            "irruption",
+            "éruption",
+            "érruption"
+          ],
+          "why": "u128-l2-n1"
+        },
+        {
+          "id": "u128-l2-g3",
+          "prompt": "Griller un feu rouge est une ___ au Code de la route.",
+          "en": "Running a red light is a traffic offence.",
+          "answer": "infraction",
+          "options": [
+            "infraction",
+            "effraction",
+            "infractions"
+          ],
+          "why": "u128-l2-n1"
+        },
+        {
+          "id": "u128-l2-g4",
+          "prompt": "Le juge a accordé une ___ du délai.",
+          "en": "The judge granted an extension of the deadline.",
+          "answer": "prolongation",
+          "options": [
+            "prolongation",
+            "prolongement"
+          ],
+          "why": "u128-l2-n2"
+        },
+        {
+          "id": "u128-l2-g5",
+          "prompt": "Dans quelle ___ employez-vous ce mot ?",
+          "en": "In what sense are you using this word?",
+          "answer": "acception",
+          "options": [
+            "acception",
+            "acceptation",
+            "exception"
+          ],
+          "why": "u128-l2-n2"
+        },
+        {
+          "id": "u128-l2-g6",
+          "prompt": "Après des mois de soins, elle a ___ la santé.",
+          "en": "After months of treatment, she recovered her health.",
+          "answer": "recouvré",
+          "options": [
+            "recouvré",
+            "recouvert",
+            "recouvri"
+          ],
+          "why": "u128-l2-n2"
+        },
+        {
+          "id": "u128-l2-g7",
+          "prompt": "Le crime a été ___ en pleine nuit.",
+          "en": "The crime was committed in the middle of the night.",
+          "answer": "perpétré",
+          "options": [
+            "perpétré",
+            "perpétué",
+            "perpétrée"
+          ],
+          "why": "u128-l2-n2"
+        },
+        {
+          "id": "u128-l2-g8",
+          "prompt": "Le tribunal lui a ___ une lourde amende.",
+          "en": "The court imposed a heavy fine on him.",
+          "answer": "infligé",
+          "options": [
+            "infligé",
+            "affligé",
+            "infligée"
+          ],
+          "why": "u128-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u128-l2-v1",
+          "kind": "table",
+          "title": "Ne pas confondre",
+          "caption": "Dix paires de paronymes : même allure, sens différent.",
+          "head": [
+            "Mot",
+            "Sens",
+            "Son sosie",
+            "Sens"
+          ],
+          "rows": [
+            [
+              "éminent",
+              "remarquable",
+              "imminent",
+              "sur le point d'arriver"
+            ],
+            [
+              "l'effraction",
+              "le fait d'entrer en forçant",
+              "l'infraction",
+              "la violation d'une règle"
+            ],
+            [
+              "la collision",
+              "le choc",
+              "la collusion",
+              "l'entente secrète"
+            ],
+            [
+              "l'éruption",
+              "la sortie violente",
+              "l'irruption",
+              "l'entrée brusque"
+            ],
+            [
+              "la prolongation",
+              "dans le temps",
+              "le prolongement",
+              "dans l'espace"
+            ],
+            [
+              "l'acception",
+              "le sens d'un mot",
+              "l'acceptation",
+              "le fait d'accepter"
+            ],
+            [
+              "l'inclinaison",
+              "la pente",
+              "l'inclination",
+              "le penchant"
+            ],
+            [
+              "perpétrer",
+              "commettre (un crime)",
+              "perpétuer",
+              "faire durer"
+            ],
+            [
+              "luxuriant",
+              "abondant",
+              "luxurieux",
+              "porté sur la luxure"
+            ],
+            [
+              "infliger",
+              "imposer (une peine)",
+              "affliger",
+              "attrister"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u128-l3",
+      "title": "Les pièges de l'orthographe",
+      "goal": "Je peux éviter les pièges d'orthographe les plus fréquents : participes en -ant, familles de mots trompeuses, e muets.",
+      "notes": [
+        {
+          "id": "u128-l3-n1",
+          "title": "Participe présent ou adjectif ?",
+          "body": "Le **participe présent** garde l'orthographe du verbe et reste invariable ; l'**adjectif** qui en dérive change parfois d'orthographe et s'accorde. On a vu *convainquant / convaincant*, *provoquant / provocant*, *négligeant / négligent*. Même chose pour **intriguant** (il intrigue) et **intrigant** (un personnage intrigant), *somnolant* et **somnolent**, *communiquant* et **communicant** (des chambres communicantes). Astuce : si l'on peut ajouter un complément ou mettre *en* devant, c'est le participe.",
+          "examples": [
+            {
+              "fr": "En intriguant dans les couloirs, ce personnage intrigant a fini par obtenir le poste.",
+              "en": "By scheming in the corridors, this scheming character ended up getting the job."
+            },
+            {
+              "fr": "Un auditoire somnolent n'écoute plus rien.",
+              "en": "A drowsy audience no longer listens to anything."
+            },
+            {
+              "fr": "L'appartement a deux chambres communicantes.",
+              "en": "The flat has two connecting bedrooms."
+            }
+          ]
+        },
+        {
+          "id": "u128-l3-n2",
+          "title": "Une famille, deux orthographes",
+          "body": "Dans une même famille, l'orthographe peut changer. L'accent circonflexe disparaît souvent dans les dérivés : *fantôme* mais **fantomatique**, *symptôme* mais **symptomatique**, *arôme* mais **aromatique**, *cône* mais **conique**, *grâce* mais **gracieux**, **infâme** mais **infamie**. Les consonnes aussi jouent des tours : *combattre* mais **combatif**, *honneur* mais **honoraires**, *bonhomme* mais **bonhomie**, *consonne* mais **consonance**, *canton* mais **cantonnier**, *imbécile* mais **imbécillité**, **rationnel** mais *rationalité*. Enfin, quelques mots à surveiller : **exorbitant** (sans *h*), **acquiescer** (*cq* puis *sc*), **occurrence** (deux *c*, deux *r*), **pécuniaire** (jamais *pécunier*).",
+          "examples": [
+            {
+              "fr": "Dans la brume, la silhouette du château avait quelque chose de fantomatique.",
+              "en": "In the mist, the castle's outline had something ghostly about it."
+            },
+            {
+              "fr": "Ce joueur combatif ne renonce jamais : il aime combattre.",
+              "en": "This combative player never gives up: he loves to fight."
+            },
+            {
+              "fr": "Le maire reçoit tout le monde avec bonhomie.",
+              "en": "The mayor welcomes everyone with good-natured simplicity."
+            }
+          ]
+        },
+        {
+          "id": "u128-l3-n3",
+          "title": "Les e muets",
+          "body": "Les noms formés sur un verbe en *-ier*, *-uer* ou *-ouer* gardent souvent un **e** qu'on n'entend pas : *manier*, le **maniement** ; *éternuer*, l'**éternuement** ; *dévouer*, le **dévouement**. De même, on écrit *le remerciement*, *le dénouement*, *le paiement*. Pour ne pas l'oublier, pensez au verbe : il contient déjà la voyelle.",
+          "examples": [
+            {
+              "fr": "Le maniement de cette machine demande de l'entraînement.",
+              "en": "Operating this machine takes practice."
+            },
+            {
+              "fr": "Un éternuement sonore a interrompu le discours.",
+              "en": "A loud sneeze interrupted the speech."
+            },
+            {
+              "fr": "Le dévouement des bénévoles mérite d'être salué.",
+              "en": "The volunteers' dedication deserves praise."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u128-l3-w1",
+          "fr": "intrigant(e)",
+          "en": "scheming"
+        },
+        {
+          "id": "u128-l3-w2",
+          "fr": "somnolent(e)",
+          "en": "drowsy, sleepy"
+        },
+        {
+          "id": "u128-l3-w3",
+          "fr": "communicant(e)",
+          "en": "connecting, communicating"
+        },
+        {
+          "id": "u128-l3-w4",
+          "fr": "fantomatique",
+          "en": "ghostly"
+        },
+        {
+          "id": "u128-l3-w5",
+          "fr": "symptomatique",
+          "en": "symptomatic"
+        },
+        {
+          "id": "u128-l3-w6",
+          "fr": "aromatique",
+          "en": "aromatic"
+        },
+        {
+          "id": "u128-l3-w7",
+          "fr": "conique",
+          "en": "conical"
+        },
+        {
+          "id": "u128-l3-w8",
+          "fr": "gracieux / gracieuse",
+          "en": "graceful"
+        },
+        {
+          "id": "u128-l3-w9",
+          "fr": "infâme",
+          "en": "vile, infamous"
+        },
+        {
+          "id": "u128-l3-w10",
+          "fr": "l'infamie",
+          "en": "infamy, disgrace",
+          "tip": "Feminine. No circumflex."
+        },
+        {
+          "id": "u128-l3-w11",
+          "fr": "le jeûne",
+          "en": "fast, fasting",
+          "tip": "Not jeune (young)."
+        },
+        {
+          "id": "u128-l3-w12",
+          "fr": "combatif / combative",
+          "en": "combative, feisty",
+          "tip": "One t, unlike combattre."
+        },
+        {
+          "id": "u128-l3-w13",
+          "fr": "les honoraires",
+          "en": "fees (of a doctor, a lawyer)",
+          "tip": "One n, unlike honneur."
+        },
+        {
+          "id": "u128-l3-w14",
+          "fr": "la bonhomie",
+          "en": "good-natured simplicity",
+          "tip": "One m, unlike bonhomme."
+        },
+        {
+          "id": "u128-l3-w15",
+          "fr": "la consonance",
+          "en": "consonance, sound",
+          "tip": "One n, unlike consonne."
+        },
+        {
+          "id": "u128-l3-w16",
+          "fr": "le cantonnier",
+          "en": "road worker",
+          "tip": "Two n."
+        },
+        {
+          "id": "u128-l3-w17",
+          "fr": "l'imbécillité",
+          "en": "stupidity, imbecility",
+          "tip": "Feminine. Two l, unlike imbécile."
+        },
+        {
+          "id": "u128-l3-w18",
+          "fr": "rationnel / rationnelle",
+          "en": "rational",
+          "tip": "Two n, but la rationalité."
+        },
+        {
+          "id": "u128-l3-w19",
+          "fr": "exorbitant(e)",
+          "en": "exorbitant",
+          "tip": "No h."
+        },
+        {
+          "id": "u128-l3-w20",
+          "fr": "acquiescer",
+          "en": "to agree, to acquiesce"
+        },
+        {
+          "id": "u128-l3-w21",
+          "fr": "l'occurrence",
+          "en": "occurrence, instance",
+          "tip": "Feminine. Two c, two r."
+        },
+        {
+          "id": "u128-l3-w22",
+          "fr": "pécuniaire",
+          "en": "financial, pecuniary",
+          "tip": "Never pécunier."
+        },
+        {
+          "id": "u128-l3-w23",
+          "fr": "le maniement",
+          "en": "handling, use, operation"
+        },
+        {
+          "id": "u128-l3-w24",
+          "fr": "l'éternuement",
+          "en": "sneeze",
+          "tip": "Masculine. Silent e."
+        },
+        {
+          "id": "u128-l3-w25",
+          "fr": "le dévouement",
+          "en": "dedication, devotion"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u128-l3-s1",
+          "fr": "En intriguant dans les couloirs, ce personnage intrigant a fini par obtenir le poste.",
+          "en": "By scheming in the corridors, this scheming character ended up getting the job.",
+          "note": "u128-l3-n1"
+        },
+        {
+          "id": "u128-l3-s2",
+          "fr": "Un auditoire somnolent n'écoute plus rien.",
+          "en": "A drowsy audience no longer listens to anything.",
+          "note": "u128-l3-n1"
+        },
+        {
+          "id": "u128-l3-s3",
+          "fr": "L'appartement a deux chambres communicantes.",
+          "en": "The flat has two connecting bedrooms.",
+          "note": "u128-l3-n1"
+        },
+        {
+          "id": "u128-l3-s4",
+          "fr": "Le prix de ce loyer est exorbitant.",
+          "en": "The price of this rent is exorbitant.",
+          "note": "u128-l3-n2"
+        },
+        {
+          "id": "u128-l3-s5",
+          "fr": "Son silence est symptomatique d'un malaise profond.",
+          "en": "His silence is symptomatic of a deep unease.",
+          "note": "u128-l3-n2"
+        },
+        {
+          "id": "u128-l3-s6",
+          "fr": "Dans la brume, la silhouette du château avait quelque chose de fantomatique.",
+          "en": "In the mist, the castle's outline had something ghostly about it.",
+          "note": "u128-l3-n2"
+        },
+        {
+          "id": "u128-l3-s7",
+          "fr": "Il a acquiescé d'un signe de tête.",
+          "en": "He nodded in agreement.",
+          "note": "u128-l3-n2"
+        },
+        {
+          "id": "u128-l3-s8",
+          "fr": "Le maire reçoit tout le monde avec bonhomie.",
+          "en": "The mayor welcomes everyone with good-natured simplicity.",
+          "note": "u128-l3-n2"
+        },
+        {
+          "id": "u128-l3-s9",
+          "fr": "Le cantonnier a nettoyé le fossé au bord de la route.",
+          "en": "The road worker cleared the ditch by the road.",
+          "note": "u128-l3-n2"
+        },
+        {
+          "id": "u128-l3-s10",
+          "fr": "Ce mot revient à chaque page : on en compte trente occurrences.",
+          "en": "This word comes up on every page: there are thirty instances of it.",
+          "note": "u128-l3-n2"
+        },
+        {
+          "id": "u128-l3-s11",
+          "fr": "Le maniement de cette machine demande de l'entraînement.",
+          "en": "Operating this machine takes practice.",
+          "note": "u128-l3-n3"
+        },
+        {
+          "id": "u128-l3-s12",
+          "fr": "Le dévouement des bénévoles mérite d'être salué.",
+          "en": "The volunteers' dedication deserves praise.",
+          "note": "u128-l3-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u128-l3-g1",
+          "prompt": "Ce personnage ___ a fini par obtenir le poste.",
+          "en": "This scheming character ended up getting the job.",
+          "answer": "intrigant",
+          "options": [
+            "intrigant",
+            "intriguant",
+            "intrigeant"
+          ],
+          "why": "u128-l3-n1"
+        },
+        {
+          "id": "u128-l3-g2",
+          "prompt": "Un auditoire ___ n'écoute plus rien.",
+          "en": "A drowsy audience no longer listens.",
+          "answer": "somnolent",
+          "options": [
+            "somnolent",
+            "somnolant",
+            "somnollent"
+          ],
+          "why": "u128-l3-n1"
+        },
+        {
+          "id": "u128-l3-g3",
+          "prompt": "Le prix de ce loyer est ___.",
+          "en": "The price of this rent is exorbitant.",
+          "answer": "exorbitant",
+          "options": [
+            "exorbitant",
+            "exhorbitant",
+            "exorbitent"
+          ],
+          "why": "u128-l3-n2"
+        },
+        {
+          "id": "u128-l3-g4",
+          "prompt": "Dans la brume, la silhouette avait quelque chose de ___.",
+          "en": "In the mist, the outline had something ghostly about it.",
+          "answer": "fantomatique",
+          "options": [
+            "fantomatique",
+            "fantômatique",
+            "phantomatique"
+          ],
+          "why": "u128-l3-n2"
+        },
+        {
+          "id": "u128-l3-g5",
+          "prompt": "Il a ___ d'un signe de tête.",
+          "en": "He nodded in agreement.",
+          "answer": "acquiescé",
+          "options": [
+            "acquiescé",
+            "aquiescé",
+            "acquiessé"
+          ],
+          "why": "u128-l3-n2"
+        },
+        {
+          "id": "u128-l3-g6",
+          "prompt": "Ce joueur ___ ne renonce jamais.",
+          "en": "This combative player never gives up.",
+          "answer": "combatif",
+          "options": [
+            "combatif",
+            "combattif",
+            "combatiff"
+          ],
+          "why": "u128-l3-n2"
+        },
+        {
+          "id": "u128-l3-g7",
+          "prompt": "Le maire reçoit tout le monde avec ___.",
+          "en": "The mayor welcomes everyone with good-natured simplicity.",
+          "answer": "bonhomie",
+          "options": [
+            "bonhomie",
+            "bonhommie",
+            "bonomie"
+          ],
+          "why": "u128-l3-n2"
+        },
+        {
+          "id": "u128-l3-g8",
+          "prompt": "Le ___ de cette machine demande de l'entraînement.",
+          "en": "Operating this machine takes practice.",
+          "answer": "maniement",
+          "options": [
+            "maniement",
+            "manîment",
+            "manimant"
+          ],
+          "why": "u128-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u128-l3-v1",
+          "kind": "table",
+          "title": "Une famille, deux orthographes",
+          "caption": "Le mot de base et son dérivé ne s'écrivent pas toujours de la même façon.",
+          "head": [
+            "Mot de base",
+            "Dérivé",
+            "Piège"
+          ],
+          "rows": [
+            [
+              "le fantôme",
+              "fantomatique",
+              "l'accent circonflexe disparaît"
+            ],
+            [
+              "le symptôme",
+              "symptomatique",
+              "l'accent circonflexe disparaît"
+            ],
+            [
+              "l'arôme",
+              "aromatique",
+              "l'accent circonflexe disparaît"
+            ],
+            [
+              "le cône",
+              "conique",
+              "l'accent circonflexe disparaît"
+            ],
+            [
+              "la grâce",
+              "gracieux",
+              "l'accent circonflexe disparaît"
+            ],
+            [
+              "infâme",
+              "l'infamie",
+              "l'accent circonflexe disparaît"
+            ],
+            [
+              "combattre",
+              "combatif",
+              "un seul t"
+            ],
+            [
+              "l'honneur",
+              "les honoraires",
+              "un seul n"
+            ],
+            [
+              "le bonhomme",
+              "la bonhomie",
+              "un seul m"
+            ],
+            [
+              "la consonne",
+              "la consonance",
+              "un seul n"
+            ],
+            [
+              "le canton",
+              "le cantonnier",
+              "deux n"
+            ],
+            [
+              "imbécile",
+              "l'imbécillité",
+              "deux l"
+            ],
+            [
+              "rationnel",
+              "la rationalité",
+              "deux n, puis un seul"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u128-l4",
+      "title": "Le style",
+      "goal": "Je peux repérer les fautes de langue et les défauts de style, et viser un style net, fluide et juste.",
+      "notes": [
+        {
+          "id": "u128-l4-n1",
+          "title": "Les fautes de langue",
+          "body": "Le **barbarisme** est une forme qui n'existe pas (*ils croivent* pour *ils croient*). Le **solécisme** est une faute de construction (*malgré que* pour *bien que*). L'**impropriété** consiste à employer un mot dans un sens qu'il n'a pas (*conséquent* au sens d'*important*). Le **calque** traduit mot à mot une autre langue (*réaliser* au sens de *se rendre compte*, sur l'anglais *to realize*). L'**hypercorrection**, enfin, est une faute commise par excès de zèle : croyant bien faire, on met le subjonctif après *après que*.",
+          "examples": [
+            {
+              "fr": "« Ils croivent » est un barbarisme ; il faut dire « ils croient ».",
+              "en": "'Ils croivent' is a barbarism; the correct form is 'ils croient'."
+            },
+            {
+              "fr": "« Malgré que » est un solécisme : préférez « bien que ».",
+              "en": "'Malgré que' is a solecism: use 'bien que' instead."
+            },
+            {
+              "fr": "Le subjonctif après « après que » est une hypercorrection très répandue.",
+              "en": "The subjunctive after 'après que' is a very common hypercorrection."
+            }
+          ]
+        },
+        {
+          "id": "u128-l4-n2",
+          "title": "Dire deux fois la même chose",
+          "body": "Le **pléonasme** répète inutilement une idée (*monter en haut*, *prévoir à l'avance*) ; il peut être voulu, pour insister (*je l'ai vu de mes yeux*). La **lapalissade** est une vérité si évidente qu'elle en devient comique (*un quart d'heure avant sa mort, il était encore en vie*) ; le mot vient du seigneur de La Palice. Le style **verbeux** noie l'idée dans les mots : c'est la **verbosité**. Le **galimatias** est un discours si confus qu'on n'y comprend rien. L'**approximation** désigne une expression vague, qui manque sa cible. Le **hiatus** est la rencontre de deux voyelles, qui heurte l'oreille (*il alla à Arles*).",
+          "examples": [
+            {
+              "fr": "« Monter en haut » est un pléonasme : on monte toujours vers le haut.",
+              "en": "'Monter en haut' is a pleonasm: you always go up towards the top."
+            },
+            {
+              "fr": "Son discours verbeux ressemblait à un galimatias.",
+              "en": "His wordy speech sounded like gibberish."
+            },
+            {
+              "fr": "Évitez l'approximation : cherchez le mot juste.",
+              "en": "Avoid vagueness: look for the exact word."
+            }
+          ]
+        },
+        {
+          "id": "u128-l4-n3",
+          "title": "Viser la netteté",
+          "body": "Flaubert passait des heures à chercher le mot juste : c'est le souci de la **propriété des termes**, le contraire de l'impropriété. Un bon style vise la **netteté** et la **fluidité** : des phrases claires, qui s'enchaînent naturellement. Ses ennemis : l'**enflure** et le style **boursouflé**, le ton **emphatique** (grandiloquent : attention au faux ami), les **fioritures** inutiles, le style **contourné**, l'**affectation** et la préciosité (un raffinement excessif, dont Molière se moque dans *Les Précieuses ridicules*), mais aussi la **platitude**. Le **purisme** excessif peut rendre **pédant**. Une **épithète** (adjectif placé à côté du nom) bien choisie vaut mieux que trois adjectifs approximatifs.",
+          "examples": [
+            {
+              "fr": "Ce style boursouflé, plein de fioritures, fatigue le lecteur.",
+              "en": "This bloated style, full of frills, wears the reader out."
+            },
+            {
+              "fr": "Le ton emphatique de l'orateur a fait sourire l'assistance.",
+              "en": "The speaker's bombastic tone made the audience smile."
+            },
+            {
+              "fr": "Une épithète bien choisie vaut mieux que trois adjectifs approximatifs.",
+              "en": "One well-chosen adjective is worth more than three vague ones."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u128-l4-w1",
+          "fr": "le barbarisme",
+          "en": "barbarism (a word form that doesn't exist)"
+        },
+        {
+          "id": "u128-l4-w2",
+          "fr": "le solécisme",
+          "en": "solecism (error of construction)"
+        },
+        {
+          "id": "u128-l4-w3",
+          "fr": "l'impropriété",
+          "en": "misuse of a word",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u128-l4-w4",
+          "fr": "le calque",
+          "en": "calque, word-for-word translation"
+        },
+        {
+          "id": "u128-l4-w5",
+          "fr": "l'hypercorrection",
+          "en": "hypercorrection",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u128-l4-w6",
+          "fr": "le pléonasme",
+          "en": "pleonasm, redundancy"
+        },
+        {
+          "id": "u128-l4-w7",
+          "fr": "la lapalissade",
+          "en": "statement of the obvious, truism"
+        },
+        {
+          "id": "u128-l4-w8",
+          "fr": "verbeux / verbeuse",
+          "en": "verbose, wordy"
+        },
+        {
+          "id": "u128-l4-w9",
+          "fr": "la verbosité",
+          "en": "verbosity"
+        },
+        {
+          "id": "u128-l4-w10",
+          "fr": "le galimatias",
+          "en": "gibberish, muddle",
+          "tip": "The final s is silent."
+        },
+        {
+          "id": "u128-l4-w11",
+          "fr": "l'approximation",
+          "en": "vagueness, approximation",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u128-l4-w12",
+          "fr": "le hiatus",
+          "en": "hiatus (two vowel sounds meeting)",
+          "tip": "Aspirated h: le hiatus."
+        },
+        {
+          "id": "u128-l4-w13",
+          "fr": "la propriété des termes",
+          "en": "accuracy of wording"
+        },
+        {
+          "id": "u128-l4-w14",
+          "fr": "la netteté",
+          "en": "clarity, sharpness"
+        },
+        {
+          "id": "u128-l4-w15",
+          "fr": "la fluidité",
+          "en": "smooth flow, fluency"
+        },
+        {
+          "id": "u128-l4-w16",
+          "fr": "l'enflure",
+          "en": "bombast, turgidity",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u128-l4-w17",
+          "fr": "boursouflé(e)",
+          "en": "bloated, turgid"
+        },
+        {
+          "id": "u128-l4-w18",
+          "fr": "emphatique",
+          "en": "bombastic, pompous",
+          "tip": "False friend: not 'emphatic'."
+        },
+        {
+          "id": "u128-l4-w19",
+          "fr": "la fioriture",
+          "en": "flourish, frill"
+        },
+        {
+          "id": "u128-l4-w20",
+          "fr": "contourné(e)",
+          "en": "convoluted, tortuous"
+        },
+        {
+          "id": "u128-l4-w21",
+          "fr": "l'affectation",
+          "en": "affectation, mannerism",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u128-l4-w22",
+          "fr": "la platitude",
+          "en": "dullness, platitude"
+        },
+        {
+          "id": "u128-l4-w23",
+          "fr": "le purisme",
+          "en": "purism"
+        },
+        {
+          "id": "u128-l4-w24",
+          "fr": "pédant(e)",
+          "en": "pedantic"
+        },
+        {
+          "id": "u128-l4-w25",
+          "fr": "l'épithète",
+          "en": "attributive adjective, epithet",
+          "tip": "Feminine: une épithète."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u128-l4-s1",
+          "fr": "« Ils croivent » est un barbarisme ; il faut dire « ils croient ».",
+          "en": "'Ils croivent' is a barbarism; the correct form is 'ils croient'.",
+          "note": "u128-l4-n1"
+        },
+        {
+          "id": "u128-l4-s2",
+          "fr": "« Malgré que » est un solécisme : préférez « bien que ».",
+          "en": "'Malgré que' is a solecism: use 'bien que' instead.",
+          "note": "u128-l4-n1"
+        },
+        {
+          "id": "u128-l4-s3",
+          "fr": "Employer « conséquent » au sens d'« important » est une impropriété.",
+          "en": "Using 'conséquent' to mean 'important' is a misuse.",
+          "note": "u128-l4-n1"
+        },
+        {
+          "id": "u128-l4-s4",
+          "fr": "« Réaliser » au sens de « se rendre compte » est un calque de l'anglais.",
+          "en": "'Réaliser' meaning 'to realise' is a calque from English.",
+          "note": "u128-l4-n1"
+        },
+        {
+          "id": "u128-l4-s5",
+          "fr": "« Monter en haut » est un pléonasme : on monte toujours vers le haut.",
+          "en": "'Monter en haut' is a pleonasm: you always go up towards the top.",
+          "note": "u128-l4-n2"
+        },
+        {
+          "id": "u128-l4-s6",
+          "fr": "« Un quart d'heure avant sa mort, il était encore en vie » : voilà une lapalissade.",
+          "en": "'A quarter of an hour before his death, he was still alive': that's a statement of the obvious.",
+          "note": "u128-l4-n2"
+        },
+        {
+          "id": "u128-l4-s7",
+          "fr": "Son discours verbeux ressemblait à un galimatias.",
+          "en": "His wordy speech sounded like gibberish.",
+          "note": "u128-l4-n2"
+        },
+        {
+          "id": "u128-l4-s8",
+          "fr": "Évitez l'approximation : cherchez le mot juste.",
+          "en": "Avoid vagueness: look for the exact word.",
+          "note": "u128-l4-n3"
+        },
+        {
+          "id": "u128-l4-s9",
+          "fr": "Ce style boursouflé, plein de fioritures, fatigue le lecteur.",
+          "en": "This bloated style, full of frills, wears the reader out.",
+          "note": "u128-l4-n3"
+        },
+        {
+          "id": "u128-l4-s10",
+          "fr": "Le ton emphatique de l'orateur a fait sourire l'assistance.",
+          "en": "The speaker's bombastic tone made the audience smile.",
+          "note": "u128-l4-n3"
+        },
+        {
+          "id": "u128-l4-s11",
+          "fr": "Molière s'est moqué de la préciosité dans Les Précieuses ridicules.",
+          "en": "Molière mocked preciosity in Les Précieuses ridicules.",
+          "note": "u128-l4-n3"
+        },
+        {
+          "id": "u128-l4-s12",
+          "fr": "Une épithète bien choisie vaut mieux que trois adjectifs approximatifs.",
+          "en": "One well-chosen adjective is worth more than three vague ones.",
+          "note": "u128-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u128-l4-g1",
+          "prompt": "« Monter en haut » est un ___.",
+          "en": "'Monter en haut' is a pleonasm.",
+          "answer": "pléonasme",
+          "options": [
+            "pléonasme",
+            "pléonasmes",
+            "pléonastique"
+          ],
+          "why": "u128-l4-n2"
+        },
+        {
+          "id": "u128-l4-g2",
+          "prompt": "« Malgré que » est un ___ : préférez « bien que ».",
+          "en": "'Malgré que' is a solecism.",
+          "answer": "solécisme",
+          "options": [
+            "solécisme",
+            "solescisme",
+            "solécime"
+          ],
+          "why": "u128-l4-n1"
+        },
+        {
+          "id": "u128-l4-g3",
+          "prompt": "Son discours ___ ressemblait à un galimatias.",
+          "en": "His wordy speech sounded like gibberish.",
+          "answer": "verbeux",
+          "options": [
+            "verbeux",
+            "verbeuse",
+            "verbeuxe"
+          ],
+          "why": "u128-l4-n2"
+        },
+        {
+          "id": "u128-l4-g4",
+          "prompt": "Évitez l'approximation : cherchez le mot ___.",
+          "en": "Avoid vagueness: look for the exact word.",
+          "answer": "juste",
+          "options": [
+            "juste",
+            "justes",
+            "justement"
+          ],
+          "why": "u128-l4-n3"
+        },
+        {
+          "id": "u128-l4-g5",
+          "prompt": "Ce style ___, plein de fioritures, fatigue le lecteur.",
+          "en": "This bloated style wears the reader out.",
+          "answer": "boursouflé",
+          "options": [
+            "boursouflé",
+            "boursouflée",
+            "boursouflés"
+          ],
+          "why": "u128-l4-n3"
+        },
+        {
+          "id": "u128-l4-g6",
+          "prompt": "Une ___ bien choisie vaut mieux que trois adjectifs.",
+          "en": "One well-chosen adjective is worth more than three.",
+          "answer": "épithète",
+          "options": [
+            "épithète",
+            "épitète",
+            "épithètes"
+          ],
+          "why": "u128-l4-n3"
+        },
+        {
+          "id": "u128-l4-g7",
+          "prompt": "Le ton ___ de l'orateur a fait sourire l'assistance.",
+          "en": "The speaker's bombastic tone made the audience smile.",
+          "answer": "emphatique",
+          "options": [
+            "emphatique",
+            "emphatiques",
+            "emphase"
+          ],
+          "why": "u128-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u128-l4-v1",
+          "kind": "table",
+          "title": "Corriger son style",
+          "caption": "Le défaut, un exemple, et ce qu'il vaut mieux écrire.",
+          "head": [
+            "Défaut",
+            "À éviter",
+            "À préférer"
+          ],
+          "rows": [
+            [
+              "le pléonasme",
+              "prévoir à l'avance",
+              "prévoir"
+            ],
+            [
+              "le solécisme",
+              "malgré qu'il pleuve",
+              "bien qu'il pleuve"
+            ],
+            [
+              "le barbarisme",
+              "ils croivent",
+              "ils croient"
+            ],
+            [
+              "l'impropriété",
+              "une somme conséquente",
+              "une somme importante"
+            ],
+            [
+              "le calque",
+              "réaliser son erreur",
+              "se rendre compte de son erreur"
+            ],
+            [
+              "l'hypercorrection",
+              "après qu'il soit parti",
+              "après qu'il est parti"
+            ],
+            [
+              "l'enflure",
+              "l'astre du jour dardait ses rayons",
+              "le soleil brillait"
+            ]
+          ]
+        },
+        {
+          "id": "u128-l4-v2",
+          "kind": "scale",
+          "title": "Du plat au boursouflé",
+          "caption": "Le bon style se tient au milieu.",
+          "from": "trop pauvre",
+          "to": "trop chargé",
+          "items": [
+            {
+              "fr": "la platitude",
+              "en": "dullness"
+            },
+            {
+              "fr": "la sécheresse",
+              "en": "dryness"
+            },
+            {
+              "fr": "la netteté",
+              "en": "clarity"
+            },
+            {
+              "fr": "l'affectation",
+              "en": "affectation"
+            },
+            {
+              "fr": "l'enflure",
+              "en": "bombast"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u128-l5",
+      "title": "L'histoire finale",
+      "goal": "Je peux lire un récit littéraire au passé simple et retrouver tous les personnages du cours une dernière fois.",
+      "notes": [
+        {
+          "id": "u128-l5-n1",
+          "title": "Le passé simple et l'imparfait du récit",
+          "body": "Minou raconte au **passé simple** les actions qui font avancer l'histoire (*Basile arriva*, *l'accordéon lança*, *le carillon sonna*, *je m'assoupis*) et à l'**imparfait** le décor et ce qui dure (*des lampions pendaient*, *les grillons chantaient*, *mes paupières se fermaient*). Le **plus-que-parfait** remonte en arrière (*Hugo s'était démené toute la semaine*). C'est le système des temps du récit littéraire, celui des romans que vous savez maintenant lire.",
+          "examples": [
+            {
+              "fr": "Basile arriva le premier, les bras chargés de brioches.",
+              "en": "Basile arrived first, his arms full of brioches."
+            },
+            {
+              "fr": "Des lampions pendaient entre les platanes.",
+              "en": "Paper lanterns hung between the plane trees."
+            },
+            {
+              "fr": "Hugo s'était démené toute la semaine pour préparer la fête.",
+              "en": "Hugo had gone to great lengths all week to prepare the festival."
+            }
+          ]
+        },
+        {
+          "id": "u128-l5-n2",
+          "title": "Ne… ni… ni…",
+          "body": "Pour nier deux éléments à la fois, on emploie **ne… ni… ni…** : *il n'y avait plus ni différend ni pomme de discorde* ; *je ne parle ni de pales ni de chauves-souris*. Devant un nom sans article, *ni* remplace *pas de* : on ne dit pas *pas de différend ni de pomme de discorde* dans une langue soignée. Le verbe garde le *ne*, mais jamais de *pas*.",
+          "examples": [
+            {
+              "fr": "Il n'y avait plus ni différend ni pomme de discorde, seulement de la complicité.",
+              "en": "There was no more dispute and no bone of contention, only friendship."
+            },
+            {
+              "fr": "Ce soir, je ne parle ni de pales ni de chauves-souris !",
+              "en": "Tonight I'm talking about neither blades nor bats!"
+            },
+            {
+              "fr": "Minou n'a besoin ni de montre ni de calendrier.",
+              "en": "Minou needs neither a watch nor a calendar."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u128-l5-w1",
+          "fr": "la tablée",
+          "en": "table of guests"
+        },
+        {
+          "id": "u128-l5-w2",
+          "fr": "attendri(e)",
+          "en": "touched, moved (tenderly)"
+        },
+        {
+          "id": "u128-l5-w3",
+          "fr": "la tonnelle",
+          "en": "arbour, bower"
+        },
+        {
+          "id": "u128-l5-w4",
+          "fr": "ronronner",
+          "en": "to purr"
+        },
+        {
+          "id": "u128-l5-w5",
+          "fr": "le ronronnement",
+          "en": "purring"
+        },
+        {
+          "id": "u128-l5-w6",
+          "fr": "se lover",
+          "en": "to curl up"
+        },
+        {
+          "id": "u128-l5-w7",
+          "fr": "l'épilogue",
+          "en": "epilogue",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u128-l5-w8",
+          "fr": "la guinguette",
+          "en": "open-air dance café"
+        },
+        {
+          "id": "u128-l5-w9",
+          "fr": "les lampions",
+          "en": "paper lanterns"
+        },
+        {
+          "id": "u128-l5-w10",
+          "fr": "le bal populaire",
+          "en": "village dance, public dance"
+        },
+        {
+          "id": "u128-l5-w11",
+          "fr": "la farandole",
+          "en": "farandole (chain dance)"
+        },
+        {
+          "id": "u128-l5-w12",
+          "fr": "le muret",
+          "en": "low wall"
+        },
+        {
+          "id": "u128-l5-w13",
+          "fr": "l'adieu",
+          "en": "farewell",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u128-l5-w14",
+          "fr": "la glycine",
+          "en": "wisteria"
+        },
+        {
+          "id": "u128-l5-w15",
+          "fr": "le grillon",
+          "en": "cricket (insect)"
+        },
+        {
+          "id": "u128-l5-w16",
+          "fr": "les flonflons",
+          "en": "strains of a dance band, oompah music",
+          "tip": "Familiar."
+        },
+        {
+          "id": "u128-l5-w17",
+          "fr": "l'accordéon",
+          "en": "accordion",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u128-l5-w18",
+          "fr": "le carillon",
+          "en": "chime, church bells"
+        },
+        {
+          "id": "u128-l5-w19",
+          "fr": "s'assoupir",
+          "en": "to doze off"
+        },
+        {
+          "id": "u128-l5-w20",
+          "fr": "la paupière",
+          "en": "eyelid"
+        },
+        {
+          "id": "u128-l5-w21",
+          "fr": "la complicité",
+          "en": "closeness, bond, complicity"
+        },
+        {
+          "id": "u128-l5-w22",
+          "fr": "la gouttière",
+          "en": "gutter (on a roof)"
+        },
+        {
+          "id": "u128-l5-w23",
+          "fr": "les agapes",
+          "en": "feast, banquet (humorous)",
+          "tip": "Feminine plural."
+        },
+        {
+          "id": "u128-l5-w24",
+          "fr": "le festin",
+          "en": "feast"
+        },
+        {
+          "id": "u128-l5-w25",
+          "fr": "la ronde",
+          "en": "circle (of dancers), round"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u128-l5-s1",
+          "fr": "Hugo s'était démené toute la semaine pour préparer la fête.",
+          "en": "Hugo had gone to great lengths all week to prepare the festival.",
+          "note": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-s2",
+          "fr": "Sous la tonnelle, on avait dressé une longue tablée de quarante couverts.",
+          "en": "Under the arbour, a long table for forty had been laid.",
+          "note": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-s3",
+          "fr": "Basile arriva le premier, les bras chargés de brioches.",
+          "en": "Basile arrived first, his arms full of brioches.",
+          "note": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-s4",
+          "fr": "Quand l'accordéon lança les premiers flonflons, tout le monde se mit à danser.",
+          "en": "When the accordion struck up the first strains, everyone started dancing.",
+          "note": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-s5",
+          "fr": "Olive entraîna toute la place dans une farandole.",
+          "en": "Olive drew the whole square into a farandole.",
+          "note": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-s6",
+          "fr": "Capucine lisait un conte à une ronde d'enfants sous la glycine.",
+          "en": "Capucine was reading a tale to a circle of children under the wisteria.",
+          "note": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-s7",
+          "fr": "Je m'étais lové sur le muret, près de la gouttière.",
+          "en": "I had curled up on the low wall, near the gutter.",
+          "note": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-s8",
+          "fr": "Il n'y avait plus ni différend ni pomme de discorde, seulement de la complicité.",
+          "en": "There was no more dispute and no bone of contention, only friendship.",
+          "note": "u128-l5-n2"
+        },
+        {
+          "id": "u128-l5-s9",
+          "fr": "Vers minuit, le carillon de l'église sonna douze coups.",
+          "en": "Around midnight, the church bells struck twelve.",
+          "note": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-s10",
+          "fr": "Mes paupières se fermaient et je ronronnais doucement.",
+          "en": "My eyelids were closing and I was purring softly.",
+          "note": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-s11",
+          "fr": "Ce n'est pas un adieu : revenez quand vous voudrez.",
+          "en": "It isn't goodbye: come back whenever you like.",
+          "note": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-s12",
+          "fr": "Et sur ces mots, je m'assoupis.",
+          "en": "And with those words, I dozed off.",
+          "note": "u128-l5-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u128-l5-g1",
+          "prompt": "Basile ___ le premier, les bras chargés de brioches.",
+          "en": "Basile arrived first, his arms full of brioches.",
+          "answer": "arriva",
+          "options": [
+            "arriva",
+            "arrivas",
+            "arrivat"
+          ],
+          "why": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-g2",
+          "prompt": "Quand l'accordéon ___ les premiers flonflons, tout le monde se mit à danser.",
+          "en": "When the accordion struck up the first strains, everyone started dancing.",
+          "answer": "lança",
+          "options": [
+            "lança",
+            "lanca",
+            "lançât"
+          ],
+          "why": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-g3",
+          "prompt": "Vers minuit, le carillon ___ douze coups.",
+          "en": "Around midnight, the church bells struck twelve.",
+          "answer": "sonna",
+          "options": [
+            "sonna",
+            "sonnât",
+            "sonnai"
+          ],
+          "why": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-g4",
+          "prompt": "Je m'étais ___ sur le muret.",
+          "en": "I had curled up on the low wall.",
+          "answer": "lové",
+          "options": [
+            "lové",
+            "lovée",
+            "lover"
+          ],
+          "why": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-g5",
+          "prompt": "Il n'y avait plus ___ différend ni pomme de discorde.",
+          "en": "There was no more dispute and no bone of contention.",
+          "answer": "ni",
+          "options": [
+            "ni",
+            "pas",
+            "et"
+          ],
+          "why": "u128-l5-n2"
+        },
+        {
+          "id": "u128-l5-g6",
+          "prompt": "Mes ___ se fermaient.",
+          "en": "My eyelids were closing.",
+          "answer": "paupières",
+          "options": [
+            "paupières",
+            "popières",
+            "paupière"
+          ],
+          "why": "u128-l5-n1"
+        },
+        {
+          "id": "u128-l5-g7",
+          "prompt": "Et sur ces mots, je m'___.",
+          "en": "And with those words, I dozed off.",
+          "answer": "assoupis",
+          "options": [
+            "assoupis",
+            "assoupit",
+            "assoupi"
+          ],
+          "why": "u128-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u128-l5-v1",
+          "kind": "table",
+          "title": "Que sont-ils devenus ?",
+          "caption": "Les personnages du cours, le soir de la fête.",
+          "head": [
+            "Personnage",
+            "Ce soir-là"
+          ],
+          "rows": [
+            [
+              "Hugo",
+              "président du comité des fêtes, il a tout organisé"
+            ],
+            [
+              "Basile",
+              "il apporte les brioches de son four à bois"
+            ],
+            [
+              "Noisette",
+              "elle vient de soutenir sa thèse"
+            ],
+            [
+              "Plume et Théo",
+              "ils arrivent par le train de la petite ligne"
+            ],
+            [
+              "Léa",
+              "elle fait un tour de place sur un vélo de Cycles Ravel"
+            ],
+            [
+              "Capucine",
+              "elle lit un conte aux enfants"
+            ],
+            [
+              "Olive",
+              "elle mène la farandole"
+            ],
+            [
+              "Minou",
+              "il ronronne sur le muret, puis s'assoupit"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u128-l5-r1",
+          "kind": "story",
+          "title": "Épilogue : un soir d'été à Vallonsec",
+          "source": "Written for the course",
+          "intro": "The course's final story. Minou the cat, your guide since the very first lesson, tells of one last summer evening in Vallonsec, where all the characters meet again.",
+          "lines": [
+            {
+              "fr": "Je m'appelle Minou. Vous me connaissez : je suis le chat de la place, celui qui dort au soleil et qui sait tout. Depuis votre premier « bonjour », je vous ai guidés dans les rues de Vallonsec. Ce soir, permettez-moi de vous raconter une dernière histoire.",
+              "en": "My name is Minou. You know me: I'm the cat of the square, the one who sleeps in the sun and knows everything. Since your very first 'bonjour', I have guided you through the streets of Vallonsec. Tonight, allow me to tell you one last story."
+            },
+            {
+              "fr": "C'était le soir de la fête de l'été. Hugo, président du comité des fêtes, s'était démené toute la semaine : des lampions pendaient entre les platanes, et l'on avait dressé sous la tonnelle une longue tablée de quarante couverts. La place du marché s'était transformée en guinguette.",
+              "en": "It was the evening of the summer festival. Hugo, chairman of the events committee, had gone to great lengths all week: paper lanterns hung between the plane trees, and a long table for forty had been laid under the arbour. The market square had turned into an open-air dance café."
+            },
+            {
+              "fr": "Basile arriva le premier, les bras chargés de brioches tout juste sorties de son four à bois. Il se rengorgeait un peu, et il avait bien raison : jamais elles n'avaient été aussi dorées.",
+              "en": "Basile arrived first, his arms full of brioches fresh from his wood-fired oven. He was puffing himself up a little, and rightly so: they had never been so golden."
+            },
+            {
+              "fr": "Puis vint Noisette, qu'on appelait désormais « docteure ». La veille, elle avait soutenu sa thèse sur les chauves-souris des Coteaux. Quand on lui demanda si les éoliennes les dérangeraient, elle s'esclaffa : « Ce soir, je ne parle ni de pales ni de chauves-souris ! »",
+              "en": "Then came Noisette, whom everyone now called 'doctor'. The day before, she had defended her thesis on the bats of the Coteaux. When someone asked her whether the wind turbines would disturb them, she burst out laughing: 'Tonight I'm talking about neither blades nor bats!'"
+            },
+            {
+              "fr": "Plume et Théo descendirent du train de dix-neuf heures. La Région avait fini par promettre de rénover la petite ligne, et Plume ne manquait pas une occasion de rappeler que son éditorial y était pour quelque chose. Théo levait les yeux au ciel, attendri.",
+              "en": "Plume and Théo got off the seven o'clock train. The Region had finally promised to renovate the little line, and Plume never missed a chance to point out that her editorial had something to do with it. Théo rolled his eyes, touched."
+            },
+            {
+              "fr": "Léa et Hugo firent un tour de place à vélo, sur deux bicyclettes neuves de Cycles Ravel. Capucine, elle, avait étendu un tapis sous la glycine et lisait un conte à une ronde d'enfants. Olive, revenue de son année sabbatique, ne tenait pas en place : elle s'ingéniait à entraîner tout le monde dans une farandole.",
+              "en": "Léa and Hugo rode round the square on two new bikes from Cycles Ravel. Capucine had spread a rug under the wisteria and was reading a tale to a circle of children. Olive, back from her sabbatical year, couldn't keep still: she was doing her utmost to draw everyone into a farandole."
+            },
+            {
+              "fr": "Quand l'accordéon lança les premiers flonflons du bal populaire, même Basile, qui se targuait de ne jamais danser, se laissa emporter.",
+              "en": "When the accordion struck up the first strains of the village dance, even Basile, who prided himself on never dancing, let himself be carried away."
+            },
+            {
+              "fr": "Moi, je m'étais lové sur le muret, près de la gouttière. De là, je voyais tout : les verres qui se levaient, les rires, les vieilles querelles oubliées. Olive et Basile, qui s'étaient tant disputés à propos des éoliennes, partageaient la même brioche. Il n'y avait plus ni différend ni pomme de discorde, seulement de la complicité.",
+              "en": "As for me, I had curled up on the low wall, near the gutter. From there I could see everything: glasses being raised, laughter, old quarrels forgotten. Olive and Basile, who had argued so much about the wind turbines, were sharing the same brioche. There was no more dispute and no bone of contention, only friendship."
+            },
+            {
+              "fr": "Vers minuit, le carillon de l'église sonna douze coups. Les grillons chantaient dans les jardins. Hugo leva son verre : « À Vallonsec, et à tous ceux qui font vivre notre village ! » Les agapes se prolongèrent encore un peu ; personne ne voulait que ce festin finisse.",
+              "en": "Around midnight, the church bells struck twelve. The crickets were singing in the gardens. Hugo raised his glass: 'To Vallonsec, and to everyone who keeps our village alive!' The feasting went on a little longer; nobody wanted the banquet to end."
+            },
+            {
+              "fr": "Mes paupières se fermaient. Je ronronnais doucement, et je compris que mon ronronnement voulait dire merci.",
+              "en": "My eyelids were closing. I purred softly, and I understood that my purring meant thank you."
+            },
+            {
+              "fr": "Car voilà, c'est l'épilogue. Vous parlez maintenant la langue de Molière mieux que bien des chats, et vous n'avez plus besoin de guide. Ce n'est pas un adieu : la place restera là, et la porte de la boulangerie sera toujours ouverte. Revenez quand vous voudrez. Moi, je serai sur le muret, à l'ombre de la glycine.",
+              "en": "Because this is the epilogue. You now speak the language of Molière better than many cats, and you no longer need a guide. It isn't goodbye: the square will still be here, and the bakery door will always be open. Come back whenever you like. I'll be on the low wall, in the shade of the wisteria."
+            },
+            {
+              "fr": "Et sur ces mots, je m'assoupis.",
+              "en": "And with those words, I dozed off."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What has Noisette just done?",
+              "options": [
+                "Defended her PhD thesis on the Coteaux bats",
+                "Opened a bakery",
+                "Moved to Lyon"
+              ],
+              "answer": "Defended her PhD thesis on the Coteaux bats"
+            },
+            {
+              "q": "Why does Plume feel proud?",
+              "options": [
+                "The Region promised to renovate the little railway line",
+                "She won a dance contest",
+                "She bought a new bike"
+              ],
+              "answer": "The Region promised to renovate the little railway line"
+            },
+            {
+              "q": "What do Olive and Basile do, despite their old argument?",
+              "options": [
+                "They share the same brioche",
+                "They refuse to speak",
+                "They leave early"
+              ],
+              "answer": "They share the same brioche"
+            },
+            {
+              "q": "How does the story end?",
+              "options": [
+                "Minou dozes off on the low wall",
+                "Minou leaves Vallonsec",
+                "The festival is cancelled"
+              ],
+              "answer": "Minou dozes off on the low wall"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

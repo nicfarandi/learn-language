@@ -24,10 +24,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **C2** (Stage 8)
 
-- [ ] Unit 126: Oral mastery
-- [ ] Unit 127: Writing mastery
-- [ ] Unit 128: Review
-- [ ] Unit 129: DALF C2
 
 **Other ideas**
 
@@ -42,6 +38,10 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 129: DALF C2 — the two papers, method and a mock exam
+- [x] Unit 128: Review — tricky grammar, confused words, spelling, style; the final story
+- [x] Unit 127: Writing mastery — essay from a dossier, editorial, review, report
+- [x] Unit 126: Oral mastery — arguing without notes, improvising, persuading; a debate
 - [x] Unit 125: Proverbs and culture — proverbs, set phrases, allusions; Ronsard
 - [x] Unit 124: Wordplay and humour — puns, contrepèteries, satire; a sketch
 - [x] Unit 123: Regional and world French — Québec, Belgium, Switzerland, Africa, the Caribbean
