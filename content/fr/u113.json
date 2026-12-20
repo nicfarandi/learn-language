@@ -1,0 +1,2645 @@
+{
+  "id": "u113",
+  "number": 113,
+  "title": "Rewriting",
+  "summary": "Move a text up and down the scale of registers: literary, formal, standard and familiar. Then read one small incident at the Vallonsec market told four different ways.",
+  "canDo": [
+    "I can recognise the four registers (literary, formal, standard, familiar) from their words, grammar and tone.",
+    "I can rewrite a sentence or a short text in another register without changing the facts.",
+    "I can replace vague all-purpose words (faire, il y a, chose) with precise ones.",
+    "I can follow the same story told in four registers and say what each version adds."
+  ],
+  "lessons": [
+    {
+      "id": "u113-l1",
+      "title": "Literary",
+      "goal": "I can recognise the literary register and its words, and give a plain sentence a literary turn.",
+      "notes": [
+        {
+          "id": "u113-l1-n1",
+          "title": "Le registre littéraire : des mots d'un autre temps",
+          "body": "Le registre **littéraire** se reconnaît d'abord à son **vocabulaire** : des mots rares ou anciens remplacent les mots courants. *La demeure* pour la maison, *le trépas* pour la mort, *l'effroi* pour une grande peur, *les flots* pour la mer, *le firmament* pour la voûte du ciel, *les nues* pour les nuages, *le zéphyr* pour une brise légère, *l'aurore* pour le lever du jour, *l'astre* pour le soleil ou une étoile, *le courroux* pour la colère. Ces mots donnent de la noblesse ou de la poésie à un texte, mais dans une conversation ils paraissent ridicules ou ironiques. *En bref : le registre littéraire remplace les mots courants par des mots rares : la demeure, le trépas, l'effroi, les flots, le courroux.*",
+          "examples": [
+            {
+              "fr": "Il regagna sa demeure à la tombée du jour.",
+              "en": "He returned to his abode at nightfall."
+            },
+            {
+              "fr": "Un cri d'effroi traversa la nuit.",
+              "en": "A cry of terror pierced the night."
+            },
+            {
+              "fr": "Les flots se brisaient contre les rochers.",
+              "en": "The waves broke against the rocks."
+            }
+          ],
+          "more": "Plusieurs de ces mots vivent encore dans des expressions courantes : *porter quelqu'un aux nues* (le couvrir d'éloges), *tomber des nues* (être très surpris), *la Côte d'Azur*, *le travail de longue haleine*."
+        },
+        {
+          "id": "u113-l1-n2",
+          "title": "Gésir, mander, ourdir : les verbes anciens",
+          "body": "Quelques verbes ne survivent plus guère qu'à l'écrit littéraire ou dans des formules figées. **Gésir** (être étendu, malade ou mort) n'existe qu'à quelques formes : *il gît, ils gisent, il gisait, gisant* ; on le lit sur les tombes : *ci-gît*. **Mander** veut dire faire venir quelqu'un ; **ourdir**, préparer en secret (*ourdir un complot*) ; **trépasser**, mourir ; **chérir**, aimer tendrement ; **s'esclaffer**, éclater de rire ; **se sustenter**, se nourrir (souvent avec humour). **Œuvrer**, c'est travailler pour une grande cause : *œuvrer pour la paix*. *En bref : gésir = être étendu, mander = faire venir, ourdir = préparer en secret, chérir = aimer tendrement.*",
+          "examples": [
+            {
+              "fr": "Le blessé gisait au bord de la route.",
+              "en": "The injured man lay by the roadside."
+            },
+            {
+              "fr": "Le roi manda son ministre en pleine nuit.",
+              "en": "The king summoned his minister in the middle of the night."
+            },
+            {
+              "fr": "Ci-gît un homme de bien.",
+              "en": "Here lies a good man."
+            }
+          ]
+        },
+        {
+          "id": "u113-l1-n3",
+          "title": "D'aventure, sitôt, hormis : les petits mots qui datent",
+          "body": "Le registre littéraire a aussi ses **adverbes** et ses **prépositions**. **D'aventure** (= par hasard) : *si d'aventure vous passez par là* ; **sitôt** (= aussitôt) : *sitôt dit, sitôt fait* ; **hormis** (= sauf) : *tous, hormis lui*. Les adjectifs **las** (fatigué, découragé), **harassé** et **fourbu** (épuisés) et **malaisé** (difficile) appartiennent au même registre. Pour donner un tour littéraire à une phrase, on change ces mots, mais aussi le **temps** (le passé simple), l'**ordre des mots** (l'inversion) et le **rythme**. *En bref : d'aventure = par hasard, sitôt = aussitôt, hormis = sauf ; le style littéraire, c'est aussi le passé simple et l'inversion.*",
+          "examples": [
+            {
+              "fr": "Si d'aventure vous passez par Vallonsec, venez nous voir.",
+              "en": "If you should happen to pass through Vallonsec, come and see us."
+            },
+            {
+              "fr": "Sitôt arrivé, il se mit au travail.",
+              "en": "No sooner had he arrived than he got down to work."
+            },
+            {
+              "fr": "Las d'attendre, il rebroussa chemin.",
+              "en": "Tired of waiting, he turned back."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u113-l1-w1",
+          "fr": "la demeure",
+          "en": "abode, residence (literary)",
+          "tip": "Also: à demeure = permanently."
+        },
+        {
+          "id": "u113-l1-w2",
+          "fr": "le trépas",
+          "en": "death, demise (literary)"
+        },
+        {
+          "id": "u113-l1-w3",
+          "fr": "trépasser",
+          "en": "to pass away (literary)"
+        },
+        {
+          "id": "u113-l1-w4",
+          "fr": "l'effroi",
+          "en": "terror, dread",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u113-l1-w5",
+          "fr": "le firmament",
+          "en": "the heavens, the firmament (literary)"
+        },
+        {
+          "id": "u113-l1-w6",
+          "fr": "œuvrer",
+          "en": "to work (for a cause)",
+          "tip": "Œuvrer pour la paix, à un projet."
+        },
+        {
+          "id": "u113-l1-w7",
+          "fr": "les flots",
+          "en": "the waves, the sea (literary)"
+        },
+        {
+          "id": "u113-l1-w8",
+          "fr": "l'aurore",
+          "en": "dawn (literary)",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u113-l1-w9",
+          "fr": "le zéphyr",
+          "en": "gentle breeze (literary)",
+          "tip": "In Greek myth, Zephyrus is the west wind."
+        },
+        {
+          "id": "u113-l1-w10",
+          "fr": "le courroux",
+          "en": "wrath, anger (literary)"
+        },
+        {
+          "id": "u113-l1-w11",
+          "fr": "l'astre",
+          "en": "star, heavenly body",
+          "tip": "Masculine. L'astre du jour = the sun."
+        },
+        {
+          "id": "u113-l1-w12",
+          "fr": "le couchant",
+          "en": "sunset; the west (literary)"
+        },
+        {
+          "id": "u113-l1-w13",
+          "fr": "les nues",
+          "en": "the clouds, the skies (literary)",
+          "tip": "Porter aux nues = to praise to the skies."
+        },
+        {
+          "id": "u113-l1-w14",
+          "fr": "gésir",
+          "en": "to lie (ill, injured or dead)",
+          "tip": "Only some forms: il gît, ils gisent, il gisait."
+        },
+        {
+          "id": "u113-l1-w15",
+          "fr": "mander",
+          "en": "to summon, to send for (old)"
+        },
+        {
+          "id": "u113-l1-w16",
+          "fr": "ourdir",
+          "en": "to hatch (a plot)",
+          "tip": "Like finir: ils ourdissent."
+        },
+        {
+          "id": "u113-l1-w17",
+          "fr": "chérir",
+          "en": "to cherish",
+          "tip": "Like finir: elle chérit."
+        },
+        {
+          "id": "u113-l1-w18",
+          "fr": "s'esclaffer",
+          "en": "to burst out laughing"
+        },
+        {
+          "id": "u113-l1-w19",
+          "fr": "se sustenter",
+          "en": "to take sustenance (often humorous)"
+        },
+        {
+          "id": "u113-l1-w20",
+          "fr": "d'aventure",
+          "en": "by chance (literary)",
+          "tip": "Si d'aventure… = if by any chance…"
+        },
+        {
+          "id": "u113-l1-w21",
+          "fr": "sitôt",
+          "en": "as soon as, no sooner (literary)",
+          "tip": "Sitôt dit, sitôt fait."
+        },
+        {
+          "id": "u113-l1-w22",
+          "fr": "hormis",
+          "en": "except, save (literary)"
+        },
+        {
+          "id": "u113-l1-w23",
+          "fr": "fourbu(e)",
+          "en": "dead beat, exhausted"
+        },
+        {
+          "id": "u113-l1-w24",
+          "fr": "harassé(e)",
+          "en": "exhausted, worn out"
+        },
+        {
+          "id": "u113-l1-w25",
+          "fr": "malaisé(e)",
+          "en": "difficult, not easy (literary)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u113-l1-s1",
+          "fr": "Le vieux comte ne quittait plus sa demeure.",
+          "en": "The old count no longer left his residence.",
+          "note": "u113-l1-n1"
+        },
+        {
+          "id": "u113-l1-s2",
+          "fr": "Au soir de sa vie, il ne craignait plus le trépas.",
+          "en": "In the evening of his life, he no longer feared death.",
+          "note": "u113-l1-n1"
+        },
+        {
+          "id": "u113-l1-s3",
+          "fr": "Saisie d'effroi, elle n'osa plus bouger.",
+          "en": "Seized with terror, she dared not move.",
+          "note": "u113-l1-n1"
+        },
+        {
+          "id": "u113-l1-s4",
+          "fr": "Une brise légère, un doux zéphyr, agitait les feuilles.",
+          "en": "A light breeze, a gentle zephyr, stirred the leaves.",
+          "note": "u113-l1-n1"
+        },
+        {
+          "id": "u113-l1-s5",
+          "fr": "L'astre du jour disparaissait au couchant.",
+          "en": "The sun was disappearing in the west.",
+          "note": "u113-l1-n1"
+        },
+        {
+          "id": "u113-l1-s6",
+          "fr": "Le roi, dans son courroux, fit fermer les portes de la ville.",
+          "en": "The king, in his wrath, had the city gates closed.",
+          "note": "u113-l1-n1"
+        },
+        {
+          "id": "u113-l1-s7",
+          "fr": "Les conjurés ourdissaient un complot contre le roi.",
+          "en": "The conspirators were hatching a plot against the king.",
+          "note": "u113-l1-n2"
+        },
+        {
+          "id": "u113-l1-s8",
+          "fr": "À ces mots, toute l'assemblée s'esclaffa.",
+          "en": "At these words, the whole gathering burst out laughing.",
+          "note": "u113-l1-n2"
+        },
+        {
+          "id": "u113-l1-s9",
+          "fr": "Elle chérissait les lettres de sa mère.",
+          "en": "She cherished her mother's letters.",
+          "note": "u113-l1-n2"
+        },
+        {
+          "id": "u113-l1-s10",
+          "fr": "Cette fondation œuvre depuis trente ans pour l'accès à la lecture.",
+          "en": "This foundation has been working for thirty years to give people access to reading.",
+          "note": "u113-l1-n2"
+        },
+        {
+          "id": "u113-l1-s11",
+          "fr": "Hormis le chat, personne n'avait entendu le voleur.",
+          "en": "Apart from the cat, no one had heard the thief.",
+          "note": "u113-l1-n3"
+        },
+        {
+          "id": "u113-l1-s12",
+          "fr": "Fourbu, le voyageur s'endormit sitôt couché.",
+          "en": "Dead beat, the traveller fell asleep as soon as he lay down.",
+          "note": "u113-l1-n3"
+        },
+        {
+          "id": "u113-l1-s13",
+          "fr": "Sous le firmament étoilé, le berger veillait sur son troupeau.",
+          "en": "Under the starry heavens, the shepherd watched over his flock.",
+          "note": "u113-l1-n1"
+        },
+        {
+          "id": "u113-l1-s14",
+          "fr": "La tâche était malaisée, mais elle ne se découragea point.",
+          "en": "The task was difficult, but she did not lose heart.",
+          "note": "u113-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u113-l1-g1",
+          "prompt": "Un cri d'___ traversa la nuit.",
+          "en": "A cry of terror pierced the night.",
+          "answer": "effroi",
+          "options": [
+            "effroi",
+            "effroyable",
+            "effrayé"
+          ],
+          "why": "u113-l1-n1"
+        },
+        {
+          "id": "u113-l1-g2",
+          "prompt": "Le blessé ___ au bord de la route.",
+          "en": "The injured man lay by the roadside.",
+          "answer": "gisait",
+          "options": [
+            "gisait",
+            "gésait",
+            "gisé"
+          ],
+          "why": "u113-l1-n2"
+        },
+        {
+          "id": "u113-l1-g3",
+          "prompt": "Le roi ___ son ministre au palais.",
+          "en": "The king summoned his minister to the palace.",
+          "answer": "manda",
+          "options": [
+            "manda",
+            "mandat",
+            "mandé"
+          ],
+          "why": "u113-l1-n2"
+        },
+        {
+          "id": "u113-l1-g4",
+          "prompt": "Elle ___ le souvenir de son enfance.",
+          "en": "She cherished the memory of her childhood.",
+          "answer": "chérissait",
+          "options": [
+            "chérissait",
+            "chérrissait",
+            "chérisait"
+          ],
+          "why": "u113-l1-n2"
+        },
+        {
+          "id": "u113-l1-g5",
+          "prompt": "Les conjurés ___ un complot contre le roi.",
+          "en": "The conspirators were hatching a plot against the king.",
+          "answer": "ourdissaient",
+          "options": [
+            "ourdissaient",
+            "ourdaient",
+            "ourdissait"
+          ],
+          "why": "u113-l1-n2"
+        },
+        {
+          "id": "u113-l1-g6",
+          "prompt": "Si d'___ vous passez par Vallonsec, venez nous voir.",
+          "en": "If you should happen to pass through Vallonsec, come and see us.",
+          "answer": "aventure",
+          "options": [
+            "aventure",
+            "aventures",
+            "avanture"
+          ],
+          "why": "u113-l1-n3"
+        },
+        {
+          "id": "u113-l1-g7",
+          "prompt": "Tous étaient là, ___ le vieux comte.",
+          "en": "Everyone was there, except the old count.",
+          "answer": "hormis",
+          "options": [
+            "hormis",
+            "hormi",
+            "hors-mis"
+          ],
+          "why": "u113-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u113-l1-v1",
+          "kind": "table",
+          "title": "Literary word, everyday word",
+          "caption": "Use the left column in a story or a poem, not in a text message.",
+          "head": [
+            "Littéraire",
+            "Courant"
+          ],
+          "rows": [
+            [
+              "la demeure",
+              "la maison"
+            ],
+            [
+              "le trépas",
+              "la mort"
+            ],
+            [
+              "l'effroi",
+              "la terreur"
+            ],
+            [
+              "le firmament",
+              "le ciel"
+            ],
+            [
+              "les flots",
+              "la mer, les vagues"
+            ],
+            [
+              "le zéphyr",
+              "la brise"
+            ],
+            [
+              "l'aurore",
+              "le lever du jour"
+            ],
+            [
+              "le courroux",
+              "la colère"
+            ],
+            [
+              "gésir",
+              "être étendu"
+            ],
+            [
+              "mander",
+              "faire venir"
+            ],
+            [
+              "hormis",
+              "sauf"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u113-l1-r1",
+          "kind": "story",
+          "title": "Le retour du voyageur",
+          "source": "Written for the course",
+          "intro": "A short story written in the literary register, with the passé simple and rare words. Notice how every everyday word has been raised a notch.",
+          "lines": [
+            {
+              "fr": "Le soleil déclinait derrière les collines lorsque le voyageur parvint enfin aux portes de Vallonsec.",
+              "en": "The sun was sinking behind the hills when the traveller at last reached the gates of Vallonsec."
+            },
+            {
+              "fr": "Fourbu après trois jours de marche, il s'arrêta sur le pont, et ses yeux las embrassèrent la vallée.",
+              "en": "Dead beat after three days' walking, he stopped on the bridge, and his weary eyes took in the valley."
+            },
+            {
+              "fr": "Les eaux de la rivière, que dorait encore le couchant, murmuraient sous les arches comme au temps de son enfance.",
+              "en": "The waters of the river, still gilded by the setting sun, murmured under the arches as in the days of his childhood."
+            },
+            {
+              "fr": "Rien, hormis les toits neufs de quelques maisons, ne semblait avoir changé.",
+              "en": "Nothing, apart from the new roofs on a few houses, seemed to have changed."
+            },
+            {
+              "fr": "Il avait quitté la demeure familiale vingt ans plus tôt, un soir de courroux, après une querelle avec son père.",
+              "en": "He had left the family home twenty years earlier, one angry evening, after a quarrel with his father."
+            },
+            {
+              "fr": "Depuis, il avait connu les rudes travaux des ports, l'effroi des tempêtes et la solitude des longues traversées.",
+              "en": "Since then he had known the toil of the docks, the terror of storms and the loneliness of long crossings."
+            },
+            {
+              "fr": "Sitôt le pont franchi, il reconnut la boulangerie, dont la vitrine éclairait la place.",
+              "en": "As soon as he had crossed the bridge, he recognised the bakery, whose window lit up the square."
+            },
+            {
+              "fr": "Un vieil homme en sortait, un pain sous le bras.",
+              "en": "An old man was coming out of it, a loaf under his arm."
+            },
+            {
+              "fr": "Le cœur battant, le voyageur s'approcha et lui demanda, d'une voix mal assurée, si la famille Garnier habitait toujours la grande maison du coteau.",
+              "en": "His heart pounding, the traveller went up to him and asked, in an unsteady voice, whether the Garnier family still lived in the big house on the hillside."
+            },
+            {
+              "fr": "Le vieillard le dévisagea longuement, et son pain lui échappa des mains.",
+              "en": "The old man stared at him for a long time, and the loaf slipped from his hands."
+            },
+            {
+              "fr": "« Seigneur ! s'écria-t-il. Est-ce bien toi, Antoine ? »",
+              "en": "'Good Lord!' he cried. 'Is it really you, Antoine?'"
+            },
+            {
+              "fr": "Le voyageur ne put répondre : les larmes lui montaient aux yeux.",
+              "en": "The traveller could not answer: tears were welling up in his eyes."
+            },
+            {
+              "fr": "Le vieil homme, qui n'était autre que son père, lui ouvrit les bras.",
+              "en": "The old man, who was none other than his father, opened his arms to him."
+            },
+            {
+              "fr": "Ce soir-là, on manda les voisins, et l'on fêta fort tard, dans la demeure retrouvée, le retour de l'enfant prodigue.",
+              "en": "That evening, the neighbours were sent for, and the return of the prodigal son was celebrated late into the night in the home he had found again."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why had the traveller left Vallonsec?",
+              "options": [
+                "After a quarrel with his father",
+                "To find work in Paris",
+                "Because the bakery closed"
+              ],
+              "answer": "After a quarrel with his father"
+            },
+            {
+              "q": "What had changed in the village?",
+              "options": [
+                "Only the new roofs of a few houses",
+                "The bridge had been rebuilt",
+                "Everything"
+              ],
+              "answer": "Only the new roofs of a few houses"
+            },
+            {
+              "q": "Who is the old man with the loaf?",
+              "options": [
+                "The traveller's father",
+                "The baker",
+                "A stranger"
+              ],
+              "answer": "The traveller's father"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u113-l2",
+      "title": "Formal",
+      "goal": "I can rewrite a message in the formal register of official letters, invitations and ceremonies.",
+      "notes": [
+        {
+          "id": "u113-l2-n1",
+          "title": "Le registre soutenu : le mot officiel",
+          "body": "Le registre **soutenu**, ou formel, est celui des courriers officiels, des discours et des cérémonies. Il ne cherche pas la poésie, mais la **correction** et la **distance**. On y préfère des mots plus précis ou plus dignes : *se restaurer* plutôt que *manger*, *un mets* plutôt qu'*un plat*, *le véhicule* plutôt que *la voiture*, *percevoir* un salaire plutôt que *toucher*, *élire domicile* plutôt que *s'installer*, *débuter* plutôt que *commencer*, *se vêtir* plutôt que *s'habiller*, *regagner son domicile* plutôt que *rentrer chez soi*. *En bref : le registre soutenu vise la correction et la distance ; il préfère se restaurer, percevoir, élire domicile, regagner son domicile.*",
+          "examples": [
+            {
+              "fr": "Les participants pourront se restaurer sur place.",
+              "en": "Refreshments will be available to participants on site."
+            },
+            {
+              "fr": "La famille a élu domicile à Vallonsec en 2010.",
+              "en": "The family took up residence in Vallonsec in 2010."
+            },
+            {
+              "fr": "La cérémonie débutera à dix-huit heures.",
+              "en": "The ceremony will begin at six p.m."
+            }
+          ]
+        },
+        {
+          "id": "u113-l2-n2",
+          "title": "Je vous saurais gré de… : la politesse formelle",
+          "body": "Le courrier formel demande poliment, sans jamais donner d'ordre direct. **Je vous saurais gré de** + infinitif (= je vous serais reconnaissant de) ; **avoir l'obligeance de** (= avoir la gentillesse de) : *auriez-vous l'obligeance de…* ; **convier** (= inviter, plus solennel) : *le maire a l'honneur de vous convier à…* ; **honorer** une cérémonie **de sa présence**. On **prend congé** (on s'en va poliment) ; on **appose** sa signature ou un cachet. Attention : *je vous saurais gré* vient du verbe *savoir* ; *je vous serais gré* est une faute. *En bref : je vous saurais gré de, avoir l'obligeance de, convier, prendre congé = la politesse formelle.*",
+          "examples": [
+            {
+              "fr": "Je vous saurais gré de bien vouloir me répondre avant le 15 mars.",
+              "en": "I would be grateful if you could reply before 15 March."
+            },
+            {
+              "fr": "Auriez-vous l'obligeance de fermer la porte ?",
+              "en": "Would you be so kind as to close the door?"
+            },
+            {
+              "fr": "Le maire a l'honneur de vous convier à l'inauguration de la médiathèque.",
+              "en": "The mayor has the honour of inviting you to the opening of the médiathèque."
+            }
+          ]
+        },
+        {
+          "id": "u113-l2-n3",
+          "title": "Octroyer, allouer, différer : le lexique administratif",
+          "body": "L'administration a ses verbes : on **octroie** une aide (on l'accorde), on **alloue** un budget (on l'attribue à un usage précis), on **diffère** une décision (on la remet à plus tard), on **entérine** un accord (on le confirme officiellement), on **notifie** une décision (on l'annonce officiellement à la personne concernée), on **rémunère** un travail. Le **contentieux** désigne un litige, ou le service qui traite les litiges ; **le soussigné** (*la soussignée*) est la personne qui signe le document : *Je soussignée… certifie…* On est **tenu de** respecter une obligation, et **habilité à** faire ce qu'on a le droit officiel de faire ; **il appartient à** quelqu'un de faire quelque chose quand c'est son rôle. *En bref : octroyer = accorder, allouer = attribuer, différer = repousser, entériner = confirmer, notifier = annoncer officiellement.*",
+          "examples": [
+            {
+              "fr": "La région a octroyé une subvention de dix mille euros au festival.",
+              "en": "The region granted the festival a subsidy of ten thousand euros."
+            },
+            {
+              "fr": "Le conseil a différé sa décision au mois prochain.",
+              "en": "The council has postponed its decision until next month."
+            },
+            {
+              "fr": "La décision vous sera notifiée par courrier.",
+              "en": "You will be officially notified of the decision by letter."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u113-l2-w1",
+          "fr": "se restaurer",
+          "en": "to have something to eat, to take refreshment (formal)"
+        },
+        {
+          "id": "u113-l2-w2",
+          "fr": "le véhicule",
+          "en": "vehicle"
+        },
+        {
+          "id": "u113-l2-w3",
+          "fr": "percevoir",
+          "en": "to receive (a salary, a sum); to perceive",
+          "tip": "Like recevoir: il perçoit."
+        },
+        {
+          "id": "u113-l2-w4",
+          "fr": "élire domicile",
+          "en": "to take up residence"
+        },
+        {
+          "id": "u113-l2-w5",
+          "fr": "débuter",
+          "en": "to begin, to start"
+        },
+        {
+          "id": "u113-l2-w6",
+          "fr": "se vêtir",
+          "en": "to dress (formal)",
+          "tip": "Irregular: je me vêts, vêtu."
+        },
+        {
+          "id": "u113-l2-w7",
+          "fr": "regagner",
+          "en": "to return to, to get back to",
+          "tip": "Regagner son domicile, sa place."
+        },
+        {
+          "id": "u113-l2-w8",
+          "fr": "le mets",
+          "en": "dish (formal)",
+          "tip": "The s is silent, even in the singular."
+        },
+        {
+          "id": "u113-l2-w9",
+          "fr": "je vous saurais gré de",
+          "en": "I would be grateful if you would"
+        },
+        {
+          "id": "u113-l2-w10",
+          "fr": "avoir l'obligeance de",
+          "en": "to be so kind as to"
+        },
+        {
+          "id": "u113-l2-w11",
+          "fr": "convier",
+          "en": "to invite (formal)"
+        },
+        {
+          "id": "u113-l2-w12",
+          "fr": "honorer de sa présence",
+          "en": "to grace with one's presence"
+        },
+        {
+          "id": "u113-l2-w13",
+          "fr": "prendre congé",
+          "en": "to take one's leave"
+        },
+        {
+          "id": "u113-l2-w14",
+          "fr": "apposer",
+          "en": "to affix (a signature, a stamp)"
+        },
+        {
+          "id": "u113-l2-w15",
+          "fr": "octroyer",
+          "en": "to grant",
+          "tip": "Like envoyer: il octroie."
+        },
+        {
+          "id": "u113-l2-w16",
+          "fr": "allouer",
+          "en": "to allocate"
+        },
+        {
+          "id": "u113-l2-w17",
+          "fr": "différer",
+          "en": "to postpone, to defer; to differ",
+          "tip": "Like préférer: il diffère."
+        },
+        {
+          "id": "u113-l2-w18",
+          "fr": "entériner",
+          "en": "to ratify, to confirm officially"
+        },
+        {
+          "id": "u113-l2-w19",
+          "fr": "notifier",
+          "en": "to notify (officially)"
+        },
+        {
+          "id": "u113-l2-w20",
+          "fr": "rémunérer",
+          "en": "to pay, to remunerate"
+        },
+        {
+          "id": "u113-l2-w21",
+          "fr": "le contentieux",
+          "en": "dispute, litigation; legal department"
+        },
+        {
+          "id": "u113-l2-w22",
+          "fr": "le soussigné / la soussignée",
+          "en": "the undersigned"
+        },
+        {
+          "id": "u113-l2-w23",
+          "fr": "être habilité(e) à",
+          "en": "to be authorised to, to be empowered to"
+        },
+        {
+          "id": "u113-l2-w24",
+          "fr": "il appartient à",
+          "en": "it is up to, it is the responsibility of",
+          "tip": "Il appartient au maire de…"
+        },
+        {
+          "id": "u113-l2-w25",
+          "fr": "s'acquitter de",
+          "en": "to pay (a debt); to carry out (a task)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u113-l2-s1",
+          "fr": "Les invités pourront se restaurer à l'issue de la cérémonie.",
+          "en": "Guests will be able to have something to eat after the ceremony.",
+          "note": "u113-l2-n1"
+        },
+        {
+          "id": "u113-l2-s2",
+          "fr": "Le véhicule du suspect a été retrouvé près de la gare.",
+          "en": "The suspect's vehicle was found near the station.",
+          "note": "u113-l2-n1"
+        },
+        {
+          "id": "u113-l2-s3",
+          "fr": "Elle perçoit une pension depuis l'an dernier.",
+          "en": "She has been receiving a pension since last year.",
+          "note": "u113-l2-n1"
+        },
+        {
+          "id": "u113-l2-s4",
+          "fr": "Mesdames et Messieurs, merci de regagner vos places.",
+          "en": "Ladies and gentlemen, please return to your seats.",
+          "note": "u113-l2-n1"
+        },
+        {
+          "id": "u113-l2-s5",
+          "fr": "Je vous saurais gré de bien vouloir me transmettre ces documents.",
+          "en": "I would be grateful if you could send me these documents.",
+          "note": "u113-l2-n2"
+        },
+        {
+          "id": "u113-l2-s6",
+          "fr": "Auriez-vous l'obligeance de patienter quelques instants ?",
+          "en": "Would you be so kind as to wait a few moments?",
+          "note": "u113-l2-n2"
+        },
+        {
+          "id": "u113-l2-s7",
+          "fr": "Monsieur le Maire a l'honneur de vous convier à la cérémonie du 8 mai.",
+          "en": "The mayor has the honour of inviting you to the 8 May ceremony.",
+          "note": "u113-l2-n2"
+        },
+        {
+          "id": "u113-l2-s8",
+          "fr": "Après le dessert, nous avons pris congé de nos hôtes.",
+          "en": "After dessert, we took our leave of our hosts.",
+          "note": "u113-l2-n2"
+        },
+        {
+          "id": "u113-l2-s9",
+          "fr": "Veuillez apposer votre signature au bas de la page.",
+          "en": "Please sign at the bottom of the page.",
+          "note": "u113-l2-n2"
+        },
+        {
+          "id": "u113-l2-s10",
+          "fr": "La commune a alloué un budget de cinq mille euros au jardin partagé.",
+          "en": "The town allocated a budget of five thousand euros to the community garden.",
+          "note": "u113-l2-n3"
+        },
+        {
+          "id": "u113-l2-s11",
+          "fr": "Le conseil municipal a entériné le projet à l'unanimité.",
+          "en": "The town council approved the project unanimously.",
+          "note": "u113-l2-n3"
+        },
+        {
+          "id": "u113-l2-s12",
+          "fr": "Les deux communes ont réglé leur contentieux à l'amiable.",
+          "en": "The two towns settled their dispute amicably.",
+          "note": "u113-l2-n3"
+        },
+        {
+          "id": "u113-l2-s13",
+          "fr": "Chaque locataire est tenu de s'acquitter de son loyer avant le 5 du mois.",
+          "en": "Every tenant is required to pay the rent before the 5th of the month.",
+          "note": "u113-l2-n3"
+        },
+        {
+          "id": "u113-l2-s14",
+          "fr": "Il appartient au maire de faire respecter l'ordre public.",
+          "en": "It is the mayor's responsibility to maintain public order.",
+          "note": "u113-l2-n3"
+        },
+        {
+          "id": "u113-l2-s15",
+          "fr": "Seul un notaire est habilité à rédiger cet acte.",
+          "en": "Only a notary is authorised to draw up this deed.",
+          "note": "u113-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u113-l2-g1",
+          "prompt": "Je vous ___ gré de bien vouloir me répondre.",
+          "en": "I would be grateful if you could reply.",
+          "answer": "saurais",
+          "options": [
+            "saurais",
+            "serais",
+            "sauriez"
+          ],
+          "why": "u113-l2-n2"
+        },
+        {
+          "id": "u113-l2-g2",
+          "prompt": "Auriez-vous l'___ de fermer la porte ?",
+          "en": "Would you be so kind as to close the door?",
+          "answer": "obligeance",
+          "options": [
+            "obligeance",
+            "obligance",
+            "obligeante"
+          ],
+          "why": "u113-l2-n2"
+        },
+        {
+          "id": "u113-l2-g3",
+          "prompt": "Veuillez ___ votre signature au bas de la page.",
+          "en": "Please sign at the bottom of the page.",
+          "answer": "apposer",
+          "options": [
+            "apposer",
+            "apposez",
+            "apposé"
+          ],
+          "why": "u113-l2-n2"
+        },
+        {
+          "id": "u113-l2-g4",
+          "prompt": "Le service du ___ traite les litiges de la commune.",
+          "en": "The legal department deals with the town's disputes.",
+          "answer": "contentieux",
+          "options": [
+            "contentieux",
+            "contentieuse",
+            "contentieu"
+          ],
+          "why": "u113-l2-n3"
+        },
+        {
+          "id": "u113-l2-g5",
+          "prompt": "La région a ___ une subvention au festival.",
+          "en": "The region granted the festival a subsidy.",
+          "answer": "octroyé",
+          "options": [
+            "octroyé",
+            "octroyée",
+            "octroyer"
+          ],
+          "why": "u113-l2-n3"
+        },
+        {
+          "id": "u113-l2-g6",
+          "prompt": "Il ___ au maire de faire respecter l'ordre public.",
+          "en": "It is the mayor's responsibility to maintain public order.",
+          "answer": "appartient",
+          "options": [
+            "appartient",
+            "appartiens",
+            "apartient"
+          ],
+          "why": "u113-l2-n3"
+        },
+        {
+          "id": "u113-l2-g7",
+          "prompt": "Les invités pourront se ___ à l'issue de la cérémonie.",
+          "en": "Guests will be able to have something to eat after the ceremony.",
+          "answer": "restaurer",
+          "options": [
+            "restaurer",
+            "restaurés",
+            "restaure"
+          ],
+          "why": "u113-l2-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u113-l2-v1",
+          "kind": "table",
+          "title": "Everyday word, formal word",
+          "head": [
+            "Courant",
+            "Soutenu"
+          ],
+          "rows": [
+            [
+              "manger",
+              "se restaurer"
+            ],
+            [
+              "la voiture",
+              "le véhicule"
+            ],
+            [
+              "s'installer",
+              "élire domicile"
+            ],
+            [
+              "commencer",
+              "débuter"
+            ],
+            [
+              "s'habiller",
+              "se vêtir"
+            ],
+            [
+              "rentrer chez soi",
+              "regagner son domicile"
+            ],
+            [
+              "toucher (un salaire)",
+              "percevoir"
+            ],
+            [
+              "inviter",
+              "convier"
+            ],
+            [
+              "accorder",
+              "octroyer"
+            ],
+            [
+              "repousser",
+              "différer"
+            ],
+            [
+              "partir",
+              "prendre congé"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u113-l2-r1",
+          "kind": "letter",
+          "title": "Une lettre de la mairie",
+          "source": "Written for the course",
+          "intro": "Capucine, who leads the Coteaux community garden project, receives an official letter from the town hall. Spot every formal word and formula.",
+          "lines": [
+            {
+              "fr": "Vallonsec, le 3 avril",
+              "en": "Vallonsec, 3 April"
+            },
+            {
+              "fr": "Objet : votre demande de subvention pour le jardin partagé des Coteaux",
+              "en": "Re: your grant application for the Coteaux community garden"
+            },
+            {
+              "fr": "Madame,",
+              "en": "Dear Madam,"
+            },
+            {
+              "fr": "J'ai l'honneur de vous informer que le conseil municipal, réuni le 28 mars, a entériné à l'unanimité votre demande de subvention.",
+              "en": "I am pleased to inform you that the town council, meeting on 28 March, unanimously approved your grant application."
+            },
+            {
+              "fr": "Une somme de trois mille euros sera allouée à votre association pour l'achat de matériel et l'installation d'un récupérateur d'eau de pluie.",
+              "en": "A sum of three thousand euros will be allocated to your association for the purchase of equipment and the installation of a rainwater butt."
+            },
+            {
+              "fr": "Cette aide vous sera versée en deux fois ; le second versement est différé jusqu'à la remise d'un bilan d'activité, que je vous saurais gré de nous adresser avant le 31 décembre.",
+              "en": "This grant will be paid in two instalments; the second payment is deferred until we receive a report on your activities, which I would be grateful if you could send us before 31 December."
+            },
+            {
+              "fr": "Il appartient à l'association de veiller au bon usage de ces fonds ; elle est également tenue de s'acquitter de l'assurance annuelle du terrain.",
+              "en": "It is the association's responsibility to ensure that these funds are properly used; it is also required to pay the annual insurance on the land."
+            },
+            {
+              "fr": "Vous trouverez ci-joint la convention, que je vous remercie de bien vouloir nous retourner après y avoir apposé votre signature.",
+              "en": "Please find enclosed the agreement, which I would ask you to return to us once you have signed it."
+            },
+            {
+              "fr": "Par ailleurs, Monsieur le Maire a le plaisir de vous convier à l'inauguration du jardin, le samedi 17 mai à onze heures.",
+              "en": "In addition, the mayor is pleased to invite you to the opening of the garden on Saturday 17 May at eleven o'clock."
+            },
+            {
+              "fr": "Il serait heureux que les membres de l'association honorent cette cérémonie de leur présence.",
+              "en": "He would be delighted if the members of the association graced this ceremony with their presence."
+            },
+            {
+              "fr": "À l'issue de la cérémonie, les invités pourront se restaurer autour d'un buffet.",
+              "en": "After the ceremony, guests will be able to enjoy a buffet."
+            },
+            {
+              "fr": "Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées.",
+              "en": "Yours faithfully,"
+            },
+            {
+              "fr": "L'adjointe au maire chargée de la vie associative",
+              "en": "The deputy mayor in charge of community associations"
+            }
+          ],
+          "questions": [
+            {
+              "q": "How much money will the association receive?",
+              "options": [
+                "Three thousand euros",
+                "Thirty thousand euros",
+                "Nothing until December"
+              ],
+              "answer": "Three thousand euros"
+            },
+            {
+              "q": "When will the second payment be made?",
+              "options": [
+                "After the association sends a report on its activities",
+                "On 17 May",
+                "Never"
+              ],
+              "answer": "After the association sends a report on its activities"
+            },
+            {
+              "q": "What is Capucine invited to?",
+              "options": [
+                "The opening of the garden",
+                "A council meeting",
+                "The mayor's birthday"
+              ],
+              "answer": "The opening of the garden"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u113-l3",
+      "title": "Standard",
+      "goal": "I can write clear, neutral standard French and replace vague all-purpose words with precise ones.",
+      "notes": [
+        {
+          "id": "u113-l3-n1",
+          "title": "Le registre courant : clair, neutre, précis",
+          "body": "Le registre **courant**, ou standard, est celui de la presse, des courriels professionnels et de la conversation soignée. Il n'est ni familier ni recherché : il vise la **clarté**. Son ennemi, ce sont les **mots passe-partout** : *faire*, *mettre*, *dire*, *avoir*, *il y a*, *chose*. Ils ne sont pas incorrects, mais ils sont vagues. Réécrire en bon français courant, c'est souvent choisir le verbe précis : *faire une demande* → **formuler** une demande ; *dire son point de vue* → **exposer** son point de vue ; *faire une cathédrale* → **édifier** une cathédrale ; *faire un parc* → **aménager** un parc. *En bref : le registre courant vise la clarté ; remplacez faire, dire, mettre par le verbe précis (formuler, exposer, édifier, aménager).*",
+          "examples": [
+            {
+              "fr": "Les habitants ont formulé trois demandes précises.",
+              "en": "The residents put forward three specific requests."
+            },
+            {
+              "fr": "Le rapporteur a exposé les conclusions de l'enquête.",
+              "en": "The rapporteur set out the findings of the inquiry."
+            },
+            {
+              "fr": "Il a fallu deux siècles pour édifier cette cathédrale.",
+              "en": "It took two centuries to build this cathedral."
+            }
+          ]
+        },
+        {
+          "id": "u113-l3-n2",
+          "title": "Il y a, avoir : des verbes plus justes",
+          "body": "**Il y a** et **avoir** peuvent presque toujours céder la place à un verbe qui dit **comment**. *Il y a une épidémie* → une épidémie **sévit** ; *il y a encore des doutes* → des doutes **planent** ; *il y a une tour au bout de la rue* → une tour **se dresse** au bout de la rue ; *il y a beaucoup de champignons* → les champignons **abondent**. De même pour *avoir* : *ce livre a des secrets* → ce livre **renferme** ou **recèle** des secrets ; *elle a une maison* → elle **possède** une maison ; *ce rôle a de l'importance* → ce rôle **revêt** une grande importance ; *j'ai de la tristesse* → je **ressens** de la tristesse. *En bref : il y a → sévir, planer, se dresser, abonder ; avoir → posséder, renfermer, revêtir, ressentir.*",
+          "examples": [
+            {
+              "fr": "Au bout de la rue se dresse l'ancienne église.",
+              "en": "At the end of the street stands the old church."
+            },
+            {
+              "fr": "Malgré l'enquête, des doutes planent encore.",
+              "en": "Despite the inquiry, doubts still hang in the air."
+            },
+            {
+              "fr": "Cette décision revêt une importance particulière.",
+              "en": "This decision is of particular importance."
+            }
+          ]
+        },
+        {
+          "id": "u113-l3-n3",
+          "title": "La chose, le truc : nommer avec précision",
+          "body": "Le mot **chose**, et son équivalent familier *truc*, est l'autre ennemi de la précision. Selon le contexte, on choisira **l'aspect** (un côté d'une question), **le facteur** (un élément qui agit sur un résultat), **la caractéristique** ou **la particularité** (ce qui distingue), **le critère** (ce qui permet de juger), **le paramètre** (une donnée dont dépend un calcul ou une décision). *Il y a plusieurs choses à prendre en compte* → *plusieurs facteurs entrent en jeu*. Des verbes comme **constituer**, **figurer** (apparaître dans une liste), **procurer** (apporter), **prodiguer** (donner sans compter : des conseils, des soins) ou **conférer** (donner une qualité, un droit) remplacent utilement *être* ou *donner*. *En bref : chose → aspect, facteur, caractéristique, critère ; donner → procurer, prodiguer, conférer.*",
+          "examples": [
+            {
+              "fr": "Le prix n'est pas le seul critère de choix.",
+              "en": "Price is not the only criterion for choosing."
+            },
+            {
+              "fr": "La météo est un facteur décisif pour la récolte.",
+              "en": "The weather is a decisive factor for the harvest."
+            },
+            {
+              "fr": "Son nom ne figure pas sur la liste.",
+              "en": "Her name doesn't appear on the list."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u113-l3-w1",
+          "fr": "formuler",
+          "en": "to formulate, to put into words",
+          "tip": "Formuler une demande, une critique."
+        },
+        {
+          "id": "u113-l3-w2",
+          "fr": "exposer",
+          "en": "to set out, to explain; to exhibit"
+        },
+        {
+          "id": "u113-l3-w3",
+          "fr": "édifier",
+          "en": "to build, to erect; to edify"
+        },
+        {
+          "id": "u113-l3-w4",
+          "fr": "revêtir",
+          "en": "to take on (importance, a form); to put on",
+          "tip": "Like vêtir: il revêt."
+        },
+        {
+          "id": "u113-l3-w5",
+          "fr": "renfermer",
+          "en": "to contain, to hold"
+        },
+        {
+          "id": "u113-l3-w6",
+          "fr": "receler",
+          "en": "to conceal, to hold (secrets); to receive stolen goods",
+          "tip": "Like acheter: il recèle."
+        },
+        {
+          "id": "u113-l3-w7",
+          "fr": "ressentir",
+          "en": "to feel (an emotion, a pain)",
+          "tip": "Like sentir."
+        },
+        {
+          "id": "u113-l3-w8",
+          "fr": "constituer",
+          "en": "to constitute, to make up"
+        },
+        {
+          "id": "u113-l3-w9",
+          "fr": "procurer",
+          "en": "to bring, to give (a feeling, an advantage)",
+          "tip": "Ce travail lui procure une grande satisfaction."
+        },
+        {
+          "id": "u113-l3-w10",
+          "fr": "se procurer",
+          "en": "to get hold of, to obtain"
+        },
+        {
+          "id": "u113-l3-w11",
+          "fr": "prodiguer",
+          "en": "to lavish, to give freely",
+          "tip": "Prodiguer des conseils, des soins."
+        },
+        {
+          "id": "u113-l3-w12",
+          "fr": "conférer",
+          "en": "to confer, to give (a right, a quality)",
+          "tip": "Like préférer: il confère."
+        },
+        {
+          "id": "u113-l3-w13",
+          "fr": "posséder",
+          "en": "to own, to possess"
+        },
+        {
+          "id": "u113-l3-w14",
+          "fr": "figurer",
+          "en": "to appear (on a list, in a text)"
+        },
+        {
+          "id": "u113-l3-w15",
+          "fr": "aménager",
+          "en": "to lay out, to fit out, to convert"
+        },
+        {
+          "id": "u113-l3-w16",
+          "fr": "sévir",
+          "en": "to rage, to be rife; to crack down",
+          "tip": "Like finir."
+        },
+        {
+          "id": "u113-l3-w17",
+          "fr": "planer",
+          "en": "to hang over, to hover; to glide"
+        },
+        {
+          "id": "u113-l3-w18",
+          "fr": "se dresser",
+          "en": "to stand, to rise up"
+        },
+        {
+          "id": "u113-l3-w19",
+          "fr": "abonder",
+          "en": "to abound, to be plentiful"
+        },
+        {
+          "id": "u113-l3-w20",
+          "fr": "l'aspect",
+          "en": "aspect, side; appearance",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u113-l3-w21",
+          "fr": "le facteur",
+          "en": "factor",
+          "tip": "Also the postman: le facteur passe à dix heures."
+        },
+        {
+          "id": "u113-l3-w22",
+          "fr": "la caractéristique",
+          "en": "characteristic, feature"
+        },
+        {
+          "id": "u113-l3-w23",
+          "fr": "la particularité",
+          "en": "distinctive feature, peculiarity"
+        },
+        {
+          "id": "u113-l3-w24",
+          "fr": "le critère",
+          "en": "criterion"
+        },
+        {
+          "id": "u113-l3-w25",
+          "fr": "le paramètre",
+          "en": "parameter, factor"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u113-l3-s1",
+          "fr": "Les parents d'élèves ont formulé une demande auprès de la mairie.",
+          "en": "The parents put a request to the town hall.",
+          "note": "u113-l3-n1"
+        },
+        {
+          "id": "u113-l3-s2",
+          "fr": "Chaque candidat expose son projet en dix minutes.",
+          "en": "Each candidate presents his or her project in ten minutes.",
+          "note": "u113-l3-n1"
+        },
+        {
+          "id": "u113-l3-s3",
+          "fr": "Les habitants ont édifié une chapelle au bord du lac.",
+          "en": "The inhabitants built a chapel by the lake.",
+          "note": "u113-l3-n1"
+        },
+        {
+          "id": "u113-l3-s4",
+          "fr": "La commune va aménager les bords de la rivière.",
+          "en": "The town is going to landscape the riverbanks.",
+          "note": "u113-l3-n1"
+        },
+        {
+          "id": "u113-l3-s5",
+          "fr": "Une épidémie de grippe sévit dans la région.",
+          "en": "A flu epidemic is raging in the region.",
+          "note": "u113-l3-n2"
+        },
+        {
+          "id": "u113-l3-s6",
+          "fr": "Malgré les explications du maire, des doutes planent toujours.",
+          "en": "Despite the mayor's explanations, doubts still hang in the air.",
+          "note": "u113-l3-n2"
+        },
+        {
+          "id": "u113-l3-s7",
+          "fr": "Au sommet de la colline se dresse un vieux moulin.",
+          "en": "An old mill stands at the top of the hill.",
+          "note": "u113-l3-n2"
+        },
+        {
+          "id": "u113-l3-s8",
+          "fr": "En automne, les champignons abondent dans cette forêt.",
+          "en": "In autumn, mushrooms are plentiful in this forest.",
+          "note": "u113-l3-n2"
+        },
+        {
+          "id": "u113-l3-s9",
+          "fr": "Ce vieux grenier recèle des trésors.",
+          "en": "This old attic holds hidden treasures.",
+          "note": "u113-l3-n2"
+        },
+        {
+          "id": "u113-l3-s10",
+          "fr": "Plusieurs facteurs expliquent la fermeture de l'usine.",
+          "en": "Several factors explain the factory's closure.",
+          "note": "u113-l3-n3"
+        },
+        {
+          "id": "u113-l3-s11",
+          "fr": "Le jury a retenu trois critères : l'originalité, la faisabilité et le coût.",
+          "en": "The panel chose three criteria: originality, feasibility and cost.",
+          "note": "u113-l3-n3"
+        },
+        {
+          "id": "u113-l3-s12",
+          "fr": "Son nom figure en tête de la liste.",
+          "en": "Her name appears at the top of the list.",
+          "note": "u113-l3-n3"
+        },
+        {
+          "id": "u113-l3-s13",
+          "fr": "La marche lui procure un grand sentiment de liberté.",
+          "en": "Walking gives her a great sense of freedom.",
+          "note": "u113-l3-n3"
+        },
+        {
+          "id": "u113-l3-s14",
+          "fr": "L'infirmière prodigue des conseils aux jeunes parents.",
+          "en": "The nurse gives plenty of advice to new parents.",
+          "note": "u113-l3-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u113-l3-g1",
+          "prompt": "Les habitants ont ___ trois demandes précises.",
+          "en": "The residents put forward three specific requests.",
+          "answer": "formulé",
+          "options": [
+            "formulé",
+            "formulées",
+            "formuler"
+          ],
+          "why": "u113-l3-n1"
+        },
+        {
+          "id": "u113-l3-g2",
+          "prompt": "Au sommet de la colline se ___ un vieux moulin.",
+          "en": "An old mill stands at the top of the hill.",
+          "answer": "dresse",
+          "options": [
+            "dresse",
+            "dressent",
+            "dressé"
+          ],
+          "why": "u113-l3-n2"
+        },
+        {
+          "id": "u113-l3-g3",
+          "prompt": "Malgré l'enquête, des doutes ___ encore.",
+          "en": "Despite the inquiry, doubts still hang in the air.",
+          "answer": "planent",
+          "options": [
+            "planent",
+            "plane",
+            "planant"
+          ],
+          "why": "u113-l3-n2"
+        },
+        {
+          "id": "u113-l3-g4",
+          "prompt": "Cette décision ___ une importance particulière.",
+          "en": "This decision is of particular importance.",
+          "answer": "revêt",
+          "options": [
+            "revêt",
+            "revêts",
+            "revête"
+          ],
+          "why": "u113-l3-n2"
+        },
+        {
+          "id": "u113-l3-g5",
+          "prompt": "Une épidémie de grippe ___ dans la région.",
+          "en": "A flu epidemic is raging in the region.",
+          "answer": "sévit",
+          "options": [
+            "sévit",
+            "sévi",
+            "sévisse"
+          ],
+          "why": "u113-l3-n2"
+        },
+        {
+          "id": "u113-l3-g6",
+          "prompt": "Le prix n'est pas le seul ___ de choix.",
+          "en": "Price is not the only criterion for choosing.",
+          "answer": "critère",
+          "options": [
+            "critère",
+            "critères",
+            "critérium"
+          ],
+          "why": "u113-l3-n3"
+        },
+        {
+          "id": "u113-l3-g7",
+          "prompt": "Son nom ne ___ pas sur la liste.",
+          "en": "Her name doesn't appear on the list.",
+          "answer": "figure",
+          "options": [
+            "figure",
+            "figurent",
+            "figuré"
+          ],
+          "why": "u113-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u113-l3-v1",
+          "kind": "table",
+          "title": "All-purpose word, precise word",
+          "caption": "The left column is not wrong, just vague.",
+          "head": [
+            "Mot passe-partout",
+            "Mot précis"
+          ],
+          "rows": [
+            [
+              "faire une demande",
+              "formuler une demande"
+            ],
+            [
+              "dire son avis",
+              "exposer son avis"
+            ],
+            [
+              "faire une cathédrale",
+              "édifier une cathédrale"
+            ],
+            [
+              "il y a une épidémie",
+              "une épidémie sévit"
+            ],
+            [
+              "il y a encore des doutes",
+              "des doutes planent"
+            ],
+            [
+              "avoir des secrets",
+              "receler des secrets"
+            ],
+            [
+              "avoir de l'importance",
+              "revêtir de l'importance"
+            ],
+            [
+              "une chose importante",
+              "un facteur important"
+            ],
+            [
+              "donner des conseils",
+              "prodiguer des conseils"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u113-l4",
+      "title": "Familiar",
+      "goal": "I can understand familiar French, turn it into standard French, and back again.",
+      "notes": [
+        {
+          "id": "u113-l4-n1",
+          "title": "Le registre familier : un mot pour chaque chose",
+          "body": "Le registre **familier** est celui des amis, de la famille, des conversations détendues. Il a ses propres mots pour presque tout : la maison devient **la baraque**, la chambre **la piaule**, l'enfant **le gamin** ou **le môme**, l'argent **le pognon**, les chaussures **les godasses**, l'eau ou la pluie **la flotte**, le chat (surtout un mâle) **le matou**. Ces mots ne sont pas des fautes, mais ils sont **déplacés** dans un courrier officiel ou un entretien d'embauche. Certains sont plus marqués que d'autres : *engueuler* est franchement familier, à la limite du vulgaire. *En bref : le familier a son lexique (la baraque, le gamin, le pognon, les godasses) ; il convient entre proches, pas à l'écrit officiel.*",
+          "examples": [
+            {
+              "fr": "Ils ont acheté une grande baraque à la campagne.",
+              "en": "They've bought a big house in the country."
+            },
+            {
+              "fr": "Le môme des voisins a encore cassé un carreau.",
+              "en": "The neighbours' kid has broken a window again."
+            },
+            {
+              "fr": "Il tombe de la flotte depuis ce matin.",
+              "en": "It's been chucking it down since this morning."
+            }
+          ]
+        },
+        {
+          "id": "u113-l4-n2",
+          "title": "Pioncer, se tirer, se magner : les verbes familiers",
+          "body": "Les verbes familiers sont nombreux et très vivants. Dormir : **pioncer**, **roupiller** ; se coucher : **se pieuter** ; partir : **se tirer** ; arriver : **se pointer** ; se dépêcher : **se magner** ; travailler dur : **trimer** ; se cacher : **se planquer** ; voler : **faucher**, ou **chiper** pour un petit objet ; jeter : **balancer** (qui veut aussi dire *dénoncer*) ; tomber : **se casser la figure** ; gronder violemment : **engueuler**. Avoir peur, c'est **avoir les jetons** ; mourir, **casser sa pipe**. *En bref : pioncer = dormir, se tirer = partir, se pointer = arriver, se magner = se dépêcher, trimer = travailler dur, faucher = voler.*",
+          "examples": [
+            {
+              "fr": "Magne-toi, on va rater le train !",
+              "en": "Get a move on, we're going to miss the train!"
+            },
+            {
+              "fr": "Il a trimé toute sa vie dans une usine.",
+              "en": "He slaved away in a factory all his life."
+            },
+            {
+              "fr": "Quelqu'un m'a fauché mon vélo devant la gare.",
+              "en": "Someone nicked my bike outside the station."
+            }
+          ]
+        },
+        {
+          "id": "u113-l4-n3",
+          "title": "Du familier au courant : réécrire",
+          "body": "Pour passer du familier au courant, il ne suffit pas de changer les mots : il faut aussi rétablir la **grammaire** de l'écrit. Remettez le *ne* de la négation (*j'ai pas* devient *je n'ai pas*), le *il* des tournures impersonnelles (*faut partir* devient *il faut partir*), l'inversion ou *est-ce que* dans les questions (*tu viens quand ?* devient *quand viens-tu ?*), et supprimez les reprises (*mon frère, il bosse* devient *mon frère travaille*). Des adjectifs et des tournures comme **naze** (épuisé, ou de mauvaise qualité) et **c'est coton** (c'est difficile) se traduisent eux aussi. *En bref : réécrire en courant, c'est changer les mots ET la grammaire : ne, il, inversion, pas de reprise.*",
+          "examples": [
+            {
+              "fr": "Familier : J'suis naze, j'vais me pieuter.",
+              "en": "Informal: I'm knackered, I'm off to bed."
+            },
+            {
+              "fr": "Courant : Je suis épuisé, je vais me coucher.",
+              "en": "Standard: I'm exhausted, I'm going to bed."
+            },
+            {
+              "fr": "Familier : Faut qu'on se tire, c'est coton de trouver un taxi après minuit.",
+              "en": "Informal: We'd better get going, it's a nightmare finding a taxi after midnight."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u113-l4-w1",
+          "fr": "se tirer",
+          "en": "to clear off, to get going (familiar)"
+        },
+        {
+          "id": "u113-l4-w2",
+          "fr": "trimer",
+          "en": "to slave away, to slog (familiar)"
+        },
+        {
+          "id": "u113-l4-w3",
+          "fr": "la baraque",
+          "en": "house, place (familiar); shack",
+          "tip": "Une sacrée baraque = a big house."
+        },
+        {
+          "id": "u113-l4-w4",
+          "fr": "avoir les jetons",
+          "en": "to be scared stiff (familiar)"
+        },
+        {
+          "id": "u113-l4-w5",
+          "fr": "le gamin / la gamine",
+          "en": "kid (familiar)"
+        },
+        {
+          "id": "u113-l4-w6",
+          "fr": "le môme",
+          "en": "kid, brat (familiar)",
+          "tip": "Also la môme for a girl."
+        },
+        {
+          "id": "u113-l4-w7",
+          "fr": "pioncer",
+          "en": "to kip, to sleep (familiar)",
+          "tip": "Nous pionçons."
+        },
+        {
+          "id": "u113-l4-w8",
+          "fr": "roupiller",
+          "en": "to snooze (familiar)"
+        },
+        {
+          "id": "u113-l4-w9",
+          "fr": "se casser la figure",
+          "en": "to fall flat on one's face (familiar)"
+        },
+        {
+          "id": "u113-l4-w10",
+          "fr": "naze",
+          "en": "knackered; rubbish (familiar)",
+          "tip": "Also spelt nase."
+        },
+        {
+          "id": "u113-l4-w11",
+          "fr": "c'est coton",
+          "en": "it's tricky, it's hard work (familiar)"
+        },
+        {
+          "id": "u113-l4-w12",
+          "fr": "le pognon",
+          "en": "dough, cash (familiar)"
+        },
+        {
+          "id": "u113-l4-w13",
+          "fr": "faucher",
+          "en": "to nick, to pinch (familiar); to mow down"
+        },
+        {
+          "id": "u113-l4-w14",
+          "fr": "chiper",
+          "en": "to swipe, to pinch (something small)"
+        },
+        {
+          "id": "u113-l4-w15",
+          "fr": "les godasses",
+          "en": "shoes (familiar)",
+          "tip": "Feminine: une godasse."
+        },
+        {
+          "id": "u113-l4-w16",
+          "fr": "casser sa pipe",
+          "en": "to kick the bucket (familiar)"
+        },
+        {
+          "id": "u113-l4-w17",
+          "fr": "la flotte",
+          "en": "water, rain (familiar); fleet"
+        },
+        {
+          "id": "u113-l4-w18",
+          "fr": "se pieuter",
+          "en": "to hit the sack (familiar)"
+        },
+        {
+          "id": "u113-l4-w19",
+          "fr": "engueuler",
+          "en": "to tell off, to yell at (very familiar)"
+        },
+        {
+          "id": "u113-l4-w20",
+          "fr": "se magner",
+          "en": "to get a move on (familiar)"
+        },
+        {
+          "id": "u113-l4-w21",
+          "fr": "balancer",
+          "en": "to chuck (familiar); to grass on"
+        },
+        {
+          "id": "u113-l4-w22",
+          "fr": "la piaule",
+          "en": "room, pad (familiar)"
+        },
+        {
+          "id": "u113-l4-w23",
+          "fr": "le matou",
+          "en": "tomcat"
+        },
+        {
+          "id": "u113-l4-w24",
+          "fr": "se pointer",
+          "en": "to turn up, to show up (familiar)"
+        },
+        {
+          "id": "u113-l4-w25",
+          "fr": "se planquer",
+          "en": "to hide (familiar)",
+          "tip": "Une planque = a hiding place."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u113-l4-s1",
+          "fr": "Les gamins jouent au foot dans la cour.",
+          "en": "The kids are playing football in the courtyard.",
+          "note": "u113-l4-n1"
+        },
+        {
+          "id": "u113-l4-s2",
+          "fr": "Avec tout ce pognon, il pourrait s'acheter une maison.",
+          "en": "With all that cash, he could buy himself a house.",
+          "note": "u113-l4-n1"
+        },
+        {
+          "id": "u113-l4-s3",
+          "fr": "J'ai mal aux pieds avec ces nouvelles godasses.",
+          "en": "My feet hurt in these new shoes.",
+          "note": "u113-l4-n1"
+        },
+        {
+          "id": "u113-l4-s4",
+          "fr": "Minou est un vrai matou : il passe ses nuits dehors.",
+          "en": "Minou is a real tomcat: he spends his nights outside.",
+          "note": "u113-l4-n1"
+        },
+        {
+          "id": "u113-l4-s5",
+          "fr": "Sa piaule d'étudiant faisait à peine neuf mètres carrés.",
+          "en": "His student room was barely nine square metres.",
+          "note": "u113-l4-n1"
+        },
+        {
+          "id": "u113-l4-s6",
+          "fr": "Je suis crevé, je vais pioncer une heure.",
+          "en": "I'm shattered, I'm going to have an hour's kip.",
+          "note": "u113-l4-n2"
+        },
+        {
+          "id": "u113-l4-s7",
+          "fr": "Le chat s'est planqué sous le lit pendant l'orage.",
+          "en": "The cat hid under the bed during the storm.",
+          "note": "u113-l4-n2"
+        },
+        {
+          "id": "u113-l4-s8",
+          "fr": "Allez, magne-toi, on est en retard !",
+          "en": "Come on, get a move on, we're late!",
+          "note": "u113-l4-n2"
+        },
+        {
+          "id": "u113-l4-s9",
+          "fr": "Il a glissé sur le verglas et s'est cassé la figure.",
+          "en": "He slipped on the ice and fell flat on his face.",
+          "note": "u113-l4-n2"
+        },
+        {
+          "id": "u113-l4-s10",
+          "fr": "Il s'est pointé à la fête avec une heure de retard.",
+          "en": "He showed up at the party an hour late.",
+          "note": "u113-l4-n2"
+        },
+        {
+          "id": "u113-l4-s11",
+          "fr": "Mon chef m'a engueulé parce que j'étais en retard.",
+          "en": "My boss yelled at me because I was late.",
+          "note": "u113-l4-n2"
+        },
+        {
+          "id": "u113-l4-s12",
+          "fr": "Ce problème de maths, c'est coton !",
+          "en": "This maths problem is a real headache!",
+          "note": "u113-l4-n3"
+        },
+        {
+          "id": "u113-l4-s13",
+          "fr": "Après cette semaine, je suis complètement naze.",
+          "en": "After this week, I'm completely knackered.",
+          "note": "u113-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u113-l4-g1",
+          "prompt": "___-toi, on va rater le train !",
+          "en": "Get a move on, we're going to miss the train!",
+          "answer": "Magne",
+          "options": [
+            "Magne",
+            "Magnes",
+            "Magné"
+          ],
+          "why": "u113-l4-n2"
+        },
+        {
+          "id": "u113-l4-g2",
+          "prompt": "Le chat s'est ___ sous le lit pendant l'orage.",
+          "en": "The cat hid under the bed during the storm.",
+          "answer": "planqué",
+          "options": [
+            "planqué",
+            "planquer",
+            "planquait"
+          ],
+          "why": "u113-l4-n2"
+        },
+        {
+          "id": "u113-l4-g3",
+          "prompt": "Il a glissé sur le verglas et s'est cassé la ___.",
+          "en": "He slipped on the ice and fell flat on his face.",
+          "answer": "figure",
+          "options": [
+            "figure",
+            "figures",
+            "figuré"
+          ],
+          "why": "u113-l4-n2"
+        },
+        {
+          "id": "u113-l4-g4",
+          "prompt": "Quelqu'un m'a ___ mon vélo devant la gare.",
+          "en": "Someone nicked my bike outside the station.",
+          "answer": "fauché",
+          "options": [
+            "fauché",
+            "faucher",
+            "fauchée"
+          ],
+          "why": "u113-l4-n2"
+        },
+        {
+          "id": "u113-l4-g5",
+          "prompt": "Il s'est ___ à la fête avec une heure de retard.",
+          "en": "He showed up at the party an hour late.",
+          "answer": "pointé",
+          "options": [
+            "pointé",
+            "pointée",
+            "pointer"
+          ],
+          "why": "u113-l4-n2"
+        },
+        {
+          "id": "u113-l4-g6",
+          "prompt": "Il a ___ toute sa vie dans une usine.",
+          "en": "He slaved away in a factory all his life.",
+          "answer": "trimé",
+          "options": [
+            "trimé",
+            "trimer",
+            "trimait"
+          ],
+          "why": "u113-l4-n2"
+        },
+        {
+          "id": "u113-l4-g7",
+          "prompt": "Ce problème de maths, c'est ___ !",
+          "en": "This maths problem is a real headache!",
+          "answer": "coton",
+          "options": [
+            "coton",
+            "cotton",
+            "cotons"
+          ],
+          "why": "u113-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u113-l4-v1",
+          "kind": "table",
+          "title": "One idea, four registers",
+          "caption": "Read each row from left to right: from the poem to the playground.",
+          "head": [
+            "Littéraire",
+            "Soutenu",
+            "Courant",
+            "Familier"
+          ],
+          "rows": [
+            [
+              "la demeure",
+              "le domicile",
+              "la maison",
+              "la baraque"
+            ],
+            [
+              "trépasser",
+              "décéder",
+              "mourir",
+              "casser sa pipe"
+            ],
+            [
+              "l'effroi",
+              "la crainte",
+              "la peur",
+              "les jetons"
+            ],
+            [
+              "choir",
+              "chuter",
+              "tomber",
+              "se casser la figure"
+            ],
+            [
+              "dérober",
+              "subtiliser",
+              "voler",
+              "faucher"
+            ],
+            [
+              "s'esclaffer",
+              "rire aux éclats",
+              "rire",
+              "se marrer"
+            ],
+            [
+              "harassé",
+              "épuisé",
+              "très fatigué",
+              "naze"
+            ],
+            [
+              "se sustenter",
+              "se restaurer",
+              "manger",
+              "bouffer"
+            ]
+          ]
+        },
+        {
+          "id": "u113-l4-v2",
+          "kind": "table",
+          "title": "Spoken familiar, written standard",
+          "head": [
+            "Familier",
+            "Courant"
+          ],
+          "rows": [
+            [
+              "J'ai pas le temps.",
+              "Je n'ai pas le temps."
+            ],
+            [
+              "Faut y aller.",
+              "Il faut y aller."
+            ],
+            [
+              "Tu viens quand ?",
+              "Quand viens-tu ?"
+            ],
+            [
+              "Mon frère, il bosse.",
+              "Mon frère travaille."
+            ],
+            [
+              "Je suis naze.",
+              "Je suis épuisé."
+            ],
+            [
+              "C'est coton.",
+              "C'est difficile."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u113-l5",
+      "title": "📖 One story, four registers",
+      "goal": "I can follow the same story told in four registers and say what changes from one to the next.",
+      "notes": [
+        {
+          "id": "u113-l5-n1",
+          "title": "Une histoire, quatre registres : ce qui change",
+          "body": "Raconter le même fait dans quatre registres, c'est changer à la fois le **vocabulaire**, la **grammaire** et le **ton**. Le récit **littéraire** emploie le passé simple, des images et des mots rares (*le félin*, *le larron*). La **main courante** de la police municipale, au registre soutenu, est impersonnelle et précise (*l'animal a subtilisé*, *le fuyard*). La **brève** du journal, au registre **courant**, va à l'essentiel : qui, quoi, où, quand. Le récit **familier** est vivant, plein d'exclamations et de mots expressifs (*chaparder*, *se carapater*, *s'étaler*). *En bref : changer de registre, c'est changer les mots, la grammaire et le ton, pas les faits.*",
+          "examples": [
+            {
+              "fr": "Littéraire : Le félin s'empara du poisson et disparut.",
+              "en": "Literary: The feline seized the fish and vanished."
+            },
+            {
+              "fr": "Soutenu : L'animal a subtilisé un maquereau sur l'étal.",
+              "en": "Formal: The animal made off with a mackerel from the stall."
+            },
+            {
+              "fr": "Familier : Le matou a chapardé un maquereau et s'est carapaté !",
+              "en": "Familiar: The tomcat pinched a mackerel and legged it!"
+            }
+          ]
+        },
+        {
+          "id": "u113-l5-n2",
+          "title": "Le niveau de langue : choisir selon la situation",
+          "body": "Aucun **niveau de langue** n'est meilleur qu'un autre : chacun convient à une **situation**. On ne raconte pas un incident à un ami comme on le **relate** dans un rapport officiel. Avant d'écrire, posez-vous trois questions : à qui je m'adresse ? par quel canal ? dans quel but ? Une bonne **transposition** d'un registre à l'autre garde les **faits** intacts et ne change que la manière de les dire. Vérifiez donc toujours que l'heure, le lieu et les conséquences restent les mêmes d'une version à l'autre. *En bref : le bon registre dépend du destinataire, du canal et du but ; la transposition garde les faits.*",
+          "examples": [
+            {
+              "fr": "À un ami, on dit : « Le chat s'est carapaté. »",
+              "en": "To a friend, you say: 'The cat legged it.'"
+            },
+            {
+              "fr": "Dans un rapport, on écrit : « Le fuyard n'a pu être appréhendé. »",
+              "en": "In a report, you write: 'The fugitive could not be apprehended.'"
+            }
+          ]
+        },
+        {
+          "id": "u113-l5-n3",
+          "title": "Le larcin, le méfait, le quidam : les mots de l'ironie",
+          "body": "Le registre littéraire peut aussi servir l'**ironie** : employer des mots nobles pour une affaire minuscule produit un effet comique. Appeler le vol d'un maquereau un **larcin** ou un **méfait**, le chat un **félin** ou un **larron**, et un passant ordinaire un **quidam**, c'est traiter un incident de marché comme une grande affaire criminelle. C'est le principe du style **héroï-comique**. Le proverbe le dit déjà : *l'occasion fait le larron*. *En bref : des mots nobles pour un petit fait produisent un effet comique ; l'occasion fait le larron.*",
+          "examples": [
+            {
+              "fr": "L'occasion fait le larron : l'étal était sans surveillance.",
+              "en": "Opportunity makes the thief: the stall was unattended."
+            },
+            {
+              "fr": "Un quidam s'arrêta pour contempler la scène.",
+              "en": "Some passer-by stopped to contemplate the scene."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u113-l5-w1",
+          "fr": "le poissonnier / la poissonnière",
+          "en": "fishmonger"
+        },
+        {
+          "id": "u113-l5-w2",
+          "fr": "l'étal",
+          "en": "market stall (for food)",
+          "tip": "Masculine. Plural: les étals."
+        },
+        {
+          "id": "u113-l5-w3",
+          "fr": "le maquereau",
+          "en": "mackerel"
+        },
+        {
+          "id": "u113-l5-w4",
+          "fr": "la daurade",
+          "en": "sea bream",
+          "tip": "Also spelt dorade."
+        },
+        {
+          "id": "u113-l5-w5",
+          "fr": "la glace pilée",
+          "en": "crushed ice"
+        },
+        {
+          "id": "u113-l5-w6",
+          "fr": "le cageot",
+          "en": "crate (for fruit, vegetables, fish)"
+        },
+        {
+          "id": "u113-l5-w7",
+          "fr": "déraper",
+          "en": "to skid; to get out of hand"
+        },
+        {
+          "id": "u113-l5-w8",
+          "fr": "s'étaler",
+          "en": "to go sprawling (familiar); to spread out"
+        },
+        {
+          "id": "u113-l5-w9",
+          "fr": "le larcin",
+          "en": "petty theft"
+        },
+        {
+          "id": "u113-l5-w10",
+          "fr": "chaparder",
+          "en": "to pinch, to pilfer (familiar)"
+        },
+        {
+          "id": "u113-l5-w11",
+          "fr": "le méfait",
+          "en": "misdeed, wrongdoing"
+        },
+        {
+          "id": "u113-l5-w12",
+          "fr": "le policier municipal / la policière municipale",
+          "en": "municipal police officer"
+        },
+        {
+          "id": "u113-l5-w13",
+          "fr": "la main courante",
+          "en": "police incident log",
+          "tip": "Déposer une main courante = to report an incident without pressing charges."
+        },
+        {
+          "id": "u113-l5-w14",
+          "fr": "relater",
+          "en": "to relate, to recount (formal)"
+        },
+        {
+          "id": "u113-l5-w15",
+          "fr": "le niveau de langue",
+          "en": "register, level of language"
+        },
+        {
+          "id": "u113-l5-w16",
+          "fr": "courant(e)",
+          "en": "standard, everyday (register); current",
+          "tip": "Le registre courant."
+        },
+        {
+          "id": "u113-l5-w17",
+          "fr": "la transposition",
+          "en": "transposition, shift (into another form)"
+        },
+        {
+          "id": "u113-l5-w18",
+          "fr": "le félin",
+          "en": "feline, (big) cat"
+        },
+        {
+          "id": "u113-l5-w19",
+          "fr": "le larron",
+          "en": "thief (old)",
+          "tip": "L'occasion fait le larron = opportunity makes the thief."
+        },
+        {
+          "id": "u113-l5-w20",
+          "fr": "la sardine",
+          "en": "sardine"
+        },
+        {
+          "id": "u113-l5-w21",
+          "fr": "l'écaille",
+          "en": "scale (of a fish); shell",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u113-l5-w22",
+          "fr": "le fuyard / la fuyarde",
+          "en": "fugitive, runaway"
+        },
+        {
+          "id": "u113-l5-w23",
+          "fr": "subtiliser",
+          "en": "to steal, to make off with (formal)"
+        },
+        {
+          "id": "u113-l5-w24",
+          "fr": "le quidam",
+          "en": "some person, an individual (humorous)"
+        },
+        {
+          "id": "u113-l5-w25",
+          "fr": "se carapater",
+          "en": "to leg it, to scarper (familiar)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u113-l5-s1",
+          "fr": "Le poissonnier installe son étal dès six heures du matin.",
+          "en": "The fishmonger sets up his stall from six in the morning.",
+          "note": "u113-l5-n1"
+        },
+        {
+          "id": "u113-l5-s2",
+          "fr": "Les daurades reposaient sur un lit de glace pilée.",
+          "en": "The sea bream lay on a bed of crushed ice.",
+          "note": "u113-l5-n1"
+        },
+        {
+          "id": "u113-l5-s3",
+          "fr": "Le chat a chapardé une sardine et s'est carapaté.",
+          "en": "The cat pinched a sardine and legged it.",
+          "note": "u113-l5-n1"
+        },
+        {
+          "id": "u113-l5-s4",
+          "fr": "En voulant le rattraper, il a dérapé et s'est étalé de tout son long.",
+          "en": "Trying to catch it, he skidded and went sprawling.",
+          "note": "u113-l5-n1"
+        },
+        {
+          "id": "u113-l5-s5",
+          "fr": "Selon la main courante, l'animal a subtilisé un maquereau.",
+          "en": "According to the incident log, the animal made off with a mackerel.",
+          "note": "u113-l5-n1"
+        },
+        {
+          "id": "u113-l5-s6",
+          "fr": "Le policier municipal a relaté les faits sans les juger.",
+          "en": "The municipal police officer recounted the facts without judging them.",
+          "note": "u113-l5-n2"
+        },
+        {
+          "id": "u113-l5-s7",
+          "fr": "Le bon niveau de langue dépend de la situation.",
+          "en": "The right register depends on the situation.",
+          "note": "u113-l5-n2"
+        },
+        {
+          "id": "u113-l5-s8",
+          "fr": "La transposition ne doit pas changer les faits.",
+          "en": "Shifting the register must not change the facts.",
+          "note": "u113-l5-n2"
+        },
+        {
+          "id": "u113-l5-s9",
+          "fr": "Le fuyard n'a jamais été retrouvé.",
+          "en": "The fugitive was never found.",
+          "note": "u113-l5-n2"
+        },
+        {
+          "id": "u113-l5-s10",
+          "fr": "L'auteur appelle ce petit vol un larcin, avec beaucoup d'ironie.",
+          "en": "The author calls this petty theft a larcin, with plenty of irony.",
+          "note": "u113-l5-n3"
+        },
+        {
+          "id": "u113-l5-s11",
+          "fr": "Le félin disparut avec son butin.",
+          "en": "The feline vanished with his loot.",
+          "note": "u113-l5-n3"
+        },
+        {
+          "id": "u113-l5-s12",
+          "fr": "Un quidam s'arrêta pour regarder la scène.",
+          "en": "Some passer-by stopped to watch the scene.",
+          "note": "u113-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u113-l5-g1",
+          "prompt": "Le chat a ___ un maquereau sur l'étal.",
+          "en": "The cat pinched a mackerel from the stall.",
+          "answer": "chapardé",
+          "options": [
+            "chapardé",
+            "chaparder",
+            "chapardait"
+          ],
+          "why": "u113-l5-n1"
+        },
+        {
+          "id": "u113-l5-g2",
+          "prompt": "Il a dérapé et s'est ___ de tout son long.",
+          "en": "He skidded and went sprawling.",
+          "answer": "étalé",
+          "options": [
+            "étalé",
+            "étalés",
+            "étaler"
+          ],
+          "why": "u113-l5-n1"
+        },
+        {
+          "id": "u113-l5-g3",
+          "prompt": "Le chat s'est ___ avec son poisson.",
+          "en": "The cat legged it with his fish.",
+          "answer": "carapaté",
+          "options": [
+            "carapaté",
+            "carapater",
+            "carapatait"
+          ],
+          "why": "u113-l5-n1"
+        },
+        {
+          "id": "u113-l5-g4",
+          "prompt": "Le fuyard n'a ___ être appréhendé.",
+          "en": "The fugitive could not be apprehended.",
+          "answer": "pu",
+          "options": [
+            "pu",
+            "pas",
+            "put"
+          ],
+          "why": "u113-l5-n2"
+        },
+        {
+          "id": "u113-l5-g5",
+          "prompt": "Le policier a ___ les faits dans son rapport.",
+          "en": "The officer recounted the facts in his report.",
+          "answer": "relaté",
+          "options": [
+            "relaté",
+            "relater",
+            "relatés"
+          ],
+          "why": "u113-l5-n2"
+        },
+        {
+          "id": "u113-l5-g6",
+          "prompt": "L'occasion fait le ___.",
+          "en": "Opportunity makes the thief.",
+          "answer": "larron",
+          "options": [
+            "larron",
+            "laron",
+            "larrons"
+          ],
+          "why": "u113-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u113-l5-v1",
+          "kind": "scale",
+          "title": "One theft, four registers",
+          "from": "Literary",
+          "to": "Familiar",
+          "items": [
+            {
+              "fr": "Le félin s'empara du poisson.",
+              "en": "The feline seized the fish."
+            },
+            {
+              "fr": "L'animal a subtilisé un poisson.",
+              "en": "The animal made off with a fish."
+            },
+            {
+              "fr": "Le chat a volé un poisson.",
+              "en": "The cat stole a fish."
+            },
+            {
+              "fr": "Le matou a chapardé un poisson.",
+              "en": "The tomcat pinched a fish."
+            }
+          ]
+        },
+        {
+          "id": "u113-l5-v2",
+          "kind": "table",
+          "title": "What changes from one version to the next",
+          "head": [
+            "Registre",
+            "Temps",
+            "Vocabulaire",
+            "Ton"
+          ],
+          "rows": [
+            [
+              "littéraire",
+              "passé simple",
+              "le félin, le larron, le courroux",
+              "épique, ironique"
+            ],
+            [
+              "soutenu",
+              "passé composé, passif",
+              "subtiliser, le fuyard, appréhender",
+              "impersonnel"
+            ],
+            [
+              "courant",
+              "passé composé",
+              "voler, tomber, s'enfuir",
+              "neutre, informatif"
+            ],
+            [
+              "familier",
+              "passé composé, présent",
+              "chaparder, s'étaler, se carapater",
+              "vivant, exclamatif"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u113-l5-r1",
+          "kind": "story",
+          "title": "1. Le larcin du samedi (littéraire)",
+          "source": "Written for the course",
+          "intro": "The same small incident at the Vallonsec market, told four times. First version: a literary, mock-heroic narrative in the passé simple.",
+          "lines": [
+            {
+              "fr": "C'était un samedi de juin, et le marché de Vallonsec bruissait de mille voix.",
+              "en": "It was a Saturday in June, and the Vallonsec market hummed with a thousand voices."
+            },
+            {
+              "fr": "Sur l'étal du poissonnier, maquereaux et daurades reposaient sur un lit de glace pilée, et leurs écailles jetaient des reflets d'argent.",
+              "en": "On the fishmonger's stall, mackerel and sea bream lay on a bed of crushed ice, their scales glinting silver."
+            },
+            {
+              "fr": "Nul ne prit garde au félin qui, à pas de loup, se glissait entre les cageots.",
+              "en": "No one paid any heed to the feline creeping silently between the crates."
+            },
+            {
+              "fr": "Depuis l'aurore, il guettait sa proie.",
+              "en": "Since dawn, he had been lying in wait for his prey."
+            },
+            {
+              "fr": "Sitôt que le marchand eut tourné le dos, le larron bondit, s'empara du plus beau maquereau et s'enfuit.",
+              "en": "No sooner had the merchant turned his back than the thief leapt, seized the finest mackerel and fled."
+            },
+            {
+              "fr": "Le poissonnier, s'étant retourné, poussa un cri de courroux et s'élança à sa poursuite.",
+              "en": "The fishmonger, turning round, let out a cry of wrath and dashed after him."
+            },
+            {
+              "fr": "Hélas ! la glace avait rendu le pavé glissant : il dérapa, chancela, et s'abattit de tout son long parmi les cageots de sardines.",
+              "en": "Alas! The ice had made the cobbles slippery: he skidded, tottered, and fell full length among the crates of sardines."
+            },
+            {
+              "fr": "Un rire immense s'éleva de la foule ; les quidams s'esclaffaient.",
+              "en": "A great roar of laughter rose from the crowd; passers-by burst out laughing."
+            },
+            {
+              "fr": "Quant au félin, il avait disparu derrière l'église, emportant son butin et laissant à Vallonsec le souvenir d'un méfait que nul n'oublierait.",
+              "en": "As for the feline, he had vanished behind the church, taking his loot with him and leaving Vallonsec the memory of a misdeed no one would forget."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What did the thief steal?",
+              "options": [
+                "The finest mackerel",
+                "A crate of sardines",
+                "The fishmonger's money"
+              ],
+              "answer": "The finest mackerel"
+            },
+            {
+              "q": "Why did the fishmonger fall?",
+              "options": [
+                "The ice had made the cobbles slippery",
+                "A customer pushed him",
+                "He tripped over the cat"
+              ],
+              "answer": "The ice had made the cobbles slippery"
+            }
+          ]
+        },
+        {
+          "id": "u113-l5-r2",
+          "kind": "letter",
+          "title": "2. La main courante (soutenu)",
+          "source": "Written for the course",
+          "intro": "Second version: the municipal police officer's formal, impersonal report.",
+          "lines": [
+            {
+              "fr": "Police municipale de Vallonsec – Main courante",
+              "en": "Vallonsec municipal police – Incident log"
+            },
+            {
+              "fr": "Samedi, 9 h 40, place du Marché.",
+              "en": "Saturday, 9.40 a.m., Market Square."
+            },
+            {
+              "fr": "Le soussigné, policier municipal, a été appelé par M. Roux, poissonnier, à la suite d'un incident survenu sur son étal.",
+              "en": "The undersigned, a municipal police officer, was called by Mr Roux, fishmonger, following an incident at his stall."
+            },
+            {
+              "fr": "Selon les déclarations du commerçant et de plusieurs témoins, un chat bien connu dans le quartier a subtilisé un maquereau d'une valeur d'environ quatre euros.",
+              "en": "According to statements by the trader and several witnesses, a cat well known in the neighbourhood made off with a mackerel worth about four euros."
+            },
+            {
+              "fr": "En tentant de rattraper l'animal, M. Roux a dérapé sur la glace pilée et a chuté.",
+              "en": "While trying to catch the animal, Mr Roux skidded on the crushed ice and fell."
+            },
+            {
+              "fr": "Il ne présente qu'une légère contusion au coude et a refusé d'être transporté à l'hôpital.",
+              "en": "He has only a slight bruise on the elbow and declined to be taken to hospital."
+            },
+            {
+              "fr": "Le fuyard n'a pu être appréhendé.",
+              "en": "The fugitive could not be apprehended."
+            },
+            {
+              "fr": "Aucun dommage n'a été constaté, hormis la perte de la marchandise.",
+              "en": "No damage was found, apart from the loss of the goods."
+            },
+            {
+              "fr": "M. Roux ne souhaite pas porter plainte ; il demande toutefois que les propriétaires d'animaux soient invités à surveiller ceux-ci.",
+              "en": "Mr Roux does not wish to press charges; he does, however, ask that pet owners be asked to keep an eye on their animals."
+            },
+            {
+              "fr": "Les faits relatés ci-dessus ont été enregistrés à 10 h 05.",
+              "en": "The facts set out above were recorded at 10.05 a.m."
+            }
+          ],
+          "questions": [
+            {
+              "q": "How badly was Mr Roux hurt?",
+              "options": [
+                "A slight bruise on the elbow",
+                "A broken arm",
+                "He was taken to hospital"
+              ],
+              "answer": "A slight bruise on the elbow"
+            },
+            {
+              "q": "Does Mr Roux press charges?",
+              "options": [
+                "No, but he asks pet owners to watch their animals",
+                "Yes, against the cat's owner",
+                "Yes, against the market"
+              ],
+              "answer": "No, but he asks pet owners to watch their animals"
+            }
+          ]
+        },
+        {
+          "id": "u113-l5-r3",
+          "kind": "article",
+          "title": "3. La brève de L'Écho (courant)",
+          "source": "Written for the course",
+          "intro": "Third version: a short news item in standard French for L'Écho de Vallonsec.",
+          "lines": [
+            {
+              "fr": "Insolite : un chat vole un maquereau au marché",
+              "en": "Unusual: cat steals mackerel at market"
+            },
+            {
+              "fr": "Scène inhabituelle samedi matin au marché de Vallonsec.",
+              "en": "An unusual scene at the Vallonsec market on Saturday morning."
+            },
+            {
+              "fr": "Vers 9 h 30, un chat a volé un maquereau sur l'étal de M. Roux, le poissonnier de la place.",
+              "en": "At around 9.30, a cat stole a mackerel from the stall of Mr Roux, the fishmonger on the square."
+            },
+            {
+              "fr": "En voulant le rattraper, le commerçant a glissé sur la glace et il est tombé au milieu des cageots de sardines.",
+              "en": "Trying to catch it, the trader slipped on the ice and fell among the crates of sardines."
+            },
+            {
+              "fr": "Plus de peur que de mal : il s'en tire avec un bleu au coude.",
+              "en": "More fright than harm: he got away with a bruised elbow."
+            },
+            {
+              "fr": "Le chat, lui, s'est enfui avec le poisson.",
+              "en": "The cat, meanwhile, ran off with the fish."
+            },
+            {
+              "fr": "La police municipale est venue noter l'incident, mais aucune plainte n'a été déposée.",
+              "en": "The municipal police came to record the incident, but no complaint was filed."
+            },
+            {
+              "fr": "« Je n'ai perdu qu'un poisson, et j'ai fait rire tout le marché », a déclaré le poissonnier avec humour.",
+              "en": "'I only lost one fish, and I made the whole market laugh,' the fishmonger said with good humour."
+            },
+            {
+              "fr": "Selon plusieurs témoins, le voleur serait un chat bien connu du quartier.",
+              "en": "According to several witnesses, the thief is said to be a cat well known in the neighbourhood."
+            }
+          ],
+          "questions": [
+            {
+              "q": "How does the fishmonger react to the incident?",
+              "options": [
+                "With humour",
+                "With anger",
+                "He refuses to comment"
+              ],
+              "answer": "With humour"
+            },
+            {
+              "q": "What injury did he suffer?",
+              "options": [
+                "A bruise on the elbow",
+                "A broken leg",
+                "None at all"
+              ],
+              "answer": "A bruise on the elbow"
+            }
+          ]
+        },
+        {
+          "id": "u113-l5-r4",
+          "kind": "dialogue",
+          "title": "4. Au téléphone (familier)",
+          "source": "Written for the course",
+          "intro": "Fourth version: Hugo tells Léa about it on the phone, in familiar French. And then Léa realises something.",
+          "lines": [
+            {
+              "fr": "T'as vu ce qui s'est passé au marché ce matin ? Je te raconte pas !",
+              "en": "Did you see what happened at the market this morning? You won't believe it!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Non, quoi ?",
+              "en": "No, what?",
+              "who": "Léa"
+            },
+            {
+              "fr": "Un matou a chapardé un maquereau chez Roux, le poissonnier. Juste sous son nez !",
+              "en": "A tomcat pinched a mackerel from Roux, the fishmonger. Right under his nose!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Sans blague ! Et Roux, il a fait quoi ?",
+              "en": "No way! And what did Roux do?",
+              "who": "Léa"
+            },
+            {
+              "fr": "Il a voulu l'attraper, mais il a dérapé sur la glace et il s'est étalé de tout son long dans les sardines !",
+              "en": "He tried to catch it, but he skidded on the ice and went sprawling in the sardines!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Non ! Il s'est pas fait mal, j'espère ?",
+              "en": "No! He didn't hurt himself, I hope?",
+              "who": "Léa"
+            },
+            {
+              "fr": "Nan, un bleu au coude, c'est tout. Mais tout le monde était mort de rire.",
+              "en": "Nah, a bruise on his elbow, that's all. But everyone was in stitches.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Et le chat ?",
+              "en": "And the cat?",
+              "who": "Léa"
+            },
+            {
+              "fr": "Il s'est carapaté avec son poisson, l'air de rien. Les flics municipaux sont venus, mais bon, ils allaient pas lui courir après !",
+              "en": "He legged it with his fish, cool as you like. The local cops came, but, well, they weren't going to chase after him!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Attends… il ressemblait à quoi, ce chat ?",
+              "en": "Wait… what did this cat look like?",
+              "who": "Léa"
+            },
+            {
+              "fr": "Gros, l'air pas commode, et il filait vers chez toi…",
+              "en": "Big, grumpy-looking, and he was heading for your place…",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Oh non. Minou a boudé ses croquettes ce midi. Je comprends mieux !",
+              "en": "Oh no. Minou turned his nose up at his biscuits at lunchtime. Now I get it!",
+              "who": "Léa"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Who does Léa suspect is the thief?",
+              "options": [
+                "Her own cat, Minou",
+                "Hugo",
+                "The fishmonger's cat"
+              ],
+              "answer": "Her own cat, Minou"
+            },
+            {
+              "q": "Why does she suspect him?",
+              "options": [
+                "He wasn't hungry at lunchtime",
+                "He came home wet",
+                "He smelt of the sea"
+              ],
+              "answer": "He wasn't hungry at lunchtime"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

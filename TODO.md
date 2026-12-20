@@ -24,9 +24,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **C2** (Stage 8)
 
-- [ ] Unit 111: Fine synonyms
-- [ ] Unit 112: Shades of meaning
-- [ ] Unit 113: Rewriting
 - [ ] Unit 114: Rhetoric
 - [ ] Unit 115: Literature I
 - [ ] Unit 116: Literature II
@@ -57,6 +54,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 113: Rewriting — literary, formal, standard, familiar; one story four ways
+- [x] Unit 112: Shades of meaning — intensity, attenuation, litotes, hyperbole; from bien to sublime
+- [x] Unit 111: Fine synonyms — looking, speaking, walking, thinking; Rimbaud, Ma Bohème
 - [x] Unit 110: All the tenses — imperfect and pluperfect subjunctive, conditional 2nd form; Maupassant, La Parure
 - [x] Unit 109: DALF C1 — the four papers, synthesis and essay method, a mock exam
 - [x] Unit 108: Idioms III — advanced idioms, proverbs, origins; Auprès de ma blonde
