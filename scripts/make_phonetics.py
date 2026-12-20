@@ -15,10 +15,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'content', 'fr', 'phonetics.json')
 
 # Checked by hand: whole texts espeak gets wrong.
-OVERRIDES = {'enthousiaste': 'ɑ̃tuzjast', "Elle est enthousiaste, c'est chouette !": 'ɛl ɛ ɑ̃tuzjast sɛ ʃwɛt', 'Au subjonctif, le radical de parler est parl-.': 'o sybʒɔ̃ktif lə ʁadikal də paʁle ɛ paʁl', 'bon week-end': 'bɔ̃ wikɛnd', 'à plus': 'a plys', 'Bon week-end !': 'bɔ̃ wikɛnd', 'avant-hier': 'avɑ̃tjɛʁ'}
+OVERRIDES = {'enthousiaste': 'ɑ̃tuzjast', "Elle est enthousiaste, c'est chouette !": 'ɛl ɛ ɑ̃tuzjast sɛ ʃwɛt', 'Au subjonctif, le radical de parler est parl-.': 'o sybʒɔ̃ktif lə ʁadikal də paʁle ɛ paʁl', 'bon week-end': 'bɔ̃ wikɛnd', 'à plus': 'a plys', 'Bon week-end !': 'bɔ̃ wikɛnd', 'avant-hier': 'avɑ̃tjɛʁ', 'le bowling': 'lə buliŋ', 'Ce soir, on va au bowling ?': 'sə swaʁ ɔ̃ va o buliŋ', 'le scotch': 'lə skɔtʃ'}
 
 # English loanwords espeak reads in English: respelled so it reads them the French way.
-RESPELL = {'rythme': 'ritme', 'planning': 'planigne', 'mail': 'mèle', 'parking': 'parkigne', 'hall': 'ôl', 'wifi': 'ouifi', 'camping': 'campigne', 'football': 'foutbol', 'jean': 'djine', 'shampooing': 'champouin', 'dos': 'dô', "qu'hier": 'kièr', 'e-mail': 'imèle', 'week-end': 'ouikènde', 'foot': 'foute', 'pull': 'pule', 'sport': 'spore', 'tennis': 'ténisse', 'sandwich': 'sandouitch'}
+RESPELL = {'rythme': 'ritme', 'planning': 'planigne', 'mail': 'mèle', 'parking': 'parkigne', 'hall': 'ôl', 'wifi': 'ouifi', 'camping': 'campigne', 'football': 'foutbol', 'jean': 'djine', 'shampooing': 'champouin', 'dos': 'dô', "qu'hier": 'kièr', 'e-mail': 'imèle', 'week-end': 'ouikènde', 'foot': 'foute', 'pull': 'pule', 'sport': 'spore', 'tennis': 'ténisse', 'sandwich': 'sandouitch', 'bruns': 'brun', 'stress': 'stresse', 'jury': 'juri', 'toast': 'toste', 'Waterloo': 'Ouatèrlo', 'pressing': 'pressigne', 'authenticité': 'autenticité', 'start-up': 'starteupe', 'INSEE': 'inssé', 'algorithme': 'algoritme', 'algorithmes': 'algoritmes', 'maths': 'mate', 'Berthe': 'Bèrte', 'New York': 'Niou Yorque', 'footing': 'foutigne', 'burn-out': 'beurnaoute', 'Wallonie': 'Ouallonie', "p'tit": 'ptit', 'flash': 'flache', 'sympathiser': 'sympatiser', 'sympathisé': 'sympatisé', 'blues': 'blouze', 'DELF': 'dèlfe'}
 
 
 # Words after which the "z" liaison is required. espeak also links after verbs and plural nouns
@@ -53,13 +53,16 @@ def ipa(text):
 def transcribe(text):
     if text in OVERRIDES:
         return OVERRIDES[text]
+    if '(' in text and not re.search(r'\w\((\w+)\)', text):
+        # Brackets around an aside, "(45 minutes)", "(H/F)": read the words inside.
+        return transcribe(text.replace('(', '').replace(')', '').replace('/', ' '))
     if '(' in text:
         # "français(e)" → both forms, each transcribed: "fʁɑ̃sɛ, fʁɑ̃sɛz".
         masc = re.sub(r'\((\w+)\)', '', text)
         fem = re.sub(r'(\w+)\((\w+)\)', lambda m: m[1] + m[2], text)
         return f'{transcribe(masc)}, {transcribe(fem)}'
     say = spoken(text)
-    for word, respelt in RESPELL.items():
+    for word, respelt in sorted(RESPELL.items(), key=lambda kv: -len(kv[0])):  # longest first: e-mail before mail
         say = re.sub(rf'\b{word}\b', respelt, say, flags=re.IGNORECASE)
     # Keep word-list commas: "grand, grande" → "ɡʁɑ̃, ɡʁɑ̃d".
     return ', '.join(ipa(part) for part in say.split(', ') if part.strip())

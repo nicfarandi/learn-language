@@ -535,7 +535,7 @@
           "answer": "quand",
           "options": [
             "quand",
-            "si"
+            "ce que"
           ],
           "why": "u49-l2-n2"
         },
@@ -579,7 +579,7 @@
           "answer": "où",
           "options": [
             "où",
-            "si"
+            "ce que"
           ],
           "why": "u49-l2-n2"
         }
@@ -1561,7 +1561,8 @@
           "answer": "veut",
           "options": [
             "veut",
-            "dit"
+            "veux",
+            "voulez"
           ],
           "why": "u49-l5-n1"
         },
@@ -1676,8 +1677,8 @@
             },
             {
               "who": "Olive",
-              "fr": "Oui, merci. J'ai un message de la part de la direction. Je décale la réunion de dix heures à quatorze heures.",
-              "en": "Yes, thanks. I have a message from management. I'm moving the ten o'clock meeting to two."
+              "fr": "Oui, merci. J'ai un message de la part de la direction. Je décale la réunion de dix heures à quatorze heures. C'est urgent.",
+              "en": "Yes, thanks. I have a message from management. I'm moving the ten o'clock meeting to two. It's urgent."
             },
             {
               "who": "Hugo",
@@ -1686,8 +1687,8 @@
             },
             {
               "who": "Olive",
-              "fr": "Elle doit apporter le dossier sur les ventes. Et dites-lui de me répondre dès que possible.",
-              "en": "She has to bring the file on sales. And tell her to reply to me as soon as possible."
+              "fr": "Elle doit apporter le dossier sur les ventes. Est-ce qu'elle peut venir au bureau avant la réunion ? Et dites-lui de me répondre dès que possible.",
+              "en": "She must bring the sales file. Can she come to the office before the meeting? And tell her to answer me as soon as possible."
             },
             {
               "who": "Hugo",

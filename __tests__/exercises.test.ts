@@ -35,20 +35,31 @@ describe.each(LESSONS.map((l) => [l.lesson.id, l] as const))('%s', (_, { lesson,
 });
 
 it('never offers a second right answer, even when a word is taught again with another gloss', () => {
+  // Indexed once: with thousands of words, searching the whole list for every option is far too slow.
   const all = LESSONS.flatMap((l) => l.lesson.words);
-  for (const { lesson, index } of LESSONS) {
-    const earlier = LESSONS.slice(0, index).flatMap((l) => l.lesson.words);
+  const byId = new Map(all.map((w) => [w.id, w]));
+  const group = (key: (w: (typeof all)[number]) => string) => {
+    const m = new Map<string, typeof all>();
+    for (const w of all) m.set(key(w), [...(m.get(key(w)) ?? []), w]);
+    return m;
+  };
+  const byFr = group((w) => normalize(w.fr));
+  const byEn = group((w) => normalize(w.en));
+  let earlier: typeof all = [];
+  for (const { lesson } of LESSONS) {
     for (let seed = 1; seed <= 20; seed++) {
       for (const x of buildExercises(lesson, earlier, seed)) {
         if (x.kind !== 'pick' && x.kind !== 'listen') continue;
-        const target = all.find((w) => w.id === x.itemId)!;
+        const target = byId.get(x.itemId)!;
+        const sameWord = [...(byFr.get(normalize(target.fr)) ?? []), ...(byEn.get(normalize(target.en)) ?? [])];
+        const wrong = new Set(sameWord.map((w) => normalize(x.kind === 'pick' && x.direction === 'fr-en' ? w.en : w.fr)));
         for (const o of x.options) {
           if (o === x.answer) continue;
-          const sameWord = all.filter((w) => normalize(w.fr) === normalize(target.fr) || normalize(w.en) === normalize(target.en));
-          expect(sameWord.map((w) => normalize(x.kind === 'pick' && x.direction === 'fr-en' ? w.en : w.fr))).not.toContain(normalize(o));
+          expect(wrong.has(normalize(o))).toBe(false);
         }
       }
     }
+    earlier = earlier.concat(lesson.words);
   }
 });
 

@@ -1279,6 +1279,409 @@
           ]
         }
       ]
+    },
+    {
+      "id": "u24-l6",
+      "title": "More words: the car and the road",
+      "goal": "Talk about driving, the parts of a car and a breakdown on the road, using both past tenses.",
+      "notes": [
+        {
+          "id": "u24-l6-n1",
+          "title": "On the road: the scene and the event",
+          "body": "Use the **imparfait** for what was going on (the scene): *nous roulions*, *il pleuvait*, *je reculais*. Use the **passé composé** for what happened suddenly (the event): *un camion a klaxonné*, *la voiture est tombée en panne*. Words like *quand*, *pendant que* and *tout à coup* often join the two.",
+          "examples": [
+            {
+              "fr": "Nous roulions quand la voiture est tombée en panne.",
+              "en": "We were driving along when the car broke down."
+            },
+            {
+              "fr": "Soudain, un camion a klaxonné.",
+              "en": "Suddenly, a lorry honked."
+            },
+            {
+              "fr": "Pendant que je reculais, un piéton est passé.",
+              "en": "While I was reversing, a pedestrian walked past."
+            }
+          ]
+        },
+        {
+          "id": "u24-l6-n2",
+          "title": "Tomber en panne takes être, démarrer takes avoir",
+          "body": "**Tomber en panne** (to break down) uses **être**, so the past form agrees with the vehicle: *la voiture est tombée en panne*, *le camion est tombé en panne*. The other driving verbs (*démarrer*, *rouler*, *doubler*, *klaxonner*) use **avoir** and never agree: *la voiture n'a pas démarré*. Verbs with **se** use être too: *nous nous sommes arrêtés*.",
+          "examples": [
+            {
+              "fr": "Hier, la moto est tombée en panne.",
+              "en": "Yesterday, the motorbike broke down."
+            },
+            {
+              "fr": "La voiture n'a pas démarré ce matin.",
+              "en": "The car didn't start this morning."
+            },
+            {
+              "fr": "Nous nous sommes arrêtés à l'aire de repos.",
+              "en": "We stopped at the rest area."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u24-l6-w1",
+          "fr": "la roue",
+          "en": "wheel",
+          "tip": "Une voiture a quatre roues."
+        },
+        {
+          "id": "u24-l6-w2",
+          "fr": "la roue de secours",
+          "en": "spare wheel",
+          "tip": "Secours = help, rescue."
+        },
+        {
+          "id": "u24-l6-w3",
+          "fr": "gonfler",
+          "en": "to pump up, to inflate",
+          "tip": "Gonfler les pneus = to pump up the tyres."
+        },
+        {
+          "id": "u24-l6-w4",
+          "fr": "démarrer",
+          "en": "to start (a car, an engine)",
+          "tip": "La voiture ne démarre pas = the car won't start."
+        },
+        {
+          "id": "u24-l6-w5",
+          "fr": "accélérer",
+          "en": "to speed up, to accelerate",
+          "tip": "Two accents: accélérer. J'accélère."
+        },
+        {
+          "id": "u24-l6-w6",
+          "fr": "reculer",
+          "en": "to reverse, to back up",
+          "tip": "Also to step back, for a person."
+        },
+        {
+          "id": "u24-l6-w7",
+          "fr": "doubler",
+          "en": "to overtake, to pass",
+          "tip": "Doubler un camion = to overtake a lorry."
+        },
+        {
+          "id": "u24-l6-w8",
+          "fr": "rouler",
+          "en": "to drive along, to go (of a vehicle)",
+          "tip": "On roule vite = we are going fast."
+        },
+        {
+          "id": "u24-l6-w9",
+          "fr": "klaxonner",
+          "en": "to honk, to hoot",
+          "tip": "Regular -er verb: il a klaxonné."
+        },
+        {
+          "id": "u24-l6-w10",
+          "fr": "tomber en panne",
+          "en": "to break down",
+          "tip": "Takes être: la voiture est tombée en panne."
+        },
+        {
+          "id": "u24-l6-w11",
+          "fr": "les phares",
+          "en": "headlights",
+          "tip": "One headlight: un phare. Also a lighthouse."
+        },
+        {
+          "id": "u24-l6-w12",
+          "fr": "le pare-brise",
+          "en": "windscreen, windshield",
+          "tip": "Parer = to protect, la brise = the breeze."
+        },
+        {
+          "id": "u24-l6-w13",
+          "fr": "les essuie-glaces",
+          "en": "windscreen wipers",
+          "tip": "One wiper: un essuie-glace."
+        },
+        {
+          "id": "u24-l6-w14",
+          "fr": "le péage",
+          "en": "toll (on a motorway)",
+          "tip": "Most French motorways have un péage."
+        },
+        {
+          "id": "u24-l6-w15",
+          "fr": "l'aire de repos",
+          "en": "rest area (on a motorway)",
+          "tip": "Feminine: une aire. Repos = rest."
+        },
+        {
+          "id": "u24-l6-w16",
+          "fr": "le virage",
+          "en": "bend, turn (in a road)",
+          "tip": "Attention, virage dangereux ! on road signs."
+        },
+        {
+          "id": "u24-l6-w17",
+          "fr": "le piéton",
+          "en": "pedestrian",
+          "tip": "Le passage piéton = the zebra crossing."
+        },
+        {
+          "id": "u24-l6-w18",
+          "fr": "le camion",
+          "en": "lorry, truck",
+          "tip": "Un camion de pompiers = a fire engine."
+        },
+        {
+          "id": "u24-l6-w19",
+          "fr": "la moto",
+          "en": "motorbike",
+          "tip": "Short for la motocyclette, so feminine."
+        },
+        {
+          "id": "u24-l6-w20",
+          "fr": "la dépanneuse",
+          "en": "tow truck, breakdown truck",
+          "tip": "From dépanner, to fix a breakdown (une panne)."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u24-l6-s1",
+          "fr": "Nous roulions quand la voiture est tombée en panne.",
+          "en": "We were driving along when the car broke down.",
+          "note": "u24-l6-n1"
+        },
+        {
+          "id": "u24-l6-s2",
+          "fr": "Soudain, un camion a klaxonné.",
+          "en": "Suddenly, a lorry honked.",
+          "note": "u24-l6-n1"
+        },
+        {
+          "id": "u24-l6-s3",
+          "fr": "Pendant que je reculais, un piéton est passé.",
+          "en": "While I was reversing, a pedestrian walked past.",
+          "note": "u24-l6-n1"
+        },
+        {
+          "id": "u24-l6-s4",
+          "fr": "Il pleuvait : j'ai allumé les phares et mis les essuie-glaces.",
+          "en": "It was raining: I turned on the headlights and the wipers.",
+          "note": "u24-l6-n1"
+        },
+        {
+          "id": "u24-l6-s5",
+          "fr": "Hier, la moto est tombée en panne.",
+          "en": "Yesterday, the motorbike broke down.",
+          "note": "u24-l6-n2"
+        },
+        {
+          "id": "u24-l6-s6",
+          "fr": "La voiture n'a pas démarré ce matin.",
+          "en": "The car didn't start this morning.",
+          "note": "u24-l6-n2"
+        },
+        {
+          "id": "u24-l6-s7",
+          "fr": "Nous nous sommes arrêtés à l'aire de repos.",
+          "en": "We stopped at the rest area.",
+          "note": "u24-l6-n2"
+        },
+        {
+          "id": "u24-l6-s8",
+          "fr": "Il ne faut pas doubler dans un virage.",
+          "en": "You mustn't overtake on a bend."
+        },
+        {
+          "id": "u24-l6-s9",
+          "fr": "Au péage, j'ai payé cinq euros.",
+          "en": "At the toll, I paid five euros."
+        },
+        {
+          "id": "u24-l6-s10",
+          "fr": "La dépanneuse est arrivée tout de suite.",
+          "en": "The tow truck arrived straight away."
+        },
+        {
+          "id": "u24-l6-s11",
+          "fr": "Au garage, j'ai gonflé les pneus.",
+          "en": "At the garage, I pumped up the tyres."
+        },
+        {
+          "id": "u24-l6-s12",
+          "fr": "Le pare-brise est sale.",
+          "en": "The windscreen is dirty."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u24-l6-g1",
+          "prompt": "Soudain, un camion ___ klaxonné.",
+          "en": "Suddenly, a lorry honked.",
+          "answer": "a",
+          "options": [
+            "a",
+            "est",
+            "ont"
+          ],
+          "why": "u24-l6-n2"
+        },
+        {
+          "id": "u24-l6-g2",
+          "prompt": "Hier, la moto est ___ en panne.",
+          "en": "Yesterday, the motorbike broke down.",
+          "answer": "tombée",
+          "options": [
+            "tombée",
+            "tombé",
+            "tomber"
+          ],
+          "why": "u24-l6-n2"
+        },
+        {
+          "id": "u24-l6-g3",
+          "prompt": "La voiture n'a pas ___ ce matin.",
+          "en": "The car didn't start this morning.",
+          "answer": "démarré",
+          "options": [
+            "démarré",
+            "démarrée",
+            "démarrer"
+          ],
+          "why": "u24-l6-n2"
+        },
+        {
+          "id": "u24-l6-g4",
+          "prompt": "Nous ___ quand la voiture est tombée en panne.",
+          "en": "We were driving along when the car broke down.",
+          "answer": "roulions",
+          "options": [
+            "roulions",
+            "roulaient",
+            "roulais"
+          ],
+          "why": "u24-l6-n1"
+        },
+        {
+          "id": "u24-l6-g5",
+          "prompt": "Pendant que je ___, un piéton est passé.",
+          "en": "While I was reversing, a pedestrian walked past.",
+          "answer": "reculais",
+          "options": [
+            "reculais",
+            "reculait",
+            "reculions"
+          ],
+          "why": "u24-l6-n1"
+        },
+        {
+          "id": "u24-l6-g6",
+          "prompt": "Nous nous sommes ___ à l'aire de repos.",
+          "en": "We stopped at the rest area.",
+          "answer": "arrêtés",
+          "options": [
+            "arrêtés",
+            "arrêter",
+            "arrêtez"
+          ],
+          "why": "u24-l6-n2"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u24-l6-r1",
+          "kind": "story",
+          "title": "A rainy drive to the sea",
+          "source": "Written for the course",
+          "intro": "Hugo and Léa drive to the seaside on a rainy Sunday. Notice the imparfait for the scene and the passé composé for what happens.",
+          "lines": [
+            {
+              "fr": "Dimanche, Hugo et Léa sont partis à la mer en voiture.",
+              "en": "On Sunday, Hugo and Léa set off for the sea by car."
+            },
+            {
+              "fr": "Hugo conduisait et Léa regardait la carte.",
+              "en": "Hugo was driving and Léa was looking at the map."
+            },
+            {
+              "fr": "Il pleuvait : Hugo a allumé les phares et mis les essuie-glaces.",
+              "en": "It was raining: Hugo turned on the headlights and the wipers."
+            },
+            {
+              "fr": "Au péage, il a payé huit euros.",
+              "en": "At the toll, he paid eight euros."
+            },
+            {
+              "fr": "Ils roulaient doucement quand, tout à coup, ils ont entendu un bruit bizarre.",
+              "en": "They were driving along slowly when, all of a sudden, they heard a strange noise."
+            },
+            {
+              "fr": "Hugo s'est arrêté à l'aire de repos.",
+              "en": "Hugo stopped at the rest area."
+            },
+            {
+              "fr": "Un pneu était crevé… et la roue de secours aussi !",
+              "en": "A tyre was flat… and so was the spare wheel!"
+            },
+            {
+              "fr": "Hugo a appelé le garage.",
+              "en": "Hugo called the garage."
+            },
+            {
+              "fr": "Pendant qu'ils attendaient la dépanneuse, un camion a klaxonné et Léa a sursauté.",
+              "en": "While they were waiting for the tow truck, a lorry honked and Léa jumped."
+            },
+            {
+              "fr": "La dépanneuse est arrivée une heure après.",
+              "en": "The tow truck arrived an hour later."
+            },
+            {
+              "fr": "Le soir, ils sont arrivés à la mer, mouillés mais contents.",
+              "en": "In the evening, they arrived at the sea, wet but happy."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why did Hugo turn on the headlights?",
+              "options": [
+                "It was raining",
+                "It was night",
+                "A lorry honked"
+              ],
+              "answer": "It was raining"
+            },
+            {
+              "q": "How much did Hugo pay at the toll?",
+              "options": [
+                "Eight euros",
+                "Five euros",
+                "Nothing"
+              ],
+              "answer": "Eight euros"
+            },
+            {
+              "q": "What was the problem with the car?",
+              "options": [
+                "A flat tyre and a flat spare wheel",
+                "It wouldn't start",
+                "The windscreen was broken"
+              ],
+              "answer": "A flat tyre and a flat spare wheel"
+            },
+            {
+              "q": "How were they when they reached the sea?",
+              "options": [
+                "Wet but happy",
+                "Dry and tired",
+                "Furious"
+              ],
+              "answer": "Wet but happy"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

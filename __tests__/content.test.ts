@@ -34,9 +34,10 @@ describe.each(UNITS.map((u) => [u.id, u] as [string, Unit]))('%s', (_, unit) => 
     expect(unit.id).toMatch(/^u\d{2,3}$/);
     expect(nonEmpty(unit.title) && nonEmpty(unit.summary)).toBe(true);
     expect(unit.canDo.length).toBeGreaterThanOrEqual(3);
-    // Units 0–35 have 4 lessons (5 once their "More words" top-up is in); units from 36 on have 5.
+    // Units 0–35 have 4 lessons, plus "More words" top-ups (lesson 5, and lesson 6 in units 19–34);
+    // units from 36 on have 5.
     expect(unit.lessons.length).toBeGreaterThanOrEqual(unit.number >= 36 ? 5 : 4);
-    expect(unit.lessons.length).toBeLessThanOrEqual(5);
+    expect(unit.lessons.length).toBeLessThanOrEqual(unit.number >= 36 ? 5 : 6);
   });
 
   it.each(unit.lessons.map((l) => [l.id, l]))('lesson %s is well formed', (_id, lesson) => {

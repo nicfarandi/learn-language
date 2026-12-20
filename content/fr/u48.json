@@ -315,8 +315,8 @@
           "body": "**Alors que** joins two clauses that contrast. It means *whereas* when you compare two people or places, and *while* when two things happen at the same time. **Tandis que** means the same and sounds a little more literary. Both need a subject and a verb after them. Do not mix them up with *alors*, which means *so* or *then*.",
           "examples": [
             {
-              "fr": "Léa habite en ville, alors que Hugo habite au village.",
-              "en": "Léa lives in town, whereas Hugo lives in the village."
+              "fr": "Plume habite en ville, alors que Capucine habite au village.",
+              "en": "Plume lives in town, whereas Capucine lives in the village."
             },
             {
               "fr": "Il fait beau à Paris, alors qu'il pleut ici.",
@@ -342,8 +342,8 @@
               "en": "The village is quiet; on the other hand, there are few buses."
             },
             {
-              "fr": "Hugo aime la campagne ; par contre, Léa préfère la ville.",
-              "en": "Hugo likes the countryside; on the other hand, Léa prefers the town."
+              "fr": "Capucine aime la campagne ; par contre, Plume préfère la ville.",
+              "en": "Capucine likes the countryside; on the other hand, Plume prefers the town."
             }
           ]
         },
@@ -353,8 +353,8 @@
           "body": "**Contrairement à** + a noun means *unlike*: it names the thing that is different. **À l'inverse** means *the other way round*, when a situation is reversed. **De son côté** means *for his or her part*, when you say what another person does. **D'un côté... de l'autre côté** means *on the one hand... on the other hand*.",
           "examples": [
             {
-              "fr": "Contrairement à Léa, Hugo aime la campagne.",
-              "en": "Unlike Léa, Hugo likes the countryside."
+              "fr": "Contrairement à Plume, Capucine aime la campagne.",
+              "en": "Unlike Plume, Capucine likes the countryside."
             },
             {
               "fr": "Hugo se lève tôt ; à l'inverse, Léa dort tard.",
@@ -444,8 +444,8 @@
       "sentences": [
         {
           "id": "u48-l2-s1",
-          "fr": "Léa habite en ville, alors que Hugo habite au village.",
-          "en": "Léa lives in town, whereas Hugo lives in the village.",
+          "fr": "Plume habite en ville, alors que Capucine habite au village.",
+          "en": "Plume lives in town, whereas Capucine lives in the village.",
           "note": "u48-l2-n1"
         },
         {
@@ -474,8 +474,8 @@
         },
         {
           "id": "u48-l2-s6",
-          "fr": "Contrairement à Léa, Hugo aime la campagne.",
-          "en": "Unlike Léa, Hugo likes the countryside.",
+          "fr": "Contrairement à Plume, Capucine aime la campagne.",
+          "en": "Unlike Plume, Capucine likes the countryside.",
           "note": "u48-l2-n3"
         },
         {
@@ -515,8 +515,8 @@
       "gaps": [
         {
           "id": "u48-l2-g1",
-          "prompt": "Léa habite en ville, ___ Hugo habite au village.",
-          "en": "Léa lives in town, whereas Hugo lives in the village.",
+          "prompt": "Plume habite en ville, ___ Capucine habite au village.",
+          "en": "Plume lives in town, whereas Capucine lives in the village.",
           "answer": "alors que",
           "options": [
             "alors que",
@@ -537,8 +537,8 @@
         },
         {
           "id": "u48-l2-g3",
-          "prompt": "___ Léa, Hugo aime la campagne.",
-          "en": "Unlike Léa, Hugo likes the countryside.",
+          "prompt": "___ Plume, Capucine aime la campagne.",
+          "en": "Unlike Plume, Capucine likes the countryside.",
           "answer": "Contrairement à",
           "options": [
             "Contrairement à",
@@ -1482,8 +1482,8 @@
         },
         {
           "id": "u48-l5-s6",
-          "fr": "Tout compte fait, faites la liste des avantages.",
-          "en": "All things considered, make a list of the pros.",
+          "fr": "D'abord, faites la liste des avantages.",
+          "en": "First, make a list of the pros.",
           "note": "u48-l5-n1"
         },
         {
@@ -1706,8 +1706,8 @@
             },
             {
               "who": "Olive",
-              "fr": "Tout compte fait, faites la liste des avantages et des inconvénients.",
-              "en": "All things considered, make a list of the pros and cons."
+              "fr": "D'abord, faites la liste des avantages et des inconvénients.",
+              "en": "First, make a list of the pros and cons."
             },
             {
               "who": "Léa",

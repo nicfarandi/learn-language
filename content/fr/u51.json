@@ -1307,8 +1307,8 @@
           "body": "**Emménager** means to move into a new home. Once you have moved, you **s'inscrire** (register) at the town hall, to get on the **liste électorale** (electoral roll) and vote. The **inscription** (registration) is free. Documents about births and marriages come from the **état civil** office, such as the **acte de naissance** (birth certificate).",
           "examples": [
             {
-              "fr": "Hugo a emménagé rue des Lilas en mars.",
-              "en": "Hugo moved into rue des Lilas in March."
+              "fr": "Hugo a emménagé rue des Lilas la semaine dernière.",
+              "en": "Hugo moved into rue des Lilas last week."
             },
             {
               "fr": "Je veux m'inscrire sur la liste électorale.",
@@ -1417,8 +1417,8 @@
       "sentences": [
         {
           "id": "u51-l5-s1",
-          "fr": "Hugo a emménagé rue des Lilas en mars.",
-          "en": "Hugo moved into rue des Lilas in March.",
+          "fr": "Hugo a emménagé rue des Lilas la semaine dernière.",
+          "en": "Hugo moved into rue des Lilas last week.",
           "note": "u51-l5-n1"
         },
         {
@@ -1476,8 +1476,8 @@
       "gaps": [
         {
           "id": "u51-l5-g1",
-          "prompt": "Hugo a ___ rue des Lilas en mars.",
-          "en": "Hugo moved into rue des Lilas in March.",
+          "prompt": "Hugo a ___ rue des Lilas la semaine dernière.",
+          "en": "Hugo moved into rue des Lilas last week.",
           "answer": "emménagé",
           "options": [
             "emménagé",
@@ -1681,8 +1681,8 @@
             },
             {
               "who": "Monsieur Roux",
-              "fr": "Non, elle est courte ce matin. Bienvenue dans la ville, monsieur !",
-              "en": "No, it is short this morning. Welcome to the town, sir!"
+              "fr": "Oui, mais elle est courte ce matin. Bienvenue dans la ville, monsieur !",
+              "en": "Yes, but it is short this morning. Welcome to the town, sir!"
             },
             {
               "who": "Hugo",

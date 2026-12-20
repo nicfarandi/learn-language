@@ -1244,6 +1244,355 @@
           ]
         }
       ]
+    },
+    {
+      "id": "u28-l6",
+      "title": "More words: landscape and geography",
+      "goal": "Describe a landscape with words such as le fleuve, le sommet and la grotte, and say where places are on the map.",
+      "notes": [
+        {
+          "id": "u28-l6-n1",
+          "title": "The highest, the longest: the superlative after the noun",
+          "body": "Most describing words come **after** the noun, and so does their superlative: **la montagne la plus haute** (the highest mountain), **le fleuve le plus long** (the longest river). Use **le, la** or **les** twice, and make the adjective agree. To compare two places, use **plus… que**: *la Bretagne est plus plate que les Alpes*.",
+          "examples": [
+            {
+              "fr": "Le mont Blanc est la montagne la plus haute de France.",
+              "en": "Mont Blanc is the highest mountain in France."
+            },
+            {
+              "fr": "La Loire est le fleuve le plus long de France.",
+              "en": "The Loire is the longest river in France."
+            },
+            {
+              "fr": "Ce lac est plus profond que la rivière.",
+              "en": "This lake is deeper than the river."
+            }
+          ]
+        },
+        {
+          "id": "u28-l6-n2",
+          "title": "North, south, east, west",
+          "body": "Inside a country or region, say **dans le nord**, **dans le sud**: *Marseille est dans le sud de la France*. Outside it, next to it, say **au nord de**, **au sud de**: *Lille est au nord de Paris*. With **est** and **ouest**, *le* becomes **l'**: *à l'est*, *dans l'ouest*. The **t** of *est* and *ouest* is pronounced.",
+          "examples": [
+            {
+              "fr": "Marseille est dans le sud de la France.",
+              "en": "Marseille is in the south of France."
+            },
+            {
+              "fr": "Lille est au nord de Paris.",
+              "en": "Lille is north of Paris."
+            },
+            {
+              "fr": "Le soleil se lève à l'est.",
+              "en": "The sun rises in the east."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u28-l6-w1",
+          "fr": "le fleuve",
+          "en": "river (flowing into the sea)",
+          "tip": "La Seine et la Loire sont des fleuves; a small river is une rivière."
+        },
+        {
+          "id": "u28-l6-w2",
+          "fr": "la grotte",
+          "en": "cave",
+          "tip": "Une grotte sombre = a dark cave."
+        },
+        {
+          "id": "u28-l6-w3",
+          "fr": "le volcan",
+          "en": "volcano",
+          "tip": "Auvergne, in the centre of France, has old volcanoes."
+        },
+        {
+          "id": "u28-l6-w4",
+          "fr": "la plaine",
+          "en": "plain",
+          "tip": "Flat land, often with fields."
+        },
+        {
+          "id": "u28-l6-w5",
+          "fr": "le sommet",
+          "en": "summit, top",
+          "tip": "Le sommet de la montagne = the top of the mountain."
+        },
+        {
+          "id": "u28-l6-w6",
+          "fr": "la pente",
+          "en": "slope",
+          "tip": "Une pente raide = a steep slope."
+        },
+        {
+          "id": "u28-l6-w7",
+          "fr": "le port",
+          "en": "harbour, port",
+          "tip": "Not la porte (door)!"
+        },
+        {
+          "id": "u28-l6-w8",
+          "fr": "le nord",
+          "en": "north",
+          "tip": "Le nord de la France = the north of France."
+        },
+        {
+          "id": "u28-l6-w9",
+          "fr": "le sud",
+          "en": "south",
+          "tip": "Say the d: suud."
+        },
+        {
+          "id": "u28-l6-w10",
+          "fr": "l'est",
+          "en": "east",
+          "tip": "Say the t: est. Not the verb est (is)."
+        },
+        {
+          "id": "u28-l6-w11",
+          "fr": "l'ouest",
+          "en": "west",
+          "tip": "Say the t: west."
+        },
+        {
+          "id": "u28-l6-w12",
+          "fr": "la région",
+          "en": "region",
+          "tip": "France has thirteen regions on the mainland."
+        },
+        {
+          "id": "u28-l6-w13",
+          "fr": "la cascade",
+          "en": "waterfall",
+          "tip": "Same word as in English."
+        },
+        {
+          "id": "u28-l6-w14",
+          "fr": "l'océan",
+          "en": "ocean",
+          "tip": "Masculine: l'océan Atlantique."
+        },
+        {
+          "id": "u28-l6-w15",
+          "fr": "le glacier",
+          "en": "glacier",
+          "tip": "There are glaciers in the Alps."
+        },
+        {
+          "id": "u28-l6-w16",
+          "fr": "sauvage",
+          "en": "wild",
+          "tip": "Same form for masculine and feminine: une côte sauvage."
+        },
+        {
+          "id": "u28-l6-w17",
+          "fr": "profond(e)",
+          "en": "deep",
+          "tip": "Un lac profond, une rivière profonde."
+        },
+        {
+          "id": "u28-l6-w18",
+          "fr": "haut(e)",
+          "en": "high, tall",
+          "tip": "The h is not sounded, but don't link: le / haut, not l'haut."
+        },
+        {
+          "id": "u28-l6-w19",
+          "fr": "plat(e)",
+          "en": "flat",
+          "tip": "Un pays plat = a flat country."
+        },
+        {
+          "id": "u28-l6-w20",
+          "fr": "le climat",
+          "en": "climate",
+          "tip": "Un climat doux = a mild climate."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u28-l6-s1",
+          "fr": "Voici la montagne la plus haute de France.",
+          "en": "Here is the highest mountain in France.",
+          "note": "u28-l6-n1"
+        },
+        {
+          "id": "u28-l6-s2",
+          "fr": "La Loire est le fleuve le plus long de France.",
+          "en": "The Loire is the longest river in France.",
+          "note": "u28-l6-n1"
+        },
+        {
+          "id": "u28-l6-s3",
+          "fr": "La Bretagne est plus plate que les Alpes.",
+          "en": "Brittany is flatter than the Alps.",
+          "note": "u28-l6-n1"
+        },
+        {
+          "id": "u28-l6-s4",
+          "fr": "Ce lac est plus profond que la rivière.",
+          "en": "This lake is deeper than the river.",
+          "note": "u28-l6-n1"
+        },
+        {
+          "id": "u28-l6-s5",
+          "fr": "Marseille est dans le sud de la France.",
+          "en": "Marseille is in the south of France.",
+          "note": "u28-l6-n2"
+        },
+        {
+          "id": "u28-l6-s6",
+          "fr": "Lille est au nord de Paris.",
+          "en": "Lille is north of Paris.",
+          "note": "u28-l6-n2"
+        },
+        {
+          "id": "u28-l6-s7",
+          "fr": "L'océan Atlantique est à l'ouest de la France.",
+          "en": "The Atlantic Ocean is to the west of France.",
+          "note": "u28-l6-n2"
+        },
+        {
+          "id": "u28-l6-s8",
+          "fr": "Il y a une grotte derrière la cascade.",
+          "en": "There's a cave behind the waterfall."
+        },
+        {
+          "id": "u28-l6-s9",
+          "fr": "La pente est difficile, mais le sommet est tout près.",
+          "en": "The slope is hard, but the top is very close."
+        },
+        {
+          "id": "u28-l6-s10",
+          "fr": "Les bateaux sont au port.",
+          "en": "The boats are in the harbour."
+        },
+        {
+          "id": "u28-l6-s11",
+          "fr": "En Auvergne, il y a de vieux volcans.",
+          "en": "In Auvergne, there are old volcanoes."
+        },
+        {
+          "id": "u28-l6-s12",
+          "fr": "Cette région a un climat très doux.",
+          "en": "This region has a very mild climate."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u28-l6-g1",
+          "prompt": "Le mont Blanc est la montagne la plus ___ de France.",
+          "en": "Mont Blanc is the highest mountain in France.",
+          "answer": "haute",
+          "options": [
+            "haute",
+            "haut",
+            "hautes"
+          ],
+          "why": "u28-l6-n1"
+        },
+        {
+          "id": "u28-l6-g2",
+          "prompt": "La Loire est le fleuve le plus ___ de France.",
+          "en": "The Loire is the longest river in France.",
+          "answer": "long",
+          "options": [
+            "long",
+            "longue",
+            "longs"
+          ],
+          "why": "u28-l6-n1"
+        },
+        {
+          "id": "u28-l6-g3",
+          "prompt": "La Bretagne est ___ plate que les Alpes.",
+          "en": "Brittany is flatter than the Alps.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "le plus",
+            "très"
+          ],
+          "why": "u28-l6-n1"
+        },
+        {
+          "id": "u28-l6-g4",
+          "prompt": "Ce lac est plus ___ que la rivière.",
+          "en": "This lake is deeper than the river.",
+          "answer": "profond",
+          "options": [
+            "profond",
+            "profonde",
+            "profonds"
+          ],
+          "why": "u28-l6-n1"
+        },
+        {
+          "id": "u28-l6-g5",
+          "prompt": "Marseille est dans ___ sud de la France.",
+          "en": "Marseille is in the south of France.",
+          "answer": "le",
+          "options": [
+            "le",
+            "la",
+            "les"
+          ],
+          "why": "u28-l6-n2"
+        },
+        {
+          "id": "u28-l6-g6",
+          "prompt": "Lille est ___ nord de Paris.",
+          "en": "Lille is north of Paris.",
+          "answer": "au",
+          "options": [
+            "au",
+            "à",
+            "en"
+          ],
+          "why": "u28-l6-n2"
+        },
+        {
+          "id": "u28-l6-g7",
+          "prompt": "Brest est dans l'ouest ___ la France.",
+          "en": "Brest is in the west of France.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "en"
+          ],
+          "why": "u28-l6-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u28-l6-v1",
+          "kind": "bars",
+          "title": "Les grands fleuves de France",
+          "unit": "km",
+          "caption": "Real lengths, rounded. The Rhône starts in Switzerland: only about 545 km of it is in France.",
+          "items": [
+            {
+              "label": "La Loire",
+              "value": 1000
+            },
+            {
+              "label": "Le Rhône",
+              "value": 810
+            },
+            {
+              "label": "La Seine",
+              "value": 780
+            },
+            {
+              "label": "La Garonne",
+              "value": 530
+            }
+          ]
+        }
+      ]
     }
   ]
 }

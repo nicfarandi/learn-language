@@ -1,0 +1,2237 @@
+{
+  "id": "u54",
+  "number": 54,
+  "title": "Health, travel, rights",
+  "summary": "Explain a health or travel problem, ask for a solution and insist politely when the first answer is no. Learn your rights as a consumer, then read the first verse of Le temps des cerises and discover the Paris Commune.",
+  "canDo": [
+    "I can tell a doctor what is wrong, where it hurts, since when and whether it is getting worse.",
+    "I can explain a travel problem, such as a cancelled flight, and ask what the company can offer.",
+    "I can insist politely but firmly when the first answer is no, and ask for an answer in writing.",
+    "I can say what I am entitled to when a product is faulty or when I send back an online purchase."
+  ],
+  "lessons": [
+    {
+      "id": "u54-l1",
+      "title": "Explaining a problem",
+      "goal": "I can tell a doctor what is wrong, where it hurts, since when and whether it is getting worse.",
+      "notes": [
+        {
+          "id": "u54-l1-n1",
+          "title": "Where it hurts and since when",
+          "body": "Say where it hurts with **avoir mal à** (*au*, *à la*, *aux*), then say since when. French uses the **present** with **depuis** and **ça fait… que**, because the problem is still going on: *j'ai mal depuis lundi* = I've had pain since Monday. Use the passé composé only for the moment it started: *ça a commencé samedi*.",
+          "examples": [
+            {
+              "fr": "J'ai mal au dos depuis trois jours.",
+              "en": "My back has been hurting for three days."
+            },
+            {
+              "fr": "Ça fait une semaine que je tousse.",
+              "en": "I've been coughing for a week."
+            },
+            {
+              "fr": "Ça a commencé samedi, après le match.",
+              "en": "It started on Saturday, after the match."
+            }
+          ]
+        },
+        {
+          "id": "u54-l1-n2",
+          "title": "How it feels and how it changes",
+          "body": "Say when it hurts with **ça me fait mal quand…** (it hurts when…). Then say how it is changing: **ça s'aggrave** (it's getting worse), **c'est de pire en pire** (worse and worse) or **ça va mieux** (it's better). Add what you have already tried: *j'ai pris du sirop, mais…*",
+          "examples": [
+            {
+              "fr": "Ça me fait mal quand je marche.",
+              "en": "It hurts when I walk."
+            },
+            {
+              "fr": "La douleur s'aggrave la nuit.",
+              "en": "The pain gets worse at night."
+            },
+            {
+              "fr": "J'ai pris des comprimés, mais c'est de pire en pire.",
+              "en": "I took some tablets, but it's getting worse and worse."
+            }
+          ]
+        },
+        {
+          "id": "u54-l1-n3",
+          "title": "Hurting a part of your body",
+          "body": "To say you hurt a part of your body, use a reflexive verb + **le / la / les** + the body part, not *mon / ma*: **je me suis foulé la cheville** (I sprained my ankle). The past participle does **not** agree here, because the body part comes after the verb: *elle s'est foulé la cheville*.",
+          "examples": [
+            {
+              "fr": "Je me suis foulé la cheville au foot.",
+              "en": "I sprained my ankle playing football."
+            },
+            {
+              "fr": "Elle s'est coupé le doigt en cuisinant.",
+              "en": "She cut her finger while cooking."
+            },
+            {
+              "fr": "Il s'est cassé le bras au ski.",
+              "en": "He broke his arm skiing."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u54-l1-w1",
+          "fr": "le symptôme",
+          "en": "symptom",
+          "tip": "The p is pronounced. Quels sont vos symptômes ? What are your symptoms?"
+        },
+        {
+          "id": "u54-l1-w2",
+          "fr": "avoir des vertiges",
+          "en": "to feel dizzy",
+          "tip": "J'ai des vertiges quand je me lève. I feel dizzy when I stand up."
+        },
+        {
+          "id": "u54-l1-w3",
+          "fr": "avoir la nausée",
+          "en": "to feel sick (nauseous)",
+          "tip": "J'ai la nausée en voiture. I feel sick in the car."
+        },
+        {
+          "id": "u54-l1-w4",
+          "fr": "enflé(e)",
+          "en": "swollen",
+          "tip": "Ma cheville est enflée. My ankle is swollen."
+        },
+        {
+          "id": "u54-l1-w5",
+          "fr": "se fouler",
+          "en": "to sprain",
+          "tip": "Je me suis foulé le poignet. I sprained my wrist."
+        },
+        {
+          "id": "u54-l1-w6",
+          "fr": "saigner",
+          "en": "to bleed",
+          "tip": "Mon nez saigne. My nose is bleeding."
+        },
+        {
+          "id": "u54-l1-w7",
+          "fr": "s'aggraver",
+          "en": "to get worse",
+          "tip": "The opposite is s'améliorer, to get better."
+        },
+        {
+          "id": "u54-l1-w8",
+          "fr": "le traitement",
+          "en": "treatment",
+          "tip": "Un traitement de dix jours: a ten-day treatment."
+        },
+        {
+          "id": "u54-l1-w9",
+          "fr": "un effet secondaire",
+          "en": "side effect",
+          "tip": "Plural: des effets secondaires."
+        },
+        {
+          "id": "u54-l1-w10",
+          "fr": "le généraliste",
+          "en": "GP, family doctor",
+          "tip": "Une généraliste for a woman. Everyone in France picks one as their médecin traitant."
+        },
+        {
+          "id": "u54-l1-w11",
+          "fr": "un arrêt maladie",
+          "en": "sick note",
+          "tip": "Être en arrêt maladie: to be off sick."
+        },
+        {
+          "id": "u54-l1-w12",
+          "fr": "la carte Vitale",
+          "en": "French health insurance card",
+          "tip": "A chip card: show it at the doctor's and at the pharmacy."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u54-l1-s1",
+          "fr": "J'ai mal au dos depuis trois jours.",
+          "en": "My back has been hurting for three days.",
+          "note": "u54-l1-n1"
+        },
+        {
+          "id": "u54-l1-s2",
+          "fr": "Ça fait une semaine que je tousse la nuit.",
+          "en": "I've been coughing at night for a week.",
+          "note": "u54-l1-n1"
+        },
+        {
+          "id": "u54-l1-s3",
+          "fr": "Ça a commencé lundi, après le match de foot.",
+          "en": "It started on Monday, after the football match.",
+          "note": "u54-l1-n1"
+        },
+        {
+          "id": "u54-l1-s4",
+          "fr": "Ça me fait mal quand je monte l'escalier.",
+          "en": "It hurts when I go up the stairs.",
+          "note": "u54-l1-n2"
+        },
+        {
+          "id": "u54-l1-s5",
+          "fr": "Ma cheville est toujours enflée et la douleur s'aggrave.",
+          "en": "My ankle is still swollen and the pain is getting worse.",
+          "note": "u54-l1-n2"
+        },
+        {
+          "id": "u54-l1-s6",
+          "fr": "Docteur, j'ai des vertiges quand je me lève trop vite.",
+          "en": "Doctor, I feel dizzy when I stand up too fast.",
+          "note": "u54-l1-n2"
+        },
+        {
+          "id": "u54-l1-s7",
+          "fr": "Il s'est foulé la cheville en jouant au tennis.",
+          "en": "He sprained his ankle playing tennis.",
+          "note": "u54-l1-n3"
+        },
+        {
+          "id": "u54-l1-s8",
+          "fr": "Quels sont vos symptômes exactement ?",
+          "en": "What are your symptoms exactly?"
+        },
+        {
+          "id": "u54-l1-s9",
+          "fr": "Ce traitement peut avoir des effets secondaires, comme la nausée.",
+          "en": "This treatment can have side effects, such as nausea."
+        },
+        {
+          "id": "u54-l1-s10",
+          "fr": "Ma généraliste m'a fait un arrêt maladie de trois jours.",
+          "en": "My GP gave me a three-day sick note."
+        },
+        {
+          "id": "u54-l1-s11",
+          "fr": "N'oubliez pas votre carte Vitale à la pharmacie.",
+          "en": "Don't forget your health card at the pharmacy."
+        },
+        {
+          "id": "u54-l1-s12",
+          "fr": "Mon doigt saigne : tu as un pansement ?",
+          "en": "My finger is bleeding: have you got a plaster?"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u54-l1-g1",
+          "prompt": "J'ai mal à la tête ___ deux jours.",
+          "en": "I've had a headache for two days.",
+          "answer": "depuis",
+          "options": [
+            "depuis",
+            "il y a",
+            "dans"
+          ],
+          "why": "u54-l1-n1"
+        },
+        {
+          "id": "u54-l1-g2",
+          "prompt": "Ça fait une semaine ___ je tousse.",
+          "en": "I've been coughing for a week.",
+          "answer": "que",
+          "options": [
+            "que",
+            "depuis",
+            "quand"
+          ],
+          "why": "u54-l1-n1"
+        },
+        {
+          "id": "u54-l1-g3",
+          "prompt": "Ça ___ fait mal quand je marche.",
+          "en": "It hurts when I walk.",
+          "answer": "me",
+          "options": [
+            "me",
+            "moi",
+            "je"
+          ],
+          "why": "u54-l1-n2"
+        },
+        {
+          "id": "u54-l1-g4",
+          "prompt": "Ma cheville est ___ depuis samedi.",
+          "en": "My ankle has been swollen since Saturday.",
+          "answer": "enflée",
+          "options": [
+            "enflée",
+            "enflé",
+            "enflées"
+          ],
+          "why": "u54-l1-n2"
+        },
+        {
+          "id": "u54-l1-g5",
+          "prompt": "Elle s'est ___ la cheville au ski.",
+          "en": "She sprained her ankle skiing.",
+          "answer": "foulé",
+          "options": [
+            "foulé",
+            "foulée",
+            "fouler"
+          ],
+          "why": "u54-l1-n3"
+        },
+        {
+          "id": "u54-l1-g6",
+          "prompt": "La douleur ___ depuis ce matin.",
+          "en": "The pain has been getting worse since this morning.",
+          "answer": "s'aggrave",
+          "options": [
+            "s'aggrave",
+            "aggrave",
+            "s'aggraver"
+          ],
+          "why": "u54-l1-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u54-l1-v1",
+          "kind": "table",
+          "title": "The doctor's questions",
+          "caption": "Answer these five questions and the doctor has the whole story.",
+          "head": [
+            "Le médecin demande…",
+            "Vous répondez…"
+          ],
+          "rows": [
+            [
+              "Qu'est-ce qui ne va pas ?",
+              "J'ai mal au genou."
+            ],
+            [
+              "Depuis quand ?",
+              "Depuis samedi. / Ça fait trois jours."
+            ],
+            [
+              "Ça vous fait mal quand ?",
+              "Quand je marche ou quand je monte l'escalier."
+            ],
+            [
+              "Ça va mieux ou ça s'aggrave ?",
+              "C'est de pire en pire."
+            ],
+            [
+              "Vous avez pris quelque chose ?",
+              "Oui, du sirop, mais ça n'a rien changé."
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u54-l1-r1",
+          "kind": "dialogue",
+          "title": "Chez le généraliste",
+          "source": "Written for the course",
+          "intro": "Hugo hurt his ankle at football on Saturday. On Tuesday he goes to see his GP, Docteur Martin.",
+          "lines": [
+            {
+              "who": "Docteur Martin",
+              "fr": "Bonjour. Asseyez-vous. Qu'est-ce qui vous amène ?",
+              "en": "Hello. Sit down. What brings you here?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je me suis foulé la cheville samedi, en jouant au foot.",
+              "en": "I sprained my ankle on Saturday, playing football."
+            },
+            {
+              "who": "Docteur Martin",
+              "fr": "Je vois. Et depuis, comment ça va ?",
+              "en": "I see. And how has it been since then?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Elle est toujours enflée, et ça me fait mal quand je marche.",
+              "en": "It's still swollen, and it hurts when I walk."
+            },
+            {
+              "who": "Docteur Martin",
+              "fr": "Montrez-moi votre cheville… Oui, elle est bien enflée.",
+              "en": "Show me your ankle… Yes, it really is swollen."
+            },
+            {
+              "who": "Docteur Martin",
+              "fr": "Ça s'aggrave, ou ça va un peu mieux ?",
+              "en": "Is it getting worse, or is it a bit better?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "C'est de pire en pire, surtout le soir.",
+              "en": "It's getting worse and worse, especially in the evening."
+            },
+            {
+              "who": "Docteur Martin",
+              "fr": "Vous avez d'autres symptômes ? Des vertiges, de la fièvre ?",
+              "en": "Do you have any other symptoms? Dizziness, a fever?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Non, rien. Mais je dors mal, à cause de la douleur.",
+              "en": "No, nothing. But I sleep badly because of the pain."
+            },
+            {
+              "who": "Docteur Martin",
+              "fr": "Vous avez pris quelque chose pour la douleur ?",
+              "en": "Have you taken anything for the pain?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui, du paracétamol, mais ça n'a rien changé.",
+              "en": "Yes, some paracetamol, but it didn't make any difference."
+            },
+            {
+              "who": "Docteur Martin",
+              "fr": "Bon, ce n'est pas grave. Je vous donne un traitement pour dix jours.",
+              "en": "Well, it's not serious. I'm giving you a ten-day treatment."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Il y a des effets secondaires ?",
+              "en": "Are there any side effects?"
+            },
+            {
+              "who": "Docteur Martin",
+              "fr": "Parfois, un peu de nausée. Prenez les comprimés pendant le repas.",
+              "en": "Sometimes a little nausea. Take the tablets with your meal."
+            },
+            {
+              "who": "Hugo",
+              "fr": "D'accord. Et pour le travail ?",
+              "en": "All right. And what about work?"
+            },
+            {
+              "who": "Docteur Martin",
+              "fr": "Je vous fais un arrêt maladie de cinq jours. Vous avez votre carte Vitale ?",
+              "en": "I'll give you a five-day sick note. Have you got your health card?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui, la voici. Merci, docteur.",
+              "en": "Yes, here it is. Thank you, doctor."
+            }
+          ],
+          "questions": [
+            {
+              "q": "When and how did Hugo hurt his ankle?",
+              "options": [
+                "On Saturday, playing football",
+                "On Monday, at work",
+                "Yesterday, skiing"
+              ],
+              "answer": "On Saturday, playing football"
+            },
+            {
+              "q": "What other problem does Hugo have?",
+              "options": [
+                "He sleeps badly because of the pain",
+                "He has a fever",
+                "He feels dizzy"
+              ],
+              "answer": "He sleeps badly because of the pain"
+            },
+            {
+              "q": "What side effect can the treatment have?",
+              "options": [
+                "A little nausea",
+                "Dizziness",
+                "A headache"
+              ],
+              "answer": "A little nausea"
+            },
+            {
+              "q": "How long is his sick note?",
+              "options": [
+                "Five days",
+                "Ten days",
+                "Three days"
+              ],
+              "answer": "Five days"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u54-l2",
+      "title": "Asking for a solution",
+      "goal": "I can explain a travel problem and ask politely what can be done about it.",
+      "notes": [
+        {
+          "id": "u54-l2-n1",
+          "title": "Saying what went wrong",
+          "body": "Explain a travel problem in the **passé composé**. The passive is handy here, because you often don't know who did it: **mon vol a été annulé** (my flight has been cancelled). Use **être bloqué(e)** for being stuck somewhere.",
+          "examples": [
+            {
+              "fr": "Notre vol a été annulé à la dernière minute.",
+              "en": "Our flight was cancelled at the last minute."
+            },
+            {
+              "fr": "J'ai raté ma correspondance à cause du retard.",
+              "en": "I missed my connection because of the delay."
+            },
+            {
+              "fr": "Nous sommes bloqués à l'aéroport depuis ce matin.",
+              "en": "We've been stuck at the airport since this morning."
+            }
+          ]
+        },
+        {
+          "id": "u54-l2-n2",
+          "title": "Asking for a solution politely",
+          "body": "Ask open questions, so the other person has to offer something: **qu'est-ce que vous pouvez me proposer ?** (what can you offer me?) or **quelle est la solution ?** Ask for something precise with the conditional: **serait-il possible de** + infinitive (would it be possible to…), **est-ce que je pourrais** + infinitive. To check a fact, say **je voudrais savoir si…** (I'd like to know if…).",
+          "examples": [
+            {
+              "fr": "Qu'est-ce que vous pouvez nous proposer ?",
+              "en": "What can you offer us?"
+            },
+            {
+              "fr": "Serait-il possible de prendre le prochain train ?",
+              "en": "Would it be possible to take the next train?"
+            },
+            {
+              "fr": "Je voudrais savoir si l'hôtel est pris en charge.",
+              "en": "I'd like to know if the hotel is paid for."
+            }
+          ]
+        },
+        {
+          "id": "u54-l2-n3",
+          "title": "Who pays? Prendre en charge, à vos frais",
+          "body": "**Prendre en charge** means *to cover the cost of*: *la compagnie prend en charge l'hôtel*. **Les frais** are costs and are always plural: **à vos frais** means at your own expense, **sans frais** means free of charge. **Rembourser** (to refund) and **remplacer** (to replace) are the words you hope to hear.",
+          "examples": [
+            {
+              "fr": "La compagnie prend en charge vos repas.",
+              "en": "The airline covers your meals."
+            },
+            {
+              "fr": "Le taxi est à vos frais, je suis désolé.",
+              "en": "The taxi is at your own expense, I'm sorry."
+            },
+            {
+              "fr": "Ils vont remplacer mon billet sans frais.",
+              "en": "They're going to replace my ticket free of charge."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u54-l2-w1",
+          "fr": "la solution",
+          "en": "solution",
+          "tip": "Il doit y avoir une solution ! There must be a solution!"
+        },
+        {
+          "id": "u54-l2-w2",
+          "fr": "un imprévu",
+          "en": "something unexpected",
+          "tip": "Un imprévu, ça arrive: unexpected things happen."
+        },
+        {
+          "id": "u54-l2-w3",
+          "fr": "la compagnie aérienne",
+          "en": "airline",
+          "tip": "Aérienne comes from l'air."
+        },
+        {
+          "id": "u54-l2-w4",
+          "fr": "être bloqué(e)",
+          "en": "to be stuck",
+          "tip": "Nous sommes bloqués à la gare. We're stuck at the station."
+        },
+        {
+          "id": "u54-l2-w5",
+          "fr": "le comptoir",
+          "en": "desk, counter",
+          "tip": "Allez au comptoir de la compagnie. Go to the airline's desk."
+        },
+        {
+          "id": "u54-l2-w6",
+          "fr": "prendre en charge",
+          "en": "to cover (the cost of)",
+          "tip": "L'hôtel est pris en charge: the hotel is paid for."
+        },
+        {
+          "id": "u54-l2-w7",
+          "fr": "l'hébergement",
+          "en": "accommodation",
+          "tip": "The h is silent: l'hébergement."
+        },
+        {
+          "id": "u54-l2-w8",
+          "fr": "le dédommagement",
+          "en": "compensation",
+          "tip": "Dédommager: to compensate."
+        },
+        {
+          "id": "u54-l2-w9",
+          "fr": "les frais",
+          "en": "costs, expenses",
+          "tip": "Always plural, and not the same as frais (fresh). À vos frais: at your expense."
+        },
+        {
+          "id": "u54-l2-w10",
+          "fr": "remplacer",
+          "en": "to replace",
+          "tip": "Remplacer un billet: to replace a ticket."
+        },
+        {
+          "id": "u54-l2-w11",
+          "fr": "en attendant",
+          "en": "in the meantime",
+          "tip": "En attendant, prenez un café. In the meantime, have a coffee."
+        },
+        {
+          "id": "u54-l2-w12",
+          "fr": "la navette",
+          "en": "shuttle bus",
+          "tip": "Une navette gratuite: a free shuttle."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u54-l2-s1",
+          "fr": "Notre vol a été annulé à la dernière minute.",
+          "en": "Our flight was cancelled at the last minute.",
+          "note": "u54-l2-n1"
+        },
+        {
+          "id": "u54-l2-s2",
+          "fr": "J'ai raté ma correspondance à cause du retard du train.",
+          "en": "I missed my connection because the train was late.",
+          "note": "u54-l2-n1"
+        },
+        {
+          "id": "u54-l2-s3",
+          "fr": "Nous sommes bloqués à l'aéroport depuis six heures.",
+          "en": "We've been stuck at the airport for six hours.",
+          "note": "u54-l2-n1"
+        },
+        {
+          "id": "u54-l2-s4",
+          "fr": "Qu'est-ce que vous pouvez me proposer ?",
+          "en": "What can you offer me?",
+          "note": "u54-l2-n2"
+        },
+        {
+          "id": "u54-l2-s5",
+          "fr": "Serait-il possible de partir par le prochain vol ?",
+          "en": "Would it be possible to leave on the next flight?",
+          "note": "u54-l2-n2"
+        },
+        {
+          "id": "u54-l2-s6",
+          "fr": "Je voudrais savoir si l'hébergement est pris en charge.",
+          "en": "I'd like to know if the accommodation is paid for.",
+          "note": "u54-l2-n2"
+        },
+        {
+          "id": "u54-l2-s7",
+          "fr": "La compagnie aérienne prend en charge vos repas et votre hôtel.",
+          "en": "The airline covers your meals and your hotel.",
+          "note": "u54-l2-n3"
+        },
+        {
+          "id": "u54-l2-s8",
+          "fr": "Le taxi est à vos frais, je suis désolée.",
+          "en": "The taxi is at your own expense, I'm sorry.",
+          "note": "u54-l2-n3"
+        },
+        {
+          "id": "u54-l2-s9",
+          "fr": "Ils ont remplacé mon billet sans frais.",
+          "en": "They replaced my ticket free of charge.",
+          "note": "u54-l2-n3"
+        },
+        {
+          "id": "u54-l2-s10",
+          "fr": "En attendant, une navette vous emmène à l'hôtel.",
+          "en": "In the meantime, a shuttle takes you to the hotel."
+        },
+        {
+          "id": "u54-l2-s11",
+          "fr": "Allez au comptoir de la compagnie, à côté de la porte 12.",
+          "en": "Go to the airline's desk, next to gate 12."
+        },
+        {
+          "id": "u54-l2-s12",
+          "fr": "Avec plus de trois heures de retard, la compagnie vous doit un dédommagement.",
+          "en": "With a delay of more than three hours, the airline owes you compensation."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u54-l2-g1",
+          "prompt": "Mon vol a été ___ ce matin.",
+          "en": "My flight was cancelled this morning.",
+          "answer": "annulé",
+          "options": [
+            "annulé",
+            "annuler",
+            "annulée"
+          ],
+          "why": "u54-l2-n1"
+        },
+        {
+          "id": "u54-l2-g2",
+          "prompt": "Nous sommes ___ à la gare depuis midi.",
+          "en": "We've been stuck at the station since noon.",
+          "answer": "bloqués",
+          "options": [
+            "bloqués",
+            "bloqué",
+            "bloquer"
+          ],
+          "why": "u54-l2-n1"
+        },
+        {
+          "id": "u54-l2-g3",
+          "prompt": "Qu'est-ce que vous pouvez me ___ ?",
+          "en": "What can you offer me?",
+          "answer": "proposer",
+          "options": [
+            "proposer",
+            "proposez",
+            "propose"
+          ],
+          "why": "u54-l2-n2"
+        },
+        {
+          "id": "u54-l2-g4",
+          "prompt": "Serait-il possible ___ changer de train ?",
+          "en": "Would it be possible to change trains?",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "que"
+          ],
+          "why": "u54-l2-n2"
+        },
+        {
+          "id": "u54-l2-g5",
+          "prompt": "La compagnie prend ___ charge votre hôtel.",
+          "en": "The airline covers your hotel.",
+          "answer": "en",
+          "options": [
+            "en",
+            "à",
+            "la"
+          ],
+          "why": "u54-l2-n3"
+        },
+        {
+          "id": "u54-l2-g6",
+          "prompt": "Le taxi est à vos ___.",
+          "en": "The taxi is at your own expense.",
+          "answer": "frais",
+          "options": [
+            "frais",
+            "coûts",
+            "charges"
+          ],
+          "why": "u54-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u54-l2-v1",
+          "kind": "bars",
+          "title": "Compensation for a late or cancelled flight",
+          "unit": "€",
+          "caption": "What an airline must pay each passenger under EU rules when a flight from the EU arrives three hours late or more, or is cancelled at short notice, unless the cause is extraordinary, such as a storm. Flights inside the EU over 1 500 km get 400 €.",
+          "items": [
+            {
+              "label": "Moins de 1 500 km",
+              "value": 250
+            },
+            {
+              "label": "De 1 500 à 3 500 km",
+              "value": 400
+            },
+            {
+              "label": "Plus de 3 500 km",
+              "value": 600
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u54-l2-r1",
+          "kind": "dialogue",
+          "title": "Vol annulé",
+          "source": "Written for the course",
+          "intro": "Léa and Hugo are at the airport after a weekend in Lisbon. Their flight home has just been cancelled, so they go to the airline's desk.",
+          "lines": [
+            {
+              "who": "Léa",
+              "fr": "Bonjour, madame. Notre vol de retour vient d'être annulé. Quelle est la solution ?",
+              "en": "Hello. Our flight home has just been cancelled. What's the solution?"
+            },
+            {
+              "who": "L'agente",
+              "fr": "Je suis désolée, madame. Il y a un problème technique sur l'avion.",
+              "en": "I'm sorry. There's a technical problem with the plane."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Nous sommes bloqués ici ! Qu'est-ce que vous pouvez nous proposer ?",
+              "en": "We're stuck here! What can you offer us?"
+            },
+            {
+              "who": "L'agente",
+              "fr": "Le prochain vol part demain matin, à sept heures. Je peux vous mettre dessus.",
+              "en": "The next flight leaves tomorrow morning at seven. I can put you on it."
+            },
+            {
+              "who": "Léa",
+              "fr": "Et ce soir ? Serait-il possible d'avoir une chambre d'hôtel ?",
+              "en": "And tonight? Would it be possible to have a hotel room?"
+            },
+            {
+              "who": "L'agente",
+              "fr": "Oui, la compagnie prend en charge l'hébergement et le dîner.",
+              "en": "Yes, the airline covers the accommodation and dinner."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Très bien. Et pour le retard, est-ce qu'il y a un dédommagement ?",
+              "en": "Very good. And for the delay, is there any compensation?"
+            },
+            {
+              "who": "L'agente",
+              "fr": "Pour un problème technique, oui. Remplissez ce formulaire en ligne dès que possible.",
+              "en": "For a technical problem, yes. Fill in this form online as soon as possible."
+            },
+            {
+              "who": "Léa",
+              "fr": "Et pour aller à l'hôtel ? Le taxi est à nos frais ?",
+              "en": "And to get to the hotel? Is the taxi at our expense?"
+            },
+            {
+              "who": "L'agente",
+              "fr": "Non, une navette gratuite part d'ici toutes les trente minutes.",
+              "en": "No, a free shuttle leaves from here every thirty minutes."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Et en attendant la navette, on peut manger quelque chose ?",
+              "en": "And while we wait for the shuttle, can we eat something?"
+            },
+            {
+              "who": "L'agente",
+              "fr": "Bien sûr. Voici deux bons pour le café du terminal.",
+              "en": "Of course. Here are two vouchers for the terminal café."
+            },
+            {
+              "who": "Léa",
+              "fr": "Merci beaucoup, madame. Un imprévu, ça arrive !",
+              "en": "Thank you very much. Unexpected things happen!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why was the flight cancelled?",
+              "options": [
+                "A technical problem with the plane",
+                "A storm",
+                "A strike"
+              ],
+              "answer": "A technical problem with the plane"
+            },
+            {
+              "q": "What does the airline pay for tonight?",
+              "options": [
+                "The hotel and dinner",
+                "Only the taxi",
+                "Nothing at all"
+              ],
+              "answer": "The hotel and dinner"
+            },
+            {
+              "q": "How will they get to the hotel?",
+              "options": [
+                "On a free shuttle",
+                "By taxi, at their own expense",
+                "On foot"
+              ],
+              "answer": "On a free shuttle"
+            },
+            {
+              "q": "What must they do to get compensation?",
+              "options": [
+                "Fill in a form online",
+                "Come back to the desk tomorrow",
+                "Write to the airport"
+              ],
+              "answer": "Fill in a form online"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u54-l3",
+      "title": "Insisting politely",
+      "goal": "I can stay polite but firm when the first answer is no, and ask for an answer in writing.",
+      "notes": [
+        {
+          "id": "u54-l3-n1",
+          "title": "Agree first, then insist",
+          "body": "When the answer is no, first show that you understand, then insist: **je comprends bien, mais…** or **je vois, mais…**. **Je me permets d'insister** (allow me to insist) is very polite but very clear; it uses *je me permets de*, which you know from formal emails. Keep **le ton** calm: a firm request works better than anger.",
+          "examples": [
+            {
+              "fr": "Je comprends bien, mais ce n'est pas ma faute.",
+              "en": "I do understand, but it isn't my fault."
+            },
+            {
+              "fr": "Je me permets d'insister : j'ai réservé une chambre calme.",
+              "en": "Allow me to insist: I booked a quiet room."
+            },
+            {
+              "fr": "Je vois, mais il doit bien y avoir une solution.",
+              "en": "I see, but there must surely be a solution."
+            }
+          ]
+        },
+        {
+          "id": "u54-l3-n2",
+          "title": "Saying what you want, firmly",
+          "body": "**Tenir à** + infinitive means *to really want to, to insist on*: *je tiens à parler au responsable*. **Il doit bien y avoir…** (there must surely be…) refuses to accept that nothing can be done. **C'est inacceptable** is strong, so keep it for the end.",
+          "examples": [
+            {
+              "fr": "Je tiens à parler au responsable, s'il vous plaît.",
+              "en": "I insist on speaking to the manager, please."
+            },
+            {
+              "fr": "Il doit bien y avoir une chambre libre quelque part.",
+              "en": "There must surely be a free room somewhere."
+            },
+            {
+              "fr": "Attendre trois heures, c'est inacceptable.",
+              "en": "Waiting three hours is unacceptable."
+            }
+          ]
+        },
+        {
+          "id": "u54-l3-n3",
+          "title": "The next step: in writing",
+          "body": "If nothing changes, ask for proof: **pourriez-vous me le confirmer par écrit ?** Then you can make **une réclamation** (a formal complaint). Often the business offers **un geste commercial**, such as a discount or a free breakfast, to keep you happy.",
+          "examples": [
+            {
+              "fr": "Pourriez-vous me le confirmer par écrit ?",
+              "en": "Could you confirm it to me in writing?"
+            },
+            {
+              "fr": "Sinon, je ferai une réclamation.",
+              "en": "Otherwise, I'll make a complaint."
+            },
+            {
+              "fr": "À titre de geste commercial, nous vous offrons le petit-déjeuner.",
+              "en": "As a goodwill gesture, we're offering you breakfast."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u54-l3-w1",
+          "fr": "obtenir gain de cause",
+          "en": "to get what you asked for, to win your case",
+          "tip": "Après trois appels, j'ai obtenu gain de cause."
+        },
+        {
+          "id": "u54-l3-w2",
+          "fr": "tenir à",
+          "en": "to really want to, to insist on",
+          "tip": "Je tiens à vous remercier. I really want to thank you."
+        },
+        {
+          "id": "u54-l3-w3",
+          "fr": "inacceptable",
+          "en": "unacceptable",
+          "tip": "Strong: keep it for the end."
+        },
+        {
+          "id": "u54-l3-w4",
+          "fr": "la réclamation",
+          "en": "formal complaint",
+          "tip": "Faire une réclamation: to make a complaint."
+        },
+        {
+          "id": "u54-l3-w5",
+          "fr": "le geste commercial",
+          "en": "goodwill gesture (a discount, a gift)",
+          "tip": "À titre de geste commercial: as a goodwill gesture."
+        },
+        {
+          "id": "u54-l3-w6",
+          "fr": "patienter",
+          "en": "to wait (a little)",
+          "tip": "Patientez un instant: please wait a moment."
+        },
+        {
+          "id": "u54-l3-w7",
+          "fr": "par écrit",
+          "en": "in writing",
+          "tip": "Never en écrit: confirmer par écrit."
+        },
+        {
+          "id": "u54-l3-w8",
+          "fr": "céder",
+          "en": "to give in",
+          "tip": "Le vendeur a fini par céder. The seller gave in in the end."
+        },
+        {
+          "id": "u54-l3-w9",
+          "fr": "une exception",
+          "en": "exception",
+          "tip": "Faire une exception: to make an exception."
+        },
+        {
+          "id": "u54-l3-w10",
+          "fr": "fermement",
+          "en": "firmly",
+          "tip": "Poliment mais fermement: politely but firmly."
+        },
+        {
+          "id": "u54-l3-w11",
+          "fr": "le ton",
+          "en": "tone (of voice)",
+          "tip": "Not ton (your): le ton, the tone. Sur un ton calme: in a calm tone."
+        },
+        {
+          "id": "u54-l3-w12",
+          "fr": "un malentendu",
+          "en": "misunderstanding",
+          "tip": "Il y a un malentendu: there's been a misunderstanding."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u54-l3-s1",
+          "fr": "Je comprends bien, mais ce n'est pas la chambre que j'ai réservée.",
+          "en": "I do understand, but this isn't the room I booked.",
+          "note": "u54-l3-n1"
+        },
+        {
+          "id": "u54-l3-s2",
+          "fr": "Je me permets d'insister : il doit bien y avoir une solution.",
+          "en": "Allow me to insist: there must surely be a solution.",
+          "note": "u54-l3-n1"
+        },
+        {
+          "id": "u54-l3-s3",
+          "fr": "Gardez un ton calme, même quand vous êtes en colère.",
+          "en": "Keep a calm tone, even when you're angry.",
+          "note": "u54-l3-n1"
+        },
+        {
+          "id": "u54-l3-s4",
+          "fr": "Je tiens à parler au responsable, s'il vous plaît.",
+          "en": "I insist on speaking to the manager, please.",
+          "note": "u54-l3-n2"
+        },
+        {
+          "id": "u54-l3-s5",
+          "fr": "Attendre trois heures sans information, c'est inacceptable.",
+          "en": "Waiting three hours with no information is unacceptable.",
+          "note": "u54-l3-n2"
+        },
+        {
+          "id": "u54-l3-s6",
+          "fr": "Pourriez-vous me confirmer ce remboursement par écrit ?",
+          "en": "Could you confirm this refund to me in writing?",
+          "note": "u54-l3-n3"
+        },
+        {
+          "id": "u54-l3-s7",
+          "fr": "Si rien ne change, je ferai une réclamation.",
+          "en": "If nothing changes, I'll make a complaint.",
+          "note": "u54-l3-n3"
+        },
+        {
+          "id": "u54-l3-s8",
+          "fr": "À titre de geste commercial, l'hôtel nous offre le dîner.",
+          "en": "As a goodwill gesture, the hotel is giving us dinner.",
+          "note": "u54-l3-n3"
+        },
+        {
+          "id": "u54-l3-s9",
+          "fr": "Patientez un instant, je vais voir ce que je peux faire.",
+          "en": "Wait a moment, I'll see what I can do."
+        },
+        {
+          "id": "u54-l3-s10",
+          "fr": "Il y a sûrement un malentendu : j'ai déjà payé.",
+          "en": "There must be a misunderstanding: I've already paid."
+        },
+        {
+          "id": "u54-l3-s11",
+          "fr": "Ils ont fait une exception, et j'ai obtenu gain de cause.",
+          "en": "They made an exception, and I got what I asked for."
+        },
+        {
+          "id": "u54-l3-s12",
+          "fr": "Elle a parlé poliment mais fermement, et le vendeur a cédé.",
+          "en": "She spoke politely but firmly, and the seller gave in."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u54-l3-g1",
+          "prompt": "Je me ___ d'insister.",
+          "en": "Allow me to insist.",
+          "answer": "permets",
+          "options": [
+            "permets",
+            "permet",
+            "permettre"
+          ],
+          "why": "u54-l3-n1"
+        },
+        {
+          "id": "u54-l3-g2",
+          "prompt": "Je comprends ___, mais ce n'est pas normal.",
+          "en": "I do understand, but it isn't normal.",
+          "answer": "bien",
+          "options": [
+            "bien",
+            "bon",
+            "beau"
+          ],
+          "why": "u54-l3-n1"
+        },
+        {
+          "id": "u54-l3-g3",
+          "prompt": "Je tiens ___ parler au responsable.",
+          "en": "I insist on speaking to the manager.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "why": "u54-l3-n2"
+        },
+        {
+          "id": "u54-l3-g4",
+          "prompt": "Il doit bien y ___ une solution.",
+          "en": "There must surely be a solution.",
+          "answer": "avoir",
+          "options": [
+            "avoir",
+            "a",
+            "être"
+          ],
+          "why": "u54-l3-n2"
+        },
+        {
+          "id": "u54-l3-g5",
+          "prompt": "Pourriez-vous me le confirmer ___ écrit ?",
+          "en": "Could you confirm it to me in writing?",
+          "answer": "par",
+          "options": [
+            "par",
+            "en",
+            "à"
+          ],
+          "why": "u54-l3-n3"
+        },
+        {
+          "id": "u54-l3-g6",
+          "prompt": "Si rien ne change, je ferai une ___.",
+          "en": "If nothing changes, I'll make a complaint.",
+          "answer": "réclamation",
+          "options": [
+            "réclamation",
+            "réclamer",
+            "réclamé"
+          ],
+          "why": "u54-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u54-l3-v1",
+          "kind": "scale",
+          "title": "From polite to firm",
+          "from": "poli",
+          "to": "ferme",
+          "caption": "Climb one step at a time: most problems are solved before the last step.",
+          "items": [
+            {
+              "fr": "Excusez-moi, il y a un petit problème.",
+              "en": "Excuse me, there's a small problem."
+            },
+            {
+              "fr": "Serait-il possible de changer de chambre ?",
+              "en": "Would it be possible to change rooms?"
+            },
+            {
+              "fr": "Je comprends bien, mais je me permets d'insister.",
+              "en": "I do understand, but allow me to insist."
+            },
+            {
+              "fr": "Je tiens à parler au responsable.",
+              "en": "I insist on speaking to the manager."
+            },
+            {
+              "fr": "C'est inacceptable. Je vais faire une réclamation.",
+              "en": "This is unacceptable. I'm going to make a complaint."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u54-l3-r1",
+          "kind": "dialogue",
+          "title": "Une chambre avec vue",
+          "source": "Written for the course",
+          "intro": "Capucine arrives at a hotel by the sea for a short holiday. The room she is given is not the one she booked.",
+          "lines": [
+            {
+              "who": "Le réceptionniste",
+              "fr": "Bonsoir, madame. Bienvenue à l'hôtel de la Plage.",
+              "en": "Good evening, madam. Welcome to the Hôtel de la Plage."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Bonsoir, monsieur. J'ai réservé une chambre calme, avec vue sur la mer.",
+              "en": "Good evening. I booked a quiet room with a sea view."
+            },
+            {
+              "who": "Le réceptionniste",
+              "fr": "Oui, madame. Vous avez la chambre 14.",
+              "en": "Yes, madam. You have room 14."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Justement, la chambre 14 donne sur le parking, et il y a beaucoup de bruit.",
+              "en": "That's just it: room 14 looks onto the car park, and it's very noisy."
+            },
+            {
+              "who": "Le réceptionniste",
+              "fr": "Je suis désolé, l'hôtel est complet ce soir.",
+              "en": "I'm sorry, the hotel is full tonight."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Je comprends bien, mais je me permets d'insister. Voici ma réservation.",
+              "en": "I do understand, but allow me to insist. Here is my booking."
+            },
+            {
+              "who": "Le réceptionniste",
+              "fr": "Ah… Il y a peut-être eu un malentendu. Patientez un instant, s'il vous plaît.",
+              "en": "Oh… There may have been a misunderstanding. Please wait a moment."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Bien sûr. Mais il doit bien y avoir une solution.",
+              "en": "Of course. But there must surely be a solution."
+            },
+            {
+              "who": "Le réceptionniste",
+              "fr": "Pour ce soir, je ne peux rien faire. Demain, une chambre avec vue sera libre.",
+              "en": "For tonight, I can't do anything. Tomorrow, a room with a view will be free."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Je tiens à l'avoir demain matin, pas le soir.",
+              "en": "I really want to have it tomorrow morning, not in the evening."
+            },
+            {
+              "who": "Le réceptionniste",
+              "fr": "C'est noté : vous l'aurez à dix heures.",
+              "en": "Noted: you'll have it at ten o'clock."
+            },
+            {
+              "who": "Capucine",
+              "fr": "D'accord. Pourriez-vous me le confirmer par écrit ?",
+              "en": "All right. Could you confirm that to me in writing?"
+            },
+            {
+              "who": "Le réceptionniste",
+              "fr": "Bien sûr. Et à titre de geste commercial, nous vous offrons le petit-déjeuner.",
+              "en": "Of course. And as a goodwill gesture, we're offering you breakfast."
+            },
+            {
+              "who": "Capucine",
+              "fr": "C'est gentil. Merci de votre aide, monsieur.",
+              "en": "That's kind. Thank you for your help."
+            },
+            {
+              "who": "Le réceptionniste",
+              "fr": "Je vous en prie, madame. Bonne soirée.",
+              "en": "You're welcome, madam. Have a good evening."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What did Capucine book?",
+              "options": [
+                "A quiet room with a sea view",
+                "A room near the car park",
+                "The cheapest room"
+              ],
+              "answer": "A quiet room with a sea view"
+            },
+            {
+              "q": "What does she show the receptionist?",
+              "options": [
+                "Her booking",
+                "Her identity card",
+                "A photo of the room"
+              ],
+              "answer": "Her booking"
+            },
+            {
+              "q": "What does the hotel offer as a goodwill gesture?",
+              "options": [
+                "Breakfast",
+                "A free night",
+                "Dinner"
+              ],
+              "answer": "Breakfast"
+            },
+            {
+              "q": "When will she get a room with a view?",
+              "options": [
+                "Tomorrow",
+                "Tonight",
+                "Next week"
+              ],
+              "answer": "Tomorrow"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u54-l4",
+      "title": "Consumer rights",
+      "goal": "I can say what I am entitled to when a product is faulty, or when I change my mind about an online purchase.",
+      "notes": [
+        {
+          "id": "u54-l4-n1",
+          "title": "Avoir le droit de, avoir droit à",
+          "body": "**Le droit** is a right. **Avoir le droit de** + infinitive means *to be allowed to*: *j'ai le droit de renvoyer le colis*. **Avoir droit à** + noun means *to be entitled to*: *j'ai droit à un remboursement*. Remember: *de* before a verb, *à* before a thing.",
+          "examples": [
+            {
+              "fr": "Vous avez le droit de changer d'avis.",
+              "en": "You're allowed to change your mind."
+            },
+            {
+              "fr": "J'ai droit à un remboursement complet.",
+              "en": "I'm entitled to a full refund."
+            },
+            {
+              "fr": "Les clients ont droit à une réparation gratuite.",
+              "en": "Customers are entitled to a free repair."
+            }
+          ]
+        },
+        {
+          "id": "u54-l4-n2",
+          "title": "Two rules worth knowing in France",
+          "body": "For a new product, the seller owes you a legal **garantie** of **two years**: if it is **défectueux**, the shop must repair or replace it. For an **achat en ligne**, you have a **délai de rétractation** of **14 days**: you can change your mind and send it back. In a shop there is no such right: a refund there is only a favour.",
+          "examples": [
+            {
+              "fr": "Le vendeur doit réparer ou remplacer un produit défectueux.",
+              "en": "The seller must repair or replace a faulty product."
+            },
+            {
+              "fr": "Pour un achat en ligne, vous avez quatorze jours pour changer d'avis.",
+              "en": "For an online purchase, you have fourteen days to change your mind."
+            },
+            {
+              "fr": "En magasin, l'échange n'est pas un droit.",
+              "en": "In a shop, an exchange isn't a right."
+            }
+          ],
+          "more": "The legal guarantee (*garantie légale de conformité*) is owed by the **seller**, not the brand: if the shop sends you to the maker, you can insist. Before you sign up for a service, read **les conditions générales**: they say how to **résilier** (cancel) it."
+        },
+        {
+          "id": "u54-l4-n3",
+          "title": "When it goes wrong",
+          "body": "Start with **le service client**, by phone or in writing. If you can't agree, it becomes **un litige** (a dispute): in France you can ask **un médiateur** to help, free of charge, and the last step is a court. **Porter plainte** (to report to the police) is only for a crime, such as theft.",
+          "examples": [
+            {
+              "fr": "J'ai contacté le service client trois fois.",
+              "en": "I've contacted customer service three times."
+            },
+            {
+              "fr": "Pour ce litige, le médiateur est gratuit.",
+              "en": "For this dispute, the mediator is free."
+            },
+            {
+              "fr": "On lui a volé son vélo, alors il a porté plainte.",
+              "en": "His bike was stolen, so he reported it to the police."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u54-l4-w1",
+          "fr": "le droit",
+          "en": "right (legal)",
+          "tip": "Avoir le droit de: to be allowed to."
+        },
+        {
+          "id": "u54-l4-w2",
+          "fr": "le consommateur / la consommatrice",
+          "en": "consumer",
+          "tip": "From consommer, to consume."
+        },
+        {
+          "id": "u54-l4-w3",
+          "fr": "défectueux / défectueuse",
+          "en": "faulty",
+          "tip": "Un produit défectueux: a faulty product."
+        },
+        {
+          "id": "u54-l4-w4",
+          "fr": "l'achat",
+          "en": "purchase",
+          "tip": "Un achat en ligne: an online purchase."
+        },
+        {
+          "id": "u54-l4-w5",
+          "fr": "le délai de rétractation",
+          "en": "cooling-off period",
+          "tip": "Fourteen days for an online purchase in the EU."
+        },
+        {
+          "id": "u54-l4-w6",
+          "fr": "le service client",
+          "en": "customer service",
+          "tip": "Appeler le service client: to call customer service."
+        },
+        {
+          "id": "u54-l4-w7",
+          "fr": "renvoyer",
+          "en": "to send back",
+          "tip": "Renvoyer un colis: to send back a parcel."
+        },
+        {
+          "id": "u54-l4-w8",
+          "fr": "un litige",
+          "en": "dispute",
+          "tip": "Un litige avec un vendeur: a dispute with a seller."
+        },
+        {
+          "id": "u54-l4-w9",
+          "fr": "le médiateur",
+          "en": "mediator",
+          "tip": "In France, a consumer mediator is free."
+        },
+        {
+          "id": "u54-l4-w10",
+          "fr": "résilier",
+          "en": "to cancel (a contract)",
+          "tip": "Résilier un abonnement: to cancel a subscription."
+        },
+        {
+          "id": "u54-l4-w11",
+          "fr": "les conditions générales",
+          "en": "terms and conditions",
+          "tip": "Always plural: lisez les conditions générales."
+        },
+        {
+          "id": "u54-l4-w12",
+          "fr": "porter plainte",
+          "en": "to report to the police, to press charges",
+          "tip": "Porter plainte pour vol: to report a theft."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u54-l4-s1",
+          "fr": "Vous avez le droit de renvoyer ce produit.",
+          "en": "You're allowed to send this product back.",
+          "note": "u54-l4-n1"
+        },
+        {
+          "id": "u54-l4-s2",
+          "fr": "Avec ce retard, j'ai droit à un remboursement complet.",
+          "en": "With this delay, I'm entitled to a full refund.",
+          "note": "u54-l4-n1"
+        },
+        {
+          "id": "u54-l4-s3",
+          "fr": "Mon téléphone est défectueux : il s'éteint tout seul.",
+          "en": "My phone is faulty: it switches itself off.",
+          "note": "u54-l4-n2"
+        },
+        {
+          "id": "u54-l4-s4",
+          "fr": "Le vendeur doit réparer ou remplacer un produit défectueux.",
+          "en": "The seller must repair or replace a faulty product.",
+          "note": "u54-l4-n2"
+        },
+        {
+          "id": "u54-l4-s5",
+          "fr": "Pour un achat en ligne, le délai de rétractation est de quatorze jours.",
+          "en": "For an online purchase, the cooling-off period is fourteen days.",
+          "note": "u54-l4-n2"
+        },
+        {
+          "id": "u54-l4-s6",
+          "fr": "J'ai appelé le service client, mais personne ne répond.",
+          "en": "I called customer service, but nobody answers.",
+          "note": "u54-l4-n3"
+        },
+        {
+          "id": "u54-l4-s7",
+          "fr": "Si le litige continue, demandez l'aide d'un médiateur.",
+          "en": "If the dispute goes on, ask a mediator for help.",
+          "note": "u54-l4-n3"
+        },
+        {
+          "id": "u54-l4-s8",
+          "fr": "On lui a volé sa carte bancaire, alors elle a porté plainte.",
+          "en": "Her bank card was stolen, so she reported it to the police.",
+          "note": "u54-l4-n3"
+        },
+        {
+          "id": "u54-l4-s9",
+          "fr": "Je voudrais résilier mon abonnement à la salle de sport.",
+          "en": "I'd like to cancel my gym membership."
+        },
+        {
+          "id": "u54-l4-s10",
+          "fr": "Les consommateurs lisent rarement les conditions générales.",
+          "en": "Consumers rarely read the terms and conditions."
+        },
+        {
+          "id": "u54-l4-s11",
+          "fr": "Gardez toujours le ticket : c'est la preuve de votre achat.",
+          "en": "Always keep the receipt: it's the proof of your purchase."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u54-l4-g1",
+          "prompt": "Vous avez le droit ___ changer d'avis.",
+          "en": "You're allowed to change your mind.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "why": "u54-l4-n1"
+        },
+        {
+          "id": "u54-l4-g2",
+          "prompt": "J'ai droit ___ un remboursement.",
+          "en": "I'm entitled to a refund.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "au"
+          ],
+          "why": "u54-l4-n1"
+        },
+        {
+          "id": "u54-l4-g3",
+          "prompt": "Cette machine est ___ : elle ne s'allume pas.",
+          "en": "This machine is faulty: it won't switch on.",
+          "answer": "défectueuse",
+          "options": [
+            "défectueuse",
+            "défectueux",
+            "défectueuses"
+          ],
+          "why": "u54-l4-n2"
+        },
+        {
+          "id": "u54-l4-g4",
+          "prompt": "Pour un achat en ligne, vous avez quatorze jours pour ___ le produit.",
+          "en": "For an online purchase, you have fourteen days to send the product back.",
+          "answer": "renvoyer",
+          "options": [
+            "renvoyer",
+            "renvoyez",
+            "renvoyé"
+          ],
+          "why": "u54-l4-n2"
+        },
+        {
+          "id": "u54-l4-g5",
+          "prompt": "Je voudrais ___ mon abonnement internet.",
+          "en": "I'd like to cancel my internet subscription.",
+          "answer": "résilier",
+          "options": [
+            "résilier",
+            "résilie",
+            "résilié"
+          ],
+          "why": "u54-l4-n2"
+        },
+        {
+          "id": "u54-l4-g6",
+          "prompt": "Ce ___ avec le vendeur dure depuis six mois.",
+          "en": "This dispute with the seller has been going on for six months.",
+          "answer": "litige",
+          "options": [
+            "litige",
+            "litiges",
+            "plainte"
+          ],
+          "why": "u54-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u54-l4-v1",
+          "kind": "table",
+          "title": "Your rights when you buy",
+          "caption": "In France and the EU. Keep your receipt: it is your proof of purchase.",
+          "head": [
+            "Situation",
+            "Votre droit",
+            "Délai"
+          ],
+          "rows": [
+            [
+              "Produit neuf défectueux",
+              "réparation ou remplacement par le vendeur",
+              "2 ans"
+            ],
+            [
+              "Achat en ligne",
+              "changer d'avis et renvoyer le produit",
+              "14 jours"
+            ],
+            [
+              "Achat en magasin",
+              "pas de droit au retour : seulement un geste du magasin",
+              "—"
+            ],
+            [
+              "Vol annulé au dernier moment",
+              "dédommagement de 250 à 600 €",
+              "—"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u54-l4-r1",
+          "kind": "dialogue",
+          "title": "Au service client",
+          "source": "Written for the course",
+          "intro": "Léa's washing machine has broken down. She calls the customer service of the shop where she bought it.",
+          "lines": [
+            {
+              "who": "Le conseiller",
+              "fr": "Service client, bonjour. Que puis-je faire pour vous ?",
+              "en": "Customer service, hello. What can I do for you?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Bonjour. J'ai acheté un lave-linge chez vous il y a huit mois, et il est tombé en panne.",
+              "en": "Hello. I bought a washing machine from you eight months ago, and it has broken down."
+            },
+            {
+              "who": "Le conseiller",
+              "fr": "Quel est le problème exactement ?",
+              "en": "What exactly is the problem?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Il ne s'allume plus du tout depuis lundi.",
+              "en": "It hasn't switched on at all since Monday."
+            },
+            {
+              "who": "Le conseiller",
+              "fr": "Je suis désolé. Il faut contacter la marque, madame.",
+              "en": "I'm sorry. You need to contact the brand, madam."
+            },
+            {
+              "who": "Léa",
+              "fr": "Je me permets d'insister : la garantie légale, c'est le vendeur qui la doit.",
+              "en": "Allow me to insist: it's the seller who owes the legal guarantee."
+            },
+            {
+              "who": "Le conseiller",
+              "fr": "Vous avez raison. Vous avez votre preuve d'achat ?",
+              "en": "You're right. Do you have your proof of purchase?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui, j'ai la facture du magasin.",
+              "en": "Yes, I have the shop's invoice."
+            },
+            {
+              "who": "Le conseiller",
+              "fr": "Très bien. Nous pouvons réparer la machine ou la remplacer.",
+              "en": "Very good. We can repair the machine or replace it."
+            },
+            {
+              "who": "Léa",
+              "fr": "Et combien de temps faut-il attendre ?",
+              "en": "And how long do I have to wait?"
+            },
+            {
+              "who": "Le conseiller",
+              "fr": "Un technicien passera chez vous dans les cinq jours.",
+              "en": "A technician will come to your home within five days."
+            },
+            {
+              "who": "Léa",
+              "fr": "Et si la machine ne peut pas être réparée ?",
+              "en": "And if the machine can't be repaired?"
+            },
+            {
+              "who": "Le conseiller",
+              "fr": "Dans ce cas, vous avez droit à une machine neuve.",
+              "en": "In that case, you're entitled to a new machine."
+            },
+            {
+              "who": "Léa",
+              "fr": "Parfait. Pouvez-vous me le confirmer par écrit ?",
+              "en": "Perfect. Can you confirm that to me in writing?"
+            },
+            {
+              "who": "Le conseiller",
+              "fr": "Bien sûr, je vous envoie un e-mail tout de suite.",
+              "en": "Of course, I'll send you an email right away."
+            },
+            {
+              "who": "Léa",
+              "fr": "Merci beaucoup, monsieur. Bonne journée.",
+              "en": "Thank you very much. Have a good day."
+            }
+          ],
+          "questions": [
+            {
+              "q": "When did Léa buy the washing machine?",
+              "options": [
+                "Eight months ago",
+                "Two years ago",
+                "Last week"
+              ],
+              "answer": "Eight months ago"
+            },
+            {
+              "q": "Who owes her the legal guarantee?",
+              "options": [
+                "The shop that sold it",
+                "The brand",
+                "Nobody"
+              ],
+              "answer": "The shop that sold it"
+            },
+            {
+              "q": "What will happen within five days?",
+              "options": [
+                "A technician will come to her home",
+                "She will get a refund",
+                "She must bring the machine back"
+              ],
+              "answer": "A technician will come to her home"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u54-l5",
+      "title": "Le temps des cerises",
+      "goal": "I can read the first verse of a famous French song and explain its link with the Paris Commune of 1871.",
+      "notes": [
+        {
+          "id": "u54-l5-n1",
+          "title": "Quand + future",
+          "body": "After **quand**, French uses the **future** when the action is in the future, where English uses the present: **quand nous chanterons** = when we sing. The other verb is in the future too: *sifflera* (will whistle).",
+          "examples": [
+            {
+              "fr": "Quand nous chanterons le temps des cerises…",
+              "en": "When we sing of cherry time…"
+            },
+            {
+              "fr": "Quand tu viendras, je te chanterai cette chanson.",
+              "en": "When you come, I'll sing you this song."
+            },
+            {
+              "fr": "Quand le printemps arrivera, le merle sifflera.",
+              "en": "When spring comes, the blackbird will whistle."
+            }
+          ]
+        },
+        {
+          "id": "u54-l5-n2",
+          "title": "Word order in old songs",
+          "body": "Old songs and poems play with word order. **Sifflera bien mieux le merle moqueur** puts the subject after the verb; in everyday French you say *le merle moqueur sifflera bien mieux*. Songs also drop articles: **gai rossignol et merle moqueur** means *le gai rossignol et le merle moqueur*.",
+          "examples": [
+            {
+              "fr": "Le merle moqueur sifflera bien mieux.",
+              "en": "The mocking blackbird will whistle much better."
+            },
+            {
+              "fr": "Le gai rossignol et le merle moqueur seront tous en fête.",
+              "en": "The merry nightingale and the mocking blackbird will all be celebrating."
+            },
+            {
+              "fr": "Les amoureux auront du soleil au cœur.",
+              "en": "Lovers will have sunshine in their hearts."
+            }
+          ]
+        },
+        {
+          "id": "u54-l5-n3",
+          "title": "History told in the present",
+          "body": "History books and guides often tell past events in the **present**, to make them feel alive: *en 1871, le peuple de Paris se révolte*. Read it as a past event. You will see this in the culture note below.",
+          "examples": [
+            {
+              "fr": "En 1870, la guerre contre la Prusse commence.",
+              "en": "In 1870, the war against Prussia begins."
+            },
+            {
+              "fr": "Le 18 mars 1871, la Commune de Paris commence.",
+              "en": "On 18 March 1871, the Paris Commune begins."
+            },
+            {
+              "fr": "Clément part en exil après la Commune.",
+              "en": "Clément goes into exile after the Commune."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u54-l5-w1",
+          "fr": "le rossignol",
+          "en": "nightingale",
+          "tip": "It sings at night in spring."
+        },
+        {
+          "id": "u54-l5-w2",
+          "fr": "le merle",
+          "en": "blackbird",
+          "tip": "A black bird with a yellow beak, common in French gardens."
+        },
+        {
+          "id": "u54-l5-w3",
+          "fr": "moqueur / moqueuse",
+          "en": "mocking",
+          "tip": "From se moquer de, to make fun of."
+        },
+        {
+          "id": "u54-l5-w4",
+          "fr": "la folie",
+          "en": "madness",
+          "tip": "Avoir la folie en tête: to have one's head full of wild ideas."
+        },
+        {
+          "id": "u54-l5-w5",
+          "fr": "l'amoureux / l'amoureuse",
+          "en": "lover, sweetheart",
+          "tip": "Être amoureux de: to be in love with."
+        },
+        {
+          "id": "u54-l5-w6",
+          "fr": "siffler",
+          "en": "to whistle",
+          "tip": "Le merle siffle. The blackbird whistles."
+        },
+        {
+          "id": "u54-l5-w7",
+          "fr": "gai(e)",
+          "en": "merry, cheerful",
+          "tip": "An older word for joyeux."
+        },
+        {
+          "id": "u54-l5-w8",
+          "fr": "la barricade",
+          "en": "barricade",
+          "tip": "Paris was full of barricades in 1871."
+        },
+        {
+          "id": "u54-l5-w9",
+          "fr": "le peuple",
+          "en": "the people (of a country or city)",
+          "tip": "Le peuple de Paris: the people of Paris."
+        },
+        {
+          "id": "u54-l5-w10",
+          "fr": "l'ouvrier / l'ouvrière",
+          "en": "factory worker, labourer",
+          "tip": "Un ouvrier travaille avec ses mains."
+        },
+        {
+          "id": "u54-l5-w11",
+          "fr": "la guerre",
+          "en": "war",
+          "tip": "La guerre de 1870: the war of 1870."
+        },
+        {
+          "id": "u54-l5-w12",
+          "fr": "la répression",
+          "en": "repression, crackdown",
+          "tip": "La répression de la Commune: the crushing of the Commune."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u54-l5-s1",
+          "fr": "Quand nous chanterons cette chanson, tout le monde sera en fête.",
+          "en": "When we sing this song, everyone will be celebrating.",
+          "note": "u54-l5-n1"
+        },
+        {
+          "id": "u54-l5-s2",
+          "fr": "Quand le printemps arrivera, le merle sifflera dans le jardin.",
+          "en": "When spring comes, the blackbird will whistle in the garden.",
+          "note": "u54-l5-n1"
+        },
+        {
+          "id": "u54-l5-s3",
+          "fr": "Le rossignol chante la nuit, au printemps.",
+          "en": "The nightingale sings at night, in spring."
+        },
+        {
+          "id": "u54-l5-s4",
+          "fr": "« Sifflera le merle » veut dire « le merle sifflera ».",
+          "en": "\"Will whistle the blackbird\" means \"the blackbird will whistle\".",
+          "note": "u54-l5-n2"
+        },
+        {
+          "id": "u54-l5-s5",
+          "fr": "Les deux amoureux se promènent sous les arbres.",
+          "en": "The two sweethearts are walking under the trees."
+        },
+        {
+          "id": "u54-l5-s6",
+          "fr": "Ne sois pas moqueuse avec ta petite sœur.",
+          "en": "Don't make fun of your little sister."
+        },
+        {
+          "id": "u54-l5-s7",
+          "fr": "Quelle folie de sortir sans manteau en plein hiver !",
+          "en": "What madness to go out without a coat in the middle of winter!"
+        },
+        {
+          "id": "u54-l5-s8",
+          "fr": "C'est une chanson gaie, mais elle parle aussi de chagrin.",
+          "en": "It's a cheerful song, but it also speaks of sorrow."
+        },
+        {
+          "id": "u54-l5-s9",
+          "fr": "Après la guerre de 1870, le peuple de Paris a faim.",
+          "en": "After the war of 1870, the people of Paris are hungry.",
+          "note": "u54-l5-n3"
+        },
+        {
+          "id": "u54-l5-s10",
+          "fr": "En 1871, les Parisiens construisent des barricades dans les rues.",
+          "en": "In 1871, Parisians build barricades in the streets.",
+          "note": "u54-l5-n3"
+        },
+        {
+          "id": "u54-l5-s11",
+          "fr": "Beaucoup d'ouvriers et d'ouvrières participent à la Commune.",
+          "en": "Many working men and women take part in the Commune.",
+          "note": "u54-l5-n3"
+        },
+        {
+          "id": "u54-l5-s12",
+          "fr": "La répression de la Commune fait des milliers de morts.",
+          "en": "The crushing of the Commune leaves thousands dead.",
+          "note": "u54-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u54-l5-g1",
+          "prompt": "Quand nous ___ cette chanson, nous serons heureux.",
+          "en": "When we sing this song, we'll be happy.",
+          "answer": "chanterons",
+          "options": [
+            "chanterons",
+            "chanterions",
+            "chanter"
+          ],
+          "why": "u54-l5-n1"
+        },
+        {
+          "id": "u54-l5-g2",
+          "prompt": "Quand il ___ beau, nous irons à la campagne.",
+          "en": "When the weather is nice, we'll go to the countryside.",
+          "answer": "fera",
+          "options": [
+            "fera",
+            "ferait",
+            "faire"
+          ],
+          "why": "u54-l5-n1"
+        },
+        {
+          "id": "u54-l5-g3",
+          "prompt": "Le ___ siffle dans l'arbre du jardin.",
+          "en": "The blackbird is whistling in the garden tree.",
+          "answer": "merle",
+          "options": [
+            "merle",
+            "merles",
+            "folie"
+          ],
+          "why": "u54-l5-n2"
+        },
+        {
+          "id": "u54-l5-g4",
+          "prompt": "La chanson parle de deux ___ au printemps.",
+          "en": "The song is about two sweethearts in spring.",
+          "answer": "amoureux",
+          "options": [
+            "amoureux",
+            "amoureuse",
+            "amour"
+          ],
+          "why": "u54-l5-n2"
+        },
+        {
+          "id": "u54-l5-g5",
+          "prompt": "En 1871, le peuple ___ des barricades dans Paris.",
+          "en": "In 1871, the people build barricades in Paris.",
+          "answer": "construit",
+          "options": [
+            "construit",
+            "construisent",
+            "construire"
+          ],
+          "why": "u54-l5-n3"
+        },
+        {
+          "id": "u54-l5-g6",
+          "prompt": "Beaucoup d'___ participent à la Commune.",
+          "en": "Many workers take part in the Commune.",
+          "answer": "ouvriers",
+          "options": [
+            "ouvriers",
+            "ouvrier",
+            "ouvrière"
+          ],
+          "why": "u54-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u54-l5-v1",
+          "kind": "timeline",
+          "title": "A love song and a revolution",
+          "caption": "The song was written five years before the Commune; history gave it a second meaning.",
+          "points": [
+            {
+              "label": "1866",
+              "fr": "Jean-Baptiste Clément écrit Le temps des cerises.",
+              "en": "Clément writes the song."
+            },
+            {
+              "label": "1870",
+              "fr": "La guerre contre la Prusse commence ; Paris est assiégé.",
+              "en": "The war with Prussia begins; Paris is besieged."
+            },
+            {
+              "label": "18 mars 1871",
+              "fr": "Le peuple de Paris se révolte : c'est le début de la Commune.",
+              "en": "The people of Paris rise up: the Commune begins."
+            },
+            {
+              "label": "21-28 mai 1871",
+              "fr": "La Semaine sanglante : l'armée de Versailles écrase la Commune.",
+              "en": "The Bloody Week: the Versailles army crushes the Commune."
+            },
+            {
+              "label": "1882",
+              "fr": "Clément dédie la chanson à Louise, une infirmière de la Commune.",
+              "en": "Clément dedicates the song to Louise, a Commune nurse."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u54-l5-r1",
+          "kind": "song",
+          "title": "Le temps des cerises (premier couplet)",
+          "source": "Jean-Baptiste Clément, 1866 (music by Antoine Renard)",
+          "intro": "A love song about cherry time, the short season of late spring when cherries are ripe. The song has four verses; here is the first.",
+          "lines": [
+            {
+              "fr": "Quand nous chanterons le temps des cerises,",
+              "en": "When we sing of cherry time,"
+            },
+            {
+              "fr": "Et gai rossignol et merle moqueur",
+              "en": "And the merry nightingale and the mocking blackbird"
+            },
+            {
+              "fr": "Seront tous en fête !",
+              "en": "Will all be celebrating!"
+            },
+            {
+              "fr": "Les belles auront la folie en tête",
+              "en": "Pretty girls will have their heads full of madness"
+            },
+            {
+              "fr": "Et les amoureux du soleil au cœur !",
+              "en": "And lovers will have sunshine in their hearts!"
+            },
+            {
+              "fr": "Quand nous chanterons le temps des cerises,",
+              "en": "When we sing of cherry time,"
+            },
+            {
+              "fr": "Sifflera bien mieux le merle moqueur !",
+              "en": "The mocking blackbird will whistle much better!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is \"le temps des cerises\"?",
+              "options": [
+                "Late spring, when cherries are ripe",
+                "The middle of winter",
+                "The harvest in autumn"
+              ],
+              "answer": "Late spring, when cherries are ripe"
+            },
+            {
+              "q": "Which birds are in the verse?",
+              "options": [
+                "A nightingale and a blackbird",
+                "A sparrow and a pigeon",
+                "A swallow and an owl"
+              ],
+              "answer": "A nightingale and a blackbird"
+            },
+            {
+              "q": "What will lovers have in their hearts?",
+              "options": [
+                "Sunshine",
+                "Sorrow",
+                "Fear"
+              ],
+              "answer": "Sunshine"
+            }
+          ]
+        },
+        {
+          "id": "u54-l5-r2",
+          "kind": "culture",
+          "title": "Une chanson d'amour devenue l'hymne de la Commune",
+          "source": "Written for the course",
+          "intro": "Why does a love song about cherries make French people think of a revolution? Read the story of the Paris Commune.",
+          "lines": [
+            {
+              "fr": "Le temps des cerises est une chanson d'amour écrite en 1866 par Jean-Baptiste Clément.",
+              "en": "Le temps des cerises is a love song written in 1866 by Jean-Baptiste Clément."
+            },
+            {
+              "fr": "En 1870, la France entre en guerre contre la Prusse, et elle perd.",
+              "en": "In 1870, France goes to war with Prussia, and loses."
+            },
+            {
+              "fr": "Pendant l'hiver, Paris est assiégé et le peuple a faim et froid.",
+              "en": "During the winter, Paris is besieged and the people are hungry and cold."
+            },
+            {
+              "fr": "Le 18 mars 1871, le peuple de Paris refuse d'obéir au gouvernement.",
+              "en": "On 18 March 1871, the people of Paris refuse to obey the government."
+            },
+            {
+              "fr": "C'est le début de la Commune de Paris, qui dure soixante-douze jours.",
+              "en": "It is the start of the Paris Commune, which lasts seventy-two days."
+            },
+            {
+              "fr": "Des ouvriers, des artisans et beaucoup de femmes y participent.",
+              "en": "Workers, craftsmen and many women take part in it."
+            },
+            {
+              "fr": "La Commune veut une république plus juste : par exemple, elle sépare l'Église et l'État.",
+              "en": "The Commune wants a fairer republic: for example, it separates Church and State."
+            },
+            {
+              "fr": "Mais le gouvernement, installé à Versailles, envoie son armée contre Paris.",
+              "en": "But the government, based in Versailles, sends its army against Paris."
+            },
+            {
+              "fr": "Du 21 au 28 mai, pendant la Semaine sanglante, on se bat sur les barricades.",
+              "en": "From 21 to 28 May, during the Bloody Week, people fight on the barricades."
+            },
+            {
+              "fr": "La répression est terrible : des milliers de communards sont tués.",
+              "en": "The repression is terrible: thousands of Communards are killed."
+            },
+            {
+              "fr": "Jean-Baptiste Clément participe à la Commune, puis il doit partir en exil.",
+              "en": "Jean-Baptiste Clément takes part in the Commune, then has to go into exile."
+            },
+            {
+              "fr": "En 1882, il dédie sa chanson à Louise, une infirmière rencontrée sur une barricade le 28 mai 1871.",
+              "en": "In 1882, he dedicates his song to Louise, a nurse he met on a barricade on 28 May 1871."
+            },
+            {
+              "fr": "Depuis, cette chanson d'amour est aussi le chant de la Commune et de ses espoirs.",
+              "en": "Since then, this love song has also been the song of the Commune and its hopes."
+            }
+          ],
+          "questions": [
+            {
+              "q": "How long did the Paris Commune last?",
+              "options": [
+                "Seventy-two days",
+                "One year",
+                "Two weeks"
+              ],
+              "answer": "Seventy-two days"
+            },
+            {
+              "q": "Who sent an army against the Commune?",
+              "options": [
+                "The government in Versailles",
+                "The Prussian army",
+                "The king"
+              ],
+              "answer": "The government in Versailles"
+            },
+            {
+              "q": "What was the Bloody Week?",
+              "options": [
+                "The last week of the Commune, when it was crushed",
+                "The first week of the war with Prussia",
+                "A festival in Paris"
+              ],
+              "answer": "The last week of the Commune, when it was crushed"
+            },
+            {
+              "q": "Who did Clément dedicate the song to in 1882?",
+              "options": [
+                "Louise, a nurse he met on a barricade",
+                "The people of Versailles",
+                "His mother"
+              ],
+              "answer": "Louise, a nurse he met on a barricade"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

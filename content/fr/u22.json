@@ -1335,6 +1335,414 @@
           ]
         }
       ]
+    },
+    {
+      "id": "u22-l6",
+      "title": "More words: reactions and feelings",
+      "goal": "Tell how people reacted in a story: who laughed, shouted, jumped, calmed down or was lucky.",
+      "notes": [
+        {
+          "id": "u22-l6-n1",
+          "title": "Reactions in the past: il a ri, elle s'est calmée",
+          "body": "Most reaction verbs take **avoir**: *elle a crié* (she shouted), *il a tremblé* (he shook), *nous avons sursauté* (we jumped). **Rire** (to laugh) has a short past form: *j'ai ri*. Verbs with **se** take **être**, and the past form agrees like an adjective: *elle s'est calmée*, *ils se sont moqués de moi*.",
+          "examples": [
+            {
+              "fr": "Nous avons ri pendant le film.",
+              "en": "We laughed during the film."
+            },
+            {
+              "fr": "Ensuite, elle s'est calmée.",
+              "en": "Then she calmed down."
+            },
+            {
+              "fr": "Ils se sont moqués de moi.",
+              "en": "They made fun of me."
+            }
+          ],
+          "more": "Rire: je ris, tu ris, il rit, nous rions, vous riez, ils rient. Past: j'ai ri."
+        },
+        {
+          "id": "u22-l6-n2",
+          "title": "Avoir honte, avoir de la chance",
+          "body": "Like *avoir peur* (to be afraid), some feelings use **avoir** where English uses *to be*: **avoir honte** (to be ashamed), **avoir de la chance** (to be lucky). In the past, use the past form of *avoir*, which is **eu**: *j'ai eu peur*, *nous avons eu de la chance*.",
+          "examples": [
+            {
+              "fr": "J'ai honte, madame.",
+              "en": "I'm ashamed, madam."
+            },
+            {
+              "fr": "Tu as de la chance, Paul !",
+              "en": "You're lucky, Paul!"
+            },
+            {
+              "fr": "Nous avons eu de la chance.",
+              "en": "We were lucky."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u22-l6-w1",
+          "fr": "rire",
+          "en": "to laugh",
+          "tip": "Je ris, nous rions. Past: j'ai ri."
+        },
+        {
+          "id": "u22-l6-w2",
+          "fr": "crier",
+          "en": "to shout, to cry out",
+          "tip": "Regular -er verb: il a crié. A shout is un cri."
+        },
+        {
+          "id": "u22-l6-w3",
+          "fr": "hurler",
+          "en": "to scream, to yell",
+          "tip": "Stronger than crier. The h is silent but stops the elision: je hurle."
+        },
+        {
+          "id": "u22-l6-w4",
+          "fr": "trembler",
+          "en": "to shake, to tremble",
+          "tip": "Il tremble de peur = he is shaking with fear."
+        },
+        {
+          "id": "u22-l6-w5",
+          "fr": "sursauter",
+          "en": "to jump, to be startled",
+          "tip": "What you do when a sudden noise surprises you."
+        },
+        {
+          "id": "u22-l6-w6",
+          "fr": "se calmer",
+          "en": "to calm down",
+          "tip": "Past: elle s'est calmée."
+        },
+        {
+          "id": "u22-l6-w7",
+          "fr": "se fâcher",
+          "en": "to get angry",
+          "tip": "Past: il s'est fâché."
+        },
+        {
+          "id": "u22-l6-w8",
+          "fr": "paniquer",
+          "en": "to panic",
+          "tip": "Past: j'ai paniqué."
+        },
+        {
+          "id": "u22-l6-w9",
+          "fr": "soupirer",
+          "en": "to sigh",
+          "tip": "Il a soupiré = he sighed."
+        },
+        {
+          "id": "u22-l6-w10",
+          "fr": "embrasser",
+          "en": "to kiss, to hug",
+          "tip": "Elle embrasse sa mère = she kisses her mother."
+        },
+        {
+          "id": "u22-l6-w11",
+          "fr": "consoler",
+          "en": "to comfort",
+          "tip": "J'ai consolé mon frère = I comforted my brother."
+        },
+        {
+          "id": "u22-l6-w12",
+          "fr": "se moquer de",
+          "en": "to make fun of",
+          "tip": "Il se moque de moi = he's making fun of me."
+        },
+        {
+          "id": "u22-l6-w13",
+          "fr": "les larmes",
+          "en": "tears",
+          "tip": "One tear: une larme. En larmes = in tears."
+        },
+        {
+          "id": "u22-l6-w14",
+          "fr": "choqué(e)",
+          "en": "shocked",
+          "tip": "Elle est choquée = she is shocked."
+        },
+        {
+          "id": "u22-l6-w15",
+          "fr": "terrifié(e)",
+          "en": "terrified",
+          "tip": "Stronger than avoir peur."
+        },
+        {
+          "id": "u22-l6-w16",
+          "fr": "furieux(se)",
+          "en": "furious",
+          "tip": "Il est furieux, elle est furieuse."
+        },
+        {
+          "id": "u22-l6-w17",
+          "fr": "pâle",
+          "en": "pale",
+          "tip": "Same form for both genders. Keep the ^ on the a."
+        },
+        {
+          "id": "u22-l6-w18",
+          "fr": "avoir honte",
+          "en": "to be ashamed",
+          "tip": "The h is silent but stops the elision: la honte, never l'honte."
+        },
+        {
+          "id": "u22-l6-w19",
+          "fr": "avoir de la chance",
+          "en": "to be lucky",
+          "tip": "Tu as de la chance ! = You're lucky!"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u22-l6-s1",
+          "fr": "Dans le noir, Léa a crié.",
+          "en": "In the dark, Léa shouted.",
+          "note": "u22-l6-n1"
+        },
+        {
+          "id": "u22-l6-s2",
+          "fr": "Nous avons ri pendant le film.",
+          "en": "We laughed during the film.",
+          "note": "u22-l6-n1"
+        },
+        {
+          "id": "u22-l6-s3",
+          "fr": "Le chien a tremblé pendant l'orage.",
+          "en": "The dog shook during the storm.",
+          "note": "u22-l6-n1"
+        },
+        {
+          "id": "u22-l6-s4",
+          "fr": "Hugo a sursauté.",
+          "en": "Hugo jumped.",
+          "note": "u22-l6-n1"
+        },
+        {
+          "id": "u22-l6-s5",
+          "fr": "Ensuite, elle s'est calmée.",
+          "en": "Then she calmed down.",
+          "note": "u22-l6-n1"
+        },
+        {
+          "id": "u22-l6-s6",
+          "fr": "Basile s'est fâché, puis il a soupiré.",
+          "en": "Basile got angry, then he sighed.",
+          "note": "u22-l6-n1"
+        },
+        {
+          "id": "u22-l6-s7",
+          "fr": "Ils se sont moqués de moi.",
+          "en": "They made fun of me.",
+          "note": "u22-l6-n1"
+        },
+        {
+          "id": "u22-l6-s8",
+          "fr": "J'ai honte, madame.",
+          "en": "I'm ashamed, madam.",
+          "note": "u22-l6-n2"
+        },
+        {
+          "id": "u22-l6-s9",
+          "fr": "Tu as de la chance, Paul !",
+          "en": "You're lucky, Paul!",
+          "note": "u22-l6-n2"
+        },
+        {
+          "id": "u22-l6-s10",
+          "fr": "Léa a consolé et embrassé sa sœur.",
+          "en": "Léa comforted and hugged her sister."
+        },
+        {
+          "id": "u22-l6-s11",
+          "fr": "Il y a des larmes dans ses yeux.",
+          "en": "There are tears in his eyes."
+        },
+        {
+          "id": "u22-l6-s12",
+          "fr": "Plume est pâle et terrifiée.",
+          "en": "Plume is pale and terrified."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u22-l6-g1",
+          "prompt": "Nous avons ___ pendant le film.",
+          "en": "We laughed during the film.",
+          "answer": "ri",
+          "options": [
+            "ri",
+            "rit",
+            "rire"
+          ],
+          "why": "u22-l6-n1"
+        },
+        {
+          "id": "u22-l6-g2",
+          "prompt": "Ensuite, elle s'est ___.",
+          "en": "Then she calmed down.",
+          "answer": "calmée",
+          "options": [
+            "calmée",
+            "calmé",
+            "calmer"
+          ],
+          "why": "u22-l6-n1"
+        },
+        {
+          "id": "u22-l6-g3",
+          "prompt": "Ils se sont ___ de moi.",
+          "en": "They made fun of me.",
+          "answer": "moqués",
+          "options": [
+            "moqués",
+            "moqué",
+            "moquer"
+          ],
+          "why": "u22-l6-n1"
+        },
+        {
+          "id": "u22-l6-g4",
+          "prompt": "Hugo ___ sursauté.",
+          "en": "Hugo jumped.",
+          "answer": "a",
+          "options": [
+            "a",
+            "est",
+            "ont"
+          ],
+          "why": "u22-l6-n1"
+        },
+        {
+          "id": "u22-l6-g5",
+          "prompt": "Le chien a ___ pendant l'orage.",
+          "en": "The dog shook during the storm.",
+          "answer": "tremblé",
+          "options": [
+            "tremblé",
+            "trembler",
+            "tremblée"
+          ],
+          "why": "u22-l6-n1"
+        },
+        {
+          "id": "u22-l6-g6",
+          "prompt": "Tu ___ de la chance, Paul !",
+          "en": "You're lucky, Paul!",
+          "answer": "as",
+          "options": [
+            "as",
+            "es",
+            "a"
+          ],
+          "why": "u22-l6-n2"
+        },
+        {
+          "id": "u22-l6-g7",
+          "prompt": "Nous avons ___ de la chance.",
+          "en": "We were lucky.",
+          "answer": "eu",
+          "options": [
+            "eu",
+            "été",
+            "avoir"
+          ],
+          "why": "u22-l6-n2"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u22-l6-r1",
+          "kind": "story",
+          "title": "A fright on film night",
+          "source": "Written for the course",
+          "intro": "Léa and Plume watch a film at Hugo's place, with the lights off. Follow how everyone reacts.",
+          "lines": [
+            {
+              "fr": "Samedi soir, Léa et Plume ont regardé un film chez Hugo, dans le noir.",
+              "en": "On Saturday evening, Léa and Plume watched a film at Hugo's, in the dark."
+            },
+            {
+              "fr": "D'abord, elles ont ri : le fantôme du film est très bizarre.",
+              "en": "First, they laughed: the ghost in the film is very strange."
+            },
+            {
+              "fr": "Puis, quelque chose a sauté sur Plume.",
+              "en": "Then something jumped on Plume."
+            },
+            {
+              "fr": "Plume a hurlé ! Hugo a sursauté et Léa a crié.",
+              "en": "Plume screamed! Hugo jumped and Léa shouted."
+            },
+            {
+              "fr": "Plume a tremblé, pâle et terrifiée.",
+              "en": "Plume shook, pale and terrified."
+            },
+            {
+              "fr": "Hugo a paniqué, puis il a allumé la lampe.",
+              "en": "Hugo panicked, then he turned on the lamp."
+            },
+            {
+              "fr": "Sous la table, il y a… un chat. C'est Minou !",
+              "en": "Under the table, there is… a cat. It's Minou!"
+            },
+            {
+              "fr": "Léa s'est moquée de Plume : « Tu as eu peur de Minou ! »",
+              "en": "Léa made fun of Plume: \"You were scared of Minou!\""
+            },
+            {
+              "fr": "Plume a eu honte. Ensuite, elle s'est calmée et elle a embrassé Minou.",
+              "en": "Plume was ashamed. Then she calmed down and gave Minou a hug."
+            },
+            {
+              "fr": "Enfin, elle a ri aussi, avec des larmes dans les yeux.",
+              "en": "In the end, she laughed too, with tears in her eyes."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where did they watch the film?",
+              "options": [
+                "At Hugo's, in the dark",
+                "At the cinema",
+                "At Plume's"
+              ],
+              "answer": "At Hugo's, in the dark"
+            },
+            {
+              "q": "What jumped on Plume?",
+              "options": [
+                "Minou the cat",
+                "Hugo",
+                "A mouse"
+              ],
+              "answer": "Minou the cat"
+            },
+            {
+              "q": "What did Hugo do after he panicked?",
+              "options": [
+                "He turned on the lamp",
+                "He screamed",
+                "He left"
+              ],
+              "answer": "He turned on the lamp"
+            },
+            {
+              "q": "How did Plume feel when Léa made fun of her?",
+              "options": [
+                "Ashamed",
+                "Furious",
+                "Lucky"
+              ],
+              "answer": "Ashamed"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

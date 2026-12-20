@@ -1,0 +1,1725 @@
+{
+  "id": "u53",
+  "number": 53,
+  "title": "Work and study",
+  "summary": "Write formal emails and letters with the right openings, requests and closings, read a job ad, answer interview questions and talk about French university studies. Finish with Plume's cover letter to the local paper.",
+  "canDo": [
+    "I can write a formal email with the right opening, a polite request and a formal closing.",
+    "I can read a job ad, understand the type of contract and say why my profile matches it.",
+    "I can answer common interview questions about my qualities, my weak point and the salary I expect.",
+    "I can talk about French degrees and university life, and write a short cover letter."
+  ],
+  "lessons": [
+    {
+      "id": "u53-l1",
+      "title": "Formal emails",
+      "goal": "I can open a formal email, make a polite request and close it with the right set phrase.",
+      "notes": [
+        {
+          "id": "u53-l1-n1",
+          "title": "Opening: Madame, Monsieur, suite à, au sujet de",
+          "body": "When you don't know who will read your email, start with **Madame, Monsieur,**. When you do, write just **Madame,** or **Monsieur,** (no name, no *cher*). Then say why you are writing: **suite à** + noun (following...), **au sujet de** + noun (about...), or the set phrase *je me permets de* + infinitive (I am writing to..., literally *I allow myself to*).",
+          "examples": [
+            {
+              "fr": "Madame, Monsieur, je me permets de vous écrire au sujet du stage.",
+              "en": "Dear Sir or Madam, I am writing to you about the internship."
+            },
+            {
+              "fr": "Suite à votre annonce, je souhaite poser ma candidature.",
+              "en": "Following your ad, I would like to apply."
+            },
+            {
+              "fr": "Suite à notre conversation, je vous envoie mon CV.",
+              "en": "Following our conversation, I am sending you my CV."
+            }
+          ]
+        },
+        {
+          "id": "u53-l1-n2",
+          "title": "Asking: je vous prie de, veuillez, ci-joint",
+          "body": "Formal requests use **je vous prie de** + infinitive (I kindly ask you to) or **veuillez** + infinitive (please, a polite order). **Ci-joint** means *attached*: *vous trouverez ci-joint mon CV*. Before the closing, add **dans l'attente de** votre réponse (looking forward to your reply) and **je vous remercie par avance** (thank you in advance).",
+          "examples": [
+            {
+              "fr": "Je vous prie de bien vouloir m'envoyer le formulaire.",
+              "en": "Would you kindly send me the form."
+            },
+            {
+              "fr": "Veuillez trouver ci-joint mon CV et ma lettre de motivation.",
+              "en": "Please find attached my CV and my cover letter."
+            },
+            {
+              "fr": "Dans l'attente de votre réponse, je vous remercie par avance.",
+              "en": "Looking forward to your reply, thank you in advance."
+            }
+          ]
+        },
+        {
+          "id": "u53-l1-n3",
+          "title": "Closing a formal letter",
+          "body": "A formal letter ends with a set phrase: **Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.** It means *Yours faithfully*. Inside it, repeat exactly the words of your opening (*Madame*, or *Madame, Monsieur*). In a short email to someone you know, **Cordialement** or *Bien cordialement* is enough.",
+          "examples": [
+            {
+              "fr": "Veuillez agréer, Madame, l'expression de mes salutations distinguées.",
+              "en": "Yours faithfully (to a woman)."
+            },
+            {
+              "fr": "Je vous prie d'agréer, Monsieur, mes salutations distinguées.",
+              "en": "Yours faithfully (to a man)."
+            },
+            {
+              "fr": "Dans un courriel court, « Cordialement » suffit.",
+              "en": "In a short email, \"Kind regards\" is enough."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u53-l1-w1",
+          "fr": "Madame, Monsieur",
+          "en": "Dear Sir or Madam",
+          "tip": "The opening when you don't know who will read it. End it with a comma."
+        },
+        {
+          "id": "u53-l1-w2",
+          "fr": "suite à",
+          "en": "following",
+          "tip": "Suite à votre appel... Following your call..."
+        },
+        {
+          "id": "u53-l1-w3",
+          "fr": "au sujet de",
+          "en": "about, regarding",
+          "tip": "Je vous écris au sujet du stage. I am writing about the internship."
+        },
+        {
+          "id": "u53-l1-w4",
+          "fr": "je vous prie de",
+          "en": "I kindly ask you to",
+          "tip": "Often with bien vouloir: je vous prie de bien vouloir..."
+        },
+        {
+          "id": "u53-l1-w5",
+          "fr": "veuillez",
+          "en": "please (formal, + infinitive)",
+          "tip": "The imperative of vouloir: veuillez patienter, please wait."
+        },
+        {
+          "id": "u53-l1-w6",
+          "fr": "ci-joint",
+          "en": "attached, enclosed",
+          "tip": "Vous trouverez ci-joint mon CV. Please find my CV attached."
+        },
+        {
+          "id": "u53-l1-w7",
+          "fr": "dans l'attente de",
+          "en": "looking forward to, awaiting",
+          "tip": "Dans l'attente de votre réponse... Looking forward to your reply..."
+        },
+        {
+          "id": "u53-l1-w8",
+          "fr": "par avance",
+          "en": "in advance",
+          "tip": "Merci par avance. Thanks in advance."
+        },
+        {
+          "id": "u53-l1-w9",
+          "fr": "la demande",
+          "en": "request, application",
+          "tip": "Faire une demande means to make a request."
+        },
+        {
+          "id": "u53-l1-w10",
+          "fr": "le destinataire",
+          "en": "recipient, addressee",
+          "tip": "The person who receives the letter or email."
+        },
+        {
+          "id": "u53-l1-w11",
+          "fr": "agréer",
+          "en": "to accept (in formal closings)",
+          "tip": "Only in the set phrase: veuillez agréer..."
+        },
+        {
+          "id": "u53-l1-w12",
+          "fr": "les salutations distinguées",
+          "en": "yours faithfully (formal closing)",
+          "tip": "L'expression de mes salutations distinguées."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u53-l1-s1",
+          "fr": "Madame, Monsieur, je me permets de vous écrire au sujet du stage.",
+          "en": "Dear Sir or Madam, I am writing to you about the internship.",
+          "note": "u53-l1-n1"
+        },
+        {
+          "id": "u53-l1-s2",
+          "fr": "Suite à votre annonce, je souhaite poser ma candidature.",
+          "en": "Following your ad, I would like to apply.",
+          "note": "u53-l1-n1"
+        },
+        {
+          "id": "u53-l1-s3",
+          "fr": "Suite à notre conversation, je vous envoie mon CV.",
+          "en": "Following our conversation, I am sending you my CV.",
+          "note": "u53-l1-n1"
+        },
+        {
+          "id": "u53-l1-s4",
+          "fr": "Je vous prie de bien vouloir m'envoyer le formulaire.",
+          "en": "Would you kindly send me the form.",
+          "note": "u53-l1-n2"
+        },
+        {
+          "id": "u53-l1-s5",
+          "fr": "Veuillez trouver ci-joint mon CV et ma lettre de motivation.",
+          "en": "Please find attached my CV and my cover letter.",
+          "note": "u53-l1-n2"
+        },
+        {
+          "id": "u53-l1-s6",
+          "fr": "Dans l'attente de votre réponse, je vous remercie par avance.",
+          "en": "Looking forward to your reply, thank you in advance.",
+          "note": "u53-l1-n2"
+        },
+        {
+          "id": "u53-l1-s7",
+          "fr": "Veuillez agréer, Madame, l'expression de mes salutations distinguées.",
+          "en": "Yours faithfully (to a woman).",
+          "note": "u53-l1-n3"
+        },
+        {
+          "id": "u53-l1-s8",
+          "fr": "Vérifiez le nom du destinataire avant d'envoyer le courriel.",
+          "en": "Check the recipient's name before sending the email."
+        },
+        {
+          "id": "u53-l1-s9",
+          "fr": "Votre demande a bien été reçue par notre service.",
+          "en": "Your request has been received by our department."
+        },
+        {
+          "id": "u53-l1-s10",
+          "fr": "Dans un courriel court, « Cordialement » suffit.",
+          "en": "In a short email, \"Kind regards\" is enough.",
+          "note": "u53-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u53-l1-g1",
+          "prompt": "___ votre annonce, je pose ma candidature.",
+          "en": "Following your ad, I am applying.",
+          "answer": "Suite à",
+          "options": [
+            "Suite à",
+            "Suite de",
+            "Suivant à"
+          ],
+          "why": "u53-l1-n1"
+        },
+        {
+          "id": "u53-l1-g2",
+          "prompt": "Je me permets ___ vous écrire au sujet du stage.",
+          "en": "I am writing to you about the internship.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "pour"
+          ],
+          "why": "u53-l1-n1"
+        },
+        {
+          "id": "u53-l1-g3",
+          "prompt": "___ trouver ci-joint mon CV.",
+          "en": "Please find my CV attached.",
+          "answer": "Veuillez",
+          "options": [
+            "Veuillez",
+            "Voulez",
+            "Veuillent"
+          ],
+          "why": "u53-l1-n2"
+        },
+        {
+          "id": "u53-l1-g4",
+          "prompt": "Dans l'___ de votre réponse, je vous remercie.",
+          "en": "Looking forward to your reply, thank you.",
+          "answer": "attente",
+          "options": [
+            "attente",
+            "attendre",
+            "attent"
+          ],
+          "why": "u53-l1-n2"
+        },
+        {
+          "id": "u53-l1-g5",
+          "prompt": "Je vous remercie ___ avance.",
+          "en": "Thank you in advance.",
+          "answer": "par",
+          "options": [
+            "par",
+            "à",
+            "pour"
+          ],
+          "why": "u53-l1-n2"
+        },
+        {
+          "id": "u53-l1-g6",
+          "prompt": "Veuillez ___, Madame, l'expression de mes salutations distinguées.",
+          "en": "Yours faithfully (to a woman).",
+          "answer": "agréer",
+          "options": [
+            "agréer",
+            "agréez",
+            "agréé"
+          ],
+          "why": "u53-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u53-l1-v1",
+          "kind": "scale",
+          "title": "How to end a message",
+          "caption": "From a note to a friend to a formal letter. Pick the ending that matches your opening.",
+          "from": "Friendly",
+          "to": "Very formal",
+          "items": [
+            {
+              "fr": "Bises",
+              "en": "Love, kisses (friends, family)"
+            },
+            {
+              "fr": "Amicalement",
+              "en": "Best wishes (people you know well)"
+            },
+            {
+              "fr": "Bien cordialement",
+              "en": "Warm regards (colleagues)"
+            },
+            {
+              "fr": "Cordialement",
+              "en": "Kind regards (work emails)"
+            },
+            {
+              "fr": "Veuillez agréer... mes salutations distinguées",
+              "en": "Yours faithfully (formal letters)"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u53-l1-r1",
+          "kind": "letter",
+          "title": "Demande de relevé de notes",
+          "source": "Written for the course",
+          "intro": "Plume, who studies in Lyon, needs her marks from last year for an application. She writes to the student office of her university.",
+          "lines": [
+            {
+              "fr": "Objet : demande de relevé de notes",
+              "en": "Subject: request for a transcript of marks"
+            },
+            {
+              "fr": "Madame, Monsieur,",
+              "en": "Dear Sir or Madam,"
+            },
+            {
+              "fr": "Étudiante en troisième année de licence d'information et de communication, je me permets de vous écrire au sujet de mes résultats.",
+              "en": "As a third-year student on the information and communication degree, I am writing to you about my results."
+            },
+            {
+              "fr": "Je prépare une candidature pour un stage, et l'employeur demande mes notes de l'année dernière.",
+              "en": "I am preparing an application for an internship, and the employer asks for my marks from last year."
+            },
+            {
+              "fr": "Je vous prie de bien vouloir m'envoyer mon relevé de notes par courriel.",
+              "en": "Would you kindly send me my transcript by email."
+            },
+            {
+              "fr": "Vous trouverez ci-joint une copie de ma carte d'étudiante.",
+              "en": "Please find attached a copy of my student card."
+            },
+            {
+              "fr": "Dans l'attente de votre réponse, je vous remercie par avance.",
+              "en": "Looking forward to your reply, thank you in advance."
+            },
+            {
+              "fr": "Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+              "en": "Yours faithfully,"
+            },
+            {
+              "fr": "Plume",
+              "en": "Plume"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does Plume ask for?",
+              "options": [
+                "Her transcript of marks",
+                "A place on a master's course",
+                "A new student card"
+              ],
+              "answer": "Her transcript of marks"
+            },
+            {
+              "q": "Why does she need it?",
+              "options": [
+                "An employer asks for it for an internship",
+                "She wants to change university",
+                "She has lost her results"
+              ],
+              "answer": "An employer asks for it for an internship"
+            },
+            {
+              "q": "What does she attach to her email?",
+              "options": [
+                "A copy of her student card",
+                "Her CV",
+                "Her cover letter"
+              ],
+              "answer": "A copy of her student card"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u53-l2",
+      "title": "Applying for a job",
+      "goal": "I can read a job ad, understand the type of contract and say why my profile matches the job.",
+      "notes": [
+        {
+          "id": "u53-l2-n1",
+          "title": "Reading a job ad",
+          "body": "A job ad (**l'offre d'emploi**) gives the type of contract: a **CDI** (*contrat à durée indéterminée*, permanent) or a **CDD** (*contrat à durée déterminée*, fixed-term). It says if the job is **à temps plein** (full-time) or **à temps partiel** (part-time). The person who hires is **le recruteur** or **la recruteuse**.",
+          "examples": [
+            {
+              "fr": "Nous proposons un CDI à temps plein.",
+              "en": "We offer a full-time permanent contract."
+            },
+            {
+              "fr": "Ce CDD de six mois commence en septembre.",
+              "en": "This six-month fixed-term contract starts in September."
+            },
+            {
+              "fr": "Le poste est à temps partiel, vingt heures par semaine.",
+              "en": "The job is part-time, twenty hours a week."
+            }
+          ]
+        },
+        {
+          "id": "u53-l2-n2",
+          "title": "Your profile: je souhaiterais, correspondre à",
+          "body": "In an application, the conditional sounds polite: **je souhaiterais** rejoindre votre équipe (I would like to join your team). Say that your **profil** **correspond à** the job: *mon profil correspond à votre offre*. Your **atouts** are your strong points, and your **parcours** is your path so far, your studies and jobs.",
+          "examples": [
+            {
+              "fr": "Je souhaiterais rejoindre votre équipe dès le mois de juin.",
+              "en": "I would like to join your team from June."
+            },
+            {
+              "fr": "Mon profil correspond à votre offre d'emploi.",
+              "en": "My profile matches your job ad."
+            },
+            {
+              "fr": "Mon parcours est un atout pour ce poste.",
+              "en": "My background is an asset for this job."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u53-l2-w1",
+          "fr": "l'offre d'emploi",
+          "en": "job offer, job ad",
+          "tip": "Feminine: une offre d'emploi intéressante."
+        },
+        {
+          "id": "u53-l2-w2",
+          "fr": "le recruteur / la recruteuse",
+          "en": "recruiter",
+          "tip": "The person who chooses the new employee."
+        },
+        {
+          "id": "u53-l2-w3",
+          "fr": "le profil",
+          "en": "profile",
+          "tip": "Votre profil nous intéresse. Your profile interests us."
+        },
+        {
+          "id": "u53-l2-w4",
+          "fr": "correspondre à",
+          "en": "to match, to correspond to",
+          "tip": "Ce poste correspond à mes compétences."
+        },
+        {
+          "id": "u53-l2-w5",
+          "fr": "à temps plein",
+          "en": "full-time",
+          "tip": "Travailler à temps plein: 35 hours a week in France."
+        },
+        {
+          "id": "u53-l2-w6",
+          "fr": "à temps partiel",
+          "en": "part-time",
+          "tip": "Un poste à temps partiel. A part-time job."
+        },
+        {
+          "id": "u53-l2-w7",
+          "fr": "le CDI",
+          "en": "permanent contract",
+          "tip": "Contrat à durée indéterminée. Say: cé-dé-i."
+        },
+        {
+          "id": "u53-l2-w8",
+          "fr": "le CDD",
+          "en": "fixed-term contract",
+          "tip": "Contrat à durée déterminée. Say: cé-dé-dé."
+        },
+        {
+          "id": "u53-l2-w9",
+          "fr": "rejoindre",
+          "en": "to join",
+          "tip": "Rejoindre une équipe. To join a team. Conjugated like joindre."
+        },
+        {
+          "id": "u53-l2-w10",
+          "fr": "la disponibilité",
+          "en": "availability",
+          "tip": "Often plural: vos disponibilités, the times you are free."
+        },
+        {
+          "id": "u53-l2-w11",
+          "fr": "l'atout",
+          "en": "asset, strong point",
+          "tip": "Masculine: un vrai atout."
+        },
+        {
+          "id": "u53-l2-w12",
+          "fr": "le parcours",
+          "en": "background, path (studies and jobs)",
+          "tip": "Mon parcours professionnel. My career path."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u53-l2-s1",
+          "fr": "Nous proposons un CDI à temps plein.",
+          "en": "We offer a full-time permanent contract.",
+          "note": "u53-l2-n1"
+        },
+        {
+          "id": "u53-l2-s2",
+          "fr": "Ce CDD de six mois commence en septembre.",
+          "en": "This six-month fixed-term contract starts in September.",
+          "note": "u53-l2-n1"
+        },
+        {
+          "id": "u53-l2-s3",
+          "fr": "Le poste est à temps partiel, vingt heures par semaine.",
+          "en": "The job is part-time, twenty hours a week.",
+          "note": "u53-l2-n1"
+        },
+        {
+          "id": "u53-l2-s4",
+          "fr": "Je souhaiterais rejoindre votre équipe dès le mois de juin.",
+          "en": "I would like to join your team from June.",
+          "note": "u53-l2-n2"
+        },
+        {
+          "id": "u53-l2-s5",
+          "fr": "Mon profil correspond à votre offre d'emploi.",
+          "en": "My profile matches your job ad.",
+          "note": "u53-l2-n2"
+        },
+        {
+          "id": "u53-l2-s6",
+          "fr": "Mon parcours est un atout pour ce poste.",
+          "en": "My background is an asset for this job.",
+          "note": "u53-l2-n2"
+        },
+        {
+          "id": "u53-l2-s7",
+          "fr": "La recruteuse lit des dizaines de CV chaque jour.",
+          "en": "The recruiter reads dozens of CVs every day.",
+          "note": "u53-l2-n1"
+        },
+        {
+          "id": "u53-l2-s8",
+          "fr": "Indiquez vos disponibilités dans votre lettre de motivation.",
+          "en": "Give your availability in your cover letter."
+        },
+        {
+          "id": "u53-l2-s9",
+          "fr": "Cette offre d'emploi demande trois ans d'expérience.",
+          "en": "This job ad asks for three years' experience."
+        },
+        {
+          "id": "u53-l2-s10",
+          "fr": "Le recruteur cherche un candidat motivé et sérieux.",
+          "en": "The recruiter is looking for a motivated and reliable candidate.",
+          "note": "u53-l2-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u53-l2-g1",
+          "prompt": "Nous proposons un contrat ___ temps plein.",
+          "en": "We offer a full-time contract.",
+          "answer": "à",
+          "options": [
+            "à",
+            "en",
+            "de"
+          ],
+          "why": "u53-l2-n1"
+        },
+        {
+          "id": "u53-l2-g2",
+          "prompt": "Le poste est à temps ___, vingt heures par semaine.",
+          "en": "The job is part-time, twenty hours a week.",
+          "answer": "partiel",
+          "options": [
+            "partiel",
+            "partielle",
+            "partiels"
+          ],
+          "why": "u53-l2-n1"
+        },
+        {
+          "id": "u53-l2-g3",
+          "prompt": "La ___ lit des dizaines de CV chaque jour.",
+          "en": "The recruiter reads dozens of CVs every day.",
+          "answer": "recruteuse",
+          "options": [
+            "recruteuse",
+            "recruteur"
+          ],
+          "why": "u53-l2-n1"
+        },
+        {
+          "id": "u53-l2-g4",
+          "prompt": "Je ___ rejoindre votre équipe dès le mois de juin.",
+          "en": "I would like to join your team from June.",
+          "answer": "souhaiterais",
+          "options": [
+            "souhaiterais",
+            "souhaiterait",
+            "souhaiteraient"
+          ],
+          "why": "u53-l2-n2"
+        },
+        {
+          "id": "u53-l2-g5",
+          "prompt": "Mon profil correspond ___ votre offre d'emploi.",
+          "en": "My profile matches your job ad.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "sur"
+          ],
+          "why": "u53-l2-n2"
+        },
+        {
+          "id": "u53-l2-g6",
+          "prompt": "Il souhaite ___ notre équipe en septembre.",
+          "en": "He would like to join our team in September.",
+          "answer": "rejoindre",
+          "options": [
+            "rejoindre",
+            "rejoint",
+            "rejoins"
+          ],
+          "why": "u53-l2-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u53-l2-v1",
+          "kind": "table",
+          "title": "Three kinds of contract",
+          "caption": "The words you will see at the top of a French job ad.",
+          "head": [
+            "Contract",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "le CDI",
+              "permanent, no end date",
+              "un CDI de vendeur"
+            ],
+            [
+              "le CDD",
+              "fixed-term, with an end date",
+              "un CDD de six mois"
+            ],
+            [
+              "le stage",
+              "training period during your studies",
+              "un stage de deux mois"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u53-l3",
+      "title": "The interview",
+      "goal": "I can describe my qualities and my weak point in an interview, and understand questions about the trial period and salary.",
+      "notes": [
+        {
+          "id": "u53-l3-n1",
+          "title": "Describing your qualities",
+          "body": "Describe yourself with adjectives: **autonome** (independent), **rigoureux / rigoureuse** (careful, thorough), **ponctuel(le)** (on time), **dynamique**, **organisé(e)**. Make them agree: a woman says *je suis rigoureuse et organisée*. Back each one up with an example: *je suis ponctuelle, je ne suis jamais en retard*.",
+          "examples": [
+            {
+              "fr": "Je suis rigoureuse et très organisée.",
+              "en": "I am thorough and very organised."
+            },
+            {
+              "fr": "Il est autonome : il n'a pas besoin d'aide.",
+              "en": "He is independent: he doesn't need help."
+            },
+            {
+              "fr": "Je suis ponctuel, je ne suis jamais en retard.",
+              "en": "I am punctual, I am never late."
+            }
+          ]
+        },
+        {
+          "id": "u53-l3-n2",
+          "title": "Your weak point",
+          "body": "Recruiters often ask *Quels sont vos points forts ?* and *Quel est votre point faible ?* Give a real weak point, then say how you **gérer** it (manage it): *je gère mal le stress, alors je fais du sport*. *Gérer* changes its accent like *préférer*: *je gère*, but *nous gérons*. A **défi** is a challenge.",
+          "examples": [
+            {
+              "fr": "Quel est votre point faible ?",
+              "en": "What is your weak point?"
+            },
+            {
+              "fr": "Je gère mal le stress, alors je fais du sport.",
+              "en": "I don't handle stress well, so I do sport."
+            },
+            {
+              "fr": "Ce poste est un vrai défi pour moi.",
+              "en": "This job is a real challenge for me."
+            }
+          ]
+        },
+        {
+          "id": "u53-l3-n3",
+          "title": "Team spirit, trial period, salary",
+          "body": "**L'esprit d'équipe** is team spirit: the ability to work well with others. A new job in France usually starts with a **période d'essai** (trial period). The recruiter may ask your **prétentions salariales**, the salary you expect: answer with a range, *entre 1 800 et 2 000 euros par mois*. Both nouns are feminine plural: *quelles sont vos prétentions ?*",
+          "examples": [
+            {
+              "fr": "La période d'essai dure deux mois.",
+              "en": "The trial period lasts two months."
+            },
+            {
+              "fr": "Quelles sont vos prétentions salariales ?",
+              "en": "What salary do you expect?"
+            },
+            {
+              "fr": "Nous cherchons une personne dynamique avec l'esprit d'équipe.",
+              "en": "We are looking for a dynamic person with team spirit."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u53-l3-w1",
+          "fr": "autonome",
+          "en": "independent, self-reliant",
+          "tip": "Same form for masculine and feminine."
+        },
+        {
+          "id": "u53-l3-w2",
+          "fr": "rigoureux / rigoureuse",
+          "en": "thorough, careful",
+          "tip": "Like sérieux / sérieuse."
+        },
+        {
+          "id": "u53-l3-w3",
+          "fr": "ponctuel(le)",
+          "en": "punctual, on time",
+          "tip": "Feminine with double l: ponctuelle."
+        },
+        {
+          "id": "u53-l3-w4",
+          "fr": "dynamique",
+          "en": "dynamic, energetic",
+          "tip": "Same form for masculine and feminine."
+        },
+        {
+          "id": "u53-l3-w5",
+          "fr": "organisé(e)",
+          "en": "organised",
+          "tip": "Elle est très organisée. She is very organised."
+        },
+        {
+          "id": "u53-l3-w6",
+          "fr": "l'esprit d'équipe",
+          "en": "team spirit",
+          "tip": "Avoir l'esprit d'équipe means to be a team player."
+        },
+        {
+          "id": "u53-l3-w7",
+          "fr": "le défi",
+          "en": "challenge",
+          "tip": "Relever un défi means to take up a challenge."
+        },
+        {
+          "id": "u53-l3-w8",
+          "fr": "gérer",
+          "en": "to manage, to handle",
+          "tip": "Je gère, nous gérons."
+        },
+        {
+          "id": "u53-l3-w9",
+          "fr": "le stress",
+          "en": "stress",
+          "tip": "Gérer le stress means to handle stress."
+        },
+        {
+          "id": "u53-l3-w10",
+          "fr": "le point faible",
+          "en": "weak point, weakness",
+          "tip": "The opposite is le point fort."
+        },
+        {
+          "id": "u53-l3-w11",
+          "fr": "la période d'essai",
+          "en": "trial period",
+          "tip": "The first weeks of a new job, when either side can stop."
+        },
+        {
+          "id": "u53-l3-w12",
+          "fr": "les prétentions salariales",
+          "en": "expected salary",
+          "tip": "Feminine plural: quelles sont vos prétentions salariales ?"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u53-l3-s1",
+          "fr": "Je suis rigoureuse et très organisée.",
+          "en": "I am thorough and very organised.",
+          "note": "u53-l3-n1"
+        },
+        {
+          "id": "u53-l3-s2",
+          "fr": "Il est autonome : il n'a pas besoin d'aide.",
+          "en": "He is independent: he doesn't need help.",
+          "note": "u53-l3-n1"
+        },
+        {
+          "id": "u53-l3-s3",
+          "fr": "Je suis ponctuel, je ne suis jamais en retard.",
+          "en": "I am punctual, I am never late.",
+          "note": "u53-l3-n1"
+        },
+        {
+          "id": "u53-l3-s4",
+          "fr": "Quel est votre point faible ?",
+          "en": "What is your weak point?",
+          "note": "u53-l3-n2"
+        },
+        {
+          "id": "u53-l3-s5",
+          "fr": "Je gère mal le stress, alors je fais du sport.",
+          "en": "I don't handle stress well, so I do sport.",
+          "note": "u53-l3-n2"
+        },
+        {
+          "id": "u53-l3-s6",
+          "fr": "Ce poste est un vrai défi pour moi.",
+          "en": "This job is a real challenge for me.",
+          "note": "u53-l3-n2"
+        },
+        {
+          "id": "u53-l3-s7",
+          "fr": "La période d'essai dure deux mois.",
+          "en": "The trial period lasts two months.",
+          "note": "u53-l3-n3"
+        },
+        {
+          "id": "u53-l3-s8",
+          "fr": "Quelles sont vos prétentions salariales ?",
+          "en": "What salary do you expect?",
+          "note": "u53-l3-n3"
+        },
+        {
+          "id": "u53-l3-s9",
+          "fr": "Nous cherchons une personne dynamique avec l'esprit d'équipe.",
+          "en": "We are looking for a dynamic person with team spirit.",
+          "note": "u53-l3-n3"
+        },
+        {
+          "id": "u53-l3-s10",
+          "fr": "Pourquoi souhaitez-vous travailler dans notre entreprise ?",
+          "en": "Why do you want to work in our company?"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u53-l3-g1",
+          "prompt": "Capucine est rigoureuse et très ___.",
+          "en": "Capucine is thorough and very organised.",
+          "answer": "organisée",
+          "options": [
+            "organisée",
+            "organisé",
+            "organisés"
+          ],
+          "why": "u53-l3-n1"
+        },
+        {
+          "id": "u53-l3-g2",
+          "prompt": "Hugo est ___ : il n'est jamais en retard.",
+          "en": "Hugo is punctual: he is never late.",
+          "answer": "ponctuel",
+          "options": [
+            "ponctuel",
+            "ponctuelle",
+            "ponctuels"
+          ],
+          "why": "u53-l3-n1"
+        },
+        {
+          "id": "u53-l3-g3",
+          "prompt": "Je ___ mal le stress, alors je fais du sport.",
+          "en": "I don't handle stress well, so I do sport.",
+          "answer": "gère",
+          "options": [
+            "gère",
+            "gére",
+            "gèrent"
+          ],
+          "why": "u53-l3-n2"
+        },
+        {
+          "id": "u53-l3-g4",
+          "prompt": "Quel est votre point ___ ?",
+          "en": "What is your weak point?",
+          "answer": "faible",
+          "options": [
+            "faible",
+            "faibles",
+            "faiblesse"
+          ],
+          "why": "u53-l3-n2"
+        },
+        {
+          "id": "u53-l3-g5",
+          "prompt": "___ sont vos prétentions salariales ?",
+          "en": "What salary do you expect?",
+          "answer": "Quelles",
+          "options": [
+            "Quelles",
+            "Quels",
+            "Quel"
+          ],
+          "why": "u53-l3-n3"
+        },
+        {
+          "id": "u53-l3-g6",
+          "prompt": "La période d'___ dure deux mois.",
+          "en": "The trial period lasts two months.",
+          "answer": "essai",
+          "options": [
+            "essai",
+            "essaie"
+          ],
+          "why": "u53-l3-n3"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u53-l3-r1",
+          "kind": "dialogue",
+          "title": "L'entretien de Capucine",
+          "source": "Written for the course",
+          "intro": "Capucine is applying for a part-time job at the médiathèque, the town's public library. Madame Garnier, the director, interviews her.",
+          "lines": [
+            {
+              "who": "Mme Garnier",
+              "fr": "Bonjour, madame. Asseyez-vous, je vous en prie.",
+              "en": "Hello. Please sit down."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Merci, madame.",
+              "en": "Thank you."
+            },
+            {
+              "who": "Mme Garnier",
+              "fr": "Pourquoi souhaitez-vous travailler à la médiathèque ?",
+              "en": "Why do you want to work at the library?"
+            },
+            {
+              "who": "Capucine",
+              "fr": "J'adore les livres, et j'aime le contact avec le public. Ce poste est un vrai défi pour moi.",
+              "en": "I love books, and I like dealing with the public. This job is a real challenge for me."
+            },
+            {
+              "who": "Mme Garnier",
+              "fr": "Parlez-moi de votre parcours.",
+              "en": "Tell me about your background."
+            },
+            {
+              "who": "Capucine",
+              "fr": "J'ai travaillé deux ans dans une librairie, à temps partiel. J'ai aussi organisé des ateliers de lecture pour les enfants du village.",
+              "en": "I worked part-time in a bookshop for two years. I also ran reading workshops for the village children."
+            },
+            {
+              "who": "Mme Garnier",
+              "fr": "Quels sont vos points forts ?",
+              "en": "What are your strong points?"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Je suis rigoureuse et organisée. Je suis aussi très ponctuelle : je ne suis jamais en retard.",
+              "en": "I am thorough and organised. I'm also very punctual: I'm never late."
+            },
+            {
+              "who": "Mme Garnier",
+              "fr": "Et votre point faible ?",
+              "en": "And your weak point?"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Je gère mal le stress quand il y a beaucoup de monde. Mais j'apprends à rester calme.",
+              "en": "I don't handle stress well when it's very busy. But I'm learning to stay calm."
+            },
+            {
+              "who": "Mme Garnier",
+              "fr": "Avez-vous l'esprit d'équipe ? Nous sommes six ici.",
+              "en": "Are you a team player? There are six of us here."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Oui, j'aime travailler en équipe. À la librairie, nous étions quatre.",
+              "en": "Yes, I like working in a team. At the bookshop, there were four of us."
+            },
+            {
+              "who": "Mme Garnier",
+              "fr": "Très bien. C'est un CDD de six mois à temps partiel, avec une période d'essai d'un mois. Quelles sont vos prétentions salariales ?",
+              "en": "Very good. It's a six-month part-time fixed-term contract, with a one-month trial period. What salary do you expect?"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Je souhaiterais gagner environ mille euros par mois.",
+              "en": "I would like to earn about a thousand euros a month."
+            },
+            {
+              "who": "Mme Garnier",
+              "fr": "C'est possible. Nous vous répondrons avant vendredi.",
+              "en": "That's possible. We will give you an answer before Friday."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why does Capucine want to work at the library?",
+              "options": [
+                "She loves books and likes dealing with the public",
+                "It is close to her home",
+                "She needs a full-time job"
+              ],
+              "answer": "She loves books and likes dealing with the public"
+            },
+            {
+              "q": "Where did she work before?",
+              "options": [
+                "In a bookshop, part-time",
+                "In a school",
+                "At Basile's bakery"
+              ],
+              "answer": "In a bookshop, part-time"
+            },
+            {
+              "q": "What is her weak point?",
+              "options": [
+                "She doesn't handle stress well when it's busy",
+                "She is often late",
+                "She doesn't like working in a team"
+              ],
+              "answer": "She doesn't handle stress well when it's busy"
+            },
+            {
+              "q": "What kind of contract is it?",
+              "options": [
+                "A six-month part-time CDD",
+                "A full-time CDI",
+                "A two-month internship"
+              ],
+              "answer": "A six-month part-time CDD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u53-l4",
+      "title": "University",
+      "goal": "I can talk about French degrees, university classes and how students pay for their studies.",
+      "notes": [
+        {
+          "id": "u53-l4-n1",
+          "title": "Degrees in France: bac + years",
+          "body": "French students finish school with **le bac** (*le baccalauréat*). At **la fac** (university, informal), a **licence** takes three years and a **master** two more. People give their level as the number of years after the bac: a licence is *bac + 3*, a master *bac + 5*, a **doctorat** *bac + 8*. Note the articles: *le bac*, but *la fac*.",
+          "examples": [
+            {
+              "fr": "Après le bac, Plume est partie à la fac à Lyon.",
+              "en": "After the bac, Plume went to university in Lyon."
+            },
+            {
+              "fr": "Une licence dure trois ans, un master deux ans de plus.",
+              "en": "A bachelor's degree takes three years, a master's two more."
+            },
+            {
+              "fr": "L'année prochaine, elle voudrait faire un master de journalisme.",
+              "en": "Next year, she would like to do a master's in journalism."
+            }
+          ]
+        },
+        {
+          "id": "u53-l4-n2",
+          "title": "Classes and exams",
+          "body": "A **cours magistral** is a lecture for a big group in an **amphithéâtre** (lecture hall, *l'amphi* for short). **Les travaux dirigés** (*les TD*) are classes in small groups, with exercises. The year has two **semestres**, and each one ends with **partiels**, the university exams, marked out of 20.",
+          "examples": [
+            {
+              "fr": "Le cours magistral a lieu dans le grand amphithéâtre.",
+              "en": "The lecture takes place in the big lecture hall."
+            },
+            {
+              "fr": "Les travaux dirigés se font en petits groupes.",
+              "en": "Tutorials are done in small groups."
+            },
+            {
+              "fr": "Elle a eu quinze sur vingt à son partiel d'anglais.",
+              "en": "She got fifteen out of twenty in her English exam."
+            }
+          ],
+          "more": "Magistral has an irregular plural: les cours magistraux."
+        },
+        {
+          "id": "u53-l4-n3",
+          "title": "Paying for studies: la bourse, les frais d'inscription",
+          "body": "Public universities in France are cheap: the **frais d'inscription** (enrolment fees) are a few hundred euros a year. Students with little money can get a **bourse** (grant) from the state, and they then pay no enrolment fees. *Les frais* is always plural.",
+          "examples": [
+            {
+              "fr": "Grâce à sa bourse, Plume ne paie pas les frais d'inscription.",
+              "en": "Thanks to her grant, Plume doesn't pay enrolment fees."
+            },
+            {
+              "fr": "Les frais d'inscription sont payés en septembre.",
+              "en": "Enrolment fees are paid in September."
+            },
+            {
+              "fr": "Elle a obtenu une bourse pour ses études.",
+              "en": "She got a grant for her studies."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u53-l4-w1",
+          "fr": "le bac",
+          "en": "school-leaving exam (baccalauréat)",
+          "tip": "Short for le baccalauréat, taken at about 18."
+        },
+        {
+          "id": "u53-l4-w2",
+          "fr": "la fac",
+          "en": "university (informal)",
+          "tip": "Short for la faculté: aller à la fac."
+        },
+        {
+          "id": "u53-l4-w3",
+          "fr": "la licence",
+          "en": "bachelor's degree",
+          "tip": "Three years after the bac."
+        },
+        {
+          "id": "u53-l4-w4",
+          "fr": "le master",
+          "en": "master's degree",
+          "tip": "Two years after the licence: bac + 5."
+        },
+        {
+          "id": "u53-l4-w5",
+          "fr": "le doctorat",
+          "en": "doctorate, PhD",
+          "tip": "Bac + 8: about three years of research after a master."
+        },
+        {
+          "id": "u53-l4-w6",
+          "fr": "l'amphithéâtre",
+          "en": "lecture hall",
+          "tip": "Masculine; students say l'amphi."
+        },
+        {
+          "id": "u53-l4-w7",
+          "fr": "le cours magistral",
+          "en": "lecture",
+          "tip": "Plural: les cours magistraux."
+        },
+        {
+          "id": "u53-l4-w8",
+          "fr": "les travaux dirigés",
+          "en": "tutorials, small-group classes",
+          "tip": "Students say les TD (té-dé)."
+        },
+        {
+          "id": "u53-l4-w9",
+          "fr": "le semestre",
+          "en": "semester, term",
+          "tip": "Half of the university year."
+        },
+        {
+          "id": "u53-l4-w10",
+          "fr": "le partiel",
+          "en": "university exam (end of semester)",
+          "tip": "Often plural: les partiels de janvier."
+        },
+        {
+          "id": "u53-l4-w11",
+          "fr": "la bourse",
+          "en": "grant, scholarship",
+          "tip": "Avoir une bourse means to have a grant."
+        },
+        {
+          "id": "u53-l4-w12",
+          "fr": "les frais d'inscription",
+          "en": "enrolment fees, tuition fees",
+          "tip": "Always plural."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u53-l4-s1",
+          "fr": "Après le bac, Plume est partie à la fac à Lyon.",
+          "en": "After the bac, Plume went to university in Lyon.",
+          "note": "u53-l4-n1"
+        },
+        {
+          "id": "u53-l4-s2",
+          "fr": "Une licence dure trois ans, un master deux ans de plus.",
+          "en": "A bachelor's degree takes three years, a master's two more.",
+          "note": "u53-l4-n1"
+        },
+        {
+          "id": "u53-l4-s3",
+          "fr": "L'année prochaine, elle voudrait faire un master de journalisme.",
+          "en": "Next year, she would like to do a master's in journalism.",
+          "note": "u53-l4-n1"
+        },
+        {
+          "id": "u53-l4-s4",
+          "fr": "Le cours magistral a lieu dans le grand amphithéâtre.",
+          "en": "The lecture takes place in the big lecture hall.",
+          "note": "u53-l4-n2"
+        },
+        {
+          "id": "u53-l4-s5",
+          "fr": "Les travaux dirigés se font en petits groupes.",
+          "en": "Tutorials are done in small groups.",
+          "note": "u53-l4-n2"
+        },
+        {
+          "id": "u53-l4-s6",
+          "fr": "Plume travaille beaucoup pour les partiels du premier semestre.",
+          "en": "Plume is working hard for the first-semester exams.",
+          "note": "u53-l4-n2"
+        },
+        {
+          "id": "u53-l4-s7",
+          "fr": "Elle a eu quinze sur vingt à son partiel d'anglais.",
+          "en": "She got fifteen out of twenty in her English exam.",
+          "note": "u53-l4-n2"
+        },
+        {
+          "id": "u53-l4-s8",
+          "fr": "Grâce à sa bourse, Plume ne paie pas les frais d'inscription.",
+          "en": "Thanks to her grant, Plume doesn't pay enrolment fees.",
+          "note": "u53-l4-n3"
+        },
+        {
+          "id": "u53-l4-s9",
+          "fr": "Un doctorat demande au moins trois ans de recherche.",
+          "en": "A doctorate takes at least three years of research.",
+          "note": "u53-l4-n1"
+        },
+        {
+          "id": "u53-l4-s10",
+          "fr": "La fac se trouve à vingt minutes du centre-ville.",
+          "en": "The university is twenty minutes from the town centre."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u53-l4-g1",
+          "prompt": "Après ___ bac, elle est partie à la fac.",
+          "en": "After the bac, she went to university.",
+          "answer": "le",
+          "options": [
+            "le",
+            "la",
+            "l'"
+          ],
+          "why": "u53-l4-n1"
+        },
+        {
+          "id": "u53-l4-g2",
+          "prompt": "Le cours ___ a lieu dans l'amphithéâtre.",
+          "en": "The lecture takes place in the lecture hall.",
+          "answer": "magistral",
+          "options": [
+            "magistral",
+            "magistrale",
+            "magistraux"
+          ],
+          "why": "u53-l4-n2"
+        },
+        {
+          "id": "u53-l4-g3",
+          "prompt": "Les travaux ___ se font en petits groupes.",
+          "en": "Tutorials are done in small groups.",
+          "answer": "dirigés",
+          "options": [
+            "dirigés",
+            "dirigées",
+            "dirigé"
+          ],
+          "why": "u53-l4-n2"
+        },
+        {
+          "id": "u53-l4-g4",
+          "prompt": "Elle a obtenu ___ bourse pour ses études.",
+          "en": "She got a grant for her studies.",
+          "answer": "une",
+          "options": [
+            "une",
+            "un"
+          ],
+          "why": "u53-l4-n3"
+        },
+        {
+          "id": "u53-l4-g5",
+          "prompt": "Les frais d'inscription ___ payés en septembre.",
+          "en": "Enrolment fees are paid in September.",
+          "answer": "sont",
+          "options": [
+            "sont",
+            "est",
+            "ont"
+          ],
+          "why": "u53-l4-n3"
+        },
+        {
+          "id": "u53-l4-g6",
+          "prompt": "Elle fait ses études ___ la fac de Lyon.",
+          "en": "She studies at the university of Lyon.",
+          "answer": "à",
+          "options": [
+            "à",
+            "sur",
+            "chez"
+          ],
+          "why": "u53-l4-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u53-l4-v1",
+          "kind": "timeline",
+          "title": "From the bac to the doctorate",
+          "caption": "French degrees are counted in years after the bac.",
+          "points": [
+            {
+              "label": "Bac",
+              "fr": "le bac",
+              "en": "end of secondary school, at about 18"
+            },
+            {
+              "label": "Bac + 3",
+              "fr": "la licence",
+              "en": "bachelor's degree, three years"
+            },
+            {
+              "label": "Bac + 5",
+              "fr": "le master",
+              "en": "master's degree, two more years"
+            },
+            {
+              "label": "Bac + 8",
+              "fr": "le doctorat",
+              "en": "doctorate, about three more years"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u53-l5",
+      "title": "A cover letter",
+      "goal": "I can read a cover letter, follow its plan and use its key phrases in a letter of my own.",
+      "notes": [
+        {
+          "id": "u53-l5-n1",
+          "title": "The plan of a cover letter",
+          "body": "A French **lettre de motivation** fits on one page and has four parts: who you are and why you are writing; why this company; what you can bring; and what you would like next, usually an interview. It opens and closes with the formal phrases from lesson 1. To offer an interview, write **je me tiens à votre disposition** (I am available to you).",
+          "examples": [
+            {
+              "fr": "Actuellement étudiante, je me permets de vous proposer ma candidature.",
+              "en": "As a current student, I would like to put forward my application."
+            },
+            {
+              "fr": "J'apprécie particulièrement votre rubrique « Vie locale ».",
+              "en": "I particularly like your \"Local life\" section."
+            },
+            {
+              "fr": "Je me tiens à votre disposition pour un entretien.",
+              "en": "I am available for an interview."
+            }
+          ]
+        },
+        {
+          "id": "u53-l5-n2",
+          "title": "Showing motivation: passionné par, acquérir, contribuer à",
+          "body": "Say what you love with **être passionné(e) par**, what you have learnt with **acquérir** (to gain; past participle *acquis*), and what you can give with **contribuer à**. An **enrichissant(e)** experience is a rewarding one. The conditional makes a wish polite: *ce stage me permettrait de...* (this internship would allow me to...).",
+          "examples": [
+            {
+              "fr": "Je suis passionnée par le journalisme depuis le lycée.",
+              "en": "I have been passionate about journalism since secondary school."
+            },
+            {
+              "fr": "Pendant mes études, j'ai acquis de bonnes bases en rédaction.",
+              "en": "During my studies, I gained a good grounding in writing."
+            },
+            {
+              "fr": "Je souhaiterais contribuer à votre rubrique avec des reportages.",
+              "en": "I would like to contribute reports to your section."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u53-l5-w1",
+          "fr": "actuellement",
+          "en": "currently, at the moment",
+          "tip": "A false friend: it does not mean actually (en fait)."
+        },
+        {
+          "id": "u53-l5-w2",
+          "fr": "être titulaire de",
+          "en": "to hold (a degree, a licence)",
+          "tip": "Je suis titulaire du permis de conduire. I hold a driving licence."
+        },
+        {
+          "id": "u53-l5-w3",
+          "fr": "passionné(e)",
+          "en": "passionate, very keen",
+          "tip": "Passionné par le sport. Passionate about sport."
+        },
+        {
+          "id": "u53-l5-w4",
+          "fr": "acquérir",
+          "en": "to gain, to acquire",
+          "tip": "Past participle: acquis. J'ai acquis de l'expérience."
+        },
+        {
+          "id": "u53-l5-w5",
+          "fr": "enrichissant(e)",
+          "en": "rewarding, enriching",
+          "tip": "Une expérience enrichissante. A rewarding experience."
+        },
+        {
+          "id": "u53-l5-w6",
+          "fr": "approfondir",
+          "en": "to deepen, to go further into",
+          "tip": "Approfondir ses connaissances. To deepen your knowledge."
+        },
+        {
+          "id": "u53-l5-w7",
+          "fr": "mettre en pratique",
+          "en": "to put into practice",
+          "tip": "Mettre en pratique ce qu'on a appris."
+        },
+        {
+          "id": "u53-l5-w8",
+          "fr": "le journalisme",
+          "en": "journalism",
+          "tip": "Faire du journalisme. To work in journalism."
+        },
+        {
+          "id": "u53-l5-w9",
+          "fr": "le rédacteur en chef / la rédactrice en chef",
+          "en": "editor-in-chief",
+          "tip": "The person who runs a newspaper."
+        },
+        {
+          "id": "u53-l5-w10",
+          "fr": "la rubrique",
+          "en": "section, column (of a newspaper)",
+          "tip": "La rubrique sport. The sports section."
+        },
+        {
+          "id": "u53-l5-w11",
+          "fr": "à votre convenance",
+          "en": "at your convenience",
+          "tip": "A very polite, formal phrase."
+        },
+        {
+          "id": "u53-l5-w12",
+          "fr": "contribuer à",
+          "en": "to contribute to",
+          "tip": "Contribuer à un projet. To contribute to a project."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u53-l5-s1",
+          "fr": "Actuellement, Plume est étudiante en troisième année de licence.",
+          "en": "Plume is currently a third-year student on a bachelor's degree.",
+          "note": "u53-l5-n1"
+        },
+        {
+          "id": "u53-l5-s2",
+          "fr": "Elle est passionnée par le journalisme depuis le lycée.",
+          "en": "She has been passionate about journalism since secondary school.",
+          "note": "u53-l5-n2"
+        },
+        {
+          "id": "u53-l5-s3",
+          "fr": "Pendant ses études, elle a acquis de bonnes bases en rédaction.",
+          "en": "During her studies, she gained a good grounding in writing.",
+          "note": "u53-l5-n2"
+        },
+        {
+          "id": "u53-l5-s4",
+          "fr": "Ce stage lui permettrait de mettre en pratique ce qu'elle a appris.",
+          "en": "This internship would allow her to put into practice what she has learnt.",
+          "note": "u53-l5-n2"
+        },
+        {
+          "id": "u53-l5-s5",
+          "fr": "Elle voudrait approfondir ses connaissances sur la presse locale.",
+          "en": "She would like to deepen her knowledge of the local press."
+        },
+        {
+          "id": "u53-l5-s6",
+          "fr": "Plume lit souvent la rubrique « Vie locale » de L'Écho de Vallonsec.",
+          "en": "Plume often reads the \"Local life\" section of L'Écho de Vallonsec."
+        },
+        {
+          "id": "u53-l5-s7",
+          "fr": "Elle est titulaire du permis de conduire.",
+          "en": "She holds a driving licence."
+        },
+        {
+          "id": "u53-l5-s8",
+          "fr": "Son stage à la radio étudiante a été très enrichissant.",
+          "en": "Her internship at the student radio was very rewarding.",
+          "note": "u53-l5-n2"
+        },
+        {
+          "id": "u53-l5-s9",
+          "fr": "Elle écrit à la rédactrice en chef du journal.",
+          "en": "She is writing to the paper's editor-in-chief."
+        },
+        {
+          "id": "u53-l5-s10",
+          "fr": "Je souhaiterais contribuer à votre rubrique avec des reportages.",
+          "en": "I would like to contribute reports to your section.",
+          "note": "u53-l5-n2"
+        },
+        {
+          "id": "u53-l5-s11",
+          "fr": "Je suis disponible pour un entretien, à votre convenance.",
+          "en": "I am available for an interview at your convenience.",
+          "note": "u53-l5-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u53-l5-g1",
+          "prompt": "Elle est passionnée ___ le journalisme.",
+          "en": "She is passionate about journalism.",
+          "answer": "par",
+          "options": [
+            "par",
+            "à",
+            "sur"
+          ],
+          "why": "u53-l5-n2"
+        },
+        {
+          "id": "u53-l5-g2",
+          "prompt": "Pendant ses études, elle a ___ de bonnes bases.",
+          "en": "During her studies, she gained a good grounding.",
+          "answer": "acquis",
+          "options": [
+            "acquis",
+            "acquéri",
+            "acquéru"
+          ],
+          "why": "u53-l5-n2"
+        },
+        {
+          "id": "u53-l5-g3",
+          "prompt": "Je souhaiterais contribuer ___ votre rubrique.",
+          "en": "I would like to contribute to your section.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "sur"
+          ],
+          "why": "u53-l5-n2"
+        },
+        {
+          "id": "u53-l5-g4",
+          "prompt": "Ce stage me ___ de mettre en pratique mes cours.",
+          "en": "This internship would allow me to put my classes into practice.",
+          "answer": "permettrait",
+          "options": [
+            "permettrait",
+            "permettrais",
+            "permettraient"
+          ],
+          "why": "u53-l5-n2"
+        },
+        {
+          "id": "u53-l5-g5",
+          "prompt": "Je me tiens à votre ___ pour un entretien.",
+          "en": "I am available for an interview.",
+          "answer": "disposition",
+          "options": [
+            "disposition",
+            "disponible",
+            "dispose"
+          ],
+          "why": "u53-l5-n1"
+        },
+        {
+          "id": "u53-l5-g6",
+          "prompt": "Son stage à la radio a été très ___.",
+          "en": "Her internship at the radio was very rewarding.",
+          "answer": "enrichissant",
+          "options": [
+            "enrichissant",
+            "enrichissante",
+            "enrichissants"
+          ],
+          "why": "u53-l5-n2"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u53-l5-r1",
+          "kind": "letter",
+          "title": "La lettre de motivation de Plume",
+          "source": "Written for the course",
+          "intro": "Plume, a student in Lyon, wants a summer internship at L'Écho de Vallonsec, the paper of the town where she grew up. She writes to Madame Lambert, its editor-in-chief. Find the four parts of the letter.",
+          "lines": [
+            {
+              "fr": "Objet : candidature pour un stage d'été",
+              "en": "Subject: application for a summer internship"
+            },
+            {
+              "fr": "Madame la Rédactrice en chef,",
+              "en": "Dear Madam,"
+            },
+            {
+              "fr": "Actuellement étudiante en troisième année de licence d'information et de communication à Lyon, je me permets de vous proposer ma candidature pour un stage d'été à L'Écho de Vallonsec.",
+              "en": "As a third-year information and communication student in Lyon, I would like to apply for a summer internship at L'Écho de Vallonsec."
+            },
+            {
+              "fr": "Je suis passionnée par le journalisme depuis le lycée. Je lis votre journal depuis toujours, et j'apprécie particulièrement la rubrique « Vie locale ».",
+              "en": "I have been passionate about journalism since secondary school. I have always read your paper, and I particularly like the \"Local life\" section."
+            },
+            {
+              "fr": "Pendant mes études, j'ai acquis de bonnes bases en rédaction et en photographie. L'année dernière, j'ai fait un stage de deux mois dans une radio étudiante, une expérience très enrichissante.",
+              "en": "During my studies, I have gained a good grounding in writing and photography. Last year, I did a two-month internship at a student radio station, a very rewarding experience."
+            },
+            {
+              "fr": "Ce stage me permettrait de mettre en pratique ce que j'ai appris en cours, et d'approfondir mes connaissances sur la presse locale.",
+              "en": "This internship would allow me to put into practice what I have learnt in class, and to deepen my knowledge of the local press."
+            },
+            {
+              "fr": "Je suis rigoureuse, curieuse et autonome. Je suis titulaire du permis de conduire, et je pourrais contribuer à la rubrique « Vie locale » avec des reportages sur les habitants de la région.",
+              "en": "I am thorough, curious and independent. I hold a driving licence, and I could contribute reports on the people of the area to the \"Local life\" section."
+            },
+            {
+              "fr": "Je suis disponible du 1er juillet au 31 août. Vous trouverez ci-joint mon CV.",
+              "en": "I am available from 1 July to 31 August. Please find my CV attached."
+            },
+            {
+              "fr": "Je me tiens à votre disposition pour un entretien, à votre convenance.",
+              "en": "I am available for an interview at your convenience."
+            },
+            {
+              "fr": "Dans l'attente de votre réponse, je vous prie d'agréer, Madame la Rédactrice en chef, l'expression de mes salutations distinguées.",
+              "en": "Looking forward to your reply, yours faithfully,"
+            },
+            {
+              "fr": "Plume",
+              "en": "Plume"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is Plume studying?",
+              "options": [
+                "Information and communication, in her third year",
+                "A master's in journalism",
+                "Photography at a radio school"
+              ],
+              "answer": "Information and communication, in her third year"
+            },
+            {
+              "q": "What did she do last year?",
+              "options": [
+                "A two-month internship at a student radio",
+                "A job at L'Écho de Vallonsec",
+                "A trip to the region with her camera"
+              ],
+              "answer": "A two-month internship at a student radio"
+            },
+            {
+              "q": "When is she available?",
+              "options": [
+                "From 1 July to 31 August",
+                "All year",
+                "From September"
+              ],
+              "answer": "From 1 July to 31 August"
+            },
+            {
+              "q": "What could she contribute to the paper?",
+              "options": [
+                "Reports on local people for the \"Local life\" section",
+                "Sports results",
+                "Photos for the weather page"
+              ],
+              "answer": "Reports on local people for the \"Local life\" section"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

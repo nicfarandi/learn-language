@@ -15,10 +15,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **B1** (Stage 5)
 
-- [ ] Unit 52: Media and society
-- [ ] Unit 53: Work and study
-- [ ] Unit 54: Health, travel, rights
-- [ ] Unit 55: DELF B1
 
 **B2** (Stage 6)
 
@@ -116,6 +112,11 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] A1–A2 word gap closed: lesson 6 (More words) in units 19–34, ~315 words, recorded; A1–A2 now ~1,820 words
+- [x] Unit 55: DELF B1 — the four papers, timing, strategies and a mock exam
+- [x] Unit 54: Health, travel, rights — explaining a problem, insisting politely, consumer rights; Le temps des cerises and the Paris Commune
+- [x] Unit 53: Work and study — formal emails, CV and cover letter, the interview, university; Plume's cover letter
+- [x] Unit 52: Media and society — opinions, justifying, social media, environment; forum debate and screen-time chart
 - [x] Unit 51: Which one? — lequel, inversion, formal questions; admin and job applications; dialogue À la mairie
 - [x] Unit 50: Made by — the passive, par / de, on; Basile's handmade bread; article Inventé en France with a timeline
 - [x] Unit 49: He said that — reported statements, questions and orders; phone and text messages; dialogue Un message pour Léa

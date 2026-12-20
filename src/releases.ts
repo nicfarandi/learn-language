@@ -3,6 +3,17 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.19.0',
+    released: '2026-12-21 01:30',
+    title: "B1 complete, and 300 more A2 words",
+    notes: [
+      "The last four B1 units: giving and justifying opinions on media and society, formal emails and job applications, health, travel problems and consumer rights, and a full DELF B1 practice unit.",
+      "A second More words lesson in units 19 to 34: about 315 new everyday A2 words, all recorded. A1–A2 now teaches about 1,800 words, as planned.",
+      "Read a forum debate, Plume's cover letter, sing Le temps des cerises and learn about the Paris Commune.",
+      "Fixes: three gaps that had two right answers, a few story contradictions, and the pronunciation of e-mail.",
+    ],
+  },
+  {
     version: '0.18.0',
     released: '2026-12-21 09:00',
     title: 'B1: units 48–51',

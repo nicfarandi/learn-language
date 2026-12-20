@@ -1276,6 +1276,408 @@
           ]
         }
       ]
+    },
+    {
+      "id": "u26-l6",
+      "title": "More words: the kitchen and cooking",
+      "goal": "Name kitchen things such as la poêle and la passoire, and say what is boiling, raw, cooked or burnt.",
+      "notes": [
+        {
+          "id": "u26-l6-n1",
+          "title": "Cooking verbs: bouillir, remuer, égoutter",
+          "body": "**Remuer** (to stir) and **égoutter** (to drain) are regular **-er** verbs: *je remue*, *nous égouttons*. **Bouillir** (to boil) is irregular: *il bout*, *ils bouillent*. You will mostly need **l'eau bout** (the water is boiling) and **faire bouillir** (to bring to the boil): *je fais bouillir de l'eau*.",
+          "examples": [
+            {
+              "fr": "L'eau bout : je mets les pâtes.",
+              "en": "The water is boiling: I'm putting the pasta in."
+            },
+            {
+              "fr": "Je fais bouillir de l'eau pour le thé.",
+              "en": "I'm boiling some water for the tea."
+            },
+            {
+              "fr": "Hugo remue la soupe avec la louche.",
+              "en": "Hugo is stirring the soup with the ladle."
+            }
+          ],
+          "more": "Bouillir in the present: je bous, tu bous, il bout, nous bouillons, vous bouillez, ils bouillent."
+        },
+        {
+          "id": "u26-l6-n2",
+          "title": "Cru, cuit and brûlé agree with the noun",
+          "body": "**Cru** (raw), **cuit** (cooked) and **brûlé** (burnt) are describing words, so they agree with the noun: add **-e** for a feminine noun and **-s** for a plural. *Une carotte crue*, *des pommes de terre cuites*, *un gâteau brûlé*. You can hear the **t** of *cuite*, but not of *cuit*.",
+          "examples": [
+            {
+              "fr": "Les carottes sont crues, pas cuites !",
+              "en": "The carrots are raw, not cooked!"
+            },
+            {
+              "fr": "La viande est bien cuite ?",
+              "en": "Is the meat well cooked?"
+            },
+            {
+              "fr": "Oh non, le poulet est brûlé !",
+              "en": "Oh no, the chicken is burnt!"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u26-l6-w1",
+          "fr": "la poêle",
+          "en": "frying pan",
+          "tip": "Say pwal, like the a in cat."
+        },
+        {
+          "id": "u26-l6-w2",
+          "fr": "le micro-ondes",
+          "en": "microwave",
+          "tip": "Same form in the plural: des micro-ondes."
+        },
+        {
+          "id": "u26-l6-w3",
+          "fr": "le congélateur",
+          "en": "freezer",
+          "tip": "The cold part under or above le frigo."
+        },
+        {
+          "id": "u26-l6-w4",
+          "fr": "la bouilloire",
+          "en": "kettle",
+          "tip": "From bouillir, to boil."
+        },
+        {
+          "id": "u26-l6-w5",
+          "fr": "le grille-pain",
+          "en": "toaster",
+          "tip": "Grille + pain: it grills the bread."
+        },
+        {
+          "id": "u26-l6-w6",
+          "fr": "la planche à découper",
+          "en": "chopping board",
+          "tip": "Une planche = a board."
+        },
+        {
+          "id": "u26-l6-w7",
+          "fr": "la louche",
+          "en": "ladle",
+          "tip": "For soup: une louche de soupe."
+        },
+        {
+          "id": "u26-l6-w8",
+          "fr": "la passoire",
+          "en": "colander, sieve",
+          "tip": "For draining pasta."
+        },
+        {
+          "id": "u26-l6-w9",
+          "fr": "le tablier",
+          "en": "apron",
+          "tip": "Basile wears one at the bakery."
+        },
+        {
+          "id": "u26-l6-w10",
+          "fr": "le torchon",
+          "en": "tea towel",
+          "tip": "Not une serviette, which is for your hands or at the table."
+        },
+        {
+          "id": "u26-l6-w11",
+          "fr": "la sauce",
+          "en": "sauce",
+          "tip": "Une sauce tomate = a tomato sauce."
+        },
+        {
+          "id": "u26-l6-w12",
+          "fr": "le poivre",
+          "en": "pepper (the spice)",
+          "tip": "Le sel et le poivre = salt and pepper."
+        },
+        {
+          "id": "u26-l6-w13",
+          "fr": "le persil",
+          "en": "parsley",
+          "tip": "The final l is silent: pair-SEE."
+        },
+        {
+          "id": "u26-l6-w14",
+          "fr": "une pincée",
+          "en": "a pinch",
+          "tip": "Une pincée de sel = a pinch of salt."
+        },
+        {
+          "id": "u26-l6-w15",
+          "fr": "bouillir",
+          "en": "to boil",
+          "tip": "L'eau bout = the water is boiling."
+        },
+        {
+          "id": "u26-l6-w16",
+          "fr": "remuer",
+          "en": "to stir",
+          "tip": "Je remue, nous remuons."
+        },
+        {
+          "id": "u26-l6-w17",
+          "fr": "égoutter",
+          "en": "to drain",
+          "tip": "Égoutter les pâtes = to drain the pasta."
+        },
+        {
+          "id": "u26-l6-w18",
+          "fr": "brûler",
+          "en": "to burn",
+          "tip": "Brûlé(e) = burnt."
+        },
+        {
+          "id": "u26-l6-w19",
+          "fr": "cru(e)",
+          "en": "raw",
+          "tip": "Une carotte crue = a raw carrot."
+        },
+        {
+          "id": "u26-l6-w20",
+          "fr": "cuit(e)",
+          "en": "cooked",
+          "tip": "Bien cuit = well done (meat)."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u26-l6-s1",
+          "fr": "L'eau bout : je mets les pâtes.",
+          "en": "The water is boiling: I'm putting the pasta in.",
+          "note": "u26-l6-n1"
+        },
+        {
+          "id": "u26-l6-s2",
+          "fr": "Je fais bouillir de l'eau dans la bouilloire.",
+          "en": "I'm boiling some water in the kettle.",
+          "note": "u26-l6-n1"
+        },
+        {
+          "id": "u26-l6-s3",
+          "fr": "Hugo remue la soupe avec la louche.",
+          "en": "Hugo is stirring the soup with the ladle.",
+          "note": "u26-l6-n1"
+        },
+        {
+          "id": "u26-l6-s4",
+          "fr": "J'égoutte les pâtes dans la passoire.",
+          "en": "I'm draining the pasta in the colander.",
+          "note": "u26-l6-n1"
+        },
+        {
+          "id": "u26-l6-s5",
+          "fr": "Les carottes sont crues, pas cuites !",
+          "en": "The carrots are raw, not cooked!",
+          "note": "u26-l6-n2"
+        },
+        {
+          "id": "u26-l6-s6",
+          "fr": "Oh non, le poulet est brûlé !",
+          "en": "Oh no, the chicken is burnt!",
+          "note": "u26-l6-n2"
+        },
+        {
+          "id": "u26-l6-s7",
+          "fr": "Du poivre ? Oui, j'en mets une pincée.",
+          "en": "Pepper? Yes, I'm putting in a pinch."
+        },
+        {
+          "id": "u26-l6-s8",
+          "fr": "La glace est dans le congélateur.",
+          "en": "The ice cream is in the freezer."
+        },
+        {
+          "id": "u26-l6-s9",
+          "fr": "Je mets le lait dans le micro-ondes.",
+          "en": "I put the milk in the microwave."
+        },
+        {
+          "id": "u26-l6-s10",
+          "fr": "Attention, la poêle est très chaude !",
+          "en": "Careful, the frying pan is very hot!"
+        },
+        {
+          "id": "u26-l6-s11",
+          "fr": "Basile porte un grand tablier blanc.",
+          "en": "Basile is wearing a big white apron."
+        },
+        {
+          "id": "u26-l6-s12",
+          "fr": "Le persil est sur la planche à découper.",
+          "en": "The parsley is on the chopping board."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u26-l6-g1",
+          "prompt": "L'eau ___ : je mets les pâtes.",
+          "en": "The water is boiling: I'm putting the pasta in.",
+          "answer": "bout",
+          "options": [
+            "bout",
+            "bouille",
+            "bouillent"
+          ],
+          "why": "u26-l6-n1"
+        },
+        {
+          "id": "u26-l6-g2",
+          "prompt": "Les pommes de terre ___ dans l'eau.",
+          "en": "The potatoes are boiling in the water.",
+          "answer": "bouillent",
+          "options": [
+            "bouillent",
+            "bout",
+            "bouillons"
+          ],
+          "why": "u26-l6-n1"
+        },
+        {
+          "id": "u26-l6-g3",
+          "prompt": "Hugo ___ la soupe avec la louche.",
+          "en": "Hugo is stirring the soup with the ladle.",
+          "answer": "remue",
+          "options": [
+            "remue",
+            "remues",
+            "remuent"
+          ],
+          "why": "u26-l6-n1"
+        },
+        {
+          "id": "u26-l6-g4",
+          "prompt": "Nous ___ les pâtes dans la passoire.",
+          "en": "We drain the pasta in the colander.",
+          "answer": "égouttons",
+          "options": [
+            "égouttons",
+            "égouttez",
+            "égoutte"
+          ],
+          "why": "u26-l6-n1"
+        },
+        {
+          "id": "u26-l6-g5",
+          "prompt": "Les carottes sont ___.",
+          "en": "The carrots are raw.",
+          "answer": "crues",
+          "options": [
+            "crues",
+            "cru",
+            "crus"
+          ],
+          "why": "u26-l6-n2"
+        },
+        {
+          "id": "u26-l6-g6",
+          "prompt": "La viande est bien ___ ?",
+          "en": "Is the meat well cooked?",
+          "answer": "cuite",
+          "options": [
+            "cuite",
+            "cuit",
+            "cuites"
+          ],
+          "why": "u26-l6-n2"
+        },
+        {
+          "id": "u26-l6-g7",
+          "prompt": "Oh non, le poulet est ___ !",
+          "en": "Oh no, the chicken is burnt!",
+          "answer": "brûlé",
+          "options": [
+            "brûlé",
+            "brûlée",
+            "brûlés"
+          ],
+          "why": "u26-l6-n2"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u26-l6-r1",
+          "kind": "story",
+          "title": "Le dîner de Hugo",
+          "source": "Written for the course",
+          "intro": "Hugo cooks dinner for Léa, but the phone rings at the wrong moment.",
+          "lines": [
+            {
+              "fr": "Samedi soir, Hugo a invité Léa à dîner.",
+              "en": "On Saturday evening, Hugo invited Léa to dinner."
+            },
+            {
+              "fr": "Il a mis son tablier et il a fait bouillir de l'eau.",
+              "en": "He put on his apron and boiled some water."
+            },
+            {
+              "fr": "Quand l'eau a bouilli, il a mis les pâtes.",
+              "en": "When the water boiled, he put the pasta in."
+            },
+            {
+              "fr": "Il faisait aussi une sauce tomate dans une poêle.",
+              "en": "He was also making a tomato sauce in a frying pan."
+            },
+            {
+              "fr": "Il remuait la sauce quand le téléphone a sonné.",
+              "en": "He was stirring the sauce when the phone rang."
+            },
+            {
+              "fr": "C'était sa mère ! Ils ont parlé pendant dix minutes.",
+              "en": "It was his mother! They talked for ten minutes."
+            },
+            {
+              "fr": "Quand Hugo est revenu, la sauce était brûlée.",
+              "en": "When Hugo came back, the sauce was burnt."
+            },
+            {
+              "fr": "Il a égoutté les pâtes : elles étaient trop cuites.",
+              "en": "He drained the pasta: it was overcooked."
+            },
+            {
+              "fr": "Léa a ouvert le congélateur : « Il y a une pizza ! »",
+              "en": "Léa opened the freezer: \"There's a pizza!\""
+            },
+            {
+              "fr": "Vingt minutes après, ils mangeaient une pizza, très contents.",
+              "en": "Twenty minutes later, they were eating a pizza, very happy."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What was Hugo doing when the phone rang?",
+              "options": [
+                "Stirring the sauce",
+                "Draining the pasta",
+                "Opening the freezer"
+              ],
+              "answer": "Stirring the sauce"
+            },
+            {
+              "q": "Who called Hugo?",
+              "options": [
+                "His mother",
+                "Léa",
+                "Basile"
+              ],
+              "answer": "His mother"
+            },
+            {
+              "q": "What did they eat in the end?",
+              "options": [
+                "A pizza from the freezer",
+                "The pasta with sauce",
+                "Soup"
+              ],
+              "answer": "A pizza from the freezer"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
