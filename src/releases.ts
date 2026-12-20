@@ -3,6 +3,16 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.16.0',
+    released: '2026-12-21 05:00',
+    title: 'B1: units 40–43',
+    notes: [
+      'Four more B1 units: the conditional (“If I could…”), the subjunctive (“It’s necessary that…”), feelings and doubt, and “this one, mine”.',
+      'Sing the original song “Si j’avais des ailes”, read Verlaine’s famous poem “Il pleure dans mon cœur”, set the house rules of Léa, Hugo and Capucine’s shared flat, and choose a phone with Capucine.',
+      'New pictures: conditional and subjunctive tables, polite-to-direct and sure-to-doubtful scales, and a chart comparing two (made-up) phones.',
+    ],
+  },
+  {
     version: '0.15.0',
     released: '2026-12-21 03:00',
     title: 'B1 begins: units 36–39',

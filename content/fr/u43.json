@@ -1,0 +1,1849 @@
+{
+  "id": "u43",
+  "number": 43,
+  "title": "This one, mine",
+  "summary": "Learn to point at one thing among several with celui, celle, ceux and celles, and with -ci and -là. Then say whose things are whose with le mien and le tien, compare two phones and read a dialogue at the phone shop.",
+  "canDo": [
+    "I can point at one thing among several and say which one I mean, with celui, celle, ceux and celles, and with -ci and -là.",
+    "I can say whose things are whose, with le mien, la tienne, les siens and the other possessive pronouns.",
+    "I can compare two products on price, weight, battery and quality, and say what is good or bad about each.",
+    "I can talk at a shop: ask about a good deal, a trade-in or a refund, and say whether something is worth the price."
+  ],
+  "lessons": [
+    {
+      "id": "u43-l1",
+      "title": "Celui, celle",
+      "goal": "I can point at one thing among several, and say which one I mean with celui, celle, ceux and celles.",
+      "notes": [
+        {
+          "id": "u43-l1-n1",
+          "title": "Celui, celle, ceux, celles: the one, the ones",
+          "body": "A **demonstrative pronoun** replaces a noun that was already named, so you do not repeat it. It matches that noun: **celui** for a masculine singular, **celle** for a feminine singular, **ceux** for a masculine plural and **celles** for a feminine plural. They always need a follow-up word, such as **de**, **qui**, **que** or **-ci / -là**.",
+          "examples": [
+            {
+              "fr": "Mon modèle est lourd, celui de Hugo est léger.",
+              "en": "My model is heavy, Hugo's one is light."
+            },
+            {
+              "fr": "Ces écouteurs sont beaux, mais ceux-ci sont plus solides.",
+              "en": "These earphones are nice, but these ones are sturdier."
+            },
+            {
+              "fr": "Les photos sont belles, celles-là sont meilleures.",
+              "en": "The photos are nice, those ones are better."
+            }
+          ]
+        },
+        {
+          "id": "u43-l1-n2",
+          "title": "Celui qui and celle que: the one that",
+          "body": "Add **qui** when the pronoun is the subject of the next verb, as in *the one that is*. Add **que** when it is the object, as in *the one that I want*. The meaning in English is always *the one that* or *the ones that*.",
+          "examples": [
+            {
+              "fr": "Celui qui est sur la table est à moi.",
+              "en": "The one that is on the table is mine."
+            },
+            {
+              "fr": "Celle que je veux coûte cher.",
+              "en": "The one I want is expensive."
+            },
+            {
+              "fr": "Ceux qui ont une coque ont moins de problèmes.",
+              "en": "Those who have a case have fewer problems."
+            }
+          ]
+        },
+        {
+          "id": "u43-l1-n3",
+          "title": "Celui de: the one that belongs to",
+          "body": "**Celui de** + a name or a noun means *the one of* or *the one belonging to*. Use it to say whose thing it is, without repeating the noun. It is very common in shops and at home.",
+          "examples": [
+            {
+              "fr": "Mon téléphone est cassé, je prends celui de Léa.",
+              "en": "My phone is broken, I'll take Léa's."
+            },
+            {
+              "fr": "Le modèle de Basile est plus récent que celui de Hugo.",
+              "en": "Basile's model is newer than Hugo's."
+            },
+            {
+              "fr": "Celle de la boutique coûte moins cher.",
+              "en": "The one from the shop costs less."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u43-l1-w1",
+          "fr": "le modèle",
+          "en": "model",
+          "tip": "Quel modèle tu préfères ? means which model do you prefer?"
+        },
+        {
+          "id": "u43-l1-w2",
+          "fr": "la marque",
+          "en": "brand",
+          "tip": "The name of the company that makes a product."
+        },
+        {
+          "id": "u43-l1-w3",
+          "fr": "l'appareil",
+          "en": "device, appliance",
+          "tip": "A phone, a camera or a machine can all be un appareil."
+        },
+        {
+          "id": "u43-l1-w4",
+          "fr": "la garantie",
+          "en": "warranty, guarantee",
+          "tip": "Une garantie de deux ans means a two-year warranty."
+        },
+        {
+          "id": "u43-l1-w5",
+          "fr": "la couleur",
+          "en": "colour",
+          "tip": "Quelle couleur ? means which colour?"
+        },
+        {
+          "id": "u43-l1-w6",
+          "fr": "le stockage",
+          "en": "storage",
+          "tip": "The space in a phone for photos, music and apps."
+        },
+        {
+          "id": "u43-l1-w7",
+          "fr": "la capacité",
+          "en": "capacity",
+          "tip": "La capacité de la batterie is the battery's capacity."
+        },
+        {
+          "id": "u43-l1-w8",
+          "fr": "l'écran tactile",
+          "en": "touchscreen",
+          "tip": "A screen that reacts to your finger. Tactile means touch."
+        },
+        {
+          "id": "u43-l1-w9",
+          "fr": "le poids",
+          "en": "weight",
+          "tip": "Le poids d'un téléphone is how heavy it is."
+        },
+        {
+          "id": "u43-l1-w10",
+          "fr": "la caméra",
+          "en": "camera",
+          "tip": "The camera of a phone takes photos and videos."
+        },
+        {
+          "id": "u43-l1-w11",
+          "fr": "l'autonomie",
+          "en": "battery life",
+          "tip": "Une bonne autonomie means the battery lasts a long time."
+        },
+        {
+          "id": "u43-l1-w12",
+          "fr": "argenté(e)",
+          "en": "silver",
+          "tip": "Un téléphone argenté is a silver phone."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u43-l1-s1",
+          "fr": "Ce téléphone est bien, mais celui-là est plus rapide.",
+          "en": "This phone is good, but that one is faster.",
+          "note": "u43-l1-n1"
+        },
+        {
+          "id": "u43-l1-s2",
+          "fr": "Quelle marque ? Celle de Basile ou celle de Léa ?",
+          "en": "Which brand? Basile's or Léa's?",
+          "note": "u43-l1-n3"
+        },
+        {
+          "id": "u43-l1-s3",
+          "fr": "Ces écouteurs-ci sont petits, ceux-là sont grands.",
+          "en": "These earphones are small, those ones are big.",
+          "note": "u43-l1-n1"
+        },
+        {
+          "id": "u43-l1-s4",
+          "fr": "Celui qui est sur la table est à moi.",
+          "en": "The one that is on the table is mine.",
+          "note": "u43-l1-n2"
+        },
+        {
+          "id": "u43-l1-s5",
+          "fr": "La garantie de celui-ci dure deux ans.",
+          "en": "The warranty on this one lasts two years.",
+          "note": "u43-l1-n1"
+        },
+        {
+          "id": "u43-l1-s6",
+          "fr": "J'ai oublié mon chargeur, je prends celui de Léa.",
+          "en": "I forgot my charger, I'll take Léa's.",
+          "note": "u43-l1-n3"
+        },
+        {
+          "id": "u43-l1-s7",
+          "fr": "Celle que je veux coûte moins cher que celle-là.",
+          "en": "The one I want costs less than that one.",
+          "note": "u43-l1-n2"
+        },
+        {
+          "id": "u43-l1-s8",
+          "fr": "Les couleurs sont belles, celles-ci me plaisent.",
+          "en": "The colours are nice, I like these ones.",
+          "note": "u43-l1-n1"
+        },
+        {
+          "id": "u43-l1-s9",
+          "fr": "Ce n'est pas mon appareil, c'est celui de Hugo.",
+          "en": "It is not my device, it is Hugo's.",
+          "note": "u43-l1-n3"
+        },
+        {
+          "id": "u43-l1-s10",
+          "fr": "Le poids et l'autonomie comptent beaucoup pour moi.",
+          "en": "Weight and battery life matter a lot to me."
+        },
+        {
+          "id": "u43-l1-s11",
+          "fr": "Ceux qui ont une coque ont moins de problèmes.",
+          "en": "Those who have a case have fewer problems.",
+          "note": "u43-l1-n2"
+        },
+        {
+          "id": "u43-l1-s12",
+          "fr": "La capacité de celui-là est de 256 gigaoctets.",
+          "en": "The capacity of that one is 256 gigabytes.",
+          "note": "u43-l1-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u43-l1-g1",
+          "prompt": "Ce modèle est joli, mais ___ de Hugo est plus rapide.",
+          "en": "This model is nice, but Hugo's one is faster.",
+          "answer": "celui",
+          "options": [
+            "celui",
+            "celle"
+          ],
+          "why": "u43-l1-n3"
+        },
+        {
+          "id": "u43-l1-g2",
+          "prompt": "Ces écouteurs-ci sont chers, mais ___ sont plus solides.",
+          "en": "These earphones are expensive, but these ones are sturdier.",
+          "answer": "ceux-là",
+          "options": [
+            "ceux-là",
+            "celles-là"
+          ],
+          "why": "u43-l1-n1"
+        },
+        {
+          "id": "u43-l1-g3",
+          "prompt": "Ma housse est noire, et ___ de Léa est blanche.",
+          "en": "My cover is black, and Léa's one is white.",
+          "answer": "celle",
+          "options": [
+            "celle",
+            "celui"
+          ],
+          "why": "u43-l1-n3"
+        },
+        {
+          "id": "u43-l1-g4",
+          "prompt": "___ qui est sur la table est à moi.",
+          "en": "The one that is on the table is mine.",
+          "answer": "Celui",
+          "options": [
+            "Celui",
+            "Celle"
+          ],
+          "why": "u43-l1-n2"
+        },
+        {
+          "id": "u43-l1-g5",
+          "prompt": "Les couleurs sont belles, mais ___ me plaisent le plus.",
+          "en": "The colours are nice, but these are the ones I like best.",
+          "answer": "celles-là",
+          "options": [
+            "celles-là",
+            "celui-là"
+          ],
+          "why": "u43-l1-n1"
+        },
+        {
+          "id": "u43-l1-g6",
+          "prompt": "Quel est le prix de ___ qui est argenté ?",
+          "en": "What is the price of the silver one?",
+          "answer": "celui",
+          "options": [
+            "celui",
+            "celle"
+          ],
+          "why": "u43-l1-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u43-l1-v1",
+          "kind": "table",
+          "title": "Demonstrative pronouns: the one, this one, that one",
+          "caption": "Each form matches the noun it replaces. -ci means this one, here. -là means that one, there.",
+          "head": [
+            "Form",
+            "Masculine singular",
+            "Feminine singular",
+            "Masculine plural",
+            "Feminine plural"
+          ],
+          "rows": [
+            [
+              "the one / the ones",
+              "celui",
+              "celle",
+              "ceux",
+              "celles"
+            ],
+            [
+              "this one (here)",
+              "celui-ci",
+              "celle-ci",
+              "ceux-ci",
+              "celles-ci"
+            ],
+            [
+              "that one (there)",
+              "celui-là",
+              "celle-là",
+              "ceux-là",
+              "celles-là"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u43-l2",
+      "title": "-ci, -là",
+      "goal": "I can contrast two things in a shop, saying this one and that one, and find words for shop displays.",
+      "notes": [
+        {
+          "id": "u43-l2-n1",
+          "title": "-ci and -là with pronouns: this one, that one",
+          "body": "Add **-ci** to say *this one, here* and **-là** to say *that one, there*. Use them to contrast two or more things. Keep the hyphen between the pronoun and the ending: **celui-ci**, **celle-là**, **ceux-ci**, **celles-là**.",
+          "examples": [
+            {
+              "fr": "Celui-ci est moins cher que celui-là.",
+              "en": "This one is cheaper than that one."
+            },
+            {
+              "fr": "Je préfère celle-ci, la housse est plus jolie.",
+              "en": "I prefer this one, the cover is prettier."
+            },
+            {
+              "fr": "Ceux-là sont trop grands pour moi.",
+              "en": "Those ones are too big for me."
+            }
+          ]
+        },
+        {
+          "id": "u43-l2-n2",
+          "title": "Ce, cet, cette, ces with -ci and -là",
+          "body": "With a noun, the ending goes after the noun: **ce** téléphone**-ci**, **cet** écran**-là**. Use **cet** before a vowel, **cette** for a feminine noun and **ces** for the plural. Use -ci for something close to you and -là for something further away.",
+          "examples": [
+            {
+              "fr": "Ce téléphone-ci est neuf.",
+              "en": "This phone (here) is new."
+            },
+            {
+              "fr": "Regarde cet écran-là, il est immense !",
+              "en": "Look at that screen, it is huge!"
+            },
+            {
+              "fr": "Ces écouteurs-là sont confortables.",
+              "en": "Those earphones are comfortable."
+            }
+          ]
+        },
+        {
+          "id": "u43-l2-n3",
+          "title": "Shop words: price tags, codes and trying things out",
+          "body": "In a shop, the price is on the **étiquette** (price tag). The **référence** is the product code. A **coque** or an **étui** protects a phone. Before you buy, you can ask to **tester** an item, which means to try it out.",
+          "examples": [
+            {
+              "fr": "Le prix est sur l'étiquette.",
+              "en": "The price is on the label."
+            },
+            {
+              "fr": "Tu peux tester ce produit avant de l'acheter ?",
+              "en": "Can you try this product before buying it?"
+            },
+            {
+              "fr": "Le rayon des téléphones est au fond du magasin.",
+              "en": "The phone department is at the back of the shop."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u43-l2-w1",
+          "fr": "la vitrine",
+          "en": "shop window",
+          "tip": "Regarder la vitrine means to look at the shop window."
+        },
+        {
+          "id": "u43-l2-w2",
+          "fr": "le rayon",
+          "en": "department, aisle (of a shop)",
+          "tip": "Le rayon des téléphones is the phone department."
+        },
+        {
+          "id": "u43-l2-w3",
+          "fr": "l'étiquette",
+          "en": "price tag, label",
+          "tip": "The small card with the price on it."
+        },
+        {
+          "id": "u43-l2-w4",
+          "fr": "la référence",
+          "en": "product code, reference",
+          "tip": "Give the référence to the shop to order the same item."
+        },
+        {
+          "id": "u43-l2-w5",
+          "fr": "l'étui",
+          "en": "case",
+          "tip": "Un étui protects an object, such as glasses or a phone."
+        },
+        {
+          "id": "u43-l2-w6",
+          "fr": "la coque",
+          "en": "(phone) case, shell",
+          "tip": "A hard cover that goes on the back of a phone."
+        },
+        {
+          "id": "u43-l2-w7",
+          "fr": "la housse",
+          "en": "cover, sleeve",
+          "tip": "A soft cover, such as une housse de téléphone."
+        },
+        {
+          "id": "u43-l2-w8",
+          "fr": "le câble",
+          "en": "cable",
+          "tip": "Un câble connects the phone to the charger."
+        },
+        {
+          "id": "u43-l2-w9",
+          "fr": "l'écouteur",
+          "en": "earphone, earpiece",
+          "tip": "You usually say les écouteurs, in the plural."
+        },
+        {
+          "id": "u43-l2-w10",
+          "fr": "la conseillère",
+          "en": "sales adviser (woman)",
+          "tip": "The man is un conseiller. Both help customers in a shop."
+        },
+        {
+          "id": "u43-l2-w11",
+          "fr": "tester",
+          "en": "to test, to try out",
+          "tip": "Tester un produit means to try it before you buy."
+        },
+        {
+          "id": "u43-l2-w12",
+          "fr": "le produit",
+          "en": "product",
+          "tip": "Anything you can buy in a shop is un produit."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u43-l2-s1",
+          "fr": "Celui-ci est moins cher que celui-là.",
+          "en": "This one is cheaper than that one.",
+          "note": "u43-l2-n1"
+        },
+        {
+          "id": "u43-l2-s2",
+          "fr": "Je préfère celle-ci, la housse est plus jolie.",
+          "en": "I prefer this one, the cover is prettier.",
+          "note": "u43-l2-n1"
+        },
+        {
+          "id": "u43-l2-s3",
+          "fr": "Regarde cet écran-là, il est immense !",
+          "en": "Look at that screen, it is huge!",
+          "note": "u43-l2-n2"
+        },
+        {
+          "id": "u43-l2-s4",
+          "fr": "Ce téléphone-ci est neuf, et ce modèle-là est vieux.",
+          "en": "This phone is new, and that model is old.",
+          "note": "u43-l2-n2"
+        },
+        {
+          "id": "u43-l2-s5",
+          "fr": "Le prix est écrit sur l'étiquette, à côté du produit.",
+          "en": "The price is written on the label, next to the product.",
+          "note": "u43-l2-n3"
+        },
+        {
+          "id": "u43-l2-s6",
+          "fr": "La vitrine montre les nouveaux modèles de la marque.",
+          "en": "The window shows the brand's new models."
+        },
+        {
+          "id": "u43-l2-s7",
+          "fr": "La conseillère peut me montrer la référence du produit.",
+          "en": "The adviser can show me the product's reference.",
+          "note": "u43-l2-n3"
+        },
+        {
+          "id": "u43-l2-s8",
+          "fr": "Tu veux un étui ou une coque ?",
+          "en": "Do you want a case or a shell cover?"
+        },
+        {
+          "id": "u43-l2-s9",
+          "fr": "Ces écouteurs-là sont plus confortables que ceux-ci.",
+          "en": "Those earphones are more comfortable than these ones.",
+          "note": "u43-l2-n1"
+        },
+        {
+          "id": "u43-l2-s10",
+          "fr": "Tu peux tester ce câble-ci avant d'acheter ?",
+          "en": "Can you test this cable before buying?",
+          "note": "u43-l2-n3"
+        },
+        {
+          "id": "u43-l2-s11",
+          "fr": "Le rayon des téléphones est au fond du magasin.",
+          "en": "The phone department is at the back of the shop.",
+          "note": "u43-l2-n3"
+        },
+        {
+          "id": "u43-l2-s12",
+          "fr": "Cette housse-là coûte moins cher que cette coque-ci.",
+          "en": "That cover costs less than this case.",
+          "note": "u43-l2-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u43-l2-g1",
+          "prompt": "Tu préfères ___ ou celui-là ?",
+          "en": "Do you prefer this one or that one?",
+          "answer": "celui-ci",
+          "options": [
+            "celui-ci",
+            "ceux-ci"
+          ],
+          "why": "u43-l2-n1"
+        },
+        {
+          "id": "u43-l2-g2",
+          "prompt": "Regarde ___ écran-là, il est grand.",
+          "en": "Look at that screen, it is big.",
+          "answer": "cet",
+          "options": [
+            "cet",
+            "ce"
+          ],
+          "why": "u43-l2-n2"
+        },
+        {
+          "id": "u43-l2-g3",
+          "prompt": "Le prix est écrit sur ___, près du produit.",
+          "en": "The price is written on the label, next to the product.",
+          "answer": "l'étiquette",
+          "options": [
+            "l'étiquette",
+            "la vitrine"
+          ],
+          "why": "u43-l2-n3"
+        },
+        {
+          "id": "u43-l2-g4",
+          "prompt": "Je veux une ___ pour protéger mon téléphone.",
+          "en": "I want a case to protect my phone.",
+          "answer": "coque",
+          "options": [
+            "coque",
+            "câble"
+          ],
+          "why": "u43-l2-n3"
+        },
+        {
+          "id": "u43-l2-g5",
+          "prompt": "La ___ m'explique les différences entre les deux modèles.",
+          "en": "The adviser explains the differences between the two models.",
+          "answer": "conseillère",
+          "options": [
+            "conseillère",
+            "vitrine"
+          ],
+          "why": "u43-l2-n3"
+        },
+        {
+          "id": "u43-l2-g6",
+          "prompt": "Je peux ___ le téléphone avant de l'acheter ?",
+          "en": "Can I try the phone before buying it?",
+          "answer": "tester",
+          "options": [
+            "tester",
+            "rembourser"
+          ],
+          "why": "u43-l2-n3"
+        },
+        {
+          "id": "u43-l2-g7",
+          "prompt": "Regarde la ___ du produit sur l'étiquette.",
+          "en": "Look at the product code on the label.",
+          "answer": "référence",
+          "options": [
+            "référence",
+            "housse"
+          ],
+          "why": "u43-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u43-l2-v1",
+          "kind": "table",
+          "title": "Ce, cet, cette, ces with -ci and -là",
+          "caption": "The ending goes after the noun. -ci is close to you, -là is further away.",
+          "head": [
+            "Noun",
+            "Close: this, here",
+            "Far: that, there"
+          ],
+          "rows": [
+            [
+              "masculine: téléphone",
+              "ce téléphone-ci",
+              "ce téléphone-là"
+            ],
+            [
+              "before a vowel: écran",
+              "cet écran-ci",
+              "cet écran-là"
+            ],
+            [
+              "feminine: housse",
+              "cette housse-ci",
+              "cette housse-là"
+            ],
+            [
+              "plural: écouteurs",
+              "ces écouteurs-ci",
+              "ces écouteurs-là"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u43-l2-r1",
+          "kind": "dialogue",
+          "title": "Celui-ci ou celui-là ?",
+          "source": "Written for the course",
+          "intro": "Léa and Hugo stand in front of a shop window and look at a phone case and a cover. Minou is with them.",
+          "lines": [
+            {
+              "who": "Léa",
+              "fr": "Regarde la vitrine, Hugo. Tu préfères cette coque-ci ou cette housse-là ?",
+              "en": "Look at the window, Hugo. Do you prefer this case or that cover?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je préfère celle-ci, elle est bleue. Celle-là est plus solide, par contre.",
+              "en": "I prefer this one, it's blue. That one is sturdier, though."
+            },
+            {
+              "who": "Léa",
+              "fr": "C'est vrai, mais elle est lourde. Tu veux la tester ?",
+              "en": "That's true, but it's heavy. Do you want to try it?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Pas besoin. Celle-là est trop grande pour mon téléphone.",
+              "en": "No need. That one is too big for my phone."
+            },
+            {
+              "who": "Léa",
+              "fr": "Alors prends celle-ci ! Elle coûte moins cher que l'autre.",
+              "en": "Then take this one! It costs less than the other one."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Tu as vu le prix ? Il est écrit sur l'étiquette, là, près de la référence.",
+              "en": "Did you see the price? It's written on the label there, next to the reference."
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui, c'est raisonnable. Et ton étui, c'est celui de la boutique ?",
+              "en": "Yes, it's reasonable. And your case, is it the one from the shop?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Non, celui-ci vient du rayon des téléphones, à côté. Le mien est à la maison.",
+              "en": "No, this one comes from the phone department next door. Mine is at home."
+            },
+            {
+              "who": "Léa",
+              "fr": "Regarde Minou ! Il est en train de regarder les écouteurs.",
+              "en": "Look at Minou! He is looking at the earphones."
+            },
+            {
+              "who": "Minou",
+              "fr": "Miaou !",
+              "en": "Meow!"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Non, Minou, tu n'achètes rien aujourd'hui. Bon, on entre ? Je veux tester ces écouteurs-là.",
+              "en": "No, Minou, you're not buying anything today. Right, shall we go in? I want to try those earphones."
+            },
+            {
+              "who": "Léa",
+              "fr": "D'accord, mais après, on prend un croissant chez Basile !",
+              "en": "Fine, but afterwards we'll have a croissant at Basile's!"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Bonne idée ! Et tu sais quoi ? Ce magasin est le meilleur de la rue.",
+              "en": "Good idea! And you know what? This shop is the best on the street."
+            },
+            {
+              "who": "Léa",
+              "fr": "Je ne sais pas. Celui de la place est aussi très bien.",
+              "en": "I don't know. The one on the square is very good too."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Which case does Hugo prefer?",
+              "options": [
+                "The blue one",
+                "The black one",
+                "The green one"
+              ],
+              "answer": "The blue one"
+            },
+            {
+              "q": "Why does Hugo not want the sturdier cover?",
+              "options": [
+                "It is too big for his phone",
+                "It is too expensive",
+                "It is the wrong colour"
+              ],
+              "answer": "It is too big for his phone"
+            },
+            {
+              "q": "What is Minou looking at?",
+              "options": [
+                "The earphones",
+                "The cases",
+                "The keys"
+              ],
+              "answer": "The earphones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u43-l3",
+      "title": "Le mien, le tien",
+      "goal": "I can say whose things are whose, and talk about phone plans and second-hand items.",
+      "notes": [
+        {
+          "id": "u43-l3-n1",
+          "title": "Possessive pronouns: mine, yours, ours",
+          "body": "A **possessive pronoun** replaces *my phone* or *your case* when the noun is already known. It has an article: **le / la / les**. The form matches the thing owned, not the owner: **le mien** (mine), **le tien** (yours), **le sien** (his or hers), **le nôtre** (ours), **le vôtre** (yours, plural or polite), **le leur** (theirs). Use **la** for a feminine thing and **les** for plurals.",
+          "examples": [
+            {
+              "fr": "Ce téléphone est le mien.",
+              "en": "This phone is mine."
+            },
+            {
+              "fr": "Ma coque est noire, la tienne est rouge.",
+              "en": "My case is black, yours is red."
+            },
+            {
+              "fr": "Mes écouteurs sont ici, les siens sont là-bas.",
+              "en": "My earphones are here, his are over there."
+            }
+          ]
+        },
+        {
+          "id": "u43-l3-n2",
+          "title": "Le sien: his or hers",
+          "body": "**Le sien** can mean *his* or *hers*. The context tells you which one. Only the article and the ending change: **le sien, la sienne, les siens, les siennes**. Use **le tien** and **la tienne** in the same way for *you*, with the right gender.",
+          "examples": [
+            {
+              "fr": "À qui est ce forfait ? C'est le sien.",
+              "en": "Whose plan is this? It's hers."
+            },
+            {
+              "fr": "Ma carte SIM est dans le tiroir, la tienne aussi ?",
+              "en": "My SIM card is in the drawer, yours too?"
+            },
+            {
+              "fr": "Ce n'est pas le mien, c'est le sien.",
+              "en": "It's not mine, it's his."
+            }
+          ]
+        },
+        {
+          "id": "u43-l3-n3",
+          "title": "À qui est… ? and à moi, à toi",
+          "body": "To ask whose something is, say **À qui est…?** To answer, say **C'est à moi / à toi / à lui** (it's mine, yours, his). A possessive pronoun works too. **Appartenir à** means *to belong to*. Both forms are correct.",
+          "examples": [
+            {
+              "fr": "À qui est ce téléphone ? C'est à moi.",
+              "en": "Whose phone is this? It's mine."
+            },
+            {
+              "fr": "Ce téléphone appartient à Basile.",
+              "en": "This phone belongs to Basile."
+            },
+            {
+              "fr": "Cette housse est à toi, Léa ?",
+              "en": "Is this cover yours, Léa?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u43-l3-w1",
+          "fr": "le forfait",
+          "en": "mobile phone plan",
+          "tip": "Un forfait is a monthly plan with calls and data included."
+        },
+        {
+          "id": "u43-l3-w2",
+          "fr": "la carte SIM",
+          "en": "SIM card",
+          "tip": "The small card that goes inside the phone."
+        },
+        {
+          "id": "u43-l3-w3",
+          "fr": "la sauvegarde",
+          "en": "backup",
+          "tip": "Faire une sauvegarde means to make a backup copy."
+        },
+        {
+          "id": "u43-l3-w4",
+          "fr": "la recharge",
+          "en": "top-up (credit)",
+          "tip": "Une recharge is credit added to a prepaid phone."
+        },
+        {
+          "id": "u43-l3-w5",
+          "fr": "la messagerie",
+          "en": "voicemail, messaging",
+          "tip": "La messagerie vocale is the voicemail."
+        },
+        {
+          "id": "u43-l3-w6",
+          "fr": "d'occasion",
+          "en": "second-hand",
+          "tip": "Un téléphone d'occasion is a phone someone has used before."
+        },
+        {
+          "id": "u43-l3-w7",
+          "fr": "reconditionné(e)",
+          "en": "refurbished",
+          "tip": "Repaired and checked, then sold again at a lower price."
+        },
+        {
+          "id": "u43-l3-w8",
+          "fr": "la rayure",
+          "en": "scratch",
+          "tip": "Une rayure sur l'écran is a scratch on the screen."
+        },
+        {
+          "id": "u43-l3-w9",
+          "fr": "abîmé(e)",
+          "en": "damaged",
+          "tip": "A little broken or worn: une housse abîmée."
+        },
+        {
+          "id": "u43-l3-w10",
+          "fr": "l'état",
+          "en": "condition, state",
+          "tip": "En bon état means in good condition."
+        },
+        {
+          "id": "u43-l3-w11",
+          "fr": "appartenir à",
+          "en": "to belong to",
+          "tip": "Ce livre m'appartient means this book is mine."
+        },
+        {
+          "id": "u43-l3-w12",
+          "fr": "le propriétaire",
+          "en": "owner",
+          "tip": "La propriétaire is the woman who owns something."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u43-l3-s1",
+          "fr": "Ce téléphone est le mien.",
+          "en": "This phone is mine.",
+          "note": "u43-l3-n1"
+        },
+        {
+          "id": "u43-l3-s2",
+          "fr": "Ma carte SIM est dans le tiroir, la tienne aussi ?",
+          "en": "My SIM card is in the drawer, yours too?",
+          "note": "u43-l3-n2"
+        },
+        {
+          "id": "u43-l3-s3",
+          "fr": "Tes écouteurs sont cassés, mais les miens marchent bien.",
+          "en": "Your earphones are broken, but mine work fine.",
+          "note": "u43-l3-n1"
+        },
+        {
+          "id": "u43-l3-s4",
+          "fr": "À qui est ce forfait ? C'est le sien.",
+          "en": "Whose plan is this? It's his.",
+          "note": "u43-l3-n2"
+        },
+        {
+          "id": "u43-l3-s5",
+          "fr": "Ce n'est pas mon appareil, c'est à toi.",
+          "en": "It is not my device, it is yours.",
+          "note": "u43-l3-n3"
+        },
+        {
+          "id": "u43-l3-s6",
+          "fr": "Ce modèle est d'occasion, le sien est reconditionné.",
+          "en": "This model is second-hand, his one is refurbished.",
+          "note": "u43-l3-n2"
+        },
+        {
+          "id": "u43-l3-s7",
+          "fr": "Je fais une sauvegarde de mes photos chaque semaine.",
+          "en": "I make a backup of my photos every week."
+        },
+        {
+          "id": "u43-l3-s8",
+          "fr": "Il y a une rayure sur ton téléphone.",
+          "en": "There is a scratch on your phone."
+        },
+        {
+          "id": "u43-l3-s9",
+          "fr": "Ma messagerie est pleine, envoie-moi plutôt un message.",
+          "en": "My voicemail is full, send me a text instead."
+        },
+        {
+          "id": "u43-l3-s10",
+          "fr": "Ce téléphone appartient à Basile, pas à Léa.",
+          "en": "This phone belongs to Basile, not to Léa.",
+          "note": "u43-l3-n3"
+        },
+        {
+          "id": "u43-l3-s11",
+          "fr": "L'état du téléphone est très bon, il est presque neuf.",
+          "en": "The phone's condition is very good, it is almost new."
+        },
+        {
+          "id": "u43-l3-s12",
+          "fr": "Le propriétaire de cet appareil est absent.",
+          "en": "The owner of this device is away."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u43-l3-g1",
+          "prompt": "Ce n'est pas le tien, c'est ___.",
+          "en": "It isn't yours, it's mine.",
+          "answer": "le mien",
+          "options": [
+            "le mien",
+            "la mienne"
+          ],
+          "why": "u43-l3-n1"
+        },
+        {
+          "id": "u43-l3-g2",
+          "prompt": "Ma coque est noire, et ___ est rouge.",
+          "en": "My case is black, and yours is red.",
+          "answer": "la tienne",
+          "options": [
+            "la tienne",
+            "le tien"
+          ],
+          "why": "u43-l3-n1"
+        },
+        {
+          "id": "u43-l3-g3",
+          "prompt": "Tes écouteurs ? ___ sont dans le sac.",
+          "en": "Your earphones? Mine are in the bag.",
+          "answer": "Les miens",
+          "options": [
+            "Les miens",
+            "Le mien"
+          ],
+          "why": "u43-l3-n1"
+        },
+        {
+          "id": "u43-l3-g4",
+          "prompt": "Ce forfait n'est pas le mien, c'est ___.",
+          "en": "This plan isn't mine, it's his.",
+          "answer": "le sien",
+          "options": [
+            "le sien",
+            "la sienne"
+          ],
+          "why": "u43-l3-n2"
+        },
+        {
+          "id": "u43-l3-g5",
+          "prompt": "Mon téléphone est abîmé, mais ___ est en bon état.",
+          "en": "My phone is damaged, but yours is in good condition.",
+          "answer": "le tien",
+          "options": [
+            "le tien",
+            "la tienne"
+          ],
+          "why": "u43-l3-n1"
+        },
+        {
+          "id": "u43-l3-g6",
+          "prompt": "Les clés ? Elles sont à ___, Hugo.",
+          "en": "The keys? They're yours, Hugo.",
+          "answer": "toi",
+          "options": [
+            "toi",
+            "tu"
+          ],
+          "why": "u43-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u43-l3-v1",
+          "kind": "table",
+          "title": "Possessive pronouns: le mien and the others",
+          "caption": "The form matches the thing owned. The owner's gender does not change the ending.",
+          "head": [
+            "Owner",
+            "Masculine singular",
+            "Feminine singular",
+            "Masculine plural",
+            "Feminine plural"
+          ],
+          "rows": [
+            [
+              "I (je)",
+              "le mien",
+              "la mienne",
+              "les miens",
+              "les miennes"
+            ],
+            [
+              "you (tu)",
+              "le tien",
+              "la tienne",
+              "les tiens",
+              "les tiennes"
+            ],
+            [
+              "he, she (il, elle)",
+              "le sien",
+              "la sienne",
+              "les siens",
+              "les siennes"
+            ],
+            [
+              "we (nous)",
+              "le nôtre",
+              "la nôtre",
+              "les nôtres",
+              "les nôtres"
+            ],
+            [
+              "you (vous)",
+              "le vôtre",
+              "la vôtre",
+              "les vôtres",
+              "les vôtres"
+            ],
+            [
+              "they (ils, elles)",
+              "le leur",
+              "la leur",
+              "les leurs",
+              "les leurs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u43-l4",
+      "title": "Comparing products",
+      "goal": "I can compare two products on price, weight, battery and quality, and say what is good or bad about each.",
+      "notes": [
+        {
+          "id": "u43-l4-n1",
+          "title": "Comparing: plus, moins, aussi… que",
+          "body": "Use **plus … que** (more … than), **moins … que** (less … than) and **aussi … que** (as … as) with an adjective. The adjective goes after the verb, and **que** comes before the second item. Useful adjectives are *solide* (sturdy), *fragile* (fragile) and *léger* (light).",
+          "examples": [
+            {
+              "fr": "Le modèle Aurore 5 est plus léger que le Nova 2.",
+              "en": "The Aurore 5 model is lighter than the Nova 2."
+            },
+            {
+              "fr": "Ce modèle est aussi solide que le mien.",
+              "en": "This model is as sturdy as mine."
+            },
+            {
+              "fr": "Cette coque coûte moins que celle-là.",
+              "en": "This case costs less than that one."
+            }
+          ]
+        },
+        {
+          "id": "u43-l4-n2",
+          "title": "The most and the least: le plus, le moins",
+          "body": "To say *the most* or *the least*, put **le plus** or **le moins** before the adjective. Use **le** with a masculine noun and **la** with a feminine one, then **de** to name the group: *le plus … du rayon* (the most … in the department).",
+          "examples": [
+            {
+              "fr": "C'est le téléphone le plus solide du rayon.",
+              "en": "It's the sturdiest phone in the department."
+            },
+            {
+              "fr": "C'est le modèle le plus économique.",
+              "en": "It's the most economical model."
+            },
+            {
+              "fr": "C'est la coque la plus pratique de la vitrine.",
+              "en": "It's the most practical case in the window."
+            }
+          ]
+        },
+        {
+          "id": "u43-l4-n3",
+          "title": "Pros, cons and value",
+          "body": "Use **l'avantage** for an advantage and **l'inconvénient** for a disadvantage. A **défaut** is a flaw, often a small one. To talk about value, say **un bon rapport qualité-prix**: good quality for the price.",
+          "examples": [
+            {
+              "fr": "L'avantage de ce modèle, c'est l'autonomie.",
+              "en": "The advantage of this model is its battery life."
+            },
+            {
+              "fr": "L'inconvénient, c'est le poids : il est lourd.",
+              "en": "The disadvantage is the weight: it is heavy."
+            },
+            {
+              "fr": "Son seul défaut : il se raye facilement.",
+              "en": "Its only flaw: it scratches easily."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u43-l4-w1",
+          "fr": "le rapport qualité-prix",
+          "en": "value for money",
+          "tip": "Un bon rapport qualité-prix means good value."
+        },
+        {
+          "id": "u43-l4-w2",
+          "fr": "solide",
+          "en": "sturdy, strong",
+          "tip": "The same form for masculine and feminine."
+        },
+        {
+          "id": "u43-l4-w3",
+          "fr": "fragile",
+          "en": "fragile",
+          "tip": "Un objet fragile casse facilement."
+        },
+        {
+          "id": "u43-l4-w4",
+          "fr": "léger / légère",
+          "en": "light (not heavy)",
+          "tip": "The opposite is lourd."
+        },
+        {
+          "id": "u43-l4-w5",
+          "fr": "lourd / lourde",
+          "en": "heavy",
+          "tip": "Un téléphone lourd pèse beaucoup."
+        },
+        {
+          "id": "u43-l4-w6",
+          "fr": "économique",
+          "en": "economical, cheap to use",
+          "tip": "Un modèle économique coûte peu à l'usage."
+        },
+        {
+          "id": "u43-l4-w7",
+          "fr": "l'avantage",
+          "en": "advantage",
+          "tip": "The opposite is l'inconvénient."
+        },
+        {
+          "id": "u43-l4-w8",
+          "fr": "l'inconvénient",
+          "en": "disadvantage, drawback",
+          "tip": "Un inconvénient is a negative point."
+        },
+        {
+          "id": "u43-l4-w9",
+          "fr": "le défaut",
+          "en": "flaw, defect",
+          "tip": "Un petit défaut is a small flaw."
+        },
+        {
+          "id": "u43-l4-w10",
+          "fr": "la durée de vie",
+          "en": "lifespan",
+          "tip": "La durée de vie d'un téléphone is how many years it lasts."
+        },
+        {
+          "id": "u43-l4-w11",
+          "fr": "haut de gamme",
+          "en": "high-end, top of the range",
+          "tip": "Expensive and very well made, in the top range."
+        },
+        {
+          "id": "u43-l4-w12",
+          "fr": "l'entrée de gamme",
+          "en": "entry-level, basic range",
+          "tip": "Simpler and cheaper than the top range."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u43-l4-s1",
+          "fr": "Le modèle Aurore 5 est plus léger que le Nova 2.",
+          "en": "The Aurore 5 model is lighter than the Nova 2.",
+          "note": "u43-l4-n1"
+        },
+        {
+          "id": "u43-l4-s2",
+          "fr": "Ce modèle est aussi solide que le mien.",
+          "en": "This model is as sturdy as mine.",
+          "note": "u43-l4-n1"
+        },
+        {
+          "id": "u43-l4-s3",
+          "fr": "C'est le téléphone le plus économique du rayon.",
+          "en": "It is the most economical phone in the department.",
+          "note": "u43-l4-n2"
+        },
+        {
+          "id": "u43-l4-s4",
+          "fr": "C'est la coque la plus pratique de la vitrine.",
+          "en": "It is the most practical case in the window.",
+          "note": "u43-l4-n2"
+        },
+        {
+          "id": "u43-l4-s5",
+          "fr": "L'avantage de ce modèle, c'est l'autonomie.",
+          "en": "The advantage of this model is its battery life.",
+          "note": "u43-l4-n3"
+        },
+        {
+          "id": "u43-l4-s6",
+          "fr": "L'inconvénient, c'est le poids : il est lourd.",
+          "en": "The disadvantage is the weight: it is heavy.",
+          "note": "u43-l4-n3"
+        },
+        {
+          "id": "u43-l4-s7",
+          "fr": "Cette coque est fragile, mais elle coûte peu.",
+          "en": "This case is fragile, but it costs little."
+        },
+        {
+          "id": "u43-l4-s8",
+          "fr": "Son seul défaut : il se raye facilement.",
+          "en": "Its only flaw: it scratches easily.",
+          "note": "u43-l4-n3"
+        },
+        {
+          "id": "u43-l4-s9",
+          "fr": "Cet appareil est haut de gamme, mais il a un bon rapport qualité-prix.",
+          "en": "This device is high-end, but it is good value for money."
+        },
+        {
+          "id": "u43-l4-s10",
+          "fr": "La durée de vie de ce téléphone est longue.",
+          "en": "The lifespan of this phone is long."
+        },
+        {
+          "id": "u43-l4-s11",
+          "fr": "Un modèle d'entrée de gamme coûte souvent moins.",
+          "en": "An entry-level model often costs less."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u43-l4-g1",
+          "prompt": "Ce modèle est ___ léger que l'autre.",
+          "en": "This model is lighter than the other one.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "le plus"
+          ],
+          "why": "u43-l4-n1"
+        },
+        {
+          "id": "u43-l4-g2",
+          "prompt": "C'est le téléphone ___ solide du rayon.",
+          "en": "It's the sturdiest phone in the department.",
+          "answer": "le plus",
+          "options": [
+            "le plus",
+            "plus de"
+          ],
+          "why": "u43-l4-n2"
+        },
+        {
+          "id": "u43-l4-g3",
+          "prompt": "Sa batterie est un grand ___.",
+          "en": "Its battery is a big advantage.",
+          "answer": "avantage",
+          "options": [
+            "avantage",
+            "inconvénient"
+          ],
+          "why": "u43-l4-n3"
+        },
+        {
+          "id": "u43-l4-g4",
+          "prompt": "Le poids est un ___ pour moi, car ce modèle est lourd.",
+          "en": "Weight is a drawback for me, because this model is heavy.",
+          "answer": "inconvénient",
+          "options": [
+            "inconvénient",
+            "avantage"
+          ],
+          "why": "u43-l4-n3"
+        },
+        {
+          "id": "u43-l4-g5",
+          "prompt": "Cette coque est ___ : elle casse si on la fait tomber.",
+          "en": "This case is fragile: it breaks if you drop it.",
+          "answer": "fragile",
+          "options": [
+            "fragile",
+            "solide"
+          ],
+          "why": "u43-l4-n1"
+        },
+        {
+          "id": "u43-l4-g6",
+          "prompt": "Pour ce prix, il a un très bon ___ qualité-prix.",
+          "en": "For this price, it has very good value for money.",
+          "answer": "rapport",
+          "options": [
+            "rapport",
+            "modèle"
+          ],
+          "why": "u43-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u43-l4-v1",
+          "kind": "bars",
+          "title": "Price of two fictional phones",
+          "caption": "Aurore 5 and Nova 2 are made-up phones for this lesson only. Prices in euros.",
+          "unit": "€",
+          "items": [
+            {
+              "label": "Aurore 5",
+              "value": 499
+            },
+            {
+              "label": "Nova 2",
+              "value": 649
+            }
+          ]
+        },
+        {
+          "id": "u43-l4-v2",
+          "kind": "bars",
+          "title": "Battery life of the same two phones",
+          "caption": "Hours of use on one full charge. Made-up figures for this lesson only.",
+          "unit": "hours",
+          "items": [
+            {
+              "label": "Aurore 5",
+              "value": 14
+            },
+            {
+              "label": "Nova 2",
+              "value": 24
+            }
+          ]
+        },
+        {
+          "id": "u43-l4-v3",
+          "kind": "bars",
+          "title": "Weight of the same two phones",
+          "caption": "Grams. The lighter phone is easier to hold for a long time. Made-up figures.",
+          "unit": "g",
+          "items": [
+            {
+              "label": "Aurore 5",
+              "value": 172
+            },
+            {
+              "label": "Nova 2",
+              "value": 205
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u43-l5",
+      "title": "At the phone shop",
+      "goal": "I can follow a shop conversation comparing two phones, and say which one suits me and why.",
+      "notes": [
+        {
+          "id": "u43-l5-n1",
+          "title": "Pointing at two things in conversation",
+          "body": "When you talk about two things in a shop, point with **celui-ci** (this one) and **celui-là** (that one). Then answer with a possessive pronoun, such as **le mien** or **le tien**, to say who owns what or what you use.",
+          "examples": [
+            {
+              "fr": "Celui-ci me plaît plus que celui-là.",
+              "en": "I like this one more than that one."
+            },
+            {
+              "fr": "Le mien est vieux, et le tien ?",
+              "en": "Mine is old, and yours?"
+            },
+            {
+              "fr": "Celui-là est plus léger que le mien.",
+              "en": "That one is lighter than mine."
+            }
+          ]
+        },
+        {
+          "id": "u43-l5-n2",
+          "title": "Ça vaut la peine de: it is worth it",
+          "body": "**Ça vaut la peine de** + infinitive means *it is worth doing something*. Use it when a choice costs a little more but is clearly better. **Valoir la peine** is the verb behind it: *ça vaut la peine* is *it is worth the trouble*.",
+          "examples": [
+            {
+              "fr": "Ça vaut la peine de payer un peu plus.",
+              "en": "It is worth paying a little more."
+            },
+            {
+              "fr": "Ça ne vaut pas la peine d'attendre.",
+              "en": "It is not worth waiting."
+            },
+            {
+              "fr": "Est-ce que ça vaut la peine ?",
+              "en": "Is it worth it?"
+            }
+          ]
+        },
+        {
+          "id": "u43-l5-n3",
+          "title": "Shopping talk: a good deal, a trade-in, a refund",
+          "body": "A **bon plan** is a good deal. A **reprise** is when the shop takes your old phone in exchange. A **remboursement** is money given back. Keep the **justificatif** (proof of purchase) to ask for a refund.",
+          "examples": [
+            {
+              "fr": "C'est un bon plan !",
+              "en": "It's a good deal!"
+            },
+            {
+              "fr": "Je veux donner mon ancien téléphone en reprise.",
+              "en": "I want to give my old phone as a trade-in."
+            },
+            {
+              "fr": "Garde le justificatif, pour le remboursement.",
+              "en": "Keep the proof of purchase, for the refund."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u43-l5-w1",
+          "fr": "franchement",
+          "en": "frankly, honestly",
+          "tip": "Used before you give your real opinion."
+        },
+        {
+          "id": "u43-l5-w2",
+          "fr": "un comparatif",
+          "en": "comparison",
+          "tip": "A table or text that puts two or more things side by side."
+        },
+        {
+          "id": "u43-l5-w3",
+          "fr": "la fiche technique",
+          "en": "spec sheet",
+          "tip": "The page that lists the size, the battery and the weight."
+        },
+        {
+          "id": "u43-l5-w4",
+          "fr": "un bon plan",
+          "en": "good deal",
+          "tip": "Informal. C'est un bon plan means it's a good buy."
+        },
+        {
+          "id": "u43-l5-w5",
+          "fr": "valoir la peine",
+          "en": "to be worth it",
+          "tip": "Followed by de and an infinitive: ça vaut la peine de payer."
+        },
+        {
+          "id": "u43-l5-w6",
+          "fr": "la nouveauté",
+          "en": "novelty, new product",
+          "tip": "Une nouveauté is something that has just come out."
+        },
+        {
+          "id": "u43-l5-w7",
+          "fr": "le justificatif",
+          "en": "proof of purchase, receipt",
+          "tip": "Keep it if you want to return or exchange an item."
+        },
+        {
+          "id": "u43-l5-w8",
+          "fr": "le remboursement",
+          "en": "refund",
+          "tip": "Demander un remboursement means to ask for money back."
+        },
+        {
+          "id": "u43-l5-w9",
+          "fr": "une option",
+          "en": "option, extra feature",
+          "tip": "Une option is something you can add or choose."
+        },
+        {
+          "id": "u43-l5-w10",
+          "fr": "le mot de passe",
+          "en": "password",
+          "tip": "Un mot de passe solide is a strong password."
+        },
+        {
+          "id": "u43-l5-w11",
+          "fr": "une offre",
+          "en": "offer, deal",
+          "tip": "Une offre de reprise is a trade-in offer."
+        },
+        {
+          "id": "u43-l5-w12",
+          "fr": "la reprise",
+          "en": "trade-in",
+          "tip": "Giving back an old item when you buy a new one."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u43-l5-s1",
+          "fr": "Franchement, je n'ai pas encore choisi.",
+          "en": "Honestly, I haven't chosen yet."
+        },
+        {
+          "id": "u43-l5-s2",
+          "fr": "Ce comparatif montre les prix et la durée de vie.",
+          "en": "This comparison shows the prices and the lifespan."
+        },
+        {
+          "id": "u43-l5-s3",
+          "fr": "Ça vaut la peine de payer un peu plus.",
+          "en": "It is worth paying a little more.",
+          "note": "u43-l5-n2"
+        },
+        {
+          "id": "u43-l5-s4",
+          "fr": "Ce modèle est une vraie nouveauté dans le rayon.",
+          "en": "This model is a real novelty in the department."
+        },
+        {
+          "id": "u43-l5-s5",
+          "fr": "Je peux donner mon ancien téléphone en reprise.",
+          "en": "I can give my old phone as a trade-in.",
+          "note": "u43-l5-n3"
+        },
+        {
+          "id": "u43-l5-s6",
+          "fr": "Garde le justificatif, pour le remboursement.",
+          "en": "Keep the proof of purchase, for the refund.",
+          "note": "u43-l5-n3"
+        },
+        {
+          "id": "u43-l5-s7",
+          "fr": "Cette option coûte vingt euros de plus.",
+          "en": "This option costs twenty euros more."
+        },
+        {
+          "id": "u43-l5-s8",
+          "fr": "Le mot de passe de mon téléphone est simple.",
+          "en": "The password on my phone is simple."
+        },
+        {
+          "id": "u43-l5-s9",
+          "fr": "Cette offre est un bon plan pour les étudiants.",
+          "en": "This offer is a good deal for students.",
+          "note": "u43-l5-n3"
+        },
+        {
+          "id": "u43-l5-s10",
+          "fr": "Celui-ci me plaît plus que le mien.",
+          "en": "I like this one more than mine.",
+          "note": "u43-l5-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u43-l5-g1",
+          "prompt": "Ça ___ la peine de payer un peu plus.",
+          "en": "It is worth paying a little more.",
+          "answer": "vaut",
+          "options": [
+            "vaut",
+            "vient"
+          ],
+          "why": "u43-l5-n2"
+        },
+        {
+          "id": "u43-l5-g2",
+          "prompt": "Garde bien le ___ d'achat, sinon pas de remboursement.",
+          "en": "Keep the proof of purchase, otherwise there is no refund.",
+          "answer": "justificatif",
+          "options": [
+            "justificatif",
+            "remboursement"
+          ],
+          "why": "u43-l5-n3"
+        },
+        {
+          "id": "u43-l5-g3",
+          "prompt": "Je veux donner mon vieux téléphone en ___.",
+          "en": "I want to give my old phone as a trade-in.",
+          "answer": "reprise",
+          "options": [
+            "reprise",
+            "nouveauté"
+          ],
+          "why": "u43-l5-n3"
+        },
+        {
+          "id": "u43-l5-g4",
+          "prompt": "Il faut un ___ pour ouvrir le téléphone.",
+          "en": "You need a password to open the phone.",
+          "answer": "mot de passe",
+          "options": [
+            "mot de passe",
+            "comparatif"
+          ],
+          "why": "u43-l5-n3"
+        },
+        {
+          "id": "u43-l5-g5",
+          "prompt": "C'est un ___ : ce téléphone coûte cent euros de moins !",
+          "en": "It's a good deal: this phone costs one hundred euros less!",
+          "answer": "bon plan",
+          "options": [
+            "bon plan",
+            "remboursement"
+          ],
+          "why": "u43-l5-n3"
+        },
+        {
+          "id": "u43-l5-g6",
+          "prompt": "Je vais lire la ___ avant d'acheter.",
+          "en": "I am going to read the spec sheet before buying.",
+          "answer": "fiche technique",
+          "options": [
+            "fiche technique",
+            "nouveauté"
+          ],
+          "why": "u43-l5-n1"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u43-l5-r1",
+          "kind": "dialogue",
+          "title": "Au magasin de téléphones",
+          "source": "Written for the course",
+          "intro": "Hugo wants a new phone. Capucine, who now works at the phone shop, helps him compare two models. The phones are made up for this course.",
+          "lines": [
+            {
+              "who": "Capucine",
+              "fr": "Bonjour, Hugo ! Ça fait longtemps. Tu cherches un nouveau téléphone ?",
+              "en": "Hello, Hugo! It's been a long time. Are you looking for a new phone?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui, le mien est vieux. La batterie ne tient plus, et l'écran est rayé.",
+              "en": "Yes, mine is old. The battery no longer lasts, and the screen is scratched."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Je comprends. Tu as regardé les deux modèles de la vitrine ?",
+              "en": "I understand. Have you looked at the two models in the window?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui. Celui-ci, c'est l'Aurore 5, et celui-là, c'est le Nova 2, non ?",
+              "en": "Yes. This one is the Aurore 5, and that one is the Nova 2, right?"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Exactement. Ils sont tous les deux haut de gamme. Tu veux la fiche technique ?",
+              "en": "Exactly. They are both high-end. Do you want the spec sheet?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui, merci. Quel est le plus léger ? Je n'aime pas les téléphones lourds.",
+              "en": "Yes, thanks. Which one is the lightest? I don't like heavy phones."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Celui-ci pèse 172 grammes. Celui-là pèse 205 grammes.",
+              "en": "This one weighs 172 grams. That one weighs 205 grams."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Et l'autonomie ? Ma batterie doit tenir toute la journée.",
+              "en": "And the battery life? My battery has to last all day."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Le Nova 2 tient environ vingt-quatre heures. L'Aurore 5 tient quatorze heures.",
+              "en": "The Nova 2 lasts about twenty-four hours. The Aurore 5 lasts fourteen hours."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Donc l'autre a une meilleure batterie. Mais il est plus cher, non ?",
+              "en": "So the other one has a better battery. But it's more expensive, isn't it?"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Oui, six cent quarante-neuf euros contre quatre cent quatre-vingt-dix-neuf.",
+              "en": "Yes, six hundred and forty-nine euros against four hundred and ninety-nine."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Franchement, c'est difficile. Et ton téléphone, c'est quel modèle ?",
+              "en": "Honestly, it's hard. And your phone, which model is it?"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Le mien est un Nova 2. Celui de ma sœur est un Aurore 5.",
+              "en": "Mine is a Nova 2. My sister's is an Aurore 5."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Ah, et il te plaît ?",
+              "en": "Ah, and do you like it?"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Oui, beaucoup. Mais je trouve l'Aurore plus pratique, elle est plus légère.",
+              "en": "Yes, a lot. But I find the Aurore more practical, it is lighter."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je vais réfléchir. Ça vaut la peine de payer cent cinquante euros de plus ?",
+              "en": "I'll think about it. Is it worth paying one hundred and fifty euros more?"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Tout dépend de la batterie. Si tu veux tenir toute la journée, ça vaut la peine.",
+              "en": "It all depends on the battery. If you want it to last all day, it's worth it."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Et la reprise pour mon vieux téléphone, c'est possible ?",
+              "en": "And a trade-in for my old phone, is that possible?"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Oui, bien sûr. Garde le justificatif, et on te fait une bonne offre.",
+              "en": "Yes, of course. Keep the proof of purchase, and we'll make you a good offer."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Super. Je prends celui-là, le Nova 2, et je te donne mon ancien téléphone.",
+              "en": "Great. I'll take that one, the Nova 2, and I'll give you my old phone."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Parfait. Voilà la fiche. Si tu n'es pas content, on peut faire un remboursement.",
+              "en": "Perfect. Here is the spec sheet. If you are not happy, we can give you a refund."
+            },
+            {
+              "who": "Hugo",
+              "fr": "C'est un bon plan. Merci, Capucine !",
+              "en": "It's a good deal. Thanks, Capucine!"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Avec plaisir. Et pense à choisir un mot de passe solide.",
+              "en": "With pleasure. And remember to choose a strong password."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why does Hugo want a new phone?",
+              "options": [
+                "His battery no longer lasts and the screen is scratched",
+                "He lost his phone on the bus",
+                "His phone is too heavy"
+              ],
+              "answer": "His battery no longer lasts and the screen is scratched"
+            },
+            {
+              "q": "Which phone is lighter?",
+              "options": [
+                "The Aurore 5",
+                "The Nova 2",
+                "They weigh the same"
+              ],
+              "answer": "The Aurore 5"
+            },
+            {
+              "q": "Which phone has the longer battery life?",
+              "options": [
+                "The Aurore 5",
+                "The Nova 2",
+                "Neither"
+              ],
+              "answer": "The Nova 2"
+            },
+            {
+              "q": "What does Hugo decide to buy?",
+              "options": [
+                "The Nova 2, with a trade-in for his old phone",
+                "The Aurore 5, without a trade-in",
+                "Nothing yet"
+              ],
+              "answer": "The Nova 2, with a trade-in for his old phone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

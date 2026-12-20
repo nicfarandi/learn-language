@@ -15,10 +15,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **B1** (Stage 5)
 
-- [ ] Unit 40: If I could
-- [ ] Unit 41: It's necessary that
-- [ ] Unit 42: How I feel
-- [ ] Unit 43: This one, mine
 - [ ] Unit 44: Whose, where
 - [ ] Unit 45: Two pronouns
 - [ ] Unit 46: While doing
@@ -128,6 +124,10 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 43: This one, mine — celui / celle, -ci / -là, le mien; phone-shop dialogue and product charts
+- [x] Unit 42: How I feel — feelings and doubt + subjonctif; Verlaine, Il pleure dans mon cœur
+- [x] Unit 41: It's necessary that — subjonctif (regular and irregular), il faut que, vouloir que; flat-share rules dialogue
+- [x] Unit 40: If I could — conditionnel, polite wishes, si + imparfait, advice; original song Si j'avais des ailes
 - [x] Unit 39: Negatives — ne… plus / rien / personne / aucun / ni… ni / que; story La journée sans téléphone
 - [x] Unit 38: Time words — depuis, il y a, pendant, pour, dans, en; job interview dialogue
 - [x] Unit 37: Before that — plus-que-parfait, déjà / pas encore, family memories; letter from Grandpa Louis

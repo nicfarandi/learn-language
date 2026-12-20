@@ -1,0 +1,1784 @@
+{
+  "id": "u41",
+  "number": 41,
+  "title": "It's necessary that",
+  "summary": "Learn to form the present subjunctive and use it after il faut que and vouloir que, to say what must be done, allowed or forbidden. Then read a dialogue in which Léa, Hugo and Capucine agree the rules of their shared flat.",
+  "canDo": [
+    "I can form the present subjunctive of regular verbs, and recognise the endings -e, -es, -ions, -iez and -ent.",
+    "I can say what is necessary, compulsory, allowed or forbidden, with il faut que and il est interdit de.",
+    "I can say what I want, prefer, accept or refuse for someone else, with vouloir que and préférer que.",
+    "I can use the subjunctive of être, avoir, aller, faire, pouvoir, savoir and vouloir to agree the rules at home."
+  ],
+  "lessons": [
+    {
+      "id": "u41-l1",
+      "title": "Forming the subjunctive",
+      "goal": "I can form the present subjunctive of regular verbs, and say which ending goes with each subject.",
+      "notes": [
+        {
+          "id": "u41-l1-n1",
+          "title": "Start from the ils form",
+          "body": "To make the present subjunctive of most verbs, take the **ils / elles** form of the present and remove **-ent**. This gives the stem. Then add the endings **-e, -es, -e, -ions, -iez, -ent**. The stem of *parler* is *parl-*, so the subjunctive is *que je parle* and *que nous parlions*.",
+          "examples": [
+            {
+              "fr": "que je parle",
+              "en": "that I speak"
+            },
+            {
+              "fr": "que nous parlions",
+              "en": "that we speak"
+            },
+            {
+              "fr": "qu'ils parlent",
+              "en": "that they speak"
+            }
+          ]
+        },
+        {
+          "id": "u41-l1-n2",
+          "title": "The same endings for -ir and -re verbs",
+          "body": "The endings stay the same for every regular verb. For *finir* the stem is **finiss-** in all six forms. For *attendre* the stem is **attend-**. In the **nous** and **vous** forms, the endings **-ions** and **-iez** look like the imperfect endings, so take care with them.",
+          "examples": [
+            {
+              "fr": "que tu finisses",
+              "en": "that you finish"
+            },
+            {
+              "fr": "qu'il attende",
+              "en": "that he waits"
+            },
+            {
+              "fr": "que vous finissiez",
+              "en": "that you finish"
+            }
+          ]
+        },
+        {
+          "id": "u41-l1-n3",
+          "title": "Que comes before the subjunctive",
+          "body": "The subjunctive comes after **que**, when the second verb has a different subject. Before a vowel, **que** becomes **qu'**. In this unit you will meet it after *il faut que* and *vouloir que*. The verb before *que* is in the normal indicative or the infinitive, as in *je veux*.",
+          "examples": [
+            {
+              "fr": "Il faut que je parle.",
+              "en": "I have to speak."
+            },
+            {
+              "fr": "Je veux qu'il finisse.",
+              "en": "I want him to finish."
+            },
+            {
+              "fr": "Nous voulons que vous attendiez.",
+              "en": "We want you to wait."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u41-l1-w1",
+          "fr": "le subjonctif",
+          "en": "subjunctive (mood)",
+          "tip": "A mood of the verb, used for needs, wishes and doubts. It is not a tense."
+        },
+        {
+          "id": "u41-l1-w2",
+          "fr": "l'indicatif",
+          "en": "indicative (mood)",
+          "tip": "The normal mood for facts: je parle, il finit."
+        },
+        {
+          "id": "u41-l1-w3",
+          "fr": "le radical",
+          "en": "stem",
+          "tip": "For parler, the stem in the subjunctive is parl-."
+        },
+        {
+          "id": "u41-l1-w4",
+          "fr": "la terminaison",
+          "en": "ending",
+          "tip": "The endings -e, -es, -e, -ions, -iez, -ent."
+        },
+        {
+          "id": "u41-l1-w5",
+          "fr": "conjuguer",
+          "en": "to conjugate",
+          "tip": "Conjuguer un verbe means to give all its forms."
+        },
+        {
+          "id": "u41-l1-w6",
+          "fr": "régulier / régulière",
+          "en": "regular",
+          "tip": "Parler, finir and attendre are regular in the subjunctive."
+        },
+        {
+          "id": "u41-l1-w7",
+          "fr": "irrégulier / irrégulière",
+          "en": "irregular",
+          "tip": "Être, avoir and aller are irregular."
+        },
+        {
+          "id": "u41-l1-w8",
+          "fr": "la forme",
+          "en": "form",
+          "tip": "La forme du verbe is the form of the verb you use."
+        },
+        {
+          "id": "u41-l1-w9",
+          "fr": "le verbe",
+          "en": "verb",
+          "tip": "Un verbe au subjonctif is a verb in the subjunctive."
+        },
+        {
+          "id": "u41-l1-w10",
+          "fr": "la phrase",
+          "en": "sentence",
+          "tip": "A subjunctive sentence has a que before the second verb."
+        },
+        {
+          "id": "u41-l1-w11",
+          "fr": "vérifier",
+          "en": "to check",
+          "tip": "Vérifie la terminaison before you write."
+        },
+        {
+          "id": "u41-l1-w12",
+          "fr": "ajouter",
+          "en": "to add",
+          "tip": "Ajouter -ions to the stem gives the nous form."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u41-l1-s1",
+          "fr": "Le subjonctif est un mode du verbe, pas un temps.",
+          "en": "The subjunctive is a mood of the verb, not a tense."
+        },
+        {
+          "id": "u41-l1-s2",
+          "fr": "Au subjonctif, le radical de parler est parl-.",
+          "en": "In the subjunctive, the stem of parler is parl-.",
+          "note": "u41-l1-n1"
+        },
+        {
+          "id": "u41-l1-s3",
+          "fr": "Il faut que je parle au voisin.",
+          "en": "I have to speak to the neighbour.",
+          "note": "u41-l1-n3"
+        },
+        {
+          "id": "u41-l1-s4",
+          "fr": "Il faut que tu finisses ton travail.",
+          "en": "You have to finish your work.",
+          "note": "u41-l1-n2"
+        },
+        {
+          "id": "u41-l1-s5",
+          "fr": "Je veux que nous attendions Léa.",
+          "en": "I want us to wait for Léa.",
+          "note": "u41-l1-n3"
+        },
+        {
+          "id": "u41-l1-s6",
+          "fr": "Vous voulez qu'il attende ici ?",
+          "en": "Do you want him to wait here?",
+          "note": "u41-l1-n3"
+        },
+        {
+          "id": "u41-l1-s7",
+          "fr": "Il faut qu'ils finissent avant midi.",
+          "en": "They have to finish before noon.",
+          "note": "u41-l1-n2"
+        },
+        {
+          "id": "u41-l1-s8",
+          "fr": "Avec nous, la terminaison est -ions.",
+          "en": "For nous, you add -ions to the stem.",
+          "note": "u41-l1-n1"
+        },
+        {
+          "id": "u41-l1-s9",
+          "fr": "Vérifie la terminaison avant d'écrire.",
+          "en": "Check the ending before you write."
+        },
+        {
+          "id": "u41-l1-s10",
+          "fr": "Les verbes réguliers suivent le même modèle.",
+          "en": "Regular verbs follow the same pattern."
+        },
+        {
+          "id": "u41-l1-s11",
+          "fr": "Le subjonctif apparaît souvent après il faut que.",
+          "en": "The subjunctive often appears after il faut que."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u41-l1-g1",
+          "prompt": "Il faut que je ___ au voisin.",
+          "en": "I have to speak to the neighbour.",
+          "answer": "parle",
+          "options": [
+            "parle",
+            "parles"
+          ],
+          "why": "u41-l1-n3"
+        },
+        {
+          "id": "u41-l1-g2",
+          "prompt": "Il faut que tu ___ ton travail.",
+          "en": "You have to finish your work.",
+          "answer": "finisses",
+          "options": [
+            "finisses",
+            "finis"
+          ],
+          "why": "u41-l1-n2"
+        },
+        {
+          "id": "u41-l1-g3",
+          "prompt": "Je veux que nous ___ Léa.",
+          "en": "I want us to wait for Léa.",
+          "answer": "attendions",
+          "options": [
+            "attendions",
+            "attendons"
+          ],
+          "why": "u41-l1-n1"
+        },
+        {
+          "id": "u41-l1-g4",
+          "prompt": "Il faut qu'ils ___ avant midi.",
+          "en": "They have to finish before noon.",
+          "answer": "finissent",
+          "options": [
+            "finissent",
+            "finissons"
+          ],
+          "why": "u41-l1-n2"
+        },
+        {
+          "id": "u41-l1-g5",
+          "prompt": "Il faut que vous ___ la porte à clé.",
+          "en": "You have to lock the door.",
+          "answer": "fermiez",
+          "options": [
+            "fermiez",
+            "fermez"
+          ],
+          "why": "u41-l1-n2"
+        },
+        {
+          "id": "u41-l1-g6",
+          "prompt": "Vous voulez qu'il ___ ici ?",
+          "en": "Do you want him to wait here?",
+          "answer": "attende",
+          "options": [
+            "attende",
+            "attends"
+          ],
+          "why": "u41-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u41-l1-v1",
+          "kind": "table",
+          "title": "Regular verbs in the subjunctive",
+          "caption": "Take the ils form, remove -ent, then add the same endings to every regular verb. Only the stem changes.",
+          "head": [
+            "Subject",
+            "parler",
+            "finir",
+            "attendre"
+          ],
+          "rows": [
+            [
+              "que je",
+              "parle",
+              "finisse",
+              "attende"
+            ],
+            [
+              "que tu",
+              "parles",
+              "finisses",
+              "attendes"
+            ],
+            [
+              "qu'il / elle",
+              "parle",
+              "finisse",
+              "attende"
+            ],
+            [
+              "que nous",
+              "parlions",
+              "finissions",
+              "attendions"
+            ],
+            [
+              "que vous",
+              "parliez",
+              "finissiez",
+              "attendiez"
+            ],
+            [
+              "qu'ils / elles",
+              "parlent",
+              "finissent",
+              "attendent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u41-l2",
+      "title": "Il faut que",
+      "goal": "I can say what is necessary, compulsory, allowed or forbidden, using il faut que and the subjunctive.",
+      "notes": [
+        {
+          "id": "u41-l2-n1",
+          "title": "Il faut que: it is necessary that",
+          "body": "**Il faut** means *it is necessary* or *you must*. When the rule applies to another person, add **que** and use the subjunctive: **il faut que** + subject + verb. If there is no change of subject, use **il faut** + infinitive: *il faut partir*. The same pattern works with **il est obligatoire que**, **il est important que** and **il est nécessaire que**.",
+          "examples": [
+            {
+              "fr": "Il faut que tu ranges ta chambre.",
+              "en": "You have to tidy your room."
+            },
+            {
+              "fr": "Il faut qu'on parte à huit heures.",
+              "en": "We have to leave at eight."
+            },
+            {
+              "fr": "Il faut que je range ma chambre.",
+              "en": "I have to tidy my room."
+            }
+          ]
+        },
+        {
+          "id": "u41-l2-n2",
+          "title": "Rules: obligatoire, autorisé, interdit",
+          "body": "Use **obligatoire** for something compulsory, **autorisé** for something allowed and **interdit** for something forbidden. They agree with the noun they describe: *la règle est obligatoire*, *les chiens sont autorisés*. With an infinitive as subject, the adjective stays masculine singular: *fumer est interdit*.",
+          "examples": [
+            {
+              "fr": "Fumer est interdit dans l'appartement.",
+              "en": "Smoking is forbidden in the flat."
+            },
+            {
+              "fr": "Les chiens sont autorisés.",
+              "en": "Dogs are allowed."
+            },
+            {
+              "fr": "Cette règle est obligatoire pour tout le monde.",
+              "en": "This rule is compulsory for everyone."
+            }
+          ]
+        },
+        {
+          "id": "u41-l2-n3",
+          "title": "Chacun and everyone's responsibility",
+          "body": "**Chacun** (or **chacune**) means *each one* or *everyone*, and it takes a singular verb: *chacun range sa chambre*. **C'est la responsabilité de chacun** means *it is everyone's responsibility*. With *il faut que* or *il est nécessaire que*, the verb after *que* is in the subjunctive, even when the subject is *chacun*.",
+          "examples": [
+            {
+              "fr": "Chacun range sa chambre le samedi.",
+              "en": "Everyone tidies their room on Saturday."
+            },
+            {
+              "fr": "Il est nécessaire que chacun participe.",
+              "en": "It is necessary for everyone to take part."
+            },
+            {
+              "fr": "C'est la responsabilité de chacun.",
+              "en": "It is everyone's responsibility."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u41-l2-w1",
+          "fr": "il faut que",
+          "en": "it is necessary that, one must",
+          "tip": "Always followed by a verb in the subjunctive."
+        },
+        {
+          "id": "u41-l2-w2",
+          "fr": "obligatoire",
+          "en": "compulsory, required",
+          "tip": "Un examen obligatoire is a compulsory exam."
+        },
+        {
+          "id": "u41-l2-w3",
+          "fr": "interdit / interdite",
+          "en": "forbidden",
+          "tip": "Il est interdit de fumer means smoking is forbidden."
+        },
+        {
+          "id": "u41-l2-w4",
+          "fr": "autorisé / autorisée",
+          "en": "allowed, permitted",
+          "tip": "Les animaux sont autorisés means animals are allowed."
+        },
+        {
+          "id": "u41-l2-w5",
+          "fr": "nécessaire",
+          "en": "necessary",
+          "tip": "Il est nécessaire que... means it is necessary that..."
+        },
+        {
+          "id": "u41-l2-w6",
+          "fr": "respecter",
+          "en": "to respect, to follow",
+          "tip": "Respecter les règles means to follow the rules."
+        },
+        {
+          "id": "u41-l2-w7",
+          "fr": "le règlement",
+          "en": "rules, regulations",
+          "tip": "Le règlement de l'immeuble is the building's rules."
+        },
+        {
+          "id": "u41-l2-w8",
+          "fr": "obliger",
+          "en": "to oblige, to force",
+          "tip": "Obliger quelqu'un à faire quelque chose."
+        },
+        {
+          "id": "u41-l2-w9",
+          "fr": "l'obligation",
+          "en": "obligation, duty",
+          "tip": "Une obligation is something you must do."
+        },
+        {
+          "id": "u41-l2-w10",
+          "fr": "l'interdiction",
+          "en": "ban, prohibition",
+          "tip": "Une interdiction de fumer is a smoking ban."
+        },
+        {
+          "id": "u41-l2-w11",
+          "fr": "chacun / chacune",
+          "en": "each one, everyone",
+          "tip": "Chacun range sa chambre."
+        },
+        {
+          "id": "u41-l2-w12",
+          "fr": "la responsabilité",
+          "en": "responsibility",
+          "tip": "C'est ta responsabilité means it is your responsibility."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u41-l2-s1",
+          "fr": "Il faut que tu ranges ta chambre.",
+          "en": "You have to tidy your room.",
+          "note": "u41-l2-n1"
+        },
+        {
+          "id": "u41-l2-s2",
+          "fr": "Il faut qu'on parte à huit heures.",
+          "en": "We have to leave at eight.",
+          "note": "u41-l2-n1"
+        },
+        {
+          "id": "u41-l2-s3",
+          "fr": "Il faut que vous respectiez le règlement.",
+          "en": "You have to follow the rules.",
+          "note": "u41-l2-n1"
+        },
+        {
+          "id": "u41-l2-s4",
+          "fr": "Fumer est interdit dans l'appartement.",
+          "en": "Smoking is forbidden in the flat.",
+          "note": "u41-l2-n2"
+        },
+        {
+          "id": "u41-l2-s5",
+          "fr": "Les chiens sont autorisés ici.",
+          "en": "Dogs are allowed here.",
+          "note": "u41-l2-n2"
+        },
+        {
+          "id": "u41-l2-s6",
+          "fr": "Cette règle est obligatoire pour tout le monde.",
+          "en": "This rule is compulsory for everyone.",
+          "note": "u41-l2-n2"
+        },
+        {
+          "id": "u41-l2-s7",
+          "fr": "Il est nécessaire que chacun participe.",
+          "en": "It is necessary for everyone to take part.",
+          "note": "u41-l2-n3"
+        },
+        {
+          "id": "u41-l2-s8",
+          "fr": "Chacun range sa chambre le samedi.",
+          "en": "Everyone tidies their room on Saturday.",
+          "note": "u41-l2-n3"
+        },
+        {
+          "id": "u41-l2-s9",
+          "fr": "Il faut que chacun ferme la porte à clé.",
+          "en": "Everyone has to lock the door.",
+          "note": "u41-l2-n3"
+        },
+        {
+          "id": "u41-l2-s10",
+          "fr": "C'est une obligation, pas un choix.",
+          "en": "It is an obligation, not a choice."
+        },
+        {
+          "id": "u41-l2-s11",
+          "fr": "C'est ta responsabilité de fermer la fenêtre.",
+          "en": "It is your responsibility to close the window.",
+          "note": "u41-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u41-l2-g1",
+          "prompt": "Il faut ___ tu ranges ta chambre.",
+          "en": "You have to tidy your room.",
+          "answer": "que",
+          "options": [
+            "que",
+            "de"
+          ],
+          "why": "u41-l2-n1"
+        },
+        {
+          "id": "u41-l2-g2",
+          "prompt": "Fumer est ___ dans l'appartement.",
+          "en": "Smoking is forbidden in the flat.",
+          "answer": "interdit",
+          "options": [
+            "interdit",
+            "interdite"
+          ],
+          "why": "u41-l2-n2"
+        },
+        {
+          "id": "u41-l2-g3",
+          "prompt": "Il est ___ que chacun participe.",
+          "en": "It is necessary for everyone to take part.",
+          "answer": "nécessaire",
+          "options": [
+            "nécessaire",
+            "nécessaires"
+          ],
+          "why": "u41-l2-n3"
+        },
+        {
+          "id": "u41-l2-g4",
+          "prompt": "Chacun ___ sa chambre le samedi.",
+          "en": "Everyone tidies their room on Saturday.",
+          "answer": "range",
+          "options": [
+            "range",
+            "ranges"
+          ],
+          "why": "u41-l2-n3"
+        },
+        {
+          "id": "u41-l2-g5",
+          "prompt": "Les chiens sont ___ ici.",
+          "en": "Dogs are allowed here.",
+          "answer": "autorisés",
+          "options": [
+            "autorisés",
+            "autorisé"
+          ],
+          "why": "u41-l2-n2"
+        },
+        {
+          "id": "u41-l2-g6",
+          "prompt": "C'est ta ___ de fermer la fenêtre.",
+          "en": "It is your responsibility to close the window.",
+          "answer": "responsabilité",
+          "options": [
+            "responsabilité",
+            "responsable"
+          ],
+          "why": "u41-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u41-l2-v1",
+          "kind": "scale",
+          "title": "From a suggestion to a strict rule",
+          "caption": "Each step is stronger. Il faut que sits in the middle: firm, but not an absolute order.",
+          "from": "a suggestion",
+          "to": "a strict rule",
+          "items": [
+            {
+              "fr": "Tu pourrais…",
+              "en": "You could…"
+            },
+            {
+              "fr": "Tu devrais…",
+              "en": "You should…"
+            },
+            {
+              "fr": "Il faut que tu…",
+              "en": "You have to…"
+            },
+            {
+              "fr": "Tu dois absolument…",
+              "en": "You absolutely must…"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u41-l3",
+      "title": "Wanting someone to",
+      "goal": "I can say what I want, prefer, accept or refuse for someone else, and follow a short dialogue about it.",
+      "notes": [
+        {
+          "id": "u41-l3-n1",
+          "title": "Vouloir que: wanting someone to",
+          "body": "When you want another person to do something, use **que** and the subjunctive: **je veux que** + person + verb. If you want to do the action yourself, keep the infinitive: *je veux partir*. Compare the two sentences, because the difference is the subject.",
+          "examples": [
+            {
+              "fr": "Je veux partir tôt demain.",
+              "en": "I want to leave early tomorrow."
+            },
+            {
+              "fr": "Je veux que tu attendes ici.",
+              "en": "I want you to wait here."
+            },
+            {
+              "fr": "Nous voulons que vous restiez encore un peu.",
+              "en": "We want you to stay a little longer."
+            }
+          ]
+        },
+        {
+          "id": "u41-l3-n2",
+          "title": "Préférer, exiger, accepter, ordonner",
+          "body": "These verbs work like *vouloir que*: verb + **que** + subjunctive. **Préférer que** means *to prefer that*, **exiger que** means *to demand that*, **accepter que** means *to agree that*, and **ordonner que** is a more formal *to order that*. Each one has a new person after *que*.",
+          "examples": [
+            {
+              "fr": "Je préfère que tu attendes ici.",
+              "en": "I'd prefer you to wait here."
+            },
+            {
+              "fr": "Le chef exige que nous finissions à six heures.",
+              "en": "The boss demands that we finish at six."
+            },
+            {
+              "fr": "Papa accepte que tu sortes ce soir.",
+              "en": "Dad agrees that you go out tonight."
+            }
+          ]
+        },
+        {
+          "id": "u41-l3-n3",
+          "title": "Refusing, preventing and permission",
+          "body": "**Refuser que** (to refuse that) and **empêcher que** (to stop something happening) also take the subjunctive. If you refuse to do something yourself, use **refuser de** + infinitive. **La permission** is the noun: *avoir la permission de* means to be allowed to.",
+          "examples": [
+            {
+              "fr": "Je refuse de partir sans toi.",
+              "en": "I refuse to leave without you."
+            },
+            {
+              "fr": "Tu as la permission de sortir.",
+              "en": "You have permission to go out."
+            },
+            {
+              "fr": "Ma sœur refuse que nous partions tôt.",
+              "en": "My sister refuses to let us leave early."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u41-l3-w1",
+          "fr": "vouloir que",
+          "en": "to want someone to",
+          "tip": "Je veux que tu attendes. The second verb is in the subjunctive."
+        },
+        {
+          "id": "u41-l3-w2",
+          "fr": "préférer que",
+          "en": "to prefer that",
+          "tip": "Je préfère que tu parles avec Basile."
+        },
+        {
+          "id": "u41-l3-w3",
+          "fr": "la volonté",
+          "en": "will, wish",
+          "tip": "Contre la volonté de quelqu'un means against someone's will."
+        },
+        {
+          "id": "u41-l3-w4",
+          "fr": "ordonner",
+          "en": "to order",
+          "tip": "Ordonner que... is a formal way to give an order."
+        },
+        {
+          "id": "u41-l3-w5",
+          "fr": "accepter",
+          "en": "to accept, to agree to",
+          "tip": "Accepter que tu sortes means to agree that you go out."
+        },
+        {
+          "id": "u41-l3-w6",
+          "fr": "refuser",
+          "en": "to refuse",
+          "tip": "Je refuse de partir means I refuse to leave."
+        },
+        {
+          "id": "u41-l3-w7",
+          "fr": "permettre",
+          "en": "to allow, to let",
+          "tip": "Permettre à quelqu'un de faire means to let someone do something."
+        },
+        {
+          "id": "u41-l3-w8",
+          "fr": "empêcher",
+          "en": "to prevent, to stop",
+          "tip": "Empêcher quelqu'un de faire means to stop someone doing something."
+        },
+        {
+          "id": "u41-l3-w9",
+          "fr": "exiger",
+          "en": "to demand, to require",
+          "tip": "Exiger que is stronger than demander."
+        },
+        {
+          "id": "u41-l3-w10",
+          "fr": "la permission",
+          "en": "permission",
+          "tip": "Avoir la permission de means to be allowed to."
+        },
+        {
+          "id": "u41-l3-w11",
+          "fr": "ça m'est égal",
+          "en": "I don't mind, it's all the same to me",
+          "tip": "Informal. Ça m'est égal, tu peux choisir."
+        },
+        {
+          "id": "u41-l3-w12",
+          "fr": "oser",
+          "en": "to dare",
+          "tip": "Je n'ose pas means I don't dare."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u41-l3-s1",
+          "fr": "Je veux que tu restes ici, s'il te plaît.",
+          "en": "I want you to stay here, please.",
+          "note": "u41-l3-n1"
+        },
+        {
+          "id": "u41-l3-s2",
+          "fr": "Je veux partir tôt demain.",
+          "en": "I want to leave early tomorrow.",
+          "note": "u41-l3-n1"
+        },
+        {
+          "id": "u41-l3-s3",
+          "fr": "Nous voulons que vous restiez encore un peu.",
+          "en": "We want you to stay a little longer.",
+          "note": "u41-l3-n1"
+        },
+        {
+          "id": "u41-l3-s4",
+          "fr": "Je préfère que tu parles avec Basile.",
+          "en": "I'd prefer you to talk to Basile.",
+          "note": "u41-l3-n2"
+        },
+        {
+          "id": "u41-l3-s5",
+          "fr": "Le chef exige que nous finissions le travail.",
+          "en": "The boss demands that we finish the work.",
+          "note": "u41-l3-n2"
+        },
+        {
+          "id": "u41-l3-s6",
+          "fr": "Papa accepte que tu sortes ce soir.",
+          "en": "Dad agrees that you go out tonight.",
+          "note": "u41-l3-n2"
+        },
+        {
+          "id": "u41-l3-s7",
+          "fr": "Ma sœur refuse que nous partions tôt.",
+          "en": "My sister refuses to let us leave early.",
+          "note": "u41-l3-n3"
+        },
+        {
+          "id": "u41-l3-s8",
+          "fr": "Je refuse de partir sans toi.",
+          "en": "I refuse to leave without you.",
+          "note": "u41-l3-n3"
+        },
+        {
+          "id": "u41-l3-s9",
+          "fr": "Ça m'est égal, tu peux choisir.",
+          "en": "I don't mind, you can choose."
+        },
+        {
+          "id": "u41-l3-s10",
+          "fr": "Il n'ose pas partir seul.",
+          "en": "He doesn't dare to leave alone."
+        },
+        {
+          "id": "u41-l3-s11",
+          "fr": "Tu as la permission de sortir.",
+          "en": "You have permission to go out.",
+          "note": "u41-l3-n3"
+        },
+        {
+          "id": "u41-l3-s12",
+          "fr": "Le médecin ordonne que tu restes au lit.",
+          "en": "The doctor orders you to stay in bed."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u41-l3-g1",
+          "prompt": "Je ___ que tu attendes ici.",
+          "en": "I want you to wait here.",
+          "answer": "veux",
+          "options": [
+            "veux",
+            "veut"
+          ],
+          "why": "u41-l3-n1"
+        },
+        {
+          "id": "u41-l3-g2",
+          "prompt": "Je préfère que tu ___ avec Basile.",
+          "en": "I'd prefer you to talk to Basile.",
+          "answer": "parles",
+          "options": [
+            "parles",
+            "parler"
+          ],
+          "why": "u41-l3-n2"
+        },
+        {
+          "id": "u41-l3-g3",
+          "prompt": "Le chef ___ que nous finissions à six heures.",
+          "en": "The boss demands that we finish at six.",
+          "answer": "exige",
+          "options": [
+            "exige",
+            "exigeons"
+          ],
+          "why": "u41-l3-n2"
+        },
+        {
+          "id": "u41-l3-g4",
+          "prompt": "Papa ___ que tu sortes ce soir.",
+          "en": "Dad agrees that you go out tonight.",
+          "answer": "accepte",
+          "options": [
+            "accepte",
+            "acceptes"
+          ],
+          "why": "u41-l3-n2"
+        },
+        {
+          "id": "u41-l3-g5",
+          "prompt": "Je ___ de partir sans toi.",
+          "en": "I refuse to leave without you.",
+          "answer": "refuse",
+          "options": [
+            "refuse",
+            "refuses"
+          ],
+          "why": "u41-l3-n3"
+        },
+        {
+          "id": "u41-l3-g6",
+          "prompt": "Tu as la ___ de sortir.",
+          "en": "You have permission to go out.",
+          "answer": "permission",
+          "options": [
+            "permission",
+            "promesse"
+          ],
+          "why": "u41-l3-n3"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u41-l3-r1",
+          "kind": "dialogue",
+          "title": "Le concert de ce soir",
+          "source": "Written for the course",
+          "intro": "Hugo wants everyone to come to a concert tonight. Léa has other plans, and Capucine has a say too.",
+          "lines": [
+            {
+              "who": "Hugo",
+              "fr": "Léa, je veux que tu sortes avec nous ce soir ! Il y a un concert en ville.",
+              "en": "Léa, I want you to come out with us tonight! There is a concert in town."
+            },
+            {
+              "who": "Léa",
+              "fr": "Je préfère que tu attendes demain. J'ai beaucoup de travail.",
+              "en": "I'd prefer you to wait until tomorrow. I have a lot of work."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Allez ! Capucine accepte que nous partions à huit heures.",
+              "en": "Come on! Capucine agrees that we leave at eight."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Oui, mais je refuse de rentrer après minuit.",
+              "en": "Yes, but I refuse to come home after midnight."
+            },
+            {
+              "who": "Léa",
+              "fr": "Vous voyez ? Le concert finit trop tard pour moi.",
+              "en": "You see? The concert ends too late for me."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Alors, on exige que tu partes à onze heures, promis !",
+              "en": "Then we insist that you leave at eleven, promise!"
+            },
+            {
+              "who": "Léa",
+              "fr": "Bon, d'accord. Mais je veux que vous rangiez la cuisine avant de partir.",
+              "en": "All right. But I want you to tidy the kitchen before you leave."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je veux bien, mais il faut que Capucine range le lave-vaisselle.",
+              "en": "I'm happy to, but Capucine has to empty the dishwasher."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Pas question ! Chacun fait sa part, ou on ne sort pas.",
+              "en": "No way! Everyone does their share, or we don't go out."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Ça m'est égal, je veux sortir ! Léa, viens.",
+              "en": "I don't mind, I want to go out! Léa, come on."
+            },
+            {
+              "who": "Léa",
+              "fr": "Bon, je viens. Je range la cuisine moi-même, parce que c'est plus simple.",
+              "en": "Fine, I'm coming. I'll tidy the kitchen myself, because it's simpler."
+            },
+            {
+              "who": "Hugo",
+              "fr": "D'accord, je veux que tout soit propre demain matin, c'est promis.",
+              "en": "Fine, I want everything to be clean tomorrow morning, I promise."
+            },
+            {
+              "who": "Capucine",
+              "fr": "On verra ! Bon, c'est parti pour le concert !",
+              "en": "We'll see! Right, off to the concert!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why does Léa not want to go out at first?",
+              "options": [
+                "She has a lot of work",
+                "She is ill",
+                "The concert is too far away"
+              ],
+              "answer": "She has a lot of work"
+            },
+            {
+              "q": "What does Hugo insist on?",
+              "options": [
+                "That Léa leaves the concert at eleven",
+                "That they take a taxi",
+                "That they cancel the concert"
+              ],
+              "answer": "That Léa leaves the concert at eleven"
+            },
+            {
+              "q": "How do they share the kitchen work?",
+              "options": [
+                "Everyone does their share, and Léa tidies the kitchen herself",
+                "Only Hugo does it",
+                "They pay Basile to do it"
+              ],
+              "answer": "Everyone does their share, and Léa tidies the kitchen herself"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u41-l4",
+      "title": "Irregular subjunctives",
+      "goal": "I can form the subjunctive of être, avoir, aller, faire, pouvoir, savoir and vouloir, and use them for chores.",
+      "notes": [
+        {
+          "id": "u41-l4-n1",
+          "title": "Être, avoir, aller, faire",
+          "body": "Some subjunctives do not follow the regular pattern. **Être**, **avoir**, **aller** and **faire** have their own stems, so learn each form. The most useful are **sois, soit, soyons**; **aie, ait, ayons**; **aille, allions**; and **fasse, fassions**. Use them after *il faut que* as you would any other form.",
+          "examples": [
+            {
+              "fr": "Il faut que tu sois là à huit heures.",
+              "en": "You have to be there at eight."
+            },
+            {
+              "fr": "Il faut qu'il ait les clés.",
+              "en": "He has to have the keys."
+            },
+            {
+              "fr": "Il faut que j'aille au marché.",
+              "en": "I have to go to the market."
+            }
+          ]
+        },
+        {
+          "id": "u41-l4-n2",
+          "title": "Pouvoir, savoir, vouloir",
+          "body": "**Pouvoir** becomes **puisse**, **savoir** becomes **sache** and **vouloir** becomes **veuille**. In all three, the **nous** and **vous** forms are regular, with the usual **-ions** and **-iez**: *nous puissions*, *vous sachiez*, *nous voulions*, *vous vouliez*.",
+          "examples": [
+            {
+              "fr": "Il faut que tu puisses sortir.",
+              "en": "You have to be able to go out."
+            },
+            {
+              "fr": "Je veux que tu saches où est le balai.",
+              "en": "I want you to know where the broom is."
+            },
+            {
+              "fr": "Il faut qu'il veuille bien nous aider.",
+              "en": "He has to be willing to help us."
+            }
+          ]
+        },
+        {
+          "id": "u41-l4-n3",
+          "title": "Chores with irregular forms",
+          "body": "Chore sentences often use these verbs. *Faire la vaisselle* becomes *que tu fasses la vaisselle*, and *aller au marché* becomes *que nous allions au marché*. Regular chore verbs such as *laver*, *trier* and *rincer* use the normal endings, so you only need to learn the irregular ones once.",
+          "examples": [
+            {
+              "fr": "Il faut que tu fasses la vaisselle.",
+              "en": "You have to do the dishes."
+            },
+            {
+              "fr": "Il faut que nous allions au supermarché.",
+              "en": "We have to go to the supermarket."
+            },
+            {
+              "fr": "Il faut que vous rinciez les casseroles.",
+              "en": "You have to rinse the saucepans."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u41-l4-w1",
+          "fr": "l'aspirateur",
+          "en": "vacuum cleaner",
+          "tip": "Passer l'aspirateur means to vacuum."
+        },
+        {
+          "id": "u41-l4-w2",
+          "fr": "le balai",
+          "en": "broom",
+          "tip": "Balayer is the verb: to sweep with a broom."
+        },
+        {
+          "id": "u41-l4-w3",
+          "fr": "l'évier",
+          "en": "kitchen sink",
+          "tip": "On lave la vaisselle dans l'évier."
+        },
+        {
+          "id": "u41-l4-w4",
+          "fr": "le lave-vaisselle",
+          "en": "dishwasher",
+          "tip": "Vider le lave-vaisselle means to empty it."
+        },
+        {
+          "id": "u41-l4-w5",
+          "fr": "l'éponge",
+          "en": "sponge",
+          "tip": "Une éponge sert à laver la vaisselle."
+        },
+        {
+          "id": "u41-l4-w6",
+          "fr": "la casserole",
+          "en": "saucepan",
+          "tip": "Laver une casserole means to wash a saucepan."
+        },
+        {
+          "id": "u41-l4-w7",
+          "fr": "le couvercle",
+          "en": "lid",
+          "tip": "Le couvercle de la casserole."
+        },
+        {
+          "id": "u41-l4-w8",
+          "fr": "trier",
+          "en": "to sort",
+          "tip": "Trier les déchets means to sort the rubbish."
+        },
+        {
+          "id": "u41-l4-w9",
+          "fr": "le recyclage",
+          "en": "recycling",
+          "tip": "Le recyclage du papier is paper recycling."
+        },
+        {
+          "id": "u41-l4-w10",
+          "fr": "rincer",
+          "en": "to rinse",
+          "tip": "Rincer les verres means to rinse the glasses."
+        },
+        {
+          "id": "u41-l4-w11",
+          "fr": "sécher",
+          "en": "to dry",
+          "tip": "Laisser sécher means to leave to dry."
+        },
+        {
+          "id": "u41-l4-w12",
+          "fr": "le sèche-linge",
+          "en": "tumble dryer",
+          "tip": "Le linge sèche dans le sèche-linge."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u41-l4-s1",
+          "fr": "Il faut que tu sois là à huit heures.",
+          "en": "You have to be there at eight.",
+          "note": "u41-l4-n1"
+        },
+        {
+          "id": "u41-l4-s2",
+          "fr": "Il faut qu'il ait les clés de l'appartement.",
+          "en": "He has to have the keys to the flat.",
+          "note": "u41-l4-n1"
+        },
+        {
+          "id": "u41-l4-s3",
+          "fr": "Il faut que j'aille au marché demain.",
+          "en": "I have to go to the market tomorrow.",
+          "note": "u41-l4-n1"
+        },
+        {
+          "id": "u41-l4-s4",
+          "fr": "Il faut que tu fasses la vaisselle ce soir.",
+          "en": "You have to do the dishes tonight.",
+          "note": "u41-l4-n3"
+        },
+        {
+          "id": "u41-l4-s5",
+          "fr": "Il faut que nous puissions utiliser l'aspirateur.",
+          "en": "We have to be able to use the vacuum cleaner.",
+          "note": "u41-l4-n2"
+        },
+        {
+          "id": "u41-l4-s6",
+          "fr": "Je veux que tu saches où est le balai.",
+          "en": "I want you to know where the broom is.",
+          "note": "u41-l4-n2"
+        },
+        {
+          "id": "u41-l4-s7",
+          "fr": "Il faut que vous rinciez les casseroles.",
+          "en": "You have to rinse the saucepans.",
+          "note": "u41-l4-n3"
+        },
+        {
+          "id": "u41-l4-s8",
+          "fr": "Il faut que chacun trie les déchets.",
+          "en": "Everyone has to sort the rubbish."
+        },
+        {
+          "id": "u41-l4-s9",
+          "fr": "Je ne pense pas qu'il veuille venir.",
+          "en": "I don't think he wants to come.",
+          "note": "u41-l4-n2"
+        },
+        {
+          "id": "u41-l4-s10",
+          "fr": "Laisse sécher l'éponge à l'air.",
+          "en": "Leave the sponge to dry in the air."
+        },
+        {
+          "id": "u41-l4-s11",
+          "fr": "Il faut que nous allions au supermarché.",
+          "en": "We have to go to the supermarket.",
+          "note": "u41-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u41-l4-g1",
+          "prompt": "Il faut que tu ___ là à huit heures.",
+          "en": "You have to be there at eight.",
+          "answer": "sois",
+          "options": [
+            "sois",
+            "es"
+          ],
+          "why": "u41-l4-n1"
+        },
+        {
+          "id": "u41-l4-g2",
+          "prompt": "Il faut qu'il ___ les clés.",
+          "en": "He has to have the keys.",
+          "answer": "ait",
+          "options": [
+            "ait",
+            "a"
+          ],
+          "why": "u41-l4-n1"
+        },
+        {
+          "id": "u41-l4-g3",
+          "prompt": "Il faut que nous ___ au marché.",
+          "en": "We have to go to the market.",
+          "answer": "allions",
+          "options": [
+            "allions",
+            "allons"
+          ],
+          "why": "u41-l4-n1"
+        },
+        {
+          "id": "u41-l4-g4",
+          "prompt": "Il faut que tu ___ la vaisselle.",
+          "en": "You have to do the dishes.",
+          "answer": "fasses",
+          "options": [
+            "fasses",
+            "fais"
+          ],
+          "why": "u41-l4-n3"
+        },
+        {
+          "id": "u41-l4-g5",
+          "prompt": "Je veux que tu ___ où est le balai.",
+          "en": "I want you to know where the broom is.",
+          "answer": "saches",
+          "options": [
+            "saches",
+            "sais"
+          ],
+          "why": "u41-l4-n2"
+        },
+        {
+          "id": "u41-l4-g6",
+          "prompt": "Il faut que vous ___ les casseroles.",
+          "en": "You have to rinse the saucepans.",
+          "answer": "rinciez",
+          "options": [
+            "rinciez",
+            "rincez"
+          ],
+          "why": "u41-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u41-l4-v1",
+          "kind": "table",
+          "title": "Seven irregular verbs in the subjunctive",
+          "caption": "Learn these seven well: they come up in almost every rule. Notice that the nous and vous forms are often regular.",
+          "head": [
+            "Verb",
+            "que je",
+            "que tu",
+            "qu'il / elle",
+            "que nous",
+            "que vous",
+            "qu'ils / elles"
+          ],
+          "rows": [
+            [
+              "être",
+              "sois",
+              "sois",
+              "soit",
+              "soyons",
+              "soyez",
+              "soient"
+            ],
+            [
+              "avoir",
+              "aie",
+              "aies",
+              "ait",
+              "ayons",
+              "ayez",
+              "aient"
+            ],
+            [
+              "aller",
+              "aille",
+              "ailles",
+              "aille",
+              "allions",
+              "alliez",
+              "aillent"
+            ],
+            [
+              "faire",
+              "fasse",
+              "fasses",
+              "fasse",
+              "fassions",
+              "fassiez",
+              "fassent"
+            ],
+            [
+              "pouvoir",
+              "puisse",
+              "puisses",
+              "puisse",
+              "puissions",
+              "puissiez",
+              "puissent"
+            ],
+            [
+              "savoir",
+              "sache",
+              "saches",
+              "sache",
+              "sachions",
+              "sachiez",
+              "sachent"
+            ],
+            [
+              "vouloir",
+              "veuille",
+              "veuilles",
+              "veuille",
+              "voulions",
+              "vouliez",
+              "veuillent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u41-l5",
+      "title": "House rules",
+      "goal": "I can read a flat-sharing dialogue, and say what we must, can or must not do at home.",
+      "notes": [
+        {
+          "id": "u41-l5-n1",
+          "title": "Setting rules with il faut que and je voudrais que",
+          "body": "Use **il faut que** for a rule everyone must follow, and **je voudrais que** (*I would like that*) for a polite wish. Both take the subjunctive. *Je voudrais que* is softer than *je veux que*, so it works well with flatmates. The same goes for **il est important que** and **il est obligatoire que**.",
+          "examples": [
+            {
+              "fr": "Il faut que nous payions le loyer le cinq.",
+              "en": "We have to pay the rent on the fifth."
+            },
+            {
+              "fr": "Je voudrais que la cuisine soit propre le soir.",
+              "en": "I would like the kitchen to be clean in the evening."
+            },
+            {
+              "fr": "Il est interdit de fumer ici.",
+              "en": "It is forbidden for anyone to smoke here."
+            }
+          ]
+        },
+        {
+          "id": "u41-l5-n2",
+          "title": "Words for a shared flat",
+          "body": "A flat has **un bail** (lease) and **une caution** (deposit). **Les charges** are the monthly bills, such as water, heating and building costs, paid on top of the **loyer** (rent). The **propriétaire** is the landlord. A **colocataire** is a flatmate, and sharing a flat is **la colocation**.",
+          "examples": [
+            {
+              "fr": "Le bail est signé.",
+              "en": "The lease is signed."
+            },
+            {
+              "fr": "Les charges sont en plus du loyer.",
+              "en": "The bills are on top of the rent."
+            },
+            {
+              "fr": "Nous sommes trois colocataires.",
+              "en": "We are three flatmates."
+            }
+          ]
+        },
+        {
+          "id": "u41-l5-n3",
+          "title": "Compromise and taking turns",
+          "body": "**Un compromis** is a middle way that everyone accepts. **À tour de rôle** means *in turn*, and it is used for chores. **Une corvée** is a dull chore that nobody likes. Use *il faut que* with **chacun** to share the work fairly.",
+          "examples": [
+            {
+              "fr": "Nous faisons la vaisselle à tour de rôle.",
+              "en": "We take turns doing the dishes."
+            },
+            {
+              "fr": "Trouvons un compromis, s'il vous plaît.",
+              "en": "Let's find a compromise, please."
+            },
+            {
+              "fr": "Le ménage est une corvée.",
+              "en": "Cleaning is a chore."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u41-l5-w1",
+          "fr": "la colocation",
+          "en": "flat-sharing, shared flat",
+          "tip": "Vivre en colocation means to share a flat."
+        },
+        {
+          "id": "u41-l5-w2",
+          "fr": "un colocataire / une colocataire",
+          "en": "flatmate",
+          "tip": "Plural: les colocataires."
+        },
+        {
+          "id": "u41-l5-w3",
+          "fr": "les charges",
+          "en": "bills, service charges",
+          "tip": "Paid on top of the rent, each month."
+        },
+        {
+          "id": "u41-l5-w4",
+          "fr": "le bail",
+          "en": "lease, tenancy agreement",
+          "tip": "Plural: les baux."
+        },
+        {
+          "id": "u41-l5-w5",
+          "fr": "la caution",
+          "en": "deposit",
+          "tip": "The money you pay at the start, returned at the end."
+        },
+        {
+          "id": "u41-l5-w6",
+          "fr": "un propriétaire / une propriétaire",
+          "en": "landlord, owner",
+          "tip": "The person who owns the flat."
+        },
+        {
+          "id": "u41-l5-w7",
+          "fr": "silencieux / silencieuse",
+          "en": "quiet, silent",
+          "tip": "Être silencieux means to be quiet."
+        },
+        {
+          "id": "u41-l5-w8",
+          "fr": "fumer",
+          "en": "to smoke",
+          "tip": "Fumer interdit means no smoking."
+        },
+        {
+          "id": "u41-l5-w9",
+          "fr": "le compromis",
+          "en": "compromise",
+          "tip": "Faire un compromis means to meet halfway."
+        },
+        {
+          "id": "u41-l5-w10",
+          "fr": "la liste",
+          "en": "list",
+          "tip": "Une liste de corvées is a list of chores."
+        },
+        {
+          "id": "u41-l5-w11",
+          "fr": "la corvée",
+          "en": "chore, drudgery",
+          "tip": "A boring task that nobody enjoys."
+        },
+        {
+          "id": "u41-l5-w12",
+          "fr": "à tour de rôle",
+          "en": "in turn, taking turns",
+          "tip": "Nous faisons la vaisselle à tour de rôle."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u41-l5-s1",
+          "fr": "Nous sommes trois colocataires dans un petit appartement.",
+          "en": "We are three flatmates in a small flat.",
+          "note": "u41-l5-n2"
+        },
+        {
+          "id": "u41-l5-s2",
+          "fr": "Le bail est signé, et la caution est payée.",
+          "en": "The lease is signed, and the deposit is paid.",
+          "note": "u41-l5-n2"
+        },
+        {
+          "id": "u41-l5-s3",
+          "fr": "Les charges sont en plus du loyer.",
+          "en": "The bills are on top of the rent.",
+          "note": "u41-l5-n2"
+        },
+        {
+          "id": "u41-l5-s4",
+          "fr": "Il faut que chacun paie sa part le cinq du mois.",
+          "en": "Everyone has to pay their share on the fifth of the month.",
+          "note": "u41-l5-n1"
+        },
+        {
+          "id": "u41-l5-s5",
+          "fr": "Je voudrais que la cuisine soit propre le soir.",
+          "en": "I would like the kitchen to be clean in the evening.",
+          "note": "u41-l5-n1"
+        },
+        {
+          "id": "u41-l5-s6",
+          "fr": "Il est interdit de fumer dans l'appartement.",
+          "en": "It is forbidden for anyone to smoke in the flat.",
+          "note": "u41-l5-n1"
+        },
+        {
+          "id": "u41-l5-s7",
+          "fr": "On fait la liste des corvées le dimanche.",
+          "en": "We make the list of chores on Sunday.",
+          "note": "u41-l5-n3"
+        },
+        {
+          "id": "u41-l5-s8",
+          "fr": "Nous faisons la vaisselle à tour de rôle.",
+          "en": "We take turns doing the dishes.",
+          "note": "u41-l5-n3"
+        },
+        {
+          "id": "u41-l5-s9",
+          "fr": "Trouvons un compromis, s'il vous plaît.",
+          "en": "Let's find a compromise, please.",
+          "note": "u41-l5-n3"
+        },
+        {
+          "id": "u41-l5-s10",
+          "fr": "Il faut être silencieux après minuit.",
+          "en": "You have to be quiet after midnight."
+        },
+        {
+          "id": "u41-l5-s11",
+          "fr": "Le propriétaire est gentil, et il habite à côté.",
+          "en": "The landlord is kind, and he lives next door."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u41-l5-g1",
+          "prompt": "Il faut ___ chacun paie sa part le cinq.",
+          "en": "Everyone has to pay their share on the fifth.",
+          "answer": "que",
+          "options": [
+            "que",
+            "de"
+          ],
+          "why": "u41-l5-n1"
+        },
+        {
+          "id": "u41-l5-g2",
+          "prompt": "Je ___ que la cuisine soit propre le soir.",
+          "en": "I would like the kitchen to be clean in the evening.",
+          "answer": "voudrais",
+          "options": [
+            "voudrais",
+            "voudrait"
+          ],
+          "why": "u41-l5-n1"
+        },
+        {
+          "id": "u41-l5-g3",
+          "prompt": "Le ___ est signé, et la caution est payée.",
+          "en": "The lease is signed, and the deposit is paid.",
+          "answer": "bail",
+          "options": [
+            "bail",
+            "bal"
+          ],
+          "why": "u41-l5-n2"
+        },
+        {
+          "id": "u41-l5-g4",
+          "prompt": "Les ___ sont en plus du loyer.",
+          "en": "The bills are on top of the rent.",
+          "answer": "charges",
+          "options": [
+            "charges",
+            "chargé"
+          ],
+          "why": "u41-l5-n2"
+        },
+        {
+          "id": "u41-l5-g5",
+          "prompt": "On fait la vaisselle à ___ de rôle.",
+          "en": "We take turns doing the dishes.",
+          "answer": "tour",
+          "options": [
+            "tour",
+            "temps"
+          ],
+          "why": "u41-l5-n3"
+        },
+        {
+          "id": "u41-l5-g6",
+          "prompt": "Il est ___ de fumer dans l'appartement.",
+          "en": "It is forbidden for anyone to smoke in the flat.",
+          "answer": "interdit",
+          "options": [
+            "interdit",
+            "interdite"
+          ],
+          "why": "u41-l5-n1"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u41-l5-r1",
+          "kind": "dialogue",
+          "title": "Les règles de la colocation",
+          "source": "Written for the course",
+          "intro": "Léa, Hugo and Capucine have just moved into a flat together. Before the first dinner, they sit down to agree on the house rules.",
+          "lines": [
+            {
+              "who": "Léa",
+              "fr": "Bon, on commence ? Il faut que nous fassions une liste de règles avant le premier dîner.",
+              "en": "Right, shall we start? We need to make a list of rules before the first dinner."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je voudrais que chacun range ses affaires dans sa chambre, et pas dans le salon !",
+              "en": "I would like everyone to keep their things in their own room, not in the lounge!"
+            },
+            {
+              "who": "Capucine",
+              "fr": "D'accord, mais je veux que le salon reste un peu rangé, lui aussi.",
+              "en": "Agreed, but I also want the lounge to stay a bit tidy."
+            },
+            {
+              "who": "Léa",
+              "fr": "Il faut aussi que nous ayons un planning pour la cuisine et la salle de bains.",
+              "en": "We also need to have a schedule for the kitchen and the bathroom."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je propose que nous fassions la vaisselle à tour de rôle, et que chacun vide le lave-vaisselle le soir.",
+              "en": "I suggest that we take turns doing the dishes, and that everyone empties the dishwasher in the evening."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Et le ménage ? C'est souvent la vraie corvée.",
+              "en": "And the cleaning? It is often the real chore."
+            },
+            {
+              "who": "Léa",
+              "fr": "Alors, on fait la liste des corvées le dimanche. Il faut que chacun choisisse une tâche chaque semaine.",
+              "en": "So we make a list of chores on Sunday. Everyone has to choose one task each week."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Et le loyer ? Je voudrais que chacun paie sa part le cinq du mois.",
+              "en": "And the rent? I would like everyone to pay their share on the fifth of the month."
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui, et les charges aussi. Il faut que le bail et la caution soient bien rangés dans un dossier.",
+              "en": "Yes, and the bills too. The lease and the deposit must be kept neatly in a folder."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Bien sûr. Mais il est interdit de fumer dans l'appartement. C'est clair ?",
+              "en": "Of course. But smoking in the flat is forbidden. Is that clear?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui, et je voudrais que le salon soit calme après vingt-deux heures.",
+              "en": "Yes, and I would like the lounge to be quiet after ten at night."
+            },
+            {
+              "who": "Léa",
+              "fr": "Pas de problème. Mais il faut que nous trouvions un compromis pour la musique : une heure par jour, pas plus.",
+              "en": "No problem. But we need to find a compromise for music: one hour a day, no more."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Ça me va. Et les amis ? Je veux que nous puissions inviter des amis le week-end.",
+              "en": "That works for me. And friends? I want us to be able to invite friends at the weekend."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Bonne idée. Il faut seulement qu'on prévienne les autres à l'avance.",
+              "en": "Good idea. We just need to let each other know in advance."
+            },
+            {
+              "who": "Léa",
+              "fr": "Parfait. Alors, on écrit la liste ? Il faut que quelqu'un la mette sur le frigo.",
+              "en": "Perfect. So shall we write the list? Someone has to put it on the fridge."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je veux bien la faire, mais tu écris la règle numéro un !",
+              "en": "I'm happy to do it, but you write rule number one!"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Règle numéro un : nous sommes trois colocataires, pas trois patrons !",
+              "en": "Rule number one: we are three flatmates, not three bosses!"
+            },
+            {
+              "who": "Léa",
+              "fr": "Parfait, on commence la liste tout de suite !",
+              "en": "Perfect, let's start the list right now!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why does Hugo want everyone to keep their things in their own room?",
+              "options": [
+                "He wants the lounge to stay tidy",
+                "The rooms are too small",
+                "The landlord asked for it"
+              ],
+              "answer": "He wants the lounge to stay tidy"
+            },
+            {
+              "q": "How will the chores be shared?",
+              "options": [
+                "A list is made on Sunday and everyone chooses a task",
+                "Basile does them every day",
+                "Only Léa cleans the flat"
+              ],
+              "answer": "A list is made on Sunday and everyone chooses a task"
+            },
+            {
+              "q": "What is the rule about smoking?",
+              "options": [
+                "It is forbidden in the flat",
+                "It is allowed on the balcony",
+                "Only Hugo may smoke"
+              ],
+              "answer": "It is forbidden in the flat"
+            },
+            {
+              "q": "How do they solve the question of music?",
+              "options": [
+                "One hour a day, no more",
+                "No music at all",
+                "Music only at weekends"
+              ],
+              "answer": "One hour a day, no more"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
