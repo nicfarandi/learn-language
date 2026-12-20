@@ -821,6 +821,450 @@
           "why": "u29-l4-n2"
         }
       ]
+    },
+    {
+      "id": "u29-l5",
+      "title": "More words: work and technology",
+      "goal": "Name your computer tools and your work, and write a short, polite first email.",
+      "notes": [
+        {
+          "id": "u29-l5-n1",
+          "title": "Adjectives usually come after the noun",
+          "body": "In French, most adjectives come **after** the noun they describe: *un ordinateur portable*, *un message urgent*. The short common ones (*petit*, *grand*, *bon*, *nouveau*) come **before** the noun instead. An adjective also agrees with its noun, so it changes for a feminine noun: *une pièce jointe*.",
+          "examples": [
+            {
+              "fr": "J'ai un ordinateur portable pour le travail.",
+              "en": "I have a laptop for work. (Portable comes after the noun.)"
+            },
+            {
+              "fr": "C'est un message urgent.",
+              "en": "It is an urgent message."
+            },
+            {
+              "fr": "Il y a une pièce jointe.",
+              "en": "There is an attachment. (Jointe takes the -e because pièce is feminine.)"
+            }
+          ]
+        },
+        {
+          "id": "u29-l5-n2",
+          "title": "After aller, pouvoir, devoir and il faut: the infinitive",
+          "body": "When a verb such as *je vais*, *tu peux*, *nous devons* or *il faut* comes first, the **second verb stays in the infinitive** (*-er*, *-ir* or *-re*). Do not conjugate it. Say *je vais envoyer*, not *je vais envoie*.",
+          "examples": [
+            {
+              "fr": "Je vais imprimer le rapport.",
+              "en": "I am going to print the report."
+            },
+            {
+              "fr": "Tu peux envoyer le fichier ?",
+              "en": "Can you send the file?"
+            },
+            {
+              "fr": "Il faut supprimer ce message.",
+              "en": "You have to delete this message."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u29-l5-w1",
+          "fr": "un ordinateur portable",
+          "en": "laptop",
+          "tip": "The adjective comes after: un ordinateur portable."
+        },
+        {
+          "id": "u29-l5-w2",
+          "fr": "un courriel",
+          "en": "email (the official French word)",
+          "tip": "Same as un e-mail. Plural: des courriels."
+        },
+        {
+          "id": "u29-l5-w3",
+          "fr": "un logiciel",
+          "en": "software, program",
+          "tip": "What runs on a computer."
+        },
+        {
+          "id": "u29-l5-w4",
+          "fr": "un mot de passe",
+          "en": "password",
+          "tip": "Plural: des mots de passe."
+        },
+        {
+          "id": "u29-l5-w5",
+          "fr": "imprimer",
+          "en": "to print",
+          "tip": "Je vais imprimer = I am going to print."
+        },
+        {
+          "id": "u29-l5-w6",
+          "fr": "envoyer",
+          "en": "to send",
+          "tip": "J'envoie, tu envoies, nous envoyons."
+        },
+        {
+          "id": "u29-l5-w7",
+          "fr": "une pièce jointe",
+          "en": "attachment (in an email)",
+          "tip": "Un courriel avec une pièce jointe = an email with an attachment."
+        },
+        {
+          "id": "u29-l5-w8",
+          "fr": "le télétravail",
+          "en": "remote work, working from home",
+          "tip": "Faire du télétravail = to work from home."
+        },
+        {
+          "id": "u29-l5-w9",
+          "fr": "une entreprise",
+          "en": "company, business",
+          "tip": "Une petite entreprise = a small company."
+        },
+        {
+          "id": "u29-l5-w10",
+          "fr": "une équipe",
+          "en": "team",
+          "tip": "Dans l'équipe = in the team."
+        },
+        {
+          "id": "u29-l5-w11",
+          "fr": "un fichier",
+          "en": "file (on a computer)",
+          "tip": "Plural: des fichiers."
+        },
+        {
+          "id": "u29-l5-w12",
+          "fr": "télécharger",
+          "en": "to download",
+          "tip": "Je télécharge le fichier = I download the file."
+        },
+        {
+          "id": "u29-l5-w13",
+          "fr": "supprimer",
+          "en": "to delete",
+          "tip": "Supprimer un message = to delete a message."
+        },
+        {
+          "id": "u29-l5-w14",
+          "fr": "enregistrer",
+          "en": "to save",
+          "tip": "Enregistrer un fichier = to save a file."
+        },
+        {
+          "id": "u29-l5-w15",
+          "fr": "un responsable / une responsable",
+          "en": "manager, person in charge",
+          "tip": "Le responsable de l'équipe = the team leader."
+        },
+        {
+          "id": "u29-l5-w16",
+          "fr": "un rapport",
+          "en": "report",
+          "tip": "Écrire un rapport = to write a report."
+        },
+        {
+          "id": "u29-l5-w17",
+          "fr": "un congé",
+          "en": "time off work, leave",
+          "tip": "Être en congé = to be on leave. Plural: des congés."
+        },
+        {
+          "id": "u29-l5-w18",
+          "fr": "l'objet",
+          "en": "subject (of an email)",
+          "tip": "L'objet du courriel = the subject line."
+        },
+        {
+          "id": "u29-l5-w19",
+          "fr": "urgent(e)",
+          "en": "urgent",
+          "tip": "Un message urgent = an urgent message."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u29-l5-s1",
+          "fr": "Je suis un nouveau collègue.",
+          "en": "I am a new colleague.",
+          "note": "u29-l5-n1"
+        },
+        {
+          "id": "u29-l5-s2",
+          "fr": "J'ai un ordinateur portable pour le travail.",
+          "en": "I have a laptop for work.",
+          "note": "u29-l5-n1"
+        },
+        {
+          "id": "u29-l5-s3",
+          "fr": "Je vais envoyer le fichier par courriel.",
+          "en": "I am going to send the file by email.",
+          "note": "u29-l5-n2"
+        },
+        {
+          "id": "u29-l5-s4",
+          "fr": "Il faut imprimer la pièce jointe.",
+          "en": "You have to print the attachment.",
+          "note": "u29-l5-n2"
+        },
+        {
+          "id": "u29-l5-s5",
+          "fr": "Tu peux m'envoyer le rapport, s'il te plaît ?",
+          "en": "Can you send me the report, please?",
+          "note": "u29-l5-n2"
+        },
+        {
+          "id": "u29-l5-s6",
+          "fr": "Le mot de passe est dans le dossier.",
+          "en": "The password is in the folder."
+        },
+        {
+          "id": "u29-l5-s7",
+          "fr": "N'oublie pas ton mot de passe.",
+          "en": "Don't forget your password."
+        },
+        {
+          "id": "u29-l5-s8",
+          "fr": "C'est urgent !",
+          "en": "It's urgent!",
+          "note": "u29-l5-n1"
+        },
+        {
+          "id": "u29-l5-s9",
+          "fr": "L'équipe fait une réunion demain.",
+          "en": "The team has a meeting tomorrow."
+        },
+        {
+          "id": "u29-l5-s10",
+          "fr": "Je fais du télétravail le vendredi.",
+          "en": "I work from home on Fridays."
+        },
+        {
+          "id": "u29-l5-s11",
+          "fr": "Mon entreprise est à Lyon.",
+          "en": "My company is in Lyon."
+        },
+        {
+          "id": "u29-l5-s12",
+          "fr": "Tu peux supprimer ce message ?",
+          "en": "Can you delete this message?",
+          "note": "u29-l5-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u29-l5-g1",
+          "prompt": "Je vais ___ le rapport avant la réunion.",
+          "en": "I am going to print the report before the meeting.",
+          "answer": "imprimer",
+          "options": [
+            "imprimer",
+            "imprime",
+            "imprimes"
+          ],
+          "why": "u29-l5-n2"
+        },
+        {
+          "id": "u29-l5-g2",
+          "prompt": "Tu peux ___ le fichier, s'il te plaît ?",
+          "en": "Can you send the file, please?",
+          "answer": "envoyer",
+          "options": [
+            "envoyer",
+            "envoie",
+            "envoies"
+          ],
+          "why": "u29-l5-n2"
+        },
+        {
+          "id": "u29-l5-g3",
+          "prompt": "Ce message est ___.",
+          "en": "This message is urgent.",
+          "answer": "urgent",
+          "options": [
+            "urgent",
+            "urgente",
+            "urgents"
+          ],
+          "why": "u29-l5-n1"
+        },
+        {
+          "id": "u29-l5-g4",
+          "prompt": "Il y a une pièce ___.",
+          "en": "There is an attachment.",
+          "answer": "jointe",
+          "options": [
+            "jointe",
+            "joint",
+            "jointes"
+          ],
+          "why": "u29-l5-n1"
+        },
+        {
+          "id": "u29-l5-g5",
+          "prompt": "Il faut ___ ce message, il est vieux.",
+          "en": "You have to delete this message, it is old.",
+          "answer": "supprimer",
+          "options": [
+            "supprimer",
+            "supprime",
+            "supprimé"
+          ],
+          "why": "u29-l5-n2"
+        },
+        {
+          "id": "u29-l5-g6",
+          "prompt": "J'ai un ordinateur ___ pour le travail.",
+          "en": "I have a laptop for work.",
+          "answer": "portable",
+          "options": [
+            "portable",
+            "portables",
+            "portée"
+          ],
+          "why": "u29-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u29-l5-v1",
+          "kind": "table",
+          "title": "Email French: opening, body, closing",
+          "caption": "Most work emails follow this order. Bien cordialement is the usual polite ending; bonne journée is friendlier.",
+          "head": [
+            "Part of the email",
+            "French",
+            "English"
+          ],
+          "rows": [
+            [
+              "Opening",
+              "Bonjour à tous,",
+              "Hello everyone,"
+            ],
+            [
+              "Opening",
+              "Bonjour Madame Roux,",
+              "Hello Madame Roux,"
+            ],
+            [
+              "Body",
+              "Je vous écris pour me présenter.",
+              "I am writing to introduce myself."
+            ],
+            [
+              "Body",
+              "Je commence aujourd'hui.",
+              "I start today."
+            ],
+            [
+              "Body",
+              "Vous pouvez m'envoyer le fichier ?",
+              "Can you send me the file?"
+            ],
+            [
+              "Closing",
+              "Merci d'avance.",
+              "Thank you in advance."
+            ],
+            [
+              "Closing",
+              "Bonne journée !",
+              "Have a good day!"
+            ],
+            [
+              "Closing",
+              "Bien cordialement,",
+              "Kind regards,"
+            ],
+            [
+              "Closing",
+              "Hugo",
+              "Hugo"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u29-l5-r1",
+          "kind": "letter",
+          "title": "Hugo's first email",
+          "source": "Written for the course",
+          "intro": "Hugo starts his new job at the office today. He writes a first email to his team.",
+          "lines": [
+            {
+              "fr": "Objet : Mon premier jour",
+              "en": "Subject: My first day"
+            },
+            {
+              "fr": "Bonjour à tous,",
+              "en": "Hello everyone,"
+            },
+            {
+              "fr": "Je m'appelle Hugo et je commence aujourd'hui au bureau. C'est mon premier jour dans cette entreprise, et je suis très content.",
+              "en": "My name is Hugo and I start at the office today. It is my first day in this company, and I am very happy."
+            },
+            {
+              "fr": "Avant, j'étais étudiant à l'université. Maintenant, je suis dans l'équipe. Je suis heureux de travailler avec vous !",
+              "en": "Before, I was a student at university. Now I am part of the team. I am happy to work with you!"
+            },
+            {
+              "fr": "Demain, il y a une réunion à dix heures. Si vous avez des fichiers pour moi, vous pouvez les envoyer par courriel.",
+              "en": "Tomorrow there is a meeting at ten. If you have files for me, you can send them by email."
+            },
+            {
+              "fr": "Je vais imprimer le rapport avant la réunion.",
+              "en": "I am going to print the report before the meeting."
+            },
+            {
+              "fr": "Si vous avez une question, vous pouvez m'écrire. Je vais répondre vite.",
+              "en": "If you have a question, you can write to me. I will reply quickly."
+            },
+            {
+              "fr": "Merci d'avance pour votre aide.",
+              "en": "Thank you in advance for your help."
+            },
+            {
+              "fr": "Bonne journée !",
+              "en": "Have a good day!"
+            },
+            {
+              "fr": "Hugo",
+              "en": "Hugo"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where was Hugo before?",
+              "options": [
+                "He was a waiter in a café.",
+                "He was a student at university.",
+                "He worked in a hospital."
+              ],
+              "answer": "He was a student at university."
+            },
+            {
+              "q": "When is the meeting?",
+              "options": [
+                "Today at two o'clock.",
+                "Next Friday.",
+                "Tomorrow at ten o'clock."
+              ],
+              "answer": "Tomorrow at ten o'clock."
+            },
+            {
+              "q": "What is Hugo going to print?",
+              "options": [
+                "The report.",
+                "The contract.",
+                "The menu."
+              ],
+              "answer": "The report."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

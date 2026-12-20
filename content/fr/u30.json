@@ -809,6 +809,468 @@
           "why": "u30-l4-n2"
         }
       ]
+    },
+    {
+      "id": "u30-l5",
+      "title": "More words: Doctor and advice",
+      "goal": "Talk about your health, book a visit, and give advice from soft to strong.",
+      "notes": [
+        {
+          "id": "u30-l5-n1",
+          "title": "Prendre: taking a measurement",
+          "body": "At the doctor's, *prendre* (to take) is used for measuring things and for booking. Say *prendre sa température* for temperature, *prendre la tension* for blood pressure, and *prendre rendez-vous* for booking a visit. The verb changes like any other *prendre*: *je prends*, *il prend*.",
+          "examples": [
+            {
+              "fr": "Le médecin prend ma température.",
+              "en": "The doctor takes my temperature."
+            },
+            {
+              "fr": "Il prend la tension de Basile.",
+              "en": "He takes Basile's blood pressure."
+            },
+            {
+              "fr": "Je prends rendez-vous pour lundi.",
+              "en": "I am booking an appointment for Monday."
+            }
+          ]
+        },
+        {
+          "id": "u30-l5-n2",
+          "title": "Faire and se faire: treatments",
+          "body": "Many medical actions use *faire* (to do, to have): *faire une radio* (to have an X-ray), *faire une piqûre* (to give an injection). When something is done **to you**, use **se faire** plus the verb: *je me fais vacciner* means *I am getting a vaccine*. The pronoun *me* goes before *fais*.",
+          "examples": [
+            {
+              "fr": "Je dois faire une radio du genou.",
+              "en": "I have to have an X-ray of my knee."
+            },
+            {
+              "fr": "Le médecin fait une piqûre dans le bras.",
+              "en": "The doctor gives an injection in the arm."
+            },
+            {
+              "fr": "Je me fais vacciner demain.",
+              "en": "I am getting a vaccine tomorrow."
+            }
+          ]
+        },
+        {
+          "id": "u30-l5-n3",
+          "title": "From soft to strong: how to give advice",
+          "body": "Advice can be soft or firm. *Vous pourriez…* (you could) offers an option. *Vous devriez…* (you should) is friendly advice. *Il faut…* (it is necessary to, you must) is firm. It never changes its form, because it has no subject. *Vous devez…* (you have to) is the strongest.",
+          "examples": [
+            {
+              "fr": "Vous pourriez boire de l'eau, madame.",
+              "en": "You could drink some water, madam."
+            },
+            {
+              "fr": "Vous devriez voir un médecin.",
+              "en": "You should see a doctor."
+            },
+            {
+              "fr": "Il faut rester au lit.",
+              "en": "You must stay in bed."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u30-l5-w1",
+          "fr": "la santé",
+          "en": "health",
+          "tip": "Être en bonne santé = to be healthy."
+        },
+        {
+          "id": "u30-l5-w2",
+          "fr": "la consultation",
+          "en": "appointment, visit to the doctor",
+          "tip": "La consultation est à dix heures = the appointment is at ten."
+        },
+        {
+          "id": "u30-l5-w3",
+          "fr": "la fatigue",
+          "en": "tiredness",
+          "tip": "To say you are tired, use je suis fatigué(e); la fatigue is the noun: tiredness."
+        },
+        {
+          "id": "u30-l5-w4",
+          "fr": "la température",
+          "en": "temperature",
+          "tip": "Prendre sa température = to take one's temperature."
+        },
+        {
+          "id": "u30-l5-w5",
+          "fr": "la tension",
+          "en": "blood pressure",
+          "tip": "Prendre la tension = to take the blood pressure."
+        },
+        {
+          "id": "u30-l5-w6",
+          "fr": "la piqûre",
+          "en": "injection",
+          "tip": "Faire une piqûre = to give an injection."
+        },
+        {
+          "id": "u30-l5-w7",
+          "fr": "le vaccin",
+          "en": "vaccine",
+          "tip": "Un vaccin contre la grippe = a flu vaccine."
+        },
+        {
+          "id": "u30-l5-w8",
+          "fr": "se faire vacciner",
+          "en": "to get vaccinated",
+          "tip": "Je me fais vacciner demain = I am getting a vaccine tomorrow."
+        },
+        {
+          "id": "u30-l5-w9",
+          "fr": "la radio",
+          "en": "X-ray",
+          "tip": "Faire une radio = to have an X-ray. Also means radio (the device)."
+        },
+        {
+          "id": "u30-l5-w10",
+          "fr": "l'allergie",
+          "en": "allergy",
+          "tip": "Une allergie aux chats = an allergy to cats."
+        },
+        {
+          "id": "u30-l5-w11",
+          "fr": "la poitrine",
+          "en": "chest",
+          "tip": "J'ai mal à la poitrine = my chest hurts."
+        },
+        {
+          "id": "u30-l5-w12",
+          "fr": "le cou",
+          "en": "neck",
+          "tip": "J'ai mal au cou = my neck hurts."
+        },
+        {
+          "id": "u30-l5-w13",
+          "fr": "la cheville",
+          "en": "ankle",
+          "tip": "J'ai mal à la cheville = my ankle hurts."
+        },
+        {
+          "id": "u30-l5-w14",
+          "fr": "le doigt",
+          "en": "finger",
+          "tip": "Une brûlure au doigt = a burn on the finger. Mal au doigt = a sore finger."
+        },
+        {
+          "id": "u30-l5-w15",
+          "fr": "la peau",
+          "en": "skin",
+          "tip": "Une crème pour la peau = a cream for the skin."
+        },
+        {
+          "id": "u30-l5-w16",
+          "fr": "la brûlure",
+          "en": "burn",
+          "tip": "Une brûlure au doigt = a burn on the finger."
+        },
+        {
+          "id": "u30-l5-w17",
+          "fr": "l'estomac",
+          "en": "stomach",
+          "tip": "J'ai mal à l'estomac = my stomach hurts."
+        },
+        {
+          "id": "u30-l5-w18",
+          "fr": "la pommade",
+          "en": "ointment",
+          "tip": "Une pommade pour la brûlure = an ointment for the burn."
+        },
+        {
+          "id": "u30-l5-w19",
+          "fr": "se soigner",
+          "en": "to look after one's health, to get treatment",
+          "tip": "Il faut bien se soigner = you must take good care of yourself."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u30-l5-s1",
+          "fr": "Ma santé est bonne, merci.",
+          "en": "My health is good, thank you."
+        },
+        {
+          "id": "u30-l5-s2",
+          "fr": "J'ai rendez-vous avec le médecin demain.",
+          "en": "I have an appointment with the doctor tomorrow."
+        },
+        {
+          "id": "u30-l5-s3",
+          "fr": "La consultation est à dix heures.",
+          "en": "The appointment is at ten o'clock."
+        },
+        {
+          "id": "u30-l5-s4",
+          "fr": "Le médecin prend ma température avec le thermomètre.",
+          "en": "The doctor takes my temperature with the thermometer.",
+          "note": "u30-l5-n1"
+        },
+        {
+          "id": "u30-l5-s5",
+          "fr": "Il prend la tension de Basile.",
+          "en": "He takes Basile's blood pressure.",
+          "note": "u30-l5-n1"
+        },
+        {
+          "id": "u30-l5-s6",
+          "fr": "Je dois faire une radio du genou.",
+          "en": "I have to have an X-ray of my knee.",
+          "note": "u30-l5-n2"
+        },
+        {
+          "id": "u30-l5-s7",
+          "fr": "Le médecin fait une piqûre dans le bras.",
+          "en": "The doctor gives an injection in the arm.",
+          "note": "u30-l5-n2"
+        },
+        {
+          "id": "u30-l5-s8",
+          "fr": "Vous avez une allergie aux chats ?",
+          "en": "Do you have an allergy to cats?"
+        },
+        {
+          "id": "u30-l5-s9",
+          "fr": "Je me fais vacciner demain.",
+          "en": "I am getting a vaccine tomorrow.",
+          "note": "u30-l5-n2"
+        },
+        {
+          "id": "u30-l5-s10",
+          "fr": "Il faut bien se soigner et se reposer.",
+          "en": "You must take good care of yourself and rest.",
+          "note": "u30-l5-n3"
+        },
+        {
+          "id": "u30-l5-s11",
+          "fr": "Avec la fièvre, la fatigue est normale.",
+          "en": "With a fever, tiredness is normal."
+        },
+        {
+          "id": "u30-l5-s12",
+          "fr": "Prends une pommade pour la brûlure au doigt.",
+          "en": "Take an ointment for the burn on your finger."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u30-l5-g1",
+          "prompt": "Le médecin prend ma ___ avec le thermomètre.",
+          "en": "The doctor takes my temperature with the thermometer.",
+          "answer": "température",
+          "options": [
+            "température",
+            "tension",
+            "consultation"
+          ],
+          "why": "u30-l5-n1"
+        },
+        {
+          "id": "u30-l5-g2",
+          "prompt": "Je dois faire une ___ du genou.",
+          "en": "I have to have an X-ray of my knee.",
+          "answer": "radio",
+          "options": [
+            "radio",
+            "piqûre",
+            "allergie"
+          ],
+          "why": "u30-l5-n2"
+        },
+        {
+          "id": "u30-l5-g3",
+          "prompt": "Je me fais ___ demain.",
+          "en": "I am getting a vaccine tomorrow.",
+          "answer": "vacciner",
+          "options": [
+            "vacciner",
+            "vaccin",
+            "vacciné"
+          ],
+          "why": "u30-l5-n2"
+        },
+        {
+          "id": "u30-l5-g4",
+          "prompt": "Vous ___ boire de l'eau, madame.",
+          "en": "You could drink some water, madam.",
+          "answer": "pourriez",
+          "options": [
+            "pourriez",
+            "pourrez",
+            "pourrais"
+          ],
+          "why": "u30-l5-n3"
+        },
+        {
+          "id": "u30-l5-g5",
+          "prompt": "Il ___ rester au lit.",
+          "en": "You must stay in bed.",
+          "answer": "faut",
+          "options": [
+            "faut",
+            "vaut",
+            "fait"
+          ],
+          "why": "u30-l5-n3"
+        },
+        {
+          "id": "u30-l5-g6",
+          "prompt": "Il ___ la tension de Basile.",
+          "en": "He takes Basile's blood pressure.",
+          "answer": "prend",
+          "options": [
+            "prend",
+            "prends",
+            "prenez"
+          ],
+          "why": "u30-l5-n1"
+        },
+        {
+          "id": "u30-l5-g7",
+          "prompt": "Le médecin ___ une piqûre dans le bras.",
+          "en": "The doctor gives an injection in the arm.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "fais",
+            "faites"
+          ],
+          "why": "u30-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u30-l5-v1",
+          "kind": "scale",
+          "title": "How strong is the advice?",
+          "caption": "Read from left to right: each step is firmer than the one before.",
+          "from": "Soft (an option)",
+          "to": "Strong (a must)",
+          "items": [
+            {
+              "fr": "Vous pourriez…",
+              "en": "You could… (an option)"
+            },
+            {
+              "fr": "Vous devriez…",
+              "en": "You should… (friendly advice)"
+            },
+            {
+              "fr": "Il faut…",
+              "en": "It is necessary to… (firm)"
+            },
+            {
+              "fr": "Vous devez…",
+              "en": "You have to… (the strongest)"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u30-l5-r1",
+          "kind": "dialogue",
+          "title": "At Dr Olive's",
+          "source": "Written for the course",
+          "intro": "Basile the baker has a sore throat and a cough. He goes to see Dr Olive, who gives him advice.",
+          "lines": [
+            {
+              "who": "Dr Olive",
+              "fr": "Bonjour, Basile. Asseyez-vous, s'il vous plaît.",
+              "en": "Hello, Basile. Sit down, please."
+            },
+            {
+              "who": "Basile",
+              "fr": "Bonjour, Olive. J'ai mal à la gorge et je suis très fatigué depuis lundi.",
+              "en": "Hello, Olive. I have a sore throat and I have been very tired since Monday."
+            },
+            {
+              "who": "Dr Olive",
+              "fr": "Ouvrez la bouche. Je prends votre température.",
+              "en": "Open your mouth. I am taking your temperature."
+            },
+            {
+              "who": "Basile",
+              "fr": "J'ai aussi mal au cou.",
+              "en": "My neck hurts too."
+            },
+            {
+              "who": "Dr Olive",
+              "fr": "Vous avez un peu de fièvre. Il faut rester au lit.",
+              "en": "You have a little fever. You must stay in bed."
+            },
+            {
+              "who": "Basile",
+              "fr": "Je dois faire une radio ?",
+              "en": "Do I need an X-ray?"
+            },
+            {
+              "who": "Dr Olive",
+              "fr": "Non, pas de radio. Prenez ce sirop trois fois par jour, après les repas.",
+              "en": "No, no X-ray. Take this syrup three times a day, after meals."
+            },
+            {
+              "who": "Basile",
+              "fr": "D'accord. Et mon travail, Olive ?",
+              "en": "All right. And my work, Olive?"
+            },
+            {
+              "who": "Dr Olive",
+              "fr": "Vous devriez boire beaucoup d'eau. Ne travaillez pas cette semaine.",
+              "en": "You should drink a lot of water. Don't work this week."
+            },
+            {
+              "who": "Basile",
+              "fr": "D'accord. Et si j'ai encore mal ?",
+              "en": "All right. And if it still hurts?"
+            },
+            {
+              "who": "Dr Olive",
+              "fr": "Venez me voir si vous avez encore de la fièvre.",
+              "en": "Come and see me if you still have a fever."
+            },
+            {
+              "who": "Basile",
+              "fr": "Merci beaucoup, Olive. Au revoir !",
+              "en": "Thank you very much, Olive. Goodbye!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where does Basile have pain?",
+              "options": [
+                "In his throat and his neck",
+                "In his back and his feet",
+                "In his stomach only"
+              ],
+              "answer": "In his throat and his neck"
+            },
+            {
+              "q": "How often must Basile take the syrup?",
+              "options": [
+                "Three times a day, after meals",
+                "Once a week",
+                "Only at night"
+              ],
+              "answer": "Three times a day, after meals"
+            },
+            {
+              "q": "What does Dr Olive advise?",
+              "options": [
+                "To drink a lot of water and not work this week",
+                "To go to the gym",
+                "To have an X-ray today"
+              ],
+              "answer": "To drink a lot of water and not work this week"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

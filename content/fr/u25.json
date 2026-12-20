@@ -805,6 +805,485 @@
           "why": "u25-l4-n1"
         }
       ]
+    },
+    {
+      "id": "u25-l5",
+      "title": "More words: Gifts and favours",
+      "goal": "Talk about gifts, lending and favours, and choose who gets le, la, les, lui or leur.",
+      "notes": [
+        {
+          "id": "u25-l5-n1",
+          "title": "Offrir, prêter, emprunter: the person comes after à",
+          "body": "These verbs take **à** before the person: *offrir à Léa*, *prêter à Hugo*, *emprunter à Capucine*. Replace that person with **lui** (to him, to her) or **leur** (to them), and put it **before** the verb. For *me* and *you*, use **me** or **te**.",
+          "examples": [
+            {
+              "fr": "Je lui offre un livre.",
+              "en": "I'm giving her a book (as a present)."
+            },
+            {
+              "fr": "Tu me prêtes ton stylo ?",
+              "en": "Will you lend me your pen?"
+            },
+            {
+              "fr": "Je lui emprunte souvent un vélo.",
+              "en": "I often borrow a bike from him."
+            }
+          ]
+        },
+        {
+          "id": "u25-l5-n2",
+          "title": "Plaire and rendre service: lui, leur, me, te",
+          "body": "**Plaire à** means *to please*. To ask if someone likes something, say *Ça te plaît ?* ; to say that someone else likes it, say *Ça lui plaît*. **Rendre service à** means *to do someone a favour*. The person comes after **à**, so use a pronoun such as **me** or **lui**.",
+          "examples": [
+            {
+              "fr": "Ça te plaît, cette bougie ?",
+              "en": "Do you like this candle?"
+            },
+            {
+              "fr": "Ça lui plaît beaucoup.",
+              "en": "She likes it a lot."
+            },
+            {
+              "fr": "Tu me rends un petit service ?",
+              "en": "Can you do me a small favour?"
+            }
+          ]
+        },
+        {
+          "id": "u25-l5-n3",
+          "title": "Le or lui? The thing or the person",
+          "body": "Ask what the pronoun replaces. A **thing** (or a person with no **à**) takes **le, la, les**. A **person after à** takes **lui** or **leur**. In a sentence with two verbs, the pronoun goes in front of the second verb, as always.",
+          "examples": [
+            {
+              "fr": "Je prends le cadeau. → Je le prends.",
+              "en": "I'm taking the present. → I'm taking it."
+            },
+            {
+              "fr": "Je donne un bonbon aux enfants. → Je leur donne un bonbon.",
+              "en": "I give the children a sweet. → I give them a sweet."
+            },
+            {
+              "fr": "Tu peux l'emballer ?",
+              "en": "Can you wrap it?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u25-l5-w1",
+          "fr": "offrir",
+          "en": "to give (as a present)",
+          "tip": "Like ouvrir: j'offre, nous offrons. Offrir à quelqu'un = to give someone a present."
+        },
+        {
+          "id": "u25-l5-w2",
+          "fr": "prêter",
+          "en": "to lend",
+          "tip": "Prêter quelque chose à quelqu'un: je lui prête mon stylo."
+        },
+        {
+          "id": "u25-l5-w3",
+          "fr": "emprunter",
+          "en": "to borrow",
+          "tip": "Emprunter à quelqu'un = to borrow from someone."
+        },
+        {
+          "id": "u25-l5-w4",
+          "fr": "emballer",
+          "en": "to wrap (up)",
+          "tip": "Emballer un cadeau = to wrap a present."
+        },
+        {
+          "id": "u25-l5-w5",
+          "fr": "l'emballage",
+          "en": "wrapping, packaging",
+          "tip": "Masculine: un emballage."
+        },
+        {
+          "id": "u25-l5-w6",
+          "fr": "le papier cadeau",
+          "en": "gift wrap",
+          "tip": "Le papier = paper; le papier cadeau = wrapping paper."
+        },
+        {
+          "id": "u25-l5-w7",
+          "fr": "le ruban",
+          "en": "ribbon"
+        },
+        {
+          "id": "u25-l5-w8",
+          "fr": "le bijou",
+          "en": "piece of jewellery",
+          "tip": "Plural: les bijoux (jewellery in general)."
+        },
+        {
+          "id": "u25-l5-w9",
+          "fr": "le collier",
+          "en": "necklace"
+        },
+        {
+          "id": "u25-l5-w10",
+          "fr": "le foulard",
+          "en": "scarf"
+        },
+        {
+          "id": "u25-l5-w11",
+          "fr": "le parfum",
+          "en": "perfume",
+          "tip": "Also means flavour: le parfum de la glace = the ice-cream flavour."
+        },
+        {
+          "id": "u25-l5-w12",
+          "fr": "le chocolat",
+          "en": "chocolate"
+        },
+        {
+          "id": "u25-l5-w13",
+          "fr": "la bougie",
+          "en": "candle"
+        },
+        {
+          "id": "u25-l5-w14",
+          "fr": "ravi(e)",
+          "en": "delighted",
+          "tip": "Je suis ravi(e) de… = I'm delighted to…"
+        },
+        {
+          "id": "u25-l5-w15",
+          "fr": "utile",
+          "en": "useful",
+          "tip": "The same for a man and a woman."
+        },
+        {
+          "id": "u25-l5-w16",
+          "fr": "original(e)",
+          "en": "original, unusual",
+          "tip": "Un cadeau original = an unusual gift."
+        },
+        {
+          "id": "u25-l5-w17",
+          "fr": "plaire à",
+          "en": "to please",
+          "tip": "Ça me plaît = I like it."
+        },
+        {
+          "id": "u25-l5-w18",
+          "fr": "rendre service à",
+          "en": "to do someone a favour",
+          "tip": "Je te rends service = I'm doing you a favour."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u25-l5-s1",
+          "fr": "Je lui offre un livre pour son anniversaire.",
+          "en": "I'm giving her a book for her birthday.",
+          "note": "u25-l5-n1"
+        },
+        {
+          "id": "u25-l5-s2",
+          "fr": "Tu me prêtes ton stylo ?",
+          "en": "Will you lend me your pen?",
+          "note": "u25-l5-n1"
+        },
+        {
+          "id": "u25-l5-s3",
+          "fr": "Je lui prête mon vélo ce week-end.",
+          "en": "I'm lending him my bike this weekend.",
+          "note": "u25-l5-n1"
+        },
+        {
+          "id": "u25-l5-s4",
+          "fr": "J'emprunte souvent un livre à Capucine.",
+          "en": "I often borrow a book from Capucine.",
+          "note": "u25-l5-n1"
+        },
+        {
+          "id": "u25-l5-s5",
+          "fr": "Tu peux emballer ce cadeau, s'il te plaît ?",
+          "en": "Can you wrap this present, please?"
+        },
+        {
+          "id": "u25-l5-s6",
+          "fr": "Le papier cadeau est bleu, et le ruban est rouge.",
+          "en": "The gift wrap is blue, and the ribbon is red."
+        },
+        {
+          "id": "u25-l5-s7",
+          "fr": "Ce collier est très joli, mais il est trop cher.",
+          "en": "This necklace is very pretty, but it's too expensive."
+        },
+        {
+          "id": "u25-l5-s8",
+          "fr": "Un foulard, c'est utile quand il fait froid.",
+          "en": "A scarf is useful when it's cold."
+        },
+        {
+          "id": "u25-l5-s9",
+          "fr": "Mon amie est ravie du parfum.",
+          "en": "My friend is delighted with the perfume."
+        },
+        {
+          "id": "u25-l5-s10",
+          "fr": "Ça te plaît, cette bougie ?",
+          "en": "Do you like this candle?",
+          "note": "u25-l5-n2"
+        },
+        {
+          "id": "u25-l5-s11",
+          "fr": "Tu me rends un petit service ?",
+          "en": "Can you do me a small favour?",
+          "note": "u25-l5-n2"
+        },
+        {
+          "id": "u25-l5-s12",
+          "fr": "Un cadeau original, c'est toujours une bonne surprise.",
+          "en": "An original gift is always a good surprise."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u25-l5-g1",
+          "prompt": "Ma sœur a froid. Je ___ prête mon pull.",
+          "en": "My sister is cold. I'm lending her my jumper.",
+          "answer": "lui",
+          "options": [
+            "lui",
+            "le",
+            "leur"
+          ],
+          "why": "u25-l5-n1"
+        },
+        {
+          "id": "u25-l5-g2",
+          "prompt": "Tu ___ rends un petit service ?",
+          "en": "Can you do me a small favour?",
+          "answer": "me",
+          "options": [
+            "me",
+            "le",
+            "lui"
+          ],
+          "why": "u25-l5-n2"
+        },
+        {
+          "id": "u25-l5-g3",
+          "prompt": "Voilà le cadeau. Tu peux ___ emballer ?",
+          "en": "Here's the present. Can you wrap it?",
+          "answer": "l'",
+          "options": [
+            "l'",
+            "le",
+            "lui"
+          ],
+          "why": "u25-l5-n3"
+        },
+        {
+          "id": "u25-l5-g4",
+          "prompt": "Léa est mon amie. Je ___ offre une fleur.",
+          "en": "Léa is my friend. I'm giving her a flower.",
+          "answer": "lui",
+          "options": [
+            "lui",
+            "la",
+            "leur"
+          ],
+          "why": "u25-l5-n1"
+        },
+        {
+          "id": "u25-l5-g5",
+          "prompt": "Les enfants ont soif. Je ___ donne de l'eau.",
+          "en": "The children are thirsty. I'm giving them some water.",
+          "answer": "leur",
+          "options": [
+            "leur",
+            "lui",
+            "les"
+          ],
+          "why": "u25-l5-n3"
+        },
+        {
+          "id": "u25-l5-g6",
+          "prompt": "Ce bijou est très beau. Tu ___ veux ?",
+          "en": "This jewel is very beautiful. Do you want it?",
+          "answer": "le",
+          "options": [
+            "le",
+            "lui",
+            "leur"
+          ],
+          "why": "u25-l5-n3"
+        },
+        {
+          "id": "u25-l5-g7",
+          "prompt": "Ce parfum est joli. Ça ___ plaît ?",
+          "en": "This perfume is pretty. Do you like it?",
+          "answer": "te",
+          "options": [
+            "te",
+            "lui",
+            "le"
+          ],
+          "why": "u25-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u25-l5-v1",
+          "kind": "table",
+          "title": "Who gets what: le, la, les, lui, leur",
+          "caption": "Ask yourself: is it a thing, or a person after à?",
+          "head": [
+            "Pronoun",
+            "Replaces",
+            "Example",
+            "English"
+          ],
+          "rows": [
+            [
+              "le",
+              "a masculine thing, or a man with no à",
+              "Je le prends.",
+              "I'm taking it."
+            ],
+            [
+              "la",
+              "a feminine thing, or a woman with no à",
+              "Je la prends.",
+              "I'm taking it."
+            ],
+            [
+              "les",
+              "plural things or people, with no à",
+              "Je les prends.",
+              "I'm taking them."
+            ],
+            [
+              "lui",
+              "a person after à (one person)",
+              "Je lui offre un livre.",
+              "I'm giving her a book."
+            ],
+            [
+              "leur",
+              "a person after à (several people)",
+              "Je leur offre un livre.",
+              "I'm giving them a book."
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u25-l5-r1",
+          "kind": "dialogue",
+          "title": "Un cadeau pour Léa",
+          "source": "Written for the course",
+          "intro": "Hugo and Capucine are choosing a birthday present for Léa in Capucine's clothes shop.",
+          "lines": [
+            {
+              "who": "Hugo",
+              "fr": "Bonjour, Capucine ! C'est l'anniversaire de Léa demain.",
+              "en": "Hello, Capucine! It's Léa's birthday tomorrow."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Bonjour, Hugo ! Tu cherches un cadeau pour elle ?",
+              "en": "Hello, Hugo! Are you looking for a present for her?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui. Je veux lui offrir quelque chose d'utile.",
+              "en": "Yes. I want to give her something useful."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Alors, un parfum ? Léa aime bien les parfums.",
+              "en": "Then, a perfume? Léa likes perfumes."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Elle a déjà trop de parfums.",
+              "en": "She already has too many perfumes."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Un foulard, alors ? Le bleu est très joli.",
+              "en": "A scarf, then? The blue one is very pretty."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui, bien sûr ! Léa adore le bleu.",
+              "en": "Yes, of course! Léa loves blue."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Je le mets dans une boîte ?",
+              "en": "Shall I put it in a box?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui, merci. Tu peux l'emballer avec un ruban ?",
+              "en": "Yes, thanks. Can you wrap it with a ribbon?"
+            },
+            {
+              "who": "Capucine",
+              "fr": "Bien sûr. Tu veux une carte aussi ?",
+              "en": "Of course. Do you want a card too?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui, je la prends avec le cadeau.",
+              "en": "Yes, I'll take it with the present."
+            },
+            {
+              "who": "Capucine",
+              "fr": "Voilà, c'est fait. Ça te plaît ?",
+              "en": "There you are, it's done. Do you like it?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui, il est très joli. Tu me rends un grand service !",
+              "en": "Yes, it's very pretty. You're doing me a big favour!"
+            },
+            {
+              "who": "Capucine",
+              "fr": "De rien, Hugo. Bon anniversaire à Léa !",
+              "en": "You're welcome, Hugo. Happy birthday to Léa!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What present does Hugo choose in the end?",
+              "options": [
+                "A blue scarf",
+                "A book",
+                "A box of chocolates"
+              ],
+              "answer": "A blue scarf"
+            },
+            {
+              "q": "Why does Hugo say no to a perfume?",
+              "options": [
+                "It is too expensive.",
+                "Léa already has a lot of perfumes.",
+                "The shop is closed."
+              ],
+              "answer": "Léa already has a lot of perfumes."
+            },
+            {
+              "q": "What does Hugo ask Capucine to do?",
+              "options": [
+                "To wrap the present with a ribbon.",
+                "To phone Léa.",
+                "To lend him some money."
+              ],
+              "answer": "To wrap the present with a ribbon."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

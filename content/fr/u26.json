@@ -773,6 +773,509 @@
           "why": "u26-l4-n1"
         }
       ]
+    },
+    {
+      "id": "u26-l5",
+      "title": "More words: quantities and groceries",
+      "goal": "Say how much or how many you want at the market, using de after quantity words and the right container word.",
+      "notes": [
+        {
+          "id": "u26-l5-n1",
+          "title": "Quantity words take de",
+          "body": "**Assez de** (*enough*), **trop de** (*too much*), **beaucoup de** (*a lot of*) and **plein de** (*lots of*, informal) are followed by **de** and then the thing, with **no article**. Use *de* only, never *du*, *de la* or *des*. Before a vowel, *de* becomes *d'*.",
+          "examples": [
+            {
+              "fr": "Il y a assez de pain pour tout le monde.",
+              "en": "There is enough bread for everyone."
+            },
+            {
+              "fr": "Tu manges trop de sucre.",
+              "en": "You eat too much sugar."
+            },
+            {
+              "fr": "Il y a beaucoup de gens au marché.",
+              "en": "There are a lot of people at the market."
+            }
+          ]
+        },
+        {
+          "id": "u26-l5-n2",
+          "title": "Slice, piece or handful",
+          "body": "Some words name a **portion**: **une tranche** (*a slice*), **une part** (*a piece, a portion of cake*) and **une poignée** (*a handful*). Say the portion first, then **de**, then the food: *une tranche de jambon*. The portion word is the one that changes with the shape of the food.",
+          "examples": [
+            {
+              "fr": "Je prends une tranche de jambon, s'il vous plaît.",
+              "en": "I'll take a slice of ham, please."
+            },
+            {
+              "fr": "Tu veux une part de gâteau ?",
+              "en": "Do you want a piece of cake?"
+            },
+            {
+              "fr": "Une poignée de cerises, c'est bon.",
+              "en": "A handful of cherries is good."
+            }
+          ]
+        },
+        {
+          "id": "u26-l5-n3",
+          "title": "Jars, cans and packs",
+          "body": "Food comes in containers, and each one has its own word: **un pot** (*jar*), **une barquette** (*punnet, tray*), **une canette** (*can*), **une brique** (*carton*), **un bocal** (*glass jar*) and **une tablette** (*bar, slab*). The pattern is the same as for *un kilo de* and *une bouteille d'eau*: container, then **de**, then the food.",
+          "examples": [
+            {
+              "fr": "J'achète un pot de confiture.",
+              "en": "I'm buying a jar of jam."
+            },
+            {
+              "fr": "Tu veux une brique de lait ?",
+              "en": "Do you want a carton of milk?"
+            },
+            {
+              "fr": "Une barquette de fraises, s'il vous plaît.",
+              "en": "A punnet of strawberries, please."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u26-l5-w1",
+          "fr": "assez de",
+          "en": "enough",
+          "tip": "Assez de pain = enough bread."
+        },
+        {
+          "id": "u26-l5-w2",
+          "fr": "trop de",
+          "en": "too much, too many",
+          "tip": "Trop de sucre = too much sugar."
+        },
+        {
+          "id": "u26-l5-w3",
+          "fr": "beaucoup de",
+          "en": "a lot of, many",
+          "tip": "Beaucoup de gens = many people."
+        },
+        {
+          "id": "u26-l5-w4",
+          "fr": "plein de",
+          "en": "lots of",
+          "tip": "Informal, very common in speech: plein de fruits."
+        },
+        {
+          "id": "u26-l5-w5",
+          "fr": "une tranche",
+          "en": "slice",
+          "tip": "Une tranche de pain = a slice of bread."
+        },
+        {
+          "id": "u26-l5-w6",
+          "fr": "une part",
+          "en": "piece, portion",
+          "tip": "Une part de gâteau = a piece of cake."
+        },
+        {
+          "id": "u26-l5-w7",
+          "fr": "une poignée",
+          "en": "handful",
+          "tip": "Une poignée de cerises = a handful of cherries."
+        },
+        {
+          "id": "u26-l5-w8",
+          "fr": "un pot",
+          "en": "jar, pot",
+          "tip": "Un pot de confiture = a jar of jam."
+        },
+        {
+          "id": "u26-l5-w9",
+          "fr": "une barquette",
+          "en": "punnet, tray",
+          "tip": "A small plastic box of fruit, such as strawberries."
+        },
+        {
+          "id": "u26-l5-w10",
+          "fr": "une canette",
+          "en": "can (of a drink)",
+          "tip": "Une canette de jus d'orange = a can of orange juice."
+        },
+        {
+          "id": "u26-l5-w11",
+          "fr": "une brique",
+          "en": "carton (of milk or juice)",
+          "tip": "Une brique de lait = a carton of milk."
+        },
+        {
+          "id": "u26-l5-w12",
+          "fr": "un bocal",
+          "en": "glass jar",
+          "tip": "Un bocal de miel = a jar of honey."
+        },
+        {
+          "id": "u26-l5-w13",
+          "fr": "une tablette",
+          "en": "bar, slab",
+          "tip": "Une tablette de chocolat = a bar of chocolate."
+        },
+        {
+          "id": "u26-l5-w14",
+          "fr": "le jambon",
+          "en": "ham"
+        },
+        {
+          "id": "u26-l5-w15",
+          "fr": "la confiture",
+          "en": "jam",
+          "tip": "Une confiture de fraises = strawberry jam."
+        },
+        {
+          "id": "u26-l5-w16",
+          "fr": "l'huile",
+          "en": "oil",
+          "tip": "Feminine. L'huile d'olive = olive oil."
+        },
+        {
+          "id": "u26-l5-w17",
+          "fr": "le yaourt",
+          "en": "yoghurt",
+          "tip": "Also written yogourt in some places."
+        },
+        {
+          "id": "u26-l5-w18",
+          "fr": "les pommes de terre",
+          "en": "potatoes",
+          "tip": "Plural. One potato is une pomme de terre."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u26-l5-s1",
+          "fr": "Tu veux des pommes ? Combien ?",
+          "en": "Do you want apples? How many?"
+        },
+        {
+          "id": "u26-l5-s2",
+          "fr": "J'en prends deux, j'en veux trois.",
+          "en": "I take two, I want three."
+        },
+        {
+          "id": "u26-l5-s3",
+          "fr": "Il y a beaucoup de gens au marché.",
+          "en": "There are a lot of people at the market.",
+          "note": "u26-l5-n1"
+        },
+        {
+          "id": "u26-l5-s4",
+          "fr": "Plein de fruits, et du bon pain.",
+          "en": "Lots of fruit, and good bread.",
+          "note": "u26-l5-n1"
+        },
+        {
+          "id": "u26-l5-s5",
+          "fr": "Mon panier est plein.",
+          "en": "My basket is full."
+        },
+        {
+          "id": "u26-l5-s6",
+          "fr": "Des fraises ? Oui, j'en veux deux.",
+          "en": "Strawberries? Yes, I want two of them."
+        },
+        {
+          "id": "u26-l5-s7",
+          "fr": "Ce soir, je fais un gâteau avec des fraises.",
+          "en": "Tonight I'm making a cake with strawberries."
+        },
+        {
+          "id": "u26-l5-s8",
+          "fr": "Je prends une tranche de jambon, s'il vous plaît.",
+          "en": "I'll take a slice of ham, please.",
+          "note": "u26-l5-n2"
+        },
+        {
+          "id": "u26-l5-s9",
+          "fr": "Je prends une poignée de cerises.",
+          "en": "I'm taking a handful of cherries.",
+          "note": "u26-l5-n2"
+        },
+        {
+          "id": "u26-l5-s10",
+          "fr": "J'achète un pot de confiture.",
+          "en": "I'm buying a jar of jam.",
+          "note": "u26-l5-n3"
+        },
+        {
+          "id": "u26-l5-s11",
+          "fr": "Tu veux une brique de lait ?",
+          "en": "Do you want a carton of milk?",
+          "note": "u26-l5-n3"
+        },
+        {
+          "id": "u26-l5-s12",
+          "fr": "Vous prenez une canette de jus d'orange ?",
+          "en": "Are you taking a can of orange juice?",
+          "note": "u26-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u26-l5-g1",
+          "prompt": "Il y a ___ de gens au marché.",
+          "en": "There are a lot of people at the market.",
+          "answer": "beaucoup",
+          "options": [
+            "beaucoup",
+            "assez",
+            "une"
+          ],
+          "why": "u26-l5-n1"
+        },
+        {
+          "id": "u26-l5-g2",
+          "prompt": "Plein ___ fruits, et du bon pain.",
+          "en": "Lots of fruit, and good bread.",
+          "answer": "de",
+          "options": [
+            "de",
+            "des",
+            "du"
+          ],
+          "why": "u26-l5-n1"
+        },
+        {
+          "id": "u26-l5-g3",
+          "prompt": "Tu manges ___ de sucre !",
+          "en": "You eat too much sugar!",
+          "answer": "trop",
+          "options": [
+            "trop",
+            "très",
+            "une"
+          ],
+          "why": "u26-l5-n1"
+        },
+        {
+          "id": "u26-l5-g4",
+          "prompt": "Je prends une ___ de jambon, s'il vous plaît.",
+          "en": "I'll take a slice of ham, please.",
+          "answer": "tranche",
+          "options": [
+            "tranche",
+            "poignée",
+            "pot"
+          ],
+          "why": "u26-l5-n2"
+        },
+        {
+          "id": "u26-l5-g5",
+          "prompt": "Tu veux une ___ de gâteau ?",
+          "en": "Do you want a piece of cake?",
+          "answer": "part",
+          "options": [
+            "part",
+            "bouteille",
+            "poignée"
+          ],
+          "why": "u26-l5-n2"
+        },
+        {
+          "id": "u26-l5-g6",
+          "prompt": "J'achète un ___ de confiture.",
+          "en": "I'm buying a jar of jam.",
+          "answer": "pot",
+          "options": [
+            "pot",
+            "brique",
+            "canette"
+          ],
+          "why": "u26-l5-n3"
+        },
+        {
+          "id": "u26-l5-g7",
+          "prompt": "Tu veux une ___ de lait ?",
+          "en": "Do you want a carton of milk?",
+          "answer": "brique",
+          "options": [
+            "brique",
+            "canette",
+            "tablette"
+          ],
+          "why": "u26-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u26-l5-v1",
+          "kind": "table",
+          "title": "Ask how many, answer with en",
+          "caption": "En replaces the thing you buy, so it goes before the verb. The number or the amount comes at the end of the answer.",
+          "head": [
+            "Question",
+            "Answer",
+            "English"
+          ],
+          "rows": [
+            [
+              "Tu veux des pommes ?",
+              "Oui, j'en veux trois.",
+              "Do you want apples? Yes, I want three."
+            ],
+            [
+              "Tu as du pain ?",
+              "Non, je n'en ai pas.",
+              "Do you have any bread? No, I don't have any."
+            ],
+            [
+              "Vous prenez combien de fraises ?",
+              "J'en prends une barquette.",
+              "How many strawberries are you taking? I'll take one punnet."
+            ],
+            [
+              "Il y a combien de pots ?",
+              "Il y en a deux.",
+              "How many jars are there? There are two."
+            ],
+            [
+              "Il y a assez de sucre ?",
+              "Oui, il y en a assez.",
+              "Is there enough sugar? Yes, there is enough."
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u26-l5-r1",
+          "kind": "song",
+          "title": "Au marché, j'en prends",
+          "source": "Written for the course",
+          "intro": "An original song for the market. The singer buys fruit and bread, and says how many they want with en. The chorus repeats after each verse: j'en prends deux, j'en veux trois (I take two, I want three).",
+          "lines": [
+            {
+              "fr": "Tu veux des pommes ? Combien ?",
+              "en": "Do you want apples? How many?"
+            },
+            {
+              "fr": "Deux ou trois, ça va très bien.",
+              "en": "Two or three, that's just fine."
+            },
+            {
+              "fr": "Au marché, je prends mon temps,",
+              "en": "At the market, I take my time,"
+            },
+            {
+              "fr": "Il y a beaucoup de gens.",
+              "en": "There are a lot of people."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Au marché, j'en prends, j'en prends :",
+              "en": "At the market, I buy some, I buy some:"
+            },
+            {
+              "fr": "J'en prends deux, j'en veux trois !",
+              "en": "I take two, I want three!"
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Des fraises ? Oui, j'en veux deux,",
+              "en": "Strawberries? Yes, I want two of them,"
+            },
+            {
+              "fr": "Et des poires, si tu veux.",
+              "en": "And some pears, if you like."
+            },
+            {
+              "fr": "Mon panier est plein,",
+              "en": "My basket is full,"
+            },
+            {
+              "fr": "Plein de fruits, et du bon pain.",
+              "en": "Lots of fruit, and good bread."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Au marché, j'en prends, j'en prends :",
+              "en": "At the market, I buy some, I buy some:"
+            },
+            {
+              "fr": "J'en prends deux, j'en veux trois !",
+              "en": "I take two, I want three!"
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Le marchand dit : « Pour toi ? »",
+              "en": "The shopkeeper says: 'For you?'"
+            },
+            {
+              "fr": "« Non, c'est pour moi ! »",
+              "en": "'No, it's for me!'"
+            },
+            {
+              "fr": "Ce soir, je fais un gâteau,",
+              "en": "Tonight I'm making a cake,"
+            },
+            {
+              "fr": "Avec des fraises. Il est beau !",
+              "en": "With strawberries. It looks lovely!"
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Au marché, j'en prends, j'en prends :",
+              "en": "At the market, I buy some, I buy some:"
+            },
+            {
+              "fr": "J'en prends deux, j'en veux trois !",
+              "en": "I take two, I want three!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "In the first verse, how many apples does the singer say is fine?",
+              "options": [
+                "Two or three",
+                "Ten or twelve",
+                "One kilo",
+                "None at all"
+              ],
+              "answer": "Two or three"
+            },
+            {
+              "q": "What does the shopkeeper ask in the third verse?",
+              "options": [
+                "Is it for you?",
+                "How much is it?",
+                "Do you want a bag?",
+                "Where is the bakery?"
+              ],
+              "answer": "Is it for you?"
+            },
+            {
+              "q": "What is the singer making with the cake?",
+              "options": [
+                "Strawberries",
+                "Apples",
+                "Cheese",
+                "Bread"
+              ],
+              "answer": "Strawberries"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

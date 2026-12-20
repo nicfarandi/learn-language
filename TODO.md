@@ -12,7 +12,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **Step 0 — A1–A2 top-up** (lesson 5 in units 1–34, `planning/OUTLINE.md`)
 
-- [ ] Top-up: More words, units 25–30
 - [ ] Top-up: More words, units 31–34
 
 **B1** (Stage 5)
@@ -134,6 +133,7 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Top-up units 25–30: lesson 5 in each (111 words): gifts and favours, groceries (+ song with en), plans and the stars (+ Olive's predictions), Paris or the countryside (+ rent chart), work and tech (+ first email), the doctor (+ advice scale); recorded
 - [x] Top-up units 19–24: lesson 5 in each (108 words): -ir/-re verbs and the market, weekend activities (+ postcard), the être verbs house, story connectors (+ mystery story), childhood (+ Au clair de la lune), mishaps (+ background/event timeline); recorded
 - [x] Top-up units 13–18: lesson 5 in each (108 words): money and bank, making plans, fabric and fit, travel (+ Sur le pont d'Avignon), feelings and health, getting ready; dialogues, stories, charts, scales, timelines; recorded
 - [x] Top-up units 7–12: lesson 5 in each (101 words): everyday verbs (+ Frère Jacques), seasons and time (+ poem), the town, furniture and chores, nature (+ poem), the restaurant; dialogues, stories, timelines, tables, a scale; recorded

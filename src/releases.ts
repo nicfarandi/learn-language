@@ -3,6 +3,16 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.13.0',
+    released: '2026-12-21 00:00',
+    title: 'More words, units 25–30',
+    notes: [
+      'Units 25 to 30 each get a new fifth lesson: gifts and favours, groceries, plans and the future, town or country, work and technology, and the doctor.',
+      'Choose a present for Léa with Hugo, sing “Au marché, j’en prends”, hear Olive read everyone’s future in the stars, weigh up Paris against the countryside, read Hugo’s first work email and visit Dr Olive.',
+      'New pictures: le, la, lui or leur, questions answered with en, past–now–future, rents in Paris and in the country, how to write an email, and how strong a piece of advice is.',
+    ],
+  },
+  {
     version: '0.12.0',
     released: '2026-12-20 23:00',
     title: 'More words, units 19–24',

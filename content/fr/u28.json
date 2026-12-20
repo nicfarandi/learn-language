@@ -793,6 +793,457 @@
           "why": "u28-l4-n2"
         }
       ]
+    },
+    {
+      "id": "u28-l5",
+      "title": "More words: Paris or the countryside",
+      "goal": "Describe places with new adjectives such as moderne, sûr and pollué, and compare a city with the countryside.",
+      "notes": [
+        {
+          "id": "u28-l5-n1",
+          "title": "Where the new adjectives go",
+          "body": "Most describing words go **after** the noun: *une ville moderne*. **Ancien(ne)** is the exception. When it means *former*, it goes **before** the noun. Do not mix it up with *vieux* (old, aged).",
+          "examples": [
+            {
+              "fr": "Mon ancien voisin habite à la campagne.",
+              "en": "My former neighbour lives in the countryside."
+            },
+            {
+              "fr": "Une ville moderne est souvent animée.",
+              "en": "A modern city is often lively."
+            },
+            {
+              "fr": "Mon ancienne école était près du parc.",
+              "en": "My old school was near the park."
+            }
+          ]
+        },
+        {
+          "id": "u28-l5-n2",
+          "title": "Feminine and plural",
+          "body": "Adjectives that end in **-e** (*pratique*, *moderne*, *confortable*) stay the same for a woman. The others change: *lent* becomes *lente*, *sûr* becomes *sûre*, *animé* becomes *animée*, *dangereux* becomes *dangereuse*. For more than one thing, add **-s**, as usual.",
+          "examples": [
+            {
+              "fr": "La ville est animée le samedi.",
+              "en": "The town is lively on Saturdays."
+            },
+            {
+              "fr": "Il y a des embouteillages le matin.",
+              "en": "There are traffic jams in the morning."
+            },
+            {
+              "fr": "Le trafic est dangereux pour les enfants.",
+              "en": "The traffic is dangerous for children."
+            }
+          ]
+        },
+        {
+          "id": "u28-l5-n3",
+          "title": "Comparing with these words",
+          "body": "Use **plus**, **moins** or **aussi** with the adjective, and **que** after it, as in lesson 1. The new words work the same way: *plus pratique que*, *moins cher que*, *aussi confortable que*. For *less pollution* or *more traffic*, use **moins de** or **plus de** with a noun.",
+          "examples": [
+            {
+              "fr": "Le vélo est plus pratique que la voiture en ville.",
+              "en": "The bike is more practical than the car in town."
+            },
+            {
+              "fr": "La campagne est plus sûre que la ville.",
+              "en": "The countryside is safer than the town."
+            },
+            {
+              "fr": "Il y a moins de pollution à la campagne.",
+              "en": "There is less pollution in the countryside."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u28-l5-w1",
+          "fr": "lent(e)",
+          "en": "slow",
+          "tip": "Lent for a man, lente for a woman. Le bus est lent."
+        },
+        {
+          "id": "u28-l5-w2",
+          "fr": "pratique",
+          "en": "practical, handy",
+          "tip": "Same form for a man and a woman."
+        },
+        {
+          "id": "u28-l5-w3",
+          "fr": "moderne",
+          "en": "modern",
+          "tip": "Same form for a man and a woman."
+        },
+        {
+          "id": "u28-l5-w4",
+          "fr": "ancien(ne)",
+          "en": "old, former",
+          "tip": "Mon ancien voisin = my former neighbour (before the noun)."
+        },
+        {
+          "id": "u28-l5-w5",
+          "fr": "dangereux(se)",
+          "en": "dangerous",
+          "tip": "Dangereux for a man, dangereuse for a woman."
+        },
+        {
+          "id": "u28-l5-w6",
+          "fr": "confortable",
+          "en": "comfortable",
+          "tip": "Same form for a man and a woman."
+        },
+        {
+          "id": "u28-l5-w7",
+          "fr": "pollué(e)",
+          "en": "polluted",
+          "tip": "Polluée for a woman: une rivière polluée."
+        },
+        {
+          "id": "u28-l5-w8",
+          "fr": "la pollution",
+          "en": "pollution"
+        },
+        {
+          "id": "u28-l5-w9",
+          "fr": "le trafic",
+          "en": "traffic (the cars on the roads)",
+          "tip": "Le trafic est dense = the traffic is heavy."
+        },
+        {
+          "id": "u28-l5-w10",
+          "fr": "les embouteillages",
+          "en": "traffic jams",
+          "tip": "Always plural in everyday French: un embouteillage = one traffic jam."
+        },
+        {
+          "id": "u28-l5-w11",
+          "fr": "le loyer",
+          "en": "rent (the money you pay for a flat)",
+          "tip": "Payer le loyer = to pay the rent."
+        },
+        {
+          "id": "u28-l5-w12",
+          "fr": "l'air",
+          "en": "air",
+          "tip": "Masculine: l'air est meilleur. Respirer l'air = to breathe the air."
+        },
+        {
+          "id": "u28-l5-w13",
+          "fr": "sûr(e)",
+          "en": "safe",
+          "tip": "Sûr for a man, sûre for a woman."
+        },
+        {
+          "id": "u28-l5-w14",
+          "fr": "animé(e)",
+          "en": "lively, busy",
+          "tip": "Une ville animée = a lively town."
+        },
+        {
+          "id": "u28-l5-w15",
+          "fr": "le logement",
+          "en": "housing, accommodation",
+          "tip": "Le logement is where you live, a flat or a house."
+        },
+        {
+          "id": "u28-l5-w16",
+          "fr": "l'immeuble",
+          "en": "block of flats, building",
+          "tip": "Masculine: un immeuble, a tall building with flats in it."
+        },
+        {
+          "id": "u28-l5-w17",
+          "fr": "la ferme",
+          "en": "farm",
+          "tip": "La ferme is also the farmhouse. Un fermier = a farmer."
+        },
+        {
+          "id": "u28-l5-w18",
+          "fr": "le centre-ville",
+          "en": "city centre",
+          "tip": "Au centre-ville = in the city centre."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u28-l5-s1",
+          "fr": "Le vélo est plus pratique que la voiture en ville.",
+          "en": "The bike is more practical than the car in town.",
+          "note": "u28-l5-n3"
+        },
+        {
+          "id": "u28-l5-s2",
+          "fr": "Le bus est plus lent que le métro.",
+          "en": "The bus is slower than the metro.",
+          "note": "u28-l5-n3"
+        },
+        {
+          "id": "u28-l5-s3",
+          "fr": "Paris est une ville moderne et animée.",
+          "en": "Paris is a modern and lively city.",
+          "note": "u28-l5-n2"
+        },
+        {
+          "id": "u28-l5-s4",
+          "fr": "Le centre-ville est très animé le samedi.",
+          "en": "The city centre is very lively on Saturdays.",
+          "note": "u28-l5-n2"
+        },
+        {
+          "id": "u28-l5-s5",
+          "fr": "L'air est meilleur à la campagne.",
+          "en": "The air is better in the countryside.",
+          "note": "u28-l5-n3"
+        },
+        {
+          "id": "u28-l5-s6",
+          "fr": "Le loyer est plus cher au centre-ville.",
+          "en": "The rent is more expensive in the city centre.",
+          "note": "u28-l5-n3"
+        },
+        {
+          "id": "u28-l5-s7",
+          "fr": "Ma maison est confortable et calme.",
+          "en": "My house is comfortable and quiet."
+        },
+        {
+          "id": "u28-l5-s8",
+          "fr": "Il y a des embouteillages le matin.",
+          "en": "There are traffic jams in the morning.",
+          "note": "u28-l5-n2"
+        },
+        {
+          "id": "u28-l5-s9",
+          "fr": "Le trafic est dangereux pour les enfants.",
+          "en": "The traffic is dangerous for children.",
+          "note": "u28-l5-n2"
+        },
+        {
+          "id": "u28-l5-s10",
+          "fr": "La campagne est plus sûre que la ville.",
+          "en": "The countryside is safer than the town.",
+          "note": "u28-l5-n3"
+        },
+        {
+          "id": "u28-l5-s11",
+          "fr": "Mon ancien voisin habite à la campagne.",
+          "en": "My former neighbour lives in the countryside.",
+          "note": "u28-l5-n1"
+        },
+        {
+          "id": "u28-l5-s12",
+          "fr": "Il y a moins de pollution à la campagne.",
+          "en": "There is less pollution in the countryside.",
+          "note": "u28-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u28-l5-g1",
+          "prompt": "Le bus est ___ lent que le métro.",
+          "en": "The bus is slower than the metro.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "moins",
+            "aussi"
+          ],
+          "why": "u28-l5-n3"
+        },
+        {
+          "id": "u28-l5-g2",
+          "prompt": "Le loyer est ___ cher à la campagne.",
+          "en": "Rent is less expensive in the countryside.",
+          "answer": "moins",
+          "options": [
+            "moins",
+            "plus",
+            "aussi"
+          ],
+          "why": "u28-l5-n3"
+        },
+        {
+          "id": "u28-l5-g3",
+          "prompt": "La ville est très ___ le samedi.",
+          "en": "The town is very lively on Saturdays.",
+          "answer": "animée",
+          "options": [
+            "animée",
+            "animé",
+            "animées"
+          ],
+          "why": "u28-l5-n2"
+        },
+        {
+          "id": "u28-l5-g4",
+          "prompt": "Mon ___ appartement était petit et bruyant.",
+          "en": "My old flat was small and noisy.",
+          "answer": "ancien",
+          "options": [
+            "ancien",
+            "ancienne",
+            "anciens"
+          ],
+          "why": "u28-l5-n1"
+        },
+        {
+          "id": "u28-l5-g5",
+          "prompt": "Le trafic est ___ pour les enfants.",
+          "en": "The traffic is dangerous for children.",
+          "answer": "dangereux",
+          "options": [
+            "dangereux",
+            "dangereuse",
+            "dangereusement"
+          ],
+          "why": "u28-l5-n2"
+        },
+        {
+          "id": "u28-l5-g6",
+          "prompt": "Il y a des ___ le matin.",
+          "en": "There are traffic jams in the morning.",
+          "answer": "embouteillages",
+          "options": [
+            "embouteillages",
+            "embouteillage",
+            "embouteillés"
+          ],
+          "why": "u28-l5-n2"
+        },
+        {
+          "id": "u28-l5-g7",
+          "prompt": "La campagne est plus ___ que la ville.",
+          "en": "The countryside is safer than the town.",
+          "answer": "sûre",
+          "options": [
+            "sûre",
+            "sûr",
+            "sûrement"
+          ],
+          "why": "u28-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u28-l5-v1",
+          "kind": "bars",
+          "title": "Paris or the countryside: rent per square metre",
+          "caption": "Rounded, approximate figures, for comparison only: average monthly rent per square metre, in euros. Real prices change by area and year.",
+          "unit": "€ per m²",
+          "items": [
+            {
+              "label": "Paris (average)",
+              "value": 30
+            },
+            {
+              "label": "Small town or countryside (average)",
+              "value": 10
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u28-l5-r1",
+          "kind": "dialogue",
+          "title": "Paris or the countryside?",
+          "source": "Written for the course",
+          "intro": "Léa lives in Paris and Marc lives in the countryside. They talk about where each of them prefers to live.",
+          "lines": [
+            {
+              "who": "Léa",
+              "fr": "Salut, Marc ! Ça va ?",
+              "en": "Hi, Marc! How are you?"
+            },
+            {
+              "who": "Marc",
+              "fr": "Ça va très bien, merci. Et toi, Léa ?",
+              "en": "Very well, thanks. And you, Léa?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Ça va, mais Paris est très bruyant. Le trafic est dangereux le soir.",
+              "en": "I'm fine, but Paris is very noisy. The traffic is dangerous in the evening."
+            },
+            {
+              "who": "Marc",
+              "fr": "Ici, c'est plus calme. L'air est meilleur à la campagne.",
+              "en": "Here it is calmer. The air is better in the countryside."
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui. Et le loyer est moins cher chez toi.",
+              "en": "Yes. And the rent is cheaper where you live."
+            },
+            {
+              "who": "Marc",
+              "fr": "Oui, et il n'y a pas d'embouteillages. Le village est tranquille.",
+              "en": "Yes, and there are no traffic jams. The village is quiet."
+            },
+            {
+              "who": "Léa",
+              "fr": "Le métro est plus pratique que la voiture, à Paris.",
+              "en": "In Paris, the metro is more practical than the car."
+            },
+            {
+              "who": "Marc",
+              "fr": "Mais ma maison est aussi confortable que ton appartement.",
+              "en": "But my house is as comfortable as your flat."
+            },
+            {
+              "who": "Léa",
+              "fr": "Paris est une ville moderne et animée. C'est la meilleure ville pour moi.",
+              "en": "Paris is a modern, lively city. It is the best city for me."
+            },
+            {
+              "who": "Marc",
+              "fr": "Le plus beau, c'est le silence le matin.",
+              "en": "The most beautiful thing is the silence in the morning."
+            },
+            {
+              "who": "Léa",
+              "fr": "Un jour, j'habiterai à la campagne.",
+              "en": "One day, I will live in the countryside."
+            },
+            {
+              "who": "Marc",
+              "fr": "Tu seras la bienvenue !",
+              "en": "You will be welcome!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where does Marc live?",
+              "options": [
+                "In Paris",
+                "In the countryside",
+                "In the city centre"
+              ],
+              "answer": "In the countryside"
+            },
+            {
+              "q": "What does Léa say about the traffic in Paris?",
+              "options": [
+                "It is dangerous in the evening",
+                "It is quiet all day",
+                "It is cheaper than in the countryside"
+              ],
+              "answer": "It is dangerous in the evening"
+            },
+            {
+              "q": "What does Marc say is the most beautiful thing in the countryside?",
+              "options": [
+                "The silence in the morning",
+                "The low rent",
+                "The metro"
+              ],
+              "answer": "The silence in the morning"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
