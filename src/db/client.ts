@@ -1,7 +1,9 @@
 import * as SQLite from 'expo-sqlite';
 import { ACTIVITY_SCHEMA } from './activitySchema';
-import { FLASHCARDS_SCHEMA } from './flashcardsSchema';
+import { CHECKPOINTS_SCHEMA } from './checkpointsSchema';
+import { FLASHCARDS_ADDED_COLUMNS, FLASHCARDS_SCHEMA } from './flashcardsSchema';
 import { PROGRESS_SCHEMA } from './progressSchema';
+import { READINGS_SCHEMA } from './readingsSchema';
 import { runMigrations } from './migrations';
 
 export const db = SQLite.openDatabaseSync('learn-language.db');
@@ -13,6 +15,7 @@ const CORE_SCHEMA = `
 /** Columns added after a table first shipped: [table, column, definition]. Added once if missing. */
 const ADDED_COLUMNS: [string, string, string][] = [
   ['activity_days', 'minutes', 'INTEGER NOT NULL DEFAULT 0'],
+  ...FLASHCARDS_ADDED_COLUMNS,
 ];
 
 let initPromise: Promise<void> | null = null;
@@ -21,6 +24,8 @@ export function initDb(): Promise<void> {
   initPromise ??= (async () => {
     await db.execAsync('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON;');
     await db.execAsync(CORE_SCHEMA + PROGRESS_SCHEMA + ACTIVITY_SCHEMA + FLASHCARDS_SCHEMA);
+    await db.execAsync(READINGS_SCHEMA);
+    await db.execAsync(CHECKPOINTS_SCHEMA);
     for (const [table, column, definition] of ADDED_COLUMNS) {
       const cols = await db.getAllAsync<{ name: string }>(`PRAGMA table_info(${table})`);
       if (!cols.some((c) => c.name === column)) {

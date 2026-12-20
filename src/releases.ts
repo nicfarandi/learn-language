@@ -3,6 +3,20 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.45.0',
+    released: '2026-12-21 09:10',
+    title: "Cards like Anki, a Library, and start at your level",
+    notes: [
+      "Cards work like Anki: each card learns its own spacing, grammar rules come back as cards too, and you can browse, suspend, reset and edit cards, study one level, see stats and undo an answer.",
+      "Name the objects: see a picture and pick or type its French name. 432 more words have pictures.",
+      "New exercises for higher levels: type the whole sentence, dictation with a word-by-word check, put words in order of strength, and long sentences built from phrase tiles. Runs get longer as you climb.",
+      "Start at your level with a placement test, and pass a checkpoint at the end of each place to open the next one.",
+      "A daily goal and practice time, a streak that allows one rest day a week, a level bar with your next exam, a warm-up, and tips for practice beyond the app.",
+      "The Words tab is now the Library: words, grammar rules, phrases, readings and pictures, all searchable.",
+      "Readings: listen first with the text hidden, then answer; true or false questions where you tap the line that proves it.",
+    ],
+  },
+  {
     version: '0.44.0',
     released: '2026-12-21 09:00',
     title: "Pictures in every early lesson, and the gaps the level check found",

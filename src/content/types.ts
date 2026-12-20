@@ -4,7 +4,8 @@
  *
  * Ids: unit "u01" (from 100: "u100"), lesson "u01-l1", and inside a lesson short ids unique across the whole
  * course, prefixed with the lesson id: word "u01-l1-w1", note "u01-l1-n1", sentence "u01-l1-s1",
- * gap "u01-l1-g1", visual "u01-l1-v1", reading "u01-l1-r1".
+ * gap "u01-l1-g1", visual "u01-l1-v1", reading "u01-l1-r1",
+ * writing task "u01-l1-wr1".
  */
 
 export type Example = { fr: string; en: string };
@@ -54,8 +55,15 @@ export type Gap = {
 /** One line of a reading. `who` names the speaker in a dialogue; an empty `fr` marks a stanza break. */
 export type TextLine = { fr: string; en: string; who?: string };
 
-/** A comprehension question on a reading, in English: 2–4 options, one of them the answer. */
-export type ReadingQuestion = { q: string; options: string[]; answer: string };
+/**
+ * A comprehension question on a reading (in English up to B1, in French from B2). Either multiple choice
+ * (2–4 options, one of them the answer; `kind` may be left out), or true or false with the line that proves
+ * it, as in the DELF "vrai ou faux, justifiez" items.
+ */
+export type ReadingQuestion = ChoiceQuestion | TrueFalseQuestion;
+export type ChoiceQuestion = { kind?: 'choice'; q: string; options: string[]; answer: string };
+/** `line`: index in the reading's `lines` of the (non-empty) line that proves the answer. */
+export type TrueFalseQuestion = { kind: 'truefalse'; q: string; answer: boolean; line: number };
 
 /**
  * Something to read, hear or sing rather than drill: shown in the Learn phase after the rule cards. Every
@@ -94,6 +102,25 @@ export type Lesson = {
   visuals?: Visual[];
   /** Stories, dialogues, poems, songs, letters, articles and culture notes, shown last in the Learn phase. */
   readings?: Reading[];
+  /** A short free-writing task, shown at the end of the Learn phase and marked by the learner. */
+  writing?: Writing;
+};
+
+/**
+ * A free-writing task (DELF/DALF production écrite), self-marked: the learner writes, then compares with the
+ * model answer and ticks the checklist. Id prefixed with the lesson id: "u40-l5-wr1".
+ */
+export type Writing = {
+  id: string;
+  /** What to write: in English up to B2, in French from C1. */
+  prompt: string;
+  /** Word count asked for, counted the DELF way (see `countWords` in src/utils/reading.ts). */
+  minWords: number;
+  maxWords?: number;
+  /** A model answer in French. */
+  model: string;
+  /** Points to check, taken from the DELF/DALF marking grid ("I greeted and signed off", …). */
+  checklist: string[];
 };
 
 export type Unit = {

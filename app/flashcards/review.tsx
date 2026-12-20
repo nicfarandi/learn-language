@@ -2,53 +2,58 @@ import { useEffect, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { LESSONS } from '../../content/fr';
 import { phonetic } from '../../src/content/phonetics';
 import { placeOf } from '../../src/content/places';
 import { Button } from '../../src/components/Button';
+import { loadDeck } from '../../src/components/cards/loadDeck';
 import { Character } from '../../src/components/characters/Character';
 import { CloseIcon } from '../../src/components/Icons';
 import { ProgressBar } from '../../src/components/ProgressBar';
+import { RichText } from '../../src/components/RichText';
 import { SpeakButton } from '../../src/components/SpeakButton';
 import { Pressable3D } from '../../src/components/ui/Pressable3D';
 import { hasWordIcon, WordIcon } from '../../src/components/WordIcon';
-import { getCardPrefs, getCardStates, listOwnCards, newCardsSeenToday, recordAnswer } from '../../src/services/flashcards';
-import { getAllProgress } from '../../src/services/progress';
-import { buildDeck, buildQueue, type Card, type CardRow } from '../../src/utils/flashcards';
-import { levelName, schedule, waitLabel, type Rating } from '../../src/utils/srs';
+import { recordAnswer, undoAnswer, type UndoToken } from '../../src/services/flashcards';
+import { buildQueue, daysLate, filterDeck, isNew, requeue, type Card, type CardRow } from '../../src/utils/flashcards';
+import { levelName, levelOf, nextLabel, schedule, type Rating } from '../../src/utils/srs';
 import { dayKey } from '../../src/utils/streak';
 import { cardShadow, fonts, radius, spacing, sz, touchTarget, typography, usePalette, useStyles, type Palette } from '../../src/theme';
 
 type Item = { card: Card; frenchFirst: boolean };
-type Session = { queue: Item[]; states: Record<string, CardRow> };
+/** Everything a session shows; kept whole so Undo can put it back exactly. */
+/** `allLevels`: the chosen level has no cards yet, so the session shows every level (and says so). */
+type Session = { queue: Item[]; states: Record<string, CardRow>; at: number; right: number; again: number; allLevels?: string };
 
 const RATINGS: { rating: Rating; label: string }[] = [
   { rating: 'again', label: 'Again' }, { rating: 'hard', label: 'Hard' },
   { rating: 'good', label: 'Good' }, { rating: 'easy', label: 'Easy' },
 ];
 
+const KIND_LABEL: Record<Card['kind'], string> = { word: '', own: ' · your card', rule: ' · grammar', sentence: ' · sentence' };
+
 async function loadSession(): Promise<Session> {
-  const [progress, states, prefs, own, seen] = await Promise.all([
-    getAllProgress(), getCardStates(), getCardPrefs(), listOwnCards(), newCardsSeenToday(),
-  ]);
-  const deck = buildDeck(LESSONS.map((l) => l.lesson), new Set(Object.keys(progress)), own);
-  const queue = buildQueue(deck, states, dayKey(new Date()), prefs.newPerDay - seen).map((card) => ({
+  const { deck, states, prefs, newLeft } = await loadDeck();
+  const chosen = filterDeck(deck, prefs.deck);
+  const cards = chosen.length > 0 ? chosen : deck;
+  const queue = buildQueue(cards, states, dayKey(new Date()), newLeft).map((card) => ({
     card,
-    frenchFirst: prefs.front === 'fr' || (prefs.front === 'mix' && Math.random() < 0.5),
+    // A rule card always shows its gap first; the others follow the "Show first" setting.
+    frenchFirst: card.kind === 'rule' || prefs.front === 'fr' || (prefs.front === 'mix' && Math.random() < 0.5),
   }));
-  return { queue, states };
+  return { queue, states, at: 0, right: 0, again: 0, allLevels: chosen.length > 0 || prefs.deck === 'all' ? undefined : prefs.deck };
 }
+
+const stateOf = (row: CardRow | undefined) => (isNew(row) ? null : { intervalDays: row!.interval_days, ease: row!.ease });
 
 /** A flashcard session: see one side, try to recall the other, flip, and say how well you knew it. */
 export default function Review() {
   const s = useStyles(makeStyles);
   const p = usePalette();
   const [session, setSession] = useState<Session | null>(null);
+  const [history, setHistory] = useState<{ before: Session; undo: UndoToken }[]>([]);
   const [error, setError] = useState<string | null>(null);
-  const [at, setAt] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [busy, setBusy] = useState(false);
-  const [counts, setCounts] = useState({ right: 0, again: 0 });
   const [saveError, setSaveError] = useState<string | null>(null);
 
   useEffect(() => {
@@ -65,43 +70,17 @@ export default function Review() {
   }
   if (!session) return <SafeAreaView style={s.screen} />;
 
-  const { queue, states } = session;
-  if (at >= queue.length) {
-    return (
-      <SafeAreaView style={[s.screen, s.center]}>
-        <Character who="minou" mood="happy" size={sz(150)} />
-        <Text style={s.big} accessibilityRole="header">{queue.length === 0 ? 'Nothing due right now' : 'All done for today'}</Text>
-        {queue.length > 0 && (
-          <Text style={s.muted}>{counts.right} remembered · {counts.again} to practise again. See you tomorrow!</Text>
-        )}
-        <Button label="Back" onPress={() => router.back()} />
-      </SafeAreaView>
-    );
-  }
-
-  const { card, frenchFirst } = queue[at];
-  const state = states[card.id];
-  const front = frenchFirst ? card.fr : card.en;
-  const back = frenchFirst ? card.en : card.fr;
-  const showFrench = frenchFirst || flipped;
-  const unit = card.own ? null : card.id.split('-')[0];
-  const place = unit ? placeOf(unit) : null;
-
-  const answer = async (rating: Rating) => {
-    if (busy) return;
+  const undo = async () => {
+    const last = history[history.length - 1];
+    if (!last || busy) return;
     setBusy(true);
     setSaveError(null);
     try {
-      const row = await recordAnswer(card.id, rating);
-      setSession((cur) => {
-        if (!cur) return cur;
-        // A card with no wait (Again, or Hard while still learning) comes back at the end of today's queue.
-        const nextQueue = row.interval_days === 0 ? [...cur.queue, { card, frenchFirst }] : cur.queue;
-        return { queue: nextQueue, states: { ...cur.states, [card.id]: row } };
-      });
-      setCounts((c) => (rating === 'again' ? { ...c, again: c.again + 1 } : { ...c, right: c.right + 1 }));
-      setFlipped(false);
-      setAt((i) => i + 1);
+      await undoAnswer(last.undo);
+      setSession(last.before);
+      setHistory((h) => h.slice(0, -1));
+      // Back to the card as it was answered: its answer side showing, ready for a new rating.
+      setFlipped(true);
     } catch (e) {
       setSaveError(e instanceof Error ? e.message : String(e));
     } finally {
@@ -109,36 +88,122 @@ export default function Review() {
     }
   };
 
+  const { queue, states, at } = session;
+  const top = (
+    <View style={s.top}>
+      <Pressable3D onPress={() => router.back()} face={p.background} edgeColor={p.background} depth={0} radius={999}
+        accessibilityLabel="Stop for now" faceStyle={s.close}>
+        <CloseIcon size={sz(26)} color={p.textMuted} />
+      </Pressable3D>
+      <View style={s.flex}><ProgressBar value={queue.length === 0 ? 1 : at / queue.length} /></View>
+      {history.length > 0 ? (
+        <Pressable3D onPress={() => void undo()} disabled={busy} face={p.background} edgeColor={p.background} depth={0}
+          radius={999} accessibilityLabel="Undo the last answer" faceStyle={s.undo}>
+          <Text style={s.undoText}>Undo</Text>
+        </Pressable3D>
+      ) : (
+        <Text style={s.small}>{queue.length - at} left</Text>
+      )}
+    </View>
+  );
+
+  if (at >= queue.length) {
+    return (
+      <SafeAreaView style={s.screen}>
+        {history.length > 0 && top}
+        <View style={[s.flex, s.center]}>
+          <Character who="minou" mood="happy" size={sz(150)} />
+          <Text style={s.big} accessibilityRole="header">{queue.length === 0 ? 'Nothing due right now' : 'All done for today'}</Text>
+          {queue.length > 0 && (
+            <Text style={s.muted}>{session.right} remembered · {session.again} to practise again. See you tomorrow!</Text>
+          )}
+          {saveError && <Text style={s.error} accessibilityLiveRegion="polite">Could not undo: {saveError}</Text>}
+          <Button label="Back" onPress={() => router.back()} />
+        </View>
+      </SafeAreaView>
+    );
+  }
+
+  const { card, frenchFirst } = queue[at];
+  const row = states[card.id];
+  const today = dayKey(new Date());
+  const late = daysLate(row, today);
+  const unit = card.unit == null ? null : card.id.split('-')[0];
+  const place = unit && card.kind === 'word' ? placeOf(unit) : null;
+  const isSentence = card.kind === 'sentence' || card.kind === 'rule';
+
+  const answer = async (rating: Rating) => {
+    if (busy) return;
+    setBusy(true);
+    setSaveError(null);
+    try {
+      const { row: next, undo: token } = await recordAnswer(card.id, rating);
+      const before = session;
+      setHistory((h) => [...h, { before, undo: token }]);
+      setSession((cur) => {
+        if (!cur) return cur;
+        // A card that stays learning comes back later in this session.
+        const nextQueue = next.interval_days === 0 ? requeue(cur.queue, cur.at, { card, frenchFirst }, rating === 'again') : cur.queue;
+        return {
+          queue: nextQueue,
+          states: { ...cur.states, [card.id]: next },
+          at: cur.at + 1,
+          right: cur.right + (rating === 'again' ? 0 : 1),
+          again: cur.again + (rating === 'again' ? 1 : 0),
+        };
+      });
+      setFlipped(false);
+    } catch (e) {
+      setSaveError(e instanceof Error ? e.message : String(e));
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const ipa = phonetic(card.fr);
   return (
     <SafeAreaView style={s.screen}>
-      <View style={s.top}>
-        <Pressable3D onPress={() => router.back()} face={p.background} edgeColor={p.background} depth={0} radius={999}
-          accessibilityLabel="Stop for now" faceStyle={s.close}>
-          <CloseIcon size={sz(26)} color={p.textMuted} />
-        </Pressable3D>
-        <View style={s.flex}><ProgressBar value={at / queue.length} /></View>
-        <Text style={s.small}>{queue.length - at} left</Text>
-      </View>
+      {top}
 
       <ScrollView contentContainerStyle={s.body}>
-        <Text style={s.level}>{levelName(state ? state.level : null)}{card.own ? ' · your card' : ''}</Text>
+        {session.allLevels && at === 0 && <Text style={s.tip}>No {session.allLevels} cards yet, so this session shows every level.</Text>}
+        <Text style={s.level}>{levelName(isNew(row) ? null : levelOf(row.interval_days))}{KIND_LABEL[card.kind]}</Text>
         <View style={s.card}>
-          {place && hasWordIcon(card.id) && (flipped || frenchFirst) && (
-            <View style={[s.tile, { backgroundColor: place.bg }]}>
-              <WordIcon wordId={card.id} size={sz(64)} ink={place.ink} backdrop={p.onPastel} />
-            </View>
-          )}
-          <Text style={s.front}>{front}</Text>
-          {frenchFirst && phonetic(card.fr) && <Text style={s.ipa}>{phonetic(card.fr)}</Text>}
-          {flipped && (
+          {card.kind === 'rule' && card.rule ? (
             <>
-              <View style={s.rule} />
-              <Text style={s.back}>{back}</Text>
-              {!frenchFirst && phonetic(card.fr) && <Text style={s.ipa}>{phonetic(card.fr)}</Text>}
-              {card.tip && <Text style={s.tip}>{card.tip}</Text>}
+              <Text style={s.sentence}>{flipped ? card.fr : card.rule.prompt}</Text>
+              <Text style={s.tip}>{card.en}</Text>
+              {flipped && (
+                <>
+                  <View style={s.rule} />
+                  <Text style={s.answer}>{card.rule.answer}</Text>
+                  {ipa && <Text style={s.ipa}>{ipa}</Text>}
+                  {card.rule.title && <Text style={s.ruleTitle}>{card.rule.title}</Text>}
+                  {card.rule.body && <RichText text={card.rule.body} style={s.ruleBody} />}
+                  <SpeakButton key={`${card.id}-${at}`} text={card.fr} autoPlay />
+                </>
+              )}
+            </>
+          ) : (
+            <>
+              {place && hasWordIcon(card.id) && (flipped || frenchFirst) && (
+                <View style={[s.tile, { backgroundColor: place.bg }]}>
+                  <WordIcon wordId={card.id} size={sz(64)} ink={place.ink} backdrop={p.onPastel} />
+                </View>
+              )}
+              <Text style={isSentence ? s.sentence : s.front}>{frenchFirst ? card.fr : card.en}</Text>
+              {frenchFirst && ipa && <Text style={s.ipa}>{ipa}</Text>}
+              {flipped && (
+                <>
+                  <View style={s.rule} />
+                  <Text style={s.back}>{frenchFirst ? card.en : card.fr}</Text>
+                  {!frenchFirst && ipa && <Text style={s.ipa}>{ipa}</Text>}
+                  {card.tip && <Text style={s.tip}>{card.tip}</Text>}
+                </>
+              )}
+              {(frenchFirst || flipped) && <SpeakButton key={`${card.id}-${at}`} text={card.fr} autoPlay />}
             </>
           )}
-          {showFrench && <SpeakButton key={`${card.id}-${at}`} text={card.fr} autoPlay />}
         </View>
       </ScrollView>
 
@@ -149,9 +214,7 @@ export default function Review() {
         ) : (
           <View style={s.ratings}>
             {RATINGS.map(({ rating, label }) => {
-              const wait = schedule(state ? { level: state.level, intervalDays: state.interval_days } : null, rating).intervalDays;
-              // Hard on a learning card brings it back later in the session; Again shows it again right away.
-              const when = wait === 0 && rating === 'hard' ? 'soon' : waitLabel(wait);
+              const when = nextLabel(rating, schedule(stateOf(row), rating, late).intervalDays);
               const look = rating === 'again' ? [p.danger, p.dangerEdge] : rating === 'good' ? [p.success, p.successEdge] : rating === 'easy' ? [p.primary, p.primaryEdge] : [p.warning, p.warningEdge];
               return (
                 <Pressable3D key={rating} onPress={() => void answer(rating)} disabled={busy} face={look[0]} edgeColor={look[1]}
@@ -174,6 +237,8 @@ const makeStyles = (p: Palette) =>
     center: { justifyContent: 'center', alignItems: 'center', padding: spacing.xl, gap: spacing.lg },
     top: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, paddingHorizontal: spacing.md, paddingTop: spacing.sm },
     close: { width: touchTarget, height: touchTarget, alignItems: 'center', justifyContent: 'center' },
+    undo: { minWidth: touchTarget, height: touchTarget, paddingHorizontal: spacing.sm, alignItems: 'center', justifyContent: 'center' },
+    undoText: { fontSize: typography.body, fontFamily: fonts.bold, color: p.primary },
     flex: { flex: 1 },
     small: { fontSize: typography.small, fontFamily: fonts.bold, color: p.textMuted },
     body: { padding: spacing.lg, gap: spacing.md, flexGrow: 1, justifyContent: 'center' },
@@ -181,9 +246,13 @@ const makeStyles = (p: Palette) =>
     card: { backgroundColor: p.card, borderRadius: radius.xl, padding: spacing.xl, alignItems: 'center', gap: spacing.md, minHeight: sz(280), justifyContent: 'center', ...cardShadow(p) },
     tile: { width: sz(88), height: sz(88), borderRadius: radius.md, alignItems: 'center', justifyContent: 'center' },
     front: { fontSize: typography.hero, fontFamily: fonts.title, color: p.text, textAlign: 'center' },
+    sentence: { fontSize: typography.title, fontFamily: fonts.title, color: p.text, textAlign: 'center' },
     back: { fontSize: typography.title, fontFamily: fonts.bold, color: p.text, textAlign: 'center' },
-    ipa: { fontSize: typography.body, fontFamily: fonts.ipa, color: p.primary },
+    answer: { fontSize: typography.title, fontFamily: fonts.title, color: p.successText, textAlign: 'center' },
+    ipa: { fontSize: typography.body, fontFamily: fonts.ipa, color: p.primary, textAlign: 'center' },
     tip: { fontSize: typography.body, fontFamily: fonts.regular, color: p.textMuted, textAlign: 'center' },
+    ruleTitle: { fontSize: typography.large, fontFamily: fonts.bold, color: p.text, textAlign: 'center' },
+    ruleBody: { fontSize: typography.body, fontFamily: fonts.regular, color: p.text, textAlign: 'center' },
     rule: { alignSelf: 'stretch', height: 2, backgroundColor: p.border },
     big: { fontSize: typography.title, fontFamily: fonts.title, color: p.text, textAlign: 'center' },
     muted: { fontSize: typography.body, fontFamily: fonts.regular, color: p.textMuted, textAlign: 'center' },

@@ -1,4 +1,4 @@
-import { useCallback, useMemo } from 'react';
+import { useCallback, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import Animated, { FadeInDown } from 'react-native-reanimated';
@@ -8,25 +8,30 @@ import { LESSONS, UNITS } from '../../content/fr';
 import { placeOf } from '../../src/content/places';
 import { Button } from '../../src/components/Button';
 import { Character } from '../../src/components/characters/Character';
-import { CheckIcon, ChevronIcon, HeadphonesIcon, LockIcon } from '../../src/components/Icons';
+import { CheckIcon, ChevronIcon, HeadphonesIcon, LockIcon, StarIcon } from '../../src/components/Icons';
+import { ProgressBar } from '../../src/components/ProgressBar';
+import { LEVEL_GUIDE } from '../../src/content/beyond';
 import { usePrefs } from '../../src/hooks/usePrefs';
 import { setPref } from '../../src/services/settings';
 import { Pressable3D } from '../../src/components/ui/Pressable3D';
 import { useFocusQuery } from '../../src/hooks/useFocusQuery';
-import { DAILY_GOAL_MINUTES, getActivity, type Activity } from '../../src/services/activity';
-import { getAllProgress, type LessonProgress } from '../../src/services/progress';
+import { DAILY_GOAL_MINUTES, getActivity, getDailyPlan, type Activity, type DailyPlan } from '../../src/services/activity';
+import { getCourseState, type CourseState } from '../../src/services/checkpoints';
+import { setStartLevel } from '../../src/services/progress';
 import { getReviewIds } from '../../src/services/review';
+import { LEVEL_UNITS, unitLevel } from '../../src/utils/levels';
 import { reviewItems } from '../../src/utils/review';
-import { isLessonOpen, nextLesson } from '../../src/utils/unlock';
+import { isUnitOpen, nextStep, toCourseUnits, unitComplete } from '../../src/utils/unlock';
 import { cardShadow, fonts, radius, spacing, sz, typography, usePalette, useStyles, type Palette } from '../../src/theme';
 
-const ORDER = LESSONS.map((l) => l.lesson.id);
+const COURSE = toCourseUnits(UNITS);
 const ALL_LESSONS = LESSONS.map((l) => l.lesson);
 const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
-type Data = { progress: Record<string, LessonProgress>; activity: Activity; review: number; hour: number; day: number };
+type Data = { course: CourseState; plan: DailyPlan; activity: Activity; review: number; hour: number; day: number };
 const EMPTY: Data = {
-  progress: {}, review: 0, hour: 9, day: 1,
+  course: { progress: {}, startLevel: null, checkpoints: {}, unlock: { finished: new Set(), passed: new Set(), startUnit: 0 } },
+  plan: { goal: DAILY_GOAL_MINUTES, time: null }, review: 0, hour: 9, day: 1,
   activity: { streak: 0, totalXp: 0, todayXp: 0, practisedToday: false, todayMinutes: 0, totalMinutes: 0 },
 };
 
@@ -35,19 +40,22 @@ export default function Today() {
   const s = useStyles(makeStyles);
   const p = usePalette();
   const load = useCallback(async (): Promise<Data> => {
-    const [progress, activity, ids] = await Promise.all([getAllProgress(), getActivity(), getReviewIds()]);
+    const [course, activity, ids, plan] = await Promise.all([getCourseState(COURSE), getActivity(), getReviewIds(), getDailyPlan()]);
     const items = reviewItems(ALL_LESSONS, ids);
     const at = new Date();
-    return { progress, activity, review: items.words.length + items.gaps.length, hour: at.getHours(), day: at.getDay() };
+    return { course, plan, activity, review: items.words.length + items.gaps.length, hour: at.getHours(), day: at.getDay() };
   }, []);
-  const { data, error } = useFocusQuery<Data>(load, EMPTY);
-  const { progress, activity } = data;
-  // Only lessons still in the course count, in case an old lesson id stays in the database.
-  const finished = useMemo(() => new Set(ORDER.filter((id) => progress[id])), [progress]);
-  const next = nextLesson(ORDER, finished);
-  const nextRef = LESSONS.find((l) => l.lesson.id === next);
+  const { data, error, reload } = useFocusQuery<Data>(load, EMPTY);
+  const { activity, course, plan } = data;
+  const { progress, unlock } = course;
+  const finished = unlock.finished;
+  const step = nextStep(COURSE, unlock);
+  const nextRef = step?.kind === 'lesson' ? LESSONS.find((l) => l.lesson.id === step.id) : undefined;
+  const checkpointUnit = step?.kind === 'checkpoint' ? UNITS.find((u) => u.number === step.unit) : undefined;
   const greeting = data.hour >= 18 ? 'Bonsoir !' : 'Bonjour !';
   const { listening } = usePrefs();
+  // Not before the first load, so a returning learner never sees the card flash.
+  const newcomer = data !== EMPTY && finished.size === 0 && course.startLevel === null;
 
   return (
     <SafeAreaView style={s.screen} edges={['top']}>
@@ -56,6 +64,7 @@ export default function Today() {
           <View style={s.flex}>
             <Text style={s.day}>{DAYS[data.day]}</Text>
             <Text style={s.hello} accessibilityRole="header">{greeting}</Text>
+            {plan.time && <Text style={s.small}>Your time: {plan.time.toLowerCase()}</Text>}
           </View>
           <Pressable
             onPress={() => { void setPref('listening', !listening); }}
@@ -68,9 +77,18 @@ export default function Today() {
             <HeadphonesIcon size={sz(22)} color={listening ? p.primary : p.textMuted} off={!listening} />
             <Text style={[s.listenText, { color: listening ? p.primary : p.textMuted }]}>{listening ? 'On' : 'Off'}</Text>
           </Pressable>
-          <GoalRing minutes={activity.todayMinutes} goal={DAILY_GOAL_MINUTES} />
+          <GoalRing minutes={activity.todayMinutes} goal={plan.goal} />
         </View>
         {error && <Text style={s.error}>Could not load your progress: {error}</Text>}
+
+        {newcomer && (
+          <View style={s.hero}>
+            <Text style={s.cardTitle}>Know some French already?</Text>
+            <Text style={s.muted}>Take a short test or pick your level, and start there. You can change it any time.</Text>
+            <Button label="Find my level" kind="secondary" onPress={() => router.push('/placement')} />
+            <Button label="I’m new: start from the beginning" kind="ghost" onPress={() => { void setStartLevel('A1').then(reload); }} />
+          </View>
+        )}
 
         {nextRef ? (
           <Animated.View entering={FadeInDown.springify().damping(16)} style={s.hero}>
@@ -100,12 +118,44 @@ export default function Today() {
               );
             })()}
           </Animated.View>
+        ) : checkpointUnit ? (
+          <Animated.View entering={FadeInDown.springify().damping(16)} style={s.hero}>
+            <View style={s.heroTop}>
+              <View style={s.flex}>
+                <View style={[s.chip, { backgroundColor: placeOf(checkpointUnit.id).bg }]}>
+                  <Text style={[s.chipText, { color: placeOf(checkpointUnit.id).ink }]}>UNIT {checkpointUnit.number} · CHECKPOINT</Text>
+                </View>
+                <Text style={s.heroTitle}>{placeOf(checkpointUnit.id).name}</Text>
+                <Text style={s.muted}>Every lesson done here. Pass the checkpoint to open the next place.</Text>
+              </View>
+              <Character who={placeOf(checkpointUnit.id).who} mood="cheer" size={sz(110)} />
+            </View>
+            <Button label="Take the checkpoint" onPress={() => router.push(`/checkpoint/${checkpointUnit.number}`)} />
+          </Animated.View>
         ) : (
           <View style={[s.hero, s.center]}>
             <Character who="minou" mood="cheer" size={sz(120)} />
             <Text style={s.heroTitle}>Every lesson done!</Text>
-            <Text style={s.muted}>More places are on the way. Replay any lesson from the town below.</Text>
+            <Text style={s.muted}>You’ve walked the whole town. Replay any lesson from the postcards below.</Text>
           </View>
+        )}
+
+        {finished.size > 0 && (
+          <Pressable3D
+            onPress={() => router.push('/warmup')}
+            face={p.card}
+            edgeColor={p.borderEdge}
+            radius={radius.lg}
+            accessibilityLabel="Warm up: a short mixed review of your last places"
+            faceStyle={s.review}
+          >
+            <View style={[s.reviewBadge, { backgroundColor: p.warningMuted }]}><StarIcon size={sz(22)} color={p.goal} /></View>
+            <View style={s.flex}>
+              <Text style={s.cardTitle}>Warm up</Text>
+              <Text style={s.small}>A mix from your last places · 2 min</Text>
+            </View>
+            <ChevronIcon size={sz(22)} color={p.primary} />
+          </Pressable3D>
         )}
 
         {data.review > 0 && (
@@ -126,13 +176,16 @@ export default function Today() {
           </Pressable3D>
         )}
 
+        <LevelBar course={course} level={unitLevel(step?.unit ?? UNITS[UNITS.length - 1].number)} />
+
         <Text style={s.section} accessibilityRole="header">Your town</Text>
         <View style={s.grid}>
           {UNITS.map((unit) => {
             const place = placeOf(unit.id);
             const done = unit.lessons.filter((l) => progress[l.id]).length;
-            const open = isLessonOpen(ORDER, unit.lessons[0].id, finished);
+            const open = isUnitOpen(COURSE, unit.number, unlock);
             const complete = done === unit.lessons.length;
+            const passed = unlock.passed.has(unit.number);
             return (
               <View key={unit.id} style={s.cell}>
                 <Pressable3D
@@ -141,7 +194,7 @@ export default function Today() {
                   edgeColor={place.bg}
                   radius={radius.lg}
                   depth={0}
-                  accessibilityLabel={`${place.name}, unit ${unit.number}: ${unit.title}. ${open ? `${done} of ${unit.lessons.length} stamps` : 'locked'}`}
+                  accessibilityLabel={`${place.name}, unit ${unit.number}: ${unit.title}. ${open ? `${done} of ${unit.lessons.length} stamps${passed ? ', checkpoint passed' : complete ? ', checkpoint to take' : ''}` : 'locked'}`}
                   faceStyle={[s.postcard, !open && s.locked]}
                 >
                   <View style={s.postTop}>
@@ -155,6 +208,12 @@ export default function Today() {
                           : <LockIcon size={sz(14)} color={place.ink} />}
                     </View>
                   </View>
+                  {(passed || complete) && (
+                    <View style={[s.checkpoint, { borderColor: place.ink }, passed && { backgroundColor: place.ink }]}>
+                      <StarIcon size={sz(12)} color={passed ? p.onSolid : place.ink} />
+                      <Text style={[s.checkpointText, { color: passed ? p.onSolid : place.ink }]}>{passed ? 'Passed' : 'Checkpoint'}</Text>
+                    </View>
+                  )}
                   <View style={s.postArt}>
                     <Character who={place.who} mood={open ? 'happy' : 'sleepy'} size={sz(76)} />
                   </View>
@@ -165,6 +224,35 @@ export default function Today() {
         </View>
       </ScrollView>
     </SafeAreaView>
+  );
+}
+
+/** Where the learner is in the CEFR scale: the level, places done in it, the next exam, and what to do outside the app. */
+function LevelBar({ course, level }: { course: CourseState; level: ReturnType<typeof unitLevel> }) {
+  const s = useStyles(makeStyles);
+  const p = usePalette();
+  const [more, setMore] = useState(false);
+  const span = LEVEL_UNITS.find((l) => l.level === level)!;
+  const inLevel = COURSE.filter((u) => u.number >= span.first && u.number <= span.last);
+  const done = inLevel.filter((u) => course.unlock.passed.has(u.number) || unitComplete(u, course.unlock.finished)).length;
+  const guide = LEVEL_GUIDE[level];
+  return (
+    <View style={s.levelCard}>
+      <View style={s.levelTop}>
+        <View style={s.levelBadge}><Text style={s.levelBadgeText}>{level}</Text></View>
+        <View style={s.flex}>
+          <Text style={s.cardTitle}>{done} of {inLevel.length} places</Text>
+          <Text style={s.small}>Next exam: {guide.exam}, at unit {guide.examUnit}</Text>
+        </View>
+      </View>
+      <ProgressBar value={inLevel.length ? done / inLevel.length : 0} color={p.goal} />
+      <Pressable onPress={() => setMore(!more)} accessibilityRole="button" accessibilityState={{ expanded: more }}
+        accessibilityLabel="Beyond the app" style={s.moreRow}>
+        <Text style={s.moreText}>Beyond the app</Text>
+        <View style={more ? s.chevUp : s.chevDown}><ChevronIcon size={sz(18)} color={p.primary} /></View>
+      </Pressable>
+      {more && guide.beyond.map((b) => <Text key={b} style={s.small}>• {b}</Text>)}
+    </View>
   );
 }
 
@@ -236,4 +324,17 @@ const makeStyles = (p: Palette) =>
     ring: { width: sz(58), height: sz(58), alignItems: 'center', justifyContent: 'center' },
     ringLabel: { position: 'absolute', alignItems: 'center', justifyContent: 'center' },
     ringText: { fontSize: typography.small, fontFamily: fonts.title, color: p.text },
+    checkpoint: {
+      flexDirection: 'row', alignItems: 'center', gap: 3, alignSelf: 'flex-start', marginTop: spacing.xs,
+      borderWidth: 1.5, borderRadius: 999, paddingHorizontal: spacing.sm, paddingVertical: 2,
+    },
+    checkpointText: { fontSize: typography.small - 2, fontFamily: fonts.bold },
+    levelCard: { backgroundColor: p.card, borderRadius: radius.lg, padding: spacing.md, gap: spacing.sm, ...cardShadow(p) },
+    levelTop: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
+    levelBadge: { width: sz(48), height: sz(48), borderRadius: radius.sm, backgroundColor: p.warningMuted, alignItems: 'center', justifyContent: 'center' },
+    levelBadgeText: { fontSize: typography.large, fontFamily: fonts.title, color: p.warningText },
+    moreRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', minHeight: 48 },
+    moreText: { fontSize: typography.body, fontFamily: fonts.bold, color: p.primary },
+    chevDown: { transform: [{ rotate: '90deg' }] },
+    chevUp: { transform: [{ rotate: '-90deg' }] },
   });

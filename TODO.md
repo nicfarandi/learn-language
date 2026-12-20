@@ -11,22 +11,24 @@ made: `planning/CONTENT-WORKFLOW.md`. Plan: `planning/LEVELS.md` and `planning/O
 
 **Other ideas**
 
-- [ ] Timed DELF A2 practice exams (unit 35, block 5): full listening / reading / writing / speaking papers, marked per part
 - [ ] Re-record audio with Google Chirp 3 HD, one voice per character — *waiting on you: add a Google Cloud key (the in-chat form couldn't open; see the session reply for where)*
 
 ## In progress
 
-- [ ] Anki-style flashcards: per-card ease, card browser (search, suspend, reset), sentence and reverse cards, stats and forecast, undo
-- [ ] Name the objects: picture exercise (see the picture, name it in French) and pictures for more concrete words
-- [ ] Level variations: exercise types per level (dictation from B1, register and tense rewriting from B2, the word that fits the nuance at C1–C2)
-- [ ] Start at your level: level picker and placement test; checkpoint at the end of each unit (15 mixed exercises, 90 % to unlock the next unit)
-- [ ] Library: grammar rules, phrases, readings and pictures from every finished lesson, next to Words
-- [ ] Visuals for A1–A2: a timeline, table, scale or chart in every lesson of units 0–35 that has none
-- [ ] Audit against the official levels (CEFR, Inventaire des contenus clés, DELF/DALF) with references; research what keeps learners engaged
-
+- [ ] Exam mode: timed DELF/DALF papers per level with long texts, French questions and writing tasks with a model answer and checklist
+- [ ] Long texts for B2–C2 readings, writing tasks in the lessons, French questions in units 93–129
 
 ## Done
 
+- [x] Anki-style cards: per-card ease (SM-2), grammar cards from every gap, sentence cards, card browser (search, suspend, reset, edit), decks by level, stats with forecast and heatmap, undo
+- [x] Name the objects: picture exercise (pick, then type from B1); pictures for 432 more words (1,296 in all)
+- [x] Level variations: type the sentence (A2+), dictation with a word-by-word check (B1+), put words in order of strength (C1+), long sentences built from phrase tiles, longer runs at higher levels, minimal pairs (A1)
+- [x] Start at your level and a placement test; a checkpoint at the end of each unit (15 questions, 90 %); daily goal, practice time, streak with a rest day, level bar with the next exam, warm-up, "Beyond the app" tips
+- [x] Library: words, grammar, phrases, readings and pictures from every finished lesson, searchable
+- [x] Readings: listen first with the text hidden, scored questions, true/false with the proving line; writing tasks with a word count, model answer and checklist (format ready)
+- [x] Level audit (docs/audit-levels.md) and engagement research (docs/engagement.md); fixes: 12 missing A1–A2 lessons (alphabet and forms, stress pronouns, little words, pronunciation, pour/chez, DELF A1, venir de, si + present, c'est/il est, the phone, tout, little words A2), causative in unit 78, French questions in units 56–92
+- [x] Visuals in every A1–A2 lesson (144 added)
+- [x] Whole course A1–C2 on main (units 0–129), with B1–B2 reviewed by a second writer and C1 reviewed
 - [x] Unit 129: DALF C2 — the two papers, method and a mock exam
 - [x] Unit 128: Review — tricky grammar, confused words, spelling, style; the final story
 - [x] Unit 127: Writing mastery — essay from a dossier, editorial, review, report

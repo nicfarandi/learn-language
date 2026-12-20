@@ -14,16 +14,14 @@ import { CloseIcon } from '../../src/components/Icons';
 import { LearnCard, type Card } from '../../src/components/LearnCard';
 import { Postcard } from '../../src/components/Postcard';
 import { ProgressBar } from '../../src/components/ProgressBar';
-import { BuildExercise } from '../../src/components/exercises/BuildExercise';
-import { ChoiceExercise } from '../../src/components/exercises/ChoiceExercise';
-import { MatchExercise } from '../../src/components/exercises/MatchExercise';
+import { ExerciseView } from '../../src/components/exercises/ExerciseView';
 import { NeighbourContext } from '../../src/components/exercises/parts';
-import { TypeExercise } from '../../src/components/exercises/TypeExercise';
+import { WritingTask } from '../../src/components/WritingTask';
 import { currentPrefs, setPref } from '../../src/services/settings';
 import { addActivity } from '../../src/services/activity';
 import { playEffect, stopAudio } from '../../src/services/audio';
 import { getAllProgress, saveLessonResult } from '../../src/services/progress';
-import { buildExercises, buildReview, type Exercise } from '../../src/utils/exercises';
+import { buildExercises, buildReview, needsListening, type Exercise } from '../../src/utils/exercises';
 import { clearReviewed, getReviewIds } from '../../src/services/review';
 import { reviewItems } from '../../src/utils/review';
 import { lessonXp } from '../../src/utils/streak';
@@ -204,7 +202,7 @@ function Lesson({ lessonId, review }: { lessonId: string; review?: Exercise[] })
     stopAudio();
     void setPref('listening', false);
     setListeningOff(true);
-    const rest = queue.slice(step).filter((x) => x.kind !== 'listen');
+    const rest = queue.slice(step).filter((x) => !needsListening(x));
     answered.current = false;
     setCandidate(null);
     if (rest.length === 0) { setQueue(queue.slice(0, step)); finish(answers); return; }
@@ -302,6 +300,10 @@ function Lesson({ lessonId, review }: { lessonId: string; review?: Exercise[] })
               <LearnCard card={cards[card]} place={place} />
             </Animated.View>
           )}
+          {/* The lesson's writing task, under its last learn card. */}
+          {phase === 'learn' && card === cards.length - 1 && lesson.writing && (
+            <WritingTask key={lesson.writing.id} task={lesson.writing} />
+          )}
           {phase === 'practice' && current && (
             <Animated.View key={`${current.id}-${retrying}`} entering={FadeInRight.duration(220)}>
               <ExerciseView exercise={current} locked={verdict !== null} onChange={setCandidate} onAnswer={answer} onSubmit={check} />
@@ -333,7 +335,7 @@ function Lesson({ lessonId, review }: { lessonId: string; review?: Exercise[] })
             <Button label="Check" kind="success" disabled={!candidate} onPress={check}
               accessibilityHint={candidate ? undefined : 'Choose an answer first'} />
           )}
-          {phase === 'practice' && current?.kind === 'listen' && !verdict && (
+          {phase === 'practice' && current && needsListening(current) && !verdict && (
             <Button label="Can’t listen now" kind="ghost" onPress={cantListen}
               accessibilityHint="Turns listening off and skips listening questions" />
           )}
@@ -376,23 +378,6 @@ function Stat({ value, label, color }: { value: string; label: string; color?: s
   );
 }
 
-function ExerciseView({ exercise, locked, onChange, onAnswer, onSubmit }: {
-  exercise: Exercise; locked: boolean; onChange: (v: Verdict | null) => void;
-  onAnswer: (v: Verdict, missed?: string[]) => void; onSubmit: () => void;
-}) {
-  switch (exercise.kind) {
-    case 'pick':
-    case 'listen':
-    case 'gap':
-      return <ChoiceExercise exercise={exercise} locked={locked} onChange={onChange} />;
-    case 'match':
-      return <MatchExercise exercise={exercise} locked={locked} onAnswer={onAnswer} />;
-    case 'build':
-      return <BuildExercise exercise={exercise} locked={locked} onChange={onChange} />;
-    case 'type':
-      return <TypeExercise exercise={exercise} locked={locked} onChange={onChange} onSubmit={onSubmit} />;
-  }
-}
 
 const makeStyles = (p: Palette) =>
   StyleSheet.create({

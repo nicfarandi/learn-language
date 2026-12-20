@@ -4,6 +4,7 @@ import { UNITS } from '../content/fr';
 import wordIcons from '../content/fr/word-icons.json';
 import { ICON_SHAPES } from '../src/content/iconShapes';
 import type { Unit } from '../src/content/types';
+import { countWords } from '../src/utils/reading';
 
 const dir = path.join(__dirname, '..', 'content', 'fr');
 const files = fs.readdirSync(dir).filter((f) => /^u\d{2,3}\.json$/.test(f))
@@ -24,6 +25,7 @@ it('ids are unique across the whole course', () => {
       ids.push(l.id);
       for (const k of ['notes', 'words', 'sentences', 'gaps'] as const) ids.push(...l[k].map((x) => x.id));
       ids.push(...(l.visuals ?? []).map((x) => x.id), ...(l.readings ?? []).map((x) => x.id));
+      if (l.writing) ids.push(l.writing.id);
     }
   }
   expect(ids.filter((id, i) => ids.indexOf(id) !== i)).toEqual([]);
@@ -45,7 +47,8 @@ describe.each(UNITS.map((u) => [u.id, u] as [string, Unit]))('%s', (_, unit) => 
     expect(lesson.id).toBe(`${unit.id}-l${unit.lessons.indexOf(lesson) + 1}`);
     expect(nonEmpty(lesson.title) && nonEmpty(lesson.goal)).toBe(true);
     const prefix = `${lesson.id}-`;
-    const all = [...lesson.notes, ...lesson.words, ...lesson.sentences, ...lesson.gaps, ...(lesson.visuals ?? []), ...(lesson.readings ?? [])];
+    const all = [...lesson.notes, ...lesson.words, ...lesson.sentences, ...lesson.gaps, ...(lesson.visuals ?? []), ...(lesson.readings ?? []),
+      ...(lesson.writing ? [lesson.writing] : [])];
     for (const x of all) expect(x.id.startsWith(prefix)).toBe(true);
 
     expect(lesson.notes.length).toBeGreaterThanOrEqual(1);
@@ -106,10 +109,32 @@ describe.each(UNITS.map((u) => [u.id, u] as [string, Unit]))('%s', (_, unit) => 
       for (const l of r.lines) if (nonEmpty(l.fr)) expect(nonEmpty(l.en)).toBe(true);
       if (r.kind === 'dialogue') expect(r.lines.filter((l) => nonEmpty(l.fr)).every((l) => nonEmpty(l.who))).toBe(true);
       for (const q of r.questions ?? []) {
-        expect(q.options).toContain(q.answer);
-        expect(new Set(q.options).size).toBe(q.options.length);
-        expect(q.options.length).toBeGreaterThanOrEqual(2);
+        expect(nonEmpty(q.q)).toBe(true);
+        if (q.kind === 'truefalse') {
+          // True or false, and the line that proves it: a real line of this reading, with text.
+          expect(typeof q.answer).toBe('boolean');
+          expect(Number.isInteger(q.line)).toBe(true);
+          expect(nonEmpty(r.lines[q.line]?.fr)).toBe(true);
+        } else {
+          expect([undefined, 'choice']).toContain(q.kind);
+          expect(q.options).toContain(q.answer);
+          expect(new Set(q.options).size).toBe(q.options.length);
+          expect(q.options.length).toBeGreaterThanOrEqual(2);
+          expect(q.options.length).toBeLessThanOrEqual(4);
+        }
       }
+    }
+    if (lesson.writing) {
+      const w = lesson.writing;
+      expect(w.id).toMatch(new RegExp(`^${lesson.id}-wr\\d+$`));
+      expect(nonEmpty(w.prompt) && nonEmpty(w.model)).toBe(true);
+      expect(Number.isInteger(w.minWords) && w.minWords > 0).toBe(true);
+      if (w.maxWords !== undefined) expect(w.maxWords).toBeGreaterThanOrEqual(w.minWords);
+      // The model keeps to the length it asks for, within the DELF's 10 % tolerance.
+      expect(countWords(w.model)).toBeGreaterThanOrEqual(Math.floor(w.minWords * 0.9));
+      if (w.maxWords !== undefined) expect(countWords(w.model)).toBeLessThanOrEqual(Math.ceil(w.maxWords * 1.1));
+      expect(w.checklist.length).toBeGreaterThanOrEqual(2);
+      for (const c of w.checklist) expect(nonEmpty(c)).toBe(true);
     }
   });
 });

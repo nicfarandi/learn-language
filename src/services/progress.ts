@@ -1,4 +1,5 @@
 import { db } from '../db/client';
+import { CEFR_LEVELS, type CefrLevel } from '../utils/levels';
 
 export type LessonProgress = {
   lesson_id: string;
@@ -45,4 +46,21 @@ export async function saveLessonResult(
       );
     }
   });
+}
+
+const START_LEVEL_KEY = 'course.startLevel';
+
+/**
+ * The level the learner chose to start at (or that the placement test suggested). Units before it are
+ * open without their lessons being marked finished. Null when never chosen: the course starts at A1.
+ */
+export async function getStartLevel(): Promise<CefrLevel | null> {
+  const row = await db.getFirstAsync<{ value: string }>('SELECT value FROM settings WHERE key = ?', START_LEVEL_KEY);
+  return row && (CEFR_LEVELS as readonly string[]).includes(row.value) ? (row.value as CefrLevel) : null;
+}
+
+export async function setStartLevel(level: CefrLevel): Promise<void> {
+  await db.runAsync(
+    'INSERT INTO settings (key, value) VALUES (?, ?) ON CONFLICT (key) DO UPDATE SET value = excluded.value',
+    START_LEVEL_KEY, level);
 }

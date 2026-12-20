@@ -1,4 +1,6 @@
-import { acceptedForms, checkTyped, keepPunctuation, normalize, sentenceTiles, speakable } from '../src/utils/text';
+import {
+  acceptedForms, checkSentence, checkTyped, diffWords, keepPunctuation, normalize, phraseChunks, sentenceTiles, speakable,
+} from '../src/utils/text';
 
 it('normalizes case, accents and punctuation', () => {
   expect(normalize('  Ça va bien, merci ! ')).toBe('ca va bien merci');
@@ -41,4 +43,47 @@ it('reads word-list notation sensibly aloud', () => {
 it('keeps French punctuation with its word', () => {
   expect(keepPunctuation('Ça coûte combien ?')).toBe('Ça coûte combien\u00A0?');
   expect(keepPunctuation('« Oui »')).toBe('«\u00A0Oui\u00A0»');
+});
+
+it('checks typed sentences: capitals and punctuation free, accents and small slips almost, wrong words wrong', () => {
+  const answer = ['Je suis allé au marché ce matin.'];
+  expect(checkSentence('je suis allé au marché ce matin', answer)).toBe('right');
+  expect(checkSentence('Je suis alle au marche ce matin', answer)).toBe('almost');
+  expect(checkSentence('Je suis allé au marhcé ce matin', answer)).toBe('almost');
+  expect(checkSentence('Je suis allée au marché ce matin', answer)).toBe('wrong');
+  expect(checkSentence('Je suis allé au marché hier matin', answer)).toBe('wrong');
+  expect(checkSentence('Je suis allé au marché', answer)).toBe('wrong');
+  expect(checkSentence('  ', answer)).toBe('wrong');
+  // A long sentence may have one slip per six words.
+  const long = ['Nous avons visité le musée avec nos amis pendant les vacances de printemps.'];
+  expect(checkSentence('Nous avons visté le musée avec nos amis pendant les vacanses de printemps', long)).toBe('almost');
+});
+
+it('lines a typed sentence up word by word', () => {
+  expect(diffWords('je suis alle au marche hier matin', 'Je suis allé au marché ce matin.')).toEqual([
+    { word: 'Je', status: 'ok' },
+    { word: 'suis', status: 'ok' },
+    { word: 'allé', status: 'accent', typed: 'alle' },
+    { word: 'au', status: 'ok' },
+    { word: 'marché', status: 'accent', typed: 'marche' },
+    { word: 'ce', status: 'wrong', typed: 'hier' },
+    { word: 'matin', status: 'ok' },
+  ]);
+  expect(diffWords('Je mange une pomme rouge', 'Je mange une pomme.')).toEqual([
+    { word: 'Je', status: 'ok' }, { word: 'mange', status: 'ok' }, { word: 'une', status: 'ok' }, { word: 'pomme', status: 'ok' },
+    { word: 'rouge', status: 'extra' },
+  ]);
+  expect(diffWords('Je une pomme', 'Je mange une pomme.').map((d) => d.status)).toEqual(['ok', 'missing', 'ok', 'ok']);
+  expect(diffWords('Je mnage une pomme', 'Je mange une pomme.')[1]).toEqual({ word: 'mange', status: 'typo', typed: 'mnage' });
+});
+
+it('splits long sentences into phrase tiles that keep every word in order', () => {
+  const s = 'Pour faire face aux contraintes du budget, la mairie a réduit le projet.';
+  const tiles = phraseChunks(s);
+  expect(tiles.join(' ')).toBe(sentenceTiles(s).join(' '));
+  expect(tiles).toEqual(['Pour faire face', 'aux contraintes', 'du budget', 'la mairie a réduit', 'le projet']);
+  for (const t of tiles) expect(t.split(' ').length).toBeLessThanOrEqual(6);
+  // Never ends a tile on an article or "de".
+  expect(phraseChunks('Il faudrait que la mairie fasse une piste cyclable jusqu’au lycée.')
+    .every((t) => !/\b(le|la|une|de)$/.test(t))).toBe(true);
 });
