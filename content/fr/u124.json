@@ -1,0 +1,2294 @@
+{
+  "id": "u124",
+  "number": 124,
+  "title": "Wordplay and humour",
+  "summary": "Take French humour apart: the learned names of puns and letter games, the art of the contrepèterie (kept clean here), satire from Montesquieu to the press, the mechanics of comedy on stage, and an original sketch at Basile's bakery built on the double meanings of bread.",
+  "canDo": [
+    "I can name and explain the main kinds of wordplay (paronomasia, zeugma, antanaclasis, palindromes, anagrams) and enjoy them in context.",
+    "I can understand how a contrepèterie works and talk about innuendo with the right nuance.",
+    "I can discuss satire, its targets and its history, using precise verbs for mocking and attacking.",
+    "I can describe comic techniques and stage forms, and follow a sketch built on double meanings."
+  ],
+  "lessons": [
+    {
+      "id": "u124-l1",
+      "title": "Les jeux de mots savants",
+      "goal": "Je peux reconnaître et nommer les principaux jeux de mots, sur les sons, sur les sens et sur les lettres.",
+      "notes": [
+        {
+          "id": "u124-l1-n1",
+          "title": "Jouer sur les sons : paronomase, à-peu-près, holorime",
+          "body": "La **paronomase** rapproche deux **paronymes**, des mots qui se ressemblent sans être identiques : *Qui vole un œuf vole un bœuf.* L'**à-peu-près** remplace un mot par un mot voisin par le son ; c'est le procédé préféré des enseignes et des **titreurs** de journaux (*L'Hair de rien*, pour un salon de coiffure). Quand il tombe à plat, on parle, par un nouveau jeu de mots, d'un **jeu de mots laid** (comme on dirait *jeu de mollets*). L'**holorime**, plus rare, aligne deux vers qui se prononcent presque de la même façon ; le plus célèbre exemple est souvent attribué à Victor Hugo ; il serait plutôt de l'écrivain Marc Monnier. Le **pataquès**, une liaison fautive (*ce n'est pas-t-à moi*), fait rire malgré lui.",
+          "examples": [
+            {
+              "fr": "Qui vole un œuf vole un bœuf.",
+              "en": "Who steals an egg will steal an ox."
+            },
+            {
+              "fr": "Le coiffeur du village a appelé son salon L'Hair de rien.",
+              "en": "The village hairdresser called his salon L'Hair de rien (a pun on l'air de rien, 'casually')."
+            },
+            {
+              "fr": "Gall, amant de la reine, alla, tour magnanime, / Galamment de l'arène à la Tour Magne, à Nîmes.",
+              "en": "Gall, the queen's lover, went, in a magnanimous turn, / Gallantly from the arena to the Tour Magne, in Nîmes."
+            }
+          ]
+        },
+        {
+          "id": "u124-l1-n2",
+          "title": "Jouer sur les sens : antanaclase, syllepse, zeugme",
+          "body": "Un mot **polysémique** a plusieurs sens : on peut jouer sur le sens propre et le sens figuré, et une formule **à double entente** se comprend de deux façons. L'**antanaclase** reprend le même mot dans deux sens différents : *Le cœur a ses raisons que la raison ne connaît point* (Pascal). La **syllepse** prend un seul mot dans les deux sens à la fois : *Brûlé de plus de feux que je n'en allumai* (Racine, *Andromaque*), où les feux sont ceux de l'incendie et de l'amour. Le **zeugme** rattache à un même mot un complément abstrait et un complément concret : *Vêtu de probité candide et de lin blanc* (Victor Hugo). Quand l'ambiguïté vient de la construction de la phrase, c'est une **amphibologie**.",
+          "examples": [
+            {
+              "fr": "Le cœur a ses raisons que la raison ne connaît point.",
+              "en": "The heart has its reasons which reason knows nothing of."
+            },
+            {
+              "fr": "Brûlé de plus de feux que je n'en allumai.",
+              "en": "Burned by more fires than I ever lit."
+            },
+            {
+              "fr": "À vendre : poussette pour bébé en bon état.",
+              "en": "For sale: pushchair for baby in good condition."
+            }
+          ]
+        },
+        {
+          "id": "u124-l1-n3",
+          "title": "Jouer avec les lettres : anagramme, palindrome, lipogramme, acrostiche",
+          "body": "L'**anagramme** (un nom féminin) mélange les lettres d'un mot pour en former un autre : *Marie* donne *aimer* ; André Breton a transformé *Salvador Dalí* en *Avida Dollars*. Le **palindrome** se lit dans les deux sens : *Ésope reste ici et se repose.* Le **lipogramme** s'interdit une lettre. Fondé en 1960 par Raymond Queneau et François Le Lionnais, l'**Oulipo** (Ouvroir de littérature potentielle) invente ce genre de contraintes ; en 1969, Georges Perec y publie *La Disparition*, un roman entier sans la lettre *e*. Plus ancien, l'**acrostiche** cache un mot dans les premières lettres des vers : François Villon signait ainsi certaines de ses ballades.",
+          "examples": [
+            {
+              "fr": "Marie est l'anagramme d'aimer.",
+              "en": "Marie is an anagram of aimer (to love)."
+            },
+            {
+              "fr": "Ésope reste ici et se repose.",
+              "en": "Aesop stays here and rests."
+            },
+            {
+              "fr": "En 1969, Georges Perec publie La Disparition, un roman sans la lettre e.",
+              "en": "In 1969, Georges Perec published La Disparition, a novel without the letter e."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u124-l1-w1",
+          "fr": "la syllepse",
+          "en": "syllepsis (one word taken in its literal and figurative senses at once)"
+        },
+        {
+          "id": "u124-l1-w2",
+          "fr": "l'amphibologie",
+          "en": "amphiboly (ambiguity caused by the way a sentence is built)"
+        },
+        {
+          "id": "u124-l1-w3",
+          "fr": "le jeu de mots laid",
+          "en": "bad pun (itself a pun on jeu de mollets)"
+        },
+        {
+          "id": "u124-l1-w4",
+          "fr": "l'antanaclase",
+          "en": "antanaclasis (repeating a word in two senses)"
+        },
+        {
+          "id": "u124-l1-w5",
+          "fr": "le zeugme",
+          "en": "zeugma (one word yoked to two unrelated complements)",
+          "tip": "Also written zeugma."
+        },
+        {
+          "id": "u124-l1-w6",
+          "fr": "l'holorime",
+          "en": "holorhyme (two lines that sound almost the same)",
+          "tip": "Usually feminine: une holorime."
+        },
+        {
+          "id": "u124-l1-w7",
+          "fr": "la polysémie",
+          "en": "polysemy (one word, several meanings)"
+        },
+        {
+          "id": "u124-l1-w8",
+          "fr": "polysémique",
+          "en": "polysemous, with several meanings"
+        },
+        {
+          "id": "u124-l1-w9",
+          "fr": "l'équivoque",
+          "en": "ambiguity, double meaning",
+          "tip": "Feminine: une équivoque."
+        },
+        {
+          "id": "u124-l1-w10",
+          "fr": "l'acrostiche",
+          "en": "acrostic (first letters of the lines spell a word)",
+          "tip": "Masculine: un acrostiche."
+        },
+        {
+          "id": "u124-l1-w11",
+          "fr": "le pataquès",
+          "en": "wrong liaison (ce n'est pas-t-à moi); blunder"
+        },
+        {
+          "id": "u124-l1-w12",
+          "fr": "le mot d'esprit",
+          "en": "witticism, witty remark"
+        },
+        {
+          "id": "u124-l1-w13",
+          "fr": "la saillie",
+          "en": "sally, flash of wit (literary)"
+        },
+        {
+          "id": "u124-l1-w14",
+          "fr": "faire mouche",
+          "en": "to hit the mark, to strike home"
+        },
+        {
+          "id": "u124-l1-w15",
+          "fr": "le pétrin",
+          "en": "kneading trough; (figurative) a fix, a mess",
+          "tip": "être dans le pétrin = to be in a fix"
+        },
+        {
+          "id": "u124-l1-w16",
+          "fr": "le palindrome",
+          "en": "palindrome"
+        },
+        {
+          "id": "u124-l1-w17",
+          "fr": "l'anagramme",
+          "en": "anagram",
+          "tip": "Feminine: une anagramme."
+        },
+        {
+          "id": "u124-l1-w18",
+          "fr": "le lipogramme",
+          "en": "lipogram (text that avoids a letter)"
+        },
+        {
+          "id": "u124-l1-w19",
+          "fr": "l'Oulipo",
+          "en": "Oulipo (workshop of potential literature)"
+        },
+        {
+          "id": "u124-l1-w20",
+          "fr": "le lapsus",
+          "en": "slip of the tongue",
+          "tip": "Same in the plural: des lapsus."
+        },
+        {
+          "id": "u124-l1-w21",
+          "fr": "à double entente",
+          "en": "with a double meaning"
+        },
+        {
+          "id": "u124-l1-w22",
+          "fr": "l'homographe",
+          "en": "homograph (same spelling, different meaning)"
+        },
+        {
+          "id": "u124-l1-w23",
+          "fr": "le rébus",
+          "en": "rebus (word puzzle in pictures)"
+        },
+        {
+          "id": "u124-l1-w24",
+          "fr": "le titreur / la titreuse",
+          "en": "headline writer"
+        },
+        {
+          "id": "u124-l1-w25",
+          "fr": "l'homophonie",
+          "en": "homophony (identical sound)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u124-l1-s1",
+          "fr": "Le coiffeur du village a appelé son salon L'Hair de rien : c'est un à-peu-près.",
+          "en": "The village hairdresser called his salon L'Hair de rien: it's a near-homophone pun.",
+          "note": "u124-l1-n1"
+        },
+        {
+          "id": "u124-l1-s2",
+          "fr": "Œuf et bœuf sont des paronymes : ils se ressemblent sans être identiques.",
+          "en": "Œuf and bœuf are paronyms: they sound alike without being identical.",
+          "note": "u124-l1-n1"
+        },
+        {
+          "id": "u124-l1-s3",
+          "fr": "Villon signait certaines de ses ballades en acrostiche.",
+          "en": "Villon signed some of his ballades in acrostic.",
+          "note": "u124-l1-n3"
+        },
+        {
+          "id": "u124-l1-s4",
+          "fr": "Ce titre de journal a fait mouche : tout le monde en parle.",
+          "en": "This newspaper headline hit the mark: everyone's talking about it.",
+          "note": "u124-l1-n1"
+        },
+        {
+          "id": "u124-l1-s5",
+          "fr": "Le cœur a ses raisons que la raison ne connaît point.",
+          "en": "The heart has its reasons which reason knows nothing of.",
+          "note": "u124-l1-n2"
+        },
+        {
+          "id": "u124-l1-s6",
+          "fr": "Basile a appelé sa boulangerie Au pétrin, et il espère ne jamais y être.",
+          "en": "Basile called his bakery Au pétrin, and he hopes he'll never be in one.",
+          "note": "u124-l1-n2"
+        },
+        {
+          "id": "u124-l1-s7",
+          "fr": "Le mot vol est polysémique : un oiseau vole, un voleur aussi.",
+          "en": "The word vol has several meanings: a bird flies (vole), and a thief steals (vole) too.",
+          "note": "u124-l1-n2"
+        },
+        {
+          "id": "u124-l1-s8",
+          "fr": "Poussette pour bébé en bon état : l'amphibologie de cette annonce fait sourire.",
+          "en": "Pushchair for baby in good condition: the ambiguity of this ad makes people smile.",
+          "note": "u124-l1-n2"
+        },
+        {
+          "id": "u124-l1-s9",
+          "fr": "Ésope reste ici et se repose : cette phrase est un palindrome.",
+          "en": "Ésope reste ici et se repose: this sentence is a palindrome.",
+          "note": "u124-l1-n3"
+        },
+        {
+          "id": "u124-l1-s10",
+          "fr": "Marie est l'anagramme d'aimer.",
+          "en": "Marie is an anagram of aimer.",
+          "note": "u124-l1-n3"
+        },
+        {
+          "id": "u124-l1-s11",
+          "fr": "Fondé en 1960, l'Oulipo invente des contraintes pour stimuler l'écriture.",
+          "en": "Founded in 1960, the Oulipo invents constraints to stimulate writing.",
+          "note": "u124-l1-n3"
+        },
+        {
+          "id": "u124-l1-s12",
+          "fr": "Son lapsus a fait rire toute la salle.",
+          "en": "His slip of the tongue made the whole room laugh."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u124-l1-g1",
+          "prompt": "Œuf et bœuf sont des ___ : ils se ressemblent sans être identiques.",
+          "en": "Œuf and bœuf are paronyms.",
+          "answer": "paronymes",
+          "options": [
+            "paronymes",
+            "paronyme",
+            "paronymique"
+          ],
+          "why": "u124-l1-n1"
+        },
+        {
+          "id": "u124-l1-g2",
+          "prompt": "Ce titre a fait ___ : tout le monde en parle.",
+          "en": "This headline hit the mark: everyone's talking about it.",
+          "answer": "mouche",
+          "options": [
+            "mouche",
+            "mouches",
+            "la mouche"
+          ],
+          "why": "u124-l1-n1"
+        },
+        {
+          "id": "u124-l1-g3",
+          "prompt": "Le cœur a ses raisons ___ la raison ne connaît point.",
+          "en": "The heart has its reasons which reason knows nothing of.",
+          "answer": "que",
+          "options": [
+            "que",
+            "dont",
+            "qu'"
+          ],
+          "why": "u124-l1-n2"
+        },
+        {
+          "id": "u124-l1-g4",
+          "prompt": "Le mot vol est ___ : un oiseau vole, un voleur aussi.",
+          "en": "The word vol has several meanings.",
+          "answer": "polysémique",
+          "options": [
+            "polysémique",
+            "polysémiques",
+            "polysémie"
+          ],
+          "why": "u124-l1-n2"
+        },
+        {
+          "id": "u124-l1-g5",
+          "prompt": "Basile a appelé sa boulangerie Au pétrin, et il espère ne jamais y ___.",
+          "en": "Basile called his bakery Au pétrin, and he hopes he'll never be in one.",
+          "answer": "être",
+          "options": [
+            "être",
+            "été",
+            "est"
+          ],
+          "why": "u124-l1-n2"
+        },
+        {
+          "id": "u124-l1-g6",
+          "prompt": "En 1969, Georges Perec publie un roman ___ la lettre e.",
+          "en": "In 1969, Georges Perec published a novel without the letter e.",
+          "answer": "sans",
+          "options": [
+            "sans",
+            "sauf",
+            "hors"
+          ],
+          "why": "u124-l1-n3"
+        },
+        {
+          "id": "u124-l1-g7",
+          "prompt": "Ésope reste ici et se repose : cette phrase est un ___.",
+          "en": "This sentence is a palindrome.",
+          "answer": "palindrome",
+          "options": [
+            "palindrome",
+            "palindromes",
+            "palindromique"
+          ],
+          "why": "u124-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u124-l1-v1",
+          "kind": "table",
+          "title": "The figures of wordplay",
+          "head": [
+            "Figure",
+            "Principe",
+            "Exemple"
+          ],
+          "rows": [
+            [
+              "la paronomase",
+              "rapprocher deux mots qui se ressemblent",
+              "Qui vole un œuf vole un bœuf."
+            ],
+            [
+              "l'à-peu-près",
+              "remplacer un mot par un mot voisin",
+              "L'Hair de rien (un salon de coiffure)"
+            ],
+            [
+              "l'antanaclase",
+              "reprendre un mot dans un autre sens",
+              "Le cœur a ses raisons que la raison ne connaît point."
+            ],
+            [
+              "le zeugme",
+              "relier un mot à un complément concret et à un complément abstrait",
+              "Vêtu de probité candide et de lin blanc"
+            ],
+            [
+              "l'holorime",
+              "deux vers qui sonnent presque pareil",
+              "Gall, amant de la reine… / Galamment de l'arène…"
+            ],
+            [
+              "le palindrome",
+              "se lire dans les deux sens",
+              "Ésope reste ici et se repose."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u124-l2",
+      "title": "La contrepèterie",
+      "goal": "Je peux expliquer comment fonctionne une contrepèterie et parler des sous-entendus avec la nuance qui convient.",
+      "notes": [
+        {
+          "id": "u124-l2-n1",
+          "title": "Le principe : permuter des sons",
+          "body": "Une **contrepèterie** consiste à **permuter** des sons d'une phrase (des **phonèmes** ou des syllabes) pour en faire apparaître une autre, cachée. *Sonnez, trompettes !* devient *Trompez, sonnettes !* ; *Il faut laver la cuve* devient *Il faut cuver la lave* ; *un beau chat* devient *un chaud bas*. C'est l'oreille qui compte, pas l'orthographe. Les linguistes parlent de **métathèse** quand deux sons changent de place à l'intérieur d'un mot : le latin *formaticum* a donné *formage*, puis *fromage*. Règle d'or : on ne donne jamais la solution ; c'est au lecteur de la **débusquer**.",
+          "examples": [
+            {
+              "fr": "Sonnez, trompettes ! Trompez, sonnettes !",
+              "en": "Sound, trumpets! Deceive, bells!"
+            },
+            {
+              "fr": "Il faut laver la cuve, ou il faut cuver la lave ?",
+              "en": "Do we need to wash the vat, or sleep off the lava?"
+            },
+            {
+              "fr": "Un beau chat devient un chaud bas.",
+              "en": "A handsome cat becomes a warm stocking."
+            }
+          ]
+        },
+        {
+          "id": "u124-l2-n2",
+          "title": "Une tradition bien française",
+          "body": "Rabelais connaissait déjà le procédé, qu'il appelait *antistrophe*. Aujourd'hui, *Le Canard enchaîné* publie chaque semaine des contrepèteries dans sa rubrique « Sur l'album de la comtesse », et ses **adeptes** les cherchent avec passion. La plupart cachent un sens **grivois** : la phrase visible est **anodine**, la phrase cachée l'est beaucoup moins. Tout l'art est dans ce **double fond**, que seuls les **initiés** repèrent. L'anglais connaît le même jeu sous le nom de *spoonerism*.",
+          "examples": [
+            {
+              "fr": "Rabelais pratiquait déjà la contrepèterie, qu'il appelait antistrophe.",
+              "en": "Rabelais already practised the contrepèterie, which he called antistrophe."
+            },
+            {
+              "fr": "Chaque semaine, les adeptes cherchent les contrepets cachés dans le journal.",
+              "en": "Every week, enthusiasts look for the spoonerisms hidden in the paper."
+            },
+            {
+              "fr": "Cette phrase est anodine, mais elle a un double fond.",
+              "en": "This sentence is harmless, but it has a hidden meaning."
+            }
+          ]
+        },
+        {
+          "id": "u124-l2-n3",
+          "title": "Parler du sous-entendu avec nuance",
+          "body": "Pour qualifier un **sous-entendu**, le français dispose d'une gamme d'adjectifs. **Coquin** et **polisson** sont légers et amusés ; **leste** et **grivois** désignent un humour plus osé, dans la tradition de l'**esprit gaulois** et de la **gaudriole** ; **salace** et **graveleux** sont franchement vulgaires et portent un reproche. **Mine de rien** et **en toute innocence** servent souvent, avec ironie, à présenter un sous-entendu comme involontaire.",
+          "examples": [
+            {
+              "fr": "C'est une blague un peu leste, mais jamais vulgaire.",
+              "en": "It's a slightly risqué joke, but never vulgar."
+            },
+            {
+              "fr": "Mine de rien, il a glissé un sous-entendu dans son discours.",
+              "en": "Without seeming to, he slipped an innuendo into his speech."
+            },
+            {
+              "fr": "Elle a lu la phrase en toute innocence, puis elle a rougi jusqu'aux oreilles.",
+              "en": "She read the sentence in all innocence, then blushed to the roots of her hair."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u124-l2-w1",
+          "fr": "la contrepèterie",
+          "en": "spoonerism (swapping sounds to reveal a hidden sentence)"
+        },
+        {
+          "id": "u124-l2-w2",
+          "fr": "le contrepet",
+          "en": "spoonerism (short form used by enthusiasts)"
+        },
+        {
+          "id": "u124-l2-w3",
+          "fr": "la métathèse",
+          "en": "metathesis (two sounds swapping places in a word)"
+        },
+        {
+          "id": "u124-l2-w4",
+          "fr": "graveleux / graveleuse",
+          "en": "smutty, coarse"
+        },
+        {
+          "id": "u124-l2-w5",
+          "fr": "intervertir",
+          "en": "to swap the order of, to invert"
+        },
+        {
+          "id": "u124-l2-w6",
+          "fr": "l'interversion",
+          "en": "inversion, swapping round"
+        },
+        {
+          "id": "u124-l2-w7",
+          "fr": "le phonème",
+          "en": "phoneme, speech sound"
+        },
+        {
+          "id": "u124-l2-w8",
+          "fr": "l'adepte",
+          "en": "follower, enthusiast"
+        },
+        {
+          "id": "u124-l2-w9",
+          "fr": "l'initié / l'initiée",
+          "en": "insider, initiate"
+        },
+        {
+          "id": "u124-l2-w10",
+          "fr": "le sous-entendu",
+          "en": "innuendo, insinuation"
+        },
+        {
+          "id": "u124-l2-w11",
+          "fr": "grivois(e)",
+          "en": "bawdy, saucy"
+        },
+        {
+          "id": "u124-l2-w12",
+          "fr": "l'esprit gaulois",
+          "en": "bawdy French humour"
+        },
+        {
+          "id": "u124-l2-w13",
+          "fr": "la gauloiserie",
+          "en": "bawdy joke"
+        },
+        {
+          "id": "u124-l2-w14",
+          "fr": "leste",
+          "en": "risqué, racy"
+        },
+        {
+          "id": "u124-l2-w15",
+          "fr": "la gaudriole",
+          "en": "ribaldry, saucy jokes (familiar)"
+        },
+        {
+          "id": "u124-l2-w16",
+          "fr": "polisson(ne)",
+          "en": "naughty, saucy (in fun)"
+        },
+        {
+          "id": "u124-l2-w17",
+          "fr": "coquin(e)",
+          "en": "mischievous, cheeky; a little naughty"
+        },
+        {
+          "id": "u124-l2-w18",
+          "fr": "salace",
+          "en": "salacious, lewd"
+        },
+        {
+          "id": "u124-l2-w19",
+          "fr": "anodin(e)",
+          "en": "harmless, innocuous"
+        },
+        {
+          "id": "u124-l2-w20",
+          "fr": "le double fond",
+          "en": "false bottom; hidden meaning"
+        },
+        {
+          "id": "u124-l2-w21",
+          "fr": "mine de rien",
+          "en": "without seeming to, casually"
+        },
+        {
+          "id": "u124-l2-w22",
+          "fr": "en toute innocence",
+          "en": "in all innocence"
+        },
+        {
+          "id": "u124-l2-w23",
+          "fr": "pudique",
+          "en": "modest, discreet, prudish"
+        },
+        {
+          "id": "u124-l2-w24",
+          "fr": "débusquer",
+          "en": "to track down, to flush out"
+        },
+        {
+          "id": "u124-l2-w25",
+          "fr": "rougir jusqu'aux oreilles",
+          "en": "to blush to the roots of one's hair"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u124-l2-s1",
+          "fr": "Dans une contrepèterie, on permute deux sons pour faire apparaître une autre phrase.",
+          "en": "In a spoonerism, you swap two sounds to reveal another sentence.",
+          "note": "u124-l2-n1"
+        },
+        {
+          "id": "u124-l2-s2",
+          "fr": "Si l'on intervertit deux syllabes, sonnez trompettes devient trompez sonnettes.",
+          "en": "If you swap two syllables, sonnez trompettes becomes trompez sonnettes.",
+          "note": "u124-l2-n1"
+        },
+        {
+          "id": "u124-l2-s3",
+          "fr": "C'est l'oreille qui compte, pas l'orthographe.",
+          "en": "It's the ear that counts, not the spelling.",
+          "note": "u124-l2-n1"
+        },
+        {
+          "id": "u124-l2-s4",
+          "fr": "La règle d'or : on ne donne jamais la solution d'une contrepèterie.",
+          "en": "The golden rule: you never give away the answer to a spoonerism.",
+          "note": "u124-l2-n1"
+        },
+        {
+          "id": "u124-l2-s5",
+          "fr": "Rabelais pratiquait déjà la contrepèterie, qu'il appelait antistrophe.",
+          "en": "Rabelais already practised the contrepèterie, which he called antistrophe.",
+          "note": "u124-l2-n2"
+        },
+        {
+          "id": "u124-l2-s6",
+          "fr": "Chaque semaine, les adeptes cherchent les contrepets cachés dans le journal.",
+          "en": "Every week, enthusiasts look for the spoonerisms hidden in the paper.",
+          "note": "u124-l2-n2"
+        },
+        {
+          "id": "u124-l2-s7",
+          "fr": "Cette phrase est anodine, mais elle a un double fond.",
+          "en": "This sentence is harmless, but it has a hidden meaning.",
+          "note": "u124-l2-n2"
+        },
+        {
+          "id": "u124-l2-s8",
+          "fr": "Seuls les initiés repèrent le sous-entendu.",
+          "en": "Only insiders spot the innuendo.",
+          "note": "u124-l2-n2"
+        },
+        {
+          "id": "u124-l2-s9",
+          "fr": "C'est une blague un peu leste, mais jamais vulgaire.",
+          "en": "It's a slightly risqué joke, but never vulgar.",
+          "note": "u124-l2-n3"
+        },
+        {
+          "id": "u124-l2-s10",
+          "fr": "Ce vieux film est plein de gaudriole, dans la pure tradition de l'esprit gaulois.",
+          "en": "This old film is full of ribaldry, in the purest tradition of bawdy French humour.",
+          "note": "u124-l2-n3"
+        },
+        {
+          "id": "u124-l2-s11",
+          "fr": "Mine de rien, il a glissé un sous-entendu dans son discours.",
+          "en": "Without seeming to, he slipped an innuendo into his speech.",
+          "note": "u124-l2-n3"
+        },
+        {
+          "id": "u124-l2-s12",
+          "fr": "Elle a lu la phrase en toute innocence, puis elle a rougi jusqu'aux oreilles.",
+          "en": "She read the sentence in all innocence, then blushed to the roots of her hair.",
+          "note": "u124-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u124-l2-g1",
+          "prompt": "Dans une contrepèterie, on ___ deux sons.",
+          "en": "In a spoonerism, you swap two sounds.",
+          "answer": "permute",
+          "options": [
+            "permute",
+            "permutent",
+            "permuter"
+          ],
+          "why": "u124-l2-n1"
+        },
+        {
+          "id": "u124-l2-g2",
+          "prompt": "Si l'on ___ deux syllabes, sonnez trompettes devient trompez sonnettes.",
+          "en": "If you swap two syllables, sonnez trompettes becomes trompez sonnettes.",
+          "answer": "intervertit",
+          "options": [
+            "intervertit",
+            "intervertis",
+            "interverti"
+          ],
+          "why": "u124-l2-n1"
+        },
+        {
+          "id": "u124-l2-g3",
+          "prompt": "On ne donne jamais ___ solution d'une contrepèterie.",
+          "en": "You never give away the answer to a spoonerism.",
+          "answer": "la",
+          "options": [
+            "la",
+            "le",
+            "les"
+          ],
+          "why": "u124-l2-n1"
+        },
+        {
+          "id": "u124-l2-g4",
+          "prompt": "Rabelais pratiquait déjà la contrepèterie, ___ il appelait antistrophe.",
+          "en": "Rabelais already practised the contrepèterie, which he called antistrophe.",
+          "answer": "qu'",
+          "options": [
+            "qu'",
+            "qui",
+            "dont"
+          ],
+          "why": "u124-l2-n2"
+        },
+        {
+          "id": "u124-l2-g5",
+          "prompt": "Cette phrase est ___, mais elle a un double fond.",
+          "en": "This sentence is harmless, but it has a hidden meaning.",
+          "answer": "anodine",
+          "options": [
+            "anodine",
+            "anodin",
+            "anodines"
+          ],
+          "why": "u124-l2-n2"
+        },
+        {
+          "id": "u124-l2-g6",
+          "prompt": "C'est une blague un peu ___, mais jamais vulgaire.",
+          "en": "It's a slightly risqué joke, but never vulgar.",
+          "answer": "leste",
+          "options": [
+            "leste",
+            "lestes",
+            "lestement"
+          ],
+          "why": "u124-l2-n3"
+        },
+        {
+          "id": "u124-l2-g7",
+          "prompt": "Mine ___ rien, il a glissé un sous-entendu dans son discours.",
+          "en": "Without seeming to, he slipped an innuendo into his speech.",
+          "answer": "de",
+          "options": [
+            "de",
+            "du",
+            "sans"
+          ],
+          "why": "u124-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u124-l2-v1",
+          "kind": "table",
+          "title": "How a contrepèterie works",
+          "caption": "Clean examples only: the sounds in the middle column swap places.",
+          "head": [
+            "Phrase visible",
+            "Sons permutés",
+            "Phrase cachée"
+          ],
+          "rows": [
+            [
+              "Sonnez, trompettes !",
+              "sonn… / tromp…",
+              "Trompez, sonnettes !"
+            ],
+            [
+              "Il faut laver la cuve.",
+              "la… / cu…",
+              "Il faut cuver la lave."
+            ],
+            [
+              "un beau chat",
+              "b… / ch…",
+              "un chaud bas"
+            ],
+            [
+              "Le rideau tombe.",
+              "rid… / tomb…",
+              "Le tombeau ride."
+            ]
+          ]
+        },
+        {
+          "id": "u124-l2-v2",
+          "kind": "scale",
+          "title": "Talking about innuendo",
+          "from": "light and playful",
+          "to": "crude",
+          "items": [
+            {
+              "fr": "coquin",
+              "en": "mischievous"
+            },
+            {
+              "fr": "polisson",
+              "en": "naughty (in fun)"
+            },
+            {
+              "fr": "leste",
+              "en": "risqué"
+            },
+            {
+              "fr": "grivois",
+              "en": "bawdy"
+            },
+            {
+              "fr": "graveleux",
+              "en": "smutty"
+            },
+            {
+              "fr": "salace",
+              "en": "lewd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u124-l3",
+      "title": "La satire",
+      "goal": "Je peux parler de la satire, de ses armes et de son histoire, et nuancer les verbes de la moquerie.",
+      "notes": [
+        {
+          "id": "u124-l3-n1",
+          "title": "Les armes de la satire",
+          "body": "La satire critique une société, un pouvoir ou des **mœurs** en les rendant ridicules. Ses armes : l'ironie, l'exagération, et souvent le regard faussement naïf d'un étranger. Dans les *Lettres persanes* (1721), Montesquieu fait parler deux Persans qui découvrent Paris et s'étonnent de tout ; dans *Candide* (1759), Voltaire promène un héros ingénu dans un monde absurde. Dans *Les Caractères* (1688), La Bruyère peint des types si ressemblants que les lecteurs se passaient des « clés » pour reconnaître les originaux. La devise latine *castigat ridendo mores*, « elle corrige les mœurs en riant », résume l'ambition du **satiriste**.",
+          "examples": [
+            {
+              "fr": "Dans les Lettres persanes, Montesquieu fait parler deux Persans qui découvrent Paris.",
+              "en": "In the Persian Letters, Montesquieu gives a voice to two Persians discovering Paris."
+            },
+            {
+              "fr": "En feignant la naïveté, le satiriste rend visibles les défauts de son temps.",
+              "en": "By feigning naivety, the satirist exposes the failings of his time."
+            },
+            {
+              "fr": "La satire corrige les mœurs en riant, dit la devise.",
+              "en": "Satire corrects morals through laughter, as the motto says."
+            }
+          ]
+        },
+        {
+          "id": "u124-l3-n2",
+          "title": "Les tons de la satire",
+          "body": "La satire a plusieurs tons. L'**impertinence** et le **franc-parler** osent dire tout haut ce que chacun pense tout bas ; la **gouaille**, moqueuse et populaire, est celle du titi parisien ; l'esprit **frondeur** conteste l'autorité, comme les nobles de la Fronde au XVIIe siècle. Le satiriste **iconoclaste** ne respecte aucune **vache sacrée**, et son œuvre est souvent un **pied de nez** aux puissants. Quant aux verbes de la moquerie, ils vont du plus léger (*taquiner*) au plus féroce (*ridiculiser*) : voyez l'échelle.",
+          "examples": [
+            {
+              "fr": "Avec son franc-parler, elle dit tout haut ce que chacun pense tout bas.",
+              "en": "Being outspoken, she says out loud what everyone is thinking."
+            },
+            {
+              "fr": "Ce dessinateur iconoclaste s'attaque à toutes les vaches sacrées.",
+              "en": "This iconoclastic cartoonist goes after every sacred cow."
+            },
+            {
+              "fr": "Son dernier spectacle est un pied de nez aux puissants.",
+              "en": "His latest show thumbs its nose at the powerful."
+            }
+          ]
+        },
+        {
+          "id": "u124-l3-n3",
+          "title": "La satire et le pouvoir",
+          "body": "Se moquer des puissants a longtemps été dangereux. Sous l'Ancien Régime, une attaque contre le roi pouvait relever du **crime de lèse-majesté** ; selon la tradition, seul le **fou du roi** pouvait tout dire. En 1832, Honoré Daumier, auteur de célèbres **portraits-charges**, est condamné à six mois de prison pour une caricature du roi Louis-Philippe. Aujourd'hui, la presse satirique se veut un **contre-pouvoir**, et ses **trublions** dérangent : *Les Guignols de l'info* ont brocardé les politiques avec des **marionnettes** de 1988 à 2018, et l'attentat contre *Charlie Hebdo*, le 7 janvier 2015, a rappelé que la satire reste une épreuve pour la liberté d'expression.",
+          "examples": [
+            {
+              "fr": "Sous l'Ancien Régime, se moquer du roi pouvait valoir une accusation de lèse-majesté.",
+              "en": "Under the Ancien Régime, mocking the king could lead to a charge of lèse-majesté."
+            },
+            {
+              "fr": "En 1832, Daumier est condamné à six mois de prison pour une caricature du roi.",
+              "en": "In 1832, Daumier was sentenced to six months in prison for a caricature of the king."
+            },
+            {
+              "fr": "Pendant trente ans, les Guignols de l'info ont brocardé les politiques avec des marionnettes.",
+              "en": "For thirty years, Les Guignols de l'info lampooned politicians with puppets."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u124-l3-w1",
+          "fr": "le / la satiriste",
+          "en": "satirist"
+        },
+        {
+          "id": "u124-l3-w2",
+          "fr": "le / la caricaturiste",
+          "en": "caricaturist"
+        },
+        {
+          "id": "u124-l3-w3",
+          "fr": "la gouaille",
+          "en": "cheeky, mocking banter (working-class Parisian humour)"
+        },
+        {
+          "id": "u124-l3-w4",
+          "fr": "gouailleur / gouailleuse",
+          "en": "cheeky, mocking"
+        },
+        {
+          "id": "u124-l3-w5",
+          "fr": "le pied de nez",
+          "en": "thumbing one's nose; snub (faire un pied de nez à)"
+        },
+        {
+          "id": "u124-l3-w6",
+          "fr": "la presse satirique",
+          "en": "the satirical press"
+        },
+        {
+          "id": "u124-l3-w7",
+          "fr": "l'impertinence",
+          "en": "impertinence, cheekiness"
+        },
+        {
+          "id": "u124-l3-w8",
+          "fr": "iconoclaste",
+          "en": "iconoclastic"
+        },
+        {
+          "id": "u124-l3-w9",
+          "fr": "la vache sacrée",
+          "en": "sacred cow"
+        },
+        {
+          "id": "u124-l3-w10",
+          "fr": "le portrait-charge",
+          "en": "caricature portrait",
+          "tip": "Plural: des portraits-charges."
+        },
+        {
+          "id": "u124-l3-w11",
+          "fr": "le roman à clés",
+          "en": "roman à clef (novel about real people in disguise)"
+        },
+        {
+          "id": "u124-l3-w12",
+          "fr": "ridiculiser",
+          "en": "to ridicule, to make a laughing stock of"
+        },
+        {
+          "id": "u124-l3-w13",
+          "fr": "la charge",
+          "en": "satirical attack, broadside"
+        },
+        {
+          "id": "u124-l3-w14",
+          "fr": "le chansonnier / la chansonnière",
+          "en": "satirical cabaret singer"
+        },
+        {
+          "id": "u124-l3-w15",
+          "fr": "le cabaret",
+          "en": "cabaret"
+        },
+        {
+          "id": "u124-l3-w16",
+          "fr": "le bouffon",
+          "en": "jester; buffoon"
+        },
+        {
+          "id": "u124-l3-w17",
+          "fr": "le fou du roi",
+          "en": "court jester"
+        },
+        {
+          "id": "u124-l3-w18",
+          "fr": "la marionnette",
+          "en": "puppet"
+        },
+        {
+          "id": "u124-l3-w19",
+          "fr": "le crime de lèse-majesté",
+          "en": "crime of lèse-majesté (offence against the monarch)"
+        },
+        {
+          "id": "u124-l3-w20",
+          "fr": "le dessinateur / la dessinatrice",
+          "en": "cartoonist, illustrator"
+        },
+        {
+          "id": "u124-l3-w21",
+          "fr": "le trublion",
+          "en": "troublemaker, agitator"
+        },
+        {
+          "id": "u124-l3-w22",
+          "fr": "irrévérencieux / irrévérencieuse",
+          "en": "irreverent"
+        },
+        {
+          "id": "u124-l3-w23",
+          "fr": "l'insolence",
+          "en": "insolence, cheek"
+        },
+        {
+          "id": "u124-l3-w24",
+          "fr": "le franc-parler",
+          "en": "outspokenness, plain speaking"
+        },
+        {
+          "id": "u124-l3-w25",
+          "fr": "frondeur / frondeuse",
+          "en": "rebellious, anti-authority"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u124-l3-s1",
+          "fr": "Dans les Lettres persanes, Montesquieu fait parler deux Persans qui découvrent Paris.",
+          "en": "In the Persian Letters, Montesquieu gives a voice to two Persians discovering Paris.",
+          "note": "u124-l3-n1"
+        },
+        {
+          "id": "u124-l3-s2",
+          "fr": "En feignant la naïveté, le satiriste rend visibles les défauts de son temps.",
+          "en": "By feigning naivety, the satirist exposes the failings of his time.",
+          "note": "u124-l3-n1"
+        },
+        {
+          "id": "u124-l3-s3",
+          "fr": "Les Caractères de La Bruyère se lisaient presque comme un roman à clés.",
+          "en": "La Bruyère's Characters were read almost like a roman à clef.",
+          "note": "u124-l3-n1"
+        },
+        {
+          "id": "u124-l3-s4",
+          "fr": "Avec son franc-parler, elle dit tout haut ce que chacun pense tout bas.",
+          "en": "Being outspoken, she says out loud what everyone is thinking.",
+          "note": "u124-l3-n2"
+        },
+        {
+          "id": "u124-l3-s5",
+          "fr": "Ce dessinateur iconoclaste s'attaque à toutes les vaches sacrées.",
+          "en": "This iconoclastic cartoonist goes after every sacred cow.",
+          "note": "u124-l3-n2"
+        },
+        {
+          "id": "u124-l3-s6",
+          "fr": "Son dernier spectacle est un pied de nez aux puissants.",
+          "en": "His latest show thumbs its nose at the powerful.",
+          "note": "u124-l3-n2"
+        },
+        {
+          "id": "u124-l3-s7",
+          "fr": "Le titi parisien est célèbre pour sa gouaille.",
+          "en": "The Parisian street urchin is famous for his cheeky banter.",
+          "note": "u124-l3-n2"
+        },
+        {
+          "id": "u124-l3-s8",
+          "fr": "Ce dessin est une charge féroce contre la corruption.",
+          "en": "This cartoon is a fierce attack on corruption.",
+          "note": "u124-l3-n2"
+        },
+        {
+          "id": "u124-l3-s9",
+          "fr": "Sous l'Ancien Régime, se moquer du roi pouvait valoir une accusation de lèse-majesté.",
+          "en": "Under the Ancien Régime, mocking the king could lead to a charge of lèse-majesté.",
+          "note": "u124-l3-n3"
+        },
+        {
+          "id": "u124-l3-s10",
+          "fr": "En 1832, Daumier est condamné à six mois de prison pour une caricature du roi.",
+          "en": "In 1832, Daumier was sentenced to six months in prison for a caricature of the king.",
+          "note": "u124-l3-n3"
+        },
+        {
+          "id": "u124-l3-s11",
+          "fr": "Pour ses adversaires, c'était un trublion ; pour ses lecteurs, un contre-pouvoir.",
+          "en": "To his opponents he was a troublemaker; to his readers, a check on power.",
+          "note": "u124-l3-n3"
+        },
+        {
+          "id": "u124-l3-s12",
+          "fr": "Dans les cabarets de Montmartre, les chansonniers se moquaient de l'actualité.",
+          "en": "In the cabarets of Montmartre, satirical singers made fun of current events."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u124-l3-g1",
+          "prompt": "En feignant la naïveté, le satiriste rend ___ les défauts de son temps.",
+          "en": "By feigning naivety, the satirist exposes the failings of his time.",
+          "answer": "visibles",
+          "options": [
+            "visibles",
+            "visible",
+            "visiblement"
+          ],
+          "why": "u124-l3-n1"
+        },
+        {
+          "id": "u124-l3-g2",
+          "prompt": "Montesquieu fait ___ deux Persans qui découvrent Paris.",
+          "en": "Montesquieu gives a voice to two Persians discovering Paris.",
+          "answer": "parler",
+          "options": [
+            "parler",
+            "parlé",
+            "parlent"
+          ],
+          "why": "u124-l3-n1"
+        },
+        {
+          "id": "u124-l3-g3",
+          "prompt": "Avec son franc-parler, elle dit tout haut ce que chacun pense tout ___.",
+          "en": "Being outspoken, she says out loud what everyone is thinking.",
+          "answer": "bas",
+          "options": [
+            "bas",
+            "basse",
+            "bassement"
+          ],
+          "why": "u124-l3-n2"
+        },
+        {
+          "id": "u124-l3-g4",
+          "prompt": "Son dernier spectacle est un pied de nez ___ puissants.",
+          "en": "His latest show thumbs its nose at the powerful.",
+          "answer": "aux",
+          "options": [
+            "aux",
+            "au",
+            "à les"
+          ],
+          "why": "u124-l3-n2"
+        },
+        {
+          "id": "u124-l3-g5",
+          "prompt": "Ce dessinateur ___ s'attaque à toutes les vaches sacrées.",
+          "en": "This iconoclastic cartoonist goes after every sacred cow.",
+          "answer": "iconoclaste",
+          "options": [
+            "iconoclaste",
+            "iconoclastes",
+            "iconoclasme"
+          ],
+          "why": "u124-l3-n2"
+        },
+        {
+          "id": "u124-l3-g6",
+          "prompt": "En 1832, Daumier est ___ à six mois de prison.",
+          "en": "In 1832, Daumier was sentenced to six months in prison.",
+          "answer": "condamné",
+          "options": [
+            "condamné",
+            "condamnée",
+            "condamner"
+          ],
+          "why": "u124-l3-n3"
+        },
+        {
+          "id": "u124-l3-g7",
+          "prompt": "Pour ses adversaires, c'était un ___ ; pour ses lecteurs, un contre-pouvoir.",
+          "en": "To his opponents he was a troublemaker; to his readers, a check on power.",
+          "answer": "trublion",
+          "options": [
+            "trublion",
+            "trublions",
+            "troublion"
+          ],
+          "why": "u124-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u124-l3-v1",
+          "kind": "scale",
+          "title": "From teasing to all-out attack",
+          "from": "gentle",
+          "to": "savage",
+          "items": [
+            {
+              "fr": "taquiner",
+              "en": "to tease"
+            },
+            {
+              "fr": "égratigner",
+              "en": "to have a dig at"
+            },
+            {
+              "fr": "épingler",
+              "en": "to pick on publicly"
+            },
+            {
+              "fr": "persifler",
+              "en": "to mock with false politeness"
+            },
+            {
+              "fr": "brocarder",
+              "en": "to lampoon"
+            },
+            {
+              "fr": "ridiculiser",
+              "en": "to make a laughing stock of"
+            },
+            {
+              "fr": "écrire un brûlot",
+              "en": "to write a firebrand attack"
+            }
+          ]
+        },
+        {
+          "id": "u124-l3-v2",
+          "kind": "timeline",
+          "title": "Satire in France, a few landmarks",
+          "points": [
+            {
+              "label": "1721",
+              "fr": "Montesquieu, Lettres persanes : Paris vu par deux Persans.",
+              "en": "Montesquieu's Persian Letters: Paris seen through two Persians' eyes."
+            },
+            {
+              "label": "1759",
+              "fr": "Voltaire, Candide : l'optimisme tourné en dérision.",
+              "en": "Voltaire's Candide: optimism held up to ridicule."
+            },
+            {
+              "label": "1832",
+              "fr": "Daumier est condamné pour une caricature du roi.",
+              "en": "Daumier is convicted for a caricature of the king."
+            },
+            {
+              "label": "1915",
+              "fr": "Fondation du Canard enchaîné.",
+              "en": "Le Canard enchaîné is founded."
+            },
+            {
+              "label": "1988",
+              "fr": "Premiers Guignols de l'info, sur Canal+.",
+              "en": "The first Guignols de l'info, on Canal+."
+            },
+            {
+              "label": "2015",
+              "fr": "Attentat contre Charlie Hebdo, le 7 janvier.",
+              "en": "The attack on Charlie Hebdo, on 7 January."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u124-l4",
+      "title": "Les sketchs",
+      "goal": "Je peux analyser les procédés comiques d'un sketch, parler des formes de la scène comique et décrire toutes les façons de rire.",
+      "notes": [
+        {
+          "id": "u124-l4-n1",
+          "title": "Les quatre comiques",
+          "body": "L'école française distingue traditionnellement quatre sources du rire. Le **comique de mots** joue sur le langage ; le **comique de gestes** sur le corps (chutes, coups, grimaces) ; le **comique de situation** sur l'intrigue (quiproquo, personnage caché) ; le **comique de caractère** sur un défaut poussé à l'extrême. Molière les mêle tous : dans *L'Avare*, Harpagon est d'abord un caractère, mais il court, crie et se trompe de mots.",
+          "examples": [
+            {
+              "fr": "Dans L'Avare, Harpagon pousse l'avarice jusqu'à l'absurde : c'est du comique de caractère.",
+              "en": "In The Miser, Harpagon takes avarice to absurd lengths: that's character comedy."
+            },
+            {
+              "fr": "Une tarte à la crème en pleine figure, c'est du comique de gestes.",
+              "en": "A custard pie in the face is slapstick."
+            },
+            {
+              "fr": "Le mari caché dans l'armoire est un ressort classique du comique de situation.",
+              "en": "The husband hiding in the wardrobe is a classic device of situation comedy."
+            }
+          ]
+        },
+        {
+          "id": "u124-l4-n2",
+          "title": "Les formes de la scène comique",
+          "body": "Le **one-man-show** (en français officiel, le **seul-en-scène**) met un artiste seul face au public. Le **stand-up**, venu des États-Unis et très en vogue en France depuis les années 2000, s'adresse directement à la salle, souvent à partir de la vie de l'humoriste ; beaucoup débutent dans une **scène ouverte**. Le **duo comique** repose souvent sur un **faire-valoir** ; au cirque, le **clown blanc**, élégant et autoritaire, s'oppose à l'**auguste**, maladroit au nez rouge. Au théâtre, le **vaudeville** et le **théâtre de boulevard** (Feydeau, Labiche) enchaînent amants cachés et portes qui claquent. Gare enfin au **cabotin**, qui en fait trop pour être applaudi.",
+          "examples": [
+            {
+              "fr": "Dans un duo comique, le faire-valoir prépare les répliques de son partenaire.",
+              "en": "In a comedy double act, the straight man sets up his partner's lines."
+            },
+            {
+              "fr": "L'auguste au nez rouge reçoit toujours les gifles du clown blanc.",
+              "en": "The red-nosed auguste always gets slapped by the whiteface clown."
+            },
+            {
+              "fr": "Chez Feydeau, les portes claquent et les amants se cachent : c'est le vaudeville.",
+              "en": "In Feydeau, doors slam and lovers hide: that's vaudeville."
+            }
+          ]
+        },
+        {
+          "id": "u124-l4-n3",
+          "title": "Toutes les façons de rire",
+          "body": "On **pouffe** quand on essaie de retenir son rire ; on **rit sous cape** en cachette, souvent avec malice ; on **s'esclaffe** quand le rire éclate bruyamment. Plus fort encore : **se tordre de rire**, **être plié en deux**, ou, en langage familier, **se gondoler** et **se bidonner**. Un visage **hilare** rayonne de gaieté. Avant le spectacle, un premier artiste doit **chauffer la salle** ; le grand art est de **dérider** un public sérieux.",
+          "examples": [
+            {
+              "fr": "Les élèves pouffaient au fond de la classe.",
+              "en": "The pupils were sniggering at the back of the class."
+            },
+            {
+              "fr": "Toute la salle s'est esclaffée à la chute du sketch.",
+              "en": "The whole audience burst out laughing at the punchline."
+            },
+            {
+              "fr": "Le premier humoriste est chargé de chauffer la salle.",
+              "en": "The first comedian's job is to warm up the audience."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u124-l4-w1",
+          "fr": "la tarte à la crème",
+          "en": "custard pie; (figurative) stock gag, cliché"
+        },
+        {
+          "id": "u124-l4-w2",
+          "fr": "le comique de gestes",
+          "en": "physical comedy, slapstick"
+        },
+        {
+          "id": "u124-l4-w3",
+          "fr": "le cabotin / la cabotine",
+          "en": "ham (actor), show-off"
+        },
+        {
+          "id": "u124-l4-w4",
+          "fr": "le comique de caractère",
+          "en": "character comedy"
+        },
+        {
+          "id": "u124-l4-w5",
+          "fr": "le one-man-show",
+          "en": "one-man show, solo comedy show"
+        },
+        {
+          "id": "u124-l4-w6",
+          "fr": "le seul-en-scène",
+          "en": "solo show (official French term)"
+        },
+        {
+          "id": "u124-l4-w7",
+          "fr": "le stand-up",
+          "en": "stand-up comedy"
+        },
+        {
+          "id": "u124-l4-w8",
+          "fr": "la scène ouverte",
+          "en": "open mic (night)"
+        },
+        {
+          "id": "u124-l4-w9",
+          "fr": "le duo comique",
+          "en": "comedy double act"
+        },
+        {
+          "id": "u124-l4-w10",
+          "fr": "le faire-valoir",
+          "en": "straight man, foil",
+          "tip": "Same in the plural: des faire-valoir."
+        },
+        {
+          "id": "u124-l4-w11",
+          "fr": "le clown blanc",
+          "en": "whiteface clown (the elegant, bossy one)"
+        },
+        {
+          "id": "u124-l4-w12",
+          "fr": "l'auguste",
+          "en": "auguste (the clumsy, red-nosed clown)"
+        },
+        {
+          "id": "u124-l4-w13",
+          "fr": "pouffer",
+          "en": "to snigger, to snort with laughter"
+        },
+        {
+          "id": "u124-l4-w14",
+          "fr": "se bidonner",
+          "en": "to laugh one's head off (familiar)"
+        },
+        {
+          "id": "u124-l4-w15",
+          "fr": "se tordre de rire",
+          "en": "to double up with laughter"
+        },
+        {
+          "id": "u124-l4-w16",
+          "fr": "hilare",
+          "en": "beaming, roaring with laughter"
+        },
+        {
+          "id": "u124-l4-w17",
+          "fr": "se gondoler",
+          "en": "to fall about laughing (familiar)"
+        },
+        {
+          "id": "u124-l4-w18",
+          "fr": "rire sous cape",
+          "en": "to laugh up one's sleeve"
+        },
+        {
+          "id": "u124-l4-w19",
+          "fr": "dérider",
+          "en": "to cheer up, to make (someone) smile"
+        },
+        {
+          "id": "u124-l4-w20",
+          "fr": "chauffer la salle",
+          "en": "to warm up the audience"
+        },
+        {
+          "id": "u124-l4-w21",
+          "fr": "être plié(e) en deux",
+          "en": "to be doubled up (with laughter)"
+        },
+        {
+          "id": "u124-l4-w22",
+          "fr": "le non-sens",
+          "en": "nonsense humour"
+        },
+        {
+          "id": "u124-l4-w23",
+          "fr": "le burlesque",
+          "en": "burlesque, slapstick"
+        },
+        {
+          "id": "u124-l4-w24",
+          "fr": "le vaudeville",
+          "en": "vaudeville, light farce (bedroom comedy)"
+        },
+        {
+          "id": "u124-l4-w25",
+          "fr": "le théâtre de boulevard",
+          "en": "boulevard theatre, light comedy"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u124-l4-s1",
+          "fr": "Dans L'Avare, Harpagon pousse l'avarice jusqu'à l'absurde : c'est du comique de caractère.",
+          "en": "In The Miser, Harpagon takes avarice to absurd lengths: that's character comedy.",
+          "note": "u124-l4-n1"
+        },
+        {
+          "id": "u124-l4-s2",
+          "fr": "Une tarte à la crème en pleine figure, c'est du comique de gestes.",
+          "en": "A custard pie in the face is slapstick.",
+          "note": "u124-l4-n1"
+        },
+        {
+          "id": "u124-l4-s3",
+          "fr": "Le mari caché dans l'armoire est un ressort classique du comique de situation.",
+          "en": "The husband hiding in the wardrobe is a classic device of situation comedy.",
+          "note": "u124-l4-n1"
+        },
+        {
+          "id": "u124-l4-s4",
+          "fr": "Ce comédien est un vrai cabotin : il guette les applaudissements à chaque réplique.",
+          "en": "This actor is a real ham: he angles for applause at every line.",
+          "note": "u124-l4-n2"
+        },
+        {
+          "id": "u124-l4-s5",
+          "fr": "Dans un duo comique, le faire-valoir prépare les répliques de son partenaire.",
+          "en": "In a comedy double act, the straight man sets up his partner's lines.",
+          "note": "u124-l4-n2"
+        },
+        {
+          "id": "u124-l4-s6",
+          "fr": "L'auguste au nez rouge reçoit toujours les gifles du clown blanc.",
+          "en": "The red-nosed auguste always gets slapped by the whiteface clown.",
+          "note": "u124-l4-n2"
+        },
+        {
+          "id": "u124-l4-s7",
+          "fr": "Chez Feydeau, les portes claquent et les amants se cachent : c'est le vaudeville.",
+          "en": "In Feydeau, doors slam and lovers hide: that's vaudeville.",
+          "note": "u124-l4-n2"
+        },
+        {
+          "id": "u124-l4-s8",
+          "fr": "Elle a commencé dans une scène ouverte avant de créer son propre seul-en-scène.",
+          "en": "She started at an open mic before creating her own solo show.",
+          "note": "u124-l4-n2"
+        },
+        {
+          "id": "u124-l4-s9",
+          "fr": "Les élèves pouffaient au fond de la classe.",
+          "en": "The pupils were sniggering at the back of the class.",
+          "note": "u124-l4-n3"
+        },
+        {
+          "id": "u124-l4-s10",
+          "fr": "Toute la salle s'est esclaffée à la chute du sketch.",
+          "en": "The whole audience burst out laughing at the punchline.",
+          "note": "u124-l4-n3"
+        },
+        {
+          "id": "u124-l4-s11",
+          "fr": "Le premier humoriste est chargé de chauffer la salle.",
+          "en": "The first comedian's job is to warm up the audience.",
+          "note": "u124-l4-n3"
+        },
+        {
+          "id": "u124-l4-s12",
+          "fr": "Même le critique le plus sévère a fini par se dérider.",
+          "en": "Even the sternest critic ended up smiling.",
+          "note": "u124-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u124-l4-g1",
+          "prompt": "Dans L'Avare, Harpagon pousse l'avarice ___ l'absurde.",
+          "en": "In The Miser, Harpagon takes avarice to absurd lengths.",
+          "answer": "jusqu'à",
+          "options": [
+            "jusqu'à",
+            "jusque",
+            "jusqu'au"
+          ],
+          "why": "u124-l4-n1"
+        },
+        {
+          "id": "u124-l4-g2",
+          "prompt": "Le mari caché dans l'armoire relève ___ comique de situation.",
+          "en": "The husband hiding in the wardrobe belongs to situation comedy.",
+          "answer": "du",
+          "options": [
+            "du",
+            "de",
+            "au"
+          ],
+          "why": "u124-l4-n1"
+        },
+        {
+          "id": "u124-l4-g3",
+          "prompt": "Dans un duo comique, le ___ prépare les répliques de son partenaire.",
+          "en": "In a comedy double act, the straight man sets up his partner's lines.",
+          "answer": "faire-valoir",
+          "options": [
+            "faire-valoir",
+            "fait-valoir",
+            "faire-valoirs"
+          ],
+          "why": "u124-l4-n2"
+        },
+        {
+          "id": "u124-l4-g4",
+          "prompt": "Chez Feydeau, les portes ___ et les amants se cachent.",
+          "en": "In Feydeau, doors slam and lovers hide.",
+          "answer": "claquent",
+          "options": [
+            "claquent",
+            "claque",
+            "claqués"
+          ],
+          "why": "u124-l4-n2"
+        },
+        {
+          "id": "u124-l4-g5",
+          "prompt": "Les élèves ___ au fond de la classe.",
+          "en": "The pupils were sniggering at the back of the class.",
+          "answer": "pouffaient",
+          "options": [
+            "pouffaient",
+            "pouffait",
+            "pouffés"
+          ],
+          "why": "u124-l4-n3"
+        },
+        {
+          "id": "u124-l4-g6",
+          "prompt": "Toute la salle s'est ___ à la chute du sketch.",
+          "en": "The whole audience burst out laughing at the punchline.",
+          "answer": "esclaffée",
+          "options": [
+            "esclaffée",
+            "esclaffé",
+            "esclaffées"
+          ],
+          "why": "u124-l4-n3"
+        },
+        {
+          "id": "u124-l4-g7",
+          "prompt": "Même le critique le plus sévère a fini par se ___.",
+          "en": "Even the sternest critic ended up smiling.",
+          "answer": "dérider",
+          "options": [
+            "dérider",
+            "déridé",
+            "dérida"
+          ],
+          "why": "u124-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u124-l4-v1",
+          "kind": "table",
+          "title": "The four kinds of comedy",
+          "head": [
+            "Comique",
+            "Ce qui fait rire",
+            "Exemple"
+          ],
+          "rows": [
+            [
+              "de mots",
+              "le langage : calembours, malentendus",
+              "un client qui prend tout au pied de la lettre"
+            ],
+            [
+              "de gestes",
+              "le corps : chutes, coups, grimaces",
+              "la tarte à la crème"
+            ],
+            [
+              "de situation",
+              "l'intrigue : quiproquo, personnage caché",
+              "l'amant dans le placard"
+            ],
+            [
+              "de caractère",
+              "un défaut poussé à l'extrême",
+              "Harpagon, l'avare de Molière"
+            ]
+          ]
+        },
+        {
+          "id": "u124-l4-v2",
+          "kind": "scale",
+          "title": "Ways of laughing",
+          "from": "quiet",
+          "to": "uncontrollable",
+          "items": [
+            {
+              "fr": "sourire",
+              "en": "to smile"
+            },
+            {
+              "fr": "pouffer",
+              "en": "to snigger"
+            },
+            {
+              "fr": "rire sous cape",
+              "en": "to laugh up your sleeve"
+            },
+            {
+              "fr": "s'esclaffer",
+              "en": "to burst out laughing"
+            },
+            {
+              "fr": "se tordre de rire",
+              "en": "to double up with laughter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u124-l5",
+      "title": "Un sketch à la boulangerie",
+      "goal": "Je peux suivre un sketch fondé sur les doubles sens et expliquer ce qui le rend drôle.",
+      "notes": [
+        {
+          "id": "u124-l5-n1",
+          "title": "Le comique du double sens",
+          "body": "Le sketch repose sur la **polysémie** des noms de pains : *ficelle*, *flûte*, *bâtard*, *couronne*, *boule*. Chaque nom déclenche chez le client un autre sens ou une expression figée (*les ficelles du métier*, l'interjection *Flûte !*, *perdre la boule*). Prendre un mot dans un sens inattendu, puis s'y tenir avec obstination : c'est le comique de mots poussé jusqu'à l'absurde.",
+          "examples": [
+            {
+              "fr": "Une ficelle ? On ne me la fait pas : je connais les ficelles du métier.",
+              "en": "A ficelle? You can't fool me: I know the tricks of the trade."
+            },
+            {
+              "fr": "Flûte ! Je n'ai jamais su jouer d'un instrument.",
+              "en": "Drat! I never could play an instrument."
+            },
+            {
+              "fr": "Une boule ? À vous voir hésiter, vous l'avez déjà perdue.",
+              "en": "A round loaf? The way you're dithering, you've already lost your marbles."
+            }
+          ]
+        },
+        {
+          "id": "u124-l5-n2",
+          "title": "Le pain dans les expressions",
+          "body": "Le pain est partout dans la langue : **gagner son pain** (sa vie), **ça ne mange pas de pain** (ça ne coûte rien d'essayer), **pour une bouchée de pain** (pour presque rien), **rouler quelqu'un dans la farine** (le tromper), **mettre la main à la pâte** (participer soi-même au travail), *avoir du pain sur la planche* (avoir beaucoup à faire). Dans un sketch de boulangerie, chaque expression devient une petite bombe.",
+          "examples": [
+            {
+              "fr": "Je gagne mon pain honnêtement, moi.",
+              "en": "I earn my living honestly, I do."
+            },
+            {
+              "fr": "Il ne faut pas se moquer, mais ça ne mange pas de pain.",
+              "en": "You shouldn't make fun, but there's no harm in it."
+            },
+            {
+              "fr": "Je l'ai eue pour une bouchée de pain !",
+              "en": "I got it for a song!"
+            }
+          ]
+        },
+        {
+          "id": "u124-l5-n3",
+          "title": "Construire un sketch : montée et chute",
+          "body": "Un bon sketch part d'une situation banale et d'un personnage obstiné : ici, un client qui **pinaille** et **coupe les cheveux en quatre**. La tension monte à chaque réplique ; une spectatrice **bon public** commente et sert de faire-valoir. Les **didascalies**, entre parenthèses, indiquent le ton et les gestes. La chute, enfin, surprend en reprenant un mot de la scène dans un sens nouveau.",
+          "examples": [
+            {
+              "fr": "Hugo pinaille sur tout : il coupe les cheveux en quatre.",
+              "en": "Hugo nitpicks about everything: he splits hairs."
+            },
+            {
+              "fr": "Madame Lebrun est bon public : elle pouffe à chaque réplique.",
+              "en": "Madame Lebrun is an easy audience: she sniggers at every line."
+            },
+            {
+              "fr": "La chute reprend l'expression perdre la boule au sens propre.",
+              "en": "The punchline takes the phrase perdre la boule literally."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u124-l5-w1",
+          "fr": "la ficelle",
+          "en": "thin baguette; string"
+        },
+        {
+          "id": "u124-l5-w2",
+          "fr": "les ficelles du métier",
+          "en": "the tricks of the trade"
+        },
+        {
+          "id": "u124-l5-w3",
+          "fr": "la flûte",
+          "en": "flute; long thin loaf"
+        },
+        {
+          "id": "u124-l5-w4",
+          "fr": "flûte !",
+          "en": "drat! darn!"
+        },
+        {
+          "id": "u124-l5-w5",
+          "fr": "le bâtard",
+          "en": "bastard (insult); short, thick loaf"
+        },
+        {
+          "id": "u124-l5-w6",
+          "fr": "la couronne",
+          "en": "crown; ring-shaped loaf"
+        },
+        {
+          "id": "u124-l5-w7",
+          "fr": "la boule",
+          "en": "round loaf; ball"
+        },
+        {
+          "id": "u124-l5-w8",
+          "fr": "perdre la boule",
+          "en": "to lose one's marbles (familiar)"
+        },
+        {
+          "id": "u124-l5-w9",
+          "fr": "ça ne mange pas de pain",
+          "en": "there's no harm in it, it costs nothing"
+        },
+        {
+          "id": "u124-l5-w10",
+          "fr": "gagner son pain",
+          "en": "to earn one's living"
+        },
+        {
+          "id": "u124-l5-w11",
+          "fr": "la chocolatine",
+          "en": "pain au chocolat (south-west France)"
+        },
+        {
+          "id": "u124-l5-w12",
+          "fr": "le pain au chocolat",
+          "en": "pain au chocolat, chocolate croissant"
+        },
+        {
+          "id": "u124-l5-w13",
+          "fr": "pour une bouchée de pain",
+          "en": "for a song, dirt cheap"
+        },
+        {
+          "id": "u124-l5-w14",
+          "fr": "rouler dans la farine",
+          "en": "to con, to take (someone) for a ride"
+        },
+        {
+          "id": "u124-l5-w15",
+          "fr": "mettre la main à la pâte",
+          "en": "to pitch in, to roll up one's sleeves"
+        },
+        {
+          "id": "u124-l5-w16",
+          "fr": "le premier venu / la première venue",
+          "en": "just anybody, the first person to come along"
+        },
+        {
+          "id": "u124-l5-w17",
+          "fr": "on ne me la fait pas",
+          "en": "you can't fool me"
+        },
+        {
+          "id": "u124-l5-w18",
+          "fr": "chipoter",
+          "en": "to quibble; to pick at one's food (familiar)"
+        },
+        {
+          "id": "u124-l5-w19",
+          "fr": "la didascalie",
+          "en": "stage direction"
+        },
+        {
+          "id": "u124-l5-w20",
+          "fr": "glacial(e)",
+          "en": "icy, frosty"
+        },
+        {
+          "id": "u124-l5-w21",
+          "fr": "pinailler",
+          "en": "to nitpick (familiar)"
+        },
+        {
+          "id": "u124-l5-w22",
+          "fr": "couper les cheveux en quatre",
+          "en": "to split hairs"
+        },
+        {
+          "id": "u124-l5-w23",
+          "fr": "la miche",
+          "en": "round loaf, cob"
+        },
+        {
+          "id": "u124-l5-w24",
+          "fr": "être bon public",
+          "en": "to be an easy audience, to laugh easily"
+        },
+        {
+          "id": "u124-l5-w25",
+          "fr": "l'interjection",
+          "en": "interjection, exclamation"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u124-l5-s1",
+          "fr": "Une ficelle ? On ne me la fait pas : je connais les ficelles du métier.",
+          "en": "A ficelle? You can't fool me: I know the tricks of the trade.",
+          "note": "u124-l5-n1"
+        },
+        {
+          "id": "u124-l5-s2",
+          "fr": "Flûte ! Je n'ai jamais su jouer d'un instrument.",
+          "en": "Drat! I never could play an instrument.",
+          "note": "u124-l5-n1"
+        },
+        {
+          "id": "u124-l5-s3",
+          "fr": "Ce n'est pas une insulte, monsieur : le bâtard est un pain.",
+          "en": "It's not an insult, sir: a bâtard is a loaf.",
+          "note": "u124-l5-n1"
+        },
+        {
+          "id": "u124-l5-s4",
+          "fr": "La couronne n'est pas pour le premier venu.",
+          "en": "The crown loaf isn't for just anybody.",
+          "note": "u124-l5-n1"
+        },
+        {
+          "id": "u124-l5-s5",
+          "fr": "Je gagne mon pain honnêtement, moi.",
+          "en": "I earn my living honestly, I do.",
+          "note": "u124-l5-n2"
+        },
+        {
+          "id": "u124-l5-s6",
+          "fr": "Il ne faut pas se moquer, mais ça ne mange pas de pain.",
+          "en": "You shouldn't make fun, but there's no harm in it.",
+          "note": "u124-l5-n2"
+        },
+        {
+          "id": "u124-l5-s7",
+          "fr": "Je l'ai eue pour une bouchée de pain !",
+          "en": "I got it for a song!",
+          "note": "u124-l5-n2"
+        },
+        {
+          "id": "u124-l5-s8",
+          "fr": "Vous m'avez roulé dans la farine !",
+          "en": "You've taken me for a ride!",
+          "note": "u124-l5-n2"
+        },
+        {
+          "id": "u124-l5-s9",
+          "fr": "À Toulouse, on ne dit pas pain au chocolat, mais chocolatine.",
+          "en": "In Toulouse, people don't say pain au chocolat, they say chocolatine."
+        },
+        {
+          "id": "u124-l5-s10",
+          "fr": "Hugo chipote si longtemps que la dernière chocolatine est vendue.",
+          "en": "Hugo quibbles for so long that the last pain au chocolat gets sold.",
+          "note": "u124-l5-n3"
+        },
+        {
+          "id": "u124-l5-s11",
+          "fr": "Madame Lebrun est bon public : elle pouffe à chaque réplique.",
+          "en": "Madame Lebrun is an easy audience: she sniggers at every line.",
+          "note": "u124-l5-n3"
+        },
+        {
+          "id": "u124-l5-s12",
+          "fr": "Les didascalies indiquent le ton sur lequel l'acteur dit sa réplique.",
+          "en": "The stage directions show the tone in which the actor delivers the line.",
+          "note": "u124-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u124-l5-g1",
+          "prompt": "Une ficelle ? On ne me la ___ pas !",
+          "en": "A ficelle? You can't fool me!",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "fais",
+            "faire"
+          ],
+          "why": "u124-l5-n1"
+        },
+        {
+          "id": "u124-l5-g2",
+          "prompt": "Une boule ? À vous voir hésiter, vous l'avez déjà ___.",
+          "en": "A round loaf? The way you're dithering, you've already lost it (your marbles).",
+          "answer": "perdue",
+          "options": [
+            "perdue",
+            "perdu",
+            "perdus"
+          ],
+          "why": "u124-l5-n1"
+        },
+        {
+          "id": "u124-l5-g3",
+          "prompt": "Il ne faut pas se moquer, mais ça ne mange pas ___ pain.",
+          "en": "You shouldn't make fun, but there's no harm in it.",
+          "answer": "de",
+          "options": [
+            "de",
+            "du",
+            "le"
+          ],
+          "why": "u124-l5-n2"
+        },
+        {
+          "id": "u124-l5-g4",
+          "prompt": "Je l'ai eue pour une bouchée ___ pain !",
+          "en": "I got it for a song!",
+          "answer": "de",
+          "options": [
+            "de",
+            "du",
+            "au"
+          ],
+          "why": "u124-l5-n2"
+        },
+        {
+          "id": "u124-l5-g5",
+          "prompt": "Vous m'avez ___ dans la farine !",
+          "en": "You've taken me for a ride! (Hugo speaking)",
+          "answer": "roulé",
+          "options": [
+            "roulé",
+            "rouler",
+            "roulez"
+          ],
+          "why": "u124-l5-n2"
+        },
+        {
+          "id": "u124-l5-g6",
+          "prompt": "Hugo chipote ___ longtemps que la dernière chocolatine est vendue.",
+          "en": "Hugo quibbles for so long that the last pain au chocolat gets sold.",
+          "answer": "si",
+          "options": [
+            "si",
+            "très",
+            "beaucoup"
+          ],
+          "why": "u124-l5-n3"
+        },
+        {
+          "id": "u124-l5-g7",
+          "prompt": "Madame Lebrun est bon ___ : elle pouffe à chaque réplique.",
+          "en": "Madame Lebrun is an easy audience: she sniggers at every line.",
+          "answer": "public",
+          "options": [
+            "public",
+            "publique",
+            "publics"
+          ],
+          "why": "u124-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u124-l5-v1",
+          "kind": "table",
+          "title": "Loaves with a double meaning",
+          "head": [
+            "Pain",
+            "Autre sens",
+            "Ce que comprend Hugo"
+          ],
+          "rows": [
+            [
+              "la ficelle",
+              "un fil ; une ruse",
+              "les ficelles du métier"
+            ],
+            [
+              "la flûte",
+              "un instrument ; une interjection",
+              "Flûte !"
+            ],
+            [
+              "le bâtard",
+              "une insulte",
+              "Restons polis !"
+            ],
+            [
+              "la couronne",
+              "le symbole du roi",
+              "Il faut être roi."
+            ],
+            [
+              "la boule",
+              "une balle ; la tête",
+              "perdre la boule"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u124-l5-r1",
+          "kind": "dialogue",
+          "title": "La baguette de trop",
+          "source": "Written for the course",
+          "intro": "An original sketch in one act. Hugo, a very hard customer, comes into Basile's bakery; Madame Lebrun is waiting behind him. Stage directions are in brackets. Watch how each loaf's name sets off a second meaning.",
+          "lines": [
+            {
+              "fr": "Bonjour, monsieur ! Qu'est-ce que je vous sers ?",
+              "en": "Good morning, sir! What can I get you?",
+              "who": "Basile"
+            },
+            {
+              "fr": "Une baguette, s'il vous plaît.",
+              "en": "A baguette, please.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Classique ou tradition ?",
+              "en": "Classic or traditional?",
+              "who": "Basile"
+            },
+            {
+              "fr": "Traditionnellement, je prends une classique. Mais aujourd'hui, j'ai envie de changer.",
+              "en": "Traditionally, I take a classic. But today I feel like a change.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Alors une tradition.",
+              "en": "A traditional one, then.",
+              "who": "Basile"
+            },
+            {
+              "fr": "Non, une tradition, c'est trop… traditionnel. Vous n'avez rien d'autre ?",
+              "en": "No, a traditional one is too… traditional. Haven't you got anything else?",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Il me reste une ficelle.",
+              "en": "I've got a ficelle left.",
+              "who": "Basile"
+            },
+            {
+              "fr": "Ah non ! On ne me la fait pas : je connais les ficelles du métier.",
+              "en": "Oh no! You can't fool me: I know the tricks of the trade.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Une flûte, alors ?",
+              "en": "A flûte, then?",
+              "who": "Basile"
+            },
+            {
+              "fr": "Flûte ! Je n'ai jamais su jouer d'un instrument.",
+              "en": "Drat! I never could play an instrument.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "(derrière lui, en soupirant) Il y en a qui ont du pain sur la planche…",
+              "en": "(behind him, sighing) Some of us have got plenty on our plates…",
+              "who": "Madame Lebrun"
+            },
+            {
+              "fr": "Justement, madame, moi, je n'en ai pas encore : c'est tout le problème !",
+              "en": "That's just it, madam, I haven't got any bread yet: that's the whole problem!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "J'ai aussi un très beau bâtard.",
+              "en": "I've also got a very nice bâtard.",
+              "who": "Basile"
+            },
+            {
+              "fr": "Je vous en prie, monsieur, restons polis !",
+              "en": "Please, sir, let's keep it civil!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "C'est un pain, monsieur. Un pain tout à fait respectable.",
+              "en": "It's a loaf, sir. A perfectly respectable loaf.",
+              "who": "Basile"
+            },
+            {
+              "fr": "Et cette couronne, dans la vitrine ?",
+              "en": "And that crown in the window?",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Elle est réservée. On ne la donne pas au premier venu : il faut être roi.",
+              "en": "It's reserved. We don't give it to just anybody: you have to be a king.",
+              "who": "Basile"
+            },
+            {
+              "fr": "Bon. Donnez-moi une boule.",
+              "en": "Fine. Give me a round loaf.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Vous êtes sûr ? À vous voir hésiter, j'ai l'impression que vous l'avez déjà perdue.",
+              "en": "Are you sure? The way you're dithering, I'd say you've already lost it.",
+              "who": "Basile"
+            },
+            {
+              "fr": "(pouffant) Il ne faut pas se moquer… mais ça ne mange pas de pain.",
+              "en": "(sniggering) You shouldn't make fun… but there's no harm in it.",
+              "who": "Madame Lebrun"
+            },
+            {
+              "fr": "Très drôle. Je gagne mon pain honnêtement, moi. Finalement, je vais prendre un pain au chocolat.",
+              "en": "Very funny. I earn my living honestly, I do. In the end, I'll have a pain au chocolat.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "(glacial) Pardon ?",
+              "en": "(icily) I beg your pardon?",
+              "who": "Basile"
+            },
+            {
+              "fr": "Un pain au chocolat.",
+              "en": "A pain au chocolat.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Je suis de Toulouse, monsieur. Ici, on dit chocolatine.",
+              "en": "I'm from Toulouse, sir. Here we say chocolatine.",
+              "who": "Basile"
+            },
+            {
+              "fr": "Mais nous ne sommes pas à Toulouse !",
+              "en": "But we're not in Toulouse!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Derrière ce comptoir, si.",
+              "en": "Behind this counter, we are.",
+              "who": "Basile"
+            },
+            {
+              "fr": "Oh là là, la guerre est déclarée…",
+              "en": "Oh dear, war has been declared…",
+              "who": "Madame Lebrun"
+            },
+            {
+              "fr": "Bon, bon. Une chocolatine, alors.",
+              "en": "All right, all right. A chocolatine, then.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Il n'y en a plus. La dernière est partie pendant que vous chipotiez.",
+              "en": "There aren't any left. The last one went while you were quibbling.",
+              "who": "Basile"
+            },
+            {
+              "fr": "Partie ? Avec qui ?",
+              "en": "Went? With whom?",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Avec madame.",
+              "en": "With madam here.",
+              "who": "Basile"
+            },
+            {
+              "fr": "(en mordant dans la viennoiserie) Et je l'ai eue pour une bouchée de pain !",
+              "en": "(biting into the pastry) And I got it for a song!",
+              "who": "Madame Lebrun"
+            },
+            {
+              "fr": "Vous m'avez roulé dans la farine !",
+              "en": "You've taken me for a ride!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Pas du tout. Si vous voulez être servi le premier, venez demain à cinq heures mettre la main à la pâte.",
+              "en": "Not at all. If you want to be served first, come tomorrow at five and lend a hand.",
+              "who": "Basile"
+            },
+            {
+              "fr": "À cinq heures du matin ? Vous perdez la boule !",
+              "en": "At five in the morning? You're losing your marbles!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Non, monsieur. La boule, moi, je la fais cuire.",
+              "en": "No, sir. Round loaves, I bake them.",
+              "who": "Basile"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why does Hugo turn down the ficelle?",
+              "options": [
+                "He takes it as a trick: 'les ficelles du métier'",
+                "It's too expensive",
+                "It's burnt"
+              ],
+              "answer": "He takes it as a trick: 'les ficelles du métier'"
+            },
+            {
+              "q": "How does Hugo react to the word bâtard?",
+              "options": [
+                "As if it were an insult",
+                "He orders two",
+                "He asks what it is"
+              ],
+              "answer": "As if it were an insult"
+            },
+            {
+              "q": "Who gets the last chocolatine?",
+              "options": [
+                "Madame Lebrun",
+                "Hugo",
+                "Basile"
+              ],
+              "answer": "Madame Lebrun"
+            },
+            {
+              "q": "What is the final punchline based on?",
+              "options": [
+                "Boule as a loaf and in perdre la boule",
+                "The word flûte",
+                "The crown in the window"
+              ],
+              "answer": "Boule as a loaf and in perdre la boule"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -24,9 +24,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **C2** (Stage 8)
 
-- [ ] Unit 123: Regional and world French
-- [ ] Unit 124: Wordplay and humour
-- [ ] Unit 125: Proverbs and culture
 - [ ] Unit 126: Oral mastery
 - [ ] Unit 127: Writing mastery
 - [ ] Unit 128: Review
@@ -45,6 +42,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 125: Proverbs and culture — proverbs, set phrases, allusions; Ronsard
+- [x] Unit 124: Wordplay and humour — puns, contrepèteries, satire; a sketch
+- [x] Unit 123: Regional and world French — Québec, Belgium, Switzerland, Africa, the Caribbean
 - [x] Unit 122: Law, power, institutions — constitution, rulings, speeches; the 1789 Declaration
 - [x] Unit 121: Economics and the world — editorials, analysis, opinion, forecasts
 - [x] Unit 120: Science writing — popular science, abstracts, data, method

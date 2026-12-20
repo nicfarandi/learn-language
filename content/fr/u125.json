@@ -1,0 +1,2169 @@
+{
+  "id": "u125",
+  "number": 125,
+  "title": "Proverbs and culture",
+  "summary": "Share the culture behind the language: lesser-known proverbs and how to twist them, set phrases that keep old words alive, allusions to the Bible, myth and French history, words born from literary characters, and Ronsard's \"Mignonne, allons voir si la rose\".",
+  "canDo": [
+    "I can understand and use less common French proverbs, and spot when one is being twisted.",
+    "I can explain set phrases that preserve old words (sans coup férir, rester coi) and use them in the right register.",
+    "I can recognise biblical, mythological and historical allusions, and words born from literary characters.",
+    "I can read Ronsard's \"Mignonne, allons voir si la rose\" and explain its carpe diem theme."
+  ],
+  "lessons": [
+    {
+      "id": "u125-l1",
+      "title": "Les proverbes",
+      "goal": "Je peux comprendre et employer à bon escient des proverbes moins courants, et reconnaître un proverbe détourné.",
+      "notes": [
+        {
+          "id": "u125-l1-n1",
+          "title": "La grammaire des proverbes",
+          "body": "Les proverbes gardent une grammaire ancienne. L'article disparaît souvent (*Noblesse oblige*, *Abondance de biens ne nuit pas*). **Qui**, sans antécédent, signifie « celui qui » (*Qui dort dîne*, *Qui ne dit mot consent*). **Nul** remplace *personne* (*Nul n'est prophète en son pays*). On trouve aussi des tours vieillis : *Il n'est pire sourd que…* (= il n'y a pas de pire sourd que…), *À quelque chose malheur est bon* (= le malheur est bon à quelque chose). Enfin, beaucoup reposent sur un rythme binaire : *Loin des yeux, loin du cœur.*",
+          "examples": [
+            {
+              "fr": "Noblesse oblige.",
+              "en": "Noblesse oblige (privilege brings duties)."
+            },
+            {
+              "fr": "Qui dort dîne.",
+              "en": "He who sleeps forgets his hunger."
+            },
+            {
+              "fr": "Il n'est pire sourd que celui qui ne veut pas entendre.",
+              "en": "There's none so deaf as those who will not hear."
+            }
+          ]
+        },
+        {
+          "id": "u125-l1-n2",
+          "title": "D'où viennent-ils ?",
+          "body": "Certains proverbes ont un auteur ou une histoire. *À cœur vaillant rien d'impossible* était la devise de Jacques Cœur, le grand argentier de Charles VII, qui jouait sur son nom. *Qui s'y frotte s'y pique* accompagne le chardon, emblème de Nancy. *La fortune sourit aux audacieux* traduit un vers de Virgile. *Qui veut voyager loin ménage sa monture* se lit chez Racine, dans *Les Plaideurs* (1668). Ensemble, ces formules forment ce qu'on appelle, avec un brin d'ironie, la **sagesse des nations**.",
+          "examples": [
+            {
+              "fr": "À cœur vaillant rien d'impossible : c'était la devise de Jacques Cœur.",
+              "en": "Nothing is impossible to a valiant heart: that was Jacques Cœur's motto."
+            },
+            {
+              "fr": "Qui s'y frotte s'y pique : la devise de Nancy accompagne un chardon.",
+              "en": "Touch me and you'll get stung: Nancy's motto goes with a thistle."
+            },
+            {
+              "fr": "La fortune sourit aux audacieux, disait déjà Virgile.",
+              "en": "Fortune favours the bold, as Virgil already said."
+            }
+          ]
+        },
+        {
+          "id": "u125-l1-n3",
+          "title": "Placer un proverbe, ou le détourner",
+          "body": "On introduit un proverbe avec *comme on dit* ou *comme dit le proverbe*, et on le place au bon moment, pour conclure. Employé trop souvent, il sonne comme un cliché. Les humoristes et les publicitaires aiment le **proverbe détourné** : on change un mot pour créer la surprise (*Plus on est de fous, moins il y a de riz !*). Pour que le détournement fonctionne, l'original doit être connu de tous.",
+          "examples": [
+            {
+              "fr": "Comme on dit, faute de grives, on mange des merles.",
+              "en": "As they say, beggars can't be choosers."
+            },
+            {
+              "fr": "Plus on est de fous, moins il y a de riz !",
+              "en": "The more the merrier… and the less rice there is!"
+            },
+            {
+              "fr": "Pas de nouvelles, bonnes nouvelles : je suppose qu'ils sont bien arrivés.",
+              "en": "No news is good news: I suppose they got there safely."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u125-l1-w1",
+          "fr": "à bon chat, bon rat",
+          "en": "you've met your match (a clever attack meets a clever defence)"
+        },
+        {
+          "id": "u125-l1-w2",
+          "fr": "à cœur vaillant rien d'impossible",
+          "en": "nothing is impossible to a willing heart"
+        },
+        {
+          "id": "u125-l1-w3",
+          "fr": "la fortune sourit aux audacieux",
+          "en": "fortune favours the bold"
+        },
+        {
+          "id": "u125-l1-w4",
+          "fr": "on ne fait pas d'omelette sans casser des œufs",
+          "en": "you can't make an omelette without breaking eggs"
+        },
+        {
+          "id": "u125-l1-w5",
+          "fr": "qui s'y frotte s'y pique",
+          "en": "touch me and you'll get stung"
+        },
+        {
+          "id": "u125-l1-w6",
+          "fr": "à l'impossible nul n'est tenu",
+          "en": "no one is bound to do the impossible"
+        },
+        {
+          "id": "u125-l1-w7",
+          "fr": "nul n'est prophète en son pays",
+          "en": "no man is a prophet in his own land"
+        },
+        {
+          "id": "u125-l1-w8",
+          "fr": "qui dort dîne",
+          "en": "sleep makes you forget hunger"
+        },
+        {
+          "id": "u125-l1-w9",
+          "fr": "à quelque chose malheur est bon",
+          "en": "every cloud has a silver lining (misfortune is good for something)"
+        },
+        {
+          "id": "u125-l1-w10",
+          "fr": "les absents ont toujours tort",
+          "en": "the absent are always in the wrong"
+        },
+        {
+          "id": "u125-l1-w11",
+          "fr": "noblesse oblige",
+          "en": "noblesse oblige, privilege brings duties"
+        },
+        {
+          "id": "u125-l1-w12",
+          "fr": "qui veut voyager loin ménage sa monture",
+          "en": "slow and steady wins the race (spare your horse on a long ride)"
+        },
+        {
+          "id": "u125-l1-w13",
+          "fr": "chacun voit midi à sa porte",
+          "en": "everyone sees things from their own point of view"
+        },
+        {
+          "id": "u125-l1-w14",
+          "fr": "il faut que jeunesse se passe",
+          "en": "youth must have its fling"
+        },
+        {
+          "id": "u125-l1-w15",
+          "fr": "l'occasion fait le larron",
+          "en": "opportunity makes the thief"
+        },
+        {
+          "id": "u125-l1-w16",
+          "fr": "abondance de biens ne nuit pas",
+          "en": "you can never have too much of a good thing"
+        },
+        {
+          "id": "u125-l1-w17",
+          "fr": "il n'est pire sourd que celui qui ne veut pas entendre",
+          "en": "there's none so deaf as those who will not hear"
+        },
+        {
+          "id": "u125-l1-w18",
+          "fr": "pas de nouvelles, bonnes nouvelles",
+          "en": "no news is good news"
+        },
+        {
+          "id": "u125-l1-w19",
+          "fr": "loin des yeux, loin du cœur",
+          "en": "out of sight, out of mind"
+        },
+        {
+          "id": "u125-l1-w20",
+          "fr": "qui ne dit mot consent",
+          "en": "silence gives consent"
+        },
+        {
+          "id": "u125-l1-w21",
+          "fr": "la parole est d'argent, mais le silence est d'or",
+          "en": "speech is silver, but silence is golden"
+        },
+        {
+          "id": "u125-l1-w22",
+          "fr": "ce sont les tonneaux vides qui font le plus de bruit",
+          "en": "empty vessels make the most noise"
+        },
+        {
+          "id": "u125-l1-w23",
+          "fr": "faute de grives, on mange des merles",
+          "en": "beggars can't be choosers (no thrushes? then eat blackbirds)"
+        },
+        {
+          "id": "u125-l1-w24",
+          "fr": "la sagesse des nations",
+          "en": "the wisdom of nations, received wisdom (often ironic)"
+        },
+        {
+          "id": "u125-l1-w25",
+          "fr": "le proverbe détourné",
+          "en": "twisted proverb (with a word changed for effect)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u125-l1-s1",
+          "fr": "Noblesse oblige : puisque tu es la plus âgée, c'est toi qui commences.",
+          "en": "Noblesse oblige: since you're the eldest, you go first.",
+          "note": "u125-l1-n1"
+        },
+        {
+          "id": "u125-l1-s2",
+          "fr": "Qui dort dîne, disait ma grand-mère quand le frigo était vide.",
+          "en": "Sleep makes you forget hunger, my grandmother used to say when the fridge was empty.",
+          "note": "u125-l1-n1"
+        },
+        {
+          "id": "u125-l1-s3",
+          "fr": "Il n'est pire sourd que celui qui ne veut pas entendre.",
+          "en": "There's none so deaf as those who will not hear.",
+          "note": "u125-l1-n1"
+        },
+        {
+          "id": "u125-l1-s4",
+          "fr": "À l'impossible nul n'est tenu : nous avons fait de notre mieux.",
+          "en": "No one is bound to do the impossible: we did our best.",
+          "note": "u125-l1-n1"
+        },
+        {
+          "id": "u125-l1-s5",
+          "fr": "À cœur vaillant rien d'impossible : c'était la devise de Jacques Cœur.",
+          "en": "Nothing is impossible to a valiant heart: that was Jacques Cœur's motto.",
+          "note": "u125-l1-n2"
+        },
+        {
+          "id": "u125-l1-s6",
+          "fr": "Qui veut voyager loin ménage sa monture : ne pars pas trop vite.",
+          "en": "Slow and steady wins the race: don't set off too fast.",
+          "note": "u125-l1-n2"
+        },
+        {
+          "id": "u125-l1-s7",
+          "fr": "Basile n'est pas venu à la réunion, et tout le monde l'a critiqué : les absents ont toujours tort.",
+          "en": "Basile didn't come to the meeting and everyone criticised him: the absent are always in the wrong.",
+          "note": "u125-l1-n3"
+        },
+        {
+          "id": "u125-l1-s8",
+          "fr": "Tu n'as rien répondu ? Qui ne dit mot consent.",
+          "en": "You didn't say anything? Silence gives consent.",
+          "note": "u125-l1-n3"
+        },
+        {
+          "id": "u125-l1-s9",
+          "fr": "Le train était complet, alors nous avons pris le car : faute de grives, on mange des merles.",
+          "en": "The train was full, so we took the coach: beggars can't be choosers.",
+          "note": "u125-l1-n3"
+        },
+        {
+          "id": "u125-l1-s10",
+          "fr": "Il a laissé son vélo sans antivol : l'occasion fait le larron.",
+          "en": "He left his bike without a lock: opportunity makes the thief."
+        },
+        {
+          "id": "u125-l1-s11",
+          "fr": "Ce sont les tonneaux vides qui font le plus de bruit.",
+          "en": "Empty vessels make the most noise."
+        },
+        {
+          "id": "u125-l1-s12",
+          "fr": "Hugo est parti six mois au Québec : loin des yeux, loin du cœur ?",
+          "en": "Hugo went to Québec for six months: out of sight, out of mind?"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u125-l1-g1",
+          "prompt": "Il n'est ___ sourd que celui qui ne veut pas entendre.",
+          "en": "There's none so deaf as those who will not hear.",
+          "answer": "pire",
+          "options": [
+            "pire",
+            "pis",
+            "plus pire"
+          ],
+          "why": "u125-l1-n1"
+        },
+        {
+          "id": "u125-l1-g2",
+          "prompt": "À l'impossible ___ n'est tenu.",
+          "en": "No one is bound to do the impossible.",
+          "answer": "nul",
+          "options": [
+            "nul",
+            "nulle",
+            "nuls"
+          ],
+          "why": "u125-l1-n1"
+        },
+        {
+          "id": "u125-l1-g3",
+          "prompt": "___ dort dîne.",
+          "en": "Sleep makes you forget hunger.",
+          "answer": "Qui",
+          "options": [
+            "Qui",
+            "Celui",
+            "Que"
+          ],
+          "why": "u125-l1-n1"
+        },
+        {
+          "id": "u125-l1-g4",
+          "prompt": "À cœur vaillant ___ d'impossible.",
+          "en": "Nothing is impossible to a willing heart.",
+          "answer": "rien",
+          "options": [
+            "rien",
+            "aucun",
+            "nul"
+          ],
+          "why": "u125-l1-n2"
+        },
+        {
+          "id": "u125-l1-g5",
+          "prompt": "La fortune sourit ___ audacieux.",
+          "en": "Fortune favours the bold.",
+          "answer": "aux",
+          "options": [
+            "aux",
+            "les",
+            "des"
+          ],
+          "why": "u125-l1-n2"
+        },
+        {
+          "id": "u125-l1-g6",
+          "prompt": "Tu n'as rien répondu ? Qui ne dit mot ___.",
+          "en": "You didn't say anything? Silence gives consent.",
+          "answer": "consent",
+          "options": [
+            "consent",
+            "consentent",
+            "consenti"
+          ],
+          "why": "u125-l1-n3"
+        },
+        {
+          "id": "u125-l1-g7",
+          "prompt": "Faute ___ grives, on mange des merles.",
+          "en": "Beggars can't be choosers.",
+          "answer": "de",
+          "options": [
+            "de",
+            "des",
+            "aux"
+          ],
+          "why": "u125-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u125-l1-v1",
+          "kind": "table",
+          "title": "Proverbs and their English cousins",
+          "head": [
+            "Proverbe",
+            "Sens",
+            "En anglais"
+          ],
+          "rows": [
+            [
+              "Qui ne dit mot consent.",
+              "ne pas protester, c'est accepter",
+              "Silence gives consent."
+            ],
+            [
+              "L'occasion fait le larron.",
+              "l'occasion pousse à mal faire",
+              "Opportunity makes the thief."
+            ],
+            [
+              "Faute de grives, on mange des merles.",
+              "on se contente de ce qu'on a",
+              "Beggars can't be choosers."
+            ],
+            [
+              "Loin des yeux, loin du cœur.",
+              "l'absence fait oublier",
+              "Out of sight, out of mind."
+            ],
+            [
+              "La parole est d'argent, mais le silence est d'or.",
+              "il vaut parfois mieux se taire",
+              "Speech is silver, silence is golden."
+            ],
+            [
+              "À bon chat, bon rat.",
+              "l'attaquant trouve à qui parler",
+              "You've met your match."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u125-l2",
+      "title": "Les expressions figées",
+      "goal": "Je peux comprendre des expressions figées qui conservent des mots anciens ou une histoire, et les employer dans le bon registre.",
+      "notes": [
+        {
+          "id": "u125-l2-n1",
+          "title": "Les mots fossiles",
+          "body": "Certaines expressions conservent, comme des **mots fossiles**, des mots disparus ou des sens oubliés. *Férir* (frapper) ne survit que dans **sans coup férir** (sans combattre, sans difficulté). *Coi* (tranquille, silencieux ; au féminin *coite*) vit dans **rester coi**. *La chère* désignait le visage, puis l'accueil : **faire bonne chère**, c'est bien manger. Le *vau*, c'est le val : aller **à vau-l'eau**, c'est suivre le courant, donc se dégrader. *Las* (fatigué) reste dans **de guerre lasse**.",
+          "examples": [
+            {
+              "fr": "L'armée est entrée dans la ville sans coup férir.",
+              "en": "The army entered the city without striking a blow."
+            },
+            {
+              "fr": "Devant tant d'arguments, il est resté coi.",
+              "en": "Faced with so many arguments, he was left speechless."
+            },
+            {
+              "fr": "De guerre lasse, elle a fini par accepter.",
+              "en": "Worn down, she finally gave in."
+            }
+          ]
+        },
+        {
+          "id": "u125-l2-n2",
+          "title": "Des expressions qui racontent une histoire",
+          "body": "Dans la fable de La Fontaine *Le Singe et le Chat*, le chat **tire les marrons du feu** en se brûlant les pattes, et le singe les mange ; aujourd'hui, l'expression désigne souvent, à l'inverse, celui qui profite de la situation. Artaban est un héros orgueilleux d'un roman du XVIIe siècle : on est **fier comme Artaban**. Crésus était un roi de Lydie fabuleusement riche. **Mettre à l'index** rappelle la liste des livres interdits par l'Église, de 1559 à 1966. Les calendes ouvraient le mois romain, mais n'existaient pas chez les Grecs : **renvoyer aux calendes grecques**, c'est remettre à jamais. Quant à la **Saint-Glinglin**, ce saint n'a jamais existé.",
+          "examples": [
+            {
+              "fr": "Dans la fable, le chat tire les marrons du feu, et le singe les mange.",
+              "en": "In the fable, the cat pulls the chestnuts out of the fire, and the monkey eats them."
+            },
+            {
+              "fr": "Depuis sa promotion, il est fier comme Artaban.",
+              "en": "Since his promotion, he's been as proud as a peacock."
+            },
+            {
+              "fr": "Le projet de piscine est renvoyé aux calendes grecques.",
+              "en": "The swimming-pool project has been put off indefinitely."
+            }
+          ]
+        },
+        {
+          "id": "u125-l2-n3",
+          "title": "Registre et emploi",
+          "body": "Ces expressions n'appartiennent pas toutes au même registre. *Sans coup férir* et *à son corps défendant* (malgré soi) sont soutenus ; *tenir la chandelle* (être le témoin gênant d'un couple), *passer l'arme à gauche* (mourir) ou *tirer le diable par la queue* (avoir du mal à joindre les deux bouts) sont familiers. À l'écrit soutenu, une expression figée bien choisie donne de la couleur ; trois d'affilée donnent un style chargé.",
+          "examples": [
+            {
+              "fr": "Ce soir-là, j'ai tenu la chandelle toute la soirée.",
+              "en": "That night, I was the third wheel all evening."
+            },
+            {
+              "fr": "Il tire le diable par la queue depuis qu'il a perdu son emploi.",
+              "en": "He's been struggling to make ends meet since he lost his job."
+            },
+            {
+              "fr": "Elle a accepté ce poste à son corps défendant.",
+              "en": "She took this job against her will."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u125-l2-w1",
+          "fr": "à la Saint-Glinglin",
+          "en": "never, till the cows come home"
+        },
+        {
+          "id": "u125-l2-w2",
+          "fr": "tomber dans le panneau",
+          "en": "to fall into the trap, to fall for it"
+        },
+        {
+          "id": "u125-l2-w3",
+          "fr": "tenir la chandelle",
+          "en": "to play gooseberry, to be the third wheel"
+        },
+        {
+          "id": "u125-l2-w4",
+          "fr": "battre la campagne",
+          "en": "to scour the countryside; to ramble, to be delirious"
+        },
+        {
+          "id": "u125-l2-w5",
+          "fr": "un travail de bénédictin",
+          "en": "painstaking work (like a monk's)"
+        },
+        {
+          "id": "u125-l2-w6",
+          "fr": "passer l'arme à gauche",
+          "en": "to kick the bucket, to die (familiar)"
+        },
+        {
+          "id": "u125-l2-w7",
+          "fr": "tirer les marrons du feu",
+          "en": "to reap the benefits; (originally) to do the dangerous work for someone else"
+        },
+        {
+          "id": "u125-l2-w8",
+          "fr": "sans coup férir",
+          "en": "without striking a blow, effortlessly"
+        },
+        {
+          "id": "u125-l2-w9",
+          "fr": "à son corps défendant",
+          "en": "against one's will, reluctantly"
+        },
+        {
+          "id": "u125-l2-w10",
+          "fr": "faire florès",
+          "en": "to be a great success, to be all the rage"
+        },
+        {
+          "id": "u125-l2-w11",
+          "fr": "tirer le diable par la queue",
+          "en": "to struggle to make ends meet"
+        },
+        {
+          "id": "u125-l2-w12",
+          "fr": "avoir pignon sur rue",
+          "en": "to be well established, to have a shop front"
+        },
+        {
+          "id": "u125-l2-w13",
+          "fr": "mettre à l'index",
+          "en": "to blacklist, to ban"
+        },
+        {
+          "id": "u125-l2-w14",
+          "fr": "fier comme Artaban",
+          "en": "as proud as a peacock"
+        },
+        {
+          "id": "u125-l2-w15",
+          "fr": "riche comme Crésus",
+          "en": "as rich as Croesus"
+        },
+        {
+          "id": "u125-l2-w16",
+          "fr": "sauter du coq à l'âne",
+          "en": "to jump from one subject to another"
+        },
+        {
+          "id": "u125-l2-w17",
+          "fr": "rester coi",
+          "en": "to be left speechless",
+          "tip": "Feminine: rester coite."
+        },
+        {
+          "id": "u125-l2-w18",
+          "fr": "renvoyer aux calendes grecques",
+          "en": "to put off indefinitely"
+        },
+        {
+          "id": "u125-l2-w19",
+          "fr": "chercher midi à quatorze heures",
+          "en": "to overcomplicate things"
+        },
+        {
+          "id": "u125-l2-w20",
+          "fr": "faire bonne chère",
+          "en": "to eat well, to have a good meal"
+        },
+        {
+          "id": "u125-l2-w21",
+          "fr": "aller à vau-l'eau",
+          "en": "to go to rack and ruin"
+        },
+        {
+          "id": "u125-l2-w22",
+          "fr": "de guerre lasse",
+          "en": "worn down, for want of anything better"
+        },
+        {
+          "id": "u125-l2-w23",
+          "fr": "être aux abois",
+          "en": "to be at bay, to be desperate"
+        },
+        {
+          "id": "u125-l2-w24",
+          "fr": "battre la chamade",
+          "en": "to beat wildly (heart)"
+        },
+        {
+          "id": "u125-l2-w25",
+          "fr": "le mot fossile",
+          "en": "fossil word (survives only in a set phrase)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u125-l2-s1",
+          "fr": "L'armée est entrée dans la ville sans coup férir.",
+          "en": "The army entered the city without striking a blow.",
+          "note": "u125-l2-n1"
+        },
+        {
+          "id": "u125-l2-s2",
+          "fr": "Devant tant d'arguments, il est resté coi.",
+          "en": "Faced with so many arguments, he was left speechless.",
+          "note": "u125-l2-n1"
+        },
+        {
+          "id": "u125-l2-s3",
+          "fr": "De guerre lasse, elle a fini par accepter.",
+          "en": "Worn down, she finally gave in.",
+          "note": "u125-l2-n1"
+        },
+        {
+          "id": "u125-l2-s4",
+          "fr": "Pour les fêtes, nous avons fait bonne chère chez Basile.",
+          "en": "Over the holidays, we ate very well at Basile's.",
+          "note": "u125-l2-n1"
+        },
+        {
+          "id": "u125-l2-s5",
+          "fr": "Depuis le départ du directeur, l'entreprise va à vau-l'eau.",
+          "en": "Since the director left, the company has been going to rack and ruin.",
+          "note": "u125-l2-n1"
+        },
+        {
+          "id": "u125-l2-s6",
+          "fr": "Dans la fable, le chat tire les marrons du feu, et le singe les mange.",
+          "en": "In the fable, the cat pulls the chestnuts out of the fire, and the monkey eats them.",
+          "note": "u125-l2-n2"
+        },
+        {
+          "id": "u125-l2-s7",
+          "fr": "Depuis sa promotion, il est fier comme Artaban.",
+          "en": "Since his promotion, he's been as proud as a peacock.",
+          "note": "u125-l2-n2"
+        },
+        {
+          "id": "u125-l2-s8",
+          "fr": "Le projet de piscine est renvoyé aux calendes grecques.",
+          "en": "The swimming-pool project has been put off indefinitely.",
+          "note": "u125-l2-n2"
+        },
+        {
+          "id": "u125-l2-s9",
+          "fr": "Il me rendra mon argent à la Saint-Glinglin !",
+          "en": "He'll pay me back when pigs fly!",
+          "note": "u125-l2-n2"
+        },
+        {
+          "id": "u125-l2-s10",
+          "fr": "Quand elle l'a vu entrer, son cœur a battu la chamade.",
+          "en": "When she saw him come in, her heart started pounding.",
+          "note": "u125-l2-n2"
+        },
+        {
+          "id": "u125-l2-s11",
+          "fr": "Ce soir-là, j'ai tenu la chandelle toute la soirée.",
+          "en": "That night, I was the third wheel all evening.",
+          "note": "u125-l2-n3"
+        },
+        {
+          "id": "u125-l2-s12",
+          "fr": "Il tire le diable par la queue depuis qu'il a perdu son emploi.",
+          "en": "He's been struggling to make ends meet since he lost his job.",
+          "note": "u125-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u125-l2-g1",
+          "prompt": "L'armée est entrée dans la ville sans coup ___.",
+          "en": "The army entered the city without striking a blow.",
+          "answer": "férir",
+          "options": [
+            "férir",
+            "féri",
+            "férit"
+          ],
+          "why": "u125-l2-n1"
+        },
+        {
+          "id": "u125-l2-g2",
+          "prompt": "Devant tant d'arguments, elle est restée ___.",
+          "en": "Faced with so many arguments, she was left speechless.",
+          "answer": "coite",
+          "options": [
+            "coite",
+            "coi",
+            "coites"
+          ],
+          "why": "u125-l2-n1"
+        },
+        {
+          "id": "u125-l2-g3",
+          "prompt": "De guerre ___, elle a fini par accepter.",
+          "en": "Worn down, she finally gave in.",
+          "answer": "lasse",
+          "options": [
+            "lasse",
+            "las",
+            "lassée"
+          ],
+          "why": "u125-l2-n1"
+        },
+        {
+          "id": "u125-l2-g4",
+          "prompt": "Le projet est renvoyé ___ calendes grecques.",
+          "en": "The project has been put off indefinitely.",
+          "answer": "aux",
+          "options": [
+            "aux",
+            "les",
+            "des"
+          ],
+          "why": "u125-l2-n2"
+        },
+        {
+          "id": "u125-l2-g5",
+          "prompt": "Il me rendra mon argent à la ___ !",
+          "en": "He'll pay me back when pigs fly!",
+          "answer": "Saint-Glinglin",
+          "options": [
+            "Saint-Glinglin",
+            "saint Glinglin",
+            "Sainte-Glinglin"
+          ],
+          "why": "u125-l2-n2"
+        },
+        {
+          "id": "u125-l2-g6",
+          "prompt": "Quand elle l'a vu entrer, son cœur a battu la ___.",
+          "en": "When she saw him come in, her heart started pounding.",
+          "answer": "chamade",
+          "options": [
+            "chamade",
+            "chamades",
+            "chamadé"
+          ],
+          "why": "u125-l2-n2"
+        },
+        {
+          "id": "u125-l2-g7",
+          "prompt": "Il tire le diable par ___ queue depuis qu'il a perdu son emploi.",
+          "en": "He's been struggling to make ends meet since he lost his job.",
+          "answer": "la",
+          "options": [
+            "la",
+            "le",
+            "les"
+          ],
+          "why": "u125-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u125-l2-v1",
+          "kind": "table",
+          "title": "Fossil words",
+          "caption": "Old words that survive only inside a set phrase.",
+          "head": [
+            "Expression",
+            "Mot ancien",
+            "Sens ancien"
+          ],
+          "rows": [
+            [
+              "sans coup férir",
+              "férir",
+              "frapper"
+            ],
+            [
+              "rester coi",
+              "coi, coite",
+              "tranquille, silencieux"
+            ],
+            [
+              "faire bonne chère",
+              "la chère",
+              "le visage, puis l'accueil"
+            ],
+            [
+              "aller à vau-l'eau",
+              "le vau",
+              "le val : suivre le courant"
+            ],
+            [
+              "de guerre lasse",
+              "las, lasse",
+              "fatigué"
+            ],
+            [
+              "avoir pignon sur rue",
+              "le pignon",
+              "le haut du mur d'une maison, côté rue"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u125-l3",
+      "title": "Les allusions culturelles",
+      "goal": "Je peux reconnaître et employer des allusions à la Bible, à la mythologie et à l'histoire de France.",
+      "notes": [
+        {
+          "id": "u125-l3-n1",
+          "title": "Allusions bibliques et antiques",
+          "body": "Le français puise sans cesse dans la Bible et la mythologie. Un **jugement de Salomon** tranche un conflit avec sagesse (le roi proposait de couper l'enfant en deux pour trouver la vraie mère). **S'en laver les mains**, comme Ponce Pilate, c'est refuser toute responsabilité. **Le tonneau des Danaïdes**, que ces filles du mythe devaient remplir alors qu'il était percé, désigne une tâche sans fin. Alexandre le Grand, plutôt que de défaire le **nœud gordien**, le trancha d'un coup d'épée. **Le fil d'Ariane** permit à Thésée de sortir du labyrinthe, et quiconque croisait le regard de Méduse restait pétrifié : on est **médusé**.",
+          "examples": [
+            {
+              "fr": "Pour régler le conflit, le maire a rendu un véritable jugement de Salomon.",
+              "en": "To settle the dispute, the mayor delivered a true judgement of Solomon."
+            },
+            {
+              "fr": "Réformer cette administration, c'est remplir le tonneau des Danaïdes.",
+              "en": "Reforming this administration is a never-ending task."
+            },
+            {
+              "fr": "Plutôt que de négocier sans fin, elle a tranché le nœud gordien.",
+              "en": "Rather than negotiate endlessly, she cut the Gordian knot."
+            }
+          ]
+        },
+        {
+          "id": "u125-l3-n2",
+          "title": "Allusions à l'histoire de France",
+          "body": "L'histoire nationale a laissé ses formules. *Souviens-toi du vase de Soissons !* rappelle la vengeance de Clovis, en 486. Après la défaite de Pavie, en 1525, François Ier aurait écrit : *Tout est perdu, fors l'honneur* (fors = sauf). *Paris vaut bien une messe*, qu'on prête à Henri IV lorsqu'il se convertit au catholicisme en 1593, sert à justifier un compromis. Un **coup de Jarnac**, d'après un duel de 1547, est un coup inattendu et décisif ; une **Bérézina**, d'après la retraite de Russie en 1812, une déroute.",
+          "examples": [
+            {
+              "fr": "Souviens-toi du vase de Soissons !",
+              "en": "Remember the vase of Soissons!"
+            },
+            {
+              "fr": "Pour notre équipe, ce match a été une vraie Bérézina.",
+              "en": "For our team, this match was a complete rout."
+            },
+            {
+              "fr": "Il a tout perdu, fors l'honneur.",
+              "en": "He lost everything but his honour."
+            }
+          ]
+        },
+        {
+          "id": "u125-l3-n3",
+          "title": "Faire et comprendre une allusion",
+          "body": "L'allusion suppose un **référent culturel** commun : on la glisse sans l'expliquer, et elle crée une complicité avec ceux qui la saisissent. Avec le temps, elle s'use et devient un mot ordinaire (*une bérézina*, *une odyssée*). Attention aux contresens : le coup de Jarnac était parfaitement régulier, même si l'expression évoque aujourd'hui un coup déloyal ; et la plupart des « mots historiques » ont été inventés ou arrangés après coup.",
+          "examples": [
+            {
+              "fr": "Pour lui, un poste de ministre valait bien une messe.",
+              "en": "For him, a ministerial post was well worth a compromise."
+            },
+            {
+              "fr": "Le coup de Jarnac était parfaitement régulier.",
+              "en": "Jarnac's blow was perfectly legal."
+            },
+            {
+              "fr": "Le journaliste a glissé une allusion que seuls les initiés ont comprise.",
+              "en": "The journalist slipped in an allusion that only insiders understood."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u125-l3-w1",
+          "fr": "le jugement de Salomon",
+          "en": "judgement of Solomon, wise and fair ruling"
+        },
+        {
+          "id": "u125-l3-w2",
+          "fr": "s'en laver les mains",
+          "en": "to wash one's hands of it"
+        },
+        {
+          "id": "u125-l3-w3",
+          "fr": "le baiser de Judas",
+          "en": "Judas kiss, betrayal disguised as friendship"
+        },
+        {
+          "id": "u125-l3-w4",
+          "fr": "rendre à César ce qui est à César",
+          "en": "to render unto Caesar what is Caesar's, to give credit where it's due"
+        },
+        {
+          "id": "u125-l3-w5",
+          "fr": "le veau d'or",
+          "en": "the golden calf (money worshipped as a god)"
+        },
+        {
+          "id": "u125-l3-w6",
+          "fr": "la tour de Babel",
+          "en": "the Tower of Babel; confusion of languages"
+        },
+        {
+          "id": "u125-l3-w7",
+          "fr": "le tonneau des Danaïdes",
+          "en": "a never-ending task, a bottomless pit"
+        },
+        {
+          "id": "u125-l3-w8",
+          "fr": "le nœud gordien",
+          "en": "the Gordian knot"
+        },
+        {
+          "id": "u125-l3-w9",
+          "fr": "le fil d'Ariane",
+          "en": "Ariadne's thread, guiding thread"
+        },
+        {
+          "id": "u125-l3-w10",
+          "fr": "le chant des sirènes",
+          "en": "siren song, irresistible temptation"
+        },
+        {
+          "id": "u125-l3-w11",
+          "fr": "être médusé(e)",
+          "en": "to be dumbfounded, to be stunned"
+        },
+        {
+          "id": "u125-l3-w12",
+          "fr": "un travail d'Hercule",
+          "en": "a Herculean task"
+        },
+        {
+          "id": "u125-l3-w13",
+          "fr": "l'odyssée",
+          "en": "odyssey, long eventful journey"
+        },
+        {
+          "id": "u125-l3-w14",
+          "fr": "malheur aux vaincus",
+          "en": "woe to the vanquished"
+        },
+        {
+          "id": "u125-l3-w15",
+          "fr": "le vase de Soissons",
+          "en": "the vase of Soissons (Clovis's revenge, 486)"
+        },
+        {
+          "id": "u125-l3-w16",
+          "fr": "tout est perdu, fors l'honneur",
+          "en": "all is lost save honour"
+        },
+        {
+          "id": "u125-l3-w17",
+          "fr": "la Saint-Barthélemy",
+          "en": "the St Bartholomew's Day massacre (1572); a massacre"
+        },
+        {
+          "id": "u125-l3-w18",
+          "fr": "Paris vaut bien une messe",
+          "en": "Paris is well worth a Mass (a compromise worth making)"
+        },
+        {
+          "id": "u125-l3-w19",
+          "fr": "la poule au pot",
+          "en": "chicken in the pot (Henri IV's wish for every peasant)"
+        },
+        {
+          "id": "u125-l3-w20",
+          "fr": "ralliez-vous à mon panache blanc",
+          "en": "rally to my white plume (Henri IV)"
+        },
+        {
+          "id": "u125-l3-w21",
+          "fr": "le coup de Jarnac",
+          "en": "unexpected decisive blow; (now) stab in the back"
+        },
+        {
+          "id": "u125-l3-w22",
+          "fr": "après nous le déluge",
+          "en": "after us, the flood (who cares what happens next)"
+        },
+        {
+          "id": "u125-l3-w23",
+          "fr": "c'est la Bérézina",
+          "en": "it's a total rout, a complete disaster"
+        },
+        {
+          "id": "u125-l3-w24",
+          "fr": "Waterloo, morne plaine",
+          "en": "\"Waterloo, bleak plain\" (Hugo's line on defeat)"
+        },
+        {
+          "id": "u125-l3-w25",
+          "fr": "le référent culturel",
+          "en": "cultural reference point"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u125-l3-s1",
+          "fr": "Pour régler le conflit, le maire a rendu un véritable jugement de Salomon.",
+          "en": "To settle the dispute, the mayor delivered a true judgement of Solomon.",
+          "note": "u125-l3-n1"
+        },
+        {
+          "id": "u125-l3-s2",
+          "fr": "Le ministre s'en lave les mains : selon lui, ce n'est pas son affaire.",
+          "en": "The minister washes his hands of it: according to him, it's not his business.",
+          "note": "u125-l3-n1"
+        },
+        {
+          "id": "u125-l3-s3",
+          "fr": "Réformer cette administration, c'est remplir le tonneau des Danaïdes.",
+          "en": "Reforming this administration is a never-ending task.",
+          "note": "u125-l3-n1"
+        },
+        {
+          "id": "u125-l3-s4",
+          "fr": "Plutôt que de négocier sans fin, elle a tranché le nœud gordien.",
+          "en": "Rather than negotiate endlessly, she cut the Gordian knot.",
+          "note": "u125-l3-n1"
+        },
+        {
+          "id": "u125-l3-s5",
+          "fr": "Sans le fil d'Ariane de ses notes, il se serait perdu dans son exposé.",
+          "en": "Without his notes to guide him, he would have got lost in his talk.",
+          "note": "u125-l3-n1"
+        },
+        {
+          "id": "u125-l3-s6",
+          "fr": "Toute l'assistance est restée médusée.",
+          "en": "The whole audience was dumbfounded.",
+          "note": "u125-l3-n1"
+        },
+        {
+          "id": "u125-l3-s7",
+          "fr": "Souviens-toi du vase de Soissons !",
+          "en": "Remember the vase of Soissons!",
+          "note": "u125-l3-n2"
+        },
+        {
+          "id": "u125-l3-s8",
+          "fr": "Pour notre équipe, ce match a été une vraie Bérézina.",
+          "en": "For our team, this match was a complete rout.",
+          "note": "u125-l3-n2"
+        },
+        {
+          "id": "u125-l3-s9",
+          "fr": "On prête à Henri IV la formule Paris vaut bien une messe.",
+          "en": "The phrase Paris is well worth a Mass is attributed to Henri IV.",
+          "note": "u125-l3-n2"
+        },
+        {
+          "id": "u125-l3-s10",
+          "fr": "Ce coup de Jarnac a surpris tout le monde.",
+          "en": "That unexpected blow took everyone by surprise.",
+          "note": "u125-l3-n2"
+        },
+        {
+          "id": "u125-l3-s11",
+          "fr": "Il a tout perdu, fors l'honneur.",
+          "en": "He lost everything but his honour.",
+          "note": "u125-l3-n2"
+        },
+        {
+          "id": "u125-l3-s12",
+          "fr": "Le journaliste a glissé une allusion que seuls les initiés ont comprise.",
+          "en": "The journalist slipped in an allusion that only insiders understood.",
+          "note": "u125-l3-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u125-l3-g1",
+          "prompt": "Le ministre s'en ___ les mains.",
+          "en": "The minister washes his hands of it.",
+          "answer": "lave",
+          "options": [
+            "lave",
+            "lavent",
+            "lavé"
+          ],
+          "why": "u125-l3-n1"
+        },
+        {
+          "id": "u125-l3-g2",
+          "prompt": "Toute l'assistance est restée ___.",
+          "en": "The whole audience was dumbfounded.",
+          "answer": "médusée",
+          "options": [
+            "médusée",
+            "médusé",
+            "médusées"
+          ],
+          "why": "u125-l3-n1"
+        },
+        {
+          "id": "u125-l3-g3",
+          "prompt": "Plutôt que de négocier sans fin, elle a ___ le nœud gordien.",
+          "en": "Rather than negotiate endlessly, she cut the Gordian knot.",
+          "answer": "tranché",
+          "options": [
+            "tranché",
+            "tranchée",
+            "trancher"
+          ],
+          "why": "u125-l3-n1"
+        },
+        {
+          "id": "u125-l3-g4",
+          "prompt": "Henri IV aurait dit que Paris ___ bien une messe.",
+          "en": "Henri IV is supposed to have said that Paris was well worth a Mass.",
+          "answer": "valait",
+          "options": [
+            "valait",
+            "valoir",
+            "valu"
+          ],
+          "why": "u125-l3-n2"
+        },
+        {
+          "id": "u125-l3-g5",
+          "prompt": "Pour notre équipe, ce match a été une vraie ___.",
+          "en": "For our team, this match was a complete rout.",
+          "answer": "Bérézina",
+          "options": [
+            "Bérézina",
+            "Bérézinas",
+            "Bérézine"
+          ],
+          "why": "u125-l3-n2"
+        },
+        {
+          "id": "u125-l3-g6",
+          "prompt": "Il a tout perdu, ___ l'honneur.",
+          "en": "He lost everything but his honour.",
+          "answer": "fors",
+          "options": [
+            "fors",
+            "fort",
+            "for"
+          ],
+          "why": "u125-l3-n2"
+        },
+        {
+          "id": "u125-l3-g7",
+          "prompt": "Le journaliste a glissé une allusion que seuls les initiés ont ___.",
+          "en": "The journalist slipped in an allusion that only insiders understood.",
+          "answer": "comprise",
+          "options": [
+            "comprise",
+            "compris",
+            "comprises"
+          ],
+          "why": "u125-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u125-l3-v1",
+          "kind": "timeline",
+          "title": "History in a phrase",
+          "points": [
+            {
+              "label": "390 av. J.-C.",
+              "fr": "Le chef gaulois Brennus prend Rome : « Malheur aux vaincus ! »",
+              "en": "The Gaulish chief Brennus takes Rome: \"Woe to the vanquished!\""
+            },
+            {
+              "label": "486",
+              "fr": "Clovis et le vase de Soissons.",
+              "en": "Clovis and the vase of Soissons."
+            },
+            {
+              "label": "1525",
+              "fr": "Défaite de Pavie : « Tout est perdu, fors l'honneur. »",
+              "en": "Defeat at Pavia: \"All is lost save honour.\""
+            },
+            {
+              "label": "1547",
+              "fr": "Le duel de Jarnac.",
+              "en": "The Jarnac duel."
+            },
+            {
+              "label": "1572",
+              "fr": "Massacre de la Saint-Barthélemy.",
+              "en": "St Bartholomew's Day massacre."
+            },
+            {
+              "label": "1593",
+              "fr": "Henri IV se convertit : « Paris vaut bien une messe. »",
+              "en": "Henri IV converts: \"Paris is well worth a Mass.\""
+            },
+            {
+              "label": "1812",
+              "fr": "Passage de la Bérézina, pendant la retraite de Russie.",
+              "en": "Crossing of the Berezina, during the retreat from Russia."
+            },
+            {
+              "label": "1815",
+              "fr": "Waterloo, que Hugo appellera « morne plaine ».",
+              "en": "Waterloo, which Hugo would call a \"bleak plain\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u125-l4",
+      "title": "Les allusions littéraires",
+      "goal": "Je peux comprendre et employer les mots nés de personnages et d'auteurs célèbres.",
+      "notes": [
+        {
+          "id": "u125-l4-n1",
+          "title": "L'antonomase : quand un nom propre devient commun",
+          "body": "L'**antonomase** fait d'un nom propre un nom commun : on écrit alors une minuscule. Molière en a fourni plusieurs : **un tartuffe** (un hypocrite), **un harpagon** (un avare), **un amphitryon** (celui qui reçoit à dîner, d'après le vers *Le véritable Amphitryon / Est l'Amphitryon où l'on dîne*), et même **un sosie**, du nom du valet d'Amphitryon dont le dieu Mercure prend l'apparence. **Un don juan** est un séducteur, d'après le personnage espagnol repris par Molière.",
+          "examples": [
+            {
+              "fr": "Ce faux dévot est un vrai tartuffe.",
+              "en": "That sanctimonious man is a real hypocrite."
+            },
+            {
+              "fr": "Notre amphitryon avait préparé un dîner somptueux.",
+              "en": "Our host had prepared a sumptuous dinner."
+            },
+            {
+              "fr": "C'est fou, on dirait ton sosie !",
+              "en": "That's crazy, he looks just like you!"
+            }
+          ]
+        },
+        {
+          "id": "u125-l4-n2",
+          "title": "Des adjectifs tirés des auteurs",
+          "body": "Certains auteurs ont donné des adjectifs. Est **rabelaisien** ce qui est truculent et aime la bonne chère ; un repas **pantagruélique** ou **gargantuesque** est énorme, comme ceux des géants de Rabelais. Un dilemme **cornélien** oppose le devoir et la passion, comme dans *Le Cid* (1637). Une situation **kafkaïenne** est absurde et oppressante, comme chez Kafka ; une situation **ubuesque** est grotesque et cruelle, d'après *Ubu roi* d'Alfred Jarry (1896).",
+          "examples": [
+            {
+              "fr": "Un repas pantagruélique nous attendait.",
+              "en": "A gargantuan meal awaited us."
+            },
+            {
+              "fr": "Choisir entre son travail et sa famille : un vrai dilemme cornélien.",
+              "en": "Choosing between your job and your family: a real Cornelian dilemma."
+            },
+            {
+              "fr": "Pour obtenir ce papier, il faut une autorisation qu'on obtient avec ce papier : c'est kafkaïen !",
+              "en": "To get this document you need a permit that you get with this document: it's Kafkaesque!"
+            }
+          ]
+        },
+        {
+          "id": "u125-l4-n3",
+          "title": "Des personnages devenus des types",
+          "body": "**Un gavroche** est un gamin de Paris débrouillard et frondeur, comme dans *Les Misérables* (1862) ; **une cosette**, une enfant maltraitée. **Un tartarin**, d'après le héros d'Alphonse Daudet, est un vantard ; **un matamore**, un faux brave. Le bovarysme, d'après *Madame Bovary* (1857), c'est l'habitude de se rêver une autre vie. Le **chauvinisme** doit son nom à Nicolas Chauvin, soldat de l'Empire sans doute légendaire, patriote jusqu'à l'aveuglement. Le **marivaudage**, d'après Marivaux, est un badinage amoureux raffiné. La mythologie et l'histoire en ajoutent d'autres : **une égérie** (une inspiratrice), **un cerbère** (un gardien intraitable), **un séide** (un partisan fanatique, d'après une tragédie de Voltaire).",
+          "examples": [
+            {
+              "fr": "Ce petit gavroche connaît toutes les rues du quartier.",
+              "en": "That little street urchin knows every street in the neighbourhood."
+            },
+            {
+              "fr": "Avec ses histoires de chasse au lion, c'est un vrai tartarin.",
+              "en": "With his lion-hunting stories, he's a real braggart."
+            },
+            {
+              "fr": "Le bovarysme, c'est se rêver une autre vie.",
+              "en": "Bovarysm is dreaming of another life."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u125-l4-w1",
+          "fr": "l'antonomase",
+          "en": "antonomasia (a proper name used as a common noun)"
+        },
+        {
+          "id": "u125-l4-w2",
+          "fr": "un tartuffe",
+          "en": "hypocrite (from Molière's Tartuffe)"
+        },
+        {
+          "id": "u125-l4-w3",
+          "fr": "un harpagon",
+          "en": "miser (from Molière's L'Avare)"
+        },
+        {
+          "id": "u125-l4-w4",
+          "fr": "un don juan",
+          "en": "womaniser, Don Juan"
+        },
+        {
+          "id": "u125-l4-w5",
+          "fr": "un amphitryon",
+          "en": "host (who gives a dinner)"
+        },
+        {
+          "id": "u125-l4-w6",
+          "fr": "un sosie",
+          "en": "double, lookalike"
+        },
+        {
+          "id": "u125-l4-w7",
+          "fr": "rabelaisien(ne)",
+          "en": "Rabelaisian, bawdy and larger than life"
+        },
+        {
+          "id": "u125-l4-w8",
+          "fr": "pantagruélique",
+          "en": "gargantuan, enormous (meal)"
+        },
+        {
+          "id": "u125-l4-w9",
+          "fr": "gargantuesque",
+          "en": "gargantuan"
+        },
+        {
+          "id": "u125-l4-w10",
+          "fr": "cornélien(ne)",
+          "en": "Cornelian (torn between duty and passion)"
+        },
+        {
+          "id": "u125-l4-w11",
+          "fr": "kafkaïen(ne)",
+          "en": "Kafkaesque"
+        },
+        {
+          "id": "u125-l4-w12",
+          "fr": "ubuesque",
+          "en": "grotesque and absurd (from Ubu roi)"
+        },
+        {
+          "id": "u125-l4-w13",
+          "fr": "un gavroche",
+          "en": "Parisian street urchin, cheeky kid"
+        },
+        {
+          "id": "u125-l4-w14",
+          "fr": "une cosette",
+          "en": "mistreated little girl"
+        },
+        {
+          "id": "u125-l4-w15",
+          "fr": "un tartarin",
+          "en": "braggart, show-off"
+        },
+        {
+          "id": "u125-l4-w16",
+          "fr": "un matamore",
+          "en": "braggart who pretends to be brave"
+        },
+        {
+          "id": "u125-l4-w17",
+          "fr": "le donquichottisme",
+          "en": "quixotism, tilting at windmills"
+        },
+        {
+          "id": "u125-l4-w18",
+          "fr": "un pygmalion",
+          "en": "Pygmalion, mentor who shapes someone"
+        },
+        {
+          "id": "u125-l4-w19",
+          "fr": "un lovelace",
+          "en": "seducer, rake"
+        },
+        {
+          "id": "u125-l4-w20",
+          "fr": "le chauvinisme",
+          "en": "chauvinism, blind patriotism"
+        },
+        {
+          "id": "u125-l4-w21",
+          "fr": "une égérie",
+          "en": "muse, inspiration (woman who inspires)"
+        },
+        {
+          "id": "u125-l4-w22",
+          "fr": "un séide",
+          "en": "fanatical henchman, blind follower"
+        },
+        {
+          "id": "u125-l4-w23",
+          "fr": "un cerbère",
+          "en": "fierce gatekeeper"
+        },
+        {
+          "id": "u125-l4-w24",
+          "fr": "un dédale",
+          "en": "maze, labyrinth"
+        },
+        {
+          "id": "u125-l4-w25",
+          "fr": "le marivaudage",
+          "en": "refined, playful flirtation (after Marivaux)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u125-l4-s1",
+          "fr": "Ce faux dévot est un vrai tartuffe.",
+          "en": "That sanctimonious man is a real hypocrite.",
+          "note": "u125-l4-n1"
+        },
+        {
+          "id": "u125-l4-s2",
+          "fr": "Notre amphitryon avait préparé un dîner somptueux.",
+          "en": "Our host had prepared a sumptuous dinner.",
+          "note": "u125-l4-n1"
+        },
+        {
+          "id": "u125-l4-s3",
+          "fr": "C'est fou, on dirait ton sosie !",
+          "en": "That's crazy, he looks just like you!",
+          "note": "u125-l4-n1"
+        },
+        {
+          "id": "u125-l4-s4",
+          "fr": "Un repas pantagruélique nous attendait.",
+          "en": "A gargantuan meal awaited us.",
+          "note": "u125-l4-n2"
+        },
+        {
+          "id": "u125-l4-s5",
+          "fr": "Choisir entre son travail et sa famille : un vrai dilemme cornélien.",
+          "en": "Choosing between your job and your family: a real Cornelian dilemma.",
+          "note": "u125-l4-n2"
+        },
+        {
+          "id": "u125-l4-s6",
+          "fr": "Pour obtenir ce papier, il faut une autorisation qu'on obtient avec ce papier : c'est kafkaïen !",
+          "en": "To get this document you need a permit that you get with this document: it's Kafkaesque!",
+          "note": "u125-l4-n2"
+        },
+        {
+          "id": "u125-l4-s7",
+          "fr": "La situation est devenue ubuesque : personne ne sait plus qui décide.",
+          "en": "The situation has become absurd: nobody knows who's in charge any more.",
+          "note": "u125-l4-n2"
+        },
+        {
+          "id": "u125-l4-s8",
+          "fr": "Ce petit gavroche connaît toutes les rues du quartier.",
+          "en": "That little street urchin knows every street in the neighbourhood.",
+          "note": "u125-l4-n3"
+        },
+        {
+          "id": "u125-l4-s9",
+          "fr": "Avec ses histoires de chasse au lion, c'est un vrai tartarin.",
+          "en": "With his lion-hunting stories, he's a real braggart.",
+          "note": "u125-l4-n3"
+        },
+        {
+          "id": "u125-l4-s10",
+          "fr": "Son chauvinisme l'empêche d'admirer les équipes étrangères.",
+          "en": "His chauvinism stops him admiring foreign teams.",
+          "note": "u125-l4-n3"
+        },
+        {
+          "id": "u125-l4-s11",
+          "fr": "Le gardien, un vrai cerbère, ne laisse entrer personne.",
+          "en": "The caretaker, a real Cerberus, won't let anyone in.",
+          "note": "u125-l4-n3"
+        },
+        {
+          "id": "u125-l4-s12",
+          "fr": "Leurs échanges pleins d'esprit relèvent du marivaudage.",
+          "en": "Their witty exchanges are a kind of playful flirtation.",
+          "note": "u125-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u125-l4-g1",
+          "prompt": "Notre ___ avait préparé un dîner somptueux.",
+          "en": "Our host had prepared a sumptuous dinner.",
+          "answer": "amphitryon",
+          "options": [
+            "amphitryon",
+            "amphitryonne",
+            "amphitryons"
+          ],
+          "why": "u125-l4-n1"
+        },
+        {
+          "id": "u125-l4-g2",
+          "prompt": "Un repas ___ nous attendait.",
+          "en": "A gargantuan meal awaited us.",
+          "answer": "pantagruélique",
+          "options": [
+            "pantagruélique",
+            "pantagruéliques",
+            "Pantagruel"
+          ],
+          "why": "u125-l4-n2"
+        },
+        {
+          "id": "u125-l4-g3",
+          "prompt": "Choisir entre son travail et sa famille : un vrai dilemme ___.",
+          "en": "Choosing between your job and your family: a real Cornelian dilemma.",
+          "answer": "cornélien",
+          "options": [
+            "cornélien",
+            "cornélienne",
+            "Corneille"
+          ],
+          "why": "u125-l4-n2"
+        },
+        {
+          "id": "u125-l4-g4",
+          "prompt": "La situation est devenue ___ : personne ne sait plus qui décide.",
+          "en": "The situation has become absurd: nobody knows who's in charge any more.",
+          "answer": "ubuesque",
+          "options": [
+            "ubuesque",
+            "ubuesques",
+            "Ubu"
+          ],
+          "why": "u125-l4-n2"
+        },
+        {
+          "id": "u125-l4-g5",
+          "prompt": "Avec ses histoires de chasse au lion, c'est un vrai ___.",
+          "en": "With his lion-hunting stories, he's a real braggart.",
+          "answer": "tartarin",
+          "options": [
+            "tartarin",
+            "tartarins",
+            "tartarine"
+          ],
+          "why": "u125-l4-n3"
+        },
+        {
+          "id": "u125-l4-g6",
+          "prompt": "Leurs échanges pleins d'esprit relèvent ___ marivaudage.",
+          "en": "Their witty exchanges are a kind of playful flirtation.",
+          "answer": "du",
+          "options": [
+            "du",
+            "de",
+            "au"
+          ],
+          "why": "u125-l4-n3"
+        },
+        {
+          "id": "u125-l4-g7",
+          "prompt": "Le gardien, un vrai ___, ne laisse entrer personne.",
+          "en": "The caretaker, a real Cerberus, won't let anyone in.",
+          "answer": "cerbère",
+          "options": [
+            "cerbère",
+            "cerbères"
+          ],
+          "why": "u125-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u125-l4-v1",
+          "kind": "table",
+          "title": "From character to common word",
+          "head": [
+            "Mot",
+            "Origine",
+            "Sens"
+          ],
+          "rows": [
+            [
+              "un tartuffe",
+              "Molière, Le Tartuffe (1664-1669)",
+              "un hypocrite"
+            ],
+            [
+              "un harpagon",
+              "Molière, L'Avare (1668)",
+              "un avare"
+            ],
+            [
+              "un amphitryon",
+              "Molière, Amphitryon (1668)",
+              "un hôte qui offre à dîner"
+            ],
+            [
+              "un gavroche",
+              "Hugo, Les Misérables (1862)",
+              "un gamin de Paris débrouillard"
+            ],
+            [
+              "le bovarysme",
+              "Flaubert, Madame Bovary (1857)",
+              "le rêve d'une autre vie"
+            ],
+            [
+              "ubuesque",
+              "Jarry, Ubu roi (1896)",
+              "grotesque et absurde"
+            ],
+            [
+              "le marivaudage",
+              "Marivaux (XVIIIe siècle)",
+              "un badinage amoureux raffiné"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u125-l5",
+      "title": "Mignonne, allons voir si la rose",
+      "goal": "Je peux lire l'ode de Ronsard, comprendre sa langue du XVIe siècle et expliquer son thème du carpe diem.",
+      "notes": [
+        {
+          "id": "u125-l5-n1",
+          "title": "La langue de Ronsard",
+          "body": "Le texte est donné en orthographe modernisée, mais la langue reste celle du XVIe siècle. **Déclore**, c'est ouvrir ; **la vesprée**, le soir ; *las !*, hélas ; *dessus* s'emploie comme préposition (*dessus la place* = sur le sol) ; *choir*, tomber ; *jusques*, jusque ; **fleuronner**, fleurir ; **en peu d'espace**, en peu de temps. Notez aussi *avait déclose / Sa robe* : à l'époque, le participe pouvait s'accorder avec un complément placé après lui.",
+          "examples": [
+            {
+              "fr": "Qui ce matin avait déclose / Sa robe de pourpre au soleil",
+              "en": "Which this morning had unfolded / Her crimson gown to the sun"
+            },
+            {
+              "fr": "Las ! voyez comme en peu d'espace",
+              "en": "Alas! See how in so short a time"
+            },
+            {
+              "fr": "Que du matin jusques au soir !",
+              "en": "Only from morning until evening!"
+            }
+          ]
+        },
+        {
+          "id": "u125-l5-n2",
+          "title": "Le carpe diem",
+          "body": "Le poème reprend un **topos** antique, le **carpe diem** (« cueille le jour ») du poète latin Horace : la beauté passe, il faut profiter de la jeunesse. L'ode avance en trois temps : la rose éclose le matin, la rose flétrie le soir, puis la leçon adressée à la jeune femme. Au centre, une apostrophe accuse la Nature, *marâtre* qui détruit si vite ce qu'elle a créé. La comparaison entre la femme et la fleur parcourt tout le texte.",
+          "examples": [
+            {
+              "fr": "Cueillez, cueillez votre jeunesse",
+              "en": "Gather, gather your youth"
+            },
+            {
+              "fr": "Ô vraiment marâtre Nature",
+              "en": "O Nature, truly a cruel stepmother"
+            },
+            {
+              "fr": "Comme à cette fleur la vieillesse / Fera ternir votre beauté.",
+              "en": "As with this flower, old age / Will make your beauty fade."
+            }
+          ]
+        },
+        {
+          "id": "u125-l5-n3",
+          "title": "Une ode en sizains d'octosyllabes",
+          "body": "L'ode compte trois strophes de six vers (des sizains) en octosyllabes, rimés AAB CCB. Les rimes **féminines**, terminées par un *e* muet (*rose / déclose*), alternent avec les rimes **masculines** (*soleil / pareil*) : Ronsard a contribué à imposer cette alternance. Pour compter les syllabes, le *e* muet s'élide devant une voyelle et ne compte pas en fin de vers.",
+          "examples": [
+            {
+              "fr": "Mi / gnon / n(e) al / lons / voir / si / la / ro(se) : huit syllabes.",
+              "en": "Mi / gnon / n(e) al / lons / voir / si / la / ro(se): eight syllables."
+            },
+            {
+              "fr": "Rose et déclose forment une rime féminine.",
+              "en": "Rose and déclose make a feminine rhyme."
+            },
+            {
+              "fr": "Soleil et pareil forment une rime masculine.",
+              "en": "Soleil and pareil make a masculine rhyme."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u125-l5-w1",
+          "fr": "déclore",
+          "en": "to open, to unfold (old)"
+        },
+        {
+          "id": "u125-l5-w2",
+          "fr": "la vesprée",
+          "en": "evening (old)"
+        },
+        {
+          "id": "u125-l5-w3",
+          "fr": "pourpré(e)",
+          "en": "crimson, purple"
+        },
+        {
+          "id": "u125-l5-w4",
+          "fr": "le teint",
+          "en": "complexion"
+        },
+        {
+          "id": "u125-l5-w5",
+          "fr": "fleuronner",
+          "en": "to blossom (old)"
+        },
+        {
+          "id": "u125-l5-w6",
+          "fr": "ternir",
+          "en": "to tarnish, to dull, to make fade"
+        },
+        {
+          "id": "u125-l5-w7",
+          "fr": "en peu d'espace",
+          "en": "in a short time (old)"
+        },
+        {
+          "id": "u125-l5-w8",
+          "fr": "la Pléiade",
+          "en": "the Pléiade (group of Renaissance poets)"
+        },
+        {
+          "id": "u125-l5-w9",
+          "fr": "l'ode",
+          "en": "ode",
+          "tip": "Feminine: une ode."
+        },
+        {
+          "id": "u125-l5-w10",
+          "fr": "le carpe diem",
+          "en": "carpe diem, seize the day"
+        },
+        {
+          "id": "u125-l5-w11",
+          "fr": "le topos",
+          "en": "literary commonplace, topos",
+          "tip": "Plural: des topoï."
+        },
+        {
+          "id": "u125-l5-w12",
+          "fr": "la fugacité",
+          "en": "fleetingness, transience"
+        },
+        {
+          "id": "u125-l5-w13",
+          "fr": "le pétale",
+          "en": "petal",
+          "tip": "Masculine: un pétale."
+        },
+        {
+          "id": "u125-l5-w14",
+          "fr": "l'éclosion",
+          "en": "blossoming, opening (of a flower)"
+        },
+        {
+          "id": "u125-l5-w15",
+          "fr": "vermeil(le)",
+          "en": "bright red, ruby"
+        },
+        {
+          "id": "u125-l5-w16",
+          "fr": "se faner",
+          "en": "to wilt, to fade"
+        },
+        {
+          "id": "u125-l5-w17",
+          "fr": "se flétrir",
+          "en": "to wither"
+        },
+        {
+          "id": "u125-l5-w18",
+          "fr": "la jouvence",
+          "en": "youth (literary); la fontaine de Jouvence = the fountain of youth"
+        },
+        {
+          "id": "u125-l5-w19",
+          "fr": "le memento mori",
+          "en": "memento mori, reminder of death"
+        },
+        {
+          "id": "u125-l5-w20",
+          "fr": "le prince des poètes",
+          "en": "the prince of poets (Ronsard's title)"
+        },
+        {
+          "id": "u125-l5-w21",
+          "fr": "la rime féminine",
+          "en": "feminine rhyme (ending in a mute e)"
+        },
+        {
+          "id": "u125-l5-w22",
+          "fr": "la rime masculine",
+          "en": "masculine rhyme"
+        },
+        {
+          "id": "u125-l5-w23",
+          "fr": "la Défense et illustration de la langue française",
+          "en": "Defence and Illustration of the French Language (Du Bellay, 1549)"
+        },
+        {
+          "id": "u125-l5-w24",
+          "fr": "cueillez dès aujourd'hui les roses de la vie",
+          "en": "gather the roses of life today (Ronsard, 1578)"
+        },
+        {
+          "id": "u125-l5-w25",
+          "fr": "heureux qui, comme Ulysse, a fait un beau voyage",
+          "en": "happy he who, like Ulysses, has made a fine voyage (Du Bellay)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u125-l5-s1",
+          "fr": "Cueillez, cueillez votre jeunesse.",
+          "en": "Gather, gather your youth.",
+          "note": "u125-l5-n2"
+        },
+        {
+          "id": "u125-l5-s2",
+          "fr": "Une telle fleur ne dure que du matin jusques au soir.",
+          "en": "Such a flower lasts only from morning until evening.",
+          "note": "u125-l5-n1"
+        },
+        {
+          "id": "u125-l5-s3",
+          "fr": "La vesprée, c'est le soir, dans la langue du seizième siècle.",
+          "en": "La vesprée means the evening, in sixteenth-century French.",
+          "note": "u125-l5-n1"
+        },
+        {
+          "id": "u125-l5-s4",
+          "fr": "Le matin, la rose est éclose ; le soir, elle est déjà fanée.",
+          "en": "In the morning the rose is in bloom; by evening it has already faded.",
+          "note": "u125-l5-n2"
+        },
+        {
+          "id": "u125-l5-s5",
+          "fr": "Ronsard compare le teint de la jeune femme à la rose.",
+          "en": "Ronsard compares the young woman's complexion to the rose.",
+          "note": "u125-l5-n2"
+        },
+        {
+          "id": "u125-l5-s6",
+          "fr": "La vieillesse fera ternir votre beauté.",
+          "en": "Old age will make your beauty fade.",
+          "note": "u125-l5-n2"
+        },
+        {
+          "id": "u125-l5-s7",
+          "fr": "Le carpe diem est un topos de la poésie depuis Horace.",
+          "en": "Carpe diem has been a commonplace of poetry since Horace.",
+          "note": "u125-l5-n2"
+        },
+        {
+          "id": "u125-l5-s8",
+          "fr": "Avec Du Bellay, Ronsard est la grande figure de la Pléiade.",
+          "en": "With Du Bellay, Ronsard is the leading figure of the Pléiade."
+        },
+        {
+          "id": "u125-l5-s9",
+          "fr": "En 1549, la Défense et illustration de la langue française défend le français face au latin.",
+          "en": "In 1549, the Defence and Illustration of the French Language champions French against Latin."
+        },
+        {
+          "id": "u125-l5-s10",
+          "fr": "On a surnommé Ronsard le prince des poètes.",
+          "en": "Ronsard was nicknamed the prince of poets."
+        },
+        {
+          "id": "u125-l5-s11",
+          "fr": "Chaque strophe compte six octosyllabes.",
+          "en": "Each stanza has six eight-syllable lines.",
+          "note": "u125-l5-n3"
+        },
+        {
+          "id": "u125-l5-s12",
+          "fr": "Les rimes féminines et masculines alternent dans chaque strophe.",
+          "en": "Feminine and masculine rhymes alternate in each stanza.",
+          "note": "u125-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u125-l5-g1",
+          "prompt": "Une telle fleur ne dure ___ du matin jusques au soir.",
+          "en": "Such a flower lasts only from morning until evening.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qu'",
+            "rien"
+          ],
+          "why": "u125-l5-n1"
+        },
+        {
+          "id": "u125-l5-g2",
+          "prompt": "Cueillez, ___ votre jeunesse.",
+          "en": "Gather, gather your youth.",
+          "answer": "cueillez",
+          "options": [
+            "cueillez",
+            "cueillir",
+            "cueilli"
+          ],
+          "why": "u125-l5-n2"
+        },
+        {
+          "id": "u125-l5-g3",
+          "prompt": "La vieillesse fera ___ votre beauté.",
+          "en": "Old age will make your beauty fade.",
+          "answer": "ternir",
+          "options": [
+            "ternir",
+            "terni",
+            "ternit"
+          ],
+          "why": "u125-l5-n2"
+        },
+        {
+          "id": "u125-l5-g4",
+          "prompt": "Le matin, la rose est éclose ; le soir, elle est déjà ___.",
+          "en": "In the morning the rose is in bloom; by evening it has already faded.",
+          "answer": "fanée",
+          "options": [
+            "fanée",
+            "fané",
+            "fanées"
+          ],
+          "why": "u125-l5-n2"
+        },
+        {
+          "id": "u125-l5-g5",
+          "prompt": "Les rimes féminines et masculines ___ dans chaque strophe.",
+          "en": "Feminine and masculine rhymes alternate in each stanza.",
+          "answer": "alternent",
+          "options": [
+            "alternent",
+            "alterne",
+            "alternées"
+          ],
+          "why": "u125-l5-n3"
+        },
+        {
+          "id": "u125-l5-g6",
+          "prompt": "Chaque strophe ___ six octosyllabes.",
+          "en": "Each stanza has six eight-syllable lines.",
+          "answer": "compte",
+          "options": [
+            "compte",
+            "comptent",
+            "compté"
+          ],
+          "why": "u125-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u125-l5-v1",
+          "kind": "table",
+          "title": "The ode in three movements",
+          "head": [
+            "Strophe",
+            "Moment",
+            "Ce qui se passe"
+          ],
+          "rows": [
+            [
+              "1",
+              "le matin",
+              "la rose a ouvert sa robe de pourpre au soleil"
+            ],
+            [
+              "2",
+              "le soir",
+              "ses beautés sont tombées : la Nature est une marâtre"
+            ],
+            [
+              "3",
+              "la leçon",
+              "cueillez votre jeunesse avant que la vieillesse ne ternisse votre beauté"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u125-l5-r1",
+          "kind": "poem",
+          "title": "Mignonne, allons voir si la rose",
+          "source": "Pierre de Ronsard, 1553 (Odes, \"À Cassandre\"), modern spelling",
+          "intro": "One of the best-known poems of the French Renaissance, published when Ronsard was not yet thirty. The poet invites a young woman to go and look at a rose. The English is a plain line-by-line translation.",
+          "lines": [
+            {
+              "fr": "Mignonne, allons voir si la rose",
+              "en": "Sweetheart, let us go and see whether the rose"
+            },
+            {
+              "fr": "Qui ce matin avait déclose",
+              "en": "Which this morning had unfolded"
+            },
+            {
+              "fr": "Sa robe de pourpre au soleil,",
+              "en": "Her crimson gown to the sun,"
+            },
+            {
+              "fr": "A point perdu cette vesprée",
+              "en": "Has lost, this evening,"
+            },
+            {
+              "fr": "Les plis de sa robe pourprée,",
+              "en": "The folds of her crimson gown,"
+            },
+            {
+              "fr": "Et son teint au vôtre pareil.",
+              "en": "And her complexion, so like your own."
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Las ! voyez comme en peu d'espace,",
+              "en": "Alas! See how in so short a time,"
+            },
+            {
+              "fr": "Mignonne, elle a dessus la place",
+              "en": "Sweetheart, she has upon the ground,"
+            },
+            {
+              "fr": "Las ! las ses beautés laissé choir !",
+              "en": "Alas! alas! let her beauties fall!"
+            },
+            {
+              "fr": "Ô vraiment marâtre Nature,",
+              "en": "O Nature, truly a cruel stepmother,"
+            },
+            {
+              "fr": "Puisqu'une telle fleur ne dure",
+              "en": "Since such a flower lasts"
+            },
+            {
+              "fr": "Que du matin jusques au soir !",
+              "en": "Only from morning until evening!"
+            },
+            {
+              "fr": "",
+              "en": ""
+            },
+            {
+              "fr": "Donc, si vous me croyez, mignonne,",
+              "en": "So, if you believe me, sweetheart,"
+            },
+            {
+              "fr": "Tandis que votre âge fleuronne",
+              "en": "While your youth is blossoming"
+            },
+            {
+              "fr": "En sa plus verte nouveauté,",
+              "en": "In its freshest newness,"
+            },
+            {
+              "fr": "Cueillez, cueillez votre jeunesse :",
+              "en": "Gather, gather your youth:"
+            },
+            {
+              "fr": "Comme à cette fleur la vieillesse",
+              "en": "As with this flower, old age"
+            },
+            {
+              "fr": "Fera ternir votre beauté.",
+              "en": "Will make your beauty fade."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What has happened to the rose by evening?",
+              "options": [
+                "It has lost its beauty",
+                "It has opened",
+                "Someone has picked it"
+              ],
+              "answer": "It has lost its beauty"
+            },
+            {
+              "q": "Why does the poet call Nature a marâtre (cruel stepmother)?",
+              "options": [
+                "Because such a flower lasts only one day",
+                "Because it is winter",
+                "Because the rose has thorns"
+              ],
+              "answer": "Because such a flower lasts only one day"
+            },
+            {
+              "q": "What does the poet advise the young woman to do?",
+              "options": [
+                "Make the most of her youth",
+                "Plant roses",
+                "Stay indoors in the evening"
+              ],
+              "answer": "Make the most of her youth"
+            }
+          ]
+        },
+        {
+          "id": "u125-l5-r2",
+          "kind": "culture",
+          "title": "Ronsard, la rose et le temps",
+          "source": "Written for the course",
+          "intro": "Some background on the poem, its author and the long life of its theme.",
+          "lines": [
+            {
+              "fr": "« Mignonne, allons voir si la rose » est sans doute le poème le plus célèbre de la Renaissance française. Pierre de Ronsard (1524-1585) le publie en 1553 ; il n'a pas encore trente ans.",
+              "en": "\"Mignonne, allons voir si la rose\" is probably the most famous poem of the French Renaissance. Pierre de Ronsard (1524–1585) published it in 1553, before he was thirty."
+            },
+            {
+              "fr": "On le dit inspiré par Cassandre Salviati, une jeune femme que le poète avait rencontrée à Blois en 1545.",
+              "en": "It is said to have been inspired by Cassandre Salviati, a young woman the poet had met in Blois in 1545."
+            },
+            {
+              "fr": "Le poème reprend un thème antique : le carpe diem, « cueille le jour », formule du poète latin Horace. Puisque la beauté passe, il faut profiter de la jeunesse. La rose, éclose le matin et fanée le soir, en devient le symbole.",
+              "en": "The poem takes up an ancient theme: carpe diem, \"pluck the day\", a phrase from the Latin poet Horace. Since beauty fades, youth must be enjoyed. The rose, open in the morning and faded by evening, becomes its symbol."
+            },
+            {
+              "fr": "Ronsard n'a jamais abandonné cette image. Vingt-cinq ans plus tard, dans les Sonnets pour Hélène, il termine un poème adressé à une femme qui le dédaigne par un vers resté célèbre : « Cueillez dès aujourd'hui les roses de la vie. »",
+              "en": "Ronsard never let go of this image. Twenty-five years later, in the Sonnets for Hélène, he ended a poem addressed to a woman who scorned him with a line that became famous: \"Gather the roses of life today.\""
+            },
+            {
+              "fr": "Avec Joachim Du Bellay, Ronsard est la grande figure de la Pléiade, un groupe de poètes qui veulent donner au français la dignité du latin et du grec. En 1549, Du Bellay publie la Défense et illustration de la langue française, véritable manifeste du groupe.",
+              "en": "With Joachim Du Bellay, Ronsard is the leading figure of the Pléiade, a group of poets who wanted to give French the dignity of Latin and Greek. In 1549, Du Bellay published the Defence and Illustration of the French Language, the group's manifesto."
+            },
+            {
+              "fr": "On peut lire l'ode comme une simple leçon de séduction : le poète presse la jeune femme de l'aimer tant qu'elle est belle. Mais le texte dit aussi la fugacité de toute vie et la cruauté d'une Nature qui détruit ce qu'elle a créé.",
+              "en": "You can read the ode as a mere lesson in seduction: the poet urges the young woman to love him while she is beautiful. But the text also speaks of the transience of all life and the cruelty of a Nature that destroys what it has created."
+            },
+            {
+              "fr": "Le thème a traversé les langues : un siècle plus tard, le poète anglais Robert Herrick écrit « Gather ye rosebuds while ye may ».",
+              "en": "The theme crossed languages: a century later, the English poet Robert Herrick wrote \"Gather ye rosebuds while ye may\"."
+            },
+            {
+              "fr": "Aujourd'hui encore, la rose de Ronsard est un référent culturel : on cite son premier vers pour sourire de la beauté qui passe, et le carpe diem s'affiche jusque sur les tasses et les tee-shirts.",
+              "en": "Even today, Ronsard's rose is a cultural reference point: people quote its first line to smile at fading beauty, and carpe diem appears even on mugs and T-shirts."
+            }
+          ],
+          "questions": [
+            {
+              "q": "When was the poem published?",
+              "options": [
+                "1553",
+                "1578",
+                "1649"
+              ],
+              "answer": "1553"
+            },
+            {
+              "q": "What does carpe diem mean?",
+              "options": [
+                "Pluck the day, make the most of the present",
+                "Remember death",
+                "Love conquers all"
+              ],
+              "answer": "Pluck the day, make the most of the present"
+            },
+            {
+              "q": "What did the Pléiade want?",
+              "options": [
+                "To give French the dignity of Latin and Greek",
+                "To write only in Latin",
+                "To reform French spelling"
+              ],
+              "answer": "To give French the dignity of Latin and Greek"
+            },
+            {
+              "q": "Which later line by Ronsard became famous?",
+              "options": [
+                "Cueillez dès aujourd'hui les roses de la vie",
+                "Heureux qui, comme Ulysse, a fait un beau voyage",
+                "Le cœur a ses raisons que la raison ne connaît point"
+              ],
+              "answer": "Cueillez dès aujourd'hui les roses de la vie"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

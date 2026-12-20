@@ -1,0 +1,2140 @@
+{
+  "id": "u123",
+  "number": 123,
+  "title": "Regional and world French",
+  "summary": "Go deeper into the French of the world: Québec's history, coinages and accent, Acadia and Louisiana, Belgian and Swiss words and institutions, the urban French of Africa and the words of its social life, Creole and the Caribbean, then follow Hugo's morning chat with his Montréal flatmate.",
+  "canDo": [
+    "I can recognise words and accent features from Québec, Acadia, Belgium and Switzerland, and avoid the false friends between them.",
+    "I can understand features of African and Caribbean French and explain the history and social life behind them.",
+    "I can follow an informal Québécois conversation, including the question particle -tu.",
+    "I can explain to others how and why French varies across the French-speaking world."
+  ],
+  "lessons": [
+    {
+      "id": "u123-l1",
+      "title": "Le Québec et l'Amérique française",
+      "goal": "Je peux parler de l'histoire du français en Amérique du Nord, reconnaître des québécismes et décrire l'accent québécois.",
+      "notes": [
+        {
+          "id": "u123-l1-n1",
+          "title": "Les québécismes : archaïsmes, anglicismes, créations",
+          "body": "Le français du Québec s'est formé à partir des parlers des colons venus de l'ouest de la France aux XVIIe et XVIIIe siècles. On y trouve donc des **archaïsmes**, des mots oubliés en France (*barrer la porte* pour « fermer à clé », *la noirceur* pour « l'obscurité »), des **anglicismes** venus du contact avec l'anglais, et des **créations** destinées à éviter l'anglais : *courriel*, *clavardage*, *pourriel*. Sur les panneaux, on lit *ARRÊT* et non *STOP*. Le mot **québécisme** désigne tout mot ou tour propre au Québec.",
+          "examples": [
+            {
+              "fr": "Au Québec, on dit clavardage là où beaucoup de Français disent chat.",
+              "en": "In Québec, people say clavardage where many French people say chat."
+            },
+            {
+              "fr": "Le mot pourriel est né de la rencontre de poubelle et de courriel.",
+              "en": "The word pourriel came from blending poubelle (bin) and courriel (email)."
+            },
+            {
+              "fr": "Avant de partir, n'oublie pas de barrer la porte.",
+              "en": "Before you leave, don't forget to lock the door."
+            }
+          ]
+        },
+        {
+          "id": "u123-l1-n2",
+          "title": "Les faux amis entre la France et le Québec",
+          "body": "Un même mot peut changer de sens d'un côté à l'autre de l'Atlantique. Au Québec, un **bleuet** est un petit fruit bleu ; en France, c'est une fleur des champs. Un **breuvage** désigne au Québec n'importe quelle boisson ; en France, une boisson étrange ou peu appétissante. Une **tabagie** est au Québec un commerce qui vend journaux et tabac ; en France, une pièce enfumée. Dans le doute, le contexte tranche.",
+          "examples": [
+            {
+              "fr": "Au Québec, un bleuet se mange ; en France, il pousse dans les champs.",
+              "en": "In Québec, a bleuet is something you eat; in France, it grows in fields."
+            },
+            {
+              "fr": "Le serveur nous a demandé quel breuvage nous voulions.",
+              "en": "The waiter asked us what we wanted to drink."
+            },
+            {
+              "fr": "Je passe à la tabagie acheter le journal.",
+              "en": "I'm stopping at the newsagent's to buy the paper."
+            }
+          ]
+        },
+        {
+          "id": "u123-l1-n3",
+          "title": "L'accent québécois",
+          "body": "Trois traits frappent l'oreille d'un Français. L'**affrication** : devant *i* et *u*, *t* et *d* se prononcent à peu près [ts] et [dz] (*tu dis* ≈ « tsu dzi »). Les **diphtongues** : une voyelle longue peut se dédoubler (*fête*, *père*). Enfin, en syllabe fermée, *i*, *u* et *ou* s'ouvrent légèrement (*vite*, *jupe*). Dans le **joual**, le parler populaire de Montréal, *moi* et *toi* deviennent souvent *moé* et *toé*. Ces traits n'ont rien de fautif : ce sont ceux d'une norme régionale.",
+          "examples": [
+            {
+              "fr": "L'affrication du t et du d devant i et u est typique de l'accent québécois.",
+              "en": "Affricating t and d before i and u is typical of the Québec accent."
+            },
+            {
+              "fr": "Dans le mot fête, la voyelle longue peut se diphtonguer.",
+              "en": "In fête, the long vowel can become a diphthong."
+            },
+            {
+              "fr": "En joual, moi et toi se prononcent souvent moé et toé.",
+              "en": "In joual, moi and toi are often pronounced moé and toé."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u123-l1-w1",
+          "fr": "le québécisme",
+          "en": "Quebecism (word or phrase typical of Québec)"
+        },
+        {
+          "id": "u123-l1-w2",
+          "fr": "le joual",
+          "en": "joual (working-class Montréal French)",
+          "tip": "From a local way of saying cheval."
+        },
+        {
+          "id": "u123-l1-w3",
+          "fr": "la Nouvelle-France",
+          "en": "New France (French North America, 1534–1763)"
+        },
+        {
+          "id": "u123-l1-w4",
+          "fr": "la Révolution tranquille",
+          "en": "the Quiet Revolution (Québec, 1960s)"
+        },
+        {
+          "id": "u123-l1-w5",
+          "fr": "la loi 101",
+          "en": "Bill 101 (Québec's Charter of the French Language, 1977)"
+        },
+        {
+          "id": "u123-l1-w6",
+          "fr": "la francisation",
+          "en": "francization (making French the normal language of work, signs, etc.)"
+        },
+        {
+          "id": "u123-l1-w7",
+          "fr": "l'Office québécois de la langue française",
+          "en": "Québec's French-language office (OQLF)"
+        },
+        {
+          "id": "u123-l1-w8",
+          "fr": "le clavardage",
+          "en": "online chatting (Québec)",
+          "tip": "clavier + bavardage; the verb is clavarder."
+        },
+        {
+          "id": "u123-l1-w9",
+          "fr": "le pourriel",
+          "en": "spam (Québec)",
+          "tip": "poubelle + courriel"
+        },
+        {
+          "id": "u123-l1-w10",
+          "fr": "le cellulaire",
+          "en": "mobile phone (Québec)",
+          "tip": "Often shortened to le cell."
+        },
+        {
+          "id": "u123-l1-w11",
+          "fr": "le chandail",
+          "en": "jumper, sweater; sports jersey (Québec)"
+        },
+        {
+          "id": "u123-l1-w12",
+          "fr": "le bleuet",
+          "en": "blueberry (Québec); cornflower (France)"
+        },
+        {
+          "id": "u123-l1-w13",
+          "fr": "le traversier",
+          "en": "ferry (Québec)"
+        },
+        {
+          "id": "u123-l1-w14",
+          "fr": "le breuvage",
+          "en": "drink, beverage (Québec); strange brew (France)"
+        },
+        {
+          "id": "u123-l1-w15",
+          "fr": "le maringouin",
+          "en": "mosquito (Québec)"
+        },
+        {
+          "id": "u123-l1-w16",
+          "fr": "la poudrerie",
+          "en": "blowing snow (Québec)"
+        },
+        {
+          "id": "u123-l1-w17",
+          "fr": "la débarbouillette",
+          "en": "face cloth, flannel (Québec)"
+        },
+        {
+          "id": "u123-l1-w18",
+          "fr": "la tabagie",
+          "en": "newsagent's, tobacconist's (Québec); smoky room (France)"
+        },
+        {
+          "id": "u123-l1-w19",
+          "fr": "l'affrication",
+          "en": "affrication (t and d said [ts], [dz])"
+        },
+        {
+          "id": "u123-l1-w20",
+          "fr": "la diphtongue",
+          "en": "diphthong"
+        },
+        {
+          "id": "u123-l1-w21",
+          "fr": "l'Acadie",
+          "en": "Acadia (French-speaking Maritime Canada)"
+        },
+        {
+          "id": "u123-l1-w22",
+          "fr": "le Grand Dérangement",
+          "en": "the Great Upheaval (expulsion of the Acadians, from 1755)"
+        },
+        {
+          "id": "u123-l1-w23",
+          "fr": "le chiac",
+          "en": "Chiac (mix of Acadian French and English, New Brunswick)"
+        },
+        {
+          "id": "u123-l1-w24",
+          "fr": "le cajun",
+          "en": "Cajun French (Louisiana)",
+          "tip": "Also written cadien."
+        },
+        {
+          "id": "u123-l1-w25",
+          "fr": "Je me souviens",
+          "en": "\"I remember\" (Québec's motto)",
+          "tip": "On Québec licence plates."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u123-l1-s1",
+          "fr": "Champlain fonde la ville de Québec en 1608, au cœur de la Nouvelle-France.",
+          "en": "Champlain founded Quebec City in 1608, in the heart of New France."
+        },
+        {
+          "id": "u123-l1-s2",
+          "fr": "En 1763, par le traité de Paris, la France cède le Canada à la Grande-Bretagne.",
+          "en": "In 1763, by the Treaty of Paris, France ceded Canada to Great Britain."
+        },
+        {
+          "id": "u123-l1-s3",
+          "fr": "Pendant la Révolution tranquille, le Québec se modernise et affirme son identité.",
+          "en": "During the Quiet Revolution, Québec modernised and asserted its identity."
+        },
+        {
+          "id": "u123-l1-s4",
+          "fr": "Adoptée en 1977, la loi 101 renforce la place du français au travail, dans l'affichage et à l'école.",
+          "en": "Passed in 1977, Bill 101 strengthened the place of French at work, on signs and at school."
+        },
+        {
+          "id": "u123-l1-s5",
+          "fr": "L'Office québécois de la langue française veille à la francisation des entreprises.",
+          "en": "Québec's French-language office oversees the francization of businesses."
+        },
+        {
+          "id": "u123-l1-s6",
+          "fr": "Au Québec, on dit clavardage là où beaucoup de Français disent chat.",
+          "en": "In Québec, people say clavardage where many French people say chat.",
+          "note": "u123-l1-n1"
+        },
+        {
+          "id": "u123-l1-s7",
+          "fr": "J'ai reçu une dizaine de pourriels ce matin, et pas un seul vrai message.",
+          "en": "I got a dozen spam emails this morning, and not a single real message.",
+          "note": "u123-l1-n1"
+        },
+        {
+          "id": "u123-l1-s8",
+          "fr": "Au Québec, un bleuet se mange ; en France, il pousse dans les champs.",
+          "en": "In Québec, a bleuet is something you eat; in France, it grows in fields.",
+          "note": "u123-l1-n2"
+        },
+        {
+          "id": "u123-l1-s9",
+          "fr": "Prends ton chandail : avec la poudrerie, il fait vraiment froid dehors.",
+          "en": "Take your jumper: with the blowing snow, it's really cold out."
+        },
+        {
+          "id": "u123-l1-s10",
+          "fr": "Le soir, au bord du lac, les maringouins nous ont dévorés.",
+          "en": "In the evening, by the lake, the mosquitoes ate us alive."
+        },
+        {
+          "id": "u123-l1-s11",
+          "fr": "L'affrication du t et du d devant i et u est typique de l'accent québécois.",
+          "en": "Affricating t and d before i and u is typical of the Québec accent.",
+          "note": "u123-l1-n3"
+        },
+        {
+          "id": "u123-l1-s12",
+          "fr": "À partir de 1755, le Grand Dérangement chasse des milliers d'Acadiens de leurs terres.",
+          "en": "From 1755, the Great Upheaval drove thousands of Acadians off their land."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u123-l1-g1",
+          "prompt": "Au Québec, on dit clavardage ___ beaucoup de Français disent chat.",
+          "en": "In Québec, people say clavardage where many French people say chat.",
+          "answer": "là où",
+          "options": [
+            "là où",
+            "où que",
+            "là que"
+          ],
+          "why": "u123-l1-n1"
+        },
+        {
+          "id": "u123-l1-g2",
+          "prompt": "Le mot pourriel est né de la rencontre ___ poubelle et de courriel.",
+          "en": "The word pourriel came from blending poubelle and courriel.",
+          "answer": "de",
+          "options": [
+            "de",
+            "entre",
+            "du"
+          ],
+          "why": "u123-l1-n1"
+        },
+        {
+          "id": "u123-l1-g3",
+          "prompt": "Avec la ___, on ne voyait plus la route.",
+          "en": "With the blowing snow, we couldn't see the road any more.",
+          "answer": "poudrerie",
+          "options": [
+            "poudrerie",
+            "poudrière",
+            "poudrage"
+          ],
+          "why": "u123-l1-n1"
+        },
+        {
+          "id": "u123-l1-g4",
+          "prompt": "En France, un breuvage est une boisson étrange ; au Québec, c'est ___ boisson.",
+          "en": "In France, a breuvage is a strange drink; in Québec, it's any drink.",
+          "answer": "n'importe quelle",
+          "options": [
+            "n'importe quelle",
+            "n'importe laquelle",
+            "quelconque"
+          ],
+          "why": "u123-l1-n2"
+        },
+        {
+          "id": "u123-l1-g5",
+          "prompt": "Au Québec, un bleuet se mange ; en France, il ___ dans les champs.",
+          "en": "In Québec, a bleuet is something you eat; in France, it grows in fields.",
+          "answer": "pousse",
+          "options": [
+            "pousse",
+            "poussent",
+            "poussé"
+          ],
+          "why": "u123-l1-n2"
+        },
+        {
+          "id": "u123-l1-g6",
+          "prompt": "L'affrication du t et du d devant i et u est ___ de l'accent québécois.",
+          "en": "Affricating t and d before i and u is typical of the Québec accent.",
+          "answer": "typique",
+          "options": [
+            "typique",
+            "typiquement",
+            "type"
+          ],
+          "why": "u123-l1-n3"
+        },
+        {
+          "id": "u123-l1-g7",
+          "prompt": "En joual, moi se prononce souvent ___.",
+          "en": "In joual, moi is often pronounced moé.",
+          "answer": "moé",
+          "options": [
+            "moé",
+            "mo",
+            "mé"
+          ],
+          "why": "u123-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u123-l1-v1",
+          "kind": "timeline",
+          "title": "French in North America",
+          "points": [
+            {
+              "label": "1534",
+              "fr": "Jacques Cartier plante une croix à Gaspé au nom du roi de France.",
+              "en": "Jacques Cartier plants a cross at Gaspé in the name of the King of France."
+            },
+            {
+              "label": "1608",
+              "fr": "Samuel de Champlain fonde Québec.",
+              "en": "Samuel de Champlain founds Quebec City."
+            },
+            {
+              "label": "1755",
+              "fr": "Début du Grand Dérangement : les Acadiens sont déportés.",
+              "en": "The Great Upheaval begins: the Acadians are deported."
+            },
+            {
+              "label": "1763",
+              "fr": "Traité de Paris : la France cède le Canada à la Grande-Bretagne.",
+              "en": "Treaty of Paris: France cedes Canada to Great Britain."
+            },
+            {
+              "label": "1960",
+              "fr": "Début de la Révolution tranquille.",
+              "en": "The Quiet Revolution begins."
+            },
+            {
+              "label": "1977",
+              "fr": "Adoption de la loi 101, la Charte de la langue française.",
+              "en": "Bill 101, the Charter of the French Language, is passed."
+            },
+            {
+              "label": "1995",
+              "fr": "Second référendum sur la souveraineté : le non l'emporte de justesse.",
+              "en": "Second referendum on sovereignty: the no side wins by a whisker."
+            }
+          ]
+        },
+        {
+          "id": "u123-l1-v2",
+          "kind": "bars",
+          "title": "Québec's two referendums on sovereignty",
+          "unit": "%",
+          "caption": "Official results, rounded: 1980 and 1995.",
+          "items": [
+            {
+              "label": "1980 : oui",
+              "value": 40.4
+            },
+            {
+              "label": "1980 : non",
+              "value": 59.6
+            },
+            {
+              "label": "1995 : oui",
+              "value": 49.4
+            },
+            {
+              "label": "1995 : non",
+              "value": 50.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u123-l2",
+      "title": "Belgique et Suisse",
+      "goal": "Je peux comprendre des belgicismes et des helvétismes courants et expliquer comment fonctionnent la Belgique et la Suisse francophones.",
+      "notes": [
+        {
+          "id": "u123-l2-n1",
+          "title": "Les belgicismes : des mots et des tours",
+          "body": "Le **belgicisme** ne se limite pas au vocabulaire (*le pistolet*, *la farde*, *la loque*). La grammaire aussi a ses usages : **savoir** s'emploie pour « pouvoir » (*je ne sais pas venir* = je ne peux pas venir) ; on dit **s'il vous plaît** en tendant quelque chose, là où un Français dirait *voilà* ; **une fois** adoucit un ordre (*viens ici une fois*). **Endéans** (= dans un délai de) appartient à la langue administrative.",
+          "examples": [
+            {
+              "fr": "Je ne sais pas venir demain, j'ai cours.",
+              "en": "I can't come tomorrow, I've got class."
+            },
+            {
+              "fr": "Votre pistolet, s'il vous plaît !",
+              "en": "Here's your bread roll!"
+            },
+            {
+              "fr": "La facture est à régler endéans les trente jours.",
+              "en": "The invoice must be paid within thirty days."
+            }
+          ]
+        },
+        {
+          "id": "u123-l2-n2",
+          "title": "Les helvétismes, entre français et allemand",
+          "body": "En Suisse romande, le voisinage de l'allemand se sent : **poutzer** (de *putzen*, nettoyer), **le Röstigraben**, le « fossé des rösti » qui sépare Romands et Alémaniques. D'autres helvétismes sont des mots français anciens ou régionaux : **la panosse**, **le chenit**, **le cornet** (le sac). **Ça joue** veut dire « ça va, ça convient » ; **à tout bientôt**, « à très bientôt ». Le mot **helvétisme** vient d'*Helvetia*, nom latin de la Suisse.",
+          "examples": [
+            {
+              "fr": "On va poutzer l'appartement avant l'état des lieux.",
+              "en": "We're going to give the flat a thorough clean before the inspection."
+            },
+            {
+              "fr": "Ça joue pour toi, jeudi à huit heures ?",
+              "en": "Does Thursday at eight work for you?"
+            },
+            {
+              "fr": "Je ne retrouve rien dans ce chenit !",
+              "en": "I can't find anything in this mess!"
+            }
+          ]
+        },
+        {
+          "id": "u123-l2-n3",
+          "title": "Deux pays, deux systèmes",
+          "body": "La **Belgique** est un État fédéral avec trois communautés (française, flamande, germanophone) et trois régions (Wallonie, Flandre, Bruxelles-Capitale). La **frontière linguistique**, fixée au début des années 1960, sépare le nord néerlandophone du sud francophone ; les francophones relèvent de la **Fédération Wallonie-Bruxelles**. La **Suisse** a quatre langues nationales (allemand, français, italien, romanche) et pratique la démocratie directe : avec cent mille signatures, des citoyens peuvent lancer une **initiative populaire** qui sera soumise au vote.",
+          "examples": [
+            {
+              "fr": "La frontière linguistique a été fixée au début des années 1960.",
+              "en": "The language border was fixed in the early 1960s."
+            },
+            {
+              "fr": "Il faut cent mille signatures pour lancer une initiative populaire.",
+              "en": "You need a hundred thousand signatures to launch a citizens' initiative."
+            },
+            {
+              "fr": "À Lausanne, on parle du syndic plutôt que du maire.",
+              "en": "In Lausanne, people talk about the syndic rather than the mayor."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u123-l2-w1",
+          "fr": "le belgicisme",
+          "en": "Belgicism (word or phrase typical of Belgian French)"
+        },
+        {
+          "id": "u123-l2-w2",
+          "fr": "l'helvétisme",
+          "en": "Swiss French word or phrase"
+        },
+        {
+          "id": "u123-l2-w3",
+          "fr": "le pistolet",
+          "en": "bread roll (Belgium)",
+          "tip": "In standard French: a pistol."
+        },
+        {
+          "id": "u123-l2-w4",
+          "fr": "la friterie",
+          "en": "chip shop, chip stand (Belgium, northern France)"
+        },
+        {
+          "id": "u123-l2-w5",
+          "fr": "la praline",
+          "en": "filled chocolate (Belgium); sugared almond (France)"
+        },
+        {
+          "id": "u123-l2-w6",
+          "fr": "le cuberdon",
+          "en": "cuberdon (cone-shaped purple sweet, Belgium)"
+        },
+        {
+          "id": "u123-l2-w7",
+          "fr": "la farde",
+          "en": "folder, ring binder (Belgium)"
+        },
+        {
+          "id": "u123-l2-w8",
+          "fr": "le minerval",
+          "en": "university tuition fee (Belgium)"
+        },
+        {
+          "id": "u123-l2-w9",
+          "fr": "la guindaille",
+          "en": "student party, student drinking session (Belgium)"
+        },
+        {
+          "id": "u123-l2-w10",
+          "fr": "la loque",
+          "en": "floor cloth (Belgium)",
+          "tip": "In France: a rag; une loque = a wreck (of a person)."
+        },
+        {
+          "id": "u123-l2-w11",
+          "fr": "le cumulet",
+          "en": "somersault, forward roll (Belgium)"
+        },
+        {
+          "id": "u123-l2-w12",
+          "fr": "endéans",
+          "en": "within (a period of time) (Belgium, formal)"
+        },
+        {
+          "id": "u123-l2-w13",
+          "fr": "avoir bon",
+          "en": "to have a good time, to feel good (Belgium)",
+          "tip": "In France, avoir bon = to get the right answer (school)."
+        },
+        {
+          "id": "u123-l2-w14",
+          "fr": "viens ici une fois",
+          "en": "come here a sec (Belgium, familiar)"
+        },
+        {
+          "id": "u123-l2-w15",
+          "fr": "la frontière linguistique",
+          "en": "the language border (Belgium)"
+        },
+        {
+          "id": "u123-l2-w16",
+          "fr": "la Fédération Wallonie-Bruxelles",
+          "en": "the Wallonia-Brussels Federation (French-speaking community of Belgium)"
+        },
+        {
+          "id": "u123-l2-w17",
+          "fr": "la panosse",
+          "en": "floor cloth, mop (Switzerland)"
+        },
+        {
+          "id": "u123-l2-w18",
+          "fr": "le cornet",
+          "en": "plastic or paper bag (Switzerland)",
+          "tip": "In France: a cone (ice cream, paper)."
+        },
+        {
+          "id": "u123-l2-w19",
+          "fr": "poutzer",
+          "en": "to clean thoroughly (Switzerland, familiar)",
+          "tip": "From German putzen."
+        },
+        {
+          "id": "u123-l2-w20",
+          "fr": "le chenit",
+          "en": "mess, junk (Switzerland, familiar)",
+          "tip": "The t is silent."
+        },
+        {
+          "id": "u123-l2-w21",
+          "fr": "le bancomat",
+          "en": "cash machine (Switzerland)"
+        },
+        {
+          "id": "u123-l2-w22",
+          "fr": "le syndic",
+          "en": "mayor (Vaud and Fribourg, Switzerland)"
+        },
+        {
+          "id": "u123-l2-w23",
+          "fr": "ça joue",
+          "en": "that works, that's fine (Switzerland)"
+        },
+        {
+          "id": "u123-l2-w24",
+          "fr": "l'initiative populaire",
+          "en": "citizens' initiative (vote called by a petition)"
+        },
+        {
+          "id": "u123-l2-w25",
+          "fr": "le Röstigraben",
+          "en": "the \"rösti ditch\" (divide between French- and German-speaking Switzerland)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u123-l2-s1",
+          "fr": "À Bruxelles, on achète ses frites à la friterie du coin.",
+          "en": "In Brussels, you buy your chips at the local chip stand."
+        },
+        {
+          "id": "u123-l2-s2",
+          "fr": "À Louvain-la-Neuve, Olive a découvert les guindailles étudiantes.",
+          "en": "In Louvain-la-Neuve, Olive discovered student parties."
+        },
+        {
+          "id": "u123-l2-s3",
+          "fr": "Je ne sais pas venir demain, j'ai cours.",
+          "en": "I can't come tomorrow, I've got class.",
+          "note": "u123-l2-n1"
+        },
+        {
+          "id": "u123-l2-s4",
+          "fr": "Votre pistolet, s'il vous plaît !",
+          "en": "Here's your bread roll!",
+          "note": "u123-l2-n1"
+        },
+        {
+          "id": "u123-l2-s5",
+          "fr": "La facture est à régler endéans les trente jours.",
+          "en": "The invoice must be paid within thirty days.",
+          "note": "u123-l2-n1"
+        },
+        {
+          "id": "u123-l2-s6",
+          "fr": "En Belgique, le minerval reste bien moins élevé qu'aux États-Unis.",
+          "en": "In Belgium, university fees remain far lower than in the United States."
+        },
+        {
+          "id": "u123-l2-s7",
+          "fr": "Passe la loque sur le carrelage, il y a de l'eau partout.",
+          "en": "Wipe the tiles with the floor cloth, there's water everywhere."
+        },
+        {
+          "id": "u123-l2-s8",
+          "fr": "On va poutzer l'appartement avant l'état des lieux.",
+          "en": "We're going to give the flat a thorough clean before the inspection.",
+          "note": "u123-l2-n2"
+        },
+        {
+          "id": "u123-l2-s9",
+          "fr": "Ça joue pour toi, jeudi à huit heures ?",
+          "en": "Does Thursday at eight work for you?",
+          "note": "u123-l2-n2"
+        },
+        {
+          "id": "u123-l2-s10",
+          "fr": "La frontière linguistique sépare la Flandre néerlandophone de la Wallonie francophone.",
+          "en": "The language border separates Dutch-speaking Flanders from French-speaking Wallonia.",
+          "note": "u123-l2-n3"
+        },
+        {
+          "id": "u123-l2-s11",
+          "fr": "Il faut cent mille signatures pour lancer une initiative populaire.",
+          "en": "You need a hundred thousand signatures to launch a citizens' initiative.",
+          "note": "u123-l2-n3"
+        },
+        {
+          "id": "u123-l2-s12",
+          "fr": "Le Röstigraben apparaît souvent dans les résultats des votations.",
+          "en": "The rösti ditch often shows up in referendum results.",
+          "note": "u123-l2-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u123-l2-g1",
+          "prompt": "La facture est à régler ___ les trente jours.",
+          "en": "The invoice must be paid within thirty days.",
+          "answer": "endéans",
+          "options": [
+            "endéans",
+            "endéan",
+            "en déans"
+          ],
+          "why": "u123-l2-n1"
+        },
+        {
+          "id": "u123-l2-g2",
+          "prompt": "Je ne ___ pas venir demain, j'ai cours.",
+          "en": "I can't come tomorrow, I've got class (Belgium).",
+          "answer": "sais",
+          "options": [
+            "sais",
+            "sait",
+            "savoir"
+          ],
+          "why": "u123-l2-n1"
+        },
+        {
+          "id": "u123-l2-g3",
+          "prompt": "On va ___ l'appartement avant l'état des lieux.",
+          "en": "We're going to give the flat a thorough clean before the inspection.",
+          "answer": "poutzer",
+          "options": [
+            "poutzer",
+            "poutzé",
+            "poutzez"
+          ],
+          "why": "u123-l2-n2"
+        },
+        {
+          "id": "u123-l2-g4",
+          "prompt": "___ pour toi, jeudi à huit heures ?",
+          "en": "Does Thursday at eight work for you?",
+          "answer": "Ça joue",
+          "options": [
+            "Ça joue",
+            "Ça jouent",
+            "Ça joué"
+          ],
+          "why": "u123-l2-n2"
+        },
+        {
+          "id": "u123-l2-g5",
+          "prompt": "La frontière linguistique a été ___ au début des années 1960.",
+          "en": "The language border was fixed in the early 1960s.",
+          "answer": "fixée",
+          "options": [
+            "fixée",
+            "fixé",
+            "fixées"
+          ],
+          "why": "u123-l2-n3"
+        },
+        {
+          "id": "u123-l2-g6",
+          "prompt": "Il faut cent mille signatures ___ lancer une initiative populaire.",
+          "en": "You need a hundred thousand signatures to launch a citizens' initiative.",
+          "answer": "pour",
+          "options": [
+            "pour",
+            "afin",
+            "de"
+          ],
+          "why": "u123-l2-n3"
+        },
+        {
+          "id": "u123-l2-g7",
+          "prompt": "À Lausanne, on parle du syndic plutôt ___ du maire.",
+          "en": "In Lausanne, people talk about the syndic rather than the mayor.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qu'",
+            "de"
+          ],
+          "why": "u123-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u123-l2-v1",
+          "kind": "table",
+          "title": "The same thing, four countries",
+          "caption": "Everyday words that change from one country to another.",
+          "head": [
+            "En France",
+            "Au Québec",
+            "En Belgique",
+            "En Suisse romande"
+          ],
+          "rows": [
+            [
+              "le portable",
+              "le cellulaire",
+              "le GSM",
+              "le natel"
+            ],
+            [
+              "la serpillière",
+              "la vadrouille",
+              "la loque",
+              "la panosse"
+            ],
+            [
+              "le distributeur de billets",
+              "le guichet automatique",
+              "le Bancontact",
+              "le bancomat"
+            ],
+            [
+              "le sac (en plastique)",
+              "le sac",
+              "le sachet",
+              "le cornet"
+            ],
+            [
+              "le week-end",
+              "la fin de semaine",
+              "le week-end",
+              "le week-end"
+            ],
+            [
+              "soixante-dix",
+              "soixante-dix",
+              "septante",
+              "septante"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u123-l3",
+      "title": "L'Afrique",
+      "goal": "Je peux comprendre des africanismes et des mots des parlers urbains, et parler de la vie sociale qu'ils reflètent.",
+      "notes": [
+        {
+          "id": "u123-l3-n1",
+          "title": "Comment naissent les africanismes",
+          "body": "Les **africanismes** se forment de plusieurs façons. Par **glissement de sens** : *doigter*, c'est montrer du doigt ; *le deuxième bureau*, par euphémisme, c'est la maîtresse. Par **dérivation** : *enceinter* donne *l'enceinteur*, *ambiance* donne *ambiancer* puis *l'ambianceur*, comme *cadeau* a donné *cadeauter*. Par **emprunt** aux langues locales : *l'attiéké*, *la teranga*, *le grin*. Ces mots ne sont pas des fautes : ils comblent des besoins que le français de France ne couvre pas.",
+          "examples": [
+            {
+              "fr": "Il ne faut pas doigter les gens, c'est impoli.",
+              "en": "You mustn't point at people, it's rude."
+            },
+            {
+              "fr": "Le DJ a ambiancé la salle jusqu'au matin.",
+              "en": "The DJ kept the party going until morning."
+            },
+            {
+              "fr": "Pour son mariage, sa tante lui a cadeauté un boubou.",
+              "en": "For her wedding, her aunt gave her a boubou."
+            }
+          ]
+        },
+        {
+          "id": "u123-l3-n2",
+          "title": "Les parlers urbains : nouchi et camfranglais",
+          "body": "Dans les grandes villes, les jeunes ont créé des parlers mêlés. Le **nouchi**, né à Abidjan, mélange le français et des langues ivoiriennes ; il est passé dans la musique et dans la langue de tous les jours (*gâter le coin*, *on va faire comment ?*). Au Cameroun, le **camfranglais** mêle le français, l'anglais et des langues camerounaises. Ces parlers marquent une identité urbaine, jeune et fière.",
+          "examples": [
+            {
+              "fr": "On va gâter le coin ce soir !",
+              "en": "We're going to party hard tonight!"
+            },
+            {
+              "fr": "Le bus est encore en retard ? On va faire comment ?",
+              "en": "The bus is late again? What can you do?"
+            },
+            {
+              "fr": "Le camfranglais mêle le français, l'anglais et des langues camerounaises.",
+              "en": "Camfranglais mixes French, English and Cameroonian languages."
+            }
+          ]
+        },
+        {
+          "id": "u123-l3-n3",
+          "title": "Des mots pour la vie sociale",
+          "body": "Beaucoup d'africanismes nomment des pratiques sociales. **La palabre** est une longue discussion qui vise le consensus ; on la tient sous **l'arbre à palabres**. **La parenté à plaisanterie** autorise certains groupes à se moquer les uns des autres sans offense, ce qui désamorce les conflits. Au Sénégal, **la teranga** désigne l'hospitalité ; au Mali et au Burkina Faso, **le grin** est un groupe d'amis qui se retrouve autour du thé.",
+          "examples": [
+            {
+              "fr": "Sous l'arbre à palabres, les anciens règlent les conflits du village.",
+              "en": "Under the palaver tree, the elders settle the village's disputes."
+            },
+            {
+              "fr": "Grâce à la parenté à plaisanterie, deux familles se moquent l'une de l'autre sans se fâcher.",
+              "en": "Thanks to the joking relationship, two families make fun of each other without falling out."
+            },
+            {
+              "fr": "Au Sénégal, la teranga n'est pas un vain mot.",
+              "en": "In Senegal, hospitality is not an empty word."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u123-l3-w1",
+          "fr": "l'africanisme",
+          "en": "Africanism (word or phrase typical of African French)"
+        },
+        {
+          "id": "u123-l3-w2",
+          "fr": "le nouchi",
+          "en": "Nouchi (Ivorian street slang)"
+        },
+        {
+          "id": "u123-l3-w3",
+          "fr": "le camfranglais",
+          "en": "Camfranglais (Cameroonian mix of French, English and local languages)"
+        },
+        {
+          "id": "u123-l3-w4",
+          "fr": "le deuxième bureau",
+          "en": "mistress (West and Central Africa, humorous)"
+        },
+        {
+          "id": "u123-l3-w5",
+          "fr": "l'enceinteur",
+          "en": "man who gets a woman pregnant (and disappears) (humorous)"
+        },
+        {
+          "id": "u123-l3-w6",
+          "fr": "doigter",
+          "en": "to point at (someone) (West Africa)",
+          "tip": "In standard French: to finger (music)."
+        },
+        {
+          "id": "u123-l3-w7",
+          "fr": "ambiancer",
+          "en": "to liven up, to get the party going"
+        },
+        {
+          "id": "u123-l3-w8",
+          "fr": "l'ambianceur / l'ambianceuse",
+          "en": "life and soul of the party"
+        },
+        {
+          "id": "u123-l3-w9",
+          "fr": "gâter le coin",
+          "en": "to party hard, to bring the house down (Côte d'Ivoire)"
+        },
+        {
+          "id": "u123-l3-w10",
+          "fr": "on va faire comment ?",
+          "en": "what can you do? (Côte d'Ivoire)"
+        },
+        {
+          "id": "u123-l3-w11",
+          "fr": "le marigot",
+          "en": "backwater, pool left by a river"
+        },
+        {
+          "id": "u123-l3-w12",
+          "fr": "le boubou",
+          "en": "boubou (long, flowing robe)"
+        },
+        {
+          "id": "u123-l3-w13",
+          "fr": "l'attiéké",
+          "en": "attiéké (cassava couscous, Côte d'Ivoire)"
+        },
+        {
+          "id": "u123-l3-w14",
+          "fr": "la noix de kola",
+          "en": "kola nut"
+        },
+        {
+          "id": "u123-l3-w15",
+          "fr": "la palabre",
+          "en": "palaver, long discussion to settle a matter"
+        },
+        {
+          "id": "u123-l3-w16",
+          "fr": "l'arbre à palabres",
+          "en": "palaver tree (where the village meets to talk)"
+        },
+        {
+          "id": "u123-l3-w17",
+          "fr": "la parenté à plaisanterie",
+          "en": "joking relationship (licensed teasing between groups)"
+        },
+        {
+          "id": "u123-l3-w18",
+          "fr": "la teranga",
+          "en": "teranga (Senegalese hospitality)"
+        },
+        {
+          "id": "u123-l3-w19",
+          "fr": "le grin",
+          "en": "group of friends who meet over tea (Mali, Burkina Faso)"
+        },
+        {
+          "id": "u123-l3-w20",
+          "fr": "la darija",
+          "en": "Darija (spoken Arabic of Morocco or Algeria)"
+        },
+        {
+          "id": "u123-l3-w21",
+          "fr": "le hittiste",
+          "en": "unemployed young man (Algeria)",
+          "tip": "From Arabic hit, wall: the one who leans on walls."
+        },
+        {
+          "id": "u123-l3-w22",
+          "fr": "le broussard / la broussarde",
+          "en": "person from the bush, country bumpkin (familiar)"
+        },
+        {
+          "id": "u123-l3-w23",
+          "fr": "l'Afrique subsaharienne",
+          "en": "sub-Saharan Africa"
+        },
+        {
+          "id": "u123-l3-w24",
+          "fr": "la cherté de la vie",
+          "en": "high cost of living"
+        },
+        {
+          "id": "u123-l3-w25",
+          "fr": "le Maghreb",
+          "en": "the Maghreb (Morocco, Algeria, Tunisia)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u123-l3-s1",
+          "fr": "Au Maghreb, beaucoup de jeunes passent sans cesse de la darija au français.",
+          "en": "In the Maghreb, many young people switch constantly between Darija and French."
+        },
+        {
+          "id": "u123-l3-s2",
+          "fr": "À Alger, on appelle hittistes les jeunes chômeurs qui passent leurs journées adossés aux murs.",
+          "en": "In Algiers, unemployed young men who spend their days leaning against walls are called hittistes."
+        },
+        {
+          "id": "u123-l3-s3",
+          "fr": "Il ne faut pas doigter les gens, c'est impoli.",
+          "en": "You mustn't point at people, it's rude.",
+          "note": "u123-l3-n1"
+        },
+        {
+          "id": "u123-l3-s4",
+          "fr": "Le DJ a ambiancé la salle jusqu'au matin.",
+          "en": "The DJ kept the party going until morning.",
+          "note": "u123-l3-n1"
+        },
+        {
+          "id": "u123-l3-s5",
+          "fr": "Mon cousin est un vrai ambianceur : sans lui, la fête est ratée.",
+          "en": "My cousin is the life and soul of the party: without him, the party's a flop.",
+          "note": "u123-l3-n1"
+        },
+        {
+          "id": "u123-l3-s6",
+          "fr": "On va gâter le coin ce soir !",
+          "en": "We're going to party hard tonight!",
+          "note": "u123-l3-n2"
+        },
+        {
+          "id": "u123-l3-s7",
+          "fr": "Le bus est encore en retard ? On va faire comment ?",
+          "en": "The bus is late again? What can you do?",
+          "note": "u123-l3-n2"
+        },
+        {
+          "id": "u123-l3-s8",
+          "fr": "Le camfranglais mêle le français, l'anglais et des langues camerounaises.",
+          "en": "Camfranglais mixes French, English and Cameroonian languages.",
+          "note": "u123-l3-n2"
+        },
+        {
+          "id": "u123-l3-s9",
+          "fr": "Sous l'arbre à palabres, les anciens règlent les conflits du village.",
+          "en": "Under the palaver tree, the elders settle the village's disputes.",
+          "note": "u123-l3-n3"
+        },
+        {
+          "id": "u123-l3-s10",
+          "fr": "En signe de respect, on offre souvent des noix de kola aux anciens.",
+          "en": "As a sign of respect, people often offer kola nuts to the elders.",
+          "note": "u123-l3-n3"
+        },
+        {
+          "id": "u123-l3-s11",
+          "fr": "Chaque soir, le grin se retrouve autour du thé pour refaire le monde.",
+          "en": "Every evening, the grin meets over tea to put the world to rights.",
+          "note": "u123-l3-n3"
+        },
+        {
+          "id": "u123-l3-s12",
+          "fr": "Dans les grandes villes d'Afrique subsaharienne, la cherté de la vie inquiète les familles.",
+          "en": "In the big cities of sub-Saharan Africa, the high cost of living worries families."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u123-l3-g1",
+          "prompt": "Il ne faut pas ___ les gens, c'est impoli.",
+          "en": "You mustn't point at people, it's rude.",
+          "answer": "doigter",
+          "options": [
+            "doigter",
+            "doigté",
+            "doigtez"
+          ],
+          "why": "u123-l3-n1"
+        },
+        {
+          "id": "u123-l3-g2",
+          "prompt": "Le DJ a ___ la salle jusqu'au matin.",
+          "en": "The DJ kept the party going until morning.",
+          "answer": "ambiancé",
+          "options": [
+            "ambiancé",
+            "ambiancer",
+            "ambiancée"
+          ],
+          "why": "u123-l3-n1"
+        },
+        {
+          "id": "u123-l3-g3",
+          "prompt": "Pour son mariage, sa tante lui a ___ un boubou.",
+          "en": "For her wedding, her aunt gave her a boubou.",
+          "answer": "cadeauté",
+          "options": [
+            "cadeauté",
+            "cadeautée",
+            "cadeauter"
+          ],
+          "why": "u123-l3-n1"
+        },
+        {
+          "id": "u123-l3-g4",
+          "prompt": "Le bus est en retard ? On va faire ___ ?",
+          "en": "The bus is late? What can you do?",
+          "answer": "comment",
+          "options": [
+            "comment",
+            "comme"
+          ],
+          "why": "u123-l3-n2"
+        },
+        {
+          "id": "u123-l3-g5",
+          "prompt": "Le camfranglais ___ le français, l'anglais et des langues camerounaises.",
+          "en": "Camfranglais mixes French, English and Cameroonian languages.",
+          "answer": "mêle",
+          "options": [
+            "mêle",
+            "mêlent",
+            "mêler"
+          ],
+          "why": "u123-l3-n2"
+        },
+        {
+          "id": "u123-l3-g6",
+          "prompt": "Grâce ___ la parenté à plaisanterie, deux familles se moquent l'une de l'autre sans se fâcher.",
+          "en": "Thanks to the joking relationship, two families make fun of each other without falling out.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "par"
+          ],
+          "why": "u123-l3-n3"
+        },
+        {
+          "id": "u123-l3-g7",
+          "prompt": "Au Sénégal, la teranga n'est pas un ___ mot.",
+          "en": "In Senegal, hospitality is not an empty word.",
+          "answer": "vain",
+          "options": [
+            "vain",
+            "vaine",
+            "vainement"
+          ],
+          "why": "u123-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u123-l3-v1",
+          "kind": "table",
+          "title": "One word, one country",
+          "head": [
+            "Mot",
+            "Pays",
+            "Sens"
+          ],
+          "rows": [
+            [
+              "gâter le coin",
+              "Côte d'Ivoire",
+              "faire la fête sans retenue"
+            ],
+            [
+              "la teranga",
+              "Sénégal",
+              "l'hospitalité"
+            ],
+            [
+              "le grin",
+              "Mali, Burkina Faso",
+              "un groupe d'amis réunis autour du thé"
+            ],
+            [
+              "le camfranglais",
+              "Cameroun",
+              "un parler qui mêle français, anglais et langues locales"
+            ],
+            [
+              "le hittiste",
+              "Algérie",
+              "un jeune chômeur"
+            ],
+            [
+              "le deuxième bureau",
+              "Afrique de l'Ouest et centrale",
+              "la maîtresse d'un homme marié"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u123-l4",
+      "title": "Les Caraïbes",
+      "goal": "Je peux parler du créole et du français aux Antilles et en Haïti, et comprendre les mots qui gardent la mémoire de leur histoire.",
+      "notes": [
+        {
+          "id": "u123-l4-n1",
+          "title": "Créole et français : la diglossie",
+          "body": "Aux Antilles, deux langues cohabitent sans avoir le même statut : le français, langue de l'école et de l'administration, et le créole, longtemps méprisé, langue de l'intimité, de l'humour et de la musique. On appelle cette situation la **diglossie**. Les choses changent : le créole est entré à l'école et dispose même, depuis le début des années 2000, d'un concours de recrutement de professeurs. En **Haïti**, le **kreyòl** et le français sont tous deux langues officielles depuis la Constitution de 1987, mais presque toute la population parle d'abord kreyòl.",
+          "examples": [
+            {
+              "fr": "À l'école, on parlait français ; à la maison, on parlait créole.",
+              "en": "At school we spoke French; at home we spoke Creole."
+            },
+            {
+              "fr": "En Haïti, le kreyòl et le français sont tous deux langues officielles.",
+              "en": "In Haiti, both Kreyòl and French are official languages."
+            },
+            {
+              "fr": "Le créole est aujourd'hui enseigné dans les écoles des Antilles.",
+              "en": "Creole is now taught in schools in the French Caribbean."
+            }
+          ]
+        },
+        {
+          "id": "u123-l4-n2",
+          "title": "Des mots qui gardent la mémoire",
+          "body": "Le vocabulaire antillais porte la trace de l'esclavage. **L'habitation** désigne la plantation, avec ses champs de canne et ses bâtiments. **Le béké** est un descendant des premiers colons blancs. **Le marronnage** était la fuite des esclaves vers les hauteurs boisées, **les mornes** : une forme de résistance que la littérature antillaise a beaucoup célébrée.",
+          "examples": [
+            {
+              "fr": "Sur l'habitation, les esclaves coupaient la canne à sucre du matin au soir.",
+              "en": "On the plantation, the slaves cut sugar cane from morning to night."
+            },
+            {
+              "fr": "Le marronnage était une forme de résistance : les fugitifs se cachaient dans les mornes.",
+              "en": "Marronage was a form of resistance: the runaways hid in the hills."
+            },
+            {
+              "fr": "Le mot béké désigne les descendants des premiers colons blancs.",
+              "en": "The word béké refers to the descendants of the first white settlers."
+            }
+          ]
+        },
+        {
+          "id": "u123-l4-n3",
+          "title": "Oralité et créolité",
+          "body": "La culture antillaise est d'abord une culture de **l'oralité** : contes, chants, proverbes. Le **conteur** ouvre la veillée en lançant « Yé krik ! », et le public répond « Yé krak ! ». En 1989, Jean Bernabé, Patrick Chamoiseau et Raphaël Confiant publient l'**Éloge de la créolité**, qui revendique une identité mêlée, ni seulement africaine ni seulement européenne. Avant eux, Édouard Glissant avait défendu l'**antillanité**. En 1992, *Texaco*, de Chamoiseau, reçoit le prix Goncourt.",
+          "examples": [
+            {
+              "fr": "Le conteur lance « Yé krik ! » et le public répond « Yé krak ! ».",
+              "en": "The storyteller calls out \"Yé krik!\" and the audience answers \"Yé krak!\"."
+            },
+            {
+              "fr": "Avec l'Éloge de la créolité, trois écrivains défendent une identité mêlée.",
+              "en": "With In Praise of Creoleness, three writers champion a mixed identity."
+            },
+            {
+              "fr": "Texaco, de Patrick Chamoiseau, a reçu le prix Goncourt en 1992.",
+              "en": "Texaco, by Patrick Chamoiseau, won the Prix Goncourt in 1992."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u123-l4-w1",
+          "fr": "la créolité",
+          "en": "Creoleness (the Creole identity movement)"
+        },
+        {
+          "id": "u123-l4-w2",
+          "fr": "l'antillanité",
+          "en": "Caribbeanness (Édouard Glissant's idea)"
+        },
+        {
+          "id": "u123-l4-w3",
+          "fr": "la diglossie",
+          "en": "diglossia (two languages with unequal status)"
+        },
+        {
+          "id": "u123-l4-w4",
+          "fr": "l'oralité",
+          "en": "orality, oral tradition"
+        },
+        {
+          "id": "u123-l4-w5",
+          "fr": "le béké / la békée",
+          "en": "béké (descendant of the first white settlers, Martinique)"
+        },
+        {
+          "id": "u123-l4-w6",
+          "fr": "le marronnage",
+          "en": "marronage (slaves' escape to the hills)"
+        },
+        {
+          "id": "u123-l4-w7",
+          "fr": "le morne",
+          "en": "hill, mound (French Caribbean)"
+        },
+        {
+          "id": "u123-l4-w8",
+          "fr": "l'habitation",
+          "en": "plantation (French Caribbean)",
+          "tip": "In standard French: dwelling, housing."
+        },
+        {
+          "id": "u123-l4-w9",
+          "fr": "la ravine",
+          "en": "gully, ravine"
+        },
+        {
+          "id": "u123-l4-w10",
+          "fr": "le lolo",
+          "en": "small corner shop (Guadeloupe, Martinique)"
+        },
+        {
+          "id": "u123-l4-w11",
+          "fr": "le ti-punch",
+          "en": "ti' punch (rum, lime and cane sugar)"
+        },
+        {
+          "id": "u123-l4-w12",
+          "fr": "le bokit",
+          "en": "bokit (fried-bread sandwich, Guadeloupe)"
+        },
+        {
+          "id": "u123-l4-w13",
+          "fr": "le boudin créole",
+          "en": "Creole black pudding"
+        },
+        {
+          "id": "u123-l4-w14",
+          "fr": "le madras",
+          "en": "madras (brightly checked cotton)"
+        },
+        {
+          "id": "u123-l4-w15",
+          "fr": "le vidé",
+          "en": "carnival street parade (French Caribbean)"
+        },
+        {
+          "id": "u123-l4-w16",
+          "fr": "le gwoka",
+          "en": "gwoka (Guadeloupean drum music and dance)"
+        },
+        {
+          "id": "u123-l4-w17",
+          "fr": "le bèlè",
+          "en": "bèlè (Martinican drum dance)"
+        },
+        {
+          "id": "u123-l4-w18",
+          "fr": "le kreyòl",
+          "en": "Haitian Creole"
+        },
+        {
+          "id": "u123-l4-w19",
+          "fr": "le vodou",
+          "en": "Vodou (Haitian religion)"
+        },
+        {
+          "id": "u123-l4-w20",
+          "fr": "le tap-tap",
+          "en": "tap-tap (brightly painted shared taxi, Haiti)"
+        },
+        {
+          "id": "u123-l4-w21",
+          "fr": "le conteur / la conteuse",
+          "en": "storyteller"
+        },
+        {
+          "id": "u123-l4-w22",
+          "fr": "Yé krik ! Yé krak !",
+          "en": "\"Krik? Krak!\" (call and answer that opens a Creole tale)"
+        },
+        {
+          "id": "u123-l4-w23",
+          "fr": "le flamboyant",
+          "en": "flame tree, royal poinciana"
+        },
+        {
+          "id": "u123-l4-w24",
+          "fr": "la doudou",
+          "en": "sweetheart, darling (French Caribbean)",
+          "tip": "In France, le doudou is a child's cuddly toy."
+        },
+        {
+          "id": "u123-l4-w25",
+          "fr": "le carnaval",
+          "en": "carnival"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u123-l4-s1",
+          "fr": "À l'école, on parlait français ; à la maison, on parlait créole.",
+          "en": "At school we spoke French; at home we spoke Creole.",
+          "note": "u123-l4-n1"
+        },
+        {
+          "id": "u123-l4-s2",
+          "fr": "En Haïti, le kreyòl et le français sont tous deux langues officielles.",
+          "en": "In Haiti, both Kreyòl and French are official languages.",
+          "note": "u123-l4-n1"
+        },
+        {
+          "id": "u123-l4-s3",
+          "fr": "Sur l'habitation, les esclaves coupaient la canne à sucre du matin au soir.",
+          "en": "On the plantation, the slaves cut sugar cane from morning to night.",
+          "note": "u123-l4-n2"
+        },
+        {
+          "id": "u123-l4-s4",
+          "fr": "Le marronnage était une forme de résistance : les fugitifs se cachaient dans les mornes.",
+          "en": "Marronage was a form of resistance: the runaways hid in the hills.",
+          "note": "u123-l4-n2"
+        },
+        {
+          "id": "u123-l4-s5",
+          "fr": "Après l'orage, l'eau dévale la ravine jusqu'à la mer.",
+          "en": "After the storm, the water rushes down the gully to the sea."
+        },
+        {
+          "id": "u123-l4-s6",
+          "fr": "Va au lolo acheter du pain et des citrons verts pour le ti-punch.",
+          "en": "Go to the corner shop and get some bread and limes for the ti' punch."
+        },
+        {
+          "id": "u123-l4-s7",
+          "fr": "Le dimanche, mon oncle prépare du boudin créole.",
+          "en": "On Sundays, my uncle makes Creole black pudding."
+        },
+        {
+          "id": "u123-l4-s8",
+          "fr": "Pendant le carnaval, toute la ville descend dans la rue pour le grand vidé.",
+          "en": "During carnival, the whole town takes to the streets for the big parade."
+        },
+        {
+          "id": "u123-l4-s9",
+          "fr": "Le gwoka est inscrit au patrimoine culturel immatériel de l'UNESCO depuis 2014.",
+          "en": "Gwoka has been on UNESCO's intangible cultural heritage list since 2014."
+        },
+        {
+          "id": "u123-l4-s10",
+          "fr": "À Port-au-Prince, on se déplace souvent en tap-tap.",
+          "en": "In Port-au-Prince, people often get around by tap-tap."
+        },
+        {
+          "id": "u123-l4-s11",
+          "fr": "Sous le flamboyant en fleur, les enfants écoutent le conteur.",
+          "en": "Under the flame tree in bloom, the children listen to the storyteller.",
+          "note": "u123-l4-n3"
+        },
+        {
+          "id": "u123-l4-s12",
+          "fr": "Avec l'Éloge de la créolité, trois écrivains défendent une identité mêlée.",
+          "en": "With In Praise of Creoleness, three writers champion a mixed identity.",
+          "note": "u123-l4-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u123-l4-g1",
+          "prompt": "À l'école, on parlait français ; ___ la maison, on parlait créole.",
+          "en": "At school we spoke French; at home we spoke Creole.",
+          "answer": "à",
+          "options": [
+            "à",
+            "en",
+            "chez"
+          ],
+          "why": "u123-l4-n1"
+        },
+        {
+          "id": "u123-l4-g2",
+          "prompt": "En Haïti, le kreyòl et le français sont tous ___ langues officielles.",
+          "en": "In Haiti, both Kreyòl and French are official languages.",
+          "answer": "deux",
+          "options": [
+            "deux",
+            "deuxièmes",
+            "double"
+          ],
+          "why": "u123-l4-n1"
+        },
+        {
+          "id": "u123-l4-g3",
+          "prompt": "Le marronnage était une forme de résistance : les fugitifs se ___ dans les mornes.",
+          "en": "Marronage was a form of resistance: the runaways hid in the hills.",
+          "answer": "cachaient",
+          "options": [
+            "cachaient",
+            "cachait",
+            "cachés"
+          ],
+          "why": "u123-l4-n2"
+        },
+        {
+          "id": "u123-l4-g4",
+          "prompt": "Le mot béké ___ les descendants des premiers colons blancs.",
+          "en": "The word béké refers to the descendants of the first white settlers.",
+          "answer": "désigne",
+          "options": [
+            "désigne",
+            "désignent",
+            "désigné"
+          ],
+          "why": "u123-l4-n2"
+        },
+        {
+          "id": "u123-l4-g5",
+          "prompt": "Le conteur lance « Yé krik ! » et le public ___ « Yé krak ! ».",
+          "en": "The storyteller calls out \"Yé krik!\" and the audience answers \"Yé krak!\".",
+          "answer": "répond",
+          "options": [
+            "répond",
+            "répondent",
+            "réponde"
+          ],
+          "why": "u123-l4-n3"
+        },
+        {
+          "id": "u123-l4-g6",
+          "prompt": "Texaco a reçu le prix Goncourt ___ 1992.",
+          "en": "Texaco won the Prix Goncourt in 1992.",
+          "answer": "en",
+          "options": [
+            "en",
+            "à",
+            "au"
+          ],
+          "why": "u123-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u123-l4-v1",
+          "kind": "table",
+          "title": "A few words of Antillean Creole",
+          "caption": "Creole of Martinique and Guadeloupe; spellings vary from one island to another.",
+          "head": [
+            "Créole",
+            "Français"
+          ],
+          "rows": [
+            [
+              "Bonjou !",
+              "Bonjour !"
+            ],
+            [
+              "Sa ou fè ?",
+              "Comment ça va ?"
+            ],
+            [
+              "Mèsi !",
+              "Merci !"
+            ],
+            [
+              "Pa ni pwoblèm.",
+              "Pas de problème."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u123-l5",
+      "title": "Une conversation québécoise",
+      "goal": "Je peux suivre une conversation familière entre Québécois et comprendre ses tournures les plus courantes.",
+      "notes": [
+        {
+          "id": "u123-l5-n1",
+          "title": "La particule interrogative -tu",
+          "body": "À l'oral familier, au Québec, on pose souvent une question fermée en ajoutant **-tu** après le verbe, quel que soit le sujet : *Tu viens-tu ?*, *C'est-tu loin ?*, *On va-tu voir le match ?* Cette particule vient de l'ancien *-t-il* des questions (*Vient-il ?*), prononcé « ti » dans les parlers populaires. Employée seule en exclamation, *Ça se peut-tu !* exprime l'étonnement.",
+          "examples": [
+            {
+              "fr": "Tu viens-tu au cinéma à soir ?",
+              "en": "Are you coming to the cinema tonight?"
+            },
+            {
+              "fr": "C'est-tu assez frette pour toi ?",
+              "en": "Is it cold enough for you?"
+            },
+            {
+              "fr": "Ça se peut-tu !",
+              "en": "Can you believe it!"
+            }
+          ]
+        },
+        {
+          "id": "u123-l5-n2",
+          "title": "Anglicismes, sacres et mots du quotidien",
+          "body": "Le français familier du Québec emprunte volontiers à l'anglais : *la job* (au féminin), *le fun*, *avoir du fun*. Les **sacres**, des jurons tirés du vocabulaire de l'Église, sont si forts qu'on les remplace souvent par des formes adoucies. Beaucoup de mots courants n'ont pas cours en France : **achaler** (déranger), **s'enfarger** (trébucher), **la piasse** (le dollar), **astheure** (maintenant, de « à cette heure »).",
+          "examples": [
+            {
+              "fr": "J'ai trouvé une job d'été au dépanneur.",
+              "en": "I found a summer job at the corner shop."
+            },
+            {
+              "fr": "On a eu du fun en masse hier soir.",
+              "en": "We had loads of fun last night."
+            },
+            {
+              "fr": "Arrête de m'achaler, je travaille !",
+              "en": "Stop bothering me, I'm working!"
+            }
+          ]
+        },
+        {
+          "id": "u123-l5-n3",
+          "title": "Changer de registre et manier la litote",
+          "body": "Les Québécois passent sans cesse du familier au standard : entre amis, on parle joual ; au téléjournal ou en entrevue, on emploie un français standard avec l'accent d'ici. L'humour québécois aime aussi la **litote** : *c'est pas pire* veut dire « c'est plutôt bien ». Attention enfin aux faux amis : **écœurant**, très familier, signifie souvent « génial », et **le bac**, à l'université, désigne la licence.",
+          "examples": [
+            {
+              "fr": "— Comment tu trouves mon chandail ? — C'est pas pire !",
+              "en": "\"What do you think of my jumper?\" \"Not bad at all!\""
+            },
+            {
+              "fr": "Au téléjournal, on entend un français standard, avec l'accent d'ici.",
+              "en": "On the TV news, you hear standard French, with the local accent."
+            },
+            {
+              "fr": "Avec ses amis, Maxime parle joual ; en entrevue, il change de registre.",
+              "en": "With his friends, Maxime speaks joual; in an interview, he changes register."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u123-l5-w1",
+          "fr": "niaiser",
+          "en": "to kid, to fool around (Québec)",
+          "tip": "Tu me niaises ? = Are you kidding me?"
+        },
+        {
+          "id": "u123-l5-w2",
+          "fr": "être tanné(e)",
+          "en": "to be fed up (Québec)"
+        },
+        {
+          "id": "u123-l5-w3",
+          "fr": "avoir de la misère à",
+          "en": "to have trouble (doing something) (Québec)"
+        },
+        {
+          "id": "u123-l5-w4",
+          "fr": "pantoute",
+          "en": "not at all (Québec)",
+          "tip": "From pas en tout."
+        },
+        {
+          "id": "u123-l5-w5",
+          "fr": "frette",
+          "en": "freezing cold (Québec, familiar)"
+        },
+        {
+          "id": "u123-l5-w6",
+          "fr": "chialer",
+          "en": "to whine, to complain (Québec)",
+          "tip": "In France, familiar for 'to cry'."
+        },
+        {
+          "id": "u123-l5-w7",
+          "fr": "capoter",
+          "en": "to freak out; to be crazy about (Québec)",
+          "tip": "In France: to fall through, to fail."
+        },
+        {
+          "id": "u123-l5-w8",
+          "fr": "être brûlé(e)",
+          "en": "to be exhausted (Québec)"
+        },
+        {
+          "id": "u123-l5-w9",
+          "fr": "la job",
+          "en": "job (feminine in Québec)"
+        },
+        {
+          "id": "u123-l5-w10",
+          "fr": "en masse",
+          "en": "loads, plenty (Québec)"
+        },
+        {
+          "id": "u123-l5-w11",
+          "fr": "tire-toi une bûche",
+          "en": "pull up a chair, sit yourself down (Québec)"
+        },
+        {
+          "id": "u123-l5-w12",
+          "fr": "lâche pas !",
+          "en": "hang in there! don't give up! (Québec)"
+        },
+        {
+          "id": "u123-l5-w13",
+          "fr": "être en beau fusil",
+          "en": "to be furious (Québec)"
+        },
+        {
+          "id": "u123-l5-w14",
+          "fr": "avoir du fun",
+          "en": "to have fun (Québec)"
+        },
+        {
+          "id": "u123-l5-w15",
+          "fr": "tiguidou",
+          "en": "OK, all good (Québec, familiar)"
+        },
+        {
+          "id": "u123-l5-w16",
+          "fr": "astheure",
+          "en": "now (Québec, familiar)",
+          "tip": "From à cette heure."
+        },
+        {
+          "id": "u123-l5-w17",
+          "fr": "s'enfarger",
+          "en": "to trip (over something) (Québec)"
+        },
+        {
+          "id": "u123-l5-w18",
+          "fr": "achaler",
+          "en": "to bother, to pester (Québec)"
+        },
+        {
+          "id": "u123-l5-w19",
+          "fr": "la piasse",
+          "en": "dollar, buck (Québec, familiar)"
+        },
+        {
+          "id": "u123-l5-w20",
+          "fr": "bon matin",
+          "en": "good morning (Québec)"
+        },
+        {
+          "id": "u123-l5-w21",
+          "fr": "placoter",
+          "en": "to chatter, to gossip (Québec)"
+        },
+        {
+          "id": "u123-l5-w22",
+          "fr": "le cégep",
+          "en": "CEGEP (college between secondary school and university, Québec)"
+        },
+        {
+          "id": "u123-l5-w23",
+          "fr": "écœurant(e)",
+          "en": "awesome (Québec, familiar); disgusting (France)"
+        },
+        {
+          "id": "u123-l5-w24",
+          "fr": "il pleut à boire debout",
+          "en": "it's pouring (Québec)"
+        },
+        {
+          "id": "u123-l5-w25",
+          "fr": "c'est pas pire",
+          "en": "it's pretty good, not bad at all (Québec)"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u123-l5-s1",
+          "fr": "T'as-tu bien dormi ?",
+          "en": "Did you sleep well?",
+          "note": "u123-l5-n1"
+        },
+        {
+          "id": "u123-l5-s2",
+          "fr": "J'ai eu de la misère à m'endormir.",
+          "en": "I had trouble getting to sleep."
+        },
+        {
+          "id": "u123-l5-s3",
+          "fr": "Ils ont eu du fun en masse.",
+          "en": "They had loads of fun.",
+          "note": "u123-l5-n2"
+        },
+        {
+          "id": "u123-l5-s4",
+          "fr": "Je ne voulais pas les achaler.",
+          "en": "I didn't want to bother them.",
+          "note": "u123-l5-n2"
+        },
+        {
+          "id": "u123-l5-s5",
+          "fr": "Je me suis enfargé dans la neige devant le dépanneur.",
+          "en": "I tripped in the snow outside the corner shop.",
+          "note": "u123-l5-n2"
+        },
+        {
+          "id": "u123-l5-s6",
+          "fr": "Ici aussi, on chiale, mais on sort pareil.",
+          "en": "Here too, people complain, but they go out anyway."
+        },
+        {
+          "id": "u123-l5-s7",
+          "fr": "Tire-toi une bûche, je fais du café.",
+          "en": "Pull up a chair, I'm making coffee."
+        },
+        {
+          "id": "u123-l5-s8",
+          "fr": "Je suis tanné de relire les mêmes rapports.",
+          "en": "I'm fed up with rereading the same reports."
+        },
+        {
+          "id": "u123-l5-s9",
+          "fr": "Au Québec, écœurant peut vouloir dire super beau.",
+          "en": "In Québec, écœurant can mean really gorgeous.",
+          "note": "u123-l5-n3"
+        },
+        {
+          "id": "u123-l5-s10",
+          "fr": "On va-tu voir le match à soir ?",
+          "en": "Are we going to see the game tonight?",
+          "note": "u123-l5-n1"
+        },
+        {
+          "id": "u123-l5-s11",
+          "fr": "Vingt piasses ? Tu me niaises ?",
+          "en": "Twenty bucks? Are you kidding me?",
+          "note": "u123-l5-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u123-l5-g1",
+          "prompt": "Tu viens-___ au cinéma à soir ?",
+          "en": "Are you coming to the cinema tonight?",
+          "answer": "tu",
+          "options": [
+            "tu",
+            "t-il",
+            "toi"
+          ],
+          "why": "u123-l5-n1"
+        },
+        {
+          "id": "u123-l5-g2",
+          "prompt": "C'est-tu assez ___ pour toi ?",
+          "en": "Is it cold enough for you?",
+          "answer": "frette",
+          "options": [
+            "frette",
+            "frettes",
+            "frettement"
+          ],
+          "why": "u123-l5-n1"
+        },
+        {
+          "id": "u123-l5-g3",
+          "prompt": "Ils ont eu du fun en ___.",
+          "en": "They had loads of fun.",
+          "answer": "masse",
+          "options": [
+            "masse",
+            "masses",
+            "massif"
+          ],
+          "why": "u123-l5-n2"
+        },
+        {
+          "id": "u123-l5-g4",
+          "prompt": "Les billets coûtent juste vingt ___.",
+          "en": "The tickets are only twenty bucks.",
+          "answer": "piasses",
+          "options": [
+            "piasses",
+            "piasse",
+            "piastre"
+          ],
+          "why": "u123-l5-n2"
+        },
+        {
+          "id": "u123-l5-g5",
+          "prompt": "J'ai eu de la misère ___ m'endormir.",
+          "en": "I had trouble getting to sleep.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "why": "u123-l5-n3"
+        },
+        {
+          "id": "u123-l5-g6",
+          "prompt": "Je suis ___ de relire les mêmes rapports.",
+          "en": "I'm fed up with rereading the same reports (Hugo speaking).",
+          "answer": "tanné",
+          "options": [
+            "tanné",
+            "tannée",
+            "tannés"
+          ],
+          "why": "u123-l5-n3"
+        },
+        {
+          "id": "u123-l5-g7",
+          "prompt": "Au cégep, j'étais tanné de tout, pis regarde-moi ___ : je finis mon bac.",
+          "en": "At CEGEP I was fed up with everything, and look at me now: I'm finishing my degree.",
+          "answer": "astheure",
+          "options": [
+            "astheure",
+            "à l'heure"
+          ],
+          "why": "u123-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u123-l5-v1",
+          "kind": "scale",
+          "title": "From joual to formal French",
+          "from": "very familiar",
+          "to": "formal",
+          "items": [
+            {
+              "fr": "Il fait frette en maudit !",
+              "en": "It's bloody freezing!"
+            },
+            {
+              "fr": "Il fait frette !",
+              "en": "It's freezing!"
+            },
+            {
+              "fr": "Il fait vraiment froid.",
+              "en": "It's really cold."
+            },
+            {
+              "fr": "Il fait un froid glacial.",
+              "en": "It's bitterly cold."
+            },
+            {
+              "fr": "Les températures sont nettement inférieures aux normales de saison.",
+              "en": "Temperatures are well below the seasonal average."
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u123-l5-r1",
+          "kind": "dialogue",
+          "title": "Un matin de janvier à Montréal",
+          "source": "Written for the course",
+          "intro": "Hugo is spending six months in Montréal for work. One January morning, his Québécois flatmate Maxime finds him in the kitchen. Notice the question particle -tu, the Québec words, and the false friends that trip Hugo up.",
+          "lines": [
+            {
+              "fr": "Bon matin, Hugo ! T'as l'air brûlé. T'as-tu dormi ?",
+              "en": "Morning, Hugo! You look exhausted. Did you get any sleep?",
+              "who": "Maxime"
+            },
+            {
+              "fr": "Pas beaucoup. J'ai eu de la misère à m'endormir : les voisins ont fait la fête jusqu'à trois heures.",
+              "en": "Not much. I had trouble getting to sleep: the neighbours partied until three.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Ah, eux autres ! Ils ont eu du fun en masse, on dirait. T'aurais dû aller cogner chez eux.",
+              "en": "Oh, that lot! They had loads of fun, by the sound of it. You should have gone and knocked on their door.",
+              "who": "Maxime"
+            },
+            {
+              "fr": "Je ne voulais pas les achaler… Tu vois, j'apprends !",
+              "en": "I didn't want to bother them… See, I'm learning!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "C'est pas pire ! Dans six mois, tu vas parler comme ma grand-mère.",
+              "en": "Not bad at all! In six months you'll be talking like my grandmother.",
+              "who": "Maxime"
+            },
+            {
+              "fr": "En sortant ce matin, je me suis enfargé dans la neige devant le dépanneur. J'ai failli tomber.",
+              "en": "When I went out this morning, I tripped in the snow outside the corner shop. I nearly fell over.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Faut dire qu'il fait vraiment frette aujourd'hui : moins vingt-huit avec le refroidissement éolien.",
+              "en": "Mind you, it's freezing today: minus twenty-eight with the wind chill.",
+              "who": "Maxime"
+            },
+            {
+              "fr": "Moins vingt-huit ! En France, à moins cinq, tout le monde chiale.",
+              "en": "Minus twenty-eight! In France, at minus five, everyone complains.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Ici aussi, on chiale, mais on sort pareil.",
+              "en": "Here too, people complain, but they go out anyway.",
+              "who": "Maxime"
+            },
+            {
+              "fr": "Et hier, il pleuvait à boire debout. Je capote avec votre météo !",
+              "en": "And yesterday it was pouring. Your weather is driving me crazy!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Bienvenue au Québec ! Tire-toi une bûche, je fais du café. Pis ta job, ça avance ?",
+              "en": "Welcome to Québec! Pull up a chair, I'm making coffee. And how's the job going?",
+              "who": "Maxime"
+            },
+            {
+              "fr": "Le travail, ça va. Mais je suis tanné de relire les mêmes rapports.",
+              "en": "Work's fine. But I'm fed up with rereading the same reports.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Lâche pas ! Moi, au cégep, j'étais tanné de tout, pis regarde-moi astheure : je finis mon bac.",
+              "en": "Hang in there! When I was at CEGEP I was fed up with everything, and look at me now: I'm finishing my degree.",
+              "who": "Maxime"
+            },
+            {
+              "fr": "Attends… Le cégep, c'est comme le lycée ? Et le bac, tu ne l'as pas passé à dix-huit ans ?",
+              "en": "Hang on… Is CEGEP like the lycée? And didn't you take the bac at eighteen?",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Non ! Le cégep, c'est entre le secondaire pis l'université. Pis ici, le bac, c'est le diplôme universitaire, en trois ans.",
+              "en": "No! CEGEP comes between secondary school and university. And here the bac is the university degree, in three years.",
+              "who": "Maxime"
+            },
+            {
+              "fr": "On parle la même langue, mais on ne se comprend pas toujours. Hier, à l'épicerie, la caissière m'a dit que mon chandail était écœurant. J'étais vexé !",
+              "en": "We speak the same language, but we don't always understand each other. Yesterday at the grocer's the cashier told me my jumper was écœurant. I was offended!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Mais non ! Écœurant, ici, ça veut dire super beau. Elle te faisait un compliment.",
+              "en": "No, no! Here écœurant means really gorgeous. She was paying you a compliment.",
+              "who": "Maxime"
+            },
+            {
+              "fr": "Ah bon ! Et quand ton père est en beau fusil, c'est qu'il est content ?",
+              "en": "Oh, right! And when your dad is en beau fusil, does that mean he's happy?",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Pantoute ! Là, il est fâché noir. Évite-le quand le Canadien perd.",
+              "en": "Not at all! That means he's furious. Keep out of his way when the Canadiens lose.",
+              "who": "Maxime"
+            },
+            {
+              "fr": "Noté. Bon, je te laisse placoter au téléphone avec ta blonde.",
+              "en": "Noted. Right, I'll leave you to chat on the phone with your girlfriend.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Tiguidou ! Pis à soir, on va-tu voir le match ? Les billets coûtent juste vingt piasses.",
+              "en": "All good! And tonight, shall we go and see the game? The tickets are only twenty bucks.",
+              "who": "Maxime"
+            },
+            {
+              "fr": "Vingt piasses ? Tu me niaises ?",
+              "en": "Twenty bucks? Are you kidding me?",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Pas pantoute. C'est le match universitaire, pas le Canadien !",
+              "en": "Not at all. It's the university game, not the Canadiens!",
+              "who": "Maxime"
+            },
+            {
+              "fr": "Alors c'est oui. Mais je mets deux tuques !",
+              "en": "Then it's a yes. But I'm wearing two hats!",
+              "who": "Hugo"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why is Hugo tired?",
+              "options": [
+                "The neighbours partied until three",
+                "He worked all night",
+                "He was too cold to sleep"
+              ],
+              "answer": "The neighbours partied until three"
+            },
+            {
+              "q": "What did the cashier mean by écœurant?",
+              "options": [
+                "That his jumper looked great",
+                "That his jumper was disgusting",
+                "That his jumper was too warm"
+              ],
+              "answer": "That his jumper looked great"
+            },
+            {
+              "q": "What is the cégep, according to Maxime?",
+              "options": [
+                "A school between secondary school and university",
+                "The French lycée",
+                "A university degree"
+              ],
+              "answer": "A school between secondary school and university"
+            },
+            {
+              "q": "Why are the tickets so cheap?",
+              "options": [
+                "It's a university game",
+                "Hugo has a discount",
+                "The game is outdoors"
+              ],
+              "answer": "It's a university game"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
