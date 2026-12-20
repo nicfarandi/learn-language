@@ -1,0 +1,1808 @@
+{
+  "id": "u63",
+  "number": 63,
+  "title": "Agreement",
+  "summary": "Make the past participle agree when the object comes first (la lettre que j'ai écrite), with pronominal verbs (elles se sont écrit) and through the classic traps, spell the past without slips, and read Olive's formal letter to the mayor after the festival.",
+  "canDo": [
+    "I can make the past participle agree after avoir when the direct object comes first: que, le, la, les, quel.",
+    "I can decide whether a pronominal verb agrees: elles se sont réconciliées, but elles se sont parlé.",
+    "I can avoid the classic traps (en, fait + infinitive, il a fallu) and choose between -é, -er and -ez.",
+    "I can understand and write a formal letter of thanks to an official, with the right formulas."
+  ],
+  "lessons": [
+    {
+      "id": "u63-l1",
+      "title": "Agreement with avoir",
+      "goal": "I can make the past participle agree after avoir when the object comes before the verb.",
+      "notes": [
+        {
+          "id": "u63-l1-n1",
+          "title": "The object comes first: the participle agrees",
+          "body": "With *avoir*, the past participle normally never changes: *j'ai rangé les factures*. But when the direct object (the answer to *what?*) comes **before** the verb, the participle agrees with it like an adjective: *les factures que j'ai rangées*, *je les ai rangées*. Ask *what?* and look left: if the answer is already written, add **-e**, **-s** or **-es**.",
+          "examples": [
+            {
+              "fr": "J'ai rangé les factures. Les factures ? Je les ai rangées.",
+              "en": "I've put the bills away. The bills? I've put them away."
+            },
+            {
+              "fr": "La quittance de loyer que tu as égarée était sous le canapé.",
+              "en": "The rent receipt you mislaid was under the sofa."
+            },
+            {
+              "fr": "J'ai affranchi les enveloppes, mais je ne les ai pas encore postées.",
+              "en": "I've stamped the envelopes, but I haven't posted them yet."
+            }
+          ]
+        },
+        {
+          "id": "u63-l1-n2",
+          "title": "Three places the object hides",
+          "body": "The object comes first in three cases: after **que** (*la lettre que j'ai écrite*), as a pronoun **le, la, l', les** (*je l'ai lue*, about a letter), and in questions with **quel** or **combien de** (*combien de lettres as-tu écrites ?*). With *l'*, look back to see what it stands for: *ta lettre ? Je l'ai reçue.*",
+          "examples": [
+            {
+              "fr": "Ta lettre ? Je l'ai reçue hier.",
+              "en": "Your letter? I got it yesterday."
+            },
+            {
+              "fr": "Quelles pièces as-tu envoyées à la mairie ?",
+              "en": "Which documents did you send to the town hall?"
+            },
+            {
+              "fr": "Combien de relevés de compte as-tu archivés ?",
+              "en": "How many bank statements have you filed away?"
+            }
+          ]
+        },
+        {
+          "id": "u63-l1-n3",
+          "title": "Sometimes you can hear it",
+          "body": "With most verbs the agreement is silent (*rangé, rangée*). But participles ending in a consonant let you hear it: *écrit → écrite*, *pris → prise*, *fait → faite*, *mis → mise*. Careful speakers pronounce the t in *la lettre que j'ai écrite*.",
+          "examples": [
+            {
+              "fr": "La lettre que j'ai écrite est partie ce matin.",
+              "en": "The letter I wrote went off this morning."
+            },
+            {
+              "fr": "Ces photos, c'est Léa qui les a prises.",
+              "en": "Léa is the one who took these photos."
+            },
+            {
+              "fr": "Les erreurs que tu as faites ne sont pas graves.",
+              "en": "The mistakes you made aren't serious."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u63-l1-w1",
+          "fr": "l'accusé de réception",
+          "en": "acknowledgement of receipt",
+          "tip": "Masculine. Une lettre recommandée avec accusé de réception."
+        },
+        {
+          "id": "u63-l1-w2",
+          "fr": "affranchir",
+          "en": "to put a stamp on, to pay the postage",
+          "tip": "Like finir. Une lettre mal affranchie = not enough stamps."
+        },
+        {
+          "id": "u63-l1-w3",
+          "fr": "le cachet de la poste",
+          "en": "postmark",
+          "tip": "Le cachet de la poste faisant foi = the postmark date counts."
+        },
+        {
+          "id": "u63-l1-w4",
+          "fr": "l'en-tête",
+          "en": "letterhead, heading",
+          "tip": "Masculine. Plural: des en-têtes."
+        },
+        {
+          "id": "u63-l1-w5",
+          "fr": "réexpédier",
+          "en": "to forward (mail), to send on",
+          "tip": "Like préférer: je réexpédie."
+        },
+        {
+          "id": "u63-l1-w6",
+          "fr": "la quittance de loyer",
+          "en": "rent receipt"
+        },
+        {
+          "id": "u63-l1-w7",
+          "fr": "le relevé de compte",
+          "en": "bank statement"
+        },
+        {
+          "id": "u63-l1-w8",
+          "fr": "le bulletin de salaire",
+          "en": "payslip",
+          "tip": "Also la fiche de paie."
+        },
+        {
+          "id": "u63-l1-w9",
+          "fr": "l'avis d'imposition",
+          "en": "tax notice",
+          "tip": "Masculine. It tells you how much tax to pay."
+        },
+        {
+          "id": "u63-l1-w10",
+          "fr": "le récépissé",
+          "en": "receipt (for a document handed in)",
+          "tip": "Keep the récépissé when you hand in a file."
+        },
+        {
+          "id": "u63-l1-w11",
+          "fr": "égarer",
+          "en": "to mislay",
+          "tip": "Softer than perdre: j'ai égaré mes lunettes."
+        },
+        {
+          "id": "u63-l1-w12",
+          "fr": "archiver",
+          "en": "to file away, to archive"
+        },
+        {
+          "id": "u63-l1-w13",
+          "fr": "la paperasse",
+          "en": "paperwork (annoying)",
+          "tip": "Familiar and a bit negative."
+        },
+        {
+          "id": "u63-l1-w14",
+          "fr": "le pli",
+          "en": "envelope, letter (formal)",
+          "tip": "Sous pli séparé = in a separate envelope."
+        },
+        {
+          "id": "u63-l1-w15",
+          "fr": "la pochette",
+          "en": "plastic sleeve, folder",
+          "tip": "Une pochette transparente."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u63-l1-s1",
+          "fr": "Les factures ? Je les ai rangées dans le classeur.",
+          "en": "The bills? I've put them away in the binder.",
+          "note": "u63-l1-n1"
+        },
+        {
+          "id": "u63-l1-s2",
+          "fr": "La quittance de loyer que tu as égarée était sous le canapé.",
+          "en": "The rent receipt you mislaid was under the sofa.",
+          "note": "u63-l1-n1"
+        },
+        {
+          "id": "u63-l1-s3",
+          "fr": "J'ai affranchi les enveloppes, mais je ne les ai pas encore postées.",
+          "en": "I've stamped the envelopes, but I haven't posted them yet.",
+          "note": "u63-l1-n1"
+        },
+        {
+          "id": "u63-l1-s4",
+          "fr": "Ta lettre ? Je l'ai reçue hier.",
+          "en": "Your letter? I got it yesterday.",
+          "note": "u63-l1-n2"
+        },
+        {
+          "id": "u63-l1-s5",
+          "fr": "Quelles pièces as-tu envoyées à la mairie ?",
+          "en": "Which documents did you send to the town hall?",
+          "note": "u63-l1-n2"
+        },
+        {
+          "id": "u63-l1-s6",
+          "fr": "Combien de relevés de compte as-tu archivés ?",
+          "en": "How many bank statements have you filed away?",
+          "note": "u63-l1-n2"
+        },
+        {
+          "id": "u63-l1-s7",
+          "fr": "Les bulletins de salaire qu'on m'a envoyés sont incomplets.",
+          "en": "The payslips I was sent are incomplete.",
+          "note": "u63-l1-n2"
+        },
+        {
+          "id": "u63-l1-s8",
+          "fr": "La lettre que j'ai écrite est partie ce matin.",
+          "en": "The letter I wrote went off this morning.",
+          "note": "u63-l1-n3"
+        },
+        {
+          "id": "u63-l1-s9",
+          "fr": "Ces photos, c'est Léa qui les a prises.",
+          "en": "Léa is the one who took these photos.",
+          "note": "u63-l1-n3"
+        },
+        {
+          "id": "u63-l1-s10",
+          "fr": "Les erreurs que tu as faites ne sont pas graves.",
+          "en": "The mistakes you made aren't serious.",
+          "note": "u63-l1-n3"
+        },
+        {
+          "id": "u63-l1-s11",
+          "fr": "Envoyez votre dossier avant le 30 juin, le cachet de la poste faisant foi.",
+          "en": "Send your application before 30 June; the postmark date counts."
+        },
+        {
+          "id": "u63-l1-s12",
+          "fr": "Quand vous déposerez votre dossier, gardez bien le récépissé.",
+          "en": "When you hand in your file, make sure you keep the receipt."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u63-l1-g1",
+          "prompt": "Les factures ? Je les ai ___ dans le classeur.",
+          "en": "The bills? I've put them away in the binder.",
+          "answer": "rangées",
+          "options": [
+            "rangées",
+            "rangé",
+            "rangés"
+          ],
+          "why": "u63-l1-n1"
+        },
+        {
+          "id": "u63-l1-g2",
+          "prompt": "La quittance que tu as ___ était sous le canapé.",
+          "en": "The receipt you mislaid was under the sofa.",
+          "answer": "égarée",
+          "options": [
+            "égarée",
+            "égaré",
+            "égarer"
+          ],
+          "why": "u63-l1-n1"
+        },
+        {
+          "id": "u63-l1-g3",
+          "prompt": "J'ai ___ les enveloppes ce matin.",
+          "en": "I stamped the envelopes this morning.",
+          "answer": "affranchi",
+          "options": [
+            "affranchi",
+            "affranchies",
+            "affranchis"
+          ],
+          "why": "u63-l1-n1"
+        },
+        {
+          "id": "u63-l1-g4",
+          "prompt": "Quelles pièces as-tu ___ à la mairie ?",
+          "en": "Which documents did you send to the town hall?",
+          "answer": "envoyées",
+          "options": [
+            "envoyées",
+            "envoyé",
+            "envoyés"
+          ],
+          "why": "u63-l1-n2"
+        },
+        {
+          "id": "u63-l1-g5",
+          "prompt": "Ta lettre ? Je l'ai ___ hier.",
+          "en": "Your letter? I got it yesterday.",
+          "answer": "reçue",
+          "options": [
+            "reçue",
+            "reçu",
+            "reçus"
+          ],
+          "why": "u63-l1-n2"
+        },
+        {
+          "id": "u63-l1-g6",
+          "prompt": "La lettre que j'ai ___ est partie ce matin.",
+          "en": "The letter I wrote went off this morning.",
+          "answer": "écrite",
+          "options": [
+            "écrite",
+            "écrit",
+            "écrites"
+          ],
+          "why": "u63-l1-n3"
+        },
+        {
+          "id": "u63-l1-g7",
+          "prompt": "Les erreurs que tu as ___ ne sont pas graves.",
+          "en": "The mistakes you made aren't serious.",
+          "answer": "faites",
+          "options": [
+            "faites",
+            "fait",
+            "faits"
+          ],
+          "why": "u63-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u63-l1-v1",
+          "kind": "table",
+          "title": "Does the participle agree?",
+          "caption": "Only when the direct object is already written before avoir.",
+          "head": [
+            "Sentence",
+            "Object before avoir?",
+            "Participle"
+          ],
+          "rows": [
+            [
+              "J'ai rangé les factures.",
+              "No",
+              "rangé"
+            ],
+            [
+              "les factures que j'ai rangées",
+              "Yes: que = les factures",
+              "rangées"
+            ],
+            [
+              "Je les ai rangées.",
+              "Yes: les = les factures",
+              "rangées"
+            ],
+            [
+              "Quelles factures as-tu rangées ?",
+              "Yes: quelles factures",
+              "rangées"
+            ],
+            [
+              "J'en ai rangé trois.",
+              "en: never agrees (lesson 3)",
+              "rangé"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u63-l2",
+      "title": "Pronominal verbs",
+      "goal": "I can decide whether a pronominal verb agrees in the past: se sont réconciliées, se sont parlé.",
+      "notes": [
+        {
+          "id": "u63-l2-n1",
+          "title": "Most pronominal verbs agree",
+          "body": "Pronominal verbs take **être** in the past, and most of the time the participle agrees with the subject: *elles se sont réconciliées*, *ils se sont perdus de vue*. Strictly, it agrees with **se** when *se* is the direct object (they reconciled *each other*), which is the case for most of these verbs.",
+          "examples": [
+            {
+              "fr": "Léa et Capucine se sont réconciliées hier soir.",
+              "en": "Léa and Capucine made up last night."
+            },
+            {
+              "fr": "Après le lycée, Hugo et son meilleur ami se sont perdus de vue.",
+              "en": "After secondary school, Hugo and his best friend lost touch."
+            },
+            {
+              "fr": "Elle s'est confiée à sa sœur.",
+              "en": "She confided in her sister."
+            }
+          ]
+        },
+        {
+          "id": "u63-l2-n2",
+          "title": "Se = \"to each other\": no agreement",
+          "body": "If the verb normally takes **à** (*parler à, écrire à, téléphoner à, succéder à, nuire à*), *se* means *to each other* and the participle **does not agree**: *elles se sont parlé*, *ils se sont écrit*. Test: you say *écrire à quelqu'un*, not *écrire quelqu'un*, so no agreement.",
+          "examples": [
+            {
+              "fr": "Léa et Hugo se sont téléphoné tous les soirs.",
+              "en": "Léa and Hugo phoned each other every evening."
+            },
+            {
+              "fr": "Elles se sont écrit pendant dix ans.",
+              "en": "They wrote to each other for ten years."
+            },
+            {
+              "fr": "Trois maires se sont succédé depuis 1990.",
+              "en": "Three mayors have followed one another since 1990."
+            }
+          ]
+        },
+        {
+          "id": "u63-l2-n3",
+          "title": "An object after the verb: no agreement",
+          "body": "When a direct object comes **after** the verb, *se* only means *to herself* or *to each other*, so the participle stays unchanged: *elle s'est lavée*, but *elle s'est lavé les mains*. The same goes for *se serrer la main*, *se faire la bise* and *se donner rendez-vous*.",
+          "examples": [
+            {
+              "fr": "Elle s'est lavé les mains avant de cuisiner.",
+              "en": "She washed her hands before cooking."
+            },
+            {
+              "fr": "Les deux candidats se sont serré la main.",
+              "en": "The two candidates shook hands."
+            },
+            {
+              "fr": "Ils se sont donné rendez-vous devant la gare.",
+              "en": "They arranged to meet outside the station."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u63-l2-w1",
+          "fr": "se réconcilier",
+          "en": "to make up, to be reconciled"
+        },
+        {
+          "id": "u63-l2-w2",
+          "fr": "se brouiller",
+          "en": "to fall out",
+          "tip": "Se brouiller avec quelqu'un. Stronger than se disputer."
+        },
+        {
+          "id": "u63-l2-w3",
+          "fr": "se succéder",
+          "en": "to follow one another",
+          "tip": "No agreement: ils se sont succédé."
+        },
+        {
+          "id": "u63-l2-w4",
+          "fr": "se nuire",
+          "en": "to harm each other, to harm oneself",
+          "tip": "Like nuire à: no agreement, ils se sont nui."
+        },
+        {
+          "id": "u63-l2-w5",
+          "fr": "se confier à",
+          "en": "to confide in",
+          "tip": "Elle s'est confiée à moi."
+        },
+        {
+          "id": "u63-l2-w6",
+          "fr": "se serrer la main",
+          "en": "to shake hands"
+        },
+        {
+          "id": "u63-l2-w7",
+          "fr": "s'entraider",
+          "en": "to help one another",
+          "tip": "Les voisins se sont entraidés."
+        },
+        {
+          "id": "u63-l2-w8",
+          "fr": "se perdre de vue",
+          "en": "to lose touch"
+        },
+        {
+          "id": "u63-l2-w9",
+          "fr": "se faire la bise",
+          "en": "to greet each other with a kiss on the cheek",
+          "tip": "How many kisses depends on the region."
+        },
+        {
+          "id": "u63-l2-w10",
+          "fr": "se lier d'amitié",
+          "en": "to become friends",
+          "tip": "Elles se sont liées d'amitié en sixième."
+        },
+        {
+          "id": "u63-l2-w11",
+          "fr": "se chamailler",
+          "en": "to squabble, to bicker",
+          "tip": "Familiar: brothers and sisters se chamaillent."
+        },
+        {
+          "id": "u63-l2-w12",
+          "fr": "se jalouser",
+          "en": "to be jealous of each other"
+        },
+        {
+          "id": "u63-l2-w13",
+          "fr": "se côtoyer",
+          "en": "to rub shoulders, to mix with each other",
+          "tip": "Like nettoyer: ils se côtoient."
+        },
+        {
+          "id": "u63-l2-w14",
+          "fr": "se donner rendez-vous",
+          "en": "to arrange to meet",
+          "tip": "No agreement: elles se sont donné rendez-vous."
+        },
+        {
+          "id": "u63-l2-w15",
+          "fr": "se fréquenter",
+          "en": "to see each other, to go out together"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u63-l2-s1",
+          "fr": "Léa et Capucine se sont réconciliées hier soir.",
+          "en": "Léa and Capucine made up last night.",
+          "note": "u63-l2-n1"
+        },
+        {
+          "id": "u63-l2-s2",
+          "fr": "Après le lycée, Hugo et son meilleur ami se sont perdus de vue.",
+          "en": "After secondary school, Hugo and his best friend lost touch.",
+          "note": "u63-l2-n1"
+        },
+        {
+          "id": "u63-l2-s3",
+          "fr": "Elle s'est confiée à sa sœur.",
+          "en": "She confided in her sister.",
+          "note": "u63-l2-n1"
+        },
+        {
+          "id": "u63-l2-s4",
+          "fr": "Noisette et Plume se sont liées d'amitié à l'école primaire.",
+          "en": "Noisette and Plume became friends at primary school.",
+          "note": "u63-l2-n1"
+        },
+        {
+          "id": "u63-l2-s5",
+          "fr": "Pendant les inondations, les voisins se sont entraidés.",
+          "en": "During the floods, the neighbours helped one another.",
+          "note": "u63-l2-n1"
+        },
+        {
+          "id": "u63-l2-s6",
+          "fr": "Léa et Hugo se sont téléphoné tous les soirs.",
+          "en": "Léa and Hugo phoned each other every evening.",
+          "note": "u63-l2-n2"
+        },
+        {
+          "id": "u63-l2-s7",
+          "fr": "Elles se sont écrit pendant dix ans.",
+          "en": "They wrote to each other for ten years.",
+          "note": "u63-l2-n2"
+        },
+        {
+          "id": "u63-l2-s8",
+          "fr": "Trois maires se sont succédé depuis 1990.",
+          "en": "Three mayors have followed one another since 1990.",
+          "note": "u63-l2-n2"
+        },
+        {
+          "id": "u63-l2-s9",
+          "fr": "Les deux candidats se sont serré la main.",
+          "en": "The two candidates shook hands.",
+          "note": "u63-l2-n3"
+        },
+        {
+          "id": "u63-l2-s10",
+          "fr": "Elles se sont fait la bise devant la boulangerie.",
+          "en": "They kissed each other hello outside the bakery.",
+          "note": "u63-l2-n3"
+        },
+        {
+          "id": "u63-l2-s11",
+          "fr": "Ils se sont donné rendez-vous devant la gare.",
+          "en": "They arranged to meet outside the station.",
+          "note": "u63-l2-n3"
+        },
+        {
+          "id": "u63-l2-s12",
+          "fr": "Ces deux frères se chamaillent sans arrêt, mais ils s'adorent.",
+          "en": "Those two brothers bicker all the time, but they adore each other."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u63-l2-g1",
+          "prompt": "Léa et Capucine se sont ___ hier soir.",
+          "en": "Léa and Capucine made up last night.",
+          "answer": "réconciliées",
+          "options": [
+            "réconciliées",
+            "réconcilié",
+            "réconciliés"
+          ],
+          "why": "u63-l2-n1"
+        },
+        {
+          "id": "u63-l2-g2",
+          "prompt": "Elle s'est ___ à sa sœur.",
+          "en": "She confided in her sister.",
+          "answer": "confiée",
+          "options": [
+            "confiée",
+            "confié",
+            "confier"
+          ],
+          "why": "u63-l2-n1"
+        },
+        {
+          "id": "u63-l2-g3",
+          "prompt": "Elles se sont ___ pendant dix ans.",
+          "en": "They wrote to each other for ten years.",
+          "answer": "écrit",
+          "options": [
+            "écrit",
+            "écrites",
+            "écrits"
+          ],
+          "why": "u63-l2-n2"
+        },
+        {
+          "id": "u63-l2-g4",
+          "prompt": "Léa et Hugo se sont ___ tous les soirs.",
+          "en": "Léa and Hugo phoned each other every evening.",
+          "answer": "téléphoné",
+          "options": [
+            "téléphoné",
+            "téléphonés",
+            "téléphonées"
+          ],
+          "why": "u63-l2-n2"
+        },
+        {
+          "id": "u63-l2-g5",
+          "prompt": "Trois maires se sont ___ depuis 1990.",
+          "en": "Three mayors have followed one another since 1990.",
+          "answer": "succédé",
+          "options": [
+            "succédé",
+            "succédés",
+            "succéder"
+          ],
+          "why": "u63-l2-n2"
+        },
+        {
+          "id": "u63-l2-g6",
+          "prompt": "Les deux candidats se sont ___ la main.",
+          "en": "The two candidates shook hands.",
+          "answer": "serré",
+          "options": [
+            "serré",
+            "serrés",
+            "serrées"
+          ],
+          "why": "u63-l2-n3"
+        },
+        {
+          "id": "u63-l2-g7",
+          "prompt": "Ils se sont ___ rendez-vous devant la gare.",
+          "en": "They arranged to meet outside the station.",
+          "answer": "donné",
+          "options": [
+            "donné",
+            "donnés",
+            "donner"
+          ],
+          "why": "u63-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u63-l2-v1",
+          "kind": "table",
+          "title": "Pronominal verbs: agree or not?",
+          "caption": "Take se away and look at the verb: a direct object (agree), or à / an object after it (no agreement)?",
+          "head": [
+            "Verb",
+            "Without se",
+            "In the past"
+          ],
+          "rows": [
+            [
+              "se réconcilier",
+              "réconcilier quelqu'un",
+              "elles se sont réconciliées"
+            ],
+            [
+              "se perdre de vue",
+              "perdre quelqu'un de vue",
+              "ils se sont perdus de vue"
+            ],
+            [
+              "s'écrire",
+              "écrire à quelqu'un",
+              "elles se sont écrit"
+            ],
+            [
+              "se téléphoner",
+              "téléphoner à quelqu'un",
+              "ils se sont téléphoné"
+            ],
+            [
+              "se serrer la main",
+              "serrer la main à quelqu'un",
+              "ils se sont serré la main"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u63-l3",
+      "title": "Common traps",
+      "goal": "I can spot the cases where the participle never agrees: en, fait + infinitive and impersonal verbs.",
+      "notes": [
+        {
+          "id": "u63-l3-n1",
+          "title": "En: no agreement",
+          "body": "When the object before the verb is **en** (some, of them), the participle **does not agree**: *des chaussures ? J'en ai acheté deux paires*. *En* is not a real direct object, so the participle stays as it is.",
+          "examples": [
+            {
+              "fr": "Des chaussures ? J'en ai acheté deux paires.",
+              "en": "Shoes? I bought two pairs."
+            },
+            {
+              "fr": "Des lettres de Plume ? J'en ai reçu plusieurs cet été.",
+              "en": "Letters from Plume? I got several this summer."
+            },
+            {
+              "fr": "Des fautes, tu en as fait beaucoup dans ta dictée ?",
+              "en": "Did you make many mistakes in your dictation?"
+            }
+          ]
+        },
+        {
+          "id": "u63-l3-n2",
+          "title": "Fait + infinitive never agrees",
+          "body": "**Fait** followed by an infinitive (having something done) never changes: *elle s'est fait couper les cheveux*, *la robe que j'ai fait raccourcir*. Since the 1990 spelling reform, **laissé** + infinitive may stay unchanged too: *elle s'est laissé convaincre*.",
+          "examples": [
+            {
+              "fr": "Capucine s'est fait couper les cheveux.",
+              "en": "Capucine had her hair cut."
+            },
+            {
+              "fr": "La robe que j'ai fait raccourcir est prête.",
+              "en": "The dress I had shortened is ready."
+            },
+            {
+              "fr": "Ses bottes, Basile les a fait ressemeler chez le cordonnier.",
+              "en": "Basile had his boots resoled at the cobbler's."
+            }
+          ]
+        },
+        {
+          "id": "u63-l3-n3",
+          "title": "Il a fallu, il a fait: impersonal verbs never agree",
+          "body": "With impersonal verbs, where *il* means nobody (*il faut, il fait chaud*), the participle never agrees, even after *que*: *les efforts qu'il a fallu*, *la chaleur qu'il a fait*.",
+          "examples": [
+            {
+              "fr": "Tu imagines les efforts qu'il a fallu !",
+              "en": "Just imagine the effort it took!"
+            },
+            {
+              "fr": "Tu te souviens de la chaleur qu'il a fait en juillet ?",
+              "en": "Do you remember how hot it was in July?"
+            },
+            {
+              "fr": "Les retouches qu'il a fallu faire ont pris une semaine.",
+              "en": "The alterations that had to be done took a week."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u63-l3-w1",
+          "fr": "la coupe",
+          "en": "haircut",
+          "tip": "Une coupe courte. From couper."
+        },
+        {
+          "id": "u63-l3-w2",
+          "fr": "la frange",
+          "en": "fringe, bangs"
+        },
+        {
+          "id": "u63-l3-w3",
+          "fr": "les mèches",
+          "en": "highlights (in hair)",
+          "tip": "Une mèche = a lock of hair."
+        },
+        {
+          "id": "u63-l3-w4",
+          "fr": "teindre",
+          "en": "to dye",
+          "tip": "Like peindre. Past participle: teint."
+        },
+        {
+          "id": "u63-l3-w5",
+          "fr": "raccourcir",
+          "en": "to shorten",
+          "tip": "Like finir: je raccourcis."
+        },
+        {
+          "id": "u63-l3-w6",
+          "fr": "retoucher",
+          "en": "to alter (clothes); to touch up",
+          "tip": "Une retouche = an alteration."
+        },
+        {
+          "id": "u63-l3-w7",
+          "fr": "l'ourlet",
+          "en": "hem",
+          "tip": "Masculine: faire un ourlet."
+        },
+        {
+          "id": "u63-l3-w8",
+          "fr": "la couturière",
+          "en": "dressmaker, seamstress",
+          "tip": "Le couturier is also a fashion designer."
+        },
+        {
+          "id": "u63-l3-w9",
+          "fr": "le cordonnier",
+          "en": "cobbler, shoe repairer"
+        },
+        {
+          "id": "u63-l3-w10",
+          "fr": "ressemeler",
+          "en": "to resole",
+          "tip": "Like appeler: je ressemelle."
+        },
+        {
+          "id": "u63-l3-w11",
+          "fr": "la semelle",
+          "en": "sole (of a shoe)"
+        },
+        {
+          "id": "u63-l3-w12",
+          "fr": "le serrurier",
+          "en": "locksmith",
+          "tip": "From la serrure, the lock."
+        },
+        {
+          "id": "u63-l3-w13",
+          "fr": "le pressing",
+          "en": "dry cleaner's"
+        },
+        {
+          "id": "u63-l3-w14",
+          "fr": "la fermeture éclair",
+          "en": "zip",
+          "tip": "Also la fermeture à glissière."
+        },
+        {
+          "id": "u63-l3-w15",
+          "fr": "le ramoneur",
+          "en": "chimney sweep",
+          "tip": "Ramoner = to sweep a chimney."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u63-l3-s1",
+          "fr": "Des chaussures ? J'en ai acheté deux paires.",
+          "en": "Shoes? I bought two pairs.",
+          "note": "u63-l3-n1"
+        },
+        {
+          "id": "u63-l3-s2",
+          "fr": "Des lettres de Plume ? J'en ai reçu plusieurs cet été.",
+          "en": "Letters from Plume? I got several this summer.",
+          "note": "u63-l3-n1"
+        },
+        {
+          "id": "u63-l3-s3",
+          "fr": "Des fautes, tu en as fait beaucoup dans ta dictée ?",
+          "en": "Did you make many mistakes in your dictation?",
+          "note": "u63-l3-n1"
+        },
+        {
+          "id": "u63-l3-s4",
+          "fr": "Capucine s'est fait couper les cheveux.",
+          "en": "Capucine had her hair cut.",
+          "note": "u63-l3-n2"
+        },
+        {
+          "id": "u63-l3-s5",
+          "fr": "La robe que j'ai fait raccourcir est prête.",
+          "en": "The dress I had shortened is ready.",
+          "note": "u63-l3-n2"
+        },
+        {
+          "id": "u63-l3-s6",
+          "fr": "Ses bottes, Basile les a fait ressemeler chez le cordonnier.",
+          "en": "Basile had his boots resoled at the cobbler's.",
+          "note": "u63-l3-n2"
+        },
+        {
+          "id": "u63-l3-s7",
+          "fr": "Léa s'est fait faire des mèches et une frange.",
+          "en": "Léa had highlights and a fringe done.",
+          "note": "u63-l3-n2"
+        },
+        {
+          "id": "u63-l3-s8",
+          "fr": "Tu imagines les efforts qu'il a fallu !",
+          "en": "Just imagine the effort it took!",
+          "note": "u63-l3-n3"
+        },
+        {
+          "id": "u63-l3-s9",
+          "fr": "Tu te souviens de la chaleur qu'il a fait en juillet ?",
+          "en": "Do you remember how hot it was in July?",
+          "note": "u63-l3-n3"
+        },
+        {
+          "id": "u63-l3-s10",
+          "fr": "La fermeture éclair de ma robe est cassée : je l'ai apportée à la couturière.",
+          "en": "The zip on my dress is broken: I've taken it to the dressmaker."
+        },
+        {
+          "id": "u63-l3-s11",
+          "fr": "Le serrurier a changé la serrure en dix minutes.",
+          "en": "The locksmith changed the lock in ten minutes."
+        },
+        {
+          "id": "u63-l3-s12",
+          "fr": "J'ai déposé ma veste au pressing ce matin.",
+          "en": "I dropped my jacket off at the dry cleaner's this morning."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u63-l3-g1",
+          "prompt": "Des chaussures ? J'en ai ___ deux paires.",
+          "en": "Shoes? I bought two pairs.",
+          "answer": "acheté",
+          "options": [
+            "acheté",
+            "achetées",
+            "achetés"
+          ],
+          "why": "u63-l3-n1"
+        },
+        {
+          "id": "u63-l3-g2",
+          "prompt": "Des lettres de Plume ? J'en ai ___ plusieurs.",
+          "en": "Letters from Plume? I got several.",
+          "answer": "reçu",
+          "options": [
+            "reçu",
+            "reçues",
+            "reçus"
+          ],
+          "why": "u63-l3-n1"
+        },
+        {
+          "id": "u63-l3-g3",
+          "prompt": "Capucine s'est ___ couper les cheveux.",
+          "en": "Capucine had her hair cut.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "faite",
+            "faits"
+          ],
+          "why": "u63-l3-n2"
+        },
+        {
+          "id": "u63-l3-g4",
+          "prompt": "La robe que j'ai ___ raccourcir est prête.",
+          "en": "The dress I had shortened is ready.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "faite",
+            "faites"
+          ],
+          "why": "u63-l3-n2"
+        },
+        {
+          "id": "u63-l3-g5",
+          "prompt": "Tu imagines les efforts qu'il a ___ !",
+          "en": "Just imagine the effort it took!",
+          "answer": "fallu",
+          "options": [
+            "fallu",
+            "fallus",
+            "falloir"
+          ],
+          "why": "u63-l3-n3"
+        },
+        {
+          "id": "u63-l3-g6",
+          "prompt": "Tu te souviens de la chaleur qu'il a ___ en juillet ?",
+          "en": "Do you remember how hot it was in July?",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "faite",
+            "faits"
+          ],
+          "why": "u63-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u63-l3-v1",
+          "kind": "table",
+          "title": "No agreement, even with the object first",
+          "caption": "Four traps that catch even native speakers.",
+          "head": [
+            "Trap",
+            "Example",
+            "Why"
+          ],
+          "rows": [
+            [
+              "en",
+              "Des pommes ? J'en ai mangé trois.",
+              "en is not a real direct object"
+            ],
+            [
+              "fait + infinitive",
+              "la robe que j'ai fait raccourcir",
+              "fait + infinitive never changes"
+            ],
+            [
+              "laissé + infinitive",
+              "elle s'est laissé convaincre",
+              "allowed since the 1990 reform"
+            ],
+            [
+              "impersonal verb",
+              "la chaleur qu'il a fait",
+              "il is nobody, so nothing to agree with"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u63-l4",
+      "title": "Spelling the past",
+      "goal": "I can choose between -é, -er and -ez, hear the hidden letter of a participle, and tell a from à.",
+      "notes": [
+        {
+          "id": "u63-l4-n1",
+          "title": "-é, -er or -ez? The vendre test",
+          "body": "*Posté, poster, postez* all sound the same. Swap in **vendre**: if you would say *vendu*, write **-é** (participle); if *vendre*, write **-er** (infinitive); if *vendez*, write **-ez**. After *à, de, pour, sans* and after verbs like *aller, vouloir, pouvoir*, it is almost always the infinitive.",
+          "examples": [
+            {
+              "fr": "J'ai oublié de poster la lettre.",
+              "en": "I forgot to post the letter. (J'ai vendu… de vendre)"
+            },
+            {
+              "fr": "Vous allez rayer ce mot et le remplacer par un autre.",
+              "en": "You're going to cross this word out and replace it with another. (vendre)"
+            },
+            {
+              "fr": "Elle a commencé à corriger les coquilles.",
+              "en": "She started correcting the typos. (vendu… à vendre)"
+            }
+          ]
+        },
+        {
+          "id": "u63-l4-n2",
+          "title": "-i, -is or -it? Make it feminine",
+          "body": "Participles like *fini, pris, écrit* end in a silent letter or none. Make them feminine to hear it: *finie* → **fini**, *prise* → **pris**, *écrite* → **écrit**. So never « il a prit »: *une décision prise* shows the s.",
+          "examples": [
+            {
+              "fr": "Il a pris le train de sept heures.",
+              "en": "He took the seven o'clock train. (une décision prise)"
+            },
+            {
+              "fr": "J'ai écrit trois pages, mais je n'ai pas fini.",
+              "en": "I've written three pages, but I haven't finished. (une page écrite, une page finie)"
+            },
+            {
+              "fr": "Elle a mis une virgule après chaque mot.",
+              "en": "She put a comma after every word. (la table est mise)"
+            }
+          ]
+        },
+        {
+          "id": "u63-l4-n3",
+          "title": "A or à, on or ont",
+          "body": "Two classic slips. **A** is the verb *avoir*: you can swap it for *avait*. **À** is the preposition: *il a pensé à toi*. **Ont** is *avoir* (swap for *avaient*); **on** is the pronoun (swap for *il*): *on a fini, ils ont fini*.",
+          "examples": [
+            {
+              "fr": "Il a pensé à toi toute la journée.",
+              "en": "He thought about you all day."
+            },
+            {
+              "fr": "On a fini, et les autres ont fini aussi.",
+              "en": "We've finished, and the others have finished too."
+            },
+            {
+              "fr": "Elle a commencé à écrire à huit heures.",
+              "en": "She started writing at eight."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u63-l4-w1",
+          "fr": "la faute d'orthographe",
+          "en": "spelling mistake"
+        },
+        {
+          "id": "u63-l4-w2",
+          "fr": "le correcteur orthographique",
+          "en": "spellchecker",
+          "tip": "It doesn't catch every agreement!"
+        },
+        {
+          "id": "u63-l4-w3",
+          "fr": "l'homophone",
+          "en": "word that sounds the same, homophone",
+          "tip": "Masculine: a / à, on / ont, et / est."
+        },
+        {
+          "id": "u63-l4-w4",
+          "fr": "la virgule",
+          "en": "comma",
+          "tip": "Also the decimal point: 2,5 = two point five."
+        },
+        {
+          "id": "u63-l4-w5",
+          "fr": "rayer",
+          "en": "to cross out",
+          "tip": "Like payer: je raye or je raie."
+        },
+        {
+          "id": "u63-l4-w6",
+          "fr": "la minuscule",
+          "en": "lower-case letter",
+          "tip": "Opposite: la majuscule."
+        },
+        {
+          "id": "u63-l4-w7",
+          "fr": "l'accent aigu",
+          "en": "acute accent (é)",
+          "tip": "Masculine."
+        },
+        {
+          "id": "u63-l4-w8",
+          "fr": "l'accent grave",
+          "en": "grave accent (è, à, ù)"
+        },
+        {
+          "id": "u63-l4-w9",
+          "fr": "la coquille",
+          "en": "typo, misprint",
+          "tip": "Literally a shell."
+        },
+        {
+          "id": "u63-l4-w10",
+          "fr": "le point-virgule",
+          "en": "semicolon",
+          "tip": "Plural: des points-virgules."
+        },
+        {
+          "id": "u63-l4-w11",
+          "fr": "les guillemets",
+          "en": "quotation marks",
+          "tip": "French guillemets look « like this »."
+        },
+        {
+          "id": "u63-l4-w12",
+          "fr": "la parenthèse",
+          "en": "bracket, parenthesis",
+          "tip": "Entre parenthèses = in brackets; also \"by the way\"."
+        },
+        {
+          "id": "u63-l4-w13",
+          "fr": "l'apostrophe",
+          "en": "apostrophe",
+          "tip": "Feminine."
+        },
+        {
+          "id": "u63-l4-w14",
+          "fr": "le participe passé",
+          "en": "past participle",
+          "tip": "posté, fini, pris"
+        },
+        {
+          "id": "u63-l4-w15",
+          "fr": "l'infinitif",
+          "en": "infinitive",
+          "tip": "Masculine: poster, finir, prendre."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u63-l4-s1",
+          "fr": "J'ai oublié de poster la lettre.",
+          "en": "I forgot to post the letter.",
+          "note": "u63-l4-n1"
+        },
+        {
+          "id": "u63-l4-s2",
+          "fr": "Vous allez rayer ce mot et le remplacer par un autre.",
+          "en": "You're going to cross this word out and replace it with another.",
+          "note": "u63-l4-n1"
+        },
+        {
+          "id": "u63-l4-s3",
+          "fr": "Elle a commencé à corriger les coquilles.",
+          "en": "She started correcting the typos.",
+          "note": "u63-l4-n1"
+        },
+        {
+          "id": "u63-l4-s4",
+          "fr": "Il a pris le train de sept heures.",
+          "en": "He took the seven o'clock train.",
+          "note": "u63-l4-n2"
+        },
+        {
+          "id": "u63-l4-s5",
+          "fr": "J'ai écrit trois pages, mais je n'ai pas fini.",
+          "en": "I've written three pages, but I haven't finished.",
+          "note": "u63-l4-n2"
+        },
+        {
+          "id": "u63-l4-s6",
+          "fr": "Il a pensé à toi toute la journée.",
+          "en": "He thought about you all day.",
+          "note": "u63-l4-n3"
+        },
+        {
+          "id": "u63-l4-s7",
+          "fr": "On a fini, et les autres ont fini aussi.",
+          "en": "We've finished, and the others have finished too.",
+          "note": "u63-l4-n3"
+        },
+        {
+          "id": "u63-l4-s8",
+          "fr": "Le correcteur orthographique ne voit pas toutes les fautes d'accord.",
+          "en": "The spellchecker doesn't spot every agreement mistake."
+        },
+        {
+          "id": "u63-l4-s9",
+          "fr": "Mets ce titre entre guillemets et cette date entre parenthèses.",
+          "en": "Put this title in quotation marks and this date in brackets."
+        },
+        {
+          "id": "u63-l4-s10",
+          "fr": "Après un point-virgule, on continue avec une minuscule.",
+          "en": "After a semicolon, you carry on with a lower-case letter."
+        },
+        {
+          "id": "u63-l4-s11",
+          "fr": "« Été » prend deux accents aigus, et « père » un accent grave.",
+          "en": "\"Été\" takes two acute accents, and \"père\" a grave accent."
+        },
+        {
+          "id": "u63-l4-s12",
+          "fr": "Relis ta lettre : il reste une faute d'orthographe dans la première phrase.",
+          "en": "Read your letter again: there's still a spelling mistake in the first sentence."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u63-l4-g1",
+          "prompt": "J'ai oublié de ___ la lettre.",
+          "en": "I forgot to post the letter.",
+          "answer": "poster",
+          "options": [
+            "poster",
+            "posté",
+            "postez"
+          ],
+          "why": "u63-l4-n1"
+        },
+        {
+          "id": "u63-l4-g2",
+          "prompt": "Hier, elle a ___ trois coquilles.",
+          "en": "Yesterday she corrected three typos.",
+          "answer": "corrigé",
+          "options": [
+            "corrigé",
+            "corriger",
+            "corrigeait"
+          ],
+          "why": "u63-l4-n1"
+        },
+        {
+          "id": "u63-l4-g3",
+          "prompt": "Vous allez ___ ce mot.",
+          "en": "You're going to cross this word out.",
+          "answer": "rayer",
+          "options": [
+            "rayer",
+            "rayé",
+            "rayez"
+          ],
+          "why": "u63-l4-n1"
+        },
+        {
+          "id": "u63-l4-g4",
+          "prompt": "Il a ___ le train de sept heures.",
+          "en": "He took the seven o'clock train.",
+          "answer": "pris",
+          "options": [
+            "pris",
+            "prit",
+            "prie"
+          ],
+          "why": "u63-l4-n2"
+        },
+        {
+          "id": "u63-l4-g5",
+          "prompt": "J'ai ___ trois pages.",
+          "en": "I've written three pages.",
+          "answer": "écrit",
+          "options": [
+            "écrit",
+            "écris",
+            "écrie"
+          ],
+          "why": "u63-l4-n2"
+        },
+        {
+          "id": "u63-l4-g6",
+          "prompt": "Il a pensé ___ toi toute la journée.",
+          "en": "He thought about you all day.",
+          "answer": "à",
+          "options": [
+            "à",
+            "a"
+          ],
+          "why": "u63-l4-n3"
+        },
+        {
+          "id": "u63-l4-g7",
+          "prompt": "Les autres ___ fini aussi.",
+          "en": "The others have finished too.",
+          "answer": "ont",
+          "options": [
+            "ont",
+            "on"
+          ],
+          "why": "u63-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u63-l4-v1",
+          "kind": "table",
+          "title": "Sound-alike endings: the swap test",
+          "caption": "Swap in another word you can hear, then write what fits.",
+          "head": [
+            "You hear",
+            "Swap in",
+            "Write"
+          ],
+          "rows": [
+            [
+              "il a posté",
+              "il a vendu",
+              "-é"
+            ],
+            [
+              "pour poster",
+              "pour vendre",
+              "-er"
+            ],
+            [
+              "vous postez",
+              "vous vendez",
+              "-ez"
+            ],
+            [
+              "il a pris",
+              "une décision prise",
+              "-is"
+            ],
+            [
+              "il a / à toi",
+              "il avait / (no swap)",
+              "a / à"
+            ],
+            [
+              "ils ont / on a",
+              "ils avaient / il a",
+              "ont / on"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u63-l5",
+      "title": "A formal letter",
+      "goal": "I can follow a formal letter of thanks to an official and use its agreements and formulas.",
+      "notes": [
+        {
+          "id": "u63-l5-n1",
+          "title": "Agreement in a formal letter",
+          "body": "Formal letters are full of *que* + *avoir*: *la subvention que vous nous avez accordée*, *les dépenses que nous avons engagées*. Find what *que* stands for, then agree. Careful when **l'** stands for a whole idea, not a noun: *comme vous l'avez constaté*, no agreement.",
+          "examples": [
+            {
+              "fr": "Merci pour la subvention que vous nous avez accordée au printemps.",
+              "en": "Thank you for the grant you awarded us in the spring."
+            },
+            {
+              "fr": "Vous trouverez ci-joint le détail des dépenses que nous avons engagées.",
+              "en": "Please find enclosed the details of the expenses we incurred."
+            },
+            {
+              "fr": "Comme vous l'avez sans doute constaté, la fête a été un succès.",
+              "en": "As you will no doubt have noticed, the festival was a success."
+            }
+          ]
+        },
+        {
+          "id": "u63-l5-n2",
+          "title": "Formulas for an official",
+          "body": "To thank: *je tiens à vous exprimer toute notre gratitude*. To ask: *nous nous permettons de solliciter…*. To close a letter to an official: *je vous prie d'agréer, Monsieur le Maire, l'expression de ma haute considération*. Repeat the title from the opening (*Monsieur le Maire*) inside the closing formula.",
+          "examples": [
+            {
+              "fr": "Je tiens à vous exprimer toute notre gratitude.",
+              "en": "I would like to express our deep gratitude."
+            },
+            {
+              "fr": "Nous nous permettons de solliciter votre soutien pour l'an prochain.",
+              "en": "We are taking the liberty of requesting your support for next year."
+            },
+            {
+              "fr": "Je vous prie d'agréer, Monsieur le Maire, l'expression de ma haute considération.",
+              "en": "Yours faithfully (to the mayor)."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u63-l5-w1",
+          "fr": "accorder",
+          "en": "to grant, to award",
+          "tip": "Accorder une subvention, un délai."
+        },
+        {
+          "id": "u63-l5-w2",
+          "fr": "attribuer",
+          "en": "to allocate, to award",
+          "tip": "Le prix a été attribué à Léa."
+        },
+        {
+          "id": "u63-l5-w3",
+          "fr": "réitérer",
+          "en": "to repeat, to reiterate (formal)",
+          "tip": "Like préférer: je réitère."
+        },
+        {
+          "id": "u63-l5-w4",
+          "fr": "la gratitude",
+          "en": "gratitude"
+        },
+        {
+          "id": "u63-l5-w5",
+          "fr": "reconduire",
+          "en": "to renew, to continue (a grant, a contract)",
+          "tip": "Like conduire: reconduit."
+        },
+        {
+          "id": "u63-l5-w6",
+          "fr": "solliciter",
+          "en": "to request, to apply for (formal)",
+          "tip": "Solliciter un rendez-vous."
+        },
+        {
+          "id": "u63-l5-w7",
+          "fr": "les retombées",
+          "en": "effects, spin-offs, impact",
+          "tip": "Les retombées économiques."
+        },
+        {
+          "id": "u63-l5-w8",
+          "fr": "l'édition",
+          "en": "edition (of a festival or event)",
+          "tip": "Feminine. La première édition."
+        },
+        {
+          "id": "u63-l5-w9",
+          "fr": "l'appui",
+          "en": "support, backing (formal)",
+          "tip": "Masculine. Grâce à l'appui de la mairie."
+        },
+        {
+          "id": "u63-l5-w10",
+          "fr": "le montant",
+          "en": "amount, sum",
+          "tip": "Le montant total."
+        },
+        {
+          "id": "u63-l5-w11",
+          "fr": "le partenariat",
+          "en": "partnership, sponsorship"
+        },
+        {
+          "id": "u63-l5-w12",
+          "fr": "prévisionnel(le)",
+          "en": "projected, forecast",
+          "tip": "Le budget prévisionnel."
+        },
+        {
+          "id": "u63-l5-w13",
+          "fr": "engager des dépenses",
+          "en": "to incur expenses"
+        },
+        {
+          "id": "u63-l5-w14",
+          "fr": "se permettre de",
+          "en": "to take the liberty of",
+          "tip": "Je me permets de vous écrire…"
+        },
+        {
+          "id": "u63-l5-w15",
+          "fr": "la considération",
+          "en": "consideration, respect",
+          "tip": "Ma haute considération: closing formula for an official."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u63-l5-s1",
+          "fr": "Merci pour la subvention que vous nous avez accordée au printemps.",
+          "en": "Thank you for the grant you awarded us in the spring.",
+          "note": "u63-l5-n1"
+        },
+        {
+          "id": "u63-l5-s2",
+          "fr": "Vous trouverez ci-joint le détail des dépenses que nous avons engagées.",
+          "en": "Please find enclosed the details of the expenses we incurred.",
+          "note": "u63-l5-n1"
+        },
+        {
+          "id": "u63-l5-s3",
+          "fr": "Les factures, que j'ai classées par date, sont jointes à ce courrier.",
+          "en": "The invoices, which I have sorted by date, are enclosed with this letter.",
+          "note": "u63-l5-n1"
+        },
+        {
+          "id": "u63-l5-s4",
+          "fr": "Comme vous l'avez sans doute constaté, la fête a été un succès.",
+          "en": "As you will no doubt have noticed, the festival was a success.",
+          "note": "u63-l5-n1"
+        },
+        {
+          "id": "u63-l5-s5",
+          "fr": "Les recettes, que nous avions estimées à deux mille cinq cents euros, ont atteint trois mille cent euros.",
+          "en": "The takings, which we had estimated at two thousand five hundred euros, reached three thousand one hundred euros.",
+          "note": "u63-l5-n1"
+        },
+        {
+          "id": "u63-l5-s6",
+          "fr": "Je tiens à vous exprimer toute notre gratitude.",
+          "en": "I would like to express our deep gratitude.",
+          "note": "u63-l5-n2"
+        },
+        {
+          "id": "u63-l5-s7",
+          "fr": "Nous nous permettons de solliciter votre soutien pour l'an prochain.",
+          "en": "We are taking the liberty of requesting your support for next year.",
+          "note": "u63-l5-n2"
+        },
+        {
+          "id": "u63-l5-s8",
+          "fr": "Je vous prie d'agréer, Monsieur le Maire, l'expression de ma haute considération.",
+          "en": "Yours faithfully (to the mayor).",
+          "note": "u63-l5-n2"
+        },
+        {
+          "id": "u63-l5-s9",
+          "fr": "Les retombées pour les commerçants ont été très positives.",
+          "en": "The impact for the shopkeepers was very positive."
+        },
+        {
+          "id": "u63-l5-s10",
+          "fr": "La deuxième édition aura lieu l'été prochain.",
+          "en": "The second edition will take place next summer."
+        },
+        {
+          "id": "u63-l5-s11",
+          "fr": "Nos partenaires ont accepté de renouveler leur partenariat.",
+          "en": "Our sponsors have agreed to renew their sponsorship."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u63-l5-g1",
+          "prompt": "Merci pour la subvention que vous nous avez ___.",
+          "en": "Thank you for the grant you awarded us.",
+          "answer": "accordée",
+          "options": [
+            "accordée",
+            "accordé",
+            "accordées"
+          ],
+          "why": "u63-l5-n1"
+        },
+        {
+          "id": "u63-l5-g2",
+          "prompt": "Voici le détail des dépenses que nous avons ___.",
+          "en": "Here are the details of the expenses we incurred.",
+          "answer": "engagées",
+          "options": [
+            "engagées",
+            "engagé",
+            "engagés"
+          ],
+          "why": "u63-l5-n1"
+        },
+        {
+          "id": "u63-l5-g3",
+          "prompt": "Comme vous l'avez sans doute ___, la fête a été un succès.",
+          "en": "As you will no doubt have noticed, the festival was a success.",
+          "answer": "constaté",
+          "options": [
+            "constaté",
+            "constatée",
+            "constatés"
+          ],
+          "why": "u63-l5-n1"
+        },
+        {
+          "id": "u63-l5-g4",
+          "prompt": "Les factures, que j'ai ___ par date, sont jointes.",
+          "en": "The invoices, which I have sorted by date, are enclosed.",
+          "answer": "classées",
+          "options": [
+            "classées",
+            "classé",
+            "classés"
+          ],
+          "why": "u63-l5-n1"
+        },
+        {
+          "id": "u63-l5-g5",
+          "prompt": "Je vous prie d'agréer, Monsieur le Maire, l'expression de ma haute ___.",
+          "en": "Yours faithfully (to the mayor).",
+          "answer": "considération",
+          "options": [
+            "considération",
+            "salutations",
+            "amitié"
+          ],
+          "why": "u63-l5-n2"
+        },
+        {
+          "id": "u63-l5-g6",
+          "prompt": "Nous nous permettons de ___ votre soutien.",
+          "en": "We are taking the liberty of requesting your support.",
+          "answer": "solliciter",
+          "options": [
+            "solliciter",
+            "sollicité",
+            "sollicitez"
+          ],
+          "why": "u63-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u63-l5-v1",
+          "kind": "bars",
+          "title": "Where the town's grant went",
+          "unit": "€",
+          "caption": "The figures in Olive's letter: a made-up budget for the course's festival, 3 000 € in all.",
+          "items": [
+            {
+              "label": "Scène et sono",
+              "value": 1300
+            },
+            {
+              "label": "Sécurité",
+              "value": 900
+            },
+            {
+              "label": "Affiches",
+              "value": 400
+            },
+            {
+              "label": "Matériel",
+              "value": 400
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u63-l5-r1",
+          "kind": "letter",
+          "title": "Objet : bilan de la première édition",
+          "source": "Written for the course",
+          "intro": "After Vallonsec's first summer festival, Olive, the treasurer of the events committee, writes to the mayor to thank him for the town's grant and report on how it was spent. Look for every participle after que and check its agreement.",
+          "lines": [
+            {
+              "fr": "Comité des fêtes de Vallonsec",
+              "en": "Vallonsec events committee"
+            },
+            {
+              "fr": "Vallonsec, le 15 septembre",
+              "en": "Vallonsec, 15 September"
+            },
+            {
+              "fr": "Objet : bilan de la première édition de Vallonsec en fête",
+              "en": "Re: report on the first Vallonsec en fête festival"
+            },
+            {
+              "fr": "Monsieur le Maire,",
+              "en": "Dear Mayor,"
+            },
+            {
+              "fr": "Au nom du comité des fêtes, je tiens à vous exprimer toute notre gratitude pour la subvention de trois mille euros que vous nous avez accordée au printemps.",
+              "en": "On behalf of the events committee, I would like to express our deep gratitude for the grant of three thousand euros that you awarded us in the spring."
+            },
+            {
+              "fr": "Comme vous l'avez sans doute constaté, cette première édition a été un vrai succès. Les deux soirées ont attiré environ deux mille personnes, que nos bénévoles ont accueillies avec le sourire.",
+              "en": "As you will no doubt have noticed, this first edition was a real success. The two evenings drew about two thousand people, whom our volunteers welcomed with a smile."
+            },
+            {
+              "fr": "Les recettes de la buvette, que nous avions estimées à deux mille cinq cents euros, ont atteint trois mille cent euros.",
+              "en": "The takings at the bar, which we had estimated at two thousand five hundred euros, reached three thousand one hundred euros."
+            },
+            {
+              "fr": "Vous trouverez ci-joint le détail des dépenses que nous avons engagées grâce à votre soutien : la location de la scène et de la sono, la sécurité, les affiches et le petit matériel, pour un montant total de trois mille euros. Les factures, que j'ai classées par date, sont jointes à ce courrier.",
+              "en": "Please find enclosed the details of the expenses we incurred thanks to your support: hire of the stage and sound system, security, posters and small equipment, for a total of three thousand euros. The invoices, which I have sorted by date, are enclosed with this letter."
+            },
+            {
+              "fr": "Vous avez peut-être lu dans L'Écho le récit de la frayeur qu'a causée la caisse de la buvette. Je vous rassure : elle n'avait jamais quitté le coffre-fort de la mairie, et les sommes ont été déposées à la banque dès mon retour.",
+              "en": "You may have read in L'Écho the story of the scare caused by the bar's cash box. Let me reassure you: it never left the town hall safe, and the money was paid into the bank as soon as I got back."
+            },
+            {
+              "fr": "Je tiens également à remercier vos services techniques pour leur appui : ils nous ont prêté des barrières et des tables, et les agents que nous avons rencontrés ont été d'une aide précieuse.",
+              "en": "I would also like to thank your technical department for their support: they lent us barriers and tables, and the staff we met were extremely helpful."
+            },
+            {
+              "fr": "Les retombées pour la commune ont été très positives : les commerçants que nous avons interrogés nous ont dit avoir rarement vu autant de monde en été.",
+              "en": "The impact for the town was very positive: the shopkeepers we asked told us they had rarely seen so many people in summer."
+            },
+            {
+              "fr": "Forts de ce succès, nous souhaitons organiser une deuxième édition l'été prochain. Nos partenaires ont déjà accepté de renouveler leur partenariat.",
+              "en": "Encouraged by this success, we would like to hold a second edition next summer. Our sponsors have already agreed to renew their sponsorship."
+            },
+            {
+              "fr": "C'est pourquoi nous nous permettons de solliciter à nouveau votre soutien, en espérant que vous accepterez de reconduire la subvention que vous nous avez attribuée cette année. Notre budget prévisionnel est à votre disposition.",
+              "en": "That is why we are taking the liberty of requesting your support again, in the hope that you will agree to renew the grant you allocated us this year. Our projected budget is at your disposal."
+            },
+            {
+              "fr": "En vous réitérant nos remerciements, je vous prie d'agréer, Monsieur le Maire, l'expression de ma haute considération.",
+              "en": "Thanking you once again, I remain, Mayor, yours faithfully."
+            },
+            {
+              "fr": "Pour le comité des fêtes, Olive, trésorière",
+              "en": "For the events committee, Olive, treasurer"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why is Olive writing to the mayor?",
+              "options": [
+                "To thank him and report on how the grant was spent",
+                "To complain about the security",
+                "To resign as treasurer"
+              ],
+              "answer": "To thank him and report on how the grant was spent"
+            },
+            {
+              "q": "How did the bar's takings compare with the estimate?",
+              "options": [
+                "They were higher: €3,100 instead of €2,500",
+                "They were lower than expected",
+                "They were exactly as expected"
+              ],
+              "answer": "They were higher: €3,100 instead of €2,500"
+            },
+            {
+              "q": "What does Olive say about the cash box?",
+              "options": [
+                "It never left the town hall safe",
+                "It was stolen and found later",
+                "It was kept at the bakery"
+              ],
+              "answer": "It never left the town hall safe"
+            },
+            {
+              "q": "What is she asking for at the end?",
+              "options": [
+                "The same grant again for next year",
+                "A bigger stage",
+                "A meeting with the sponsors"
+              ],
+              "answer": "The same grant again for next year"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

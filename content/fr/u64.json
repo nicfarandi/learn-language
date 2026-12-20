@@ -1,0 +1,1771 @@
+{
+  "id": "u64",
+  "number": 64,
+  "title": "Highlighting",
+  "summary": "Put ideas in the spotlight with c'est… qui / que, ce qui…, c'est and ce dont…, c'est, use them to give a presentation, and watch Basile take on a supermarket developer in a TV debate.",
+  "canDo": [
+    "I can put a person or a detail in the spotlight with c'est… qui and c'est… que, and agree the verb: c'est moi qui suis.",
+    "I can announce my main point with ce qui…, c'est and ce que…, c'est.",
+    "I can use ce dont and ce à quoi with verbs that take de and à.",
+    "I can structure a short presentation and follow a televised debate."
+  ],
+  "lessons": [
+    {
+      "id": "u64-l1",
+      "title": "C'est… qui / que",
+      "goal": "I can stress who did something, or when, where and why, with c'est… qui and c'est… que.",
+      "notes": [
+        {
+          "id": "u64-l1-n1",
+          "title": "C'est… qui: the doer in the spotlight",
+          "body": "To stress who did something, put the person between **c'est** and **qui**: *Léa a eu l'idée* → *c'est Léa qui a eu l'idée* (it was Léa who had the idea). With a plural, careful French uses **ce sont**: *ce sont les bénévoles qui ont tout organisé*.",
+          "examples": [
+            {
+              "fr": "C'est Léa qui a eu l'idée du festival.",
+              "en": "It was Léa who had the idea for the festival."
+            },
+            {
+              "fr": "Ce sont les bénévoles qui ont tout organisé.",
+              "en": "It was the volunteers who organised everything."
+            },
+            {
+              "fr": "C'est ce voyage qui a été le déclic.",
+              "en": "That trip was what made it click."
+            }
+          ]
+        },
+        {
+          "id": "u64-l1-n2",
+          "title": "C'est… que: stressing anything else",
+          "body": "To stress an object, a time, a place or a reason, use **c'est… que**: *c'est ce projet que je défends*, *c'est en 2017 qu'Agnès a repris l'atelier*, *c'est grâce à toi que nous avons gagné*. Keep the preposition right after *c'est*: *c'est à Hugo que revient le mérite*.",
+          "examples": [
+            {
+              "fr": "C'est à Hugo que revient le mérite.",
+              "en": "The credit goes to Hugo."
+            },
+            {
+              "fr": "C'est en 2017 qu'Agnès a repris l'atelier.",
+              "en": "It was in 2017 that Agnès took over the workshop."
+            },
+            {
+              "fr": "C'est grâce à toi que nous avons gagné.",
+              "en": "It's thanks to you that we won."
+            }
+          ]
+        },
+        {
+          "id": "u64-l1-n3",
+          "title": "C'est moi qui suis, c'est vous qui avez",
+          "body": "After **c'est moi qui, c'est toi qui, c'est nous qui, c'est vous qui**, the verb agrees with the pronoun, not with *c'est*: *c'est moi qui **suis** responsable*, *c'est vous qui **avez** raison*. « C'est moi qui est » is a common slip.",
+          "examples": [
+            {
+              "fr": "C'est moi qui suis responsable de ce retard.",
+              "en": "I'm the one responsible for this delay."
+            },
+            {
+              "fr": "C'est vous qui avez raison.",
+              "en": "You're the one who's right."
+            },
+            {
+              "fr": "Ce n'est pas toi qui es fautive, c'est moi.",
+              "en": "You're not the one to blame, I am."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u64-l1-w1",
+          "fr": "le mérite",
+          "en": "credit, merit",
+          "tip": "Tout le mérite lui revient = all the credit goes to them."
+        },
+        {
+          "id": "u64-l1-w2",
+          "fr": "l'instigateur / l'instigatrice",
+          "en": "the person behind (a plan, an idea)"
+        },
+        {
+          "id": "u64-l1-w3",
+          "fr": "être à l'origine de",
+          "en": "to be behind, to have started",
+          "tip": "Qui est à l'origine de ce projet ?"
+        },
+        {
+          "id": "u64-l1-w4",
+          "fr": "l'initiative",
+          "en": "initiative",
+          "tip": "Feminine. Prendre l'initiative de…"
+        },
+        {
+          "id": "u64-l1-w5",
+          "fr": "s'attribuer",
+          "en": "to claim for oneself",
+          "tip": "S'attribuer le mérite = to take the credit."
+        },
+        {
+          "id": "u64-l1-w6",
+          "fr": "rendre hommage à",
+          "en": "to pay tribute to"
+        },
+        {
+          "id": "u64-l1-w7",
+          "fr": "le déclic",
+          "en": "trigger, the moment it clicks",
+          "tip": "Ça a été le déclic = that's what made it click."
+        },
+        {
+          "id": "u64-l1-w8",
+          "fr": "le bouc émissaire",
+          "en": "scapegoat",
+          "tip": "Un bouc = a billy goat."
+        },
+        {
+          "id": "u64-l1-w9",
+          "fr": "le fautif / la fautive",
+          "en": "the one to blame, culprit",
+          "tip": "Also an adjective: elle est fautive."
+        },
+        {
+          "id": "u64-l1-w10",
+          "fr": "accuser",
+          "en": "to accuse, to blame",
+          "tip": "Accuser quelqu'un de mentir."
+        },
+        {
+          "id": "u64-l1-w11",
+          "fr": "revenir à",
+          "en": "to fall to, to go to (credit, a task)",
+          "tip": "C'est à toi qu'il revient de décider."
+        },
+        {
+          "id": "u64-l1-w12",
+          "fr": "le pilier",
+          "en": "pillar, mainstay",
+          "tip": "Basile est un pilier du comité."
+        },
+        {
+          "id": "u64-l1-w13",
+          "fr": "endosser",
+          "en": "to take on, to shoulder",
+          "tip": "Endosser la responsabilité."
+        },
+        {
+          "id": "u64-l1-w14",
+          "fr": "assumer",
+          "en": "to take responsibility for, to own",
+          "tip": "False friend: assumer = to accept the consequences, not to suppose."
+        },
+        {
+          "id": "u64-l1-w15",
+          "fr": "la paternité",
+          "en": "authorship, credit for an idea; fatherhood",
+          "tip": "La paternité de l'idée revient à Léa."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u64-l1-s1",
+          "fr": "C'est Léa qui a eu l'idée du festival.",
+          "en": "It was Léa who had the idea for the festival.",
+          "note": "u64-l1-n1"
+        },
+        {
+          "id": "u64-l1-s2",
+          "fr": "Ce sont les bénévoles qui ont tout organisé.",
+          "en": "It was the volunteers who organised everything.",
+          "note": "u64-l1-n1"
+        },
+        {
+          "id": "u64-l1-s3",
+          "fr": "C'est Olive qui est à l'origine de cette initiative.",
+          "en": "Olive is the one behind this initiative.",
+          "note": "u64-l1-n1"
+        },
+        {
+          "id": "u64-l1-s4",
+          "fr": "C'est ce voyage qui a été le déclic.",
+          "en": "That trip was what made it click.",
+          "note": "u64-l1-n1"
+        },
+        {
+          "id": "u64-l1-s5",
+          "fr": "C'est à Hugo que revient le mérite.",
+          "en": "The credit goes to Hugo.",
+          "note": "u64-l1-n2"
+        },
+        {
+          "id": "u64-l1-s6",
+          "fr": "C'est en 2017 qu'Agnès a repris l'atelier.",
+          "en": "It was in 2017 that Agnès took over the workshop.",
+          "note": "u64-l1-n2"
+        },
+        {
+          "id": "u64-l1-s7",
+          "fr": "C'est grâce à toi que nous avons gagné.",
+          "en": "It's thanks to you that we won.",
+          "note": "u64-l1-n2"
+        },
+        {
+          "id": "u64-l1-s8",
+          "fr": "C'est moi qui suis responsable de ce retard.",
+          "en": "I'm the one responsible for this delay.",
+          "note": "u64-l1-n3"
+        },
+        {
+          "id": "u64-l1-s9",
+          "fr": "C'est vous qui avez raison.",
+          "en": "You're the one who's right.",
+          "note": "u64-l1-n3"
+        },
+        {
+          "id": "u64-l1-s10",
+          "fr": "Ce n'est pas toi qui es fautive, c'est moi.",
+          "en": "You're not the one to blame, I am.",
+          "note": "u64-l1-n3"
+        },
+        {
+          "id": "u64-l1-s11",
+          "fr": "Il s'attribue toujours le mérite des autres.",
+          "en": "He always takes the credit for other people's work."
+        },
+        {
+          "id": "u64-l1-s12",
+          "fr": "Minou sert souvent de bouc émissaire, mais cette fois, il n'a rien cassé !",
+          "en": "Minou is often the scapegoat, but this time he didn't break anything!"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u64-l1-g1",
+          "prompt": "C'est Léa ___ a eu l'idée du festival.",
+          "en": "It was Léa who had the idea for the festival.",
+          "answer": "qui",
+          "options": [
+            "qui",
+            "que",
+            "dont"
+          ],
+          "why": "u64-l1-n1"
+        },
+        {
+          "id": "u64-l1-g2",
+          "prompt": "C'est à Hugo ___ revient le mérite.",
+          "en": "The credit goes to Hugo.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qui",
+            "dont"
+          ],
+          "why": "u64-l1-n2"
+        },
+        {
+          "id": "u64-l1-g3",
+          "prompt": "C'est grâce à toi ___ nous avons gagné.",
+          "en": "It's thanks to you that we won.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qui",
+            "dont"
+          ],
+          "why": "u64-l1-n2"
+        },
+        {
+          "id": "u64-l1-g4",
+          "prompt": "C'est en 2017 ___ Agnès a repris l'atelier.",
+          "en": "It was in 2017 that Agnès took over the workshop.",
+          "answer": "qu'",
+          "options": [
+            "qu'",
+            "qui",
+            "dont"
+          ],
+          "why": "u64-l1-n2"
+        },
+        {
+          "id": "u64-l1-g5",
+          "prompt": "C'est moi qui ___ responsable de ce retard.",
+          "en": "I'm the one responsible for this delay.",
+          "answer": "suis",
+          "options": [
+            "suis",
+            "est",
+            "es"
+          ],
+          "why": "u64-l1-n3"
+        },
+        {
+          "id": "u64-l1-g6",
+          "prompt": "C'est vous qui ___ raison.",
+          "en": "You're the one who's right.",
+          "answer": "avez",
+          "options": [
+            "avez",
+            "a",
+            "ont"
+          ],
+          "why": "u64-l1-n3"
+        },
+        {
+          "id": "u64-l1-g7",
+          "prompt": "Ce n'est pas toi qui ___ fautive, c'est moi.",
+          "en": "You're not the one to blame, I am.",
+          "answer": "es",
+          "options": [
+            "es",
+            "est",
+            "êtes"
+          ],
+          "why": "u64-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u64-l1-v1",
+          "kind": "table",
+          "title": "Putting words in the spotlight",
+          "caption": "The highlighted part goes between c'est and qui / que.",
+          "head": [
+            "What you stress",
+            "Plain sentence",
+            "Highlighted"
+          ],
+          "rows": [
+            [
+              "the doer",
+              "Léa a eu l'idée.",
+              "C'est Léa qui a eu l'idée."
+            ],
+            [
+              "the object",
+              "Je défends ce projet.",
+              "C'est ce projet que je défends."
+            ],
+            [
+              "a time",
+              "Agnès a repris l'atelier en 2017.",
+              "C'est en 2017 qu'Agnès a repris l'atelier."
+            ],
+            [
+              "a person after à",
+              "Le mérite revient à Hugo.",
+              "C'est à Hugo que revient le mérite."
+            ],
+            [
+              "a pronoun",
+              "Je suis responsable.",
+              "C'est moi qui suis responsable."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u64-l2",
+      "title": "Ce qui…, c'est",
+      "goal": "I can announce my main point with ce qui…, c'est and ce que…, c'est, and say what moves or annoys me.",
+      "notes": [
+        {
+          "id": "u64-l2-n1",
+          "title": "Ce qui…, c'est: keeping the key word for last",
+          "body": "To build suspense or stress your main point, start with **ce qui** or **ce que**, then reveal it after **c'est**: *ce qui me passionne, c'est l'histoire*. Use *ce qui* when the verb still needs a subject (*me passionne, compte*), *ce que* when it already has one (*je préfère, tu dis*).",
+          "examples": [
+            {
+              "fr": "Ce qui me passionne, c'est l'histoire de la ville.",
+              "en": "What fascinates me is the history of the town."
+            },
+            {
+              "fr": "Ce que je préfère, c'est le silence du matin.",
+              "en": "What I like best is the morning silence."
+            },
+            {
+              "fr": "Ce qui m'a ému, c'est le discours de Basile.",
+              "en": "What moved me was Basile's speech."
+            }
+          ]
+        },
+        {
+          "id": "u64-l2-n2",
+          "title": "C'est + noun, c'est de + infinitive, c'est que + sentence",
+          "body": "After *c'est* you can reveal a noun (*c'est le prix*), an infinitive with **de** (*ce qui m'exaspère, c'est de faire la queue*) or a whole sentence with **que** (*ce qui me préoccupe, c'est qu'il ne répond pas*). With a wish, *c'est que* takes the subjunctive: *ce que je veux, c'est que tu sois heureuse*.",
+          "examples": [
+            {
+              "fr": "Ce qui m'exaspère, c'est de faire la queue.",
+              "en": "What drives me mad is queuing."
+            },
+            {
+              "fr": "Ce qui me préoccupe, c'est qu'il ne répond pas.",
+              "en": "What worries me is that he isn't answering."
+            },
+            {
+              "fr": "Ce que je veux, c'est que tu sois heureuse.",
+              "en": "What I want is for you to be happy."
+            }
+          ]
+        },
+        {
+          "id": "u64-l2-n3",
+          "title": "L'essentiel, c'est… Le hic, c'est…",
+          "body": "The same pattern works with a noun first: **l'essentiel, c'est…** (the main thing is…), **le problème, c'est…**, **le hic, c'est…** (the snag is…), **le plus dur, c'est…**. In speech this is everywhere.",
+          "examples": [
+            {
+              "fr": "L'essentiel, c'est de participer.",
+              "en": "The main thing is to take part."
+            },
+            {
+              "fr": "Le hic, c'est que la salle est trop petite.",
+              "en": "The snag is that the hall is too small."
+            },
+            {
+              "fr": "Le plus dur, c'est de commencer.",
+              "en": "The hardest part is getting started."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u64-l2-w1",
+          "fr": "passionner",
+          "en": "to fascinate, to grip",
+          "tip": "Ça me passionne = I love it."
+        },
+        {
+          "id": "u64-l2-w2",
+          "fr": "émouvoir",
+          "en": "to move, to touch (emotionally)",
+          "tip": "Past participle: ému. Ce film m'a ému(e)."
+        },
+        {
+          "id": "u64-l2-w3",
+          "fr": "choquer",
+          "en": "to shock"
+        },
+        {
+          "id": "u64-l2-w4",
+          "fr": "préoccuper",
+          "en": "to worry, to concern",
+          "tip": "Stronger and longer-lasting than inquiéter."
+        },
+        {
+          "id": "u64-l2-w5",
+          "fr": "exaspérer",
+          "en": "to exasperate, to drive mad",
+          "tip": "Like préférer: ça m'exaspère."
+        },
+        {
+          "id": "u64-l2-w6",
+          "fr": "captiver",
+          "en": "to captivate, to hold (attention)"
+        },
+        {
+          "id": "u64-l2-w7",
+          "fr": "fasciner",
+          "en": "to fascinate"
+        },
+        {
+          "id": "u64-l2-w8",
+          "fr": "rebuter",
+          "en": "to put off, to discourage",
+          "tip": "Ce qui me rebute, c'est le prix."
+        },
+        {
+          "id": "u64-l2-w9",
+          "fr": "séduire",
+          "en": "to charm, to appeal to",
+          "tip": "Like conduire: séduit."
+        },
+        {
+          "id": "u64-l2-w10",
+          "fr": "interpeller",
+          "en": "to strike, to make you stop and think",
+          "tip": "Ce chiffre m'interpelle."
+        },
+        {
+          "id": "u64-l2-w11",
+          "fr": "épater",
+          "en": "to amaze, to impress",
+          "tip": "Familiar."
+        },
+        {
+          "id": "u64-l2-w12",
+          "fr": "ravir",
+          "en": "to delight",
+          "tip": "Je suis ravi(e) = I'm delighted."
+        },
+        {
+          "id": "u64-l2-w13",
+          "fr": "intriguer",
+          "en": "to intrigue, to puzzle"
+        },
+        {
+          "id": "u64-l2-w14",
+          "fr": "l'essentiel",
+          "en": "the main thing, the essentials",
+          "tip": "Masculine. L'essentiel, c'est…"
+        },
+        {
+          "id": "u64-l2-w15",
+          "fr": "le hic",
+          "en": "the snag, the catch",
+          "tip": "Familiar. Voilà le hic !"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u64-l2-s1",
+          "fr": "Ce qui me passionne, c'est l'histoire de la ville.",
+          "en": "What fascinates me is the history of the town.",
+          "note": "u64-l2-n1"
+        },
+        {
+          "id": "u64-l2-s2",
+          "fr": "Ce que je préfère, c'est le silence du matin.",
+          "en": "What I like best is the morning silence.",
+          "note": "u64-l2-n1"
+        },
+        {
+          "id": "u64-l2-s3",
+          "fr": "Ce qui m'a ému, c'est le discours de Basile.",
+          "en": "What moved me was Basile's speech.",
+          "note": "u64-l2-n1"
+        },
+        {
+          "id": "u64-l2-s4",
+          "fr": "Ce qui me rebute dans ce métier, ce sont les horaires.",
+          "en": "What puts me off this job is the hours.",
+          "note": "u64-l2-n1"
+        },
+        {
+          "id": "u64-l2-s5",
+          "fr": "Ce qui m'exaspère, c'est de faire la queue.",
+          "en": "What drives me mad is queuing.",
+          "note": "u64-l2-n2"
+        },
+        {
+          "id": "u64-l2-s6",
+          "fr": "Ce qui me préoccupe, c'est qu'il ne répond pas.",
+          "en": "What worries me is that he isn't answering.",
+          "note": "u64-l2-n2"
+        },
+        {
+          "id": "u64-l2-s7",
+          "fr": "Ce que je veux, c'est que tu sois heureuse.",
+          "en": "What I want is for you to be happy.",
+          "note": "u64-l2-n2"
+        },
+        {
+          "id": "u64-l2-s8",
+          "fr": "L'essentiel, c'est de participer.",
+          "en": "The main thing is to take part.",
+          "note": "u64-l2-n3"
+        },
+        {
+          "id": "u64-l2-s9",
+          "fr": "Le hic, c'est que la salle est trop petite.",
+          "en": "The snag is that the hall is too small.",
+          "note": "u64-l2-n3"
+        },
+        {
+          "id": "u64-l2-s10",
+          "fr": "Le plus dur, c'est de commencer.",
+          "en": "The hardest part is getting started.",
+          "note": "u64-l2-n3"
+        },
+        {
+          "id": "u64-l2-s11",
+          "fr": "Le spectacle a captivé les enfants du début à la fin.",
+          "en": "The show held the children's attention from start to finish."
+        },
+        {
+          "id": "u64-l2-s12",
+          "fr": "Son calme m'épate toujours.",
+          "en": "Their calm always amazes me."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u64-l2-g1",
+          "prompt": "___ me passionne, c'est l'histoire de la ville.",
+          "en": "What fascinates me is the history of the town.",
+          "answer": "Ce qui",
+          "options": [
+            "Ce qui",
+            "Ce que",
+            "Ce dont"
+          ],
+          "why": "u64-l2-n1"
+        },
+        {
+          "id": "u64-l2-g2",
+          "prompt": "___ je préfère, c'est le silence du matin.",
+          "en": "What I like best is the morning silence.",
+          "answer": "Ce que",
+          "options": [
+            "Ce que",
+            "Ce qui",
+            "Ce dont"
+          ],
+          "why": "u64-l2-n1"
+        },
+        {
+          "id": "u64-l2-g3",
+          "prompt": "Ce qui m'a ___, c'est le discours de Basile.",
+          "en": "What moved me was Basile's speech.",
+          "answer": "ému",
+          "options": [
+            "ému",
+            "émouvu",
+            "émouvé"
+          ],
+          "why": "u64-l2-n1"
+        },
+        {
+          "id": "u64-l2-g4",
+          "prompt": "Ce qui m'exaspère, c'est ___ faire la queue.",
+          "en": "What drives me mad is queuing.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que",
+            "à"
+          ],
+          "why": "u64-l2-n2"
+        },
+        {
+          "id": "u64-l2-g5",
+          "prompt": "Ce qui me préoccupe, c'est ___ il ne répond pas.",
+          "en": "What worries me is that he isn't answering.",
+          "answer": "qu'",
+          "options": [
+            "qu'",
+            "de",
+            "ce qu'"
+          ],
+          "why": "u64-l2-n2"
+        },
+        {
+          "id": "u64-l2-g6",
+          "prompt": "Ce que je veux, c'est que tu ___ heureuse.",
+          "en": "What I want is for you to be happy.",
+          "answer": "sois",
+          "options": [
+            "sois",
+            "es",
+            "seras"
+          ],
+          "why": "u64-l2-n2"
+        },
+        {
+          "id": "u64-l2-g7",
+          "prompt": "Le hic, ___ que la salle est trop petite.",
+          "en": "The snag is that the hall is too small.",
+          "answer": "c'est",
+          "options": [
+            "c'est",
+            "ce qui",
+            "il est"
+          ],
+          "why": "u64-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u64-l2-v1",
+          "kind": "scale",
+          "title": "How much does it grab you?",
+          "from": "a little",
+          "to": "completely",
+          "caption": "Five ways to start \"Ce qui…, c'est…\" with a positive feeling.",
+          "items": [
+            {
+              "fr": "ça m'intrigue",
+              "en": "it intrigues me"
+            },
+            {
+              "fr": "ça m'interpelle",
+              "en": "it makes me stop and think"
+            },
+            {
+              "fr": "ça me séduit",
+              "en": "it appeals to me"
+            },
+            {
+              "fr": "ça me captive",
+              "en": "it holds my attention"
+            },
+            {
+              "fr": "ça me passionne",
+              "en": "I love it, it grips me"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u64-l3",
+      "title": "Ce dont",
+      "goal": "I can use ce dont with verbs that take de, and choose between ce qui, ce que, ce dont and ce à quoi.",
+      "notes": [
+        {
+          "id": "u64-l3-n1",
+          "title": "Ce dont: with verbs that take de",
+          "body": "For an idea after a verb with **de** (*avoir besoin de, avoir honte de, se servir de, rêver de*), use **ce dont**: *ce dont j'ai besoin, c'est de repos*. In unit 44, *dont* came after a noun; *ce dont* has no noun before it. In careful French, **de** comes back after *c'est*.",
+          "examples": [
+            {
+              "fr": "Ce dont j'ai besoin, c'est d'une semaine de repos.",
+              "en": "What I need is a week's rest."
+            },
+            {
+              "fr": "Ce dont il a honte, c'est de son retard.",
+              "en": "What he's ashamed of is being late."
+            },
+            {
+              "fr": "Je ne me souviens pas de ce dont nous avons parlé.",
+              "en": "I don't remember what we talked about."
+            }
+          ]
+        },
+        {
+          "id": "u64-l3-n2",
+          "title": "Ce qui, ce que or ce dont?",
+          "body": "Look at the verb in the clause. It needs a subject: **ce qui** (*ce qui m'inquiète*). It has a subject and a direct object is missing: **ce que** (*ce que je cherche*). It takes **de**: **ce dont** (*ce dont je parle*). Never « ce que j'ai besoin ».",
+          "examples": [
+            {
+              "fr": "Ce qui m'inquiète, c'est le temps.",
+              "en": "What worries me is the weather."
+            },
+            {
+              "fr": "Ce que je cherche, c'est un appartement calme.",
+              "en": "What I'm looking for is a quiet flat."
+            },
+            {
+              "fr": "Tiens compte de ce que je t'ai dit.",
+              "en": "Take into account what I told you."
+            }
+          ]
+        },
+        {
+          "id": "u64-l3-n3",
+          "title": "Ce à quoi: with verbs that take à",
+          "body": "With a verb that takes **à** (*penser à, tenir à, s'attendre à*), it is **ce à quoi** (unit 62). Here too, careful French repeats the preposition after *c'est*.",
+          "examples": [
+            {
+              "fr": "Ce à quoi je pense, c'est aux vacances.",
+              "en": "What I'm thinking about is the holidays."
+            },
+            {
+              "fr": "Ce à quoi elle tient le plus, c'est à sa liberté.",
+              "en": "What she values most is her freedom."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u64-l3-w1",
+          "fr": "se passer de",
+          "en": "to do without",
+          "tip": "Je ne peux pas me passer de café."
+        },
+        {
+          "id": "u64-l3-w2",
+          "fr": "se servir de",
+          "en": "to use",
+          "tip": "Tu te sers de ce vélo ?"
+        },
+        {
+          "id": "u64-l3-w3",
+          "fr": "profiter de",
+          "en": "to make the most of, to take advantage of"
+        },
+        {
+          "id": "u64-l3-w4",
+          "fr": "avoir honte de",
+          "en": "to be ashamed of"
+        },
+        {
+          "id": "u64-l3-w5",
+          "fr": "se soucier de",
+          "en": "to care about, to worry about"
+        },
+        {
+          "id": "u64-l3-w6",
+          "fr": "se lasser de",
+          "en": "to get tired of",
+          "tip": "On ne se lasse pas de ce paysage."
+        },
+        {
+          "id": "u64-l3-w7",
+          "fr": "être conscient(e) de",
+          "en": "to be aware of"
+        },
+        {
+          "id": "u64-l3-w8",
+          "fr": "disposer de",
+          "en": "to have (available)",
+          "tip": "Formal: nous disposons de deux salles."
+        },
+        {
+          "id": "u64-l3-w9",
+          "fr": "s'emparer de",
+          "en": "to seize, to grab"
+        },
+        {
+          "id": "u64-l3-w10",
+          "fr": "tenir compte de",
+          "en": "to take into account"
+        },
+        {
+          "id": "u64-l3-w11",
+          "fr": "faire part de",
+          "en": "to inform of, to share",
+          "tip": "Faire part de ses doutes."
+        },
+        {
+          "id": "u64-l3-w12",
+          "fr": "être question de",
+          "en": "to be about; to be talk of",
+          "tip": "Il est question de fermer l'école = there's talk of closing the school."
+        },
+        {
+          "id": "u64-l3-w13",
+          "fr": "se débarrasser de",
+          "en": "to get rid of"
+        },
+        {
+          "id": "u64-l3-w14",
+          "fr": "s'inspirer de",
+          "en": "to draw inspiration from"
+        },
+        {
+          "id": "u64-l3-w15",
+          "fr": "faire preuve de",
+          "en": "to show (a quality)",
+          "tip": "Faire preuve de patience, de courage."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u64-l3-s1",
+          "fr": "Ce dont j'ai besoin, c'est d'une semaine de repos.",
+          "en": "What I need is a week's rest.",
+          "note": "u64-l3-n1"
+        },
+        {
+          "id": "u64-l3-s2",
+          "fr": "Ce dont il a honte, c'est de son retard.",
+          "en": "What he's ashamed of is being late.",
+          "note": "u64-l3-n1"
+        },
+        {
+          "id": "u64-l3-s3",
+          "fr": "Je ne me souviens pas de ce dont nous avons parlé.",
+          "en": "I don't remember what we talked about.",
+          "note": "u64-l3-n1"
+        },
+        {
+          "id": "u64-l3-s4",
+          "fr": "Ce dont on dispose, c'est d'une salle et de vingt chaises.",
+          "en": "What we have is one room and twenty chairs.",
+          "note": "u64-l3-n1"
+        },
+        {
+          "id": "u64-l3-s5",
+          "fr": "Ce dont elle a fait preuve, c'est d'un grand courage.",
+          "en": "What she showed was great courage.",
+          "note": "u64-l3-n1"
+        },
+        {
+          "id": "u64-l3-s6",
+          "fr": "Ce que je cherche, c'est un appartement calme.",
+          "en": "What I'm looking for is a quiet flat.",
+          "note": "u64-l3-n2"
+        },
+        {
+          "id": "u64-l3-s7",
+          "fr": "Tiens compte de ce que je t'ai dit.",
+          "en": "Take into account what I told you.",
+          "note": "u64-l3-n2"
+        },
+        {
+          "id": "u64-l3-s8",
+          "fr": "Ce à quoi je pense, c'est aux vacances.",
+          "en": "What I'm thinking about is the holidays.",
+          "note": "u64-l3-n3"
+        },
+        {
+          "id": "u64-l3-s9",
+          "fr": "Ce à quoi elle tient le plus, c'est à sa liberté.",
+          "en": "What she values most is her freedom.",
+          "note": "u64-l3-n3"
+        },
+        {
+          "id": "u64-l3-s10",
+          "fr": "Il est question de fermer la piscine en hiver.",
+          "en": "There's talk of closing the pool in winter."
+        },
+        {
+          "id": "u64-l3-s11",
+          "fr": "Je ne peux pas me passer de mon café du matin.",
+          "en": "I can't do without my morning coffee."
+        },
+        {
+          "id": "u64-l3-s12",
+          "fr": "Profite du beau temps pour te débarrasser des vieux cartons.",
+          "en": "Make the most of the good weather to get rid of the old boxes."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u64-l3-g1",
+          "prompt": "___ j'ai besoin, c'est d'une semaine de repos.",
+          "en": "What I need is a week's rest.",
+          "answer": "Ce dont",
+          "options": [
+            "Ce dont",
+            "Ce que",
+            "Ce qui"
+          ],
+          "why": "u64-l3-n1"
+        },
+        {
+          "id": "u64-l3-g2",
+          "prompt": "Je ne me souviens pas de ___ nous avons parlé.",
+          "en": "I don't remember what we talked about.",
+          "answer": "ce dont",
+          "options": [
+            "ce dont",
+            "ce que",
+            "dont"
+          ],
+          "why": "u64-l3-n1"
+        },
+        {
+          "id": "u64-l3-g3",
+          "prompt": "Ce dont il a honte, c'est ___ son retard.",
+          "en": "What he's ashamed of is being late.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "que"
+          ],
+          "why": "u64-l3-n1"
+        },
+        {
+          "id": "u64-l3-g4",
+          "prompt": "___ je cherche, c'est un appartement calme.",
+          "en": "What I'm looking for is a quiet flat.",
+          "answer": "Ce que",
+          "options": [
+            "Ce que",
+            "Ce dont",
+            "Ce qui"
+          ],
+          "why": "u64-l3-n2"
+        },
+        {
+          "id": "u64-l3-g5",
+          "prompt": "___ m'inquiète, c'est le temps.",
+          "en": "What worries me is the weather.",
+          "answer": "Ce qui",
+          "options": [
+            "Ce qui",
+            "Ce que",
+            "Ce dont"
+          ],
+          "why": "u64-l3-n2"
+        },
+        {
+          "id": "u64-l3-g6",
+          "prompt": "Ce à ___ je pense, c'est aux vacances.",
+          "en": "What I'm thinking about is the holidays.",
+          "answer": "quoi",
+          "options": [
+            "quoi",
+            "qui",
+            "que"
+          ],
+          "why": "u64-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u64-l3-v1",
+          "kind": "table",
+          "title": "Ce qui, ce que, ce dont, ce à quoi",
+          "caption": "Let the verb decide.",
+          "head": [
+            "The verb…",
+            "Use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "needs a subject",
+              "ce qui",
+              "Ce qui m'inquiète, c'est le temps."
+            ],
+            [
+              "needs a direct object",
+              "ce que",
+              "Ce que je cherche, c'est le calme."
+            ],
+            [
+              "takes de",
+              "ce dont",
+              "Ce dont j'ai besoin, c'est de repos."
+            ],
+            [
+              "takes à",
+              "ce à quoi",
+              "Ce à quoi je pense, c'est aux vacances."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u64-l4",
+      "title": "Presentations",
+      "goal": "I can announce, stress and hand over in a short presentation, and talk about my slides.",
+      "notes": [
+        {
+          "id": "u64-l4-n1",
+          "title": "Announcing and stressing with highlighting",
+          "body": "Highlighting is a speaker's best friend. Announce: *ce dont je vais vous parler aujourd'hui, c'est…*. Stress: *ce que je voudrais mettre en lumière, c'est…*. Insist: *c'est sur ce point que je voudrais mettre l'accent*. Each pattern makes the audience wait for the key word.",
+          "examples": [
+            {
+              "fr": "Ce dont je vais vous parler aujourd'hui, c'est de l'histoire de notre ville.",
+              "en": "What I'm going to talk to you about today is the history of our town."
+            },
+            {
+              "fr": "Ce que je voudrais mettre en lumière, c'est le rôle des bénévoles.",
+              "en": "What I'd like to highlight is the role of the volunteers."
+            },
+            {
+              "fr": "C'est sur ce point que je voudrais mettre l'accent.",
+              "en": "This is the point I'd like to stress."
+            }
+          ]
+        },
+        {
+          "id": "u64-l4-n2",
+          "title": "Talking about your slides",
+          "body": "Point to the screen with **comme vous le voyez sur ce graphique** or **sur la diapositive suivante**. Hand over with **je passe la parole à…**, and finish with **merci de votre attention**.",
+          "examples": [
+            {
+              "fr": "Comme vous le voyez sur ce graphique, la fréquentation a doublé.",
+              "en": "As you can see on this chart, attendance has doubled."
+            },
+            {
+              "fr": "Sur la diapositive suivante, nous abordons les solutions.",
+              "en": "On the next slide, we turn to the solutions."
+            },
+            {
+              "fr": "Je passe maintenant la parole à Hugo.",
+              "en": "I'll now hand over to Hugo."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u64-l4-w1",
+          "fr": "la diapositive",
+          "en": "slide",
+          "tip": "Often la diapo."
+        },
+        {
+          "id": "u64-l4-w2",
+          "fr": "le pointeur",
+          "en": "pointer, clicker"
+        },
+        {
+          "id": "u64-l4-w3",
+          "fr": "l'auditoire",
+          "en": "audience",
+          "tip": "Masculine. Also le public."
+        },
+        {
+          "id": "u64-l4-w4",
+          "fr": "mettre l'accent sur",
+          "en": "to stress, to emphasise"
+        },
+        {
+          "id": "u64-l4-w5",
+          "fr": "mettre en lumière",
+          "en": "to highlight, to bring to light"
+        },
+        {
+          "id": "u64-l4-w6",
+          "fr": "aborder",
+          "en": "to tackle, to deal with (a topic)",
+          "tip": "Aborder un sujet."
+        },
+        {
+          "id": "u64-l4-w7",
+          "fr": "le graphique",
+          "en": "chart, graph"
+        },
+        {
+          "id": "u64-l4-w8",
+          "fr": "passer la parole à",
+          "en": "to hand over to (the next speaker)"
+        },
+        {
+          "id": "u64-l4-w9",
+          "fr": "improviser",
+          "en": "to improvise"
+        },
+        {
+          "id": "u64-l4-w10",
+          "fr": "le micro",
+          "en": "microphone, mic",
+          "tip": "Short for le microphone."
+        },
+        {
+          "id": "u64-l4-w11",
+          "fr": "le support",
+          "en": "visual aid, medium",
+          "tip": "Un support visuel = slides, a poster…"
+        },
+        {
+          "id": "u64-l4-w12",
+          "fr": "le vidéoprojecteur",
+          "en": "projector"
+        },
+        {
+          "id": "u64-l4-w13",
+          "fr": "le pupitre",
+          "en": "lectern",
+          "tip": "Derrière le pupitre = at the lectern."
+        },
+        {
+          "id": "u64-l4-w14",
+          "fr": "l'orateur / l'oratrice",
+          "en": "speaker (giving a talk)",
+          "tip": "Un bon orateur = a good public speaker."
+        },
+        {
+          "id": "u64-l4-w15",
+          "fr": "le temps imparti",
+          "en": "the time allowed",
+          "tip": "Formal: respecter le temps imparti."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u64-l4-s1",
+          "fr": "Ce dont je vais vous parler aujourd'hui, c'est de l'histoire de notre ville.",
+          "en": "What I'm going to talk to you about today is the history of our town.",
+          "note": "u64-l4-n1"
+        },
+        {
+          "id": "u64-l4-s2",
+          "fr": "Ce que je voudrais mettre en lumière, c'est le rôle des bénévoles.",
+          "en": "What I'd like to highlight is the role of the volunteers.",
+          "note": "u64-l4-n1"
+        },
+        {
+          "id": "u64-l4-s3",
+          "fr": "C'est sur ce point que je voudrais mettre l'accent.",
+          "en": "This is the point I'd like to stress.",
+          "note": "u64-l4-n1"
+        },
+        {
+          "id": "u64-l4-s4",
+          "fr": "Ce qui m'a frappé en préparant cette présentation, c'est le nombre de commerces fermés.",
+          "en": "What struck me while preparing this presentation was the number of closed shops.",
+          "note": "u64-l4-n1"
+        },
+        {
+          "id": "u64-l4-s5",
+          "fr": "Comme vous le voyez sur ce graphique, la fréquentation a doublé.",
+          "en": "As you can see on this chart, attendance has doubled.",
+          "note": "u64-l4-n2"
+        },
+        {
+          "id": "u64-l4-s6",
+          "fr": "Sur la diapositive suivante, nous abordons les solutions.",
+          "en": "On the next slide, we turn to the solutions.",
+          "note": "u64-l4-n2"
+        },
+        {
+          "id": "u64-l4-s7",
+          "fr": "Je passe maintenant la parole à Hugo.",
+          "en": "I'll now hand over to Hugo.",
+          "note": "u64-l4-n2"
+        },
+        {
+          "id": "u64-l4-s8",
+          "fr": "Le vidéoprojecteur ne marche pas : je vais devoir improviser !",
+          "en": "The projector isn't working: I'll have to improvise!"
+        },
+        {
+          "id": "u64-l4-s9",
+          "fr": "Parlez plus près du micro, on ne vous entend pas au fond.",
+          "en": "Speak closer to the mic; we can't hear you at the back."
+        },
+        {
+          "id": "u64-l4-s10",
+          "fr": "Merci de respecter le temps imparti : dix minutes par orateur.",
+          "en": "Please keep to the time allowed: ten minutes per speaker."
+        },
+        {
+          "id": "u64-l4-s11",
+          "fr": "Un bon support ne remplace pas un bon orateur.",
+          "en": "A good visual aid is no substitute for a good speaker."
+        },
+        {
+          "id": "u64-l4-s12",
+          "fr": "Derrière son pupitre, l'oratrice attendait le silence de l'auditoire.",
+          "en": "At her lectern, the speaker waited for the audience to fall silent."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u64-l4-g1",
+          "prompt": "Ce ___ je vais vous parler aujourd'hui, c'est de l'histoire de notre ville.",
+          "en": "What I'm going to talk to you about today is the history of our town.",
+          "answer": "dont",
+          "options": [
+            "dont",
+            "que",
+            "qui"
+          ],
+          "why": "u64-l4-n1"
+        },
+        {
+          "id": "u64-l4-g2",
+          "prompt": "Ce que je voudrais mettre en ___, c'est le rôle des bénévoles.",
+          "en": "What I'd like to highlight is the role of the volunteers.",
+          "answer": "lumière",
+          "options": [
+            "lumière",
+            "accent",
+            "lumières"
+          ],
+          "why": "u64-l4-n1"
+        },
+        {
+          "id": "u64-l4-g3",
+          "prompt": "C'est sur ce point ___ je voudrais mettre l'accent.",
+          "en": "This is the point I'd like to stress.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qui",
+            "dont"
+          ],
+          "why": "u64-l4-n1"
+        },
+        {
+          "id": "u64-l4-g4",
+          "prompt": "Comme vous le ___ sur ce graphique, la fréquentation a doublé.",
+          "en": "As you can see on this chart, attendance has doubled.",
+          "answer": "voyez",
+          "options": [
+            "voyez",
+            "voyiez",
+            "voir"
+          ],
+          "why": "u64-l4-n2"
+        },
+        {
+          "id": "u64-l4-g5",
+          "prompt": "Sur la diapositive suivante, nous ___ les solutions.",
+          "en": "On the next slide, we turn to the solutions.",
+          "answer": "abordons",
+          "options": [
+            "abordons",
+            "abordez",
+            "aborder"
+          ],
+          "why": "u64-l4-n2"
+        },
+        {
+          "id": "u64-l4-g6",
+          "prompt": "Je passe maintenant la parole ___ Hugo.",
+          "en": "I'll now hand over to Hugo.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "why": "u64-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u64-l4-v1",
+          "kind": "timeline",
+          "title": "A five-minute talk",
+          "caption": "One highlighting pattern for each stage.",
+          "points": [
+            {
+              "label": "0:00",
+              "fr": "Ce dont je vais vous parler, c'est…",
+              "en": "Announce the topic."
+            },
+            {
+              "label": "0:30",
+              "fr": "D'abord… ensuite… enfin…",
+              "en": "Give the plan."
+            },
+            {
+              "label": "1:00",
+              "fr": "Ce que je voudrais mettre en lumière, c'est…",
+              "en": "Make your key point."
+            },
+            {
+              "label": "3:30",
+              "fr": "Comme vous le voyez sur ce graphique…",
+              "en": "Show your evidence."
+            },
+            {
+              "label": "4:30",
+              "fr": "Ce qu'il faut retenir, c'est…",
+              "en": "Sum up the one idea to remember."
+            },
+            {
+              "label": "5:00",
+              "fr": "Merci de votre attention. Je passe la parole à…",
+              "en": "Thank the audience and hand over."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u64-l5",
+      "title": "A debate on TV",
+      "goal": "I can follow a televised debate, take a position and contradict politely with highlighting.",
+      "notes": [
+        {
+          "id": "u64-l5-n1",
+          "title": "Highlighting in a debate",
+          "body": "Debaters use highlighting to take a position and to contradict: **ce n'est pas… qui…, c'est…**, **ce dont… a besoin, c'est…**, **ce qui me choque, c'est…**. Notice how each speaker keeps their key idea for the end, after *c'est*.",
+          "examples": [
+            {
+              "fr": "Ce dont Vallonsec a besoin, c'est d'emplois.",
+              "en": "What Vallonsec needs is jobs."
+            },
+            {
+              "fr": "Ce n'est pas l'hypermarché qui vide les centres-villes, c'est le manque de services.",
+              "en": "It isn't the hypermarket that empties town centres, it's the lack of services."
+            },
+            {
+              "fr": "Ce sont les commerces de proximité qui ferment les premiers.",
+              "en": "It's the local shops that close first."
+            }
+          ]
+        },
+        {
+          "id": "u64-l5-n2",
+          "title": "Taking the floor on TV",
+          "body": "To join in: **permettez-moi de rebondir** (let me pick up on that). To answer a criticism: **c'est une crainte que je comprends, mais…**. To give a little ground: **c'est une idée intéressante**. The host keeps an eye on the clock: *il nous reste deux minutes*.",
+          "examples": [
+            {
+              "fr": "Permettez-moi de rebondir sur ce que vous venez de dire.",
+              "en": "Let me pick up on what you've just said."
+            },
+            {
+              "fr": "C'est une crainte que je comprends, mais les chiffres disent autre chose.",
+              "en": "It's a fear I understand, but the figures say otherwise."
+            },
+            {
+              "fr": "Il nous reste deux minutes de temps d'antenne.",
+              "en": "We have two minutes of airtime left."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u64-l5-w1",
+          "fr": "la grande surface",
+          "en": "large supermarket, big-box store"
+        },
+        {
+          "id": "u64-l5-w2",
+          "fr": "l'hypermarché",
+          "en": "hypermarket",
+          "tip": "Masculine. Bigger than un supermarché."
+        },
+        {
+          "id": "u64-l5-w3",
+          "fr": "le commerce de proximité",
+          "en": "local shop",
+          "tip": "Often plural: les commerces de proximité."
+        },
+        {
+          "id": "u64-l5-w4",
+          "fr": "le petit commerce",
+          "en": "small shops, small retailers",
+          "tip": "Collective: le petit commerce souffre."
+        },
+        {
+          "id": "u64-l5-w5",
+          "fr": "s'implanter",
+          "en": "to set up, to open (a business somewhere)"
+        },
+        {
+          "id": "u64-l5-w6",
+          "fr": "la concurrence",
+          "en": "competition",
+          "tip": "Feminine. Un concurrent = a competitor."
+        },
+        {
+          "id": "u64-l5-w7",
+          "fr": "le promoteur",
+          "en": "developer",
+          "tip": "Un promoteur immobilier = a property developer."
+        },
+        {
+          "id": "u64-l5-w8",
+          "fr": "la friche",
+          "en": "wasteland, brownfield site",
+          "tip": "Une friche industrielle = a disused industrial site."
+        },
+        {
+          "id": "u64-l5-w9",
+          "fr": "déserter",
+          "en": "to desert, to abandon",
+          "tip": "Les clients désertent le centre."
+        },
+        {
+          "id": "u64-l5-w10",
+          "fr": "dynamiser",
+          "en": "to bring life to, to boost"
+        },
+        {
+          "id": "u64-l5-w11",
+          "fr": "la halle",
+          "en": "covered market",
+          "tip": "Often plural: les halles."
+        },
+        {
+          "id": "u64-l5-w12",
+          "fr": "le face-à-face",
+          "en": "head-to-head (debate)",
+          "tip": "Never changes: des face-à-face."
+        },
+        {
+          "id": "u64-l5-w13",
+          "fr": "le plateau",
+          "en": "(TV) set, studio",
+          "tip": "Sur le plateau = in the studio. Also a tray."
+        },
+        {
+          "id": "u64-l5-w14",
+          "fr": "le temps d'antenne",
+          "en": "airtime"
+        },
+        {
+          "id": "u64-l5-w15",
+          "fr": "rebondir",
+          "en": "to pick up on (a remark); to bounce",
+          "tip": "Like finir: je rebondis sur votre idée."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u64-l5-s1",
+          "fr": "Ce dont Vallonsec a besoin, c'est d'emplois.",
+          "en": "What Vallonsec needs is jobs.",
+          "note": "u64-l5-n1"
+        },
+        {
+          "id": "u64-l5-s2",
+          "fr": "Ce qui me préoccupe, c'est l'avenir du petit commerce.",
+          "en": "What worries me is the future of small shops.",
+          "note": "u64-l5-n1"
+        },
+        {
+          "id": "u64-l5-s3",
+          "fr": "Ce n'est pas l'hypermarché qui vide les centres-villes, c'est le manque de services.",
+          "en": "It isn't the hypermarket that empties town centres, it's the lack of services.",
+          "note": "u64-l5-n1"
+        },
+        {
+          "id": "u64-l5-s4",
+          "fr": "Ce sont les commerces de proximité qui ferment les premiers.",
+          "en": "It's the local shops that close first.",
+          "note": "u64-l5-n1"
+        },
+        {
+          "id": "u64-l5-s5",
+          "fr": "C'est ce genre de projet qui dynamise une ville.",
+          "en": "It's this kind of project that brings a town to life.",
+          "note": "u64-l5-n1"
+        },
+        {
+          "id": "u64-l5-s6",
+          "fr": "Permettez-moi de rebondir sur ce que vous venez de dire.",
+          "en": "Let me pick up on what you've just said.",
+          "note": "u64-l5-n2"
+        },
+        {
+          "id": "u64-l5-s7",
+          "fr": "C'est une crainte que je comprends, mais les chiffres disent autre chose.",
+          "en": "It's a fear I understand, but the figures say otherwise.",
+          "note": "u64-l5-n2"
+        },
+        {
+          "id": "u64-l5-s8",
+          "fr": "Il nous reste deux minutes de temps d'antenne.",
+          "en": "We have two minutes of airtime left.",
+          "note": "u64-l5-n2"
+        },
+        {
+          "id": "u64-l5-s9",
+          "fr": "Une grande surface veut s'implanter à l'entrée de la ville.",
+          "en": "A big supermarket wants to open at the edge of town."
+        },
+        {
+          "id": "u64-l5-s10",
+          "fr": "La friche industrielle est vide depuis dix ans.",
+          "en": "The disused industrial site has been empty for ten years."
+        },
+        {
+          "id": "u64-l5-s11",
+          "fr": "Le samedi matin, la halle est pleine de monde.",
+          "en": "On Saturday mornings, the covered market is packed."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u64-l5-g1",
+          "prompt": "Ce ___ Vallonsec a besoin, c'est d'emplois.",
+          "en": "What Vallonsec needs is jobs.",
+          "answer": "dont",
+          "options": [
+            "dont",
+            "que",
+            "qui"
+          ],
+          "why": "u64-l5-n1"
+        },
+        {
+          "id": "u64-l5-g2",
+          "prompt": "___ me préoccupe, c'est l'avenir du petit commerce.",
+          "en": "What worries me is the future of small shops.",
+          "answer": "Ce qui",
+          "options": [
+            "Ce qui",
+            "Ce que",
+            "Ce dont"
+          ],
+          "why": "u64-l5-n1"
+        },
+        {
+          "id": "u64-l5-g3",
+          "prompt": "Ce n'est pas l'hypermarché ___ vide les centres-villes.",
+          "en": "It isn't the hypermarket that empties town centres.",
+          "answer": "qui",
+          "options": [
+            "qui",
+            "que",
+            "dont"
+          ],
+          "why": "u64-l5-n1"
+        },
+        {
+          "id": "u64-l5-g4",
+          "prompt": "C'est une crainte ___ je comprends.",
+          "en": "It's a fear I understand.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qui",
+            "dont"
+          ],
+          "why": "u64-l5-n2"
+        },
+        {
+          "id": "u64-l5-g5",
+          "prompt": "Permettez-moi de ___ sur ce que vous venez de dire.",
+          "en": "Let me pick up on what you've just said.",
+          "answer": "rebondir",
+          "options": [
+            "rebondir",
+            "rebondi",
+            "rebondis"
+          ],
+          "why": "u64-l5-n2"
+        },
+        {
+          "id": "u64-l5-g6",
+          "prompt": "Il nous ___ deux minutes de temps d'antenne.",
+          "en": "We have two minutes of airtime left.",
+          "answer": "reste",
+          "options": [
+            "reste",
+            "restons",
+            "restent"
+          ],
+          "why": "u64-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u64-l5-v1",
+          "kind": "table",
+          "title": "Two sides of the debate",
+          "caption": "Who says what in Face à face.",
+          "head": [
+            "Point",
+            "Marc Delaunay",
+            "Basile"
+          ],
+          "rows": [
+            [
+              "Position",
+              "pour l'hypermarché",
+              "contre l'hypermarché"
+            ],
+            [
+              "Main argument",
+              "des emplois et des prix bas",
+              "l'avenir du petit commerce"
+            ],
+            [
+              "Proposal",
+              "une navette gratuite vers le centre",
+              "une halle sur la friche"
+            ],
+            [
+              "Common ground",
+              "la friche ne doit pas rester vide",
+              "la friche ne doit pas rester vide"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u64-l5-r1",
+          "kind": "dialogue",
+          "title": "Face à face : un hypermarché à Vallonsec ?",
+          "source": "Written for the course",
+          "intro": "A supermarket chain wants to build a hypermarket on a disused industrial site at the edge of Vallonsec. On the local TV channel's debate show, the developer faces Basile the baker. Listen for c'est… qui / que, ce qui…, c'est and ce dont.",
+          "lines": [
+            {
+              "fr": "Bonsoir et bienvenue dans Face à face. Ce soir, il est question du projet d'hypermarché sur la friche industrielle, à l'entrée de Vallonsec. Sur notre plateau, Marc Delaunay, le promoteur du projet, et Basile, boulanger dans le centre-ville depuis vingt ans. Monsieur Delaunay, c'est vous qui avez eu cette idée ?",
+              "en": "Good evening and welcome to Face à face. Tonight's subject is the plan for a hypermarket on the disused industrial site at the edge of Vallonsec. In the studio: Marc Delaunay, the developer behind the project, and Basile, a baker in the town centre for twenty years. Mr Delaunay, was this your idea?",
+              "who": "La présentatrice"
+            },
+            {
+              "fr": "Oui, et j'en suis fier. Ce dont Vallonsec a besoin, c'est d'emplois. Notre hypermarché, c'est quatre-vingts postes, et une friche abandonnée qui retrouve une vie.",
+              "en": "Yes, and I'm proud of it. What Vallonsec needs is jobs. Our hypermarket means eighty jobs, and an abandoned site coming back to life.",
+              "who": "Marc Delaunay"
+            },
+            {
+              "fr": "Basile, vous n'êtes pas convaincu ?",
+              "en": "Basile, you're not convinced?",
+              "who": "La présentatrice"
+            },
+            {
+              "fr": "Pas du tout. Ce qui me préoccupe, c'est l'avenir du petit commerce. Quand une grande surface s'implante à l'entrée d'une ville, ce sont les commerces de proximité qui ferment les premiers.",
+              "en": "Not at all. What worries me is the future of small shops. When a big supermarket opens at the edge of a town, it's the local shops that close first.",
+              "who": "Basile"
+            },
+            {
+              "fr": "Permettez-moi de rebondir : la concurrence, c'est ce qui pousse tout le monde à s'améliorer. Et ce que veulent les habitants, c'est du choix et des prix bas.",
+              "en": "Let me pick up on that: competition is what pushes everyone to do better. And what local people want is choice and low prices.",
+              "who": "Marc Delaunay"
+            },
+            {
+              "fr": "Ce que veulent les habitants ? Vous le leur avez demandé ? Moi, ce que j'entends chaque matin dans ma boulangerie, c'est qu'ils aiment leur centre-ville vivant.",
+              "en": "What local people want? Have you asked them? What I hear every morning in my bakery is that they love having a lively town centre.",
+              "who": "Basile"
+            },
+            {
+              "fr": "Justement, d'après le sondage de L'Écho, la ville est très partagée. Monsieur Delaunay, que répondez-vous à ceux qui craignent que les clients désertent le centre ?",
+              "en": "As it happens, according to L'Écho's poll, the town is very divided. Mr Delaunay, what do you say to those who fear customers will desert the centre?",
+              "who": "La présentatrice"
+            },
+            {
+              "fr": "C'est une crainte que je comprends. Mais ce n'est pas l'hypermarché qui vide les centres-villes, c'est le manque de services. Nous proposons d'ailleurs de financer une navette gratuite vers le centre.",
+              "en": "It's a fear I understand. But it isn't the hypermarket that empties town centres, it's the lack of services. In fact, we're offering to fund a free shuttle bus to the centre.",
+              "who": "Marc Delaunay"
+            },
+            {
+              "fr": "Une navette… C'est gentil, mais ce dont le centre a besoin, ce n'est pas d'une navette, c'est de clients ! Et ce qui me choque aussi, c'est que votre magasin serait ouvert le dimanche matin.",
+              "en": "A shuttle bus… That's kind, but what the centre needs isn't a shuttle bus, it's customers! And what also shocks me is that your shop would be open on Sunday mornings.",
+              "who": "Basile"
+            },
+            {
+              "fr": "C'est exactement ce que demandent les familles qui travaillent toute la semaine.",
+              "en": "That's exactly what families who work all week are asking for.",
+              "who": "Marc Delaunay"
+            },
+            {
+              "fr": "Il nous reste deux minutes de temps d'antenne. Basile, une proposition ?",
+              "en": "We have two minutes of airtime left. Basile, a proposal?",
+              "who": "La présentatrice"
+            },
+            {
+              "fr": "Oui. Plutôt qu'un hypermarché, pourquoi pas une halle couverte sur la friche, avec des producteurs de la région ? C'est ce genre de projet qui dynamise une ville.",
+              "en": "Yes. Instead of a hypermarket, why not a covered market on the site, with producers from the area? It's that kind of project that brings a town to life.",
+              "who": "Basile"
+            },
+            {
+              "fr": "C'est une idée intéressante, et je suis prêt à en discuter. L'essentiel, c'est que cette friche ne reste pas vide dix ans de plus.",
+              "en": "It's an interesting idea, and I'm ready to discuss it. The main thing is that this site doesn't stay empty for another ten years.",
+              "who": "Marc Delaunay"
+            },
+            {
+              "fr": "Voilà au moins un point d'accord ! Ce qui est sûr, c'est que le débat ne fait que commencer. Merci à tous les deux, et bonne soirée.",
+              "en": "There's at least one point of agreement! What's certain is that the debate is only just beginning. Thank you both, and good evening.",
+              "who": "La présentatrice"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is Marc Delaunay's main argument?",
+              "options": [
+                "The hypermarket will create jobs",
+                "The town centre needs more parking",
+                "Bakeries are too expensive"
+              ],
+              "answer": "The hypermarket will create jobs"
+            },
+            {
+              "q": "What does Basile fear?",
+              "options": [
+                "That local shops will close",
+                "That the shuttle bus will be too slow",
+                "That the site will be sold"
+              ],
+              "answer": "That local shops will close"
+            },
+            {
+              "q": "What does Basile propose instead?",
+              "options": [
+                "A covered market with local producers",
+                "A smaller supermarket in the centre",
+                "A park on the site"
+              ],
+              "answer": "A covered market with local producers"
+            },
+            {
+              "q": "What do the two men agree on?",
+              "options": [
+                "The site shouldn't stay empty",
+                "Shops should open on Sundays",
+                "The poll is wrong"
+              ],
+              "answer": "The site shouldn't stay empty"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -18,9 +18,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **B2** (Stage 6)
 
-- [ ] Unit 62: Which, to which
-- [ ] Unit 63: Agreement
-- [ ] Unit 64: Highlighting
 - [ ] Unit 65: Present participle
 - [ ] Unit 66: Nouns from verbs
 - [ ] Unit 67: Conditions
@@ -106,6 +103,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 64: Highlighting — c'est… qui/que, ce qui…, c'est, ce dont; TV debate
+- [x] Unit 63: Agreement — agreement with avoir, pronominal verbs, traps; a formal letter
+- [x] Unit 62: Which, to which — lequel, auquel, duquel; company profile of Cycles Ravel
 - [x] Unit 61: He said he would — sequence of tenses, la veille / le lendemain, reporting verbs; story Le témoin
 - [x] Unit 60: Past subjunctive — forms, feelings about the past, wishes; Basile's surprise party
 - [x] Unit 59: So that, before — conjunctions + subjunctive; organising the festival
