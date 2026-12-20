@@ -21,9 +21,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **C1** (Stage 7)
 
-- [ ] Unit 84: The literary past
-- [ ] Unit 85: Hedging
-- [ ] Unit 86: Whatever, however
 - [ ] Unit 87: Inversion and style
 - [ ] Unit 88: Subtle subjunctive
 - [ ] Unit 89: Nominal style
@@ -84,6 +81,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 86: Whatever, however — quoi que, quel que, si… que; Verlaine, Chanson d'automne
+- [x] Unit 85: Hedging — journalistic conditional, il semblerait que, rumours; news report
+- [x] Unit 84: The literary past — passé simple and passé antérieur, tales; La Fontaine, Le Corbeau et le Renard
 - [x] Unit 83: DELF B2 — the four papers, timing, strategies and a mock exam
 - [x] Unit 82: Idioms II — proverbs, false friends, feelings; Plaisir d'amour
 - [x] Unit 81: Writing formally — complaints, requests, essay plans; complaint letter

@@ -18,7 +18,7 @@ OUT = os.path.join(ROOT, 'content', 'fr', 'phonetics.json')
 OVERRIDES = {'enthousiaste': 'ɑ̃tuzjast', "Elle est enthousiaste, c'est chouette !": 'ɛl ɛ ɑ̃tuzjast sɛ ʃwɛt', 'Au subjonctif, le radical de parler est parl-.': 'o sybʒɔ̃ktif lə ʁadikal də paʁle ɛ paʁl', 'bon week-end': 'bɔ̃ wikɛnd', 'à plus': 'a plys', 'Bon week-end !': 'bɔ̃ wikɛnd', 'avant-hier': 'avɑ̃tjɛʁ', 'le bowling': 'lə buliŋ', 'Ce soir, on va au bowling ?': 'sə swaʁ ɔ̃ va o buliŋ', 'le scotch': 'lə skɔtʃ'}
 
 # English loanwords espeak reads in English: respelled so it reads them the French way.
-RESPELL = {'rythme': 'ritme', 'planning': 'planigne', 'mail': 'mèle', 'parking': 'parkigne', 'hall': 'ôl', 'wifi': 'ouifi', 'camping': 'campigne', 'football': 'foutbol', 'jean': 'djine', 'shampooing': 'champouin', 'dos': 'dô', "qu'hier": 'kièr', 'e-mail': 'imèle', 'week-end': 'ouikènde', 'foot': 'foute', 'pull': 'pule', 'sport': 'spore', 'tennis': 'ténisse', 'sandwich': 'sandouitch', 'bruns': 'brun', 'stress': 'stresse', 'jury': 'juri', 'toast': 'toste', 'Waterloo': 'Ouatèrlo', 'pressing': 'pressigne', 'authenticité': 'autenticité', 'start-up': 'starteupe', 'INSEE': 'inssé', 'algorithme': 'algoritme', 'algorithmes': 'algoritmes', 'maths': 'mate', 'Berthe': 'Bèrte', 'New York': 'Niou Yorque', 'footing': 'foutigne', 'burn-out': 'beurnaoute', 'Wallonie': 'Ouallonie', "p'tit": 'ptit', 'flash': 'flache', 'sympathiser': 'sympatiser', 'sympathisé': 'sympatisé', 'blues': 'blouze', 'DELF': 'dèlfe'}
+RESPELL = {'rythme': 'ritme', 'planning': 'planigne', 'mail': 'mèle', 'parking': 'parkigne', 'hall': 'ôl', 'wifi': 'ouifi', 'camping': 'campigne', 'football': 'foutbol', 'jean': 'djine', 'shampooing': 'champouin', 'dos': 'dô', "qu'hier": 'kièr', 'e-mail': 'imèle', 'week-end': 'ouikènde', 'foot': 'foute', 'pull': 'pule', 'sport': 'spore', 'tennis': 'ténisse', 'sandwich': 'sandouitch', 'bruns': 'brun', 'stress': 'stresse', 'jury': 'juri', 'toast': 'toste', 'Waterloo': 'Ouatèrlo', 'pressing': 'pressigne', 'authenticité': 'autenticité', 'start-up': 'starteupe', 'INSEE': 'inssé', 'algorithme': 'algoritme', 'algorithmes': 'algoritmes', 'maths': 'mate', 'Berthe': 'Bèrte', 'New York': 'Niou Yorque', 'footing': 'foutigne', 'burn-out': 'beurnaoute', 'Wallonie': 'Ouallonie', "p'tit": 'ptit', 'flash': 'flache', 'sympathiser': 'sympatiser', 'sympathisé': 'sympatisé', 'blues': 'blouze', 'DELF': 'dèlfe', 'leader': 'lideur', 'nénuphars': 'nénufars', 'mea culpa': 'méa coulpa', 'bled': 'blède', 'feedback': 'fidbaque', 'thriller': 'srilleur', 'Lehman Brothers': 'Lémane Brodeurse', 'reporting': 'reportigne', 'leadership': 'lideurchipe', 'scoop': 'scoupe', 'travelling': 'travlingue', 'coworking': 'covorkigne', 'greenwashing': 'grinouachigne', 'crush': 'creuche', 'wesh': 'ouèche', 'wallah': 'ouala', 'hess': 'èsse'}
 
 
 # Words after which the "z" liaison is required. espeak also links after verbs and plural nouns
@@ -64,6 +64,9 @@ def transcribe(text):
     say = spoken(text)
     for word, respelt in sorted(RESPELL.items(), key=lambda kv: -len(kv[0])):  # longest first: e-mail before mail
         say = re.sub(rf'\b{word}\b', respelt, say, flags=re.IGNORECASE)
+    # French "th" is said "t" (thé, méthane, authentique); espeak takes it for English. Only "th" and "Th":
+    # the course has no all-caps French text.
+    say = re.sub(r'th', 't', re.sub(r'Th', 'T', say))
     # Keep word-list commas: "grand, grande" → "ɡʁɑ̃, ɡʁɑ̃d".
     return ', '.join(ipa(part) for part in say.split(', ') if part.strip())
 

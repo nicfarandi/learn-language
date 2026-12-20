@@ -308,7 +308,7 @@
           "options": [
             "mots-clés",
             "mot-clés",
-            "mots-clé"
+            "mot-clé"
           ],
           "why": "u83-l1-n3"
         },
@@ -513,16 +513,16 @@
     {
       "id": "u83-l2",
       "title": "Reading",
-      "goal": "I can read the informative and the argued text of the DELF B2 reading paper, tell facts from opinions and justify my answers.",
+      "goal": "I can read the informative and argued texts of the DELF B2 reading paper, tell facts from opinions and justify my answers.",
       "notes": [
         {
           "id": "u83-l2-n1",
           "title": "The reading paper",
-          "body": "The reading paper (**la compréhension des écrits**) lasts **1 hour** and is marked out of **25**. You read two texts: a text **informatif**, which presents facts, like a report, and a text **argumentatif**, which defends a view, like **une tribune** or **un éditorial**. Most questions are multiple choice; in some versions, *vrai ou faux ?* questions also ask for a **justification**: you **citez** (quote) the sentence that proves your answer.",
+          "body": "The reading paper (**la compréhension des écrits**) lasts **1 hour** and is marked out of **25**. You read several texts, typically a text **informatif**, which presents facts, like a report, and a text **argumentatif**, which defends a view, like **une tribune** or **un éditorial**. Most questions are multiple choice; in older papers, still common in practice books, *vrai ou faux ?* questions also ask for a **justification**: you **citez** (quote) the sentence that proves your answer.",
           "examples": [
             {
-              "fr": "Vous avez une heure pour lire deux textes.",
-              "en": "You have an hour to read two texts."
+              "fr": "Vous avez une heure pour lire plusieurs textes.",
+              "en": "You have an hour to read several texts."
             },
             {
               "fr": "Vrai ou faux ? Justifiez votre réponse en citant le texte.",
@@ -686,8 +686,8 @@
         },
         {
           "id": "u83-l2-s4",
-          "fr": "Pour un « vrai ou faux », une réponse sans justification ne rapporte aucun point.",
-          "en": "In a true-or-false question, an answer with no justification earns no points.",
+          "fr": "Dans les anciens sujets, un « vrai ou faux » sans justification ne rapportait aucun point.",
+          "en": "In older papers, a true-or-false answer with no justification earned no points.",
           "note": "u83-l2-n1"
         },
         {
@@ -1268,7 +1268,7 @@
           "answer": "relecture",
           "options": [
             "relecture",
-            "relire",
+            "relue",
             "relu"
           ],
           "why": "u83-l3-n3"
@@ -1312,6 +1312,10 @@
           "source": "Written for the course",
           "intro": "The task: \"The town hall is wondering whether to open the library on Sundays. You write to the letters page of the local paper to take a stand (at least 250 words).\" Here is Léa's letter, about 280 words. Find her hook, her arguments, the objection she answers and her conclusion.",
           "lines": [
+            {
+              "fr": "Vallonsec, le 3 mars",
+              "en": "Vallonsec, 3 March"
+            },
             {
               "fr": "Madame, Monsieur,",
               "en": "Dear Sir or Madam,"
@@ -2195,13 +2199,13 @@
             [
               "Compréhension de l'oral",
               "30 min environ",
-              "questions sur une interview et des documents radio courts",
+              "QCM sur une interview et des documents radio courts",
               "/25"
             ],
             [
               "Compréhension des écrits",
               "1 h",
-              "questions sur un texte informatif et un texte argumentatif",
+              "QCM sur des textes informatifs et argumentatifs",
               "/25"
             ],
             [
@@ -2213,7 +2217,7 @@
             [
               "Production orale",
               "20 min environ + 30 min de préparation",
-              "un exposé, puis un débat à partir d'un court document",
+              "un exposé à partir d'un court document, puis un échange avec l'examinateur",
               "/25"
             ]
           ]
@@ -2264,15 +2268,15 @@
           "caption": "The listening and speaking times are approximate.",
           "items": [
             {
-              "label": "Oral (écoute)",
+              "label": "Écoute",
               "value": 30
             },
             {
-              "label": "Écrits (lecture)",
+              "label": "Lecture",
               "value": 60
             },
             {
-              "label": "Production écrite",
+              "label": "Écrit",
               "value": 60
             },
             {
@@ -2280,7 +2284,7 @@
               "value": 30
             },
             {
-              "label": "Production orale",
+              "label": "Oral",
               "value": 20
             }
           ]

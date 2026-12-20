@@ -65,6 +65,8 @@ describe.each(UNITS.map((u) => [u.id, u] as [string, Unit]))('%s', (_, unit) => 
       expect(nonEmpty(s.fr) && nonEmpty(s.en)).toBe(true);
       if (s.note) expect(noteIds).toContain(s.note);
       expect(s.fr).not.toMatch(/ [,.]/);
+      // Tile exercises split on spaces: a token with no letter or digit ("%", "+", "→") can't be a tile.
+      expect(s.fr).not.toMatch(/(^|\s)[%+→=/](?=\s|[.,]|$)/);
     }
     for (const g of lesson.gaps) {
       expect(g.prompt.split('___').length).toBe(2);

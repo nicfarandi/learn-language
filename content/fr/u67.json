@@ -375,8 +375,8 @@
               "en": "In case of fire, stay calm and tell the staff immediately."
             },
             {
-              "fr": "Si vous découvrez un début de feu, utilisez l'extincteur le plus proche, seulement si vous ne vous mettez pas en danger.",
-              "en": "If you discover a small fire, use the nearest extinguisher, but only if you don't put yourself in danger."
+              "fr": "Si vous découvrez un début de feu, utilisez l'extincteur le plus proche, mais sans vous mettre en danger.",
+              "en": "If you discover a small fire, use the nearest extinguisher, but without putting yourself in danger."
             },
             {
               "fr": "Évacuez le bâtiment par la sortie de secours la plus proche. N'utilisez jamais l'ascenseur.",
@@ -415,13 +415,13 @@
               "answer": "The lift"
             },
             {
-              "q": "When should you use the extinguisher?",
+              "q": "What does the notice say about the extinguisher?",
               "options": [
-                "Only if you don't put yourself in danger",
-                "Always, before calling anyone",
-                "Never"
+                "Use it without putting yourself in danger",
+                "Use it before telling the staff",
+                "Never touch it"
               ],
-              "answer": "Only if you don't put yourself in danger"
+              "answer": "Use it without putting yourself in danger"
             }
           ]
         }
@@ -1577,8 +1577,8 @@
         },
         {
           "id": "u67-l5-s4",
-          "fr": "L'état des lieux se fera le jour de la signature du bail.",
-          "en": "The inspection will be done on the day the lease is signed.",
+          "fr": "L'état des lieux d'entrée se fera le jour de la remise des clés.",
+          "en": "The check-in inspection will be done on the day you get the keys.",
           "note": "u67-l5-n1"
         },
         {
@@ -1701,8 +1701,8 @@
           ],
           "rows": [
             [
-              "Surface",
-              "38 m², 3e étage"
+              "Étage",
+              "3e, meublé"
             ],
             [
               "Loyer",
@@ -1722,7 +1722,7 @@
             ],
             [
               "Dossier",
-              "Fiches de paie, contrat, garants"
+              "Fiches de paie, contrat, pièce d'identité, garants"
             ]
           ]
         }

@@ -314,8 +314,8 @@
         },
         {
           "id": "u66-l1-g7",
-          "prompt": "Les prix augmentent fortement. → La ___ augmentation des prix.",
-          "en": "The sharp rise in prices.",
+          "prompt": "La ___ augmentation des prix inquiète les familles.",
+          "en": "The sharp rise in prices worries families. (From: Les prix augmentent fortement.)",
           "answer": "forte",
           "options": [
             "forte",
@@ -615,8 +615,8 @@
         },
         {
           "id": "u66-l2-g2",
-          "prompt": "Le concert est reporté. → ___ du concert",
-          "en": "Concert postponed",
+          "prompt": "___ du concert pour cause de pluie",
+          "en": "Concert postponed because of rain. (From: Le concert est reporté.)",
           "answer": "Report",
           "options": [
             "Report",
@@ -627,8 +627,8 @@
         },
         {
           "id": "u66-l2-g3",
-          "prompt": "On nomme une directrice. → ___ d'une directrice",
-          "en": "Director appointed",
+          "prompt": "___ d'une nouvelle directrice à l'hôpital",
+          "en": "New director appointed at the hospital. (From: On nomme une directrice.)",
           "answer": "Nomination",
           "options": [
             "Nomination",
@@ -639,8 +639,8 @@
         },
         {
           "id": "u66-l2-g4",
-          "prompt": "Le projet est abandonné. → ___ du projet",
-          "en": "Plan dropped",
+          "prompt": "___ du projet de centre commercial",
+          "en": "Shopping centre plan dropped. (From: Le projet est abandonné.)",
           "answer": "Abandon",
           "options": [
             "Abandon",
@@ -988,8 +988,8 @@
         },
         {
           "id": "u66-l3-g4",
-          "prompt": "Rendez-vous jeudi, environ 30 minutes. → RDV jeudi, ___ 30 min.",
-          "en": "Meeting on Thursday, about 30 minutes.",
+          "prompt": "RDV avec le maire jeudi, ___ 30 min.",
+          "en": "Meeting with the mayor on Thursday, about 30 minutes.",
           "answer": "env.",
           "options": [
             "env.",
@@ -1714,8 +1714,8 @@
         },
         {
           "id": "u66-l5-g3",
-          "prompt": "Réouverture de la piscine lundi. → La piscine ___ lundi.",
-          "en": "The pool will reopen on Monday.",
+          "prompt": "La piscine ___ lundi après huit mois de travaux.",
+          "en": "The pool will reopen on Monday after eight months of work. (Headline: Réouverture de la piscine lundi.)",
           "answer": "rouvrira",
           "options": [
             "rouvrira",
@@ -1726,8 +1726,8 @@
         },
         {
           "id": "u66-l5-g4",
-          "prompt": "Feu vert du conseil. → Le conseil a ___ le projet.",
-          "en": "The council has approved the plan.",
+          "prompt": "Le conseil a ___ le projet de piste cyclable.",
+          "en": "The council has approved the cycle lane plan. (Headline: Feu vert du conseil.)",
           "answer": "approuvé",
           "options": [
             "approuvé",

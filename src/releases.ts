@@ -3,6 +3,17 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.29.0',
+    released: '2026-12-21 04:00',
+    title: "C1 begins: units 84–86",
+    notes: [
+      "C1 starts. Rules are now explained in simple French, with a short English summary.",
+      "The literary past (passé simple), hedging the news, and quoi que, quel que, si… que.",
+      "Read La Fontaine's Le Corbeau et le Renard, Verlaine's Chanson d'automne, and a news story about a rumour in Vallonsec.",
+      "Many small fixes in the B2 units, and an updated DELF B2 format.",
+    ],
+  },
+  {
     version: '0.28.0',
     released: '2026-12-21 03:00',
     title: "B2 complete: units 80–83",
