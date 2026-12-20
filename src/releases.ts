@@ -3,6 +3,16 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.18.0',
+    released: '2026-12-21 09:00',
+    title: 'B1: units 48–51',
+    notes: [
+      'Four more B1 units: contrast (pourtant, alors que, même si), reported speech, the passive, and formal questions with lequel.',
+      'Should Léa and Hugo move to the countryside? Take a phone message for Léa, read about the French inventions that changed the world, and register at the town hall with Hugo.',
+      'New pictures: contrast scales and tables, a timeline of French inventions, the steps of a procedure at the town hall, and charts.',
+    ],
+  },
+  {
     version: '0.17.0',
     released: '2026-12-21 07:00',
     title: 'B1: units 44–47',

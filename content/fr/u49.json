@@ -1,0 +1,1820 @@
+{
+  "id": "u49",
+  "number": 49,
+  "title": "He said that",
+  "summary": "Learn to report what people say, ask and order, with que, si, ce que and de, and how to pass a phone message on in your own words. Then read a message left for Léa by her boss Olive, and see how Hugo passes it on.",
+  "canDo": [
+    "I can report what someone said, with dire que and the right pronoun: Il dit qu'il vient.",
+    "I can report a question, with si for yes-or-no questions and où, quand or ce que for the others.",
+    "I can report an order, a request or a piece of advice, with de and an infinitive: Il me dit de venir.",
+    "I can take a phone message, pass it on in reported speech, and say who it came from and when it must be done."
+  ],
+  "lessons": [
+    {
+      "id": "u49-l1",
+      "title": "Reporting statements",
+      "goal": "I can report what someone said with dire que, and change je to il or elle, and mon to son.",
+      "notes": [
+        {
+          "id": "u49-l1-n1",
+          "title": "Dire que: reporting what someone said",
+          "body": "To report what someone said, use **dire que** (say that) followed by a full clause. When you report in the present, the verb after *que* keeps its normal tense. Change the person: *je* becomes *il* or *elle*, *tu* becomes *je*, and *mon* becomes *son*.",
+          "examples": [
+            {
+              "fr": "Léa dit qu'elle a faim.",
+              "en": "Léa says she is hungry."
+            },
+            {
+              "fr": "Hugo dit qu'il est fatigué.",
+              "en": "Hugo says he is tired."
+            },
+            {
+              "fr": "Basile dit que son four est chaud.",
+              "en": "Basile says his oven is hot."
+            }
+          ]
+        },
+        {
+          "id": "u49-l1-n2",
+          "title": "Affirmer, prétendre, avouer: how sure is the speaker?",
+          "body": "Other verbs show how the speaker feels about what they say. **Affirmer** (to state firmly) and **déclarer** (to state officially) are neutral. **Prétendre** (to claim) suggests the speaker may be wrong. **Avouer** (to admit) means the person confesses something. All of them are followed by *que*.",
+          "examples": [
+            {
+              "fr": "Il affirme qu'il connaît le chemin.",
+              "en": "He states that he knows the way."
+            },
+            {
+              "fr": "Minou prétend qu'il n'a pas mangé le poisson.",
+              "en": "Minou claims he did not eat the fish."
+            },
+            {
+              "fr": "Basile avoue qu'il a oublié le pain.",
+              "en": "Basile admits that he forgot the bread."
+            }
+          ]
+        },
+        {
+          "id": "u49-l1-n3",
+          "title": "Que is never dropped; dire à quelqu'un que",
+          "body": "In English you can drop *that* (he says he is tired). In French you cannot drop **que**. It becomes **qu'** before a vowel or a silent *h*. When you say who is being told, use **dire à** + the person: *dire à Hugo que* (tell Hugo that).",
+          "examples": [
+            {
+              "fr": "Léa dit à Hugo qu'elle arrive dans dix minutes.",
+              "en": "Léa tells Hugo she is coming in ten minutes."
+            },
+            {
+              "fr": "Il m'a dit que le café est fermé.",
+              "en": "He told me the café is closed."
+            },
+            {
+              "fr": "Olive dit à Léa que la réunion commence à dix heures.",
+              "en": "Olive tells Léa that the meeting starts at ten."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u49-l1-w1",
+          "fr": "affirmer",
+          "en": "to state firmly, to claim",
+          "tip": "Il affirme que... means he states that..."
+        },
+        {
+          "id": "u49-l1-w2",
+          "fr": "prétendre",
+          "en": "to claim (you may doubt it)",
+          "tip": "Elle prétend être riche: she claims to be rich."
+        },
+        {
+          "id": "u49-l1-w4",
+          "fr": "déclarer",
+          "en": "to declare, to state officially",
+          "tip": "Le maire déclare que la route est fermée."
+        },
+        {
+          "id": "u49-l1-w5",
+          "fr": "confirmer",
+          "en": "to confirm",
+          "tip": "Tu peux confirmer le rendez-vous ?"
+        },
+        {
+          "id": "u49-l1-w6",
+          "fr": "jurer",
+          "en": "to swear, to promise strongly",
+          "tip": "Je te jure que... means I swear to you that..."
+        },
+        {
+          "id": "u49-l1-w8",
+          "fr": "remarquer",
+          "en": "to notice, to point out",
+          "tip": "Tu as remarqué que le bus est en retard ?"
+        },
+        {
+          "id": "u49-l1-w9",
+          "fr": "la vérité",
+          "en": "the truth",
+          "tip": "Dire la vérité means to tell the truth."
+        },
+        {
+          "id": "u49-l1-w10",
+          "fr": "le mensonge",
+          "en": "lie",
+          "tip": "A lie told on purpose. Dire un mensonge: to tell a lie."
+        },
+        {
+          "id": "u49-l1-w11",
+          "fr": "sincère",
+          "en": "sincere, honest",
+          "tip": "Une personne sincère dit ce qu'elle pense."
+        },
+        {
+          "id": "u49-l1-w12",
+          "fr": "constater",
+          "en": "to notice, to observe (formal)",
+          "tip": "On constate une erreur: we notice a mistake."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u49-l1-s1",
+          "fr": "Léa dit qu'elle a très faim.",
+          "en": "Léa says she is very hungry.",
+          "note": "u49-l1-n1"
+        },
+        {
+          "id": "u49-l1-s2",
+          "fr": "Hugo affirme qu'il connaît le chemin.",
+          "en": "Hugo claims he knows the way.",
+          "note": "u49-l1-n2"
+        },
+        {
+          "id": "u49-l1-s3",
+          "fr": "Olive déclare que la réunion commence à dix heures.",
+          "en": "Olive states that the meeting starts at ten.",
+          "note": "u49-l1-n2"
+        },
+        {
+          "id": "u49-l1-s4",
+          "fr": "Basile avoue qu'il a mangé le dernier croissant.",
+          "en": "Basile admits he ate the last croissant.",
+          "note": "u49-l1-n2"
+        },
+        {
+          "id": "u49-l1-s5",
+          "fr": "Minou prétend qu'il n'a pas mangé le poisson.",
+          "en": "Minou claims he did not eat the fish.",
+          "note": "u49-l1-n2"
+        },
+        {
+          "id": "u49-l1-s6",
+          "fr": "Je te jure que je dis la vérité.",
+          "en": "I swear to you that I am telling the truth."
+        },
+        {
+          "id": "u49-l1-s7",
+          "fr": "Léa dit à Hugo qu'elle arrive dans dix minutes.",
+          "en": "Léa tells Hugo she is coming in ten minutes.",
+          "note": "u49-l1-n3"
+        },
+        {
+          "id": "u49-l1-s8",
+          "fr": "Il m'a dit que le café est fermé.",
+          "en": "He told me the café is closed.",
+          "note": "u49-l1-n3"
+        },
+        {
+          "id": "u49-l1-s9",
+          "fr": "Tu as remarqué que Minou dort encore ?",
+          "en": "Did you notice that Minou is still asleep?"
+        },
+        {
+          "id": "u49-l1-s10",
+          "fr": "Il dit la vérité, il est sincère.",
+          "en": "He tells the truth, he is sincere."
+        },
+        {
+          "id": "u49-l1-s11",
+          "fr": "Ce matin, la radio confirme que la grève est finie.",
+          "en": "This morning, the radio confirms the strike is over."
+        },
+        {
+          "id": "u49-l1-s12",
+          "fr": "Elle constate que le bus est en retard.",
+          "en": "She notices that the bus is late.",
+          "note": "u49-l1-n2"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u49-l1-g1",
+          "prompt": "Léa dit ___ est très fatiguée.",
+          "en": "Léa says she is very tired.",
+          "answer": "qu'elle",
+          "options": [
+            "qu'elle",
+            "qu'il"
+          ],
+          "why": "u49-l1-n1"
+        },
+        {
+          "id": "u49-l1-g2",
+          "prompt": "Hugo ___ qu'il connaît le chemin.",
+          "en": "Hugo states that he knows the way.",
+          "answer": "affirme",
+          "options": [
+            "affirme",
+            "mange"
+          ],
+          "why": "u49-l1-n2"
+        },
+        {
+          "id": "u49-l1-g3",
+          "prompt": "Basile ___ qu'il a oublié le pain.",
+          "en": "Basile admits he forgot the bread.",
+          "answer": "avoue",
+          "options": [
+            "avoue",
+            "écoute"
+          ],
+          "why": "u49-l1-n2"
+        },
+        {
+          "id": "u49-l1-g4",
+          "prompt": "Olive ___ à Hugo qu'elle arrive.",
+          "en": "Olive tells Hugo she is coming.",
+          "answer": "dit",
+          "options": [
+            "dit",
+            "demande"
+          ],
+          "why": "u49-l1-n3"
+        },
+        {
+          "id": "u49-l1-g5",
+          "prompt": "Je te ___ que je dis la vérité.",
+          "en": "I swear to you that I am telling the truth.",
+          "answer": "jure",
+          "options": [
+            "jure",
+            "demande"
+          ],
+          "why": "u49-l1-n2"
+        },
+        {
+          "id": "u49-l1-g6",
+          "prompt": "Il m'a ___ que le café est fermé.",
+          "en": "He told me the café is closed.",
+          "answer": "dit",
+          "options": [
+            "dit",
+            "dire"
+          ],
+          "why": "u49-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u49-l1-v1",
+          "kind": "table",
+          "title": "From direct speech to reported speech",
+          "caption": "When you report someone, the person changes (je becomes il or elle), and the sentence follows one of three patterns: que, si, or de.",
+          "head": [
+            "Direct speech",
+            "Reported speech",
+            "What changed"
+          ],
+          "rows": [
+            [
+              "« Je viens. »",
+              "Il dit qu'il vient.",
+              "je becomes il; the verb is the same"
+            ],
+            [
+              "« J'ai faim. »",
+              "Léa dit qu'elle a faim.",
+              "je becomes elle; the verb is the same"
+            ],
+            [
+              "« Tu viens ? »",
+              "Il demande si tu viens.",
+              "a yes-or-no question uses si"
+            ],
+            [
+              "« Viens ! »",
+              "Il te dit de venir.",
+              "an order uses de + infinitive"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u49-l2",
+      "title": "Reporting questions",
+      "goal": "I can report a question with si, où, quand, comment and ce que, in normal word order.",
+      "notes": [
+        {
+          "id": "u49-l2-n1",
+          "title": "Yes-or-no questions: si",
+          "body": "A yes-or-no question becomes a statement introduced by **si** (whether, if). Here *si* does not mean *yes*. There is no question mark and no inversion: the subject comes before the verb, as in any statement. *Est-ce que* disappears.",
+          "examples": [
+            {
+              "fr": "Léa demande si tu viens ce soir.",
+              "en": "Léa asks whether you are coming tonight."
+            },
+            {
+              "fr": "Olive demande si la réunion est à dix heures.",
+              "en": "Olive asks whether the meeting is at ten."
+            },
+            {
+              "fr": "Je ne sais pas si le train est à l'heure.",
+              "en": "I don't know whether the train is on time."
+            }
+          ]
+        },
+        {
+          "id": "u49-l2-n2",
+          "title": "Question words stay, with normal order",
+          "body": "Question words such as **où** (where), **quand** (when), **comment** (how) and **pourquoi** (why) stay in the sentence. They come first in the reported clause, and the subject goes before the verb, with no inversion. So *où habites-tu ?* becomes *où tu habites*.",
+          "examples": [
+            {
+              "fr": "Hugo demande où tu habites.",
+              "en": "Hugo asks where you live."
+            },
+            {
+              "fr": "Basile demande quand le four est prêt.",
+              "en": "Basile asks when the oven is ready."
+            },
+            {
+              "fr": "Léa demande pourquoi tu es en retard.",
+              "en": "Léa asks why you are late."
+            }
+          ]
+        },
+        {
+          "id": "u49-l2-n3",
+          "title": "Ce que and ce qui: what",
+          "body": "**Ce que** (what) is used when the thing asked about is the object of the verb: *ce que tu veux* (what you want). **Ce qui** (what) is used when it is the subject: *ce qui se passe* (what is happening). In reported speech, *qu'est-ce que* becomes *ce que*, and *qu'est-ce qui* becomes *ce qui*.",
+          "examples": [
+            {
+              "fr": "Léa demande ce que tu veux manger.",
+              "en": "Léa asks what you want to eat."
+            },
+            {
+              "fr": "Hugo ne sait pas ce qui se passe.",
+              "en": "Hugo doesn't know what is happening."
+            },
+            {
+              "fr": "Dis-moi ce que tu as fait hier.",
+              "en": "Tell me what you did yesterday."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u49-l2-w1",
+          "fr": "ignorer",
+          "en": "to not know, to ignore",
+          "tip": "J'ignore la réponse: I don't know the answer."
+        },
+        {
+          "id": "u49-l2-w2",
+          "fr": "interroger",
+          "en": "to question, to interview",
+          "tip": "Le policier interroge le témoin."
+        },
+        {
+          "id": "u49-l2-w3",
+          "fr": "préciser",
+          "en": "to specify, to give more detail",
+          "tip": "Tu peux préciser ta question ?"
+        },
+        {
+          "id": "u49-l2-w4",
+          "fr": "dépendre de",
+          "en": "to depend on",
+          "tip": "Ça dépend du temps: it depends on the weather."
+        },
+        {
+          "id": "u49-l2-w5",
+          "fr": "le lieu",
+          "en": "place, location (formal)",
+          "tip": "Le lieu du rendez-vous: the meeting place."
+        },
+        {
+          "id": "u49-l2-w6",
+          "fr": "se renseigner",
+          "en": "to find out, to ask for information",
+          "tip": "Je me renseigne sur le train: I'm finding out about the train."
+        },
+        {
+          "id": "u49-l2-w7",
+          "fr": "le renseignement",
+          "en": "piece of information",
+          "tip": "Un renseignement utile: a useful piece of information."
+        },
+        {
+          "id": "u49-l2-w8",
+          "fr": "inconnu(e)",
+          "en": "unknown",
+          "tip": "Un numéro inconnu: a number you don't know."
+        },
+        {
+          "id": "u49-l2-w9",
+          "fr": "l'horaire",
+          "en": "timetable, schedule",
+          "tip": "L'horaire du train est affiché sur le quai."
+        },
+        {
+          "id": "u49-l2-w10",
+          "fr": "le détail",
+          "en": "detail",
+          "tip": "Dans le détail means in detail."
+        },
+        {
+          "id": "u49-l2-w11",
+          "fr": "la précision",
+          "en": "precision, detail given",
+          "tip": "Une précision utile: a helpful detail."
+        },
+        {
+          "id": "u49-l2-w12",
+          "fr": "le responsable",
+          "en": "person in charge, manager",
+          "tip": "Le responsable de l'équipe répond aux questions."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u49-l2-s1",
+          "fr": "Léa demande si tu viens ce soir.",
+          "en": "Léa asks whether you are coming tonight.",
+          "note": "u49-l2-n1"
+        },
+        {
+          "id": "u49-l2-s2",
+          "fr": "Olive demande si la réunion est à dix heures.",
+          "en": "Olive asks whether the meeting is at ten.",
+          "note": "u49-l2-n1"
+        },
+        {
+          "id": "u49-l2-s3",
+          "fr": "Je ne sais pas si le train est à l'heure.",
+          "en": "I don't know whether the train is on time.",
+          "note": "u49-l2-n1"
+        },
+        {
+          "id": "u49-l2-s4",
+          "fr": "Hugo demande où tu habites maintenant.",
+          "en": "Hugo asks where you live now.",
+          "note": "u49-l2-n2"
+        },
+        {
+          "id": "u49-l2-s5",
+          "fr": "Basile demande quand le four est prêt.",
+          "en": "Basile asks when the oven is ready.",
+          "note": "u49-l2-n2"
+        },
+        {
+          "id": "u49-l2-s6",
+          "fr": "Elle ignore comment la machine marche.",
+          "en": "She doesn't know how the machine works.",
+          "note": "u49-l2-n2"
+        },
+        {
+          "id": "u49-l2-s7",
+          "fr": "Léa demande ce que tu veux manger.",
+          "en": "Léa asks what you want to eat.",
+          "note": "u49-l2-n3"
+        },
+        {
+          "id": "u49-l2-s8",
+          "fr": "Hugo ne sait pas ce qui se passe.",
+          "en": "Hugo doesn't know what is happening.",
+          "note": "u49-l2-n3"
+        },
+        {
+          "id": "u49-l2-s9",
+          "fr": "Peux-tu me préciser l'horaire du train ?",
+          "en": "Can you give me the timetable for the train?"
+        },
+        {
+          "id": "u49-l2-s10",
+          "fr": "Le prix dépend du lieu et de l'horaire.",
+          "en": "The price depends on the place and the timetable."
+        },
+        {
+          "id": "u49-l2-s11",
+          "fr": "Je me renseigne sur le détail du voyage.",
+          "en": "I am finding out the details of the trip."
+        },
+        {
+          "id": "u49-l2-s12",
+          "fr": "Le policier interroge le témoin sur le lieu.",
+          "en": "The police officer questions the witness about the place."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u49-l2-g1",
+          "prompt": "Léa demande ___ tu viens ce soir.",
+          "en": "Léa asks whether you are coming tonight.",
+          "answer": "si",
+          "options": [
+            "si",
+            "où"
+          ],
+          "why": "u49-l2-n1"
+        },
+        {
+          "id": "u49-l2-g2",
+          "prompt": "Basile demande ___ le four est prêt.",
+          "en": "Basile asks when the oven is ready.",
+          "answer": "quand",
+          "options": [
+            "quand",
+            "si"
+          ],
+          "why": "u49-l2-n2"
+        },
+        {
+          "id": "u49-l2-g3",
+          "prompt": "Je ne sais pas ___ le train est à l'heure.",
+          "en": "I don't know whether the train is on time.",
+          "answer": "si",
+          "options": [
+            "si",
+            "que"
+          ],
+          "why": "u49-l2-n1"
+        },
+        {
+          "id": "u49-l2-g4",
+          "prompt": "Léa demande ___ tu veux manger.",
+          "en": "Léa asks what you want to eat.",
+          "answer": "ce que",
+          "options": [
+            "ce que",
+            "ce qui"
+          ],
+          "why": "u49-l2-n3"
+        },
+        {
+          "id": "u49-l2-g5",
+          "prompt": "Hugo ne sait pas ___ se passe.",
+          "en": "Hugo doesn't know what is happening.",
+          "answer": "ce qui",
+          "options": [
+            "ce qui",
+            "ce que"
+          ],
+          "why": "u49-l2-n3"
+        },
+        {
+          "id": "u49-l2-g6",
+          "prompt": "Hugo demande ___ tu habites maintenant.",
+          "en": "Hugo asks where you live now.",
+          "answer": "où",
+          "options": [
+            "où",
+            "si"
+          ],
+          "why": "u49-l2-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u49-l2-v1",
+          "kind": "table",
+          "title": "Question words in reported speech",
+          "caption": "Read the question, then find its reported form. Yes-or-no questions need si; the others keep their question word, with normal word order.",
+          "head": [
+            "Direct question",
+            "Reported form",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "« Tu viens ? »",
+              "si tu viens",
+              "yes or no: si"
+            ],
+            [
+              "« Où habites-tu ? »",
+              "où tu habites",
+              "question word, normal order"
+            ],
+            [
+              "« Quand part le train ? »",
+              "quand le train part",
+              "question word, normal order"
+            ],
+            [
+              "« Qu'est-ce que tu veux ? »",
+              "ce que tu veux",
+              "the object: ce que"
+            ],
+            [
+              "« Qu'est-ce qui se passe ? »",
+              "ce qui se passe",
+              "the subject: ce qui"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u49-l3",
+      "title": "Reporting orders",
+      "goal": "I can report an order, a request or advice with de and an infinitive.",
+      "notes": [
+        {
+          "id": "u49-l3-n1",
+          "title": "Ordres et demandes: de + infinitive",
+          "body": "To report an order or a request, use **dire de** (tell to) or **demander de** (ask to) + an infinitive. *Demander à quelqu'un de* + infinitive is used when you ask a person to do something. The infinitive is the same for every person. For a negative, put *ne pas* before the infinitive: *de ne pas*.",
+          "examples": [
+            {
+              "fr": "Olive me dit de venir à neuf heures.",
+              "en": "Olive tells me to come at nine."
+            },
+            {
+              "fr": "Hugo demande à Léa de passer au bureau.",
+              "en": "Hugo asks Léa to drop by the office."
+            },
+            {
+              "fr": "Il nous dit de ne pas toucher le four.",
+              "en": "He tells us not to touch the oven."
+            }
+          ]
+        },
+        {
+          "id": "u49-l3-n2",
+          "title": "Prier, conseiller, ordonner, interdire: how strong?",
+          "body": "Verbs of order differ in strength. **Prier** (to ask politely) is soft. **Conseiller** (to advise) is gentle. **Ordonner** (to order), **interdire** (to forbid) and **obliger** (to force) are strong. Each takes **de** + infinitive, and **ordonner** can also take *à quelqu'un de*.",
+          "examples": [
+            {
+              "fr": "Le médecin me conseille de dormir.",
+              "en": "The doctor advises me to sleep."
+            },
+            {
+              "fr": "Le chef ordonne aux employés de fermer la porte.",
+              "en": "The boss orders the staff to shut the door."
+            },
+            {
+              "fr": "La mairie interdit de fumer sur la place.",
+              "en": "The town hall forbids smoking in the square."
+            }
+          ]
+        },
+        {
+          "id": "u49-l3-n3",
+          "title": "Me, te, lui before the verb of speaking",
+          "body": "The person who receives the order is shown by a pronoun before the speaking verb: **me** (to me), **te** (to you), **lui** (to him or her), **nous**, **vous**, **leur**. The *de* comes after the verb and before the infinitive, as in note 1.",
+          "examples": [
+            {
+              "fr": "Olive me demande de rester après la réunion.",
+              "en": "Olive asks me to stay after the meeting."
+            },
+            {
+              "fr": "Basile te dit de ne pas oublier le pain.",
+              "en": "Basile tells you not to forget the bread."
+            },
+            {
+              "fr": "Le professeur lui conseille de parler plus fort.",
+              "en": "The teacher advises him to speak louder."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u49-l3-w1",
+          "fr": "interdire",
+          "en": "to forbid",
+          "tip": "Il interdit de fumer: he forbids smoking."
+        },
+        {
+          "id": "u49-l3-w2",
+          "fr": "l'ordre",
+          "en": "order, command",
+          "tip": "Donner un ordre means to give an order."
+        },
+        {
+          "id": "u49-l3-w3",
+          "fr": "supplier",
+          "en": "to beg, to plead",
+          "tip": "Je te supplie de venir: I beg you to come."
+        },
+        {
+          "id": "u49-l3-w4",
+          "fr": "prier",
+          "en": "to ask politely (formal)",
+          "tip": "Je vous prie de patienter: please wait."
+        },
+        {
+          "id": "u49-l3-w5",
+          "fr": "autoriser",
+          "en": "to allow, to authorise",
+          "tip": "Le chef autorise une pause à midi."
+        },
+        {
+          "id": "u49-l3-w6",
+          "fr": "la consigne",
+          "en": "instruction, rule to follow",
+          "tip": "Respecter la consigne: to follow the instruction."
+        },
+        {
+          "id": "u49-l3-w7",
+          "fr": "l'instruction",
+          "en": "instruction (formal)",
+          "tip": "Suivre les instructions: to follow the instructions."
+        },
+        {
+          "id": "u49-l3-w8",
+          "fr": "se taire",
+          "en": "to be quiet, to stop talking",
+          "tip": "Taisez-vous ! means Be quiet!"
+        },
+        {
+          "id": "u49-l3-w9",
+          "fr": "la défense",
+          "en": "ban, prohibition",
+          "tip": "Défense de fumer means no smoking."
+        },
+        {
+          "id": "u49-l3-w10",
+          "fr": "menacer",
+          "en": "to threaten",
+          "tip": "Il menace de partir: he threatens to leave."
+        },
+        {
+          "id": "u49-l3-w11",
+          "fr": "encourager",
+          "en": "to encourage",
+          "tip": "Basile encourage Léa à essayer."
+        },
+        {
+          "id": "u49-l3-w12",
+          "fr": "reprocher",
+          "en": "to blame, to reproach",
+          "tip": "Olive lui reproche son retard: Olive blames him for being late."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u49-l3-s1",
+          "fr": "Olive me dit de venir à neuf heures.",
+          "en": "Olive tells me to come at nine.",
+          "note": "u49-l3-n1"
+        },
+        {
+          "id": "u49-l3-s2",
+          "fr": "Hugo demande à Léa de passer au bureau.",
+          "en": "Hugo asks Léa to drop by the office.",
+          "note": "u49-l3-n1"
+        },
+        {
+          "id": "u49-l3-s3",
+          "fr": "Il nous dit de ne pas toucher le four.",
+          "en": "He tells us not to touch the oven.",
+          "note": "u49-l3-n1"
+        },
+        {
+          "id": "u49-l3-s4",
+          "fr": "Le médecin me conseille de dormir plus.",
+          "en": "The doctor advises me to sleep more.",
+          "note": "u49-l3-n2"
+        },
+        {
+          "id": "u49-l3-s5",
+          "fr": "La mairie interdit de fumer sur la place.",
+          "en": "The town hall forbids smoking in the square.",
+          "note": "u49-l3-n2"
+        },
+        {
+          "id": "u49-l3-s6",
+          "fr": "Le chef ordonne aux employés de fermer la porte.",
+          "en": "The boss orders the staff to shut the door.",
+          "note": "u49-l3-n2"
+        },
+        {
+          "id": "u49-l3-s7",
+          "fr": "Je te supplie de m'écouter une minute.",
+          "en": "I beg you to listen to me for a minute."
+        },
+        {
+          "id": "u49-l3-s8",
+          "fr": "Basile te dit de ne pas oublier le pain.",
+          "en": "Basile tells you not to forget the bread.",
+          "note": "u49-l3-n3"
+        },
+        {
+          "id": "u49-l3-s9",
+          "fr": "Olive me demande de rester après la réunion.",
+          "en": "Olive asks me to stay after the meeting.",
+          "note": "u49-l3-n3"
+        },
+        {
+          "id": "u49-l3-s10",
+          "fr": "Défense de fumer dans la cour.",
+          "en": "No smoking in the playground."
+        },
+        {
+          "id": "u49-l3-s11",
+          "fr": "Il menace de partir si personne ne l'écoute.",
+          "en": "He threatens to leave if nobody listens to him."
+        },
+        {
+          "id": "u49-l3-s12",
+          "fr": "Le professeur encourage les élèves à parler.",
+          "en": "The teacher encourages the pupils to speak."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u49-l3-g1",
+          "prompt": "Olive me dit ___ venir à neuf heures.",
+          "en": "Olive tells me to come at nine.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que"
+          ],
+          "why": "u49-l3-n1"
+        },
+        {
+          "id": "u49-l3-g2",
+          "prompt": "Hugo demande à Léa ___ passer au bureau.",
+          "en": "Hugo asks Léa to drop by the office.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à"
+          ],
+          "why": "u49-l3-n1"
+        },
+        {
+          "id": "u49-l3-g3",
+          "prompt": "Le médecin me ___ de dormir plus.",
+          "en": "The doctor advises me to sleep more.",
+          "answer": "conseille",
+          "options": [
+            "conseille",
+            "conseil"
+          ],
+          "why": "u49-l3-n2"
+        },
+        {
+          "id": "u49-l3-g4",
+          "prompt": "La mairie ___ de fumer sur la place.",
+          "en": "The town hall forbids smoking in the square.",
+          "answer": "interdit",
+          "options": [
+            "interdit",
+            "interdiction"
+          ],
+          "why": "u49-l3-n2"
+        },
+        {
+          "id": "u49-l3-g5",
+          "prompt": "Basile te dit ___ ne pas oublier le pain.",
+          "en": "Basile tells you not to forget the bread.",
+          "answer": "de",
+          "options": [
+            "de",
+            "que"
+          ],
+          "why": "u49-l3-n3"
+        },
+        {
+          "id": "u49-l3-g6",
+          "prompt": "Il ___ de partir si personne ne l'écoute.",
+          "en": "He threatens to leave if nobody listens to him.",
+          "answer": "menace",
+          "options": [
+            "menace",
+            "menaces"
+          ],
+          "why": "u49-l3-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u49-l3-v1",
+          "kind": "scale",
+          "title": "From polite to firm: how strong is the order?",
+          "caption": "The same message can be softer or stronger, depending on the verb. Read from the top to the bottom.",
+          "from": "polite, soft",
+          "to": "firm, strong",
+          "items": [
+            {
+              "fr": "Je vous prie de patienter.",
+              "en": "I ask you politely to wait."
+            },
+            {
+              "fr": "Je vous conseille de patienter.",
+              "en": "I advise you to wait."
+            },
+            {
+              "fr": "Je vous demande de patienter.",
+              "en": "I ask you to wait."
+            },
+            {
+              "fr": "Je vous ordonne de patienter.",
+              "en": "I order you to wait."
+            },
+            {
+              "fr": "Je vous interdis de partir.",
+              "en": "I forbid you to leave."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u49-l4",
+      "title": "Messages and calls",
+      "goal": "I can take a phone message, pass it on, and say what someone complains about.",
+      "notes": [
+        {
+          "id": "u49-l4-n1",
+          "title": "Passing a message on: dire à quelqu'un que / de",
+          "body": "When you pass a message on, the person who wrote it is *il* or *elle*, and the person who gets it is *tu* or *vous*. Use **dire à** + person + **que** for news, and **dire à** + person + **de** + infinitive for a request. In the imperative, *dis-lui que* means *tell him/her that*.",
+          "examples": [
+            {
+              "fr": "Olive a dit à Hugo qu'elle est en réunion.",
+              "en": "Olive told Hugo she is in a meeting."
+            },
+            {
+              "fr": "Dis-lui de rester ici.",
+              "en": "Tell him to stay here."
+            },
+            {
+              "fr": "Dis-lui que c'est urgent.",
+              "en": "Tell him it is urgent."
+            }
+          ]
+        },
+        {
+          "id": "u49-l4-n2",
+          "title": "Phone words: décrocher, raccrocher, le répondeur",
+          "body": "To **décrocher** is to pick up the phone; to **raccrocher** is to hang up. If nobody answers, you can leave a message on **le répondeur** (answering machine). **Un coup de fil** is an informal phone call. Someone who sends a short written message sends **un texto**.",
+          "examples": [
+            {
+              "fr": "Hugo a raccroché trop vite.",
+              "en": "Hugo hung up too quickly."
+            },
+            {
+              "fr": "Laisse un message sur le répondeur.",
+              "en": "Leave a message on the answering machine."
+            },
+            {
+              "fr": "Ce coup de fil était une bonne nouvelle.",
+              "en": "That phone call was good news."
+            }
+          ]
+        },
+        {
+          "id": "u49-l4-n3",
+          "title": "Se plaindre de, chuchoter, bavarder: gossip and complaints",
+          "body": "**Se plaindre de** (to complain about) takes *de* + a noun: *se plaindre de la pluie*. **Chuchoter** (to whisper) and **bavarder** (to chat) are used for gossip. **Un potin** is a piece of gossip, and it often changes as it is passed from person to person.",
+          "examples": [
+            {
+              "fr": "Basile se plaint de la farine.",
+              "en": "Basile complains about the flour."
+            },
+            {
+              "fr": "Les voisines chuchotent : c'est un potin !",
+              "en": "The neighbours are whispering: it's gossip!"
+            },
+            {
+              "fr": "Ne bavarde pas pendant le cours.",
+              "en": "Don't chat during the lesson."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u49-l4-w1",
+          "fr": "le répondeur",
+          "en": "answering machine",
+          "tip": "Laisser un message sur le répondeur."
+        },
+        {
+          "id": "u49-l4-w2",
+          "fr": "la voix",
+          "en": "voice",
+          "tip": "Je reconnais ta voix: I recognise your voice."
+        },
+        {
+          "id": "u49-l4-w3",
+          "fr": "décrocher",
+          "en": "to pick up (a phone)",
+          "tip": "Décroche, c'est Olive ! means Pick up, it's Olive!"
+        },
+        {
+          "id": "u49-l4-w4",
+          "fr": "raccrocher",
+          "en": "to hang up",
+          "tip": "Ne raccroche pas ! means Don't hang up!"
+        },
+        {
+          "id": "u49-l4-w5",
+          "fr": "le coup de fil",
+          "en": "phone call (informal)",
+          "tip": "Passer un coup de fil: to make a phone call."
+        },
+        {
+          "id": "u49-l4-w6",
+          "fr": "le texto",
+          "en": "text message (SMS)",
+          "tip": "J'ai reçu un texto: I got a text message."
+        },
+        {
+          "id": "u49-l4-w7",
+          "fr": "transmettre",
+          "en": "to pass on, to transmit",
+          "tip": "Je transmets le message à Léa."
+        },
+        {
+          "id": "u49-l4-w8",
+          "fr": "avertir",
+          "en": "to warn, to let know (formal)",
+          "tip": "Il avertit Léa du retard."
+        },
+        {
+          "id": "u49-l4-w9",
+          "fr": "chuchoter",
+          "en": "to whisper",
+          "tip": "Les voisines chuchotent."
+        },
+        {
+          "id": "u49-l4-w10",
+          "fr": "se plaindre",
+          "en": "to complain",
+          "tip": "Se plaindre de quelque chose: to complain about something."
+        },
+        {
+          "id": "u49-l4-w11",
+          "fr": "le potin",
+          "en": "gossip, a bit of news about others",
+          "tip": "Quel potin ! means What gossip!"
+        },
+        {
+          "id": "u49-l4-w12",
+          "fr": "mettre en attente",
+          "en": "to put on hold",
+          "tip": "Je vous mets en attente: I'm putting you on hold."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u49-l4-s1",
+          "fr": "Olive a laissé un message sur le répondeur.",
+          "en": "Olive left a message on the answering machine.",
+          "note": "u49-l4-n2"
+        },
+        {
+          "id": "u49-l4-s2",
+          "fr": "Léa a décroché au bout de trois sonneries.",
+          "en": "Léa picked up after three rings.",
+          "note": "u49-l4-n2"
+        },
+        {
+          "id": "u49-l4-s3",
+          "fr": "Ne raccroche pas, je te passe Hugo.",
+          "en": "Don't hang up, I'm putting Hugo on."
+        },
+        {
+          "id": "u49-l4-s4",
+          "fr": "J'ai reçu un texto de Basile ce matin.",
+          "en": "I got a text from Basile this morning."
+        },
+        {
+          "id": "u49-l4-s5",
+          "fr": "Hugo transmet le message à Léa.",
+          "en": "Hugo passes the message on to Léa."
+        },
+        {
+          "id": "u49-l4-s6",
+          "fr": "Olive m'a dit de passer au bureau demain.",
+          "en": "Olive told me to drop by the office tomorrow.",
+          "note": "u49-l4-n1"
+        },
+        {
+          "id": "u49-l4-s7",
+          "fr": "Dis-lui que je suis en retard, s'il te plaît.",
+          "en": "Tell him I am late, please.",
+          "note": "u49-l4-n1"
+        },
+        {
+          "id": "u49-l4-s8",
+          "fr": "Basile se plaint de la farine trop chère.",
+          "en": "Basile complains that the flour is too expensive.",
+          "note": "u49-l4-n3"
+        },
+        {
+          "id": "u49-l4-s9",
+          "fr": "Les voisines chuchotent un nouveau potin.",
+          "en": "The neighbours are whispering a new piece of gossip.",
+          "note": "u49-l4-n3"
+        },
+        {
+          "id": "u49-l4-s10",
+          "fr": "Je vous mets en attente, un instant.",
+          "en": "I'm putting you on hold, one moment."
+        },
+        {
+          "id": "u49-l4-s11",
+          "fr": "Il avertit Léa que le train est supprimé.",
+          "en": "He warns Léa that the train has been cancelled."
+        },
+        {
+          "id": "u49-l4-s12",
+          "fr": "Je reconnais ta voix, c'est Léa !",
+          "en": "I recognise your voice, it's Léa!"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u49-l4-g1",
+          "prompt": "Léa ___ au bout de trois sonneries.",
+          "en": "Léa picked up after three rings.",
+          "answer": "a décroché",
+          "options": [
+            "a décroché",
+            "a raccroché"
+          ],
+          "why": "u49-l4-n2"
+        },
+        {
+          "id": "u49-l4-g2",
+          "prompt": "Laisse un message sur le ___.",
+          "en": "Leave a message on the answering machine.",
+          "answer": "répondeur",
+          "options": [
+            "répondeur",
+            "coup de fil"
+          ],
+          "why": "u49-l4-n2"
+        },
+        {
+          "id": "u49-l4-g3",
+          "prompt": "Basile se ___ de la farine.",
+          "en": "Basile complains about the flour.",
+          "answer": "plaint",
+          "options": [
+            "plaint",
+            "chuchote"
+          ],
+          "why": "u49-l4-n3"
+        },
+        {
+          "id": "u49-l4-g4",
+          "prompt": "Léa ___ le message à Hugo.",
+          "en": "Léa passes the message on to Hugo.",
+          "answer": "transmet",
+          "options": [
+            "transmet",
+            "chuchote"
+          ],
+          "why": "u49-l4-n1"
+        },
+        {
+          "id": "u49-l4-g5",
+          "prompt": "Les voisines ___ un potin.",
+          "en": "The neighbours are whispering a piece of gossip.",
+          "answer": "chuchotent",
+          "options": [
+            "chuchotent",
+            "se plaignent"
+          ],
+          "why": "u49-l4-n3"
+        },
+        {
+          "id": "u49-l4-g6",
+          "prompt": "Je vous ___ en attente.",
+          "en": "I'm putting you on hold.",
+          "answer": "mets",
+          "options": [
+            "mets",
+            "mettez"
+          ],
+          "why": "u49-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u49-l4-v1",
+          "kind": "timeline",
+          "title": "Téléphone arabe: how a message changes",
+          "caption": "A game of Chinese whispers: each person reports the message in their own words, and the message slowly changes. Reported speech is useful, and dangerous, for this reason.",
+          "points": [
+            {
+              "label": "Start",
+              "fr": "Olive : « La réunion est à dix heures. Léa doit apporter le dossier. »",
+              "en": "Olive: 'The meeting is at ten. Léa must bring the file.'"
+            },
+            {
+              "label": "Step 2",
+              "fr": "Basile répète : « Olive dit que la réunion est à dix heures. »",
+              "en": "Basile repeats: 'Olive says the meeting is at ten.'"
+            },
+            {
+              "label": "Step 3",
+              "fr": "Hugo transmet : « Léa doit venir à la réunion de midi. »",
+              "en": "Hugo passes it on: 'Léa has to come to the lunchtime meeting.'"
+            },
+            {
+              "label": "End",
+              "fr": "Léa comprend : « Il ne faut pas apporter le dossier. »",
+              "en": "Léa understands: 'She must not bring the file.'"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u49-l4-r1",
+          "kind": "dialogue",
+          "title": "Des textos entre amis",
+          "source": "Written for the course",
+          "intro": "Léa texts Hugo about a message she has had from her boss, Olive. Read the chat, then answer the questions.",
+          "lines": [
+            {
+              "who": "Léa",
+              "fr": "Salut Hugo ! Tu as vu le texto d'Olive ?",
+              "en": "Hi Hugo! Did you see Olive's text?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Non, je viens de me réveiller. Qu'est-ce qu'elle dit ?",
+              "en": "No, I've just woken up. What does she say?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Elle dit que la réunion est à quatorze heures, pas à dix.",
+              "en": "She says the meeting is at two, not at ten."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Ah bon ? Elle a dit pourquoi ?",
+              "en": "Really? Did she say why?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Elle dit que le directeur est malade. Elle demande si je peux préparer les chiffres.",
+              "en": "She says the manager is ill. She asks whether I can prepare the figures."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Tu lui as répondu ?",
+              "en": "Did you reply to her?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Pas encore. Je lui ai demandé de confirmer l'heure, mais elle ne répond pas.",
+              "en": "Not yet. I asked her to confirm the time, but she isn't answering."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Tu as essayé de l'appeler ?",
+              "en": "Did you try calling her?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui, deux fois. Ça sonne, mais personne ne décroche.",
+              "en": "Yes, twice. It rings, but nobody picks up."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Ne t'inquiète pas. Je te transmets tout dès qu'elle écrit.",
+              "en": "Don't worry. I'll pass on everything as soon as she writes."
+            },
+            {
+              "who": "Léa",
+              "fr": "Merci, tu es le meilleur ! Je te dois un café chez Basile.",
+              "en": "Thanks, you're the best! I owe you a coffee at Basile's."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Basile dit que la farine est arrivée. Il demande si tu passes après le travail.",
+              "en": "Basile says the flour has arrived. He asks whether you are coming by after work."
+            },
+            {
+              "who": "Léa",
+              "fr": "Super, je passe après le travail. Dis-lui que je prends un croissant !",
+              "en": "Great, I'll drop by after work. Tell him I'll have a croissant!"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Minou demande si je peux venir avec toi. Je lui dis que non.",
+              "en": "Minou asks whether he can come with you. I tell him no."
+            },
+            {
+              "who": "Léa",
+              "fr": "Dis-lui que c'est pour les humains seulement !",
+              "en": "Tell him it's for humans only!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why did Léa text Hugo?",
+              "options": [
+                "To ask whether he has seen Olive's text",
+                "To invite him to a meeting",
+                "To ask for a recipe"
+              ],
+              "answer": "To ask whether he has seen Olive's text"
+            },
+            {
+              "q": "Why can't Léa reach Olive?",
+              "options": [
+                "Nobody picks up the phone",
+                "Olive is on holiday",
+                "Léa lost her phone"
+              ],
+              "answer": "Nobody picks up the phone"
+            },
+            {
+              "q": "What does Léa offer Hugo?",
+              "options": [
+                "A coffee at Basile's",
+                "A lift to work",
+                "A croissant at home"
+              ],
+              "answer": "A coffee at Basile's"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u49-l5",
+      "title": "A phone message",
+      "goal": "I can take a phone message and pass it on in reported speech, with the time and the reason.",
+      "notes": [
+        {
+          "id": "u49-l5-n1",
+          "title": "Passing on a message: say, ask, want",
+          "body": "A message has three kinds of reported speech: **dire que** for a statement, **demander si** for a question, and **vouloir que** for what someone wants. *Vouloir que* is followed by the subjunctive, so *apportes*, not *apporte*: *elle veut que tu apportes*. Use **dire de** + infinitive for a request, and **dès que possible** for urgency.",
+          "examples": [
+            {
+              "fr": "Elle dit que la réunion est à quatorze heures.",
+              "en": "She says the meeting is at two."
+            },
+            {
+              "fr": "Elle demande si tu as ton agenda.",
+              "en": "She asks whether you have your diary."
+            },
+            {
+              "fr": "Elle veut que tu apportes le dossier.",
+              "en": "She wants you to bring the file."
+            }
+          ]
+        },
+        {
+          "id": "u49-l5-n2",
+          "title": "De la part de, and phone phrases",
+          "body": "**De la part de** + a name means *from* or *on behalf of*: it says who sent a message. On the phone, **ne quittez pas** means *please hold*, and **au téléphone** means *on the phone*. Use *une seconde* or *un instant* to say *one moment*.",
+          "examples": [
+            {
+              "fr": "J'ai un message de la part d'Olive.",
+              "en": "I have a message from Olive."
+            },
+            {
+              "fr": "Ne quittez pas, je cherche l'agenda.",
+              "en": "Please hold, I'm looking for the diary."
+            },
+            {
+              "fr": "Hugo est au téléphone avec Olive.",
+              "en": "Hugo is on the phone with Olive."
+            }
+          ]
+        },
+        {
+          "id": "u49-l5-n3",
+          "title": "Reporter and décaler: moving a meeting",
+          "body": "**Reporter** (to postpone) and **décaler** (to move to another time) both change when something happens. *Reporter* is used for a whole meeting or event; *décaler* for a time, as in *décaler à quatorze heures*. **En revanche** (on the other hand) introduces a contrast.",
+          "examples": [
+            {
+              "fr": "On reporte la réunion à jeudi.",
+              "en": "We are postponing the meeting to Thursday."
+            },
+            {
+              "fr": "Je décale le rendez-vous à quatorze heures.",
+              "en": "I'm moving the appointment to two o'clock."
+            },
+            {
+              "fr": "Le bureau ouvre à neuf heures ; en revanche, il ferme tôt le samedi.",
+              "en": "The office opens at nine; on the other hand, it closes early on Saturday."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u49-l5-w1",
+          "fr": "reporter",
+          "en": "to postpone",
+          "tip": "Reporter la réunion means to put the meeting off."
+        },
+        {
+          "id": "u49-l5-w2",
+          "fr": "décaler",
+          "en": "to move (to another time)",
+          "tip": "Décaler à quatorze heures: to move to 2 p.m."
+        },
+        {
+          "id": "u49-l5-w3",
+          "fr": "dès que possible",
+          "en": "as soon as possible",
+          "tip": "Répondez dès que possible: reply as soon as you can."
+        },
+        {
+          "id": "u49-l5-w4",
+          "fr": "la salle de réunion",
+          "en": "meeting room",
+          "tip": "La réunion a lieu dans la salle de réunion."
+        },
+        {
+          "id": "u49-l5-w5",
+          "fr": "de la part de",
+          "en": "from, on behalf of",
+          "tip": "Un message de la part de Léa: a message from Léa."
+        },
+        {
+          "id": "u49-l5-w7",
+          "fr": "l'agenda",
+          "en": "diary, planner",
+          "tip": "On écrit les rendez-vous dans l'agenda."
+        },
+        {
+          "id": "u49-l5-w8",
+          "fr": "au téléphone",
+          "en": "on the phone",
+          "tip": "Il est au téléphone: he is on the phone."
+        },
+        {
+          "id": "u49-l5-w9",
+          "fr": "ne quittez pas",
+          "en": "please hold (on the phone)",
+          "tip": "Said by a receptionist or a colleague on the phone."
+        },
+        {
+          "id": "u49-l5-w10",
+          "fr": "la pause",
+          "en": "break",
+          "tip": "La pause de midi: the lunch break."
+        },
+        {
+          "id": "u49-l5-w11",
+          "fr": "le planning",
+          "en": "schedule, timetable",
+          "tip": "Le planning de la semaine: the schedule for the week."
+        },
+        {
+          "id": "u49-l5-w12",
+          "fr": "prévu(e)",
+          "en": "planned, scheduled",
+          "tip": "C'est prévu pour jeudi: it is planned for Thursday."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u49-l5-s1",
+          "fr": "Olive a appelé pendant ta pause.",
+          "en": "Olive called during your break."
+        },
+        {
+          "id": "u49-l5-s2",
+          "fr": "Elle veut que tu apportes le dossier.",
+          "en": "She wants you to bring the file.",
+          "note": "u49-l5-n1"
+        },
+        {
+          "id": "u49-l5-s3",
+          "fr": "Elle demande si tu peux venir au bureau.",
+          "en": "She asks whether you can come to the office.",
+          "note": "u49-l5-n1"
+        },
+        {
+          "id": "u49-l5-s4",
+          "fr": "Je décale la réunion à quatorze heures.",
+          "en": "I'm moving the meeting to two o'clock.",
+          "note": "u49-l5-n3"
+        },
+        {
+          "id": "u49-l5-s5",
+          "fr": "On reporte la réunion à jeudi.",
+          "en": "We are postponing the meeting to Thursday.",
+          "note": "u49-l5-n3"
+        },
+        {
+          "id": "u49-l5-s6",
+          "fr": "J'ai un message de la part d'Olive.",
+          "en": "I have a message from Olive.",
+          "note": "u49-l5-n2"
+        },
+        {
+          "id": "u49-l5-s7",
+          "fr": "Ne quittez pas, je cherche l'agenda.",
+          "en": "Please hold, I'm looking for the diary.",
+          "note": "u49-l5-n2"
+        },
+        {
+          "id": "u49-l5-s8",
+          "fr": "Dites-lui de me répondre dès que possible.",
+          "en": "Tell her to reply to me as soon as possible.",
+          "note": "u49-l5-n1"
+        },
+        {
+          "id": "u49-l5-s9",
+          "fr": "Le planning de demain est prêt depuis lundi.",
+          "en": "Tomorrow's schedule has been ready since Monday."
+        },
+        {
+          "id": "u49-l5-s10",
+          "fr": "Hugo est au téléphone avec Olive.",
+          "en": "Hugo is on the phone with Olive.",
+          "note": "u49-l5-n2"
+        },
+        {
+          "id": "u49-l5-s11",
+          "fr": "Tu étais chez Basile pendant la pause.",
+          "en": "You were at Basile's during the break."
+        },
+        {
+          "id": "u49-l5-s12",
+          "fr": "Olive dit que c'est urgent, mais elle est gentille.",
+          "en": "Olive says it is urgent, but she is kind."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u49-l5-g1",
+          "prompt": "Elle ___ que tu apportes le dossier.",
+          "en": "She wants you to bring the file.",
+          "answer": "veut",
+          "options": [
+            "veut",
+            "dit"
+          ],
+          "why": "u49-l5-n1"
+        },
+        {
+          "id": "u49-l5-g2",
+          "prompt": "Il faut ___ la réunion à quatorze heures.",
+          "en": "The meeting must be moved to two o'clock.",
+          "answer": "décaler",
+          "options": [
+            "décaler",
+            "décider"
+          ],
+          "why": "u49-l5-n3"
+        },
+        {
+          "id": "u49-l5-g3",
+          "prompt": "Hugo est ___ avec Olive.",
+          "en": "Hugo is on the phone with Olive.",
+          "answer": "au téléphone",
+          "options": [
+            "au téléphone",
+            "en revanche"
+          ],
+          "why": "u49-l5-n2"
+        },
+        {
+          "id": "u49-l5-g4",
+          "prompt": "Je ___ la réunion à jeudi.",
+          "en": "I am postponing the meeting to Thursday.",
+          "answer": "reporte",
+          "options": [
+            "reporte",
+            "reporter"
+          ],
+          "why": "u49-l5-n3"
+        },
+        {
+          "id": "u49-l5-g5",
+          "prompt": "Dites-lui de me répondre ___ possible.",
+          "en": "Tell her to reply to me as soon as possible.",
+          "answer": "dès que",
+          "options": [
+            "dès que",
+            "en revanche"
+          ],
+          "why": "u49-l5-n1"
+        },
+        {
+          "id": "u49-l5-g6",
+          "prompt": "Ne ___, je cherche l'agenda.",
+          "en": "Please hold, I'm looking for the diary.",
+          "answer": "quittez pas",
+          "options": [
+            "quittez pas",
+            "reportez"
+          ],
+          "why": "u49-l5-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u49-l5-v1",
+          "kind": "table",
+          "title": "The message slip",
+          "caption": "This is how Hugo writes the message down before passing it on to Léa.",
+          "head": [
+            "Champ",
+            "Message"
+          ],
+          "rows": [
+            [
+              "Pour",
+              "Léa"
+            ],
+            [
+              "De la part de",
+              "Olive"
+            ],
+            [
+              "Heure",
+              "11 h"
+            ],
+            [
+              "Message",
+              "Réunion à 14 h. Apporter le dossier sur les ventes. Répondre dès que possible."
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u49-l5-r1",
+          "kind": "dialogue",
+          "title": "Un message pour Léa",
+          "source": "Written for the course",
+          "intro": "Hugo answers the phone at Léa's flat and takes a message from her boss, Olive. Later, he passes it on to Léa in reported speech.",
+          "lines": [
+            {
+              "who": "Hugo",
+              "fr": "Allô ? Ici Hugo, chez Léa. Bonjour !",
+              "en": "Hello? Hugo here, at Léa's. Hello!"
+            },
+            {
+              "who": "Olive",
+              "fr": "Bonjour, Hugo. C'est Olive, la patronne de Léa. Elle est là ?",
+              "en": "Hello, Hugo. It's Olive, Léa's boss. Is she there?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Non, elle est chez Basile, au café. Je peux prendre un message ?",
+              "en": "No, she's at Basile's café. Can I take a message?"
+            },
+            {
+              "who": "Olive",
+              "fr": "Oui, merci. J'ai un message de la part de la direction. Je décale la réunion de dix heures à quatorze heures.",
+              "en": "Yes, thanks. I have a message from management. I'm moving the ten o'clock meeting to two."
+            },
+            {
+              "who": "Hugo",
+              "fr": "D'accord. Je note : quatorze heures.",
+              "en": "All right. I'm writing it down: two o'clock."
+            },
+            {
+              "who": "Olive",
+              "fr": "Elle doit apporter le dossier sur les ventes. Et dites-lui de me répondre dès que possible.",
+              "en": "She has to bring the file on sales. And tell her to reply to me as soon as possible."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Pas de problème. Je répète : le dossier, et une réponse dès que possible.",
+              "en": "No problem. I repeat: the file, and a reply as soon as possible."
+            },
+            {
+              "who": "Olive",
+              "fr": "C'est ça. Ne quittez pas une seconde, je regarde mon agenda.",
+              "en": "That's right. Please hold a second, I'm looking at my diary."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je reste au téléphone, bien sûr.",
+              "en": "I'll stay on the phone, of course."
+            },
+            {
+              "who": "Olive",
+              "fr": "Merci. Dites-lui aussi que je serai libre à la pause.",
+              "en": "Thank you. Tell her too that I'll be free at the break."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je le lui dirai. Bonne journée, madame.",
+              "en": "I'll tell her. Have a good day, madam."
+            },
+            {
+              "who": "Olive",
+              "fr": "Bonne journée, Hugo.",
+              "en": "Have a good day, Hugo."
+            },
+            {
+              "who": "Léa",
+              "fr": "Je suis rentrée ! Il y a un message pour moi ?",
+              "en": "I'm back! Is there a message for me?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui, Olive a appelé. Elle dit que la réunion est à quatorze heures.",
+              "en": "Yes, Olive called. She says the meeting is at two."
+            },
+            {
+              "who": "Léa",
+              "fr": "Pas à dix heures ? Elle a donné une raison ?",
+              "en": "Not at ten? Did she give a reason?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Non, mais elle a décalé la réunion. Elle demande si tu peux venir au bureau avant.",
+              "en": "No, but she moved the meeting. She asks whether you can come to the office before."
+            },
+            {
+              "who": "Léa",
+              "fr": "Oui, bien sûr. Elle a dit autre chose ?",
+              "en": "Yes, of course. Did she say anything else?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Elle veut que tu apportes le dossier sur les ventes. Elle dit aussi qu'elle sera libre à la pause.",
+              "en": "She wants you to bring the file on sales. She also says she will be free at the break."
+            },
+            {
+              "who": "Léa",
+              "fr": "Tu lui as demandé pourquoi elle a changé l'heure ?",
+              "en": "Did you ask her why she changed the time?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Non, je n'ai pas pensé à demander ! Mais elle a dit que c'est urgent.",
+              "en": "No, I didn't think to ask! But she said it's urgent."
+            },
+            {
+              "who": "Minou",
+              "fr": "Miaou !",
+              "en": "Meow!"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Minou demande si tu peux lui donner un morceau de croissant.",
+              "en": "Minou asks whether you can give him a bit of croissant."
+            },
+            {
+              "who": "Léa",
+              "fr": "Non, il a déjà mangé deux fois. Merci, Hugo, tu es le meilleur messager du quartier !",
+              "en": "No, he has already eaten twice. Thanks, Hugo, you're the best messenger in the neighbourhood!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why did Olive call?",
+              "options": [
+                "To move the meeting and ask for a file",
+                "To cancel Léa's holiday",
+                "To invite Hugo to lunch"
+              ],
+              "answer": "To move the meeting and ask for a file"
+            },
+            {
+              "q": "What time is the meeting now?",
+              "options": [
+                "Ten o'clock",
+                "Two o'clock",
+                "Half past eleven"
+              ],
+              "answer": "Two o'clock"
+            },
+            {
+              "q": "What does Olive want Léa to bring?",
+              "options": [
+                "The file on sales",
+                "Her bicycle",
+                "A croissant from Basile"
+              ],
+              "answer": "The file on sales"
+            },
+            {
+              "q": "What does Minou ask for?",
+              "options": [
+                "A bit of croissant",
+                "A new bowl",
+                "A ride to the office"
+              ],
+              "answer": "A bit of croissant"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

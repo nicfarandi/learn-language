@@ -1,0 +1,1735 @@
+{
+  "id": "u51",
+  "number": 51,
+  "title": "Which one?",
+  "summary": "Learn lequel and laquelle to ask which one, then turn questions round with inversion and use formal questions for forms, job applications and services. Finish at the town hall, where Hugo registers after his move.",
+  "canDo": [
+    "I can ask which one I mean with lequel, laquelle, lesquels and lesquelles, and make it agree with the noun.",
+    "I can turn a question round in formal French, such as Habitez-vous ici ? or Parle-t-il français ?, and understand it in a form.",
+    "I can make polite requests at a counter with pourriez-vous and voudriez-vous, and follow the steps of an administrative procedure.",
+    "I can register at the town hall, ask about a service and understand a short text about public services."
+  ],
+  "lessons": [
+    {
+      "id": "u51-l1",
+      "title": "Lequel: which one?",
+      "goal": "I can ask which one I mean from a group, and agree lequel with the noun it replaces.",
+      "notes": [
+        {
+          "id": "u51-l1-n1",
+          "title": "Lequel, laquelle, lesquels, lesquelles",
+          "body": "**Lequel** asks *which one?* when you choose from a group. It agrees with the noun it replaces: **lequel** for a masculine noun, **laquelle** for a feminine one, **lesquels** and **lesquelles** for the plural. Ask first with *quel*, then repeat with *lequel*, or use it on its own.",
+          "examples": [
+            {
+              "fr": "Il y a trois modèles. Lequel préférez-vous ?",
+              "en": "There are three models. Which one do you prefer?"
+            },
+            {
+              "fr": "Voici deux sacs. Lequel est le plus léger ?",
+              "en": "Here are two bags. Which one is lighter?"
+            },
+            {
+              "fr": "Lesquels de ces livres sont à vous ?",
+              "en": "Which of these books are yours?"
+            }
+          ]
+        },
+        {
+          "id": "u51-l1-n2",
+          "title": "Which one of a group: lequel de",
+          "body": "When you pick one from a group, put **de** after *lequel* and name the group: **lequel de vous**, **laquelle de ces robes**. The group can be *nous*, *vous*, or *ces* with a noun. The answer can be *celui-ci* or *celle-là*, which you already know from the demonstrative pronouns.",
+          "examples": [
+            {
+              "fr": "Lequel d'entre vous veut un café ?",
+              "en": "Which of you wants a coffee?"
+            },
+            {
+              "fr": "Laquelle de ces robes vous plaît le plus ?",
+              "en": "Which of these dresses do you like best?"
+            },
+            {
+              "fr": "Parmi ces stylos, lequel écrit le mieux ?",
+              "en": "Of these pens, which one writes best?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u51-l1-w1",
+          "fr": "lequel",
+          "en": "which one (masculine)",
+          "tip": "Lequel préférez-vous ? Which one do you prefer?"
+        },
+        {
+          "id": "u51-l1-w2",
+          "fr": "laquelle",
+          "en": "which one (feminine)",
+          "tip": "Laquelle est la plus légère ? Which one is the lightest?"
+        },
+        {
+          "id": "u51-l1-w3",
+          "fr": "lesquels",
+          "en": "which ones (masculine plural)",
+          "tip": "Lesquels sont à vous ? Which ones are yours?"
+        },
+        {
+          "id": "u51-l1-w4",
+          "fr": "lesquelles",
+          "en": "which ones (feminine plural)",
+          "tip": "Lesquelles de ces couleurs ? Which of these colours?"
+        },
+        {
+          "id": "u51-l1-w6",
+          "fr": "le type",
+          "en": "type, kind",
+          "tip": "Quel type de sac ? What kind of bag?"
+        },
+        {
+          "id": "u51-l1-w7",
+          "fr": "coûter",
+          "en": "to cost",
+          "tip": "Combien ça coûte ? How much does it cost?"
+        },
+        {
+          "id": "u51-l1-w10",
+          "fr": "durable",
+          "en": "durable, long-lasting",
+          "tip": "Un produit durable dure longtemps."
+        },
+        {
+          "id": "u51-l1-w11",
+          "fr": "le mode d'emploi",
+          "en": "instructions",
+          "tip": "Lire le mode d'emploi means to read the instructions."
+        },
+        {
+          "id": "u51-l1-w12",
+          "fr": "le milieu",
+          "en": "middle",
+          "tip": "Celui du milieu means the one in the middle."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u51-l1-s1",
+          "fr": "Il y a trois modèles. Lequel préférez-vous ?",
+          "en": "There are three models. Which one do you prefer?",
+          "note": "u51-l1-n1"
+        },
+        {
+          "id": "u51-l1-s2",
+          "fr": "Voici deux sacs. Lequel est le plus léger ?",
+          "en": "Here are two bags. Which one is lighter?",
+          "note": "u51-l1-n1"
+        },
+        {
+          "id": "u51-l1-s3",
+          "fr": "Lesquels de ces livres sont à vous ?",
+          "en": "Which of these books are yours?",
+          "note": "u51-l1-n1"
+        },
+        {
+          "id": "u51-l1-s4",
+          "fr": "Lequel d'entre vous veut un café ?",
+          "en": "Which of you wants a coffee?",
+          "note": "u51-l1-n2"
+        },
+        {
+          "id": "u51-l1-s5",
+          "fr": "Laquelle de ces robes vous plaît le plus ?",
+          "en": "Which of these dresses do you like best?",
+          "note": "u51-l1-n2"
+        },
+        {
+          "id": "u51-l1-s6",
+          "fr": "Quelle est la différence entre ces deux modèles ?",
+          "en": "What is the difference between these two models?"
+        },
+        {
+          "id": "u51-l1-s7",
+          "fr": "Quel type de sac cherchez-vous pour la randonnée ?",
+          "en": "What kind of bag are you looking for for the hike?"
+        },
+        {
+          "id": "u51-l1-s8",
+          "fr": "Combien coûte ce sac lourd ?",
+          "en": "How much does this heavy bag cost?"
+        },
+        {
+          "id": "u51-l1-s9",
+          "fr": "Ce sac est léger, mais il n'est pas très durable.",
+          "en": "This bag is light, but it is not very durable."
+        },
+        {
+          "id": "u51-l1-s10",
+          "fr": "Lisez le mode d'emploi avant de l'utiliser.",
+          "en": "Read the instructions before using it."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u51-l1-g1",
+          "prompt": "Il y a trois modèles. ___ préférez-vous ?",
+          "en": "There are three models. Which one do you prefer?",
+          "answer": "Lequel",
+          "options": [
+            "Lequel",
+            "Laquelle"
+          ],
+          "why": "u51-l1-n1"
+        },
+        {
+          "id": "u51-l1-g2",
+          "prompt": "Voici deux robes. ___ est la plus jolie ?",
+          "en": "Here are two dresses. Which one is the prettiest?",
+          "answer": "Laquelle",
+          "options": [
+            "Laquelle",
+            "Lequel"
+          ],
+          "why": "u51-l1-n1"
+        },
+        {
+          "id": "u51-l1-g3",
+          "prompt": "___ de ces stylos écrit le mieux ?",
+          "en": "Which of these pens writes best?",
+          "answer": "Lequel",
+          "options": [
+            "Lequel",
+            "Lesquels"
+          ],
+          "why": "u51-l1-n2"
+        },
+        {
+          "id": "u51-l1-g4",
+          "prompt": "___ de ces couleurs sont en stock ?",
+          "en": "Which of these colours are in stock?",
+          "answer": "Lesquelles",
+          "options": [
+            "Lesquelles",
+            "Laquelle"
+          ],
+          "why": "u51-l1-n1"
+        },
+        {
+          "id": "u51-l1-g5",
+          "prompt": "Quelle est ___ entre ces deux modèles ?",
+          "en": "What is the difference between these two models?",
+          "answer": "la différence",
+          "options": [
+            "la différence",
+            "le type"
+          ],
+          "why": "u51-l1-n1"
+        },
+        {
+          "id": "u51-l1-g6",
+          "prompt": "Ce sac est très ___, il ne pèse qu'un kilo.",
+          "en": "This bag is very light, it weighs only one kilo.",
+          "answer": "léger",
+          "options": [
+            "léger",
+            "lourd"
+          ],
+          "why": "u51-l1-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u51-l1-v1",
+          "kind": "table",
+          "title": "Lequel and its four forms",
+          "caption": "Lequel agrees with the noun it replaces: quel modèle ? Lequel ? Quelle robe ? Laquelle ?",
+          "head": [
+            "",
+            "Masculine",
+            "Feminine"
+          ],
+          "rows": [
+            [
+              "Singular",
+              "lequel",
+              "laquelle"
+            ],
+            [
+              "Plural",
+              "lesquels",
+              "lesquelles"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u51-l1-r1",
+          "kind": "dialogue",
+          "title": "Laquelle préférez-vous ?",
+          "source": "Written for the course",
+          "intro": "Léa needs a backpack for a hike on Saturday. Marc, the shop assistant, helps her to choose between three models.",
+          "lines": [
+            {
+              "who": "Léa",
+              "fr": "Bonjour, monsieur. Je cherche un sac à dos pour la randonnée de samedi.",
+              "en": "Hello. I'm looking for a backpack for Saturday's hike."
+            },
+            {
+              "who": "Marc",
+              "fr": "Très bien. Nous avons trois modèles. Lequel vous intéresse ?",
+              "en": "Very good. We have three models. Which one interests you?"
+            },
+            {
+              "who": "Léa",
+              "fr": "Je ne sais pas encore. Quelle est la différence entre celui-ci et celui-là ?",
+              "en": "I don't know yet. What is the difference between this one and that one?"
+            },
+            {
+              "who": "Marc",
+              "fr": "Celui-ci est plus léger, mais il est moins durable. Celui-là est plus lourd, mais il dure des années.",
+              "en": "This one is lighter, but less durable. That one is heavier, but it lasts for years."
+            },
+            {
+              "who": "Léa",
+              "fr": "Et celui du milieu ?",
+              "en": "And the one in the middle?"
+            },
+            {
+              "who": "Marc",
+              "fr": "C'est le meilleur rapport qualité-prix. Il coûte quarante euros.",
+              "en": "It's the best value for money. It costs forty euros."
+            },
+            {
+              "who": "Léa",
+              "fr": "Lesquelles de ces couleurs sont disponibles ?",
+              "en": "Which of these colours are available?"
+            },
+            {
+              "who": "Marc",
+              "fr": "Le vert et le bleu. Le rouge est parti ce matin.",
+              "en": "The green and the blue. The red one sold out this morning."
+            },
+            {
+              "who": "Léa",
+              "fr": "Et vous, laquelle préférez-vous ?",
+              "en": "And you, which one do you prefer?"
+            },
+            {
+              "who": "Marc",
+              "fr": "Le vert, sans hésiter. Il est léger, et il est très joli.",
+              "en": "The green one, without hesitation. It's light, and it's very pretty."
+            },
+            {
+              "who": "Léa",
+              "fr": "D'accord, je le prends. Vous avez une garantie ?",
+              "en": "Fine, I'll take it. Do you have a guarantee?"
+            },
+            {
+              "who": "Marc",
+              "fr": "Oui, deux ans. Le mode d'emploi est dans la boîte.",
+              "en": "Yes, two years. The instructions are in the box."
+            },
+            {
+              "who": "Léa",
+              "fr": "Parfait. Merci, monsieur. Bonne journée !",
+              "en": "Perfect. Thank you. Have a good day!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why does Léa need a backpack?",
+              "options": [
+                "For a hike on Saturday",
+                "For school",
+                "As a present for Marc"
+              ],
+              "answer": "For a hike on Saturday"
+            },
+            {
+              "q": "Which backpack is lighter but less durable?",
+              "options": [
+                "Celui-ci, the first one",
+                "Celui-là, the second one",
+                "The one in the middle"
+              ],
+              "answer": "Celui-ci, the first one"
+            },
+            {
+              "q": "How much does the one in the middle cost?",
+              "options": [
+                "Forty euros",
+                "Fourteen euros",
+                "Four hundred euros"
+              ],
+              "answer": "Forty euros"
+            },
+            {
+              "q": "Which colour does Léa choose?",
+              "options": [
+                "Green",
+                "Blue",
+                "Red"
+              ],
+              "answer": "Green"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u51-l2",
+      "title": "Inverted questions",
+      "goal": "I can turn the verb and the subject round to ask a polite question, and answer questions about who I am.",
+      "notes": [
+        {
+          "id": "u51-l2-n1",
+          "title": "Inversion: the verb before the subject",
+          "body": "In forms and formal speech, turn the verb and the subject round: **Habitez-vous ici ?** Join them with a hyphen (**le trait d'union**). With *il*, *elle* or *on*, add **-t-** when the verb ends in a vowel: **parle-t-il**, **a-t-elle**. With *je*, the only common form is **puis-je** (may I).",
+          "examples": [
+            {
+              "fr": "Habitez-vous à côté de la mairie ?",
+              "en": "Do you live next to the town hall?"
+            },
+            {
+              "fr": "Parle-t-il français ou anglais ?",
+              "en": "Does he speak French or English?"
+            },
+            {
+              "fr": "Où travaille-t-elle, madame ?",
+              "en": "Where does she work, madam?"
+            }
+          ]
+        },
+        {
+          "id": "u51-l2-n2",
+          "title": "Inversion with a name or a noun",
+          "body": "When the subject is a name or a noun, keep it at the start, then add a pronoun after the verb that repeats it: **Hugo habite-t-il ici ?** In speech people usually say **Hugo, il habite ici ?** instead. The inverted form is the careful, written one.",
+          "examples": [
+            {
+              "fr": "Hugo habite-t-il rue des Lilas ?",
+              "en": "Does Hugo live on rue des Lilas?"
+            },
+            {
+              "fr": "Les enfants ont-ils faim ?",
+              "en": "Are the children hungry?"
+            },
+            {
+              "fr": "Basile travaille-t-il le matin ?",
+              "en": "Does Basile work in the morning?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u51-l2-w1",
+          "fr": "l'inversion",
+          "en": "inversion (verb before subject)",
+          "tip": "Une question avec inversion is the formal form."
+        },
+        {
+          "id": "u51-l2-w2",
+          "fr": "le trait d'union",
+          "en": "hyphen",
+          "tip": "Habitez-vous: the hyphen joins the verb and the pronoun."
+        },
+        {
+          "id": "u51-l2-w3",
+          "fr": "la nationalité",
+          "en": "nationality",
+          "tip": "Quelle est votre nationalité ? What is your nationality?"
+        },
+        {
+          "id": "u51-l2-w4",
+          "fr": "l'adresse",
+          "en": "address",
+          "tip": "Votre adresse, s'il vous plaît means your address, please."
+        },
+        {
+          "id": "u51-l2-w5",
+          "fr": "le domicile",
+          "en": "place of residence, home address",
+          "tip": "The word used on official forms."
+        },
+        {
+          "id": "u51-l2-w6",
+          "fr": "la date de naissance",
+          "en": "date of birth",
+          "tip": "Quelle est votre date de naissance ?"
+        },
+        {
+          "id": "u51-l2-w7",
+          "fr": "le lieu de naissance",
+          "en": "place of birth",
+          "tip": "The town where you were born."
+        },
+        {
+          "id": "u51-l2-w8",
+          "fr": "marié(e)",
+          "en": "married",
+          "tip": "Êtes-vous marié ? Are you married?"
+        },
+        {
+          "id": "u51-l2-w9",
+          "fr": "célibataire",
+          "en": "single, not married",
+          "tip": "The opposite of marié(e)."
+        },
+        {
+          "id": "u51-l2-w10",
+          "fr": "la profession",
+          "en": "job, profession",
+          "tip": "Quelle est votre profession ? What is your job?"
+        },
+        {
+          "id": "u51-l2-w11",
+          "fr": "né(e)",
+          "en": "born",
+          "tip": "Je suis né à Lille means I was born in Lille."
+        },
+        {
+          "id": "u51-l2-w12",
+          "fr": "le pays",
+          "en": "country",
+          "tip": "Dans quel pays êtes-vous né ? In which country were you born?"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u51-l2-s1",
+          "fr": "Habitez-vous à côté de la mairie ?",
+          "en": "Do you live next to the town hall?",
+          "note": "u51-l2-n1"
+        },
+        {
+          "id": "u51-l2-s2",
+          "fr": "Parle-t-il français ou anglais ?",
+          "en": "Does he speak French or English?",
+          "note": "u51-l2-n1"
+        },
+        {
+          "id": "u51-l2-s3",
+          "fr": "Où travaille-t-elle, madame ?",
+          "en": "Where does she work, madam?",
+          "note": "u51-l2-n1"
+        },
+        {
+          "id": "u51-l2-s4",
+          "fr": "Hugo habite-t-il rue des Lilas ?",
+          "en": "Does Hugo live on rue des Lilas?",
+          "note": "u51-l2-n2"
+        },
+        {
+          "id": "u51-l2-s5",
+          "fr": "Quelle est votre nationalité, monsieur ?",
+          "en": "What is your nationality, sir?"
+        },
+        {
+          "id": "u51-l2-s6",
+          "fr": "Votre adresse, s'il vous plaît.",
+          "en": "Your address, please."
+        },
+        {
+          "id": "u51-l2-s7",
+          "fr": "Quelle est votre date de naissance ?",
+          "en": "What is your date of birth?"
+        },
+        {
+          "id": "u51-l2-s8",
+          "fr": "Êtes-vous marié ou célibataire ?",
+          "en": "Are you married or single?",
+          "note": "u51-l2-n1"
+        },
+        {
+          "id": "u51-l2-s9",
+          "fr": "Quelle est votre profession, madame ?",
+          "en": "What is your job, madam?"
+        },
+        {
+          "id": "u51-l2-s10",
+          "fr": "Puis-je vous aider ?",
+          "en": "May I help you?",
+          "note": "u51-l2-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u51-l2-g1",
+          "prompt": "Hugo ___ rue des Lilas ?",
+          "en": "Does Hugo live on rue des Lilas?",
+          "answer": "habite-t-il",
+          "options": [
+            "habite-t-il",
+            "habite-il"
+          ],
+          "why": "u51-l2-n2"
+        },
+        {
+          "id": "u51-l2-g2",
+          "prompt": "___ français ou anglais ?",
+          "en": "Does he speak French or English?",
+          "answer": "Parle-t-il",
+          "options": [
+            "Parle-t-il",
+            "Parle-il"
+          ],
+          "why": "u51-l2-n1"
+        },
+        {
+          "id": "u51-l2-g3",
+          "prompt": "Dans quel ___ êtes-vous né ?",
+          "en": "In which country were you born?",
+          "answer": "pays",
+          "options": [
+            "pays",
+            "adresse"
+          ],
+          "why": "u51-l2-n1"
+        },
+        {
+          "id": "u51-l2-g4",
+          "prompt": "Êtes-vous ___ ou célibataire ?",
+          "en": "Are you married or single?",
+          "answer": "marié",
+          "options": [
+            "marié",
+            "domicile"
+          ],
+          "why": "u51-l2-n1"
+        },
+        {
+          "id": "u51-l2-g5",
+          "prompt": "___ vous aider ?",
+          "en": "May I help you?",
+          "answer": "Puis-je",
+          "options": [
+            "Puis-je",
+            "Peux-je"
+          ],
+          "why": "u51-l2-n1"
+        },
+        {
+          "id": "u51-l2-g6",
+          "prompt": "Quelle est votre ___ ?",
+          "en": "What is your job?",
+          "answer": "profession",
+          "options": [
+            "profession",
+            "marié"
+          ],
+          "why": "u51-l2-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u51-l2-v1",
+          "kind": "table",
+          "title": "Three ways to ask the same question",
+          "caption": "The same question at three levels of formality. Use inversion for forms, formal letters and polite speech.",
+          "head": [
+            "Way",
+            "Register",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Rising voice (intonation)",
+              "Casual, speech",
+              "Vous habitez ici ?"
+            ],
+            [
+              "Est-ce que + subject + verb",
+              "Neutral, everyday",
+              "Est-ce que vous habitez ici ?"
+            ],
+            [
+              "Inversion: verb + subject",
+              "Formal, forms, writing",
+              "Habitez-vous ici ?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u51-l3",
+      "title": "Formal questions and forms",
+      "goal": "I can make polite requests at a counter, and follow the steps and words of a form.",
+      "notes": [
+        {
+          "id": "u51-l3-n1",
+          "title": "Polite requests: pourriez-vous, voudriez-vous",
+          "body": "At an office, the conditional makes a request polite: **Pourriez-vous...?** (Could you...?) and **Voudriez-vous...?** (Would you like...?). With **vous**, these are the formal forms. The instructions on a form use the imperative with **vous**: **remplissez**, **signez**, **joignez**.",
+          "examples": [
+            {
+              "fr": "Pourriez-vous remplir ce formulaire, s'il vous plaît ?",
+              "en": "Could you fill in this form, please?"
+            },
+            {
+              "fr": "Voudriez-vous bien signer en bas de la page ?",
+              "en": "Would you kindly sign at the bottom of the page?"
+            },
+            {
+              "fr": "Joignez une copie de votre pièce d'identité.",
+              "en": "Attach a copy of your ID."
+            }
+          ]
+        },
+        {
+          "id": "u51-l3-n2",
+          "title": "On a form: compléter, signer, joindre",
+          "body": "On a form, you **compléter** (fill in) the boxes, **signer** at the bottom, and **joindre** the documents. The **délai** is the deadline, the last day to send it. A **preuve** is a document that shows something is true, such as your address. A **démarche** is one administrative step.",
+          "examples": [
+            {
+              "fr": "Complétez toutes les cases avant le délai.",
+              "en": "Complete all the boxes before the deadline."
+            },
+            {
+              "fr": "Votre signature est nécessaire pour valider le dossier.",
+              "en": "Your signature is needed to validate the file."
+            },
+            {
+              "fr": "Apportez une preuve de votre adresse.",
+              "en": "Bring proof of your address."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u51-l3-w1",
+          "fr": "signer",
+          "en": "to sign",
+          "tip": "Signez ici, s'il vous plaît. Sign here, please."
+        },
+        {
+          "id": "u51-l3-w2",
+          "fr": "la signature",
+          "en": "signature",
+          "tip": "Votre signature est nécessaire. Your signature is needed."
+        },
+        {
+          "id": "u51-l3-w3",
+          "fr": "compléter",
+          "en": "to complete, to fill in",
+          "tip": "Complétez le formulaire. Fill in the form."
+        },
+        {
+          "id": "u51-l3-w4",
+          "fr": "la démarche",
+          "en": "procedure, administrative step",
+          "tip": "Faire une démarche means to do an official step."
+        },
+        {
+          "id": "u51-l3-w5",
+          "fr": "la pièce d'identité",
+          "en": "identity document",
+          "tip": "A passport or an identity card."
+        },
+        {
+          "id": "u51-l3-w6",
+          "fr": "la file d'attente",
+          "en": "queue, waiting line",
+          "tip": "Attendre dans la file d'attente means to wait in the queue."
+        },
+        {
+          "id": "u51-l3-w7",
+          "fr": "le fonctionnaire",
+          "en": "civil servant, public official",
+          "tip": "Someone who works for the state or the town."
+        },
+        {
+          "id": "u51-l3-w8",
+          "fr": "valider",
+          "en": "to validate, to approve",
+          "tip": "Votre dossier est validé. Your file is approved."
+        },
+        {
+          "id": "u51-l3-w9",
+          "fr": "la copie",
+          "en": "copy",
+          "tip": "Une copie, not the original."
+        },
+        {
+          "id": "u51-l3-w10",
+          "fr": "le délai",
+          "en": "deadline, time limit",
+          "tip": "Respecter le délai means to meet the deadline."
+        },
+        {
+          "id": "u51-l3-w11",
+          "fr": "la preuve",
+          "en": "proof",
+          "tip": "Apporter une preuve means to bring proof."
+        },
+        {
+          "id": "u51-l3-w12",
+          "fr": "joindre",
+          "en": "to attach, to enclose",
+          "tip": "Joignez la copie à la lettre. Attach the copy to the letter."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u51-l3-s1",
+          "fr": "Pourriez-vous remplir ce formulaire, s'il vous plaît ?",
+          "en": "Could you fill in this form, please?",
+          "note": "u51-l3-n1"
+        },
+        {
+          "id": "u51-l3-s2",
+          "fr": "Voudriez-vous bien signer en bas de la page ?",
+          "en": "Would you kindly sign at the bottom of the page?",
+          "note": "u51-l3-n1"
+        },
+        {
+          "id": "u51-l3-s3",
+          "fr": "Joignez une copie de votre pièce d'identité.",
+          "en": "Attach a copy of your ID.",
+          "note": "u51-l3-n1"
+        },
+        {
+          "id": "u51-l3-s4",
+          "fr": "Complétez toutes les cases avant le délai.",
+          "en": "Complete all the boxes before the deadline.",
+          "note": "u51-l3-n2"
+        },
+        {
+          "id": "u51-l3-s5",
+          "fr": "Votre signature est nécessaire pour valider le dossier.",
+          "en": "Your signature is needed to validate the file.",
+          "note": "u51-l3-n2"
+        },
+        {
+          "id": "u51-l3-s6",
+          "fr": "Attendez dans la file d'attente, madame, s'il vous plaît.",
+          "en": "Please wait in the queue, madam."
+        },
+        {
+          "id": "u51-l3-s7",
+          "fr": "Ce fonctionnaire travaille au guichet de la mairie.",
+          "en": "This civil servant works at the counter of the town hall."
+        },
+        {
+          "id": "u51-l3-s8",
+          "fr": "Apportez une preuve de votre adresse.",
+          "en": "Bring proof of your address.",
+          "note": "u51-l3-n2"
+        },
+        {
+          "id": "u51-l3-s9",
+          "fr": "Gardez la copie, et envoyez l'original.",
+          "en": "Keep the copy, and send the original."
+        },
+        {
+          "id": "u51-l3-s10",
+          "fr": "Cette démarche prend cinq minutes avec les bons papiers.",
+          "en": "This procedure takes five minutes with the right papers."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u51-l3-g1",
+          "prompt": "___ une copie de votre pièce d'identité.",
+          "en": "Attach a copy of your ID.",
+          "answer": "Joignez",
+          "options": [
+            "Joignez",
+            "Joignes"
+          ],
+          "why": "u51-l3-n1"
+        },
+        {
+          "id": "u51-l3-g2",
+          "prompt": "Le ___ pour envoyer le dossier est vendredi.",
+          "en": "The deadline to send the file is Friday.",
+          "answer": "délai",
+          "options": [
+            "délai",
+            "fonctionnaire"
+          ],
+          "why": "u51-l3-n2"
+        },
+        {
+          "id": "u51-l3-g3",
+          "prompt": "Vous devez ___ en bas de la page.",
+          "en": "You must sign at the bottom of the page.",
+          "answer": "signer",
+          "options": [
+            "signer",
+            "joindre"
+          ],
+          "why": "u51-l3-n2"
+        },
+        {
+          "id": "u51-l3-g4",
+          "prompt": "Une longue ___ d'attente se forme devant le guichet.",
+          "en": "A long queue forms in front of the counter.",
+          "answer": "file",
+          "options": [
+            "file",
+            "pièce"
+          ],
+          "why": "u51-l3-n2"
+        },
+        {
+          "id": "u51-l3-g5",
+          "prompt": "Votre ___ est nécessaire pour valider le dossier.",
+          "en": "Your signature is needed to validate the file.",
+          "answer": "signature",
+          "options": [
+            "signature",
+            "copie"
+          ],
+          "why": "u51-l3-n2"
+        },
+        {
+          "id": "u51-l3-g6",
+          "prompt": "Apportez une ___ de votre adresse.",
+          "en": "Bring proof of your address.",
+          "answer": "preuve",
+          "options": [
+            "preuve",
+            "démarche"
+          ],
+          "why": "u51-l3-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u51-l3-v1",
+          "kind": "timeline",
+          "title": "The steps of an administrative procedure",
+          "caption": "Most procedures follow the same order, from the form to the paper you receive at the end.",
+          "points": [
+            {
+              "label": "Step 1",
+              "fr": "Remplir le formulaire.",
+              "en": "Fill in the form."
+            },
+            {
+              "label": "Step 2",
+              "fr": "Joindre les copies des documents.",
+              "en": "Attach copies of the documents."
+            },
+            {
+              "label": "Step 3",
+              "fr": "Signer la demande.",
+              "en": "Sign the request."
+            },
+            {
+              "label": "Step 4",
+              "fr": "Respecter le délai, puis attendre son tour.",
+              "en": "Meet the deadline, then wait your turn."
+            },
+            {
+              "label": "Step 5",
+              "fr": "Recevoir le certificat.",
+              "en": "Receive the certificate."
+            }
+          ]
+        },
+        {
+          "id": "u51-l3-v2",
+          "kind": "scale",
+          "title": "From casual to very formal",
+          "caption": "The same request, from the most casual to the most polite. Choose the level by who you are talking to.",
+          "from": "Casual",
+          "to": "Very formal",
+          "items": [
+            {
+              "fr": "Tu signes ?",
+              "en": "Sign it?"
+            },
+            {
+              "fr": "Vous signez ?",
+              "en": "Are you signing?"
+            },
+            {
+              "fr": "Pouvez-vous signer ?",
+              "en": "Can you sign?"
+            },
+            {
+              "fr": "Voudriez-vous bien signer ici ?",
+              "en": "Would you kindly sign here?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u51-l4",
+      "title": "Services and work",
+      "goal": "I can ask for information at a public service, and write about a job application with the right words.",
+      "notes": [
+        {
+          "id": "u51-l4-n1",
+          "title": "Le service public and l'accueil",
+          "body": "**Le service public** means the public services run by the state and the town: the post office, the town hall, schools, hospitals. At the **accueil** (front desk) you are welcomed and told where to go. To ask for **les renseignements** (information), you can go in person, phone or write. Many services now need a booking first.",
+          "examples": [
+            {
+              "fr": "Le service public aide les habitants de la ville.",
+              "en": "The public services help the people of the town."
+            },
+            {
+              "fr": "Pour des renseignements, passez à l'accueil, monsieur.",
+              "en": "For information, go to the front desk, sir."
+            },
+            {
+              "fr": "Vous pouvez demander les renseignements par mail.",
+              "en": "You can ask for information by email."
+            }
+          ]
+        },
+        {
+          "id": "u51-l4-n2",
+          "title": "Applying: candidature, CV, lettre de motivation",
+          "body": "A **candidature** is a job application. It usually has a **CV** (a short summary of your studies and jobs) and a **lettre de motivation** (a letter that explains why you want the job). Your **coordonnées** (name, address, email and phone) go at the top. The **employeur** is the person or company who hires you.",
+          "examples": [
+            {
+              "fr": "Ma candidature est en pièce jointe, avec mon CV.",
+              "en": "My application is attached, with my CV."
+            },
+            {
+              "fr": "Mes coordonnées sont en haut de la lettre.",
+              "en": "My contact details are at the top of the letter."
+            },
+            {
+              "fr": "L'employeur a reçu trente candidatures pour ce poste.",
+              "en": "The employer received thirty applications for this job."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u51-l4-w1",
+          "fr": "la candidature",
+          "en": "job application",
+          "tip": "Envoyer une candidature means to send an application."
+        },
+        {
+          "id": "u51-l4-w2",
+          "fr": "l'employeur",
+          "en": "employer",
+          "tip": "The person or company who hires you."
+        },
+        {
+          "id": "u51-l4-w3",
+          "fr": "le stage",
+          "en": "internship, work placement",
+          "tip": "Un stage de trois mois is a three-month placement."
+        },
+        {
+          "id": "u51-l4-w4",
+          "fr": "les coordonnées",
+          "en": "contact details",
+          "tip": "Your name, address, email and phone number."
+        },
+        {
+          "id": "u51-l4-w5",
+          "fr": "la lettre de motivation",
+          "en": "cover letter",
+          "tip": "It explains why you want the job."
+        },
+        {
+          "id": "u51-l4-w6",
+          "fr": "le recrutement",
+          "en": "recruitment, hiring",
+          "tip": "Le recrutement commence en janvier: hiring starts in January."
+        },
+        {
+          "id": "u51-l4-w7",
+          "fr": "le service public",
+          "en": "public service",
+          "tip": "The services run by the state and the town."
+        },
+        {
+          "id": "u51-l4-w8",
+          "fr": "les renseignements",
+          "en": "information",
+          "tip": "Demander des renseignements: to ask for information."
+        },
+        {
+          "id": "u51-l4-w9",
+          "fr": "l'accueil",
+          "en": "reception, front desk",
+          "tip": "À l'accueil, on vous indique le bureau."
+        },
+        {
+          "id": "u51-l4-w10",
+          "fr": "le CV",
+          "en": "CV, résumé",
+          "tip": "Short: one or two pages."
+        },
+        {
+          "id": "u51-l4-w11",
+          "fr": "la formation",
+          "en": "training, course",
+          "tip": "Une formation de deux ans is a two-year course."
+        },
+        {
+          "id": "u51-l4-w12",
+          "fr": "le contrat",
+          "en": "contract",
+          "tip": "Signer un contrat de travail means to sign a work contract."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u51-l4-s1",
+          "fr": "Le service public aide les habitants de la ville.",
+          "en": "The public services help the people of the town.",
+          "note": "u51-l4-n1"
+        },
+        {
+          "id": "u51-l4-s2",
+          "fr": "Pour des renseignements, passez à l'accueil, monsieur.",
+          "en": "For information, go to the front desk, sir.",
+          "note": "u51-l4-n1"
+        },
+        {
+          "id": "u51-l4-s3",
+          "fr": "Ma candidature est en pièce jointe, avec mon CV.",
+          "en": "My application is attached, with my CV.",
+          "note": "u51-l4-n2"
+        },
+        {
+          "id": "u51-l4-s4",
+          "fr": "Mes coordonnées sont en haut de la lettre.",
+          "en": "My contact details are at the top of the letter.",
+          "note": "u51-l4-n2"
+        },
+        {
+          "id": "u51-l4-s5",
+          "fr": "Dans la lettre de motivation, j'explique pourquoi je veux ce poste.",
+          "en": "In the cover letter, I explain why I want this job.",
+          "note": "u51-l4-n2"
+        },
+        {
+          "id": "u51-l4-s6",
+          "fr": "L'employeur a reçu trente candidatures pour ce poste.",
+          "en": "The employer received thirty applications for this job.",
+          "note": "u51-l4-n2"
+        },
+        {
+          "id": "u51-l4-s7",
+          "fr": "Le recrutement commence en janvier, il faut être prêt.",
+          "en": "Hiring starts in January, so you must be ready."
+        },
+        {
+          "id": "u51-l4-s8",
+          "fr": "J'ai fait un stage dans une école pendant six mois.",
+          "en": "I did a placement in a school for six months."
+        },
+        {
+          "id": "u51-l4-s9",
+          "fr": "Ma formation m'a donné beaucoup d'expérience.",
+          "en": "My training gave me a lot of experience."
+        },
+        {
+          "id": "u51-l4-s10",
+          "fr": "Le contrat est signé, je commence lundi.",
+          "en": "The contract is signed, I start on Monday."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u51-l4-g1",
+          "prompt": "Pour des ___, passez à l'accueil.",
+          "en": "For information, go to the front desk.",
+          "answer": "renseignements",
+          "options": [
+            "renseignements",
+            "vacances"
+          ],
+          "why": "u51-l4-n1"
+        },
+        {
+          "id": "u51-l4-g2",
+          "prompt": "Joignez votre ___ et votre lettre de motivation.",
+          "en": "Attach your CV and your cover letter.",
+          "answer": "CV",
+          "options": [
+            "CV",
+            "stage"
+          ],
+          "why": "u51-l4-n2"
+        },
+        {
+          "id": "u51-l4-g3",
+          "prompt": "Mes ___ sont en haut de la page.",
+          "en": "My contact details are at the top of the page.",
+          "answer": "coordonnées",
+          "options": [
+            "coordonnées",
+            "formation"
+          ],
+          "why": "u51-l4-n2"
+        },
+        {
+          "id": "u51-l4-g4",
+          "prompt": "Cet ___ cherche une personne pour le poste.",
+          "en": "The employer is looking for someone for the job.",
+          "answer": "employeur",
+          "options": [
+            "employeur",
+            "contrat"
+          ],
+          "why": "u51-l4-n2"
+        },
+        {
+          "id": "u51-l4-g5",
+          "prompt": "J'ai fait un ___ de trois mois dans une école.",
+          "en": "I did a three-month placement in a school.",
+          "answer": "stage",
+          "options": [
+            "stage",
+            "accueil"
+          ],
+          "why": "u51-l4-n2"
+        },
+        {
+          "id": "u51-l4-g6",
+          "prompt": "Le ___ commence en janvier.",
+          "en": "The hiring starts in January.",
+          "answer": "recrutement",
+          "options": [
+            "recrutement",
+            "CV"
+          ],
+          "why": "u51-l4-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u51-l4-v1",
+          "kind": "bars",
+          "title": "Days to hear back after applying",
+          "caption": "Made-up figures for this story: how long Léa waited for an answer, by way of contact.",
+          "unit": "days",
+          "items": [
+            {
+              "label": "Email",
+              "value": 3
+            },
+            {
+              "label": "Telephone",
+              "value": 7
+            },
+            {
+              "label": "Letter by post",
+              "value": 14
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u51-l4-r1",
+          "kind": "culture",
+          "title": "Les démarches en ligne",
+          "source": "Written for the course",
+          "intro": "In France, many services can now be done on a website. Read this short note, then answer the questions.",
+          "lines": [
+            {
+              "fr": "En France, beaucoup de démarches administratives se font en ligne. Le site officiel s'appelle Service-Public.fr.",
+              "en": "In France, many administrative procedures are now done online. The official website is called Service-Public.fr."
+            },
+            {
+              "fr": "On peut y trouver les formulaires, la liste des documents à fournir et les délais.",
+              "en": "You can find the forms there, the list of documents to provide and the deadlines."
+            },
+            {
+              "fr": "Pour une carte d'identité, il faut souvent prendre rendez-vous en ligne, puis venir à la mairie avec ses papiers.",
+              "en": "For an identity card, you often have to book an appointment online, then go to the town hall with your papers."
+            },
+            {
+              "fr": "Le jour du rendez-vous, le fonctionnaire vérifie les documents et vous demande de signer.",
+              "en": "On the day of the appointment, the civil servant checks the documents and asks you to sign."
+            },
+            {
+              "fr": "C'est un vrai service public : il est fait pour tout le monde, et il est souvent gratuit.",
+              "en": "It is a real public service: it is for everyone, and it is often free."
+            },
+            {
+              "fr": "Certaines personnes trouvent cela difficile. Pour elles, l'accueil de la mairie peut aider.",
+              "en": "Some people find this difficult. For them, the front desk at the town hall can help."
+            },
+            {
+              "fr": "Hugo, qui vient d'arriver dans la ville, a fait toutes ses démarches en une matinée. Il a rempli le formulaire, puis il a signé.",
+              "en": "Hugo, who has just arrived in town, did all his procedures in one morning. He filled in the form, then he signed."
+            },
+            {
+              "fr": "Son conseil : préparez vos documents avant de commencer, et vérifiez le délai.",
+              "en": "His advice: prepare your documents before you start, and check the deadline."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What do people often need to do before going to the town hall for an identity card?",
+              "options": [
+                "Book an appointment online",
+                "Pay a fine",
+                "Write a cover letter"
+              ],
+              "answer": "Book an appointment online"
+            },
+            {
+              "q": "What can you find on Service-Public.fr?",
+              "options": [
+                "Forms, lists of documents and deadlines",
+                "Free train tickets",
+                "Job interviews"
+              ],
+              "answer": "Forms, lists of documents and deadlines"
+            },
+            {
+              "q": "What is Hugo's advice?",
+              "options": [
+                "Prepare your documents before you start, and check the deadline",
+                "Never sign a form",
+                "Go without any papers"
+              ],
+              "answer": "Prepare your documents before you start, and check the deadline"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u51-l5",
+      "title": "At the town hall",
+      "goal": "I can follow a registration at the town hall, and use lequel, inversion and polite requests to get what I need.",
+      "notes": [
+        {
+          "id": "u51-l5-n1",
+          "title": "Moving in and registering",
+          "body": "**Emménager** means to move into a new home. Once you have moved, you **s'inscrire** (register) at the town hall, to get on the **liste électorale** (electoral roll) and vote. The **inscription** (registration) is free. Documents about births and marriages come from the **état civil** office, such as the **acte de naissance** (birth certificate).",
+          "examples": [
+            {
+              "fr": "Hugo a emménagé rue des Lilas en mars.",
+              "en": "Hugo moved into rue des Lilas in March."
+            },
+            {
+              "fr": "Je veux m'inscrire sur la liste électorale.",
+              "en": "I want to register on the electoral roll."
+            },
+            {
+              "fr": "Pour un acte de naissance, allez au secrétariat de l'état civil.",
+              "en": "For a birth certificate, go to the civil registry office."
+            }
+          ]
+        },
+        {
+          "id": "u51-l5-n2",
+          "title": "Formal questions with lequel and inversion",
+          "body": "When there are two choices, ask **lequel**: *Lequel dois-je garder ?* (Which one should I keep?). Use **dois-je** (should I) and **puis-je** (may I) to ask politely, and **pourriez-vous** to make a request. This is the formal French you hear at a counter.",
+          "examples": [
+            {
+              "fr": "Lequel dois-je garder, le bail ou la facture ?",
+              "en": "Which one should I keep, the lease or the bill?"
+            },
+            {
+              "fr": "Puis-je voir votre pièce d'identité, monsieur ?",
+              "en": "May I see your ID, sir?"
+            },
+            {
+              "fr": "Pourriez-vous signer ici, s'il vous plaît ?",
+              "en": "Could you sign here, please?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u51-l5-w1",
+          "fr": "l'état civil",
+          "en": "civil registry office (births, marriages, deaths)",
+          "tip": "Le service de l'état civil."
+        },
+        {
+          "id": "u51-l5-w2",
+          "fr": "l'acte de naissance",
+          "en": "birth certificate",
+          "tip": "An official paper with your date and place of birth."
+        },
+        {
+          "id": "u51-l5-w3",
+          "fr": "le livret de famille",
+          "en": "family record book",
+          "tip": "It keeps the family's official papers together."
+        },
+        {
+          "id": "u51-l5-w4",
+          "fr": "la liste électorale",
+          "en": "electoral roll",
+          "tip": "Être sur la liste électorale permet de voter."
+        },
+        {
+          "id": "u51-l5-w5",
+          "fr": "s'inscrire",
+          "en": "to register, to sign up",
+          "tip": "Je m'inscris à la mairie. I register at the town hall."
+        },
+        {
+          "id": "u51-l5-w6",
+          "fr": "l'inscription",
+          "en": "registration",
+          "tip": "L'inscription est gratuite. Registration is free."
+        },
+        {
+          "id": "u51-l5-w7",
+          "fr": "emménager",
+          "en": "to move into a new home",
+          "tip": "Emménager dans un appartement."
+        },
+        {
+          "id": "u51-l5-w8",
+          "fr": "le tarif",
+          "en": "fee, price",
+          "tip": "Quel est le tarif ? What is the fee?"
+        },
+        {
+          "id": "u51-l5-w9",
+          "fr": "le certificat",
+          "en": "certificate",
+          "tip": "An official paper that confirms something."
+        },
+        {
+          "id": "u51-l5-w10",
+          "fr": "le secrétariat",
+          "en": "administrative office, desk",
+          "tip": "Le secrétariat ouvre à neuf heures."
+        },
+        {
+          "id": "u51-l5-w11",
+          "fr": "voter",
+          "en": "to vote",
+          "tip": "Voter aux élections means to vote in the elections."
+        },
+        {
+          "id": "u51-l5-w12",
+          "fr": "l'électeur / l'électrice",
+          "en": "voter (a person on the electoral roll)",
+          "tip": "Hugo est maintenant électeur dans la ville."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u51-l5-s1",
+          "fr": "Hugo a emménagé rue des Lilas en mars.",
+          "en": "Hugo moved into rue des Lilas in March.",
+          "note": "u51-l5-n1"
+        },
+        {
+          "id": "u51-l5-s2",
+          "fr": "Je veux m'inscrire sur la liste électorale.",
+          "en": "I want to register on the electoral roll.",
+          "note": "u51-l5-n1"
+        },
+        {
+          "id": "u51-l5-s3",
+          "fr": "L'inscription est gratuite, madame.",
+          "en": "Registration is free, madam.",
+          "note": "u51-l5-n1"
+        },
+        {
+          "id": "u51-l5-s4",
+          "fr": "Pour un acte de naissance, allez au secrétariat de l'état civil.",
+          "en": "For a birth certificate, go to the civil registry office.",
+          "note": "u51-l5-n1"
+        },
+        {
+          "id": "u51-l5-s5",
+          "fr": "Le livret de famille contient les informations de toute la famille.",
+          "en": "The family record book contains the details of the whole family."
+        },
+        {
+          "id": "u51-l5-s6",
+          "fr": "Lequel dois-je garder, le bail ou la facture ?",
+          "en": "Which one should I keep, the lease or the bill?",
+          "note": "u51-l5-n2"
+        },
+        {
+          "id": "u51-l5-s7",
+          "fr": "Puis-je voir votre pièce d'identité, monsieur ?",
+          "en": "May I see your ID, sir?",
+          "note": "u51-l5-n2"
+        },
+        {
+          "id": "u51-l5-s8",
+          "fr": "Pourriez-vous signer ici, s'il vous plaît ?",
+          "en": "Could you sign here, please?",
+          "note": "u51-l5-n2"
+        },
+        {
+          "id": "u51-l5-s9",
+          "fr": "Quel est le tarif pour cette démarche ?",
+          "en": "What is the fee for this procedure?"
+        },
+        {
+          "id": "u51-l5-s10",
+          "fr": "Une fois inscrit, vous pourrez voter aux élections.",
+          "en": "Once you are registered, you will be able to vote in the elections."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u51-l5-g1",
+          "prompt": "Hugo a ___ rue des Lilas en mars.",
+          "en": "Hugo moved into rue des Lilas in March.",
+          "answer": "emménagé",
+          "options": [
+            "emménagé",
+            "inscrit"
+          ],
+          "why": "u51-l5-n1"
+        },
+        {
+          "id": "u51-l5-g2",
+          "prompt": "Je veux ___ sur la liste électorale.",
+          "en": "I want to register on the electoral roll.",
+          "answer": "m'inscrire",
+          "options": [
+            "m'inscrire",
+            "m'emménager"
+          ],
+          "why": "u51-l5-n1"
+        },
+        {
+          "id": "u51-l5-g3",
+          "prompt": "Pour un acte de naissance, allez au ___ de l'état civil.",
+          "en": "For a birth certificate, go to the civil registry office.",
+          "answer": "secrétariat",
+          "options": [
+            "secrétariat",
+            "tarif"
+          ],
+          "why": "u51-l5-n1"
+        },
+        {
+          "id": "u51-l5-g4",
+          "prompt": "___ dois-je garder, le bail ou la facture ?",
+          "en": "Which one should I keep, the lease or the bill?",
+          "answer": "Lequel",
+          "options": [
+            "Lequel",
+            "Lesquels"
+          ],
+          "why": "u51-l5-n2"
+        },
+        {
+          "id": "u51-l5-g5",
+          "prompt": "___ voir votre pièce d'identité, monsieur ?",
+          "en": "May I see your ID, sir?",
+          "answer": "Puis-je",
+          "options": [
+            "Puis-je",
+            "Peux-je"
+          ],
+          "why": "u51-l5-n2"
+        },
+        {
+          "id": "u51-l5-g6",
+          "prompt": "Une fois inscrit, vous pourrez ___ aux élections.",
+          "en": "Once registered, you will be able to vote in the elections.",
+          "answer": "voter",
+          "options": [
+            "voter",
+            "emménager"
+          ],
+          "why": "u51-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u51-l5-v1",
+          "kind": "table",
+          "title": "Papers for the town hall",
+          "caption": "Each service asks for different documents. Bring the right papers before you go.",
+          "head": [
+            "Paper",
+            "What it proves",
+            "Where to go"
+          ],
+          "rows": [
+            [
+              "Pièce d'identité",
+              "Who you are",
+              "Any counter"
+            ],
+            [
+              "Justificatif de domicile",
+              "Where you live",
+              "The electoral desk"
+            ],
+            [
+              "Acte de naissance",
+              "Your birth",
+              "Civil registry (état civil)"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u51-l5-r1",
+          "kind": "dialogue",
+          "title": "À la mairie",
+          "source": "Written for the course",
+          "intro": "Hugo has just moved to town. He goes to the town hall to register on the electoral roll, and Monsieur Roux, the clerk, helps him.",
+          "lines": [
+            {
+              "who": "Monsieur Roux",
+              "fr": "Bonjour, monsieur. Je suis monsieur Roux. Que puis-je faire pour vous ?",
+              "en": "Good morning, sir. I am Mr Roux. What can I do for you?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Bonjour, monsieur Roux. Je viens m'inscrire sur la liste électorale. J'ai emménagé la semaine dernière.",
+              "en": "Good morning, Mr Roux. I've come to register on the electoral roll. I moved in last week."
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Très bien. Êtes-vous nouveau dans la ville ?",
+              "en": "Very good. Are you new to the town?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui, j'habite rue des Lilas depuis une semaine.",
+              "en": "Yes, I have lived on rue des Lilas for a week."
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Où êtes-vous né, monsieur ?",
+              "en": "Where were you born, sir?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je suis né à Lille.",
+              "en": "I was born in Lille."
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Êtes-vous marié ?",
+              "en": "Are you married?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Non, je suis célibataire.",
+              "en": "No, I'm single."
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Parfait. Avez-vous une pièce d'identité et un justificatif de domicile ?",
+              "en": "Perfect. Do you have an ID and a proof of address?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui, voici ma carte d'identité. J'ai aussi deux papiers pour mon adresse : mon bail et une facture d'électricité.",
+              "en": "Yes, here is my identity card. I also have two papers for my address: my lease and an electricity bill."
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Lequel dois-je garder ? Le bail suffit, merci.",
+              "en": "Which one should I keep? The lease is enough, thank you."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Très bien. Je garde la facture.",
+              "en": "Fine. I'll keep the bill."
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Pourriez-vous signer ici, s'il vous plaît ?",
+              "en": "Could you sign here, please?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Bien sûr. Ma signature, comme ça ?",
+              "en": "Of course. My signature, like this?"
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Parfait. Votre inscription est validée. Vous pourrez voter aux prochaines élections.",
+              "en": "Perfect. Your registration is confirmed. You will be able to vote in the next elections."
+            },
+            {
+              "who": "Hugo",
+              "fr": "C'est gratuit, n'est-ce pas ?",
+              "en": "It's free, isn't it?"
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Oui, c'est gratuit, il n'y a rien à payer. Voici votre certificat.",
+              "en": "Yes, it is free, there is nothing to pay. Here is your certificate."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Merci. Et pour un acte de naissance, où dois-je aller ?",
+              "en": "Thank you. And for a birth certificate, where should I go?"
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Au secrétariat de l'état civil, au premier étage. Il ouvre à neuf heures.",
+              "en": "To the civil registry office, on the first floor. It opens at nine."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Y a-t-il une file d'attente ?",
+              "en": "Is there a queue?"
+            },
+            {
+              "who": "Monsieur Roux",
+              "fr": "Non, elle est courte ce matin. Bienvenue dans la ville, monsieur !",
+              "en": "No, it is short this morning. Welcome to the town, sir!"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Merci beaucoup, monsieur Roux. Bonne journée !",
+              "en": "Thank you very much, Mr Roux. Have a good day!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why is Hugo at the town hall?",
+              "options": [
+                "To register on the electoral roll after moving",
+                "To pay a parking fine",
+                "To apply for a job"
+              ],
+              "answer": "To register on the electoral roll after moving"
+            },
+            {
+              "q": "Which document does Monsieur Roux keep?",
+              "options": [
+                "The lease",
+                "The identity card",
+                "The electricity bill"
+              ],
+              "answer": "The lease"
+            },
+            {
+              "q": "Does the registration cost anything?",
+              "options": [
+                "No, there is no fee",
+                "Yes, forty euros",
+                "Only for students"
+              ],
+              "answer": "No, there is no fee"
+            },
+            {
+              "q": "Where does Hugo go for a birth certificate?",
+              "options": [
+                "To the civil registry office on the first floor",
+                "To the bakery on the square",
+                "To the station"
+              ],
+              "answer": "To the civil registry office on the first floor"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

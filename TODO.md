@@ -15,10 +15,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **B1** (Stage 5)
 
-- [ ] Unit 48: But, although
-- [ ] Unit 49: He said that
-- [ ] Unit 50: Made by
-- [ ] Unit 51: Which one?
 - [ ] Unit 52: Media and society
 - [ ] Unit 53: Work and study
 - [ ] Unit 54: Health, travel, rights
@@ -120,6 +116,10 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 51: Which one? — lequel, inversion, formal questions; admin and job applications; dialogue À la mairie
+- [x] Unit 50: Made by — the passive, par / de, on; Basile's handmade bread; article Inventé en France with a timeline
+- [x] Unit 49: He said that — reported statements, questions and orders; phone and text messages; dialogue Un message pour Léa
+- [x] Unit 48: But, although — pourtant, alors que, par contre, même si; town vs country; dialogue On déménage à la campagne ?
 - [x] Unit 47: Cause and result — parce que / puisque / grâce à / donc / si bien que; news article on a transport strike
 - [x] Unit 46: While doing — gérondif, -ment adverbs; swimming dialogue; Basile's apple-tart recipe
 - [x] Unit 45: Two pronouns — double pronouns and commands; favours; dialogue Tu me la prêtes ?
