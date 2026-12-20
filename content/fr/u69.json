@@ -1,0 +1,1809 @@
+{
+  "id": "u69",
+  "number": 69,
+  "title": "Building an argument",
+  "summary": "Build an argued essay the French way: bring in the subject, add and illustrate, grant and answer, conclude and open up. Then read Noisette's model essay on mass tourism.",
+  "canDo": [
+    "I can write an introduction that brings in the subject, asks a question and announces a plan.",
+    "I can add arguments and back them up with examples and figures.",
+    "I can grant a point, then answer it with or, toujours est-il que and en réalité.",
+    "I can write a conclusion that sums up, answers and opens up, and follow a model argued essay."
+  ],
+  "lessons": [
+    {
+      "id": "u69-l1",
+      "title": "Introducing",
+      "goal": "I can open an essay: bring in the subject, ask the question and announce the plan.",
+      "notes": [
+        {
+          "id": "u69-l1-n1",
+          "title": "The three steps of an introduction",
+          "body": "A French argued essay opens in three steps. **Amener le sujet**: start from a general fact (*De nos jours..., À l'heure actuelle...*). **Poser la problématique**: ask the question the essay will answer. **Annoncer le plan**: say what each part will do (*Dans un premier temps..., dans un second temps...*).",
+          "examples": [
+            {
+              "fr": "De nos jours, presque tout le monde a un smartphone.",
+              "en": "Nowadays almost everyone has a smartphone."
+            },
+            {
+              "fr": "À l'heure actuelle, le télétravail fait débat dans de nombreuses entreprises.",
+              "en": "At present, working from home is a matter of debate in many companies."
+            },
+            {
+              "fr": "Dans un premier temps, nous verrons les avantages ; dans un second temps, nous traiterons des inconvénients.",
+              "en": "First we will look at the advantages; then we will deal with the drawbacks."
+            }
+          ]
+        },
+        {
+          "id": "u69-l1-n2",
+          "title": "Asking the question: dans quelle mesure",
+          "body": "The question is often **dans quelle mesure...?** (to what extent...?). As a direct question it takes inversion: *Dans quelle mesure faut-il...?* Inside a sentence, after **on peut se demander si / dans quelle mesure**, keep the normal word order, with no inversion and no *est-ce que*. **Il convient de** + infinitive is a formal way to say *il faut*.",
+          "examples": [
+            {
+              "fr": "On peut se demander si les écrans sont un danger pour les enfants.",
+              "en": "One may wonder whether screens are a danger for children."
+            },
+            {
+              "fr": "On peut se demander dans quelle mesure il faut limiter la voiture en ville.",
+              "en": "One may wonder to what extent cars should be limited in towns."
+            },
+            {
+              "fr": "Il convient d'abord de bien définir le sujet.",
+              "en": "First of all, the subject should be clearly defined."
+            }
+          ]
+        },
+        {
+          "id": "u69-l1-n3",
+          "title": "Ordering your points",
+          "body": "**Dans un premier temps, dans un second temps** announce the big parts. **En premier lieu, en second lieu, en dernier lieu** number the points inside a part. **Se pencher sur** means to look closely at a question, and **soulever** a question is to raise it.",
+          "examples": [
+            {
+              "fr": "En premier lieu, le vélo est bon pour la santé ; en second lieu, il ne pollue pas.",
+              "en": "Firstly, cycling is good for your health; secondly, it does not pollute."
+            },
+            {
+              "fr": "Ce sujet soulève une question importante : faut-il interdire les écrans à l'école ?",
+              "en": "This subject raises an important question: should screens be banned at school?"
+            },
+            {
+              "fr": "Plusieurs chercheurs se sont penchés sur la question.",
+              "en": "Several researchers have looked closely at the question."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u69-l1-w1",
+          "fr": "de nos jours",
+          "en": "nowadays",
+          "tip": "The classic first words of an essay."
+        },
+        {
+          "id": "u69-l1-w2",
+          "fr": "à l'heure actuelle",
+          "en": "at present, currently",
+          "tip": "More formal than aujourd'hui."
+        },
+        {
+          "id": "u69-l1-w3",
+          "fr": "faire débat",
+          "en": "to be a matter of debate",
+          "tip": "La question fait débat."
+        },
+        {
+          "id": "u69-l1-w4",
+          "fr": "amener",
+          "en": "to bring in, to lead (to)",
+          "tip": "Amener le sujet: to lead into the subject."
+        },
+        {
+          "id": "u69-l1-w5",
+          "fr": "soulever",
+          "en": "to raise (a question), to lift",
+          "tip": "Soulever une question, soulever un problème."
+        },
+        {
+          "id": "u69-l1-w6",
+          "fr": "se pencher sur",
+          "en": "to look closely at, to study",
+          "tip": "Literally to lean over."
+        },
+        {
+          "id": "u69-l1-w7",
+          "fr": "traiter de",
+          "en": "to deal with, to discuss (a subject)",
+          "tip": "Ce texte traite de la ville. Also traiter un sujet."
+        },
+        {
+          "id": "u69-l1-w8",
+          "fr": "dans quelle mesure",
+          "en": "to what extent",
+          "tip": "The classic essay question."
+        },
+        {
+          "id": "u69-l1-w9",
+          "fr": "il convient de",
+          "en": "one should, it is advisable to",
+          "tip": "Formal for il faut: il convient de préciser."
+        },
+        {
+          "id": "u69-l1-w10",
+          "fr": "en premier lieu",
+          "en": "firstly"
+        },
+        {
+          "id": "u69-l1-w11",
+          "fr": "en second lieu",
+          "en": "secondly",
+          "tip": "In second, the c sounds like g."
+        },
+        {
+          "id": "u69-l1-w12",
+          "fr": "en dernier lieu",
+          "en": "lastly (the last point)"
+        },
+        {
+          "id": "u69-l1-w13",
+          "fr": "dans un premier temps",
+          "en": "first (in a first part)"
+        },
+        {
+          "id": "u69-l1-w14",
+          "fr": "dans un second temps",
+          "en": "then (in a second part)"
+        },
+        {
+          "id": "u69-l1-w15",
+          "fr": "définir",
+          "en": "to define",
+          "tip": "Like finir: définir un mot."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u69-l1-s1",
+          "fr": "De nos jours, presque tout le monde a un smartphone.",
+          "en": "Nowadays almost everyone has a smartphone.",
+          "note": "u69-l1-n1"
+        },
+        {
+          "id": "u69-l1-s2",
+          "fr": "À l'heure actuelle, le télétravail fait débat dans de nombreuses entreprises.",
+          "en": "At present, working from home is a matter of debate in many companies.",
+          "note": "u69-l1-n1"
+        },
+        {
+          "id": "u69-l1-s3",
+          "fr": "Dans un premier temps, nous verrons les avantages ; dans un second temps, nous traiterons des inconvénients.",
+          "en": "First we will look at the advantages; then we will deal with the drawbacks.",
+          "note": "u69-l1-n1"
+        },
+        {
+          "id": "u69-l1-s4",
+          "fr": "On peut se demander si les écrans sont un danger pour les enfants.",
+          "en": "One may wonder whether screens are a danger for children.",
+          "note": "u69-l1-n2"
+        },
+        {
+          "id": "u69-l1-s5",
+          "fr": "On peut se demander dans quelle mesure il faut limiter la voiture en ville.",
+          "en": "One may wonder to what extent cars should be limited in towns.",
+          "note": "u69-l1-n2"
+        },
+        {
+          "id": "u69-l1-s6",
+          "fr": "Il convient d'abord de bien définir le sujet.",
+          "en": "First of all, the subject should be clearly defined.",
+          "note": "u69-l1-n2"
+        },
+        {
+          "id": "u69-l1-s7",
+          "fr": "En premier lieu, le vélo est bon pour la santé ; en second lieu, il ne pollue pas.",
+          "en": "Firstly, cycling is good for your health; secondly, it does not pollute.",
+          "note": "u69-l1-n3"
+        },
+        {
+          "id": "u69-l1-s8",
+          "fr": "En dernier lieu, il coûte beaucoup moins cher qu'une voiture.",
+          "en": "Lastly, it costs much less than a car.",
+          "note": "u69-l1-n3"
+        },
+        {
+          "id": "u69-l1-s9",
+          "fr": "Pour amener le sujet, partez d'un fait que tout le monde connaît.",
+          "en": "To lead into the subject, start from a fact everyone knows.",
+          "note": "u69-l1-n1"
+        },
+        {
+          "id": "u69-l1-s10",
+          "fr": "Plusieurs chercheurs se sont penchés sur la question.",
+          "en": "Several researchers have looked closely at the question.",
+          "note": "u69-l1-n3"
+        },
+        {
+          "id": "u69-l1-s11",
+          "fr": "Ce sujet soulève une question importante : faut-il interdire les écrans à l'école ?",
+          "en": "This subject raises an important question: should screens be banned at school?"
+        },
+        {
+          "id": "u69-l1-s12",
+          "fr": "Une bonne introduction donne envie de lire la suite.",
+          "en": "A good introduction makes you want to read on."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u69-l1-g1",
+          "prompt": "___ nos jours, presque tout le monde a un smartphone.",
+          "en": "Nowadays almost everyone has a smartphone.",
+          "answer": "De",
+          "options": [
+            "De",
+            "À",
+            "Dans"
+          ],
+          "why": "u69-l1-n1"
+        },
+        {
+          "id": "u69-l1-g2",
+          "prompt": "Dans un premier temps, nous verrons les avantages ; dans un ___ temps, les inconvénients.",
+          "en": "First the advantages; then the drawbacks.",
+          "answer": "second",
+          "options": [
+            "second",
+            "seconde",
+            "secondaire"
+          ],
+          "why": "u69-l1-n1"
+        },
+        {
+          "id": "u69-l1-g3",
+          "prompt": "On peut se demander ___ les écrans sont un danger pour les enfants.",
+          "en": "One may wonder whether screens are a danger for children.",
+          "answer": "si",
+          "options": [
+            "si",
+            "que",
+            "est-ce que"
+          ],
+          "why": "u69-l1-n2"
+        },
+        {
+          "id": "u69-l1-g4",
+          "prompt": "Dans quelle ___ faut-il limiter la voiture en ville ?",
+          "en": "To what extent should cars be limited in towns?",
+          "answer": "mesure",
+          "options": [
+            "mesure",
+            "façon",
+            "point"
+          ],
+          "why": "u69-l1-n2"
+        },
+        {
+          "id": "u69-l1-g5",
+          "prompt": "Il convient ___ bien définir le sujet.",
+          "en": "The subject should be clearly defined.",
+          "answer": "de",
+          "options": [
+            "de",
+            "à",
+            "que"
+          ],
+          "why": "u69-l1-n2"
+        },
+        {
+          "id": "u69-l1-g6",
+          "prompt": "En premier ___, le vélo est bon pour la santé.",
+          "en": "Firstly, cycling is good for your health.",
+          "answer": "lieu",
+          "options": [
+            "lieu",
+            "temps",
+            "place"
+          ],
+          "why": "u69-l1-n3"
+        },
+        {
+          "id": "u69-l1-g7",
+          "prompt": "Pour ___ le sujet, partez d'un fait connu.",
+          "en": "To lead into the subject, start from a well-known fact.",
+          "answer": "amener",
+          "options": [
+            "amener",
+            "amené",
+            "amène"
+          ],
+          "why": "u69-l1-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u69-l1-v1",
+          "kind": "table",
+          "title": "The plan of an argued essay",
+          "caption": "The classic French plan. You will learn the words for each part in this unit.",
+          "head": [
+            "part",
+            "what it does",
+            "useful words"
+          ],
+          "rows": [
+            [
+              "Introduction",
+              "brings in the subject, asks the question, announces the plan",
+              "De nos jours… On peut se demander dans quelle mesure… Dans un premier temps…"
+            ],
+            [
+              "Part 1",
+              "one side, with arguments and examples",
+              "En premier lieu… Qui plus est… À titre d'exemple…"
+            ],
+            [
+              "Part 2",
+              "the other side, or the limits of the first",
+              "Certes… mais… Or… Toujours est-il que…"
+            ],
+            [
+              "Conclusion",
+              "sums up, answers, opens up",
+              "En somme… Pour toutes ces raisons… On peut alors se demander si…"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u69-l2",
+      "title": "Adding and illustrating",
+      "goal": "I can add arguments in a formal style and back them up with examples, studies and figures.",
+      "notes": [
+        {
+          "id": "u69-l2-n1",
+          "title": "Adding an argument",
+          "body": "You already know *de plus* and *en outre*. **Qui plus est** (what's more) and **de surcroît** (on top of that) are stronger and more formal. **À cela s'ajoute** + noun adds one more point; with a plural noun the verb agrees: *à cela s'ajoutent les frais*. **Sans compter** + noun means *not to mention*.",
+          "examples": [
+            {
+              "fr": "Le vélo est rapide en ville ; qui plus est, il est bon pour la santé.",
+              "en": "Cycling is quick in town; what's more, it's good for your health."
+            },
+            {
+              "fr": "Ce logement est petit et, de surcroît, très cher.",
+              "en": "This flat is small and, on top of that, very expensive."
+            },
+            {
+              "fr": "À cela s'ajoutent les frais de transport, sans compter le stress.",
+              "en": "Added to this are the travel costs, not to mention the stress."
+            }
+          ]
+        },
+        {
+          "id": "u69-l2-n2",
+          "title": "Non seulement... mais encore",
+          "body": "**Non seulement... mais (aussi / encore)** joins two arguments, the second one stronger. Put *non seulement* just before the part it stresses: *Il est non seulement cher, mais aussi lent.* **Également** means *also, as well*; in writing it sounds better than *aussi*.",
+          "examples": [
+            {
+              "fr": "Le train est non seulement plus écologique, mais encore plus confortable.",
+              "en": "The train is not only greener but also more comfortable."
+            },
+            {
+              "fr": "Ce quartier manque non seulement de commerces, mais aussi de transports.",
+              "en": "This area lacks not only shops but also transport."
+            },
+            {
+              "fr": "Les jeunes utilisent également les réseaux sociaux pour s'informer.",
+              "en": "Young people also use social media to keep informed."
+            }
+          ]
+        },
+        {
+          "id": "u69-l2-n3",
+          "title": "Examples and evidence",
+          "body": "**À titre d'exemple** (by way of example) is a formal *par exemple*. **Tel que** agrees with the noun before it: *des villes telles que Lyon*. Back up your point with figures: **chiffres à l'appui**, **selon une étude**, **les données montrent que...**. **Comme en témoigne** + noun means *as ... shows*.",
+          "examples": [
+            {
+              "fr": "Des villes telles que Lyon ou Strasbourg ont développé le vélo.",
+              "en": "Cities such as Lyon or Strasbourg have developed cycling."
+            },
+            {
+              "fr": "À titre d'exemple, Strasbourg compte des centaines de kilomètres de pistes cyclables.",
+              "en": "For example, Strasbourg has hundreds of kilometres of cycle paths."
+            },
+            {
+              "fr": "Le festival a eu un grand succès, comme en témoigne la foule de samedi.",
+              "en": "The festival was a great success, as Saturday's crowd shows."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u69-l2-w1",
+          "fr": "qui plus est",
+          "en": "what's more",
+          "tip": "Formal, mostly written."
+        },
+        {
+          "id": "u69-l2-w2",
+          "fr": "de surcroît",
+          "en": "on top of that, moreover",
+          "tip": "Formal. The final t is silent."
+        },
+        {
+          "id": "u69-l2-w3",
+          "fr": "non seulement… mais encore",
+          "en": "not only... but also",
+          "tip": "Also non seulement… mais aussi."
+        },
+        {
+          "id": "u69-l2-w4",
+          "fr": "à cela s'ajoute",
+          "en": "added to this is",
+          "tip": "The verb agrees: à cela s'ajoutent deux problèmes."
+        },
+        {
+          "id": "u69-l2-w5",
+          "fr": "sans compter",
+          "en": "not to mention",
+          "tip": "Sans compter le prix. Sans compter que + clause."
+        },
+        {
+          "id": "u69-l2-w6",
+          "fr": "également",
+          "en": "also, as well",
+          "tip": "Sounds better than aussi in writing."
+        },
+        {
+          "id": "u69-l2-w7",
+          "fr": "à titre d'exemple",
+          "en": "by way of example"
+        },
+        {
+          "id": "u69-l2-w8",
+          "fr": "tel que / telle que",
+          "en": "such as",
+          "tip": "Agrees: des villes telles que Lyon."
+        },
+        {
+          "id": "u69-l2-w9",
+          "fr": "témoigner de",
+          "en": "to show, to bear witness to",
+          "tip": "Comme en témoigne...: as ... shows."
+        },
+        {
+          "id": "u69-l2-w10",
+          "fr": "illustrer",
+          "en": "to illustrate"
+        },
+        {
+          "id": "u69-l2-w11",
+          "fr": "mentionner",
+          "en": "to mention",
+          "tip": "Mentionner une source, mentionner un exemple."
+        },
+        {
+          "id": "u69-l2-w12",
+          "fr": "la donnée",
+          "en": "piece of data",
+          "tip": "Usually plural: les données."
+        },
+        {
+          "id": "u69-l2-w13",
+          "fr": "l'étude",
+          "en": "study (piece of research)",
+          "tip": "Feminine: selon une étude."
+        },
+        {
+          "id": "u69-l2-w14",
+          "fr": "à l'appui",
+          "en": "in support, to back it up",
+          "tip": "Chiffres à l'appui: with figures to prove it."
+        },
+        {
+          "id": "u69-l2-w15",
+          "fr": "frappant(e)",
+          "en": "striking",
+          "tip": "Un exemple frappant."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u69-l2-s1",
+          "fr": "Le vélo est rapide en ville ; qui plus est, il est bon pour la santé.",
+          "en": "Cycling is quick in town; what's more, it's good for your health.",
+          "note": "u69-l2-n1"
+        },
+        {
+          "id": "u69-l2-s2",
+          "fr": "Ce logement est petit et, de surcroît, très cher.",
+          "en": "This flat is small and, on top of that, very expensive.",
+          "note": "u69-l2-n1"
+        },
+        {
+          "id": "u69-l2-s3",
+          "fr": "À cela s'ajoutent les frais de transport, sans compter le stress.",
+          "en": "Added to this are the travel costs, not to mention the stress.",
+          "note": "u69-l2-n1"
+        },
+        {
+          "id": "u69-l2-s4",
+          "fr": "Le train est non seulement plus écologique, mais encore plus confortable.",
+          "en": "The train is not only greener but also more comfortable.",
+          "note": "u69-l2-n2"
+        },
+        {
+          "id": "u69-l2-s5",
+          "fr": "Ce quartier manque non seulement de commerces, mais aussi de transports.",
+          "en": "This area lacks not only shops but also transport.",
+          "note": "u69-l2-n2"
+        },
+        {
+          "id": "u69-l2-s6",
+          "fr": "Les jeunes utilisent également les réseaux sociaux pour s'informer.",
+          "en": "Young people also use social media to keep informed.",
+          "note": "u69-l2-n2"
+        },
+        {
+          "id": "u69-l2-s7",
+          "fr": "Des villes telles que Lyon ou Strasbourg ont développé le vélo.",
+          "en": "Cities such as Lyon or Strasbourg have developed cycling.",
+          "note": "u69-l2-n3"
+        },
+        {
+          "id": "u69-l2-s8",
+          "fr": "À titre d'exemple, Strasbourg compte des centaines de kilomètres de pistes cyclables.",
+          "en": "For example, Strasbourg has hundreds of kilometres of cycle paths.",
+          "note": "u69-l2-n3"
+        },
+        {
+          "id": "u69-l2-s9",
+          "fr": "Le festival a eu un grand succès, comme en témoigne la foule de samedi.",
+          "en": "The festival was a great success, as Saturday's crowd shows.",
+          "note": "u69-l2-n3"
+        },
+        {
+          "id": "u69-l2-s10",
+          "fr": "Plume a défendu son article chiffres à l'appui.",
+          "en": "Plume defended her article with figures to back it up.",
+          "note": "u69-l2-n3"
+        },
+        {
+          "id": "u69-l2-s11",
+          "fr": "Pour illustrer son argument, Noisette mentionne un exemple frappant.",
+          "en": "To illustrate her argument, Noisette mentions a striking example."
+        },
+        {
+          "id": "u69-l2-s12",
+          "fr": "Selon une étude de la mairie, les données montrent une hausse de la fréquentation.",
+          "en": "According to a study by the town hall, the data show a rise in visitor numbers."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u69-l2-g1",
+          "prompt": "Ce logement est petit et, de ___, très cher.",
+          "en": "This flat is small and, on top of that, very expensive.",
+          "answer": "surcroît",
+          "options": [
+            "surcroît",
+            "surplus",
+            "sus"
+          ],
+          "why": "u69-l2-n1"
+        },
+        {
+          "id": "u69-l2-g2",
+          "prompt": "À cela ___ les frais de transport.",
+          "en": "Added to this are the travel costs.",
+          "answer": "s'ajoutent",
+          "options": [
+            "s'ajoutent",
+            "s'ajoute",
+            "ajoutent"
+          ],
+          "why": "u69-l2-n1"
+        },
+        {
+          "id": "u69-l2-g3",
+          "prompt": "Le vélo est rapide ; qui ___ est, il est bon pour la santé.",
+          "en": "Cycling is quick; what's more, it's good for your health.",
+          "answer": "plus",
+          "options": [
+            "plus",
+            "mieux",
+            "moins"
+          ],
+          "why": "u69-l2-n1"
+        },
+        {
+          "id": "u69-l2-g4",
+          "prompt": "Le train est non ___ plus écologique, mais encore plus confortable.",
+          "en": "The train is not only greener but also more comfortable.",
+          "answer": "seulement",
+          "options": [
+            "seulement",
+            "seul",
+            "que"
+          ],
+          "why": "u69-l2-n2"
+        },
+        {
+          "id": "u69-l2-g5",
+          "prompt": "Des villes ___ que Lyon ou Strasbourg ont développé le vélo.",
+          "en": "Cities such as Lyon or Strasbourg have developed cycling.",
+          "answer": "telles",
+          "options": [
+            "telles",
+            "tels",
+            "telle"
+          ],
+          "why": "u69-l2-n3"
+        },
+        {
+          "id": "u69-l2-g6",
+          "prompt": "À ___ d'exemple, Strasbourg compte des centaines de kilomètres de pistes cyclables.",
+          "en": "For example, Strasbourg has hundreds of kilometres of cycle paths.",
+          "answer": "titre",
+          "options": [
+            "titre",
+            "nom",
+            "cause"
+          ],
+          "why": "u69-l2-n3"
+        },
+        {
+          "id": "u69-l2-g7",
+          "prompt": "Le festival a eu un grand succès, comme en ___ la foule de samedi.",
+          "en": "The festival was a great success, as Saturday's crowd shows.",
+          "answer": "témoigne",
+          "options": [
+            "témoigne",
+            "témoin",
+            "témoignent"
+          ],
+          "why": "u69-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u69-l2-v1",
+          "kind": "scale",
+          "title": "Adding an idea, from simple to formal",
+          "caption": "They all add a point. Keep the ones on the right for essays and formal letters.",
+          "from": "simple",
+          "to": "formal",
+          "items": [
+            {
+              "fr": "et",
+              "en": "and"
+            },
+            {
+              "fr": "aussi",
+              "en": "also"
+            },
+            {
+              "fr": "également",
+              "en": "as well"
+            },
+            {
+              "fr": "de plus",
+              "en": "moreover"
+            },
+            {
+              "fr": "en outre",
+              "en": "furthermore"
+            },
+            {
+              "fr": "qui plus est",
+              "en": "what's more"
+            },
+            {
+              "fr": "de surcroît",
+              "en": "on top of that"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u69-l3",
+      "title": "Opposing",
+      "goal": "I can grant a point and answer it, and show that an idea is weaker than it looks.",
+      "notes": [
+        {
+          "id": "u69-l3-n1",
+          "title": "Grant, then strike back",
+          "body": "A strong essay first **grants** the other side a point, then **answers** it: **Il est vrai que / Certes** + the point you grant, then **mais / toujours est-il que** + your answer. *Toujours est-il que* (the fact remains that) is the formal partner of *n'empêche que*. **Il est indéniable que** grants something nobody can deny.",
+          "examples": [
+            {
+              "fr": "Il est vrai que la voiture est pratique ; toujours est-il qu'elle pollue.",
+              "en": "It is true that the car is practical; the fact remains that it pollutes."
+            },
+            {
+              "fr": "Certes, internet donne accès à tout, mais il faut savoir trier les informations.",
+              "en": "Admittedly, the internet gives access to everything, but you have to know how to sort the information."
+            },
+            {
+              "fr": "Il est indéniable que le tourisme crée des emplois.",
+              "en": "It is undeniable that tourism creates jobs."
+            }
+          ]
+        },
+        {
+          "id": "u69-l3-n2",
+          "title": "Or: the fact that changes everything",
+          "body": "**Or** (nothing to do with English *or*) brings in a fact that challenges what comes before. It is the key word of a line of reasoning: *Tout le monde veut moins de voitures. Or, personne ne prend le bus.* It starts its clause, usually followed by a comma. Don't write *hors* (outside) by mistake.",
+          "examples": [
+            {
+              "fr": "La mairie veut réduire les dépenses. Or, ce projet coûte très cher.",
+              "en": "The town hall wants to cut spending. Yet this project is very expensive."
+            },
+            {
+              "fr": "On dit que les jeunes ne lisent plus. Or, la médiathèque n'a jamais eu autant de jeunes.",
+              "en": "People say young people no longer read. Yet the library has never had so many young people."
+            },
+            {
+              "fr": "Le projet semblait simple. Or, il s'est avéré très compliqué.",
+              "en": "The project seemed simple. But it turned out to be very complicated."
+            }
+          ]
+        },
+        {
+          "id": "u69-l3-n3",
+          "title": "Appearances, reality and weak points",
+          "body": "**À première vue** and **en apparence** bring in what *seems* true; **en réalité** shows what is. **S'avérer** + adjective means *to turn out to be*. To attack an idea: **remettre en cause** (call into question), **mettre en doute** (cast doubt on), **rejeter** (reject), point to **une faille** (a flaw), or show that it **nuit à** (harms) people, **au détriment de** (at the expense of) others.",
+          "examples": [
+            {
+              "fr": "À première vue, la solution semble simple ; en réalité, elle pose de nombreux problèmes.",
+              "en": "At first sight the solution seems simple; in reality it raises many problems."
+            },
+            {
+              "fr": "La nouvelle ligne de bus s'est avérée très utile.",
+              "en": "The new bus line turned out to be very useful."
+            },
+            {
+              "fr": "Cette étude remet en cause ce que l'on croyait jusqu'ici.",
+              "en": "This study calls into question what we believed until now."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u69-l3-w1",
+          "fr": "or",
+          "en": "yet, now (bringing in a challenging fact)",
+          "tip": "Starts a clause: Or, ..."
+        },
+        {
+          "id": "u69-l3-w2",
+          "fr": "toujours est-il que",
+          "en": "the fact remains that",
+          "tip": "Note the inversion: est-il."
+        },
+        {
+          "id": "u69-l3-w3",
+          "fr": "il est vrai que",
+          "en": "it is true that",
+          "tip": "Grants a point before a mais."
+        },
+        {
+          "id": "u69-l3-w4",
+          "fr": "à première vue",
+          "en": "at first sight"
+        },
+        {
+          "id": "u69-l3-w5",
+          "fr": "en apparence",
+          "en": "on the surface, seemingly"
+        },
+        {
+          "id": "u69-l3-w6",
+          "fr": "s'avérer",
+          "en": "to turn out (to be)",
+          "tip": "S'avérer + adjective: s'avérer utile."
+        },
+        {
+          "id": "u69-l3-w7",
+          "fr": "remettre en cause",
+          "en": "to call into question"
+        },
+        {
+          "id": "u69-l3-w8",
+          "fr": "mettre en doute",
+          "en": "to cast doubt on"
+        },
+        {
+          "id": "u69-l3-w9",
+          "fr": "rejeter",
+          "en": "to reject",
+          "tip": "Like jeter: je rejette, nous rejetons."
+        },
+        {
+          "id": "u69-l3-w10",
+          "fr": "indéniable",
+          "en": "undeniable",
+          "tip": "Il est indéniable que... Same form for both genders."
+        },
+        {
+          "id": "u69-l3-w11",
+          "fr": "le paradoxe",
+          "en": "paradox"
+        },
+        {
+          "id": "u69-l3-w12",
+          "fr": "paradoxal(e)",
+          "en": "paradoxical",
+          "tip": "Masculine plural: paradoxaux."
+        },
+        {
+          "id": "u69-l3-w13",
+          "fr": "la faille",
+          "en": "flaw, weak point",
+          "tip": "Also a crack in rock: une faille."
+        },
+        {
+          "id": "u69-l3-w14",
+          "fr": "nuire à",
+          "en": "to harm",
+          "tip": "Like conduire: il nuit, but the participle is nui."
+        },
+        {
+          "id": "u69-l3-w15",
+          "fr": "au détriment de",
+          "en": "at the expense of, to the detriment of"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u69-l3-s1",
+          "fr": "Il est vrai que la voiture est pratique ; toujours est-il qu'elle pollue.",
+          "en": "It is true that the car is practical; the fact remains that it pollutes.",
+          "note": "u69-l3-n1"
+        },
+        {
+          "id": "u69-l3-s2",
+          "fr": "Certes, internet donne accès à tout, mais il faut savoir trier les informations.",
+          "en": "Admittedly, the internet gives access to everything, but you have to know how to sort the information.",
+          "note": "u69-l3-n1"
+        },
+        {
+          "id": "u69-l3-s3",
+          "fr": "Il est indéniable que le tourisme crée des emplois.",
+          "en": "It is undeniable that tourism creates jobs.",
+          "note": "u69-l3-n1"
+        },
+        {
+          "id": "u69-l3-s4",
+          "fr": "La mairie veut réduire les dépenses. Or, ce projet coûte très cher.",
+          "en": "The town hall wants to cut spending. Yet this project is very expensive.",
+          "note": "u69-l3-n2"
+        },
+        {
+          "id": "u69-l3-s5",
+          "fr": "On dit que les jeunes ne lisent plus. Or, la médiathèque n'a jamais eu autant de jeunes.",
+          "en": "People say young people no longer read. Yet the library has never had so many young people.",
+          "note": "u69-l3-n2"
+        },
+        {
+          "id": "u69-l3-s6",
+          "fr": "À première vue, la solution semble simple ; en réalité, elle pose de nombreux problèmes.",
+          "en": "At first sight the solution seems simple; in reality it raises many problems.",
+          "note": "u69-l3-n3"
+        },
+        {
+          "id": "u69-l3-s7",
+          "fr": "La nouvelle ligne de bus s'est avérée très utile.",
+          "en": "The new bus line turned out to be very useful.",
+          "note": "u69-l3-n3"
+        },
+        {
+          "id": "u69-l3-s8",
+          "fr": "Cette étude remet en cause ce que l'on croyait jusqu'ici.",
+          "en": "This study calls into question what we believed until now.",
+          "note": "u69-l3-n3"
+        },
+        {
+          "id": "u69-l3-s9",
+          "fr": "Plume met en doute les chiffres donnés par l'entreprise.",
+          "en": "Plume casts doubt on the figures given by the company.",
+          "note": "u69-l3-n3"
+        },
+        {
+          "id": "u69-l3-s10",
+          "fr": "Noisette rejette cet argument avec un exemple précis.",
+          "en": "Noisette rejects this argument with a precise example.",
+          "note": "u69-l3-n3"
+        },
+        {
+          "id": "u69-l3-s11",
+          "fr": "Le bruit nuit à la qualité de vie des habitants.",
+          "en": "Noise harms the residents' quality of life.",
+          "note": "u69-l3-n3"
+        },
+        {
+          "id": "u69-l3-s12",
+          "fr": "C'est un paradoxe : on veut plus de nature, mais on construit toujours plus de routes.",
+          "en": "It's a paradox: we want more nature, but we keep building more roads."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u69-l3-g1",
+          "prompt": "Il est vrai que la voiture est pratique ; ___ est-il qu'elle pollue.",
+          "en": "It is true that the car is practical; the fact remains that it pollutes.",
+          "answer": "toujours",
+          "options": [
+            "toujours",
+            "souvent",
+            "aussi"
+          ],
+          "why": "u69-l3-n1"
+        },
+        {
+          "id": "u69-l3-g2",
+          "prompt": "La mairie veut réduire les dépenses. ___, ce projet coûte très cher.",
+          "en": "The town hall wants to cut spending. Yet this project is very expensive.",
+          "answer": "Or",
+          "options": [
+            "Or",
+            "Hors",
+            "Ors"
+          ],
+          "why": "u69-l3-n2"
+        },
+        {
+          "id": "u69-l3-g3",
+          "prompt": "La nouvelle ligne de bus s'est ___ très utile.",
+          "en": "The new bus line turned out to be very useful.",
+          "answer": "avérée",
+          "options": [
+            "avérée",
+            "avéré",
+            "avérer"
+          ],
+          "why": "u69-l3-n3"
+        },
+        {
+          "id": "u69-l3-g4",
+          "prompt": "Cette étude ___ en cause ce que l'on croyait.",
+          "en": "This study calls into question what we believed.",
+          "answer": "remet",
+          "options": [
+            "remet",
+            "remets",
+            "remettre"
+          ],
+          "why": "u69-l3-n3"
+        },
+        {
+          "id": "u69-l3-g5",
+          "prompt": "À première ___, la solution semble simple.",
+          "en": "At first sight the solution seems simple.",
+          "answer": "vue",
+          "options": [
+            "vue",
+            "vu",
+            "vision"
+          ],
+          "why": "u69-l3-n3"
+        },
+        {
+          "id": "u69-l3-g6",
+          "prompt": "Ce plan a une ___ : il oublie les personnes âgées.",
+          "en": "This plan has a flaw: it forgets older people.",
+          "answer": "faille",
+          "options": [
+            "faille",
+            "faillir",
+            "failli"
+          ],
+          "why": "u69-l3-n3"
+        },
+        {
+          "id": "u69-l3-g7",
+          "prompt": "Le tourisme se développe parfois au ___ des habitants.",
+          "en": "Tourism sometimes grows at the expense of the residents.",
+          "answer": "détriment",
+          "options": [
+            "détriment",
+            "dépit",
+            "détroit"
+          ],
+          "why": "u69-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u69-l3-v1",
+          "kind": "table",
+          "title": "Grant, then answer",
+          "caption": "Give the other side its due first: your answer will sound fairer, and stronger.",
+          "head": [
+            "grant a point",
+            "then answer"
+          ],
+          "rows": [
+            [
+              "Certes, …",
+              "mais …"
+            ],
+            [
+              "Il est vrai que …",
+              "toujours est-il que …"
+            ],
+            [
+              "À première vue, …",
+              "en réalité, …"
+            ],
+            [
+              "En apparence, …",
+              "mais au fond, …"
+            ],
+            [
+              "On pourrait penser que …",
+              "Or, …"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u69-l4",
+      "title": "Concluding",
+      "goal": "I can end an essay: sum up, give my answer, recommend and open up the question.",
+      "notes": [
+        {
+          "id": "u69-l4-n1",
+          "title": "The three steps of a conclusion",
+          "body": "A conclusion **sums up** (*en somme, en définitive*), **answers** the question (*pour toutes ces raisons, il apparaît que...*), then **opens up** to a wider question: that last step is called **l'ouverture**. Never bring in a new argument in the conclusion.",
+          "examples": [
+            {
+              "fr": "En somme, le vélo a de nombreux avantages, mais il ne convient pas à tout le monde.",
+              "en": "In short, cycling has many advantages, but it does not suit everyone."
+            },
+            {
+              "fr": "Pour toutes ces raisons, il apparaît que le télétravail doit rester un choix.",
+              "en": "For all these reasons, it appears that working from home should remain a choice."
+            },
+            {
+              "fr": "On peut alors élargir la question : quelle ville voulons-nous pour demain ?",
+              "en": "We can then broaden the question: what kind of town do we want for tomorrow?"
+            }
+          ]
+        },
+        {
+          "id": "u69-l4-n2",
+          "title": "In short, in the end",
+          "body": "**En somme** and **en un mot** sum up what was said. **En définitive** and **en fin de compte** give the final verdict after weighing both sides. **Somme toute** (all things considered) is a little literary. **Pour conclure** and **en guise de conclusion** simply announce the end.",
+          "examples": [
+            {
+              "fr": "En définitive, les avantages sont plus nombreux que les inconvénients.",
+              "en": "Ultimately, the advantages outnumber the drawbacks."
+            },
+            {
+              "fr": "Somme toute, la journée s'est bien passée.",
+              "en": "All things considered, the day went well."
+            },
+            {
+              "fr": "En fin de compte, c'est aux habitants de décider.",
+              "en": "When all is said and done, it's up to the residents to decide."
+            }
+          ]
+        },
+        {
+          "id": "u69-l4-n3",
+          "title": "Recommending and looking ahead",
+          "body": "**Préconiser** (to recommend) is common in reports and essays: *le rapport préconise une baisse des prix*. **Envisager** means to consider: *on pourrait envisager une autre solution*. **Dans cette perspective** means *with this in mind*.",
+          "examples": [
+            {
+              "fr": "Le rapport préconise une meilleure information des habitants.",
+              "en": "The report recommends better information for residents."
+            },
+            {
+              "fr": "On pourrait envisager une navette gratuite le week-end.",
+              "en": "A free shuttle at weekends could be considered."
+            },
+            {
+              "fr": "Dans cette perspective, il faudrait aussi demander l'avis des jeunes.",
+              "en": "With this in mind, young people's views should also be sought."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u69-l4-w1",
+          "fr": "en somme",
+          "en": "in short, all in all",
+          "tip": "Sums up."
+        },
+        {
+          "id": "u69-l4-w2",
+          "fr": "en définitive",
+          "en": "ultimately, in the end",
+          "tip": "A final verdict."
+        },
+        {
+          "id": "u69-l4-w3",
+          "fr": "somme toute",
+          "en": "all things considered",
+          "tip": "A little literary."
+        },
+        {
+          "id": "u69-l4-w4",
+          "fr": "en fin de compte",
+          "en": "when all is said and done",
+          "tip": "Common in speech too."
+        },
+        {
+          "id": "u69-l4-w5",
+          "fr": "pour conclure",
+          "en": "to conclude"
+        },
+        {
+          "id": "u69-l4-w6",
+          "fr": "en guise de conclusion",
+          "en": "by way of conclusion",
+          "tip": "En guise de: as, by way of."
+        },
+        {
+          "id": "u69-l4-w7",
+          "fr": "pour toutes ces raisons",
+          "en": "for all these reasons"
+        },
+        {
+          "id": "u69-l4-w8",
+          "fr": "il apparaît que",
+          "en": "it appears that, it emerges that",
+          "tip": "Followed by the indicative."
+        },
+        {
+          "id": "u69-l4-w9",
+          "fr": "récapituler",
+          "en": "to recap, to sum up"
+        },
+        {
+          "id": "u69-l4-w10",
+          "fr": "la synthèse",
+          "en": "summary, synthesis",
+          "tip": "Faire la synthèse de: to pull together."
+        },
+        {
+          "id": "u69-l4-w11",
+          "fr": "en un mot",
+          "en": "in a word",
+          "tip": "The shortest way to sum up."
+        },
+        {
+          "id": "u69-l4-w12",
+          "fr": "élargir",
+          "en": "to broaden, to widen",
+          "tip": "Like finir."
+        },
+        {
+          "id": "u69-l4-w13",
+          "fr": "envisager",
+          "en": "to consider, to contemplate",
+          "tip": "Like manger: nous envisageons."
+        },
+        {
+          "id": "u69-l4-w14",
+          "fr": "la perspective",
+          "en": "perspective, prospect",
+          "tip": "Dans cette perspective: with this in mind."
+        },
+        {
+          "id": "u69-l4-w15",
+          "fr": "préconiser",
+          "en": "to recommend, to advocate",
+          "tip": "Common in reports."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u69-l4-s1",
+          "fr": "En somme, le vélo a de nombreux avantages, mais il ne convient pas à tout le monde.",
+          "en": "In short, cycling has many advantages, but it does not suit everyone.",
+          "note": "u69-l4-n1"
+        },
+        {
+          "id": "u69-l4-s2",
+          "fr": "Pour toutes ces raisons, il apparaît que le télétravail doit rester un choix.",
+          "en": "For all these reasons, it appears that working from home should remain a choice.",
+          "note": "u69-l4-n1"
+        },
+        {
+          "id": "u69-l4-s3",
+          "fr": "On peut alors élargir la question : quelle ville voulons-nous pour demain ?",
+          "en": "We can then broaden the question: what kind of town do we want for tomorrow?",
+          "note": "u69-l4-n1"
+        },
+        {
+          "id": "u69-l4-s4",
+          "fr": "La conclusion récapitule les idées principales sans ajouter d'argument.",
+          "en": "The conclusion recaps the main ideas without adding any argument.",
+          "note": "u69-l4-n1"
+        },
+        {
+          "id": "u69-l4-s5",
+          "fr": "En définitive, les avantages sont plus nombreux que les inconvénients.",
+          "en": "Ultimately, the advantages outnumber the drawbacks.",
+          "note": "u69-l4-n2"
+        },
+        {
+          "id": "u69-l4-s6",
+          "fr": "En un mot, il faut voyager autrement.",
+          "en": "In a word, we need to travel differently.",
+          "note": "u69-l4-n2"
+        },
+        {
+          "id": "u69-l4-s7",
+          "fr": "En fin de compte, c'est aux habitants de décider.",
+          "en": "When all is said and done, it's up to the residents to decide.",
+          "note": "u69-l4-n2"
+        },
+        {
+          "id": "u69-l4-s8",
+          "fr": "Pour conclure, Noisette pose une question ouverte.",
+          "en": "To conclude, Noisette asks an open question.",
+          "note": "u69-l4-n2"
+        },
+        {
+          "id": "u69-l4-s9",
+          "fr": "Le rapport préconise une meilleure information des habitants.",
+          "en": "The report recommends better information for residents.",
+          "note": "u69-l4-n3"
+        },
+        {
+          "id": "u69-l4-s10",
+          "fr": "On pourrait envisager une navette gratuite le week-end.",
+          "en": "A free shuttle at weekends could be considered.",
+          "note": "u69-l4-n3"
+        },
+        {
+          "id": "u69-l4-s11",
+          "fr": "Dans cette perspective, il faudrait aussi demander l'avis des jeunes.",
+          "en": "With this in mind, young people's views should also be sought.",
+          "note": "u69-l4-n3"
+        },
+        {
+          "id": "u69-l4-s12",
+          "fr": "Plume a fait la synthèse de tous les avis dans son article.",
+          "en": "Plume pulled all the opinions together in her article."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u69-l4-g1",
+          "prompt": "En ___, le vélo a de nombreux avantages.",
+          "en": "In short, cycling has many advantages.",
+          "answer": "somme",
+          "options": [
+            "somme",
+            "sommes",
+            "résumer"
+          ],
+          "why": "u69-l4-n2"
+        },
+        {
+          "id": "u69-l4-g2",
+          "prompt": "Pour toutes ces raisons, il ___ que le télétravail doit rester un choix.",
+          "en": "For all these reasons, it appears that working from home should remain a choice.",
+          "answer": "apparaît",
+          "options": [
+            "apparaît",
+            "apparaisse",
+            "apparu"
+          ],
+          "why": "u69-l4-n1"
+        },
+        {
+          "id": "u69-l4-g3",
+          "prompt": "En un ___, il faut voyager autrement.",
+          "en": "In a word, we need to travel differently.",
+          "answer": "mot",
+          "options": [
+            "mot",
+            "mots",
+            "seul"
+          ],
+          "why": "u69-l4-n2"
+        },
+        {
+          "id": "u69-l4-g4",
+          "prompt": "En ___ de conclusion, Noisette pose une question.",
+          "en": "By way of conclusion, Noisette asks a question.",
+          "answer": "guise",
+          "options": [
+            "guise",
+            "guide",
+            "geste"
+          ],
+          "why": "u69-l4-n2"
+        },
+        {
+          "id": "u69-l4-g5",
+          "prompt": "En fin de ___, c'est aux habitants de décider.",
+          "en": "When all is said and done, it's up to the residents to decide.",
+          "answer": "compte",
+          "options": [
+            "compte",
+            "conte",
+            "comte"
+          ],
+          "why": "u69-l4-n2"
+        },
+        {
+          "id": "u69-l4-g6",
+          "prompt": "Le rapport ___ une meilleure information des habitants.",
+          "en": "The report recommends better information for residents.",
+          "answer": "préconise",
+          "options": [
+            "préconise",
+            "préconisent",
+            "préconiser"
+          ],
+          "why": "u69-l4-n3"
+        },
+        {
+          "id": "u69-l4-g7",
+          "prompt": "On pourrait ___ une navette gratuite le week-end.",
+          "en": "A free shuttle at weekends could be considered.",
+          "answer": "envisager",
+          "options": [
+            "envisager",
+            "envisagé",
+            "envisage"
+          ],
+          "why": "u69-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u69-l4-v1",
+          "kind": "timeline",
+          "title": "Inside a conclusion",
+          "caption": "Three moves, in this order. No new argument.",
+          "points": [
+            {
+              "label": "1",
+              "fr": "Récapituler : En somme, …",
+              "en": "Sum up the main points."
+            },
+            {
+              "label": "2",
+              "fr": "Répondre : Pour toutes ces raisons, il apparaît que …",
+              "en": "Answer the question asked in the introduction."
+            },
+            {
+              "label": "3",
+              "fr": "Élargir : On peut alors se demander si …",
+              "en": "Open up to a wider question."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u69-l5",
+      "title": "A model essay",
+      "goal": "I can follow a model argued essay, find its plan and its connectors, and talk about tourism.",
+      "notes": [
+        {
+          "id": "u69-l5-n1",
+          "title": "How the essay is built",
+          "body": "Noisette follows the plan: an introduction with a general fact (*De nos jours*), a challenge (*Or*), a question (*dans quelle mesure*) and a plan; a first part for tourism, a second part against; a conclusion that answers and opens up. Almost every paragraph starts with a connector.",
+          "examples": [
+            {
+              "fr": "Dans un premier temps, nous verrons ce que le tourisme apporte.",
+              "en": "First we will see what tourism brings."
+            },
+            {
+              "fr": "Toujours est-il que le surtourisme a de lourdes conséquences.",
+              "en": "The fact remains that overtourism has serious consequences."
+            },
+            {
+              "fr": "En somme, le tourisme est à la fois une chance et une menace.",
+              "en": "In short, tourism is both an opportunity and a threat."
+            }
+          ]
+        },
+        {
+          "id": "u69-l5-n2",
+          "title": "Words for tourism",
+          "body": "**Le tourisme de masse** is tourism on a huge scale; **le surtourisme** is when a place gets more visitors than it can take. **La haute saison** and **la basse saison** are the busy and quiet times of year. **Réguler les flux** means to control the flow of visitors.",
+          "examples": [
+            {
+              "fr": "En haute saison, les rues du centre sont saturées.",
+              "en": "In high season the streets in the centre are overcrowded."
+            },
+            {
+              "fr": "La ville veut réguler les flux de visiteurs.",
+              "en": "The town wants to control the flow of visitors."
+            },
+            {
+              "fr": "Les retombées économiques du tourisme aident toute la région.",
+              "en": "The economic benefits of tourism help the whole region."
+            }
+          ]
+        },
+        {
+          "id": "u69-l5-n3",
+          "title": "A nuanced answer",
+          "body": "The best essays rarely answer just *yes* or *no*. Noisette grants the benefits, shows the problems, then proposes a middle way: not to ban tourism but to **regulate** it. She uses **ne pas... mais** for her answer: *il ne faut pas l'interdire, mais le réguler*.",
+          "examples": [
+            {
+              "fr": "Il ne faut pas interdire le tourisme, mais le réguler.",
+              "en": "Tourism should not be banned but regulated."
+            },
+            {
+              "fr": "En définitive, la question n'est pas de voyager moins, mais de voyager mieux.",
+              "en": "Ultimately, the question is not to travel less but to travel better."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u69-l5-w1",
+          "fr": "le tourisme de masse",
+          "en": "mass tourism"
+        },
+        {
+          "id": "u69-l5-w2",
+          "fr": "le surtourisme",
+          "en": "overtourism",
+          "tip": "A recent word: sur- means over."
+        },
+        {
+          "id": "u69-l5-w3",
+          "fr": "l'afflux",
+          "en": "influx, rush",
+          "tip": "Masculine: un afflux de visiteurs."
+        },
+        {
+          "id": "u69-l5-w4",
+          "fr": "saturé(e)",
+          "en": "overcrowded, saturated",
+          "tip": "Des rues saturées, un réseau saturé."
+        },
+        {
+          "id": "u69-l5-w5",
+          "fr": "le flux",
+          "en": "flow",
+          "tip": "The x is silent: les flux de visiteurs."
+        },
+        {
+          "id": "u69-l5-w6",
+          "fr": "la haute saison",
+          "en": "high season, peak season"
+        },
+        {
+          "id": "u69-l5-w7",
+          "fr": "la basse saison",
+          "en": "low season, off-season"
+        },
+        {
+          "id": "u69-l5-w8",
+          "fr": "la taxe de séjour",
+          "en": "tourist tax",
+          "tip": "Paid per night at hotels and rentals in many French towns."
+        },
+        {
+          "id": "u69-l5-w9",
+          "fr": "le quota",
+          "en": "quota",
+          "tip": "Instaurer des quotas."
+        },
+        {
+          "id": "u69-l5-w10",
+          "fr": "la location saisonnière",
+          "en": "holiday rental"
+        },
+        {
+          "id": "u69-l5-w11",
+          "fr": "désengorger",
+          "en": "to relieve congestion in, to unblock",
+          "tip": "Like manger: nous désengorgeons. Désengorger le centre-ville."
+        },
+        {
+          "id": "u69-l5-w12",
+          "fr": "la manne",
+          "en": "godsend, windfall",
+          "tip": "Une manne pour l'économie."
+        },
+        {
+          "id": "u69-l5-w13",
+          "fr": "préserver",
+          "en": "to preserve, to protect"
+        },
+        {
+          "id": "u69-l5-w14",
+          "fr": "réguler",
+          "en": "to regulate, to control"
+        },
+        {
+          "id": "u69-l5-w15",
+          "fr": "l'authenticité",
+          "en": "authenticity",
+          "tip": "Feminine: perdre son authenticité."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u69-l5-s1",
+          "fr": "Dans un premier temps, nous verrons ce que le tourisme apporte.",
+          "en": "First we will see what tourism brings.",
+          "note": "u69-l5-n1"
+        },
+        {
+          "id": "u69-l5-s2",
+          "fr": "Toujours est-il que le surtourisme a de lourdes conséquences.",
+          "en": "The fact remains that overtourism has serious consequences.",
+          "note": "u69-l5-n1"
+        },
+        {
+          "id": "u69-l5-s3",
+          "fr": "En haute saison, les rues du centre sont saturées.",
+          "en": "In high season the streets in the centre are overcrowded.",
+          "note": "u69-l5-n2"
+        },
+        {
+          "id": "u69-l5-s4",
+          "fr": "La ville veut réguler les flux de visiteurs.",
+          "en": "The town wants to control the flow of visitors.",
+          "note": "u69-l5-n2"
+        },
+        {
+          "id": "u69-l5-s5",
+          "fr": "Les retombées économiques du tourisme aident toute la région.",
+          "en": "The economic benefits of tourism help the whole region.",
+          "note": "u69-l5-n2"
+        },
+        {
+          "id": "u69-l5-s6",
+          "fr": "Il ne faut pas interdire le tourisme, mais le réguler.",
+          "en": "Tourism should not be banned but regulated.",
+          "note": "u69-l5-n3"
+        },
+        {
+          "id": "u69-l5-s7",
+          "fr": "En définitive, la question n'est pas de voyager moins, mais de voyager mieux.",
+          "en": "Ultimately, the question is not to travel less but to travel better.",
+          "note": "u69-l5-n3"
+        },
+        {
+          "id": "u69-l5-s8",
+          "fr": "Le tourisme est une manne pour les hôtels et les restaurants.",
+          "en": "Tourism is a godsend for hotels and restaurants."
+        },
+        {
+          "id": "u69-l5-s9",
+          "fr": "Pour désengorger le centre, la ville encourage les visites en basse saison.",
+          "en": "To ease the crowding in the centre, the town encourages visits in the off-season.",
+          "note": "u69-l5-n2"
+        },
+        {
+          "id": "u69-l5-s10",
+          "fr": "Les locations saisonnières font monter le prix des logements.",
+          "en": "Holiday rentals push up the price of housing."
+        },
+        {
+          "id": "u69-l5-s11",
+          "fr": "Venir en basse saison permet d'éviter l'afflux de visiteurs.",
+          "en": "Coming in the off-season lets you avoid the rush of visitors."
+        },
+        {
+          "id": "u69-l5-s12",
+          "fr": "Certains villages ont perdu leur authenticité à force de s'adapter aux touristes.",
+          "en": "Some villages have lost their authenticity by adapting so much to tourists."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u69-l5-g1",
+          "prompt": "Le tourisme de ___ pose problème dans certaines villes.",
+          "en": "Mass tourism is a problem in some towns.",
+          "answer": "masse",
+          "options": [
+            "masse",
+            "masses",
+            "massif"
+          ],
+          "why": "u69-l5-n2"
+        },
+        {
+          "id": "u69-l5-g2",
+          "prompt": "En haute saison, les rues du centre sont ___.",
+          "en": "In high season the streets in the centre are overcrowded.",
+          "answer": "saturées",
+          "options": [
+            "saturées",
+            "saturés",
+            "saturer"
+          ],
+          "why": "u69-l5-n2"
+        },
+        {
+          "id": "u69-l5-g3",
+          "prompt": "La ville veut réguler les ___ de visiteurs.",
+          "en": "The town wants to control the flow of visitors.",
+          "answer": "flux",
+          "options": [
+            "flux",
+            "flus",
+            "fluxes"
+          ],
+          "why": "u69-l5-n2"
+        },
+        {
+          "id": "u69-l5-g4",
+          "prompt": "Les retombées économiques du tourisme ___ toute la région.",
+          "en": "The economic benefits of tourism help the whole region.",
+          "answer": "aident",
+          "options": [
+            "aident",
+            "aide",
+            "aidant"
+          ],
+          "why": "u69-l5-n2"
+        },
+        {
+          "id": "u69-l5-g5",
+          "prompt": "Il ne faut pas interdire le tourisme, ___ le réguler.",
+          "en": "Tourism should not be banned but regulated.",
+          "answer": "mais",
+          "options": [
+            "mais",
+            "or",
+            "donc"
+          ],
+          "why": "u69-l5-n3"
+        },
+        {
+          "id": "u69-l5-g6",
+          "prompt": "___ un premier temps, nous verrons ce que le tourisme apporte.",
+          "en": "First we will see what tourism brings.",
+          "answer": "Dans",
+          "options": [
+            "Dans",
+            "En",
+            "Au"
+          ],
+          "why": "u69-l5-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u69-l5-v1",
+          "kind": "table",
+          "title": "Noisette's plan",
+          "caption": "Each part opens with its connectors. Find them in the essay.",
+          "head": [
+            "part",
+            "what she does",
+            "connectors"
+          ],
+          "rows": [
+            [
+              "Introduction",
+              "a general fact, a challenge, the question, the plan",
+              "De nos jours, Or, dans quelle mesure, Dans un premier temps"
+            ],
+            [
+              "Part 1",
+              "what tourism brings",
+              "Il est indéniable que, Qui plus est, À titre d'exemple"
+            ],
+            [
+              "Part 2",
+              "the problems, and what some places do",
+              "Toujours est-il que, De surcroît, Enfin, C'est pourquoi"
+            ],
+            [
+              "Conclusion",
+              "sums up, answers, opens up",
+              "En somme, Pour toutes ces raisons, En définitive"
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u69-l5-r1",
+          "kind": "article",
+          "title": "Faut-il limiter le tourisme de masse ?",
+          "source": "Written for the course",
+          "intro": "Noisette is preparing for the DELF B2. Here is her essay on a classic subject, about 330 words. Find the introduction, the two parts and the conclusion, and spot the connectors.",
+          "lines": [
+            {
+              "fr": "De nos jours, voyager n'a jamais été aussi facile. La France, premier pays touristique du monde, reçoit chaque année près de cent millions de visiteurs étrangers.",
+              "en": "Nowadays, travelling has never been so easy. France, the most visited country in the world, receives nearly a hundred million foreign visitors every year."
+            },
+            {
+              "fr": "Or, dans certains lieux, les habitants n'en peuvent plus : rues saturées, loyers en hausse, boutiques de souvenirs à la place des boulangeries.",
+              "en": "Yet in some places the residents have had enough: overcrowded streets, rising rents, souvenir shops instead of bakeries."
+            },
+            {
+              "fr": "On peut donc se demander dans quelle mesure il convient de limiter le tourisme de masse. Dans un premier temps, nous verrons ce que le tourisme apporte ; dans un second temps, nous traiterons de ses effets négatifs.",
+              "en": "One may therefore wonder to what extent mass tourism should be limited. First we will see what tourism brings; then we will deal with its negative effects."
+            },
+            {
+              "fr": "Il est indéniable que le tourisme est une manne pour l'économie. Il crée des emplois, fait vivre les hôtels et les restaurants, et ses retombées profitent à toute une région.",
+              "en": "It is undeniable that tourism is a godsend for the economy. It creates jobs, keeps hotels and restaurants going, and its benefits reach a whole region."
+            },
+            {
+              "fr": "Qui plus est, il permet de préserver le patrimoine : sans les visiteurs, de nombreux châteaux et musées ne pourraient pas payer leur entretien. À titre d'exemple, le prix des billets finance souvent les travaux.",
+              "en": "What's more, it helps to preserve heritage: without visitors, many castles and museums could not pay for their upkeep. For example, ticket prices often pay for the repairs."
+            },
+            {
+              "fr": "Toujours est-il que le surtourisme a de lourdes conséquences. En haute saison, l'afflux de visiteurs nuit à la qualité de vie des habitants.",
+              "en": "The fact remains that overtourism has serious consequences. In high season, the rush of visitors harms the residents' quality of life."
+            },
+            {
+              "fr": "De surcroît, les locations saisonnières font monter le prix des logements, si bien que les jeunes ne peuvent plus se loger dans le centre de certaines villes.",
+              "en": "On top of that, holiday rentals push up housing prices, so that young people can no longer find a home in the centre of some towns."
+            },
+            {
+              "fr": "Enfin, à force de s'adapter aux visiteurs, certains lieux perdent leur authenticité.",
+              "en": "Finally, by adapting so much to visitors, some places lose their authenticity."
+            },
+            {
+              "fr": "C'est pourquoi plusieurs villes ont décidé de réguler les flux. Depuis 2024, Venise fait payer un droit d'entrée aux visiteurs d'un jour, certains jours de l'année. Près de Marseille, il faut réserver en été pour accéder à certaines calanques.",
+              "en": "That is why several cities have decided to control the flow of visitors. Since 2024, Venice has charged day visitors an entry fee on certain days of the year. Near Marseille, you have to book in summer to reach some of the calanques."
+            },
+            {
+              "fr": "En somme, le tourisme est à la fois une chance et une menace. Pour toutes ces raisons, il apparaît qu'il ne faut pas l'interdire, mais le réguler : des quotas sur les sites les plus fragiles, une taxe de séjour plus chère, des visites encouragées en basse saison.",
+              "en": "In short, tourism is both an opportunity and a threat. For all these reasons, it appears that it should not be banned but regulated: quotas at the most fragile sites, a higher tourist tax, visits encouraged in the off-season."
+            },
+            {
+              "fr": "En définitive, la question n'est pas de voyager moins, mais de voyager mieux. Le tourisme de demain sera-t-il plus lent et plus respectueux ?",
+              "en": "Ultimately, the question is not to travel less but to travel better. Will tomorrow's tourism be slower and more respectful?"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What problem does Noisette raise in the introduction?",
+              "options": [
+                "Some places are overwhelmed by visitors",
+                "Tourism is falling in France",
+                "Hotels are too expensive for tourists"
+              ],
+              "answer": "Some places are overwhelmed by visitors"
+            },
+            {
+              "q": "Which argument does she give in favour of tourism?",
+              "options": [
+                "It helps pay for the upkeep of heritage sites",
+                "It lowers housing prices",
+                "It protects authenticity"
+              ],
+              "answer": "It helps pay for the upkeep of heritage sites"
+            },
+            {
+              "q": "What has Venice done since 2024?",
+              "options": [
+                "It charges day visitors an entry fee on certain days",
+                "It closes its museums in summer",
+                "It has banned holiday rentals"
+              ],
+              "answer": "It charges day visitors an entry fee on certain days"
+            },
+            {
+              "q": "What is Noisette's final position?",
+              "options": [
+                "Tourism should be regulated, not banned",
+                "Tourism should be banned at fragile sites",
+                "Nothing should change"
+              ],
+              "answer": "Tourism should be regulated, not banned"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

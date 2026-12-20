@@ -18,9 +18,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **B2** (Stage 6)
 
-- [ ] Unit 68: Concession
-- [ ] Unit 69: Building an argument
-- [ ] Unit 70: Registers
 - [ ] Unit 71: Idioms I
 - [ ] Unit 72: Environment
 - [ ] Unit 73: Work and economy
@@ -100,6 +97,9 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 70: Registers — formal/standard/familiar, tu or vous, dropping ne; one story three ways
+- [x] Unit 69: Building an argument — introducing, adding, opposing, concluding; model essay
+- [x] Unit 68: Concession — bien que, avoir beau, malgré, tout en; Hugo's Demain, dès l'aube
 - [x] Unit 67: Conditions — au cas où, à condition que, pourvu que, insurance; renting a flat
 - [x] Unit 66: Nouns from verbs — nominalisation, headlines, notes, reports; front page
 - [x] Unit 65: Present participle — forms, fatiguant/fatigant, ayant fini; job ads

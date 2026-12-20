@@ -1,0 +1,1965 @@
+{
+  "id": "u70",
+  "number": 70,
+  "title": "Registers",
+  "summary": "Speak and write in the right register: formal, standard and familiar words, tu or vous at work, dropping ne in speech, texts and emails. Then hear Hugo tell the same bad news three ways.",
+  "canDo": [
+    "I can tell formal, standard and familiar French apart, and swap common words between them.",
+    "I can choose between tu and vous at work, and suggest switching to tu.",
+    "I can drop ne and use everyday phrases in relaxed speech, and keep ne in writing.",
+    "I can write the same message as a text, a work email and a formal letter."
+  ],
+  "lessons": [
+    {
+      "id": "u70-l1",
+      "title": "Formal, standard, familiar",
+      "goal": "I can tell the three registers apart and swap common words between them.",
+      "notes": [
+        {
+          "id": "u70-l1-n1",
+          "title": "Three registers",
+          "body": "French changes a lot with the situation. The **registre soutenu** (formal) is for official letters, speeches and literature. The **registre courant** (standard) is for most writing and polite conversation. The **registre familier** (familiar) is for friends and family. **L'argot** is slang, the private language of a group.",
+          "examples": [
+            {
+              "fr": "Je ne dispose pas de la somme nécessaire.",
+              "en": "I do not have the necessary sum. (formal)"
+            },
+            {
+              "fr": "Je n'ai pas assez d'argent.",
+              "en": "I don't have enough money. (standard)"
+            },
+            {
+              "fr": "J'ai pas assez de fric.",
+              "en": "I haven't got enough cash. (familiar)"
+            }
+          ]
+        },
+        {
+          "id": "u70-l1-n2",
+          "title": "Same thing, different words",
+          "body": "Many everyday words have a familiar twin: *une voiture → une bagnole, un livre → un bouquin, le travail → le boulot, travailler → bosser, manger → bouffer, les vêtements → les fringues, un homme → un mec*. At the other end, formal French has its own words: *un livre → un ouvrage, un mari → un époux, habiter → demeurer*. Keep the familiar words for friends.",
+          "examples": [
+            {
+              "fr": "Il a acheté une nouvelle bagnole.",
+              "en": "He's bought a new car."
+            },
+            {
+              "fr": "Je bosse tout le week-end, j'ai trop de boulot.",
+              "en": "I'm working all weekend, I've got too much work."
+            },
+            {
+              "fr": "L'auteur a écrit trois ouvrages sur l'histoire de la ville.",
+              "en": "The author has written three books on the history of the town."
+            }
+          ]
+        },
+        {
+          "id": "u70-l1-n3",
+          "title": "Verlan",
+          "body": "**Le verlan** turns words back to front: *l'envers → verlan*. A few verlan words are now common in familiar speech: **une meuf** (femme, woman), **ouf** (fou, crazy), **relou** (lourd, annoying). Understand them, but don't use them in an exam or at work.",
+          "examples": [
+            {
+              "fr": "C'est ouf ! = C'est fou !",
+              "en": "That's crazy!"
+            },
+            {
+              "fr": "Il est relou, ce mec. = Il est pénible, cet homme.",
+              "en": "That guy's a pain."
+            },
+            {
+              "fr": "Le mot verlan vient de « l'envers », dit à l'envers.",
+              "en": "The word verlan comes from « l'envers » (the reverse), said back to front."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u70-l1-w1",
+          "fr": "le registre",
+          "en": "register (level of language)",
+          "tip": "Le registre familier, le registre soutenu."
+        },
+        {
+          "id": "u70-l1-w2",
+          "fr": "soutenu(e)",
+          "en": "formal (of language)",
+          "tip": "Literally sustained: la langue soutenue."
+        },
+        {
+          "id": "u70-l1-w3",
+          "fr": "familier / familière",
+          "en": "familiar, informal",
+          "tip": "Also known, familiar: un visage familier."
+        },
+        {
+          "id": "u70-l1-w4",
+          "fr": "l'argot",
+          "en": "slang",
+          "tip": "Masculine. The t is silent."
+        },
+        {
+          "id": "u70-l1-w5",
+          "fr": "le verlan",
+          "en": "back slang",
+          "tip": "Verlan is l'envers said backwards."
+        },
+        {
+          "id": "u70-l1-w6",
+          "fr": "le bouquin",
+          "en": "book (familiar)",
+          "tip": "Standard: un livre."
+        },
+        {
+          "id": "u70-l1-w7",
+          "fr": "l'ouvrage",
+          "en": "book, piece of work (formal)",
+          "tip": "Masculine: un ouvrage de référence."
+        },
+        {
+          "id": "u70-l1-w8",
+          "fr": "la bagnole",
+          "en": "car (familiar)",
+          "tip": "Standard: une voiture."
+        },
+        {
+          "id": "u70-l1-w9",
+          "fr": "le fric",
+          "en": "money, cash (familiar)",
+          "tip": "Standard: l'argent."
+        },
+        {
+          "id": "u70-l1-w10",
+          "fr": "bouffer",
+          "en": "to eat (familiar)",
+          "tip": "Standard: manger. Not at a formal dinner!"
+        },
+        {
+          "id": "u70-l1-w11",
+          "fr": "les fringues",
+          "en": "clothes (familiar)",
+          "tip": "Feminine plural. Standard: les vêtements."
+        },
+        {
+          "id": "u70-l1-w12",
+          "fr": "le mec",
+          "en": "guy, bloke (familiar)",
+          "tip": "Standard: un homme, un garçon."
+        },
+        {
+          "id": "u70-l1-w13",
+          "fr": "bosser",
+          "en": "to work (familiar)",
+          "tip": "Standard: travailler."
+        },
+        {
+          "id": "u70-l1-w14",
+          "fr": "le boulot",
+          "en": "job, work (familiar)",
+          "tip": "Standard: le travail. Métro, boulot, dodo: the daily grind."
+        },
+        {
+          "id": "u70-l1-w15",
+          "fr": "l'époux / l'épouse",
+          "en": "spouse, husband / wife (formal)",
+          "tip": "Standard: le mari, la femme."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u70-l1-s1",
+          "fr": "Je ne dispose pas de la somme nécessaire.",
+          "en": "I do not have the necessary sum.",
+          "note": "u70-l1-n1"
+        },
+        {
+          "id": "u70-l1-s2",
+          "fr": "J'ai pas assez de fric pour partir en vacances.",
+          "en": "I haven't got enough cash to go on holiday.",
+          "note": "u70-l1-n1"
+        },
+        {
+          "id": "u70-l1-s3",
+          "fr": "Dans une lettre officielle, on utilise le registre soutenu.",
+          "en": "In an official letter, you use the formal register.",
+          "note": "u70-l1-n1"
+        },
+        {
+          "id": "u70-l1-s4",
+          "fr": "Il a acheté une nouvelle bagnole.",
+          "en": "He's bought a new car.",
+          "note": "u70-l1-n2"
+        },
+        {
+          "id": "u70-l1-s5",
+          "fr": "Je bosse tout le week-end, j'ai trop de boulot.",
+          "en": "I'm working all weekend, I've got too much work.",
+          "note": "u70-l1-n2"
+        },
+        {
+          "id": "u70-l1-s6",
+          "fr": "L'auteur a écrit trois ouvrages sur l'histoire de la ville.",
+          "en": "The author has written three books on the history of the town.",
+          "note": "u70-l1-n2"
+        },
+        {
+          "id": "u70-l1-s7",
+          "fr": "Tu me prêtes ton bouquin ? Je te le rends demain.",
+          "en": "Will you lend me your book? I'll give it back tomorrow.",
+          "note": "u70-l1-n2"
+        },
+        {
+          "id": "u70-l1-s8",
+          "fr": "On va bouffer chez Basile ?",
+          "en": "Shall we grab a bite at Basile's?",
+          "note": "u70-l1-n2"
+        },
+        {
+          "id": "u70-l1-s9",
+          "fr": "Elle dépense tout son argent en fringues.",
+          "en": "She spends all her money on clothes.",
+          "note": "u70-l1-n2"
+        },
+        {
+          "id": "u70-l1-s10",
+          "fr": "Monsieur Martin et son épouse ont le plaisir de vous inviter à dîner.",
+          "en": "Mr Martin and his wife are pleased to invite you to dinner.",
+          "note": "u70-l1-n2"
+        },
+        {
+          "id": "u70-l1-s11",
+          "fr": "C'est un mec sympa, mais il parle trop.",
+          "en": "He's a nice guy, but he talks too much.",
+          "note": "u70-l1-n2"
+        },
+        {
+          "id": "u70-l1-s12",
+          "fr": "L'argot et le verlan changent d'une génération à l'autre.",
+          "en": "Slang and back slang change from one generation to the next.",
+          "note": "u70-l1-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u70-l1-g1",
+          "prompt": "Dans une lettre officielle, on utilise le registre ___.",
+          "en": "In an official letter, you use the formal register.",
+          "answer": "soutenu",
+          "options": [
+            "soutenu",
+            "soutenue",
+            "soutenir"
+          ],
+          "why": "u70-l1-n1"
+        },
+        {
+          "id": "u70-l1-g2",
+          "prompt": "J'ai pas assez de ___ pour partir en vacances.",
+          "en": "I haven't got enough cash to go on holiday.",
+          "answer": "fric",
+          "options": [
+            "fric",
+            "frique",
+            "frics"
+          ],
+          "why": "u70-l1-n1"
+        },
+        {
+          "id": "u70-l1-g3",
+          "prompt": "Je ___ tout le week-end, j'ai trop de boulot.",
+          "en": "I'm working all weekend, I've got too much work.",
+          "answer": "bosse",
+          "options": [
+            "bosse",
+            "bosses",
+            "bosser"
+          ],
+          "why": "u70-l1-n2"
+        },
+        {
+          "id": "u70-l1-g4",
+          "prompt": "Elle dépense tout son argent en ___.",
+          "en": "She spends all her money on clothes.",
+          "answer": "fringues",
+          "options": [
+            "fringues",
+            "fringuée",
+            "fringuer"
+          ],
+          "why": "u70-l1-n2"
+        },
+        {
+          "id": "u70-l1-g5",
+          "prompt": "Monsieur Martin et son ___ ont le plaisir de vous inviter à dîner.",
+          "en": "Mr Martin and his wife are pleased to invite you to dinner.",
+          "answer": "épouse",
+          "options": [
+            "épouse",
+            "épousé",
+            "épouser"
+          ],
+          "why": "u70-l1-n2"
+        },
+        {
+          "id": "u70-l1-g6",
+          "prompt": "C'est un ___ sympa, mais il parle trop.",
+          "en": "He's a nice guy, but he talks too much.",
+          "answer": "mec",
+          "options": [
+            "mec",
+            "meuf",
+            "mecs"
+          ],
+          "why": "u70-l1-n2"
+        },
+        {
+          "id": "u70-l1-g7",
+          "prompt": "Le verlan met les mots à ___.",
+          "en": "Back slang turns words back to front.",
+          "answer": "l'envers",
+          "options": [
+            "l'envers",
+            "envers",
+            "l'enver"
+          ],
+          "why": "u70-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u70-l1-v1",
+          "kind": "scale",
+          "title": "One sentence, four registers",
+          "caption": "The same idea, from the most formal to slang.",
+          "from": "formal (soutenu)",
+          "to": "slang (argot)",
+          "items": [
+            {
+              "fr": "Je ne dispose pas de la somme nécessaire.",
+              "en": "formal: I do not have the necessary sum."
+            },
+            {
+              "fr": "Je n'ai pas assez d'argent.",
+              "en": "standard: I don't have enough money."
+            },
+            {
+              "fr": "J'ai pas assez de fric.",
+              "en": "familiar: I haven't got enough cash."
+            },
+            {
+              "fr": "J'ai pas une thune.",
+              "en": "slang: I'm broke."
+            }
+          ]
+        },
+        {
+          "id": "u70-l1-v2",
+          "kind": "table",
+          "title": "Word twins",
+          "caption": "Standard is always safe. Formal for letters, familiar for friends.",
+          "head": [
+            "formal",
+            "standard",
+            "familiar"
+          ],
+          "rows": [
+            [
+              "un ouvrage",
+              "un livre",
+              "un bouquin"
+            ],
+            [
+              "un véhicule",
+              "une voiture",
+              "une bagnole"
+            ],
+            [
+              "un emploi",
+              "un travail",
+              "un boulot"
+            ],
+            [
+              "une tenue",
+              "des vêtements",
+              "des fringues"
+            ],
+            [
+              "un individu",
+              "un homme",
+              "un mec"
+            ],
+            [
+              "se restaurer",
+              "manger",
+              "bouffer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u70-l2",
+      "title": "Tu or vous",
+      "goal": "I can choose between tu and vous, at work and elsewhere, and suggest switching to tu.",
+      "notes": [
+        {
+          "id": "u70-l2-n1",
+          "title": "Tu or vous?",
+          "body": "**Tutoyer** someone is to call them *tu*; **vouvoyer** is to call them *vous*. Use *vous* with people you don't know, with older people and with anyone above you at work. Use *tu* with friends, family, children and, often, colleagues your age. When in doubt, start with *vous*.",
+          "examples": [
+            {
+              "fr": "Au début, je vouvoie toujours les gens que je ne connais pas.",
+              "en": "At first, I always say vous to people I don't know."
+            },
+            {
+              "fr": "Entre collègues du même âge, on se tutoie souvent d'emblée.",
+              "en": "Colleagues of the same age often say tu to each other straight away."
+            },
+            {
+              "fr": "Dans une start-up, tout le monde se tutoie, même le patron.",
+              "en": "In a start-up, everyone says tu, even the boss."
+            }
+          ]
+        },
+        {
+          "id": "u70-l2-n2",
+          "title": "Who suggests tu?",
+          "body": "Switching from *vous* to *tu* is a small event. Usually the older person, or the one higher in **la hiérarchie**, suggests it: *On peut se tutoyer ?* or *Tu peux me tutoyer.* Saying *tu* too soon can sound **déplacé** (out of place); going back to *vous* afterwards sounds cold.",
+          "examples": [
+            {
+              "fr": "Ma supérieure hiérarchique m'a proposé de la tutoyer.",
+              "en": "My manager suggested I call her tu."
+            },
+            {
+              "fr": "On peut se tutoyer, non ?",
+              "en": "Shall we say tu?"
+            },
+            {
+              "fr": "Tutoyer un client, ce serait déplacé.",
+              "en": "Saying tu to a customer would be out of place."
+            }
+          ]
+        },
+        {
+          "id": "u70-l2-n3",
+          "title": "Politeness at work",
+          "body": "**L'usage** (the custom) changes from one workplace to another. In a bank or a law firm, *le vouvoiement* is the rule; in a small company, *le tutoiement* is common. *Vous* is not coldness: it is a mark of **respect** and **politesse**.",
+          "examples": [
+            {
+              "fr": "Dans cette entreprise, l'usage veut qu'on se vouvoie.",
+              "en": "In this company, the custom is to say vous to each other."
+            },
+            {
+              "fr": "Le vouvoiement est une marque de respect, pas de distance.",
+              "en": "Saying vous is a mark of respect, not of distance."
+            },
+            {
+              "fr": "Il a tutoyé tout le monde spontanément, et ça n'a gêné personne.",
+              "en": "He said tu to everyone without thinking, and it didn't bother anybody."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u70-l2-w1",
+          "fr": "tutoyer",
+          "en": "to call someone tu",
+          "tip": "Like envoyer: je tutoie, nous tutoyons."
+        },
+        {
+          "id": "u70-l2-w2",
+          "fr": "vouvoyer",
+          "en": "to call someone vous",
+          "tip": "Je vouvoie, nous vouvoyons."
+        },
+        {
+          "id": "u70-l2-w3",
+          "fr": "se tutoyer",
+          "en": "to call each other tu",
+          "tip": "On peut se tutoyer ?"
+        },
+        {
+          "id": "u70-l2-w4",
+          "fr": "le tutoiement",
+          "en": "saying tu"
+        },
+        {
+          "id": "u70-l2-w5",
+          "fr": "le vouvoiement",
+          "en": "saying vous"
+        },
+        {
+          "id": "u70-l2-w6",
+          "fr": "la hiérarchie",
+          "en": "hierarchy, chain of command",
+          "tip": "The h is aspirated: la hiérarchie."
+        },
+        {
+          "id": "u70-l2-w7",
+          "fr": "le supérieur hiérarchique / la supérieure hiérarchique",
+          "en": "line manager, boss",
+          "tip": "In offices people also say le N+1."
+        },
+        {
+          "id": "u70-l2-w8",
+          "fr": "la familiarité",
+          "en": "familiarity, overfamiliarity",
+          "tip": "Trop de familiarité."
+        },
+        {
+          "id": "u70-l2-w9",
+          "fr": "déplacé(e)",
+          "en": "out of place, inappropriate",
+          "tip": "Une remarque déplacée."
+        },
+        {
+          "id": "u70-l2-w10",
+          "fr": "la politesse",
+          "en": "politeness",
+          "tip": "Par politesse: out of politeness."
+        },
+        {
+          "id": "u70-l2-w11",
+          "fr": "le respect",
+          "en": "respect",
+          "tip": "Une marque de respect. The ct is silent."
+        },
+        {
+          "id": "u70-l2-w12",
+          "fr": "l'usage",
+          "en": "custom, usage",
+          "tip": "Masculine. L'usage veut que + subjunctive."
+        },
+        {
+          "id": "u70-l2-w13",
+          "fr": "d'emblée",
+          "en": "straight away, from the outset",
+          "tip": "On s'est tutoyés d'emblée."
+        },
+        {
+          "id": "u70-l2-w14",
+          "fr": "spontanément",
+          "en": "spontaneously, without thinking"
+        },
+        {
+          "id": "u70-l2-w15",
+          "fr": "l'open space",
+          "en": "open-plan office",
+          "tip": "Masculine, borrowed from English."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u70-l2-s1",
+          "fr": "Au début, je vouvoie toujours les gens que je ne connais pas.",
+          "en": "At first, I always say vous to people I don't know.",
+          "note": "u70-l2-n1"
+        },
+        {
+          "id": "u70-l2-s2",
+          "fr": "Entre collègues du même âge, on se tutoie souvent d'emblée.",
+          "en": "Colleagues of the same age often say tu to each other straight away.",
+          "note": "u70-l2-n1"
+        },
+        {
+          "id": "u70-l2-s3",
+          "fr": "Dans l'open space, tout le monde se tutoie, même le patron.",
+          "en": "In the open-plan office, everyone says tu, even the boss.",
+          "note": "u70-l2-n1"
+        },
+        {
+          "id": "u70-l2-s4",
+          "fr": "Ma supérieure hiérarchique m'a proposé de la tutoyer.",
+          "en": "My manager suggested I call her tu.",
+          "note": "u70-l2-n2"
+        },
+        {
+          "id": "u70-l2-s5",
+          "fr": "On peut se tutoyer, non ?",
+          "en": "Shall we say tu?",
+          "note": "u70-l2-n2"
+        },
+        {
+          "id": "u70-l2-s6",
+          "fr": "Tutoyer un client, ce serait déplacé.",
+          "en": "Saying tu to a customer would be out of place.",
+          "note": "u70-l2-n2"
+        },
+        {
+          "id": "u70-l2-s7",
+          "fr": "Revenir au vouvoiement après le tutoiement, c'est très froid.",
+          "en": "Going back to vous after tu feels very cold.",
+          "note": "u70-l2-n2"
+        },
+        {
+          "id": "u70-l2-s8",
+          "fr": "Dans cette entreprise, l'usage veut qu'on se vouvoie.",
+          "en": "In this company, the custom is to say vous to each other.",
+          "note": "u70-l2-n3"
+        },
+        {
+          "id": "u70-l2-s9",
+          "fr": "Le vouvoiement est une marque de respect, pas de distance.",
+          "en": "Saying vous is a mark of respect, not of distance.",
+          "note": "u70-l2-n3"
+        },
+        {
+          "id": "u70-l2-s10",
+          "fr": "Il a tutoyé tout le monde spontanément, et ça n'a gêné personne.",
+          "en": "He said tu to everyone without thinking, and it didn't bother anybody.",
+          "note": "u70-l2-n3"
+        },
+        {
+          "id": "u70-l2-s11",
+          "fr": "Par politesse, Hugo vouvoie sa vieille voisine.",
+          "en": "Out of politeness, Hugo says vous to his elderly neighbour.",
+          "note": "u70-l2-n3"
+        },
+        {
+          "id": "u70-l2-s12",
+          "fr": "Dans une petite entreprise, la hiérarchie est souvent moins visible.",
+          "en": "In a small company, the chain of command is often less visible."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u70-l2-g1",
+          "prompt": "Je ___ toujours les gens que je ne connais pas.",
+          "en": "I always say vous to people I don't know.",
+          "answer": "vouvoie",
+          "options": [
+            "vouvoie",
+            "vouvoye",
+            "vouvoies"
+          ],
+          "why": "u70-l2-n1"
+        },
+        {
+          "id": "u70-l2-g2",
+          "prompt": "Entre collègues du même âge, on se ___ souvent.",
+          "en": "Colleagues of the same age often say tu to each other.",
+          "answer": "tutoie",
+          "options": [
+            "tutoie",
+            "tutoyons",
+            "tutoient"
+          ],
+          "why": "u70-l2-n1"
+        },
+        {
+          "id": "u70-l2-g3",
+          "prompt": "Ma supérieure m'a proposé de la ___.",
+          "en": "My manager suggested I call her tu.",
+          "answer": "tutoyer",
+          "options": [
+            "tutoyer",
+            "tutoie",
+            "tutoyé"
+          ],
+          "why": "u70-l2-n2"
+        },
+        {
+          "id": "u70-l2-g4",
+          "prompt": "Tutoyer un client, ce serait ___.",
+          "en": "Saying tu to a customer would be out of place.",
+          "answer": "déplacé",
+          "options": [
+            "déplacé",
+            "déplacer",
+            "déplacement"
+          ],
+          "why": "u70-l2-n2"
+        },
+        {
+          "id": "u70-l2-g5",
+          "prompt": "Attention à la ___ : ne tutoyez pas votre directeur le premier jour.",
+          "en": "Beware of overfamiliarity: don't say tu to your director on day one.",
+          "answer": "familiarité",
+          "options": [
+            "familiarité",
+            "familier",
+            "familière"
+          ],
+          "why": "u70-l2-n2"
+        },
+        {
+          "id": "u70-l2-g6",
+          "prompt": "Dans cette entreprise, l'usage veut qu'on se ___.",
+          "en": "In this company, the custom is to say vous to each other.",
+          "answer": "vouvoie",
+          "options": [
+            "vouvoie",
+            "vouvoyer",
+            "vouvoyait"
+          ],
+          "why": "u70-l2-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u70-l2-v1",
+          "kind": "table",
+          "title": "Tu or vous?",
+          "caption": "When in doubt, say vous and let the other person suggest tu.",
+          "head": [
+            "who",
+            "tu or vous?"
+          ],
+          "rows": [
+            [
+              "a friend, a child, your family",
+              "tu"
+            ],
+            [
+              "someone you don't know, a shop assistant",
+              "vous"
+            ],
+            [
+              "an older neighbour",
+              "vous, until they suggest tu"
+            ],
+            [
+              "a colleague your age",
+              "often tu"
+            ],
+            [
+              "your boss, a client",
+              "vous, unless they suggest tu"
+            ],
+            [
+              "a start-up team",
+              "usually tu, even with the boss"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u70-l3",
+      "title": "Dropping ne",
+      "goal": "I can understand and use relaxed spoken French without ne, and keep ne in writing.",
+      "notes": [
+        {
+          "id": "u70-l3-n1",
+          "title": "Ne disappears in speech",
+          "body": "In everyday speech the **ne** of a negative often disappears; **pas, plus, jamais, rien, personne** stay and carry the meaning: *Je sais pas. C'est pas grave. Il y a personne.* In writing, and in any formal situation, always keep **ne**: *Je ne sais pas.*",
+          "examples": [
+            {
+              "fr": "Je sais pas où il est. = Je ne sais pas où il est.",
+              "en": "I don't know where he is."
+            },
+            {
+              "fr": "C'est pas la peine de venir. = Ce n'est pas la peine de venir.",
+              "en": "There's no point coming."
+            },
+            {
+              "fr": "On a jamais vu ça ! = On n'a jamais vu ça !",
+              "en": "We've never seen anything like it!"
+            }
+          ]
+        },
+        {
+          "id": "u70-l3-n2",
+          "title": "Other spoken habits",
+          "body": "Speech has other shortcuts too. **On** replaces *nous*: *on part*. Questions use only the voice: *Tu viens ?* rather than *Viens-tu ?* **Ça** replaces *cela*. And some phrases have dropped *ne* for good: **pas de souci, pas question, t'en fais pas**.",
+          "examples": [
+            {
+              "fr": "On part à quelle heure ? = À quelle heure partons-nous ?",
+              "en": "What time are we leaving?"
+            },
+            {
+              "fr": "Tu viens ce soir ? = Viens-tu ce soir ?",
+              "en": "Are you coming tonight?"
+            },
+            {
+              "fr": "Ça te dit, un ciné samedi ?",
+              "en": "Fancy a film on Saturday?"
+            }
+          ]
+        },
+        {
+          "id": "u70-l3-n3",
+          "title": "Everyday phrases",
+          "body": "These phrases belong to relaxed speech. **Pas de souci** (no problem), **pas question** (no way), **sans blague ?** (no kidding?), **n'importe quoi !** (nonsense!), **faire gaffe** (to watch out), **en avoir marre** and the stronger **en avoir plein le dos** (to be fed up). **Vachement** means *really, very*.",
+          "examples": [
+            {
+              "fr": "Fais gaffe, la route est glissante.",
+              "en": "Watch out, the road is slippery."
+            },
+            {
+              "fr": "J'en ai marre de ce temps !",
+              "en": "I'm fed up with this weather!"
+            },
+            {
+              "fr": "Ce film est vachement bien, mais la fin est pas terrible.",
+              "en": "This film is really good, but the ending isn't great."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u70-l3-w1",
+          "fr": "pas de souci",
+          "en": "no problem (familiar)",
+          "tip": "A very common reply: Pas de souci !"
+        },
+        {
+          "id": "u70-l3-w2",
+          "fr": "sans blague",
+          "en": "no kidding, really?",
+          "tip": "Sans blague ? Tu as gagné ?"
+        },
+        {
+          "id": "u70-l3-w3",
+          "fr": "n'importe quoi",
+          "en": "nonsense; anything",
+          "tip": "Tu dis n'importe quoi !"
+        },
+        {
+          "id": "u70-l3-w4",
+          "fr": "pas question",
+          "en": "no way, out of the question",
+          "tip": "Pas question que tu partes ! (+ subjunctive)"
+        },
+        {
+          "id": "u70-l3-w5",
+          "fr": "pas terrible",
+          "en": "not great",
+          "tip": "Le film était pas terrible: it was nothing special."
+        },
+        {
+          "id": "u70-l3-w6",
+          "fr": "c'est pas la peine",
+          "en": "there's no point",
+          "tip": "Written: ce n'est pas la peine."
+        },
+        {
+          "id": "u70-l3-w7",
+          "fr": "vachement",
+          "en": "really, very (familiar)",
+          "tip": "From la vache, but nothing to do with cows here."
+        },
+        {
+          "id": "u70-l3-w8",
+          "fr": "le truc",
+          "en": "thing, thingy",
+          "tip": "C'est quoi, ce truc ?"
+        },
+        {
+          "id": "u70-l3-w9",
+          "fr": "le machin",
+          "en": "thingamajig, whatsit",
+          "tip": "When the right word won't come."
+        },
+        {
+          "id": "u70-l3-w10",
+          "fr": "faire gaffe",
+          "en": "to watch out (familiar)",
+          "tip": "Standard: faire attention."
+        },
+        {
+          "id": "u70-l3-w11",
+          "fr": "flipper",
+          "en": "to freak out, to panic (familiar)",
+          "tip": "J'ai flippé avant l'examen."
+        },
+        {
+          "id": "u70-l3-w12",
+          "fr": "en avoir marre",
+          "en": "to be fed up",
+          "tip": "J'en ai marre !"
+        },
+        {
+          "id": "u70-l3-w13",
+          "fr": "en avoir plein le dos",
+          "en": "to be sick and tired",
+          "tip": "Stronger than en avoir marre."
+        },
+        {
+          "id": "u70-l3-w14",
+          "fr": "j'en sais rien",
+          "en": "I've no idea",
+          "tip": "Written: je n'en sais rien."
+        },
+        {
+          "id": "u70-l3-w15",
+          "fr": "t'en fais pas",
+          "en": "don't worry",
+          "tip": "Written: ne t'en fais pas."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u70-l3-s1",
+          "fr": "Je sais pas où il est.",
+          "en": "I don't know where he is.",
+          "note": "u70-l3-n1"
+        },
+        {
+          "id": "u70-l3-s2",
+          "fr": "C'est pas la peine de venir, on a fini.",
+          "en": "There's no point coming, we're done.",
+          "note": "u70-l3-n1"
+        },
+        {
+          "id": "u70-l3-s3",
+          "fr": "On a jamais vu ça !",
+          "en": "We've never seen anything like it!",
+          "note": "u70-l3-n1"
+        },
+        {
+          "id": "u70-l3-s4",
+          "fr": "Il y a personne à la boulangerie ce matin.",
+          "en": "There's nobody at the bakery this morning.",
+          "note": "u70-l3-n1"
+        },
+        {
+          "id": "u70-l3-s5",
+          "fr": "Tu viens ce soir ?",
+          "en": "Are you coming tonight?",
+          "note": "u70-l3-n2"
+        },
+        {
+          "id": "u70-l3-s6",
+          "fr": "Où est Minou ? J'en sais rien, il est sorti.",
+          "en": "Where's Minou? No idea, he's gone out.",
+          "note": "u70-l3-n2"
+        },
+        {
+          "id": "u70-l3-s7",
+          "fr": "Pas de souci, je m'en occupe.",
+          "en": "No problem, I'll take care of it.",
+          "note": "u70-l3-n2"
+        },
+        {
+          "id": "u70-l3-s8",
+          "fr": "T'en fais pas, ça va aller.",
+          "en": "Don't worry, it'll be fine.",
+          "note": "u70-l3-n2"
+        },
+        {
+          "id": "u70-l3-s9",
+          "fr": "Fais gaffe, la route est glissante.",
+          "en": "Watch out, the road is slippery.",
+          "note": "u70-l3-n3"
+        },
+        {
+          "id": "u70-l3-s10",
+          "fr": "J'en ai marre de ce temps !",
+          "en": "I'm fed up with this weather!",
+          "note": "u70-l3-n3"
+        },
+        {
+          "id": "u70-l3-s11",
+          "fr": "Ce film est vachement bien, mais la fin est pas terrible.",
+          "en": "This film is really good, but the ending isn't great.",
+          "note": "u70-l3-n3"
+        },
+        {
+          "id": "u70-l3-s12",
+          "fr": "Passe-moi le machin, là, pour ouvrir les bouteilles.",
+          "en": "Pass me the whatsit there, for opening the bottles.",
+          "note": "u70-l3-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u70-l3-g1",
+          "prompt": "Je sais ___ où il est.",
+          "en": "I don't know where he is. (spoken)",
+          "answer": "pas",
+          "options": [
+            "pas",
+            "ne",
+            "non"
+          ],
+          "why": "u70-l3-n1"
+        },
+        {
+          "id": "u70-l3-g2",
+          "prompt": "Dans une lettre, on écrit : je ___ sais pas.",
+          "en": "In a letter you write: I don't know.",
+          "answer": "ne",
+          "options": [
+            "ne",
+            "n'",
+            "pas"
+          ],
+          "why": "u70-l3-n1"
+        },
+        {
+          "id": "u70-l3-g3",
+          "prompt": "Tu dis n'importe ___ !",
+          "en": "You're talking nonsense!",
+          "answer": "quoi",
+          "options": [
+            "quoi",
+            "que",
+            "quel"
+          ],
+          "why": "u70-l3-n3"
+        },
+        {
+          "id": "u70-l3-g4",
+          "prompt": "J'en ai plein le ___ !",
+          "en": "I'm sick and tired of it!",
+          "answer": "dos",
+          "options": [
+            "dos",
+            "do",
+            "dot"
+          ],
+          "why": "u70-l3-n3"
+        },
+        {
+          "id": "u70-l3-g5",
+          "prompt": "Avant l'examen, j'ai complètement ___.",
+          "en": "Before the exam, I completely freaked out.",
+          "answer": "flippé",
+          "options": [
+            "flippé",
+            "flipper",
+            "flippais"
+          ],
+          "why": "u70-l3-n3"
+        },
+        {
+          "id": "u70-l3-g6",
+          "prompt": "Pas ___ que tu sortes ce soir !",
+          "en": "No way are you going out tonight!",
+          "answer": "question",
+          "options": [
+            "question",
+            "problème",
+            "souci"
+          ],
+          "why": "u70-l3-n3"
+        },
+        {
+          "id": "u70-l3-g7",
+          "prompt": "C'est quoi, ce ___ ?",
+          "en": "What's this thing?",
+          "answer": "truc",
+          "options": [
+            "truc",
+            "truque",
+            "trucs"
+          ],
+          "why": "u70-l3-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u70-l3-v1",
+          "kind": "table",
+          "title": "Written and spoken",
+          "caption": "The left column for writing and formal talk, the right one for friends.",
+          "head": [
+            "written",
+            "spoken"
+          ],
+          "rows": [
+            [
+              "Je ne sais pas.",
+              "Je sais pas. (J'sais pas.)"
+            ],
+            [
+              "Ce n'est pas grave.",
+              "C'est pas grave."
+            ],
+            [
+              "Il n'y a personne.",
+              "Y a personne."
+            ],
+            [
+              "À quelle heure partons-nous ?",
+              "On part à quelle heure ?"
+            ],
+            [
+              "Viens-tu ce soir ?",
+              "Tu viens ce soir ?"
+            ],
+            [
+              "Ne t'en fais pas.",
+              "T'en fais pas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u70-l4",
+      "title": "Messages",
+      "goal": "I can write a text to a friend, an email to a colleague and a formal message, each in its register.",
+      "notes": [
+        {
+          "id": "u70-l4-n1",
+          "title": "Texting friends",
+          "body": "Texts to friends use the familiar register, no *ne*, and plenty of short forms: **slt** (salut), **stp** (s'il te plaît), **dsl** (désolé), **rdv** (rendez-vous), **mdr** (mort de rire, the French *lol*). End with **bisous** for close friends and family.",
+          "examples": [
+            {
+              "fr": "Slt ! Dsl, je serai en retard. Rdv à 20 h ?",
+              "en": "Hi! Sorry, I'll be late. Meet at 8?"
+            },
+            {
+              "fr": "Tu peux acheter du pain stp ? Bisous",
+              "en": "Can you buy some bread please? Love"
+            },
+            {
+              "fr": "Mdr, ton chat a mangé ton sandwich ?",
+              "en": "Lol, your cat ate your sandwich?"
+            }
+          ]
+        },
+        {
+          "id": "u70-l4-n2",
+          "title": "Emailing a colleague",
+          "body": "An email to a colleague is in standard French: **Bonjour** + first name, full sentences, no short forms. Useful phrases: **je reviens vers vous** (I'll get back to you), **n'hésitez pas à** (feel free to), **je vous mets en copie** (I'm copying you in), **je vous transfère** (I'm forwarding you). End with **Bonne journée** or **Bien à vous**.",
+          "examples": [
+            {
+              "fr": "Bonjour Olive, je vous transfère le message de la mairie.",
+              "en": "Hello Olive, I'm forwarding you the message from the town hall."
+            },
+            {
+              "fr": "Je reviens vers vous dès que j'ai la réponse.",
+              "en": "I'll get back to you as soon as I have the answer."
+            },
+            {
+              "fr": "N'hésitez pas à me joindre si vous avez des questions.",
+              "en": "Feel free to contact me if you have any questions."
+            }
+          ]
+        },
+        {
+          "id": "u70-l4-n3",
+          "title": "Writing to an office",
+          "body": "A formal letter or email to an office uses the formal register: **Madame, Monsieur**, a clear subject, **à l'attention de** (for the attention of) and a full **formule de politesse** at the end: *Veuillez agréer, Madame, Monsieur, mes salutations distinguées.* **Je reste à votre disposition** offers further help.",
+          "examples": [
+            {
+              "fr": "Il a écrit « À l'attention du directeur » en haut de la lettre.",
+              "en": "He wrote \"For the attention of the director\" at the top of the letter."
+            },
+            {
+              "fr": "Je reste à votre disposition pour tout renseignement complémentaire.",
+              "en": "I remain at your disposal for any further information."
+            },
+            {
+              "fr": "Veuillez agréer, Madame, l'expression de mes salutations distinguées.",
+              "en": "Yours faithfully."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u70-l4-w1",
+          "fr": "slt",
+          "en": "hi (texting)",
+          "tip": "Short for salut."
+        },
+        {
+          "id": "u70-l4-w2",
+          "fr": "stp",
+          "en": "please (texting)",
+          "tip": "S'il te plaît. To someone you call vous: svp."
+        },
+        {
+          "id": "u70-l4-w3",
+          "fr": "dsl",
+          "en": "sorry (texting)",
+          "tip": "Désolé(e)."
+        },
+        {
+          "id": "u70-l4-w4",
+          "fr": "rdv",
+          "en": "meeting, date (texting)",
+          "tip": "Rendez-vous: rdv à 8 h ?"
+        },
+        {
+          "id": "u70-l4-w5",
+          "fr": "mdr",
+          "en": "lol",
+          "tip": "Mort de rire: dying of laughter."
+        },
+        {
+          "id": "u70-l4-w6",
+          "fr": "bisous",
+          "en": "love, kisses (end of a message)",
+          "tip": "For close friends and family. Warmer than bises."
+        },
+        {
+          "id": "u70-l4-w7",
+          "fr": "bien à vous",
+          "en": "kind regards",
+          "tip": "A polite email ending, a little warmer than cordialement."
+        },
+        {
+          "id": "u70-l4-w8",
+          "fr": "n'hésitez pas à",
+          "en": "feel free to, do not hesitate to"
+        },
+        {
+          "id": "u70-l4-w9",
+          "fr": "revenir vers quelqu'un",
+          "en": "to get back to someone",
+          "tip": "Je reviens vers vous: I'll get back to you."
+        },
+        {
+          "id": "u70-l4-w10",
+          "fr": "en copie",
+          "en": "copied in, cc",
+          "tip": "Mettre quelqu'un en copie."
+        },
+        {
+          "id": "u70-l4-w11",
+          "fr": "transférer",
+          "en": "to forward",
+          "tip": "Like préférer: je transfère."
+        },
+        {
+          "id": "u70-l4-w12",
+          "fr": "la formule de politesse",
+          "en": "closing formula",
+          "tip": "The polite sentence at the end of a letter."
+        },
+        {
+          "id": "u70-l4-w13",
+          "fr": "à l'attention de",
+          "en": "for the attention of",
+          "tip": "At the top of a formal letter."
+        },
+        {
+          "id": "u70-l4-w14",
+          "fr": "rester à disposition",
+          "en": "to remain available",
+          "tip": "Je reste à votre disposition."
+        },
+        {
+          "id": "u70-l4-w15",
+          "fr": "le message vocal",
+          "en": "voice message",
+          "tip": "Laisser un message vocal."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u70-l4-s1",
+          "fr": "Slt ! Dsl, je serai en retard. Rdv à 20 h ?",
+          "en": "Hi! Sorry, I'll be late. Meet at 8?",
+          "note": "u70-l4-n1"
+        },
+        {
+          "id": "u70-l4-s2",
+          "fr": "Tu peux acheter du pain stp ? Bisous",
+          "en": "Can you buy some bread please? Love",
+          "note": "u70-l4-n1"
+        },
+        {
+          "id": "u70-l4-s3",
+          "fr": "Mdr, ton chat a mangé ton sandwich ?",
+          "en": "Lol, your cat ate your sandwich?",
+          "note": "u70-l4-n1"
+        },
+        {
+          "id": "u70-l4-s4",
+          "fr": "Bonjour Olive, je vous transfère le message de la mairie.",
+          "en": "Hello Olive, I'm forwarding you the message from the town hall.",
+          "note": "u70-l4-n2"
+        },
+        {
+          "id": "u70-l4-s5",
+          "fr": "Je reviens vers vous dès que j'ai la réponse.",
+          "en": "I'll get back to you as soon as I have the answer.",
+          "note": "u70-l4-n2"
+        },
+        {
+          "id": "u70-l4-s6",
+          "fr": "N'hésitez pas à me joindre si vous avez des questions.",
+          "en": "Feel free to contact me if you have any questions.",
+          "note": "u70-l4-n2"
+        },
+        {
+          "id": "u70-l4-s7",
+          "fr": "Je mets Hugo en copie, il connaît bien le dossier.",
+          "en": "I'm copying Hugo in, he knows the file well.",
+          "note": "u70-l4-n2"
+        },
+        {
+          "id": "u70-l4-s8",
+          "fr": "Merci pour votre aide. Bien à vous, Léa",
+          "en": "Thank you for your help. Kind regards, Léa",
+          "note": "u70-l4-n2"
+        },
+        {
+          "id": "u70-l4-s9",
+          "fr": "Il a écrit « À l'attention du directeur » en haut de la lettre.",
+          "en": "He wrote \"For the attention of the director\" at the top of the letter.",
+          "note": "u70-l4-n3"
+        },
+        {
+          "id": "u70-l4-s10",
+          "fr": "Je reste à votre disposition pour tout renseignement complémentaire.",
+          "en": "I remain at your disposal for any further information.",
+          "note": "u70-l4-n3"
+        },
+        {
+          "id": "u70-l4-s11",
+          "fr": "La formule de politesse est indispensable dans une lettre officielle.",
+          "en": "The closing formula is essential in an official letter.",
+          "note": "u70-l4-n3"
+        },
+        {
+          "id": "u70-l4-s12",
+          "fr": "Hugo a laissé un message vocal à sa responsable.",
+          "en": "Hugo left a voice message for his manager."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u70-l4-g1",
+          "prompt": "Je ___ vers vous dès que j'ai la réponse.",
+          "en": "I'll get back to you as soon as I have the answer.",
+          "answer": "reviens",
+          "options": [
+            "reviens",
+            "revient",
+            "revenir"
+          ],
+          "why": "u70-l4-n2"
+        },
+        {
+          "id": "u70-l4-g2",
+          "prompt": "N'hésitez pas ___ me joindre.",
+          "en": "Feel free to contact me.",
+          "answer": "à",
+          "options": [
+            "à",
+            "de",
+            "pour"
+          ],
+          "why": "u70-l4-n2"
+        },
+        {
+          "id": "u70-l4-g3",
+          "prompt": "Je vous ___ le message de la mairie.",
+          "en": "I'm forwarding you the message from the town hall.",
+          "answer": "transfère",
+          "options": [
+            "transfère",
+            "transfert",
+            "transférer"
+          ],
+          "why": "u70-l4-n2"
+        },
+        {
+          "id": "u70-l4-g4",
+          "prompt": "Je mets Hugo en ___, il connaît le dossier.",
+          "en": "I'm copying Hugo in, he knows the file.",
+          "answer": "copie",
+          "options": [
+            "copie",
+            "copié",
+            "copier"
+          ],
+          "why": "u70-l4-n2"
+        },
+        {
+          "id": "u70-l4-g5",
+          "prompt": "Je reste à votre ___ pour tout renseignement.",
+          "en": "I remain at your disposal for any information.",
+          "answer": "disposition",
+          "options": [
+            "disposition",
+            "dispose",
+            "disposé"
+          ],
+          "why": "u70-l4-n3"
+        },
+        {
+          "id": "u70-l4-g6",
+          "prompt": "Il écrit « ___ l'attention du directeur » en haut de la lettre.",
+          "en": "He writes \"For the attention of the director\" at the top of the letter.",
+          "answer": "À",
+          "options": [
+            "À",
+            "De",
+            "Pour"
+          ],
+          "why": "u70-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u70-l4-v1",
+          "kind": "table",
+          "title": "One message, three registers",
+          "caption": "Asking for a document: to a friend, to a colleague, to an office.",
+          "head": [
+            "",
+            "text to a friend",
+            "email to a colleague",
+            "letter to an office"
+          ],
+          "rows": [
+            [
+              "hello",
+              "Slt !",
+              "Bonjour Olive,",
+              "Madame, Monsieur,"
+            ],
+            [
+              "the request",
+              "Tu peux m'envoyer le doc stp ?",
+              "Pourriez-vous m'envoyer le document ?",
+              "Je vous prie de bien vouloir m'adresser le document."
+            ],
+            [
+              "thanks",
+              "Merci !!",
+              "Merci d'avance.",
+              "Je vous en remercie par avance."
+            ],
+            [
+              "goodbye",
+              "Bisous",
+              "Bien à vous,",
+              "Veuillez agréer, Madame, Monsieur, mes salutations distinguées."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u70-l5",
+      "title": "The same story, three ways",
+      "goal": "I can tell the same story to a friend, to a manager and in a formal letter.",
+      "notes": [
+        {
+          "id": "u70-l5-n1",
+          "title": "Familiar: telling a friend",
+          "body": "With Basile, Hugo drops *ne* (*J'ai rien vu*), uses familiar words (*la bagnole, vachement*) and strong reactions: **J'hallucine !** (I can't believe it!), **Sans blague !** Familiar French also likes **embarquer** for *to take away*.",
+          "examples": [
+            {
+              "fr": "La fourrière m'a embarqué la bagnole !",
+              "en": "The pound took my car away!"
+            },
+            {
+              "fr": "Non mais j'hallucine !",
+              "en": "I just can't believe it!"
+            },
+            {
+              "fr": "J'ai rien vu, moi : le panneau, il était pas là jeudi !",
+              "en": "I didn't see a thing: that sign wasn't there on Thursday!"
+            }
+          ]
+        },
+        {
+          "id": "u70-l5-n2",
+          "title": "Standard: telling a manager",
+          "body": "With his manager, Hugo says *vous*, keeps *ne* and uses neutral words: *ma voiture a été enlevée*, *je n'avais pas vu le panneau*. The passive (*a été enlevée*) sounds calmer and less personal.",
+          "examples": [
+            {
+              "fr": "Ma voiture a été enlevée samedi matin.",
+              "en": "My car was towed away on Saturday morning."
+            },
+            {
+              "fr": "Je vais faire annuler la contravention.",
+              "en": "I'm going to get the fine cancelled."
+            },
+            {
+              "fr": "Est-ce que je pourrais partir une heure plus tôt jeudi ?",
+              "en": "Could I leave an hour early on Thursday?"
+            }
+          ]
+        },
+        {
+          "id": "u70-l5-n3",
+          "title": "Formal: writing to the town hall",
+          "body": "In his letter Hugo uses the formal register: **véhicule** for *voiture*, **régler** for *payer*, long sentences with *or* and *toutefois*, and a formal request: **je vous saurais gré de bien vouloir** + infinitive (I would be grateful if you would...). **De bonne foi** means in good faith.",
+          "examples": [
+            {
+              "fr": "Je vous saurais gré de bien vouloir annuler cette contravention.",
+              "en": "I would be grateful if you would cancel this fine."
+            },
+            {
+              "fr": "De bonne foi, j'ai réglé les frais de fourrière.",
+              "en": "In good faith, I paid the pound fees."
+            },
+            {
+              "fr": "Le panneau a été installé alors que mon véhicule était déjà stationné.",
+              "en": "The sign was put up when my vehicle was already parked."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u70-l5-w1",
+          "fr": "la fourrière",
+          "en": "car pound",
+          "tip": "Mettre une voiture en fourrière: to impound a car."
+        },
+        {
+          "id": "u70-l5-w2",
+          "fr": "embarquer",
+          "en": "to take away (familiar); to board",
+          "tip": "Also to board a ship or a plane."
+        },
+        {
+          "id": "u70-l5-w3",
+          "fr": "enlever",
+          "en": "to remove, to tow away",
+          "tip": "Like lever: j'enlève, nous enlevons."
+        },
+        {
+          "id": "u70-l5-w4",
+          "fr": "stationner",
+          "en": "to park (formal)",
+          "tip": "Interdiction de stationner: no parking."
+        },
+        {
+          "id": "u70-l5-w5",
+          "fr": "la contravention",
+          "en": "fine, ticket",
+          "tip": "Formal. Familiar: un PV."
+        },
+        {
+          "id": "u70-l5-w6",
+          "fr": "le PV",
+          "en": "parking ticket (familiar)",
+          "tip": "Short for procès-verbal. Said \"pé-vé\"."
+        },
+        {
+          "id": "u70-l5-w7",
+          "fr": "verbaliser",
+          "en": "to give a ticket, to fine",
+          "tip": "Il a été verbalisé."
+        },
+        {
+          "id": "u70-l5-w8",
+          "fr": "faire annuler",
+          "en": "to get (something) cancelled",
+          "tip": "Faire annuler une amende, faire annuler une commande."
+        },
+        {
+          "id": "u70-l5-w9",
+          "fr": "régler",
+          "en": "to pay, to settle",
+          "tip": "Like préférer: je règle. Régler une facture."
+        },
+        {
+          "id": "u70-l5-w10",
+          "fr": "la bonne foi",
+          "en": "good faith",
+          "tip": "De bonne foi, en toute bonne foi."
+        },
+        {
+          "id": "u70-l5-w11",
+          "fr": "la voirie",
+          "en": "roads department",
+          "tip": "Le service de la voirie looks after the streets."
+        },
+        {
+          "id": "u70-l5-w12",
+          "fr": "halluciner",
+          "en": "to be unable to believe it (familiar); to hallucinate",
+          "tip": "J'hallucine !"
+        },
+        {
+          "id": "u70-l5-w13",
+          "fr": "savoir gré",
+          "en": "to be grateful (formal)",
+          "tip": "Je vous saurais gré de...: I would be grateful if you..."
+        },
+        {
+          "id": "u70-l5-w14",
+          "fr": "l'arrêté municipal",
+          "en": "municipal by-law, town order",
+          "tip": "Masculine: un arrêté du maire."
+        },
+        {
+          "id": "u70-l5-w15",
+          "fr": "provisoire",
+          "en": "temporary",
+          "tip": "Un panneau provisoire."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u70-l5-s1",
+          "fr": "La fourrière m'a embarqué la bagnole !",
+          "en": "The pound took my car away!",
+          "note": "u70-l5-n1"
+        },
+        {
+          "id": "u70-l5-s2",
+          "fr": "Non mais j'hallucine !",
+          "en": "I just can't believe it!",
+          "note": "u70-l5-n1"
+        },
+        {
+          "id": "u70-l5-s3",
+          "fr": "J'ai rien vu, moi : le panneau, il était pas là jeudi !",
+          "en": "I didn't see a thing: that sign wasn't there on Thursday!",
+          "note": "u70-l5-n1"
+        },
+        {
+          "id": "u70-l5-s4",
+          "fr": "Ma voiture a été enlevée samedi matin.",
+          "en": "My car was towed away on Saturday morning.",
+          "note": "u70-l5-n2"
+        },
+        {
+          "id": "u70-l5-s5",
+          "fr": "Je vais faire annuler la contravention.",
+          "en": "I'm going to get the fine cancelled.",
+          "note": "u70-l5-n2"
+        },
+        {
+          "id": "u70-l5-s6",
+          "fr": "Est-ce que je pourrais partir une heure plus tôt jeudi ?",
+          "en": "Could I leave an hour early on Thursday?",
+          "note": "u70-l5-n2"
+        },
+        {
+          "id": "u70-l5-s7",
+          "fr": "Je vous saurais gré de bien vouloir annuler cette contravention.",
+          "en": "I would be grateful if you would cancel this fine.",
+          "note": "u70-l5-n3"
+        },
+        {
+          "id": "u70-l5-s8",
+          "fr": "De bonne foi, j'ai réglé les frais de fourrière.",
+          "en": "In good faith, I paid the pound fees.",
+          "note": "u70-l5-n3"
+        },
+        {
+          "id": "u70-l5-s9",
+          "fr": "Le panneau a été installé alors que mon véhicule était déjà stationné.",
+          "en": "The sign was put up when my vehicle was already parked.",
+          "note": "u70-l5-n3"
+        },
+        {
+          "id": "u70-l5-s10",
+          "fr": "Un arrêté municipal interdit de stationner rue de la République le week-end.",
+          "en": "A town order bans parking in the rue de la République at weekends."
+        },
+        {
+          "id": "u70-l5-s11",
+          "fr": "En plus de la fourrière, Hugo a été verbalisé : il a eu un PV.",
+          "en": "On top of the pound, Hugo was fined: he got a ticket."
+        },
+        {
+          "id": "u70-l5-s12",
+          "fr": "Le service de la voirie a installé un panneau provisoire.",
+          "en": "The roads department put up a temporary sign."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u70-l5-g1",
+          "prompt": "La fourrière m'a ___ la bagnole !",
+          "en": "The pound took my car away!",
+          "answer": "embarqué",
+          "options": [
+            "embarqué",
+            "embarquée",
+            "embarquer"
+          ],
+          "why": "u70-l5-n1"
+        },
+        {
+          "id": "u70-l5-g2",
+          "prompt": "Ma voiture a été ___ samedi matin.",
+          "en": "My car was towed away on Saturday morning.",
+          "answer": "enlevée",
+          "options": [
+            "enlevée",
+            "enlevé",
+            "enlever"
+          ],
+          "why": "u70-l5-n2"
+        },
+        {
+          "id": "u70-l5-g3",
+          "prompt": "Je vais faire ___ la contravention.",
+          "en": "I'm going to get the fine cancelled.",
+          "answer": "annuler",
+          "options": [
+            "annuler",
+            "annulé",
+            "annule"
+          ],
+          "why": "u70-l5-n2"
+        },
+        {
+          "id": "u70-l5-g4",
+          "prompt": "Je vous saurais ___ de bien vouloir annuler cette contravention.",
+          "en": "I would be grateful if you would cancel this fine.",
+          "answer": "gré",
+          "options": [
+            "gré",
+            "grès",
+            "gras"
+          ],
+          "why": "u70-l5-n3"
+        },
+        {
+          "id": "u70-l5-g5",
+          "prompt": "De bonne ___, j'ai réglé les frais de fourrière.",
+          "en": "In good faith, I paid the pound fees.",
+          "answer": "foi",
+          "options": [
+            "foi",
+            "fois",
+            "foie"
+          ],
+          "why": "u70-l5-n3"
+        },
+        {
+          "id": "u70-l5-g6",
+          "prompt": "J'ai ___ les frais de fourrière.",
+          "en": "I paid the pound fees.",
+          "answer": "réglé",
+          "options": [
+            "réglé",
+            "réglés",
+            "régler"
+          ],
+          "why": "u70-l5-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u70-l5-v1",
+          "kind": "table",
+          "title": "One story, three registers",
+          "caption": "The facts stay the same; the words change with the listener.",
+          "head": [
+            "",
+            "to Basile",
+            "to his manager",
+            "to the town hall"
+          ],
+          "rows": [
+            [
+              "the car",
+              "ma bagnole",
+              "ma voiture",
+              "mon véhicule"
+            ],
+            [
+              "towed away",
+              "ils me l'ont embarquée",
+              "elle a été enlevée",
+              "il a été placé en fourrière"
+            ],
+            [
+              "paying",
+              "j'ai dû payer",
+              "j'ai dû payer",
+              "j'ai réglé"
+            ],
+            [
+              "asking",
+              "je vais pas me laisser faire",
+              "je vais faire annuler la contravention",
+              "je vous saurais gré de bien vouloir..."
+            ]
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "id": "u70-l5-r1",
+          "kind": "dialogue",
+          "title": "1. À la boulangerie",
+          "source": "Written for the course",
+          "intro": "The first weekend of Vallonsec's pedestrian street trial. On Saturday morning Hugo comes into Basile's bakery. Familiar register: listen for the missing ne and the familiar words.",
+          "lines": [
+            {
+              "fr": "Salut Hugo ! T'en fais une tête... Qu'est-ce qui t'arrive ?",
+              "en": "Hi Hugo! What a face... What's happened to you?",
+              "who": "Basile"
+            },
+            {
+              "fr": "Jeudi soir, je gare ma bagnole rue de la République, comme toujours. Ce matin, plus de bagnole !",
+              "en": "On Thursday evening I park my car in the rue de la République, as always. This morning, no car!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Sans blague ! On te l'a volée ?",
+              "en": "No kidding! Was it stolen?",
+              "who": "Basile"
+            },
+            {
+              "fr": "Même pas ! La fourrière me l'a embarquée. Pour l'essai de la rue piétonne, ils ont mis un panneau vendredi après-midi. Et moi, j'ai pas touché à la voiture vendredi !",
+              "en": "Not even! The pound took it away. For the pedestrian street trial, they put up a sign on Friday afternoon. And I didn't go near the car on Friday!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Non mais j'hallucine... C'est toi qui as animé le débat sur la rue piétonne !",
+              "en": "I can't believe it... You're the one who led the debate on the pedestrian street!",
+              "who": "Basile"
+            },
+            {
+              "fr": "Je sais, c'est vachement ironique. Et il faut payer la fourrière et le PV : presque deux cents euros !",
+              "en": "I know, it's really ironic. And I've got to pay the pound and the ticket: nearly two hundred euros!",
+              "who": "Hugo"
+            },
+            {
+              "fr": "T'en fais pas, écris à la mairie. Si le panneau est arrivé après ta voiture, t'as tes chances.",
+              "en": "Don't worry, write to the town hall. If the sign went up after you'd parked, you're in with a chance.",
+              "who": "Basile"
+            },
+            {
+              "fr": "T'as raison. J'en ai plein le dos, mais je vais pas me laisser faire.",
+              "en": "You're right. I'm sick and tired of it, but I'm not going to take it lying down.",
+              "who": "Hugo"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why was Hugo's car taken?",
+              "options": [
+                "A no-parking sign went up for the pedestrian trial after he had parked",
+                "He had parked on the pavement",
+                "His car was stolen"
+              ],
+              "answer": "A no-parking sign went up for the pedestrian trial after he had parked"
+            },
+            {
+              "q": "Why does Basile find it funny?",
+              "options": [
+                "Hugo led the debate on the pedestrian street",
+                "Hugo never drives",
+                "Hugo works for the pound"
+              ],
+              "answer": "Hugo led the debate on the pedestrian street"
+            }
+          ]
+        },
+        {
+          "id": "u70-l5-r2",
+          "kind": "dialogue",
+          "title": "2. Au bureau",
+          "source": "Written for the course",
+          "intro": "On Monday, Hugo talks to his manager, Madame Perrin. Standard register: vous, full negatives, neutral words.",
+          "lines": [
+            {
+              "fr": "Bonjour Hugo. Vous avez passé un bon week-end ?",
+              "en": "Good morning, Hugo. Did you have a good weekend?",
+              "who": "Mme Perrin"
+            },
+            {
+              "fr": "Pas vraiment, Madame Perrin. Ma voiture a été enlevée samedi matin : un panneau d'interdiction avait été installé la veille, et je ne l'avais pas vu.",
+              "en": "Not really, Madame Perrin. My car was towed away on Saturday morning: a no-parking sign had been put up the day before, and I hadn't seen it.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Ah, c'est ennuyeux ! Vous pouvez faire quelque chose ?",
+              "en": "Oh, that's annoying! Can you do anything about it?",
+              "who": "Mme Perrin"
+            },
+            {
+              "fr": "Oui, je vais écrire à la mairie pour faire annuler la contravention. D'ailleurs, est-ce que je pourrais partir une heure plus tôt jeudi ? Je dois déposer ma lettre.",
+              "en": "Yes, I'm going to write to the town hall to get the fine cancelled. By the way, could I leave an hour early on Thursday? I have to drop off my letter.",
+              "who": "Hugo"
+            },
+            {
+              "fr": "Bien sûr, pas de problème. Et bon courage !",
+              "en": "Of course, no problem. And good luck!",
+              "who": "Mme Perrin"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What does Hugo ask his manager?",
+              "options": [
+                "To leave an hour early on Thursday",
+                "To borrow her car",
+                "To write the letter for him"
+              ],
+              "answer": "To leave an hour early on Thursday"
+            }
+          ]
+        },
+        {
+          "id": "u70-l5-r3",
+          "kind": "letter",
+          "title": "3. Lettre à la mairie",
+          "source": "Written for the course",
+          "intro": "Hugo writes to the roads department. Formal register: vehicle, by-law, good faith, and a formal request at the end.",
+          "lines": [
+            {
+              "fr": "À l'attention du service de la voirie, mairie de Vallonsec",
+              "en": "For the attention of the roads department, Vallonsec town hall"
+            },
+            {
+              "fr": "Objet : mise en fourrière et contravention du samedi",
+              "en": "Subject: impounding and fine on Saturday"
+            },
+            {
+              "fr": "Madame, Monsieur,",
+              "en": "Dear Sir or Madam,"
+            },
+            {
+              "fr": "Le jeudi soir, j'ai stationné mon véhicule rue de la République, à un emplacement où le stationnement est habituellement autorisé.",
+              "en": "On Thursday evening I parked my vehicle in the rue de la République, in a place where parking is normally allowed."
+            },
+            {
+              "fr": "Le samedi matin, mon véhicule avait été enlevé et placé en fourrière, en raison de l'essai de rue piétonne prévu par un arrêté municipal. J'ai en outre été verbalisé.",
+              "en": "On Saturday morning my vehicle had been removed and impounded because of the pedestrian street trial set out in a town order. I was also fined."
+            },
+            {
+              "fr": "Or, le panneau provisoire signalant l'interdiction de stationner n'a été installé que le vendredi après-midi, alors que mon véhicule était déjà stationné depuis la veille.",
+              "en": "Yet the temporary sign announcing the parking ban was only put up on Friday afternoon, when my vehicle had already been parked there since the day before."
+            },
+            {
+              "fr": "De bonne foi, j'ai réglé les frais de fourrière afin de récupérer mon véhicule ; vous trouverez ci-joint la facture ainsi qu'une photo du panneau.",
+              "en": "In good faith, I paid the pound fees to get my vehicle back; please find enclosed the invoice and a photo of the sign."
+            },
+            {
+              "fr": "Je vous saurais toutefois gré de bien vouloir annuler cette contravention et me rembourser les frais engagés.",
+              "en": "I would, however, be grateful if you would cancel this fine and refund the costs I incurred."
+            },
+            {
+              "fr": "Je reste à votre disposition pour tout renseignement complémentaire.",
+              "en": "I remain at your disposal for any further information."
+            },
+            {
+              "fr": "Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+              "en": "Yours faithfully,"
+            },
+            {
+              "fr": "Hugo",
+              "en": "Hugo"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What two things does Hugo ask for in his letter?",
+              "options": [
+                "To cancel the fine and refund the costs",
+                "To end the pedestrian trial and move the sign",
+                "A parking permit and an apology"
+              ],
+              "answer": "To cancel the fine and refund the costs"
+            },
+            {
+              "q": "What proof does he enclose?",
+              "options": [
+                "The invoice and a photo of the sign",
+                "A letter from Basile",
+                "His driving licence"
+              ],
+              "answer": "The invoice and a photo of the sign"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
