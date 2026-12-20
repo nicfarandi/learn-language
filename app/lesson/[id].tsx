@@ -33,6 +33,7 @@ import { cardShadow, fonts, radius, spacing, sz, touchTarget, typography, usePal
 /** `missed`: for match pairs, the word ids that had a wrong tap. */
 type Answer = { exercise: Exercise; verdict: Verdict; missed?: string[] };
 type Phase = 'learn' | 'practice' | 'result';
+const CARD_LABEL: Record<Card['kind'], string> = { word: 'New word', note: 'How it works', visual: 'Picture it', reading: 'Read and listen' };
 /** Wall-clock time, for the minutes shown at the end; called only from event handlers. */
 const now = () => Date.now();
 
@@ -88,9 +89,14 @@ function Lesson({ lessonId, review }: { lessonId: string; review?: Exercise[] })
   const { lesson, unit, index } = findLesson(lessonId)!;
   const place = placeOf(review ? 'review' : unit.id);
 
-  // One card per new word, then the rules.
+  // One card per new word, then the rules, the visuals, and last the things to read.
   const cards: Card[] = useMemo(
-    () => [...lesson.words.map((word) => ({ kind: 'word' as const, word })), ...lesson.notes.map((note) => ({ kind: 'note' as const, note }))],
+    () => [
+      ...lesson.words.map((word) => ({ kind: 'word' as const, word })),
+      ...lesson.notes.map((note) => ({ kind: 'note' as const, note })),
+      ...(lesson.visuals ?? []).map((visual) => ({ kind: 'visual' as const, visual })),
+      ...(lesson.readings ?? []).map((reading) => ({ kind: 'reading' as const, reading })),
+    ],
     [lesson],
   );
   // A review mixes items from every lesson, so its "Why" notes come from the whole course.
@@ -286,7 +292,7 @@ function Lesson({ lessonId, review }: { lessonId: string; review?: Exercise[] })
         </View>
         <Text style={s.kicker}>
           {phase === 'learn'
-            ? `${cards[card].kind === 'word' ? 'New word' : 'How it works'} · ${card + 1} of ${cards.length}`
+            ? `${CARD_LABEL[cards[card].kind]} · ${card + 1} of ${cards.length}`
             : review ? 'Quick review' : retrying ? 'Practising your mistakes' : `${place.name} · ${lesson.title}`}
         </Text>
 

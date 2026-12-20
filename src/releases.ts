@@ -3,6 +3,17 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.8.0',
+    released: '2026-12-20 19:00',
+    title: 'Stories, songs and pictures',
+    notes: [
+      'Lessons can now hold more than drills: stories, dialogues, poems, songs, letters, articles and culture notes. Tap any line to hear it, hold it to hear it slowly; the English stays hidden until you ask for it, and a few questions at the end check you understood.',
+      'New "Picture it" cards show an idea as a timeline, a table, a scale or a chart.',
+      'Each lesson in a unit shows what it holds, for example "Song · Picture it".',
+      'Lessons you have finished stay open even when new lessons are added before them.',
+    ],
+  },
+  {
     version: '0.7.0',
     released: '2026-12-20 18:00',
     title: 'Flashcards',

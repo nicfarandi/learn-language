@@ -1,6 +1,6 @@
 import { StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown, ZoomIn } from 'react-native-reanimated';
-import type { Note, Word } from '../content/types';
+import type { Note, Reading, Visual, Word } from '../content/types';
 import type { Place } from '../content/places';
 import { sayFrench } from '../services/audio';
 import { genderOf } from '../utils/gender';
@@ -8,16 +8,27 @@ import { phonetic } from '../content/phonetics';
 import { cardShadow, fonts, radius, spacing, sz, typography, usePalette, useStyles, type Palette } from '../theme';
 import { Character } from './characters/Character';
 import { BookIcon, SpeakerIcon } from './Icons';
+import { ReadingCard } from './ReadingCard';
 import { RichText } from './RichText';
 import { SlowButton, SpeakButton } from './SpeakButton';
+import { VisualCard } from './VisualCard';
 import { hasWordIcon, WordIcon } from './WordIcon';
 import { Pressable3D } from './ui/Pressable3D';
 
-export type Card = { kind: 'word'; word: Word } | { kind: 'note'; note: Note };
+export type Card =
+  | { kind: 'word'; word: Word }
+  | { kind: 'note'; note: Note }
+  | { kind: 'visual'; visual: Visual }
+  | { kind: 'reading'; reading: Reading };
 
-/** One Learn card: a single new word, big and clear, or a rule with examples. Every French line plays. */
+/**
+ * One Learn card: a single new word, big and clear, a rule with examples, a visual, or something to read
+ * (story, dialogue, poem, song…). Every French line plays.
+ */
 export function LearnCard({ card, place }: { card: Card; place: Place }) {
   if (card.kind === 'word') return <WordCard word={card.word} place={place} />;
+  if (card.kind === 'visual') return <VisualCard visual={card.visual} />;
+  if (card.kind === 'reading') return <ReadingCard reading={card.reading} />;
   return <NoteCard note={card.note} />;
 }
 

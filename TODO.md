@@ -3,9 +3,130 @@
 New ideas land in **To do**, move to **In progress** while built, and finish in **Done** with a one-line
 summary. One line per card.
 
+**Content push (Dec 2026):** the whole course to C2 is being written module by module, in the order below.
+How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `planning/LEVELS.md` and
+`planning/OUTLINE.md`. One push to `main` per finished module.
+
 ## To do
 
-- [ ] Write the new content from `planning/LEVELS.md`: A1–A2 vocabulary top-up (896 → ~1,800 words), then B1 (units 36–55), B2 (56–83), C1 (84–109), C2 (110–129), one Haiku agent per unit — next big job, several sessions
+
+**Step 0 — A1–A2 top-up** (lesson 5 in units 1–34, `planning/OUTLINE.md`)
+
+- [ ] Top-up: More words, units 1–6
+- [ ] Top-up: More words, units 7–12
+- [ ] Top-up: More words, units 13–18
+- [ ] Top-up: More words, units 19–24
+- [ ] Top-up: More words, units 25–30
+- [ ] Top-up: More words, units 31–34
+
+**B1** (Stage 5)
+
+- [ ] Unit 36: Telling it well
+- [ ] Unit 37: Before that
+- [ ] Unit 38: Time words
+- [ ] Unit 39: Negatives
+- [ ] Unit 40: If I could
+- [ ] Unit 41: It's necessary that
+- [ ] Unit 42: How I feel
+- [ ] Unit 43: This one, mine
+- [ ] Unit 44: Whose, where
+- [ ] Unit 45: Two pronouns
+- [ ] Unit 46: While doing
+- [ ] Unit 47: Cause and result
+- [ ] Unit 48: But, although
+- [ ] Unit 49: He said that
+- [ ] Unit 50: Made by
+- [ ] Unit 51: Which one?
+- [ ] Unit 52: Media and society
+- [ ] Unit 53: Work and study
+- [ ] Unit 54: Health, travel, rights
+- [ ] Unit 55: DELF B1
+
+**B2** (Stage 6)
+
+- [ ] Unit 56: Back to the past
+- [ ] Unit 57: Had I known
+- [ ] Unit 58: By the time
+- [ ] Unit 59: So that, before
+- [ ] Unit 60: Past subjunctive
+- [ ] Unit 61: He said he would
+- [ ] Unit 62: Which, to which
+- [ ] Unit 63: Agreement
+- [ ] Unit 64: Highlighting
+- [ ] Unit 65: Present participle
+- [ ] Unit 66: Nouns from verbs
+- [ ] Unit 67: Conditions
+- [ ] Unit 68: Concession
+- [ ] Unit 69: Building an argument
+- [ ] Unit 70: Registers
+- [ ] Unit 71: Idioms I
+- [ ] Unit 72: Environment
+- [ ] Unit 73: Work and economy
+- [ ] Unit 74: Science and technology
+- [ ] Unit 75: Society
+- [ ] Unit 76: Culture
+- [ ] Unit 77: Politics and citizenship
+- [ ] Unit 78: Health and lifestyle
+- [ ] Unit 79: The francophone world
+- [ ] Unit 80: Listening like a native
+- [ ] Unit 81: Writing formally
+- [ ] Unit 82: Idioms II
+- [ ] Unit 83: DELF B2
+
+**C1** (Stage 7)
+
+- [ ] Unit 84: The literary past
+- [ ] Unit 85: Hedging
+- [ ] Unit 86: Whatever, however
+- [ ] Unit 87: Inversion and style
+- [ ] Unit 88: Subtle subjunctive
+- [ ] Unit 89: Nominal style
+- [ ] Unit 90: Summarising
+- [ ] Unit 91: The argued essay
+- [ ] Unit 92: Presenting
+- [ ] Unit 93: Debating
+- [ ] Unit 94: Word building
+- [ ] Unit 95: Collocations
+- [ ] Unit 96: Economy and finance
+- [ ] Unit 97: Law and justice
+- [ ] Unit 98: Medicine and ethics
+- [ ] Unit 99: Politics and geopolitics
+- [ ] Unit 100: Education and work
+- [ ] Unit 101: Science and environment
+- [ ] Unit 102: Media and information
+- [ ] Unit 103: Arts and heritage
+- [ ] Unit 104: Philosophy and ideas
+- [ ] Unit 105: French society today
+- [ ] Unit 106: Spoken French
+- [ ] Unit 107: Humour and implicit meaning
+- [ ] Unit 108: Idioms III
+- [ ] Unit 109: DALF C1
+
+**C2** (Stage 8)
+
+- [ ] Unit 110: All the tenses
+- [ ] Unit 111: Fine synonyms
+- [ ] Unit 112: Shades of meaning
+- [ ] Unit 113: Rewriting
+- [ ] Unit 114: Rhetoric
+- [ ] Unit 115: Literature I
+- [ ] Unit 116: Literature II
+- [ ] Unit 117: Literature III
+- [ ] Unit 118: History through texts
+- [ ] Unit 119: Thought and essays
+- [ ] Unit 120: Science writing
+- [ ] Unit 121: Economics and the world
+- [ ] Unit 122: Law, power, institutions
+- [ ] Unit 123: Regional and world French
+- [ ] Unit 124: Wordplay and humour
+- [ ] Unit 125: Proverbs and culture
+- [ ] Unit 126: Oral mastery
+- [ ] Unit 127: Writing mastery
+- [ ] Unit 128: Review
+- [ ] Unit 129: DALF C2
+
+**Other ideas**
+
 - [ ] Timed DELF A2 practice exams (unit 35, block 5): full listening / reading / writing / speaking papers, marked per part
 - [ ] Longer stories (100–250 words) for story lessons: needs a story format beyond 2–8-word sentences
 - [ ] Re-record audio with Google Chirp 3 HD, one voice per character — *waiting on you: add a Google Cloud key (the in-chat form couldn't open; see the session reply for where)*
@@ -17,6 +138,7 @@ summary. One line per card.
 
 ## Done
 
+- [x] App: readings (story, dialogue, poem, song, letter, article, culture) and visuals (timeline, table, scale, bars) in lessons; outline, board and hand-over doc for the content push
 - [x] Flashcards: new Cards tab with every finished word, memory levels (New → Level 1–5 → Long-term), reviews after 1, 3, 7, 16, 35 days, Again/Hard/Good/Easy, new cards a day, French/English/mix, your own cards
 - [x] Course plan for every level in `planning/LEVELS.md`: A1–A2 top-up, then 94 new units through B1, B2, C1, C2, each ending in a DELF/DALF mock-exam unit
 - [x] Research: official level lists, DELF/DALF, word lists, textbooks, free courses and memory science for A1–C2, in `docs/french-sources.md`

@@ -2,8 +2,9 @@
  * Shape of a course unit file: content/fr/uNN.json.
  * Written by the content-writer agent, checked by __tests__/content.test.ts.
  *
- * Ids: unit "u01", lesson "u01-l1", and inside a lesson short ids unique across the whole course,
- * prefixed with the lesson id: word "u01-l1-w1", note "u01-l1-n1", sentence "u01-l1-s1", gap "u01-l1-g1".
+ * Ids: unit "u01" (from 100: "u100"), lesson "u01-l1", and inside a lesson short ids unique across the whole
+ * course, prefixed with the lesson id: word "u01-l1-w1", note "u01-l1-n1", sentence "u01-l1-s1",
+ * gap "u01-l1-g1", visual "u01-l1-v1", reading "u01-l1-r1".
  */
 
 export type Example = { fr: string; en: string };
@@ -50,6 +51,36 @@ export type Gap = {
   why: string;
 };
 
+/** One line of a reading. `who` names the speaker in a dialogue; an empty `fr` marks a stanza break. */
+export type TextLine = { fr: string; en: string; who?: string };
+
+/** A comprehension question on a reading, in English: 2–4 options, one of them the answer. */
+export type ReadingQuestion = { q: string; options: string[]; answer: string };
+
+/**
+ * Something to read, hear or sing rather than drill: shown in the Learn phase after the rule cards. Every
+ * piece is written for the course or in the public domain (see planning/OUTLINE.md, copyright rule).
+ */
+export type Reading = {
+  id: string;
+  kind: 'story' | 'dialogue' | 'poem' | 'song' | 'letter' | 'article' | 'culture';
+  title: string;
+  /** "Written for the course", or the author and year of a public-domain piece ("Paul Verlaine, 1874"). */
+  source: string;
+  /** One or two sentences of English context before the text. */
+  intro?: string;
+  lines: TextLine[];
+  questions?: ReadingQuestion[];
+};
+
+/** A picture of an idea, drawn from data: a timeline, a table, a scale or a bar chart. */
+export type Visual = { id: string; title: string; caption?: string } & (
+  | { kind: 'timeline'; points: { label: string; fr: string; en: string }[] }
+  | { kind: 'table'; head: string[]; rows: string[][] }
+  | { kind: 'scale'; from: string; to: string; items: { fr: string; en: string }[] }
+  | { kind: 'bars'; unit?: string; items: { label: string; value: number }[] }
+);
+
 export type Lesson = {
   id: string;
   title: string;
@@ -59,6 +90,10 @@ export type Lesson = {
   words: Word[];
   sentences: Sentence[];
   gaps: Gap[];
+  /** Pictures of the lesson's idea, shown after the rule cards. */
+  visuals?: Visual[];
+  /** Stories, dialogues, poems, songs, letters, articles and culture notes, shown last in the Learn phase. */
+  readings?: Reading[];
 };
 
 export type Unit = {

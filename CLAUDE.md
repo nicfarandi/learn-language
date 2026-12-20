@@ -38,6 +38,8 @@ Before pushing:
 Commit messages: a short summary line, then one bullet per area changed.
 
 ### Course content
+- **Writing the whole course (A1 top-up → C2) is the current job:** follow `planning/CONTENT-WORKFLOW.md`
+  and the board in `TODO.md`; outline in `planning/OUTLINE.md`, plan in `planning/LEVELS.md`.
 - The plan lives in `planning/` (goal, course outline, sample unit). Content files go in `content/fr/`.
 - **Always generate content with Haiku sub-agents:** the `content-writer` agent in `.claude/agents/`
   (Haiku model), one agent per unit, in course order, since each unit builds on the words of the earlier ones.

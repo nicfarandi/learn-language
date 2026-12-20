@@ -1,0 +1,49 @@
+# Writing the course: how to continue in any session
+
+The goal right now is **all the content first**: the A1–A2 top-up, then every unit from 36 (B1) to 129
+(C2). This file is the hand-over: read it, look at `TODO.md`, and pick up the next unticked module.
+
+## Where things are
+
+| What | Where |
+| --- | --- |
+| Board: what's done, what's next | `TODO.md` (one card per module, in order) |
+| The plan per level (grammar, themes, word targets) | `planning/LEVELS.md` |
+| The outline per module (lessons and extras) | `planning/OUTLINE.md` |
+| Sources behind the plan | `docs/french-sources.md` |
+| JSON shape (words, notes, sentences, gaps, visuals, readings) | `src/content/types.ts` |
+| Content checks | `__tests__/content.test.ts` |
+| The writer agent (Haiku) | `.claude/agents/content-writer.md` |
+| Unit files | `content/fr/uNN.json`, registered in `content/fr/index.ts` |
+
+## One module, start to finish
+
+1. **Board:** move the module's card to *In progress* in `TODO.md`.
+2. **Write:** run the `content-writer` agent, one per module, in course order. Tell it which module and
+   which file. Example prompt: *"Write unit 36 (Telling it well) as content/fr/u36.json."* or *"Write the
+   More words top-up lesson for unit 4 as content/fr/drafts/u04-l5.json."*
+3. **Register:**
+   - A unit: add the import and the entry to `UNITS` in `content/fr/index.ts`, and a place for it in
+     `src/content/places.ts` (a new spot in town, its neighbour and postcard colours) if it has none.
+   - A top-up lesson: `node scripts/add-lesson.js content/fr/drafts/u04-l5.json` appends it to its unit
+     and deletes the draft.
+4. **Check:** `npm test`. Then review the French yourself (spelling, accents, gender, agreement, natural
+   phrasing, quoted public-domain texts word for word) and fix what's wrong. `node scripts/show-unit.js 36`
+   prints a unit's French compactly for review.
+5. **Ship:** add a patch-notes entry at the top of `src/releases.ts` and bump the version in `app.json`,
+   `package.json` and `package-lock.json` (minor for new content). Run `/code-review` (one round),
+   `npm test && npm run lint && npm run typecheck`, then commit and push to `main`. Every push builds the APK.
+6. **Board:** tick the card and move it to *Done* with a one-line summary.
+
+Top-up modules group several units (e.g. "units 1–6"): one agent per unit's lesson, then one push for the group.
+
+## Things to know
+
+- **Audio:** only Units 0–35 have recorded clips. New lines use the phone's French voice (automatic
+  fallback in `src/services/audio.ts`). Recording the new content is a later card.
+- **Phonetics:** IPA comes from `content/fr/phonetics.json` (made by `scripts/make_phonetics.py`, needs
+  `espeak-ng`). New lines simply show no IPA until it is re-run; that's fine for now.
+- **Word pictures:** `content/fr/word-icons.json`; new words show the place's neighbour instead. Fine for now.
+- **Learners mid-course:** a top-up lesson added to a unit they've finished becomes the next lesson to do
+  ("Continue" goes there); lessons already finished stay open.
+- **Copyright:** see the rule at the top of `planning/OUTLINE.md`.

@@ -11,6 +11,8 @@ import { Pressable3D } from '../../src/components/ui/Pressable3D';
 import { useFocusQuery } from '../../src/hooks/useFocusQuery';
 import { getAllProgress, type LessonProgress } from '../../src/services/progress';
 import { isLessonOpen } from '../../src/utils/unlock';
+import { READING_LABEL } from '../../src/components/ReadingCard';
+import type { Lesson } from '../../src/content/types';
 import { cardShadow, fonts, radius, spacing, sz, touchTarget, typography, usePalette, useStyles, type Palette } from '../../src/theme';
 
 const ORDER = LESSONS.map((l) => l.lesson.id);
@@ -75,6 +77,7 @@ export default function UnitScreen() {
               <View style={s.flex}>
                 <Text style={s.lessonTitle}>{lesson.title}</Text>
                 <Text style={s.small} numberOfLines={2}>{open ? lesson.goal : 'Finish the lessons before this one to open it.'}</Text>
+                {extras(lesson) !== '' && <Text style={[s.extras, { color: place.ink }]}>{extras(lesson)}</Text>}
               </View>
             </Pressable3D>
           );
@@ -82,6 +85,13 @@ export default function UnitScreen() {
       </ScrollView>
     </SafeAreaView>
   );
+}
+
+/** What a lesson holds besides drills, e.g. "Song · Picture it". */
+function extras(lesson: Lesson): string {
+  const kinds = [...new Set((lesson.readings ?? []).map((r) => READING_LABEL[r.kind]))];
+  if (lesson.visuals?.length) kinds.push('Picture it');
+  return kinds.join(' · ');
 }
 
 const makeStyles = (p: Palette) =>
@@ -97,6 +107,7 @@ const makeStyles = (p: Palette) =>
     cardTitle: { fontSize: typography.large, fontFamily: fonts.title, color: p.text },
     canDo: { flexDirection: 'row', gap: spacing.sm, alignItems: 'flex-start' },
     text: { flex: 1, fontSize: typography.body, fontFamily: fonts.regular, color: p.text },
+    extras: { fontSize: typography.small, fontFamily: fonts.bold, marginTop: 2 },
     lesson: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, padding: spacing.md },
     locked: { opacity: 0.55 },
     stamp: { width: sz(40), height: sz(40), borderRadius: 999, borderWidth: 2, borderStyle: 'dashed', alignItems: 'center', justifyContent: 'center' },
