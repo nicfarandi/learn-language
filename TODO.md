@@ -15,10 +15,6 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 **B1** (Stage 5)
 
-- [ ] Unit 36: Telling it well
-- [ ] Unit 37: Before that
-- [ ] Unit 38: Time words
-- [ ] Unit 39: Negatives
 - [ ] Unit 40: If I could
 - [ ] Unit 41: It's necessary that
 - [ ] Unit 42: How I feel
@@ -132,6 +128,10 @@ How to pick it up in a new session: `planning/CONTENT-WORKFLOW.md`. Plan: `plann
 
 ## Done
 
+- [x] Unit 39: Negatives — ne… plus / rien / personne / aucun / ni… ni / que; story La journée sans téléphone
+- [x] Unit 38: Time words — depuis, il y a, pendant, pour, dans, en; job interview dialogue
+- [x] Unit 37: Before that — plus-que-parfait, déjà / pas encore, family memories; letter from Grandpa Louis
+- [x] Unit 36: Telling it well — venir de, en train de, sur le point de; anecdotes; story Les clés perdues
 - [x] Top-up units 31–34: lesson 5 in each (76 words): describing people (+ grandmother's house), holidays (+ À la claire fontaine), films and books (+ cinema debate), news and media (+ Basile's prize article). **Step 0 done: A1–A2 now 1,502 words** (was 896; plan ~1,800, the rest comes back in B1)
 - [x] Top-up units 25–30: lesson 5 in each (111 words): gifts and favours, groceries (+ song with en), plans and the stars (+ Olive's predictions), Paris or the countryside (+ rent chart), work and tech (+ first email), the doctor (+ advice scale); recorded
 - [x] Top-up units 19–24: lesson 5 in each (108 words): -ir/-re verbs and the market, weekend activities (+ postcard), the être verbs house, story connectors (+ mystery story), childhood (+ Au clair de la lune), mishaps (+ background/event timeline); recorded

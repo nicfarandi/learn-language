@@ -1,0 +1,1568 @@
+{
+  "id": "u38",
+  "number": 38,
+  "title": "Time words",
+  "summary": "Say how long something has been going on with depuis and ça fait… que, say when it happened with il y a, and use pendant, pour, dans and en for periods and future times. The last lesson is a job interview at a local newspaper.",
+  "canDo": [
+    "I can say how long something has been going on, for example Je travaille ici depuis deux ans and Ça fait trois jours qu'il pleut.",
+    "I can say when something happened, for example Il y a dix minutes, Minou dormait, and how long something lasted, for example J'ai habité à Lyon pendant deux ans.",
+    "I can say when something will happen, for example Le train part dans dix minutes, and in which season or month, for example En été, nous partons en vacances.",
+    "I can talk about my work and skills in a job interview, for example J'ai une expérience de deux ans and Je suis motivé et sérieux."
+  ],
+  "lessons": [
+    {
+      "id": "u38-l1",
+      "title": "Since (depuis)",
+      "goal": "Say since when something has been going on, and what was still going on at a moment in the past.",
+      "notes": [
+        {
+          "id": "u38-l1-n1",
+          "title": "Depuis with a date, and depuis que",
+          "body": "With a **date** or a **time point**, *depuis* means *since*. Use it with the **present** when the thing is still going on. Before a full clause (a subject and a verb), use **depuis que**, which also means *since*.",
+          "examples": [
+            {
+              "fr": "Je travaille ici depuis 2020.",
+              "en": "I have worked here since 2020. (I still do.)"
+            },
+            {
+              "fr": "Il fait froid depuis lundi.",
+              "en": "It has been cold since Monday."
+            },
+            {
+              "fr": "Depuis que je suis à Paris, je mange mieux.",
+              "en": "Since I have been in Paris, I eat better."
+            }
+          ]
+        },
+        {
+          "id": "u38-l1-n2",
+          "title": "Depuis with the imparfait: had been going on",
+          "body": "If something was **still going on** at a moment in the past, use *depuis* with the **imparfait**. English says *had been*. Then the second event, the one that interrupted, goes in the passé composé with *quand*.",
+          "examples": [
+            {
+              "fr": "Il pleuvait depuis une heure quand je suis arrivé.",
+              "en": "It had been raining for an hour when I arrived."
+            },
+            {
+              "fr": "J'habitais à Lyon depuis deux ans.",
+              "en": "I had been living in Lyon for two years."
+            },
+            {
+              "fr": "Nous attendions depuis dix minutes quand le bus est venu.",
+              "en": "We had been waiting for ten minutes when the bus came."
+            }
+          ]
+        },
+        {
+          "id": "u38-l1-n3",
+          "title": "À partir de and jusqu'à: from and until",
+          "body": "**À partir de** gives the start of a period, and **jusqu'à** gives the end. Use them together for a whole period: *du lundi jusqu'au vendredi*. *À partir de* also works for a start date: *à partir de demain*.",
+          "examples": [
+            {
+              "fr": "À partir de demain, je travaille à la boulangerie.",
+              "en": "From tomorrow, I work at the bakery."
+            },
+            {
+              "fr": "Le bureau est ouvert jusqu'à dix-huit heures.",
+              "en": "The office is open until six o'clock."
+            },
+            {
+              "fr": "Le cours va de neuf heures jusqu'à midi.",
+              "en": "The class runs from nine o'clock until noon."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u38-l1-w1",
+          "fr": "depuis que",
+          "en": "since (followed by a full sentence)",
+          "tip": "Depuis que je suis là = since I have been here."
+        },
+        {
+          "id": "u38-l1-w2",
+          "fr": "à partir de",
+          "en": "from (a date or time on)",
+          "tip": "À partir de demain = from tomorrow."
+        },
+        {
+          "id": "u38-l1-w3",
+          "fr": "jusqu'à",
+          "en": "until, up to",
+          "tip": "Jusqu'à ce soir = until this evening."
+        },
+        {
+          "id": "u38-l1-w4",
+          "fr": "une période",
+          "en": "period of time",
+          "tip": "Une période difficile = a difficult time."
+        },
+        {
+          "id": "u38-l1-w5",
+          "fr": "une durée",
+          "en": "length, duration",
+          "tip": "La durée du voyage = the length of the trip."
+        },
+        {
+          "id": "u38-l1-w6",
+          "fr": "une décennie",
+          "en": "decade (ten years)",
+          "tip": "Une décennie = dix ans."
+        },
+        {
+          "id": "u38-l1-w7",
+          "fr": "un siècle",
+          "en": "century",
+          "tip": "Le vingtième siècle = the twentieth century."
+        },
+        {
+          "id": "u38-l1-w9",
+          "fr": "un trimestre",
+          "en": "term, quarter (three months)",
+          "tip": "Le trimestre commence en septembre."
+        },
+        {
+          "id": "u38-l1-w10",
+          "fr": "une quinzaine",
+          "en": "about fifteen, a fortnight",
+          "tip": "Une quinzaine de jours = about two weeks."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u38-l1-s1",
+          "fr": "Je travaille ici depuis 2020.",
+          "en": "I have worked here since 2020.",
+          "note": "u38-l1-n1"
+        },
+        {
+          "id": "u38-l1-s2",
+          "fr": "Il fait froid depuis lundi.",
+          "en": "It has been cold since Monday.",
+          "note": "u38-l1-n1"
+        },
+        {
+          "id": "u38-l1-s3",
+          "fr": "Depuis que je suis à Paris, je mange mieux.",
+          "en": "Since I have been in Paris, I eat better.",
+          "note": "u38-l1-n1"
+        },
+        {
+          "id": "u38-l1-s4",
+          "fr": "Il pleuvait depuis une heure quand je suis arrivé.",
+          "en": "It had been raining for an hour when I arrived.",
+          "note": "u38-l1-n2"
+        },
+        {
+          "id": "u38-l1-s5",
+          "fr": "J'habitais à Lyon depuis deux ans.",
+          "en": "I had been living in Lyon for two years.",
+          "note": "u38-l1-n2"
+        },
+        {
+          "id": "u38-l1-s6",
+          "fr": "À partir de demain, je travaille à la boulangerie.",
+          "en": "From tomorrow, I work at the bakery.",
+          "note": "u38-l1-n3"
+        },
+        {
+          "id": "u38-l1-s7",
+          "fr": "Le bureau est ouvert jusqu'à dix-huit heures.",
+          "en": "The office is open until six o'clock.",
+          "note": "u38-l1-n3"
+        },
+        {
+          "id": "u38-l1-s8",
+          "fr": "Le mariage de Léa est dans une quinzaine de jours.",
+          "en": "Léa's wedding is in about two weeks."
+        },
+        {
+          "id": "u38-l1-s9",
+          "fr": "Une décennie, c'est dix ans.",
+          "en": "A decade is ten years."
+        },
+        {
+          "id": "u38-l1-s10",
+          "fr": "Mon grand-père a été médecin pendant quarante ans.",
+          "en": "My grandfather was a doctor for forty years."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u38-l1-g1",
+          "prompt": "Je travaille ici ___ 2020.",
+          "en": "I have worked here since 2020.",
+          "answer": "depuis",
+          "options": [
+            "depuis",
+            "pendant",
+            "dans"
+          ],
+          "why": "u38-l1-n1"
+        },
+        {
+          "id": "u38-l1-g2",
+          "prompt": "Il pleuvait ___ une heure quand je suis arrivé.",
+          "en": "It had been raining for an hour when I arrived.",
+          "answer": "depuis",
+          "options": [
+            "depuis",
+            "pendant",
+            "il y a"
+          ],
+          "why": "u38-l1-n2"
+        },
+        {
+          "id": "u38-l1-g3",
+          "prompt": "___ que je suis à Paris, je mange mieux.",
+          "en": "Since I have been in Paris, I eat better.",
+          "answer": "Depuis",
+          "options": [
+            "Depuis",
+            "Pendant",
+            "Dans"
+          ],
+          "why": "u38-l1-n1"
+        },
+        {
+          "id": "u38-l1-g4",
+          "prompt": "Le bureau est ouvert ___ dix-huit heures.",
+          "en": "The office is open until six o'clock.",
+          "answer": "jusqu'à",
+          "options": [
+            "jusqu'à",
+            "à partir de",
+            "pendant"
+          ],
+          "why": "u38-l1-n3"
+        },
+        {
+          "id": "u38-l1-g5",
+          "prompt": "___ demain, je travaille à la boulangerie.",
+          "en": "From tomorrow, I work at the bakery.",
+          "answer": "À partir de",
+          "options": [
+            "À partir de",
+            "Jusqu'à",
+            "Depuis"
+          ],
+          "why": "u38-l1-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u38-l1-v1",
+          "kind": "timeline",
+          "title": "Il y a, depuis and dans on one line",
+          "caption": "Il y a looks back to a point in time. Depuis runs from then until now. Dans looks ahead.",
+          "points": [
+            {
+              "label": "Two years ago",
+              "fr": "Il y a deux ans, j'ai commencé.",
+              "en": "Two years ago, I started."
+            },
+            {
+              "label": "From then until now",
+              "fr": "Je travaille ici depuis deux ans.",
+              "en": "I have worked here for two years, and I still do."
+            },
+            {
+              "label": "In two years",
+              "fr": "Dans deux ans, je serai chef.",
+              "en": "In two years, I will be the boss."
+            }
+          ]
+        },
+        {
+          "id": "u38-l1-v2",
+          "kind": "table",
+          "title": "Units of time, from small to big",
+          "caption": "Use them with depuis or pendant: depuis une décennie, pendant un siècle.",
+          "head": [
+            "French",
+            "English",
+            "Length"
+          ],
+          "rows": [
+            [
+              "une quinzaine",
+              "about a fortnight",
+              "about 15 days"
+            ],
+            [
+              "un trimestre",
+              "a term, a quarter of a year",
+              "3 months"
+            ],
+            [
+              "une décennie",
+              "a decade",
+              "10 years"
+            ],
+            [
+              "un siècle",
+              "a century",
+              "100 years"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u38-l2",
+      "title": "Ago (il y a)",
+      "goal": "Say how long ago something happened, and how long something has been going on with ça fait… que.",
+      "notes": [
+        {
+          "id": "u38-l2-n1",
+          "title": "Il y a: ago",
+          "body": "**Il y a** + a time means *ago*. It is always *il y a*, even in the past. Use it with the **passé composé** or the **imparfait**, never with the present. It always goes before the time: *il y a dix minutes*.",
+          "examples": [
+            {
+              "fr": "Il y a deux ans, j'ai déménagé à Lyon.",
+              "en": "Two years ago, I moved to Lyon."
+            },
+            {
+              "fr": "Il y a dix minutes, Minou dormait sur le canapé.",
+              "en": "Ten minutes ago, Minou was sleeping on the sofa."
+            },
+            {
+              "fr": "Il y a trois jours, Léa est allée au marché.",
+              "en": "Three days ago, Léa went to the market."
+            }
+          ]
+        },
+        {
+          "id": "u38-l2-n2",
+          "title": "Ça fait… que: it has been… since",
+          "body": "**Ça fait** + a time + **que** + the **present** is the spoken way to say how long something has been going on. It means the same as *depuis*. Say *ça fait* first, then the time, then *que*. Ask with *Ça fait combien de temps que… ?*",
+          "examples": [
+            {
+              "fr": "Ça fait deux ans que j'habite ici.",
+              "en": "I have been living here for two years."
+            },
+            {
+              "fr": "Ça fait trois jours qu'il pleut.",
+              "en": "It has been raining for three days."
+            },
+            {
+              "fr": "Ça fait combien de temps que tu attends ?",
+              "en": "How long have you been waiting?"
+            }
+          ]
+        },
+        {
+          "id": "u38-l2-n3",
+          "title": "Last year and lately",
+          "body": "**L'an dernier** (last year) is a short way to say *l'année dernière*. **Dernièrement** means *lately*, for the last little while. Both are about the past, so they go with the passé composé.",
+          "examples": [
+            {
+              "fr": "L'an dernier, je suis allé en Bretagne.",
+              "en": "Last year, I went to Brittany."
+            },
+            {
+              "fr": "Dernièrement, j'ai beaucoup lu.",
+              "en": "Lately, I have read a lot."
+            },
+            {
+              "fr": "Dernièrement, il y a eu un grand événement en ville.",
+              "en": "Lately, there has been a big event in town."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u38-l2-w1",
+          "fr": "ça fait… que",
+          "en": "it has been… since",
+          "tip": "Ça fait deux ans que j'habite ici = I have lived here for two years."
+        },
+        {
+          "id": "u38-l2-w2",
+          "fr": "l'an dernier",
+          "en": "last year",
+          "tip": "Short for l'année dernière."
+        },
+        {
+          "id": "u38-l2-w3",
+          "fr": "dernièrement",
+          "en": "lately, recently",
+          "tip": "Dernièrement, j'ai beaucoup lu = lately I have read a lot."
+        },
+        {
+          "id": "u38-l2-w4",
+          "fr": "un événement",
+          "en": "event",
+          "tip": "Un grand événement = a big event."
+        },
+        {
+          "id": "u38-l2-w5",
+          "fr": "une étape",
+          "en": "stage, milestone",
+          "tip": "Une étape importante = an important step."
+        },
+        {
+          "id": "u38-l2-w8",
+          "fr": "un instant",
+          "en": "moment, instant",
+          "tip": "Un instant, s'il vous plaît = one moment, please."
+        },
+        {
+          "id": "u38-l2-w9",
+          "fr": "une naissance",
+          "en": "birth",
+          "tip": "La naissance d'un enfant = the birth of a child."
+        },
+        {
+          "id": "u38-l2-w10",
+          "fr": "un déménagement",
+          "en": "moving house",
+          "tip": "Le déménagement est demain = the move is tomorrow."
+        },
+        {
+          "id": "u38-l2-w12",
+          "fr": "un changement",
+          "en": "change",
+          "tip": "Un grand changement = a big change."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u38-l2-s1",
+          "fr": "Il y a deux ans, j'ai déménagé à Lyon.",
+          "en": "Two years ago, I moved to Lyon.",
+          "note": "u38-l2-n1"
+        },
+        {
+          "id": "u38-l2-s2",
+          "fr": "Il y a dix minutes, Minou dormait sur le canapé.",
+          "en": "Ten minutes ago, Minou was sleeping on the sofa.",
+          "note": "u38-l2-n1"
+        },
+        {
+          "id": "u38-l2-s3",
+          "fr": "Ça fait deux ans que j'habite ici.",
+          "en": "I have been living here for two years.",
+          "note": "u38-l2-n2"
+        },
+        {
+          "id": "u38-l2-s4",
+          "fr": "Ça fait trois jours qu'il pleut.",
+          "en": "It has been raining for three days.",
+          "note": "u38-l2-n2"
+        },
+        {
+          "id": "u38-l2-s5",
+          "fr": "Ça fait combien de temps que tu attends ?",
+          "en": "How long have you been waiting?",
+          "note": "u38-l2-n2"
+        },
+        {
+          "id": "u38-l2-s6",
+          "fr": "L'an dernier, je suis allé en Bretagne.",
+          "en": "Last year, I went to Brittany.",
+          "note": "u38-l2-n3"
+        },
+        {
+          "id": "u38-l2-s7",
+          "fr": "Dernièrement, j'ai beaucoup lu.",
+          "en": "Lately, I have read a lot.",
+          "note": "u38-l2-n3"
+        },
+        {
+          "id": "u38-l2-s8",
+          "fr": "La naissance d'un enfant est une grande étape.",
+          "en": "The birth of a child is a big milestone."
+        },
+        {
+          "id": "u38-l2-s9",
+          "fr": "Le déménagement a pris un jour entier.",
+          "en": "The move took a whole day."
+        },
+        {
+          "id": "u38-l2-s10",
+          "fr": "Jadis, les gens se déplaçaient à pied.",
+          "en": "Long ago, people got around on foot."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u38-l2-g1",
+          "prompt": "Je suis arrivé ___ deux heures.",
+          "en": "I arrived two hours ago.",
+          "answer": "il y a",
+          "options": [
+            "il y a",
+            "depuis",
+            "pendant"
+          ],
+          "why": "u38-l2-n1"
+        },
+        {
+          "id": "u38-l2-g2",
+          "prompt": "Ça ___ deux ans que j'habite ici.",
+          "en": "I have lived here for two years.",
+          "answer": "fait",
+          "options": [
+            "fait",
+            "est",
+            "a"
+          ],
+          "why": "u38-l2-n2"
+        },
+        {
+          "id": "u38-l2-g3",
+          "prompt": "___ dernier, je suis allé en Bretagne.",
+          "en": "Last year, I went to Brittany.",
+          "answer": "L'an",
+          "options": [
+            "L'an",
+            "Le",
+            "La"
+          ],
+          "why": "u38-l2-n3"
+        },
+        {
+          "id": "u38-l2-g4",
+          "prompt": "Il y a trois jours, Léa ___ au marché.",
+          "en": "Three days ago, Léa went to the market.",
+          "answer": "est allée",
+          "options": [
+            "est allée",
+            "a allé",
+            "allait"
+          ],
+          "why": "u38-l2-n1"
+        },
+        {
+          "id": "u38-l2-g5",
+          "prompt": "Ça fait une heure ___ je t'attends.",
+          "en": "I have been waiting for you for an hour.",
+          "answer": "que",
+          "options": [
+            "que",
+            "qui",
+            "de"
+          ],
+          "why": "u38-l2-n2"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u38-l2-v1",
+          "kind": "table",
+          "title": "Looking back in time",
+          "caption": "Four ways to talk about the past and the time since. Read across: French, English, then an example.",
+          "head": [
+            "French",
+            "English",
+            "Example"
+          ],
+          "rows": [
+            [
+              "il y a deux ans",
+              "two years ago",
+              "Il y a deux ans, j'étais étudiant."
+            ],
+            [
+              "ça fait… que",
+              "it has been… since",
+              "Ça fait deux ans que j'habite ici."
+            ],
+            [
+              "l'an dernier",
+              "last year",
+              "L'an dernier, je suis allé en Bretagne."
+            ],
+            [
+              "dernièrement",
+              "lately",
+              "Dernièrement, j'ai beaucoup lu."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u38-l3",
+      "title": "For (pendant / pour)",
+      "goal": "Say how long something lasted, and how long a plan or a stay will be.",
+      "notes": [
+        {
+          "id": "u38-l3-n1",
+          "title": "Pendant: a period that is over",
+          "body": "**Pendant** (for) is used for a period that is **finished**, so it goes with the passé composé or the imparfait. In speech you can drop it: *j'ai habité un an ici*. Keep it when you want to be clear about the length.",
+          "examples": [
+            {
+              "fr": "J'ai travaillé pendant un an au bureau.",
+              "en": "I worked at the office for a year."
+            },
+            {
+              "fr": "Il a plu pendant toute la nuit.",
+              "en": "It rained all night long."
+            },
+            {
+              "fr": "Pendant mon séjour, j'ai fait une visite à Léa.",
+              "en": "During my stay, I visited Léa."
+            }
+          ]
+        },
+        {
+          "id": "u38-l3-n2",
+          "title": "Pour: a planned length, or for someone",
+          "body": "**Pour** (for) is used for a **planned** length of time, with the present or future: *je pars pour une semaine*. It is also used for who something is *for*: *un cadeau pour toi*.",
+          "examples": [
+            {
+              "fr": "Je pars pour une semaine.",
+              "en": "I am leaving for a week."
+            },
+            {
+              "fr": "C'est un cadeau pour toi.",
+              "en": "It's a present for you."
+            },
+            {
+              "fr": "Nous avons un billet pour le week-end.",
+              "en": "We have a ticket for the weekend."
+            }
+          ]
+        },
+        {
+          "id": "u38-l3-n3",
+          "title": "Longtemps and pour toujours",
+          "body": "**Longtemps** means *for a long time*. **Pour toujours** means *for ever*. With *ce n'est pas*, *pour longtemps* means *not for long*. Do not mix this up with *il y a longtemps*, which means *a long time ago*.",
+          "examples": [
+            {
+              "fr": "J'ai attendu longtemps.",
+              "en": "I waited a long time."
+            },
+            {
+              "fr": "Je reste ici pour toujours.",
+              "en": "I am staying here forever."
+            },
+            {
+              "fr": "Ce n'est pas pour longtemps.",
+              "en": "It's not for long."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u38-l3-w1",
+          "fr": "un séjour",
+          "en": "stay",
+          "tip": "Un séjour à Nice = a stay in Nice."
+        },
+        {
+          "id": "u38-l3-w2",
+          "fr": "un vol",
+          "en": "flight",
+          "tip": "Un vol direct = a direct flight."
+        },
+        {
+          "id": "u38-l3-w3",
+          "fr": "une visite",
+          "en": "visit",
+          "tip": "Rendre visite à quelqu'un = to visit someone."
+        },
+        {
+          "id": "u38-l3-w4",
+          "fr": "une absence",
+          "en": "absence",
+          "tip": "Une absence de deux jours = two days away."
+        },
+        {
+          "id": "u38-l3-w5",
+          "fr": "un trajet",
+          "en": "journey, trip (short)",
+          "tip": "Mon trajet pour le bureau = my journey to work."
+        },
+        {
+          "id": "u38-l3-w7",
+          "fr": "un quart d'heure",
+          "en": "quarter of an hour",
+          "tip": "Un quart d'heure = 15 minutes."
+        },
+        {
+          "id": "u38-l3-w8",
+          "fr": "une demi-heure",
+          "en": "half an hour",
+          "tip": "Une demi-heure = 30 minutes."
+        },
+        {
+          "id": "u38-l3-w9",
+          "fr": "longtemps",
+          "en": "for a long time",
+          "tip": "Ça prend longtemps = it takes a long time."
+        },
+        {
+          "id": "u38-l3-w10",
+          "fr": "une escale",
+          "en": "stopover",
+          "tip": "Le vol fait une escale à Londres = the flight stops over in London."
+        },
+        {
+          "id": "u38-l3-w11",
+          "fr": "un voyage",
+          "en": "trip, journey",
+          "tip": "Bon voyage ! = have a good trip!"
+        },
+        {
+          "id": "u38-l3-w12",
+          "fr": "un projet",
+          "en": "project, plan",
+          "tip": "Un projet pour l'été = a plan for the summer."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u38-l3-s1",
+          "fr": "J'ai travaillé pendant un an au bureau.",
+          "en": "I worked at the office for a year.",
+          "note": "u38-l3-n1"
+        },
+        {
+          "id": "u38-l3-s2",
+          "fr": "Il a plu pendant toute la nuit.",
+          "en": "It rained all night long.",
+          "note": "u38-l3-n1"
+        },
+        {
+          "id": "u38-l3-s3",
+          "fr": "Je pars pour une semaine.",
+          "en": "I am leaving for a week.",
+          "note": "u38-l3-n2"
+        },
+        {
+          "id": "u38-l3-s4",
+          "fr": "C'est un cadeau pour toi.",
+          "en": "It's a present for you.",
+          "note": "u38-l3-n2"
+        },
+        {
+          "id": "u38-l3-s5",
+          "fr": "Ce n'est pas pour longtemps.",
+          "en": "It's not for long.",
+          "note": "u38-l3-n3"
+        },
+        {
+          "id": "u38-l3-s6",
+          "fr": "J'ai attendu longtemps, puis j'ai pris le train.",
+          "en": "I waited a long time, then I took the train.",
+          "note": "u38-l3-n3"
+        },
+        {
+          "id": "u38-l3-s7",
+          "fr": "Je reste ici pour toujours.",
+          "en": "I am staying here forever.",
+          "note": "u38-l3-n3"
+        },
+        {
+          "id": "u38-l3-s8",
+          "fr": "Mon trajet pour le bureau dure un quart d'heure.",
+          "en": "My journey to the office takes a quarter of an hour."
+        },
+        {
+          "id": "u38-l3-s9",
+          "fr": "Le vol pour Londres dure une heure et vingt minutes.",
+          "en": "The flight to London takes one hour and twenty minutes."
+        },
+        {
+          "id": "u38-l3-s10",
+          "fr": "Pendant mon séjour, j'ai fait une visite à Léa.",
+          "en": "During my stay, I visited Léa.",
+          "note": "u38-l3-n1"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u38-l3-g1",
+          "prompt": "Je suis resté au bureau ___ trois heures.",
+          "en": "I stayed at the office for three hours.",
+          "answer": "pendant",
+          "options": [
+            "pendant",
+            "pour",
+            "depuis"
+          ],
+          "why": "u38-l3-n1"
+        },
+        {
+          "id": "u38-l3-g2",
+          "prompt": "Je pars ___ une semaine à Nice.",
+          "en": "I am leaving for a week to Nice.",
+          "answer": "pour",
+          "options": [
+            "pour",
+            "depuis",
+            "il y a"
+          ],
+          "why": "u38-l3-n2"
+        },
+        {
+          "id": "u38-l3-g3",
+          "prompt": "Je reste ici ___.",
+          "en": "I am staying here forever.",
+          "answer": "pour toujours",
+          "options": [
+            "pour toujours",
+            "longtemps",
+            "pendant toujours"
+          ],
+          "why": "u38-l3-n3"
+        },
+        {
+          "id": "u38-l3-g4",
+          "prompt": "Ce n'est pas ___.",
+          "en": "It's not for long.",
+          "answer": "pour longtemps",
+          "options": [
+            "pour longtemps",
+            "pour toujours",
+            "il y a longtemps"
+          ],
+          "why": "u38-l3-n3"
+        },
+        {
+          "id": "u38-l3-g5",
+          "prompt": "___ mon séjour, j'ai fait une visite à Léa.",
+          "en": "During my stay, I visited Léa.",
+          "answer": "Pendant",
+          "options": [
+            "Pendant",
+            "Pour",
+            "Depuis"
+          ],
+          "why": "u38-l3-n1"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u38-l3-v1",
+          "kind": "bars",
+          "title": "How long a trip takes",
+          "unit": "min",
+          "caption": "Rounded figures, in minutes, for comparison. A quarter of an hour is 15 minutes; a half hour is 30.",
+          "items": [
+            {
+              "label": "un quart d'heure",
+              "value": 15
+            },
+            {
+              "label": "une demi-heure",
+              "value": 30
+            },
+            {
+              "label": "un vol Paris–Londres",
+              "value": 80
+            },
+            {
+              "label": "un trajet en TGV Paris–Lyon",
+              "value": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u38-l4",
+      "title": "In (dans / en)",
+      "goal": "Say when something will happen, how long it takes, and in which season or month it happens.",
+      "notes": [
+        {
+          "id": "u38-l4-n1",
+          "title": "En with seasons, months and years",
+          "body": "**En** (in) goes with a month, a year and most seasons: *en été*, *en mars*, *en 2030*. The exception is spring: **au printemps**. Use *en* too for *en semaine* (on weekdays) and *en vacances* (on holiday).",
+          "examples": [
+            {
+              "fr": "En été, nous partons en vacances.",
+              "en": "In summer, we go on holiday."
+            },
+            {
+              "fr": "Il est né en mars.",
+              "en": "He was born in March."
+            },
+            {
+              "fr": "Au printemps, je fais du vélo.",
+              "en": "In spring, I ride a bike."
+            }
+          ]
+        },
+        {
+          "id": "u38-l4-n2",
+          "title": "Dans for later, en for how long it takes",
+          "body": "**Dans** + a time means *in* (later): *dans dix minutes* is *ten minutes from now*. **En** + a time means *in* (how long it takes): *je finis en vingt minutes* is *it takes me twenty minutes*. Use *dans* for the future and *en* for the duration of a task.",
+          "examples": [
+            {
+              "fr": "Le train part dans dix minutes.",
+              "en": "The train leaves in ten minutes."
+            },
+            {
+              "fr": "Je finis le gâteau en vingt minutes.",
+              "en": "I finish the cake in twenty minutes."
+            },
+            {
+              "fr": "Je reviens en quelques minutes.",
+              "en": "I'll be back in a few minutes."
+            }
+          ]
+        },
+        {
+          "id": "u38-l4-n3",
+          "title": "D'ici peu, au bout de and la prochaine fois",
+          "body": "**D'ici peu** means *before long*, *soon*. **Au bout de** + a time means *after* a period, at the end of it: *au bout d'une heure*. **La prochaine fois** means *next time*.",
+          "examples": [
+            {
+              "fr": "D'ici peu, il fera beau.",
+              "en": "Before long, it will be nice weather."
+            },
+            {
+              "fr": "Au bout d'une heure, Léa est arrivée.",
+              "en": "After an hour, Léa arrived."
+            },
+            {
+              "fr": "La prochaine fois, je prends le train.",
+              "en": "Next time, I'll take the train."
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u38-l4-w1",
+          "fr": "en été",
+          "en": "in summer",
+          "tip": "En été, il fait chaud = in summer, it is hot."
+        },
+        {
+          "id": "u38-l4-w2",
+          "fr": "en hiver",
+          "en": "in winter",
+          "tip": "En hiver, il fait froid = in winter, it is cold."
+        },
+        {
+          "id": "u38-l4-w3",
+          "fr": "en automne",
+          "en": "in autumn",
+          "tip": "En automne, les feuilles tombent = in autumn, the leaves fall."
+        },
+        {
+          "id": "u38-l4-w4",
+          "fr": "au printemps",
+          "en": "in spring",
+          "tip": "The exception: au, not en."
+        },
+        {
+          "id": "u38-l4-w5",
+          "fr": "en quelques minutes",
+          "en": "in a few minutes",
+          "tip": "Je reviens en quelques minutes = I'll be back in a few minutes."
+        },
+        {
+          "id": "u38-l4-w6",
+          "fr": "en vacances",
+          "en": "on holiday",
+          "tip": "Nous sommes en vacances = we are on holiday."
+        },
+        {
+          "id": "u38-l4-w7",
+          "fr": "en semaine",
+          "en": "on weekdays",
+          "tip": "En semaine = Monday to Friday."
+        },
+        {
+          "id": "u38-l4-w8",
+          "fr": "en plein air",
+          "en": "outdoors",
+          "tip": "Un repas en plein air = a meal outdoors."
+        },
+        {
+          "id": "u38-l4-w9",
+          "fr": "d'ici peu",
+          "en": "before long, soon",
+          "tip": "D'ici peu = soon, but not right now."
+        },
+        {
+          "id": "u38-l4-w12",
+          "fr": "en cours",
+          "en": "in progress, under way",
+          "tip": "Les travaux sont en cours = the work is in progress."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u38-l4-s1",
+          "fr": "En été, nous partons en vacances.",
+          "en": "In summer, we go on holiday.",
+          "note": "u38-l4-n1"
+        },
+        {
+          "id": "u38-l4-s2",
+          "fr": "Il est né en mars.",
+          "en": "He was born in March.",
+          "note": "u38-l4-n1"
+        },
+        {
+          "id": "u38-l4-s3",
+          "fr": "En hiver, il fait froid à Lyon.",
+          "en": "In winter, it is cold in Lyon.",
+          "note": "u38-l4-n1"
+        },
+        {
+          "id": "u38-l4-s4",
+          "fr": "Au printemps, je fais du vélo.",
+          "en": "In spring, I ride a bike.",
+          "note": "u38-l4-n1"
+        },
+        {
+          "id": "u38-l4-s5",
+          "fr": "Le train part dans dix minutes.",
+          "en": "The train leaves in ten minutes.",
+          "note": "u38-l4-n2"
+        },
+        {
+          "id": "u38-l4-s6",
+          "fr": "Je finis le gâteau en vingt minutes.",
+          "en": "I finish the cake in twenty minutes.",
+          "note": "u38-l4-n2"
+        },
+        {
+          "id": "u38-l4-s7",
+          "fr": "D'ici peu, il fera beau.",
+          "en": "Before long, it will be nice weather.",
+          "note": "u38-l4-n3"
+        },
+        {
+          "id": "u38-l4-s8",
+          "fr": "Au bout d'une heure, Léa est arrivée.",
+          "en": "After an hour, Léa arrived.",
+          "note": "u38-l4-n3"
+        },
+        {
+          "id": "u38-l4-s9",
+          "fr": "La prochaine fois, je prends le train.",
+          "en": "Next time, I'll take the train.",
+          "note": "u38-l4-n3"
+        },
+        {
+          "id": "u38-l4-s10",
+          "fr": "En semaine, je travaille au bureau.",
+          "en": "On weekdays, I work at the office."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u38-l4-g1",
+          "prompt": "___ été, nous partons en vacances.",
+          "en": "In summer, we go on holiday.",
+          "answer": "En",
+          "options": [
+            "En",
+            "Au",
+            "Dans"
+          ],
+          "why": "u38-l4-n1"
+        },
+        {
+          "id": "u38-l4-g2",
+          "prompt": "Le train part ___ dix minutes.",
+          "en": "The train leaves in ten minutes.",
+          "answer": "dans",
+          "options": [
+            "dans",
+            "en",
+            "au bout de"
+          ],
+          "why": "u38-l4-n2"
+        },
+        {
+          "id": "u38-l4-g3",
+          "prompt": "Je finis le gâteau ___ vingt minutes.",
+          "en": "I finish the cake in twenty minutes.",
+          "answer": "en",
+          "options": [
+            "en",
+            "pendant",
+            "il y a"
+          ],
+          "why": "u38-l4-n2"
+        },
+        {
+          "id": "u38-l4-g4",
+          "prompt": "Il est né ___ mars.",
+          "en": "He was born in March.",
+          "answer": "en",
+          "options": [
+            "en",
+            "au",
+            "dans"
+          ],
+          "why": "u38-l4-n1"
+        },
+        {
+          "id": "u38-l4-g5",
+          "prompt": "Au ___, je fais du vélo.",
+          "en": "In spring, I ride a bike.",
+          "answer": "printemps",
+          "options": [
+            "printemps",
+            "été",
+            "automne"
+          ],
+          "why": "u38-l4-n1"
+        },
+        {
+          "id": "u38-l4-g6",
+          "prompt": "Au ___ d'une heure, Léa est arrivée.",
+          "en": "After an hour, Léa arrived.",
+          "answer": "bout",
+          "options": [
+            "bout",
+            "fin",
+            "moment"
+          ],
+          "why": "u38-l4-n3"
+        }
+      ],
+      "visuals": [
+        {
+          "id": "u38-l4-v1",
+          "kind": "scale",
+          "title": "How far away is it?",
+          "caption": "From the very near future to the far future. Dans and d'ici peu both look ahead; the closer the time, the less you need to say.",
+          "from": "soon",
+          "to": "far away",
+          "items": [
+            {
+              "fr": "d'ici peu",
+              "en": "before long"
+            },
+            {
+              "fr": "dans une heure",
+              "en": "in an hour"
+            },
+            {
+              "fr": "dans un mois",
+              "en": "in a month"
+            },
+            {
+              "fr": "dans un an",
+              "en": "in a year"
+            },
+            {
+              "fr": "dans dix ans",
+              "en": "in ten years"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u38-l5",
+      "title": "A job interview",
+      "goal": "Follow a job interview, answer questions about your work and skills, and use depuis, il y a, pendant and dans.",
+      "notes": [
+        {
+          "id": "u38-l5-n1",
+          "title": "Depuis, pendant or il y a in an interview",
+          "body": "In a job interview, use **depuis** for a job you still have, **pendant** for a job that has ended, and **il y a** for when you finished or got something. Say the time clearly, because the employer wants to know how long.",
+          "examples": [
+            {
+              "fr": "Je travaille ici depuis deux ans.",
+              "en": "I have worked here for two years."
+            },
+            {
+              "fr": "J'ai écrit pour le journal pendant mes études.",
+              "en": "I wrote for the paper during my studies."
+            },
+            {
+              "fr": "J'ai obtenu mon diplôme il y a deux ans.",
+              "en": "I got my diploma two years ago."
+            }
+          ]
+        },
+        {
+          "id": "u38-l5-n2",
+          "title": "Talking to an interviewer: vous, votre, vos",
+          "body": "In an interview, speak to the interviewer with **vous**. For *your*, use **votre** (one thing) or **vos** (more than one). Start questions with *Parlez-moi de…* (tell me about…), *Pourquoi…?* (why…?) or *Quelles sont…?* (what are…?).",
+          "examples": [
+            {
+              "fr": "Parlez-moi de votre expérience.",
+              "en": "Tell me about your experience."
+            },
+            {
+              "fr": "Pourquoi voulez-vous ce poste ?",
+              "en": "Why do you want this job?"
+            },
+            {
+              "fr": "Quelles sont vos compétences ?",
+              "en": "What are your skills?"
+            }
+          ]
+        },
+        {
+          "id": "u38-l5-n3",
+          "title": "Quel, quelle, quels, quelles",
+          "body": "*Quel* (which, what) agrees with the noun after it: **quel** for a masculine noun, **quelle** for a feminine one, **quels** and **quelles** for plural nouns. It always comes before the noun.",
+          "examples": [
+            {
+              "fr": "Quel est votre diplôme ?",
+              "en": "What is your diploma?"
+            },
+            {
+              "fr": "Quelle expérience avez-vous ?",
+              "en": "What experience do you have?"
+            },
+            {
+              "fr": "Quels sont vos horaires ?",
+              "en": "What are your working hours?"
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "id": "u38-l5-w1",
+          "fr": "un entretien d'embauche",
+          "en": "job interview",
+          "tip": "Un entretien = an interview. D'embauche = for hiring."
+        },
+        {
+          "id": "u38-l5-w2",
+          "fr": "un CV",
+          "en": "CV, résumé",
+          "tip": "Masculine. Plural: des CV."
+        },
+        {
+          "id": "u38-l5-w3",
+          "fr": "une expérience",
+          "en": "experience",
+          "tip": "Avoir de l'expérience = to have experience."
+        },
+        {
+          "id": "u38-l5-w4",
+          "fr": "un diplôme",
+          "en": "diploma, degree",
+          "tip": "Obtenir un diplôme = to get a diploma."
+        },
+        {
+          "id": "u38-l5-w5",
+          "fr": "une compétence",
+          "en": "skill",
+          "tip": "Mes compétences = my skills."
+        },
+        {
+          "id": "u38-l5-w6",
+          "fr": "motivé(e)",
+          "en": "motivated",
+          "tip": "Je suis motivé (man) / motivée (woman)."
+        },
+        {
+          "id": "u38-l5-w7",
+          "fr": "embaucher",
+          "en": "to hire",
+          "tip": "L'entreprise embauche = the company is hiring."
+        },
+        {
+          "id": "u38-l5-w8",
+          "fr": "postuler",
+          "en": "to apply",
+          "tip": "Postuler pour un poste = to apply for a job."
+        },
+        {
+          "id": "u38-l5-w9",
+          "fr": "un poste",
+          "en": "job, position",
+          "tip": "Un poste de journaliste = a journalist's job."
+        },
+        {
+          "id": "u38-l5-w10",
+          "fr": "un candidat / une candidate",
+          "en": "candidate",
+          "tip": "The same idea for a man or a woman; only the article changes."
+        },
+        {
+          "id": "u38-l5-w12",
+          "fr": "une rédaction",
+          "en": "newsroom, editorial team",
+          "tip": "La rédaction du journal = the newspaper's editorial team."
+        }
+      ],
+      "sentences": [
+        {
+          "id": "u38-l5-s1",
+          "fr": "Je suis candidat pour le poste.",
+          "en": "I am a candidate for the job."
+        },
+        {
+          "id": "u38-l5-s2",
+          "fr": "Parlez-moi de votre expérience.",
+          "en": "Tell me about your experience.",
+          "note": "u38-l5-n2"
+        },
+        {
+          "id": "u38-l5-s3",
+          "fr": "Quelle expérience avez-vous ?",
+          "en": "What experience do you have?",
+          "note": "u38-l5-n3"
+        },
+        {
+          "id": "u38-l5-s4",
+          "fr": "Quelles sont vos compétences ?",
+          "en": "What are your skills?",
+          "note": "u38-l5-n2"
+        },
+        {
+          "id": "u38-l5-s5",
+          "fr": "Je travaille ici depuis deux ans.",
+          "en": "I have worked here for two years.",
+          "note": "u38-l5-n1"
+        },
+        {
+          "id": "u38-l5-s6",
+          "fr": "J'ai obtenu mon diplôme il y a deux ans.",
+          "en": "I got my diploma two years ago.",
+          "note": "u38-l5-n1"
+        },
+        {
+          "id": "u38-l5-s7",
+          "fr": "Pendant mes études, j'ai écrit pour le journal.",
+          "en": "During my studies, I wrote for the paper.",
+          "note": "u38-l5-n1"
+        },
+        {
+          "id": "u38-l5-s8",
+          "fr": "Je suis motivé et sérieux.",
+          "en": "I am motivated and serious."
+        },
+        {
+          "id": "u38-l5-s9",
+          "fr": "Le poste commence dans un mois.",
+          "en": "The job starts in a month.",
+          "note": "u38-l5-n1"
+        },
+        {
+          "id": "u38-l5-s10",
+          "fr": "La rédaction cherche un nouveau journaliste.",
+          "en": "The newsroom is looking for a new journalist."
+        },
+        {
+          "id": "u38-l5-s11",
+          "fr": "Pour quel poste avez-vous postulé ?",
+          "en": "For which job did you apply?",
+          "note": "u38-l5-n3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "u38-l5-g1",
+          "prompt": "Je travaille ici ___ deux ans.",
+          "en": "I have worked here for two years.",
+          "answer": "depuis",
+          "options": [
+            "depuis",
+            "pendant",
+            "il y a"
+          ],
+          "why": "u38-l5-n1"
+        },
+        {
+          "id": "u38-l5-g2",
+          "prompt": "J'ai obtenu mon diplôme ___ deux ans.",
+          "en": "I got my diploma two years ago.",
+          "answer": "il y a",
+          "options": [
+            "il y a",
+            "depuis",
+            "dans"
+          ],
+          "why": "u38-l5-n1"
+        },
+        {
+          "id": "u38-l5-g3",
+          "prompt": "___ expérience avez-vous ?",
+          "en": "What experience do you have?",
+          "answer": "Quelle",
+          "options": [
+            "Quelle",
+            "Quel",
+            "Quels"
+          ],
+          "why": "u38-l5-n3"
+        },
+        {
+          "id": "u38-l5-g4",
+          "prompt": "Quelles sont ___ compétences ?",
+          "en": "What are your skills?",
+          "answer": "vos",
+          "options": [
+            "vos",
+            "votre",
+            "tes"
+          ],
+          "why": "u38-l5-n2"
+        },
+        {
+          "id": "u38-l5-g5",
+          "prompt": "Parlez-___ de votre expérience.",
+          "en": "Tell me about your experience.",
+          "answer": "moi",
+          "options": [
+            "moi",
+            "me",
+            "toi"
+          ],
+          "why": "u38-l5-n2"
+        },
+        {
+          "id": "u38-l5-g6",
+          "prompt": "Le poste commence ___ un mois.",
+          "en": "The job starts in a month.",
+          "answer": "dans",
+          "options": [
+            "dans",
+            "pendant",
+            "il y a"
+          ],
+          "why": "u38-l5-n1"
+        }
+      ],
+      "readings": [
+        {
+          "id": "u38-l5-r1",
+          "kind": "dialogue",
+          "title": "L'entretien d'embauche",
+          "source": "Written for the course",
+          "intro": "Hugo has a job interview at the local newspaper. Olive, the editor-in-chief, asks him about his work, his studies and why he wants the job.",
+          "lines": [
+            {
+              "who": "Olive",
+              "fr": "Bonjour Hugo, entrez et asseyez-vous. Je suis Olive, la rédactrice en chef.",
+              "en": "Hello Hugo, come in and sit down. I am Olive, the editor-in-chief."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Bonjour Olive. Merci de me recevoir pour cet entretien d'embauche.",
+              "en": "Hello Olive. Thank you for seeing me for this job interview."
+            },
+            {
+              "who": "Olive",
+              "fr": "Vous avez postulé pour le poste de journaliste. Parlez-moi de vous.",
+              "en": "You applied for the journalist position. Tell me about yourself."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Je travaille au bureau depuis deux ans. Avant, j'étais étudiant à l'université.",
+              "en": "I have worked at the office for two years. Before that, I was a student at university."
+            },
+            {
+              "who": "Olive",
+              "fr": "Et votre expérience dans l'écriture ?",
+              "en": "And your experience in writing?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Pendant mes études, j'ai écrit pour le journal de l'université. Il y a un an, j'ai écrit un article sur le marché de la ville.",
+              "en": "During my studies, I wrote for the university paper. A year ago, I wrote an article about the town market."
+            },
+            {
+              "who": "Olive",
+              "fr": "Très bien. Vous avez un diplôme de journalisme ?",
+              "en": "Very good. Do you have a journalism diploma?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Oui, j'ai obtenu mon diplôme il y a deux ans. Voici mon CV.",
+              "en": "Yes, I got my diploma two years ago. Here is my CV."
+            },
+            {
+              "who": "Olive",
+              "fr": "Merci. Quelles sont vos compétences ?",
+              "en": "Thank you. What are your skills?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "J'écris vite, je travaille bien en équipe et je connais bien l'ordinateur.",
+              "en": "I write quickly, I work well in a team and I know computers well."
+            },
+            {
+              "who": "Olive",
+              "fr": "Pourquoi voulez-vous ce poste ?",
+              "en": "Why do you want this job?"
+            },
+            {
+              "who": "Hugo",
+              "fr": "Depuis que je suis petit, je veux écrire pour la ville. Je suis motivé et sérieux.",
+              "en": "Ever since I was little, I have wanted to write for the town. I am motivated and serious."
+            },
+            {
+              "who": "Olive",
+              "fr": "Nous voulons embaucher quelqu'un pour la rédaction. Le poste commence dans un mois.",
+              "en": "We want to hire someone for the newsroom. The job starts in a month."
+            },
+            {
+              "who": "Hugo",
+              "fr": "C'est parfait. Je suis disponible dans un mois, ou même avant.",
+              "en": "That's perfect. I am available in a month, or even before."
+            },
+            {
+              "who": "Olive",
+              "fr": "Vous êtes un bon candidat. Nous vous répondrons dans une semaine.",
+              "en": "You are a good candidate. We will reply to you in a week."
+            },
+            {
+              "who": "Hugo",
+              "fr": "Merci beaucoup, Olive. Au revoir !",
+              "en": "Thank you very much, Olive. Goodbye!"
+            },
+            {
+              "who": "Olive",
+              "fr": "Au revoir Hugo, bonne journée.",
+              "en": "Goodbye Hugo, have a good day."
+            }
+          ],
+          "questions": [
+            {
+              "q": "How long has Hugo worked at the office?",
+              "options": [
+                "Two years",
+                "Ten years",
+                "Six months"
+              ],
+              "answer": "Two years"
+            },
+            {
+              "q": "Which job is Hugo applying for?",
+              "options": [
+                "Journalist",
+                "Baker",
+                "Teacher"
+              ],
+              "answer": "Journalist"
+            },
+            {
+              "q": "When will the job start?",
+              "options": [
+                "In a month",
+                "Tomorrow",
+                "In a week"
+              ],
+              "answer": "In a month"
+            },
+            {
+              "q": "When will Olive reply to Hugo?",
+              "options": [
+                "In a week",
+                "Today",
+                "In a year"
+              ],
+              "answer": "In a week"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -3,6 +3,16 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.15.0',
+    released: '2026-12-21 03:00',
+    title: 'B1 begins: units 36–39',
+    notes: [
+      'Four new units start level B1: telling a story well (venir de, en train de, sur le point de), the past before the past (plus-que-parfait), time words (depuis, il y a, pendant, dans) and every kind of “not”.',
+      'Each B1 unit has five lessons of 12 new words, plus stories and dialogues: Hugo’s lost keys, Grandpa Louis’s love letter, Hugo’s job interview, and the day the whole town lost its phones.',
+      'B1 lessons use the phone’s French voice for now; A1–A2 keep their recorded voice.',
+    ],
+  },
+  {
     version: '0.14.0',
     released: '2026-12-21 01:00',
     title: 'More words, units 31–34: A1–A2 complete',

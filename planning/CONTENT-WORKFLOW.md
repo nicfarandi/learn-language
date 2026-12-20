@@ -23,8 +23,8 @@ The goal right now is **all the content first**: the A1–A2 top-up, then every 
    which file. Example prompt: *"Write unit 36 (Telling it well) as content/fr/u36.json."* or *"Write the
    More words top-up lesson for unit 4 as content/fr/drafts/u04-l5.json."*
 3. **Register:**
-   - A unit: add the import and the entry to `UNITS` in `content/fr/index.ts`, and a place for it in
-     `src/content/places.ts` (a new spot in town, its neighbour and postcard colours) if it has none.
+   - A unit: `node scripts/register-unit.js 36` (adds the import and the `UNITS` entry in
+     `content/fr/index.ts`). Every planned unit already has a place in `src/content/places.ts`.
    - A top-up lesson: `node scripts/add-lesson.js content/fr/drafts/u04-l5.json` appends it to its unit
      and deletes the draft.
 4. **Check:** `node scripts/check-words.js <file>` (words the course already teaches), make the audio and
@@ -37,6 +37,9 @@ The goal right now is **all the content first**: the A1–A2 top-up, then every 
 6. **Board:** tick the card and move it to *Done* with a one-line summary.
 
 Top-up modules group several units (e.g. "units 1–6"): one agent per unit's lesson, then one push for the group.
+Units can be written four at a time in parallel to save time: tell each agent which words the others are
+likely to use, and run `check-words.js` on all of them together afterwards (it also catches two new units
+teaching the same word). Push each unit, or the batch, once reviewed.
 
 ## Things to know
 
