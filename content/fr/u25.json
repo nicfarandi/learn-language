@@ -1841,7 +1841,21 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u25-l6-wr1",
+        "prompt": "Your friend Léa sent you a parcel for your birthday. Write her a thank-you message of 60 to 80 words: say what was in it, what you think of each thing and what you will do with it. Replace the things and people with le, la, les, lui or leur at least three times.",
+        "minWords": 60,
+        "maxWords": 80,
+        "model": "Chère Léa,\nMerci beaucoup pour ton paquet ! Je l'ai trouvé devant ma porte ce matin et je l'ai ouvert tout de suite. Le foulard est très joli : je le porte déjà ! Les chocolats sont délicieux, mais je les ai presque tous mangés. J'ai montré ta carte à mes parents et je leur ai lu ton petit poème. Ils te disent bonjour ! Je vais te téléphoner ce week-end. Tu me manques !\nGrosses bises,\nAlex",
+        "checklist": [
+          "I wrote 60 to 80 words and thanked Léa for each thing.",
+          "I used le, la, les for things (je le porte, je les ai mangés).",
+          "I used lui or leur for people (je leur ai lu).",
+          "I put the pronoun in front of the verb.",
+          "I began and ended the message as I would with a friend."
+        ]
+      }
     }
   ]
 }

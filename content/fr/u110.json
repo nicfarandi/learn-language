@@ -2103,31 +2103,31 @@
           ],
           "questions": [
             {
-              "q": "Why did Mathilde cry when the invitation arrived?",
+              "q": "Pourquoi Mathilde a-t-elle pleuré en recevant l'invitation ?",
               "options": [
-                "She had nothing to wear",
-                "She didn't want to go",
-                "Her husband refused to go"
+                "Elle n'avait rien à se mettre",
+                "Elle ne voulait pas y aller",
+                "Son mari refusait d'y aller"
               ],
-              "answer": "She had nothing to wear"
+              "answer": "Elle n'avait rien à se mettre"
             },
             {
-              "q": "What did the Loisels do after losing the necklace?",
+              "q": "Qu'ont fait les Loisel après avoir perdu la rivière de diamants ?",
               "options": [
-                "Bought a similar one on credit and paid for it for ten years",
-                "Told Madame Forestier the truth at once",
-                "Went to the police"
+                "Ils en ont acheté une semblable à crédit et l'ont remboursée pendant dix ans",
+                "Ils ont tout de suite dit la vérité à Mme Forestier",
+                "Ils sont allés à la police"
               ],
-              "answer": "Bought a similar one on credit and paid for it for ten years"
+              "answer": "Ils en ont acheté une semblable à crédit et l'ont remboursée pendant dix ans"
             },
             {
-              "q": "How had Mathilde changed after ten years?",
+              "q": "Comment Mathilde avait-elle changé au bout de dix ans ?",
               "options": [
-                "She looked older, strong and rough",
-                "She had become rich",
-                "She had become a jeweller"
+                "Elle avait vieilli, elle était devenue forte et rude",
+                "Elle était devenue riche",
+                "Elle était devenue bijoutière"
               ],
-              "answer": "She looked older, strong and rough"
+              "answer": "Elle avait vieilli, elle était devenue forte et rude"
             }
           ]
         },
@@ -2173,35 +2173,50 @@
           ],
           "questions": [
             {
-              "q": "What does Madame Forestier reveal at the end?",
+              "q": "Que révèle Mme Forestier à la fin ?",
               "options": [
-                "Her necklace was fake, worth five hundred francs at most",
-                "She had known about the loss all along",
-                "She wants the necklace back"
+                "Sa rivière était fausse et valait au plus cinq cents francs",
+                "Elle était au courant de la perte depuis le début",
+                "Elle veut récupérer son collier"
               ],
-              "answer": "Her necklace was fake, worth five hundred francs at most"
+              "answer": "Sa rivière était fausse et valait au plus cinq cents francs"
             },
             {
-              "q": "How does Mathilde feel just before the revelation?",
+              "q": "Que ressent Mathilde juste avant la révélation ?",
               "options": [
-                "Proud and innocently happy",
-                "Angry",
-                "Ashamed"
+                "Elle est fière et d'une joie naïve",
+                "Elle est en colère",
+                "Elle a honte"
               ],
-              "answer": "Proud and innocently happy"
+              "answer": "Elle est fière et d'une joie naïve"
             },
             {
-              "q": "Why is the ending ironic?",
+              "q": "Pourquoi la fin est-elle ironique ?",
               "options": [
-                "Ten years of hardship were spent on replacing a worthless necklace",
-                "Mathilde becomes rich",
-                "Madame Forestier turns out to be poor"
+                "Dix ans de misère ont servi à remplacer un collier sans valeur",
+                "Mathilde devient riche",
+                "Mme Forestier se révèle pauvre"
               ],
-              "answer": "Ten years of hardship were spent on replacing a worthless necklace"
+              "answer": "Dix ans de misère ont servi à remplacer un collier sans valeur"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u110-l5-wr1",
+        "prompt": "Critique (300 à 350 mots). Pour sa rubrique « Relire les classiques », L'Écho de Vallonsec vous demande la critique d'une nouvelle du XIXe siècle : La Parure, de Maupassant. Présentez l'œuvre sans en dévoiler la chute dès le début, analysez ce qui fait sa force (construction, temps du récit, ironie) et dites aux lecteurs d'aujourd'hui pourquoi elle mérite d'être relue.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "Relire La Parure : dix ans de misère pour une soirée\n\nIl est des textes que l'on croit connaître parce qu'on les a lus au collège. La Parure, publiée par Maupassant en 1884, est de ceux-là. On se souvient vaguement d'un collier perdu et d'une fin surprenante ; on a oublié la cruauté avec laquelle le nouvelliste construit son piège.\n\nL'intrigue tient en quelques lignes. Mathilde Loisel, jolie et mal mariée à un modeste commis de ministère, souffre de sa condition. Invitée à un bal, elle emprunte une rivière de diamants à une amie riche, brille toute la soirée… puis s'aperçoit qu'elle a perdu le bijou. Pour le remplacer, le couple s'endette et s'enfonce, dix années durant, dans les privations.\n\nTout l'art de Maupassant tient dans le rythme du récit. Le bal, sommet de la vie de Mathilde, occupe à peine quelques phrases, tandis que les longues années de besogne sont résumées par une ellipse saisissante : on retrouve l'héroïne vieillie, les mains rouges, méconnaissable. Le récit adopte presque toujours son point de vue ; par le discours indirect libre, nous partageons ses rêves de luxe et ses frustrations, sans que l'auteur ait besoin de la juger.\n\nC'est pourtant l'ironie qui fait de cette nouvelle un chef-d'œuvre. Chaque détail prépare la chute sans la trahir, si bien que la dernière réplique, à laquelle on ne s'attendait pas, oblige à relire toute l'histoire autrement. L'ironie du sort se double alors d'une ironie dramatique : ce que les personnages ignoraient, le lecteur le découvre trop tard, avec eux.\n\nFaut-il y voir une simple leçon contre la vanité ? Ce serait réduire le texte. Mathilde est punie moins pour son orgueil que pour sa probité : elle a payé une dette qu'elle n'aurait jamais dû contracter, parce qu'elle n'a pas osé avouer sa faute. À l'heure où l'on se ruine parfois pour paraître, cette méprise n'a rien perdu de son actualité.\n\nEn une dizaine de pages, Maupassant offre une leçon de construction que bien des romanciers pourraient lui envier. Relisez-la : vous ne la lirez plus jamais de la même façon.",
+        "checklist": [
+          "J'ai respecté le genre de la critique : présentation de l'œuvre, analyse, jugement argumenté.",
+          "J'ai adapté mon texte aux lecteurs du journal (titre accrocheur, pas de chute dévoilée).",
+          "Mon analyse s'appuie sur des outils précis (l'ellipse, le point de vue, le discours indirect libre, l'ironie).",
+          "Mon jugement est nuancé et dépasse une lecture superficielle.",
+          "Mon style est soigné et varié, sans erreur de temps ni d'accord.",
+          "Ma critique compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

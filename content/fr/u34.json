@@ -2250,7 +2250,21 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u34-l7-wr1",
+        "prompt": "Write to your friend Capucine about a day out last weekend and your plans for next weekend, in 60 to 80 words. Use the passé composé for what you did, the imparfait for the weather and the scene, and the future for your plans.",
+        "minWords": 60,
+        "maxWords": 80,
+        "model": "Chère Capucine,\nDimanche dernier, je suis allé à la fête de Vallonsec avec des amis. Il faisait beau et il y avait beaucoup de monde. D'abord, nous avons fait une promenade au bord de la rivière, puis nous avons mangé un gâteau délicieux chez Basile. Le soir, il y avait un concert sur la place : c'était génial ! Samedi prochain, j'irai au marché. Tu viendras avec moi ?\nBises,\nAlex",
+        "checklist": [
+          "I wrote 60 to 80 words about last weekend and next weekend.",
+          "I used the passé composé for the events (je suis allé, nous avons mangé).",
+          "I used the imparfait for the scene (il faisait beau, il y avait).",
+          "I used the future for my plans (j'irai, tu viendras).",
+          "I put the events in order with d'abord and puis."
+        ]
+      }
     }
   ]
 }

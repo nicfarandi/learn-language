@@ -1423,31 +1423,31 @@
           ],
           "questions": [
             {
-              "q": "How does the flâneur differ from the badaud?",
+              "q": "En quoi le flâneur se distingue-t-il du badaud ?",
               "options": [
-                "He watches without losing himself in the crowd",
-                "He walks faster",
-                "He only goes out when it rains"
+                "Il observe sans se perdre dans la foule",
+                "Il marche plus vite",
+                "Il ne sort que quand il pleut"
               ],
-              "answer": "He watches without losing himself in the crowd"
+              "answer": "Il observe sans se perdre dans la foule"
             },
             {
-              "q": "Why were the covered arcades good for strolling?",
+              "q": "Pourquoi les passages couverts se prêtaient-ils à la flânerie ?",
               "options": [
-                "They kept walkers out of the rain and mud",
-                "They were free museums",
-                "They were closed to traffic at night"
+                "Ils protégeaient les promeneurs de la pluie et de la boue",
+                "C'étaient des musées gratuits",
+                "Ils étaient fermés à la circulation la nuit"
               ],
-              "answer": "They kept walkers out of the rain and mud"
+              "answer": "Ils protégeaient les promeneurs de la pluie et de la boue"
             },
             {
-              "q": "What did Baudelaire see in the flâneur?",
+              "q": "Que voyait Baudelaire dans le flâneur ?",
               "options": [
-                "A model for the modern artist",
-                "A danger for the city",
-                "A lazy man to be criticised"
+                "Un modèle pour l'artiste moderne",
+                "Un danger pour la ville",
+                "Un paresseux à blâmer"
               ],
-              "answer": "A model for the modern artist"
+              "answer": "Un modèle pour l'artiste moderne"
             }
           ]
         }
@@ -1905,7 +1905,7 @@
               "who": "Noisette"
             },
             {
-              "fr": "Tu ne serais pas en train de remâcher les remarques de ton directeur ?",
+              "fr": "Tu ne serais pas en train de remâcher les remarques de ta directrice ?",
               "en": "You wouldn't be going over your supervisor's comments again, would you?",
               "who": "Hugo"
             },
@@ -1977,31 +1977,31 @@
           ],
           "questions": [
             {
-              "q": "What did Noisette's supervisor criticise?",
+              "q": "Que reprochait le directeur de thèse à Noisette ?",
               "options": [
-                "Building theories without solid evidence",
-                "Writing too slowly",
-                "Copying another thesis"
+                "De bâtir des théories sans preuves solides",
+                "D'écrire trop lentement",
+                "D'avoir copié une autre thèse"
               ],
-              "answer": "Building theories without solid evidence"
+              "answer": "De bâtir des théories sans preuves solides"
             },
             {
-              "q": "What mistake does Noisette admit?",
+              "q": "Quelle erreur Noisette reconnaît-elle ?",
               "options": [
-                "She took unchecked figures for granted",
-                "She lost her notes",
-                "She forgot to cite her sources"
+                "Elle a tenu pour acquis des chiffres non vérifiés",
+                "Elle a perdu ses notes",
+                "Elle a oublié de citer ses sources"
               ],
-              "answer": "She took unchecked figures for granted"
+              "answer": "Elle a tenu pour acquis des chiffres non vérifiés"
             },
             {
-              "q": "What does Hugo advise?",
+              "q": "Que lui conseille Hugo ?",
               "options": [
-                "To check the figures and get some sleep",
-                "To start the thesis again",
-                "To change supervisor"
+                "De vérifier les chiffres et d'aller dormir",
+                "De recommencer sa thèse",
+                "De changer de directeur"
               ],
-              "answer": "To check the figures and get some sleep"
+              "answer": "De vérifier les chiffres et d'aller dormir"
             }
           ]
         }
@@ -2510,44 +2510,59 @@
           ],
           "questions": [
             {
-              "q": "How does the poet describe his clothes?",
+              "q": "Comment le poète décrit-il ses vêtements ?",
               "options": [
-                "Torn pockets, an overcoat worn thin, breeches with a hole",
-                "Elegant and new",
-                "He does not mention them"
+                "Des poches crevées, un paletot usé jusqu'à la corde, une culotte trouée",
+                "Élégants et neufs",
+                "Il n'en parle pas"
               ],
-              "answer": "Torn pockets, an overcoat worn thin, breeches with a hole"
+              "answer": "Des poches crevées, un paletot usé jusqu'à la corde, une culotte trouée"
             },
             {
-              "q": "Where does he say he spends the night?",
+              "q": "Où dit-il passer la nuit ?",
               "options": [
-                "Under the stars: his inn is the Great Bear",
-                "In a village inn",
-                "At his mother's house"
+                "À la belle étoile : son auberge est à la Grande Ourse",
+                "Dans une auberge de village",
+                "Chez sa mère"
               ],
-              "answer": "Under the stars: his inn is the Great Bear"
+              "answer": "À la belle étoile : son auberge est à la Grande Ourse"
             },
             {
-              "q": "Why does he compare himself to Tom Thumb?",
+              "q": "Pourquoi se compare-t-il au Petit Poucet ?",
               "options": [
-                "He scatters rhymes along the road as Tom Thumb scattered pebbles",
-                "He is very small",
-                "He is lost in a forest"
+                "Il sème des rimes sur sa route comme le Petit Poucet semait des cailloux",
+                "Il est très petit",
+                "Il est perdu dans une forêt"
               ],
-              "answer": "He scatters rhymes along the road as Tom Thumb scattered pebbles"
+              "answer": "Il sème des rimes sur sa route comme le Petit Poucet semait des cailloux"
             },
             {
-              "q": "What does the last line turn into a lyre?",
+              "q": "Qu'est-ce que le dernier vers transforme en lyre ?",
               "options": [
-                "The elastics of his worn-out shoes",
-                "The branches of a tree",
-                "His walking stick"
+                "Les élastiques de ses souliers usés",
+                "Les branches d'un arbre",
+                "Son bâton de marche"
               ],
-              "answer": "The elastics of his worn-out shoes"
+              "answer": "Les élastiques de ses souliers usés"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u111-l5-wr1",
+        "prompt": "Essai (300 à 350 mots). Dans Ma Bohème, Rimbaud s'en va sur les routes « les poings dans [ses] poches crevées ». Une revue littéraire vous demande un essai sur la question : « Flâner, est-ce perdre son temps ? » Défendez une thèse personnelle et argumentée, en choisissant chaque verbe avec précision (regarder, marcher, penser…).",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "Éloge de la flânerie\n\nNos journées sont minutées. Nous marchons au pas de course entre deux rendez-vous, l'œil rivé à un écran qui nous indique le chemin le plus court. Dans ce monde pressé, le flâneur fait figure d'excentrique, voire de paresseux. Flâner, n'est-ce pas tout simplement perdre son temps ?\n\nOn comprend le soupçon. Le flâneur ne produit rien ; il déambule sans but, s'arrête devant une vitrine, repart, revient sur ses pas. Il n'arpente pas la ville comme un géomètre ni ne la parcourt comme un touriste muni de sa liste de monuments : il traîne. À l'heure où chaque minute doit être utile, cette errance ressemble à un luxe, ou à une fuite.\n\nC'est pourtant mal comprendre ce qui se joue dans la flânerie. Celui qui marche sans but voit ce que les autres ne font qu'entrevoir. Il détaille une façade, épie la conversation de deux badauds, discerne dans la foule un visage qui deviendra peut-être un personnage. Baudelaire faisait du flâneur le témoin privilégié de la vie moderne ; Rimbaud, à peine sorti de l'enfance, transformait ses fugues en poèmes, et les étoiles de la Grande Ourse lui tenaient lieu d'auberge.\n\nLa flânerie est aussi une manière de penser. Le corps avance, l'esprit vagabonde : une idée longtemps ruminée se dénoue soudain au détour d'une rue, comme si la marche déliait la pensée. Bien des écrivains et des philosophes l'ont remarqué : on médite mieux en cheminant qu'assis devant une page blanche. L'esprit d'escalier lui-même, ce regret de la réplique trouvée trop tard, naît souvent dans la rue.\n\nIl ne s'agit pas d'opposer la flânerie au travail, mais de lui rendre sa place. Une société qui ne sait plus flâner se condamne à ne voir que ce qu'elle cherche. Or l'essentiel, bien souvent, se trouve là où on ne l'attendait pas.\n\nPerdre son temps ? Peut-être. Mais c'est en le perdant, parfois, qu'on le retrouve.",
+        "checklist": [
+          "J'ai formulé une problématique claire et défendu une thèse personnelle.",
+          "J'ai pris en compte l'objection avant de la dépasser.",
+          "J'ai nourri mon argumentation de références culturelles exactes.",
+          "J'ai choisi chaque verbe avec précision (déambuler, arpenter, épier, ruminer…).",
+          "Mon essai est construit et rythmé, avec une conclusion frappante.",
+          "Mon essai compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

@@ -434,31 +434,31 @@
           ],
           "questions": [
             {
-              "q": "When did this tradition begin?",
+              "q": "Quand cette tradition a-t-elle commencé ?",
               "options": [
-                "In 1974",
-                "In 1981",
-                "In 2002"
+                "En 1974",
+                "En 1981",
+                "En 2002"
               ],
-              "answer": "In 1974"
+              "answer": "En 1974"
             },
             {
-              "q": "What is measured during the debate?",
+              "q": "Que mesure-t-on pendant le débat ?",
               "options": [
-                "Each candidate's speaking time",
-                "The audience's reactions",
-                "The number of questions"
+                "Le temps de parole de chaque candidat",
+                "Les réactions du public",
+                "Le nombre de questions"
               ],
-              "answer": "Each candidate's speaking time"
+              "answer": "Le temps de parole de chaque candidat"
             },
             {
-              "q": "What happened in 2002?",
+              "q": "Que s'est-il passé en 2002 ?",
               "options": [
-                "There was no debate",
-                "There were two debates",
-                "The debate was on the radio"
+                "Il n'y a pas eu de débat",
+                "Il y a eu deux débats",
+                "Le débat a eu lieu à la radio"
               ],
-              "answer": "There was no debate"
+              "answer": "Il n'y a pas eu de débat"
             }
           ]
         }
@@ -1821,8 +1821,8 @@
       "sentences": [
         {
           "id": "u93-l5-s1",
-          "fr": "L'adjointe au maire présente la délibération sur la piétonnisation de la Grand-Rue.",
-          "en": "The deputy mayor presents the proposal to pedestrianise the Grand-Rue.",
+          "fr": "L'adjointe au maire présente la délibération sur la piétonnisation de la rue de la République.",
+          "en": "The deputy mayor presents the proposal to pedestrianise the rue de la République.",
           "note": "u93-l5-n1"
         },
         {
@@ -2020,16 +2020,16 @@
           "kind": "dialogue",
           "title": "Une séance houleuse",
           "source": "Written for the course",
-          "intro": "Two years after the stormy public meeting about a pedestrian street (unit 68), the project is back before Vallonsec's town council. After a year of closing the Grand-Rue to cars at weekends, the town hall wants to go further. Madame Lefort is the deputy mayor in charge of town planning; Monsieur Dumas leads the opposition. The figures are invented.",
+          "intro": "Two years after the stormy public meeting about a pedestrian street (unit 68), the project is back before Vallonsec's town council. After a year of closing the rue de la République to cars at weekends, the town hall wants to go further. Madame Lefort is the deputy mayor in charge of town planning; Monsieur Dumas leads the opposition. The figures are invented.",
           "lines": [
             {
-              "fr": "La séance est ouverte. Point numéro quatre de l'ordre du jour : la délibération sur la piétonnisation de la Grand-Rue. Madame Lefort, vous avez la parole.",
-              "en": "The session is open. Item four on the agenda: the proposal to pedestrianise the Grand-Rue. Madame Lefort, you have the floor.",
+              "fr": "La séance est ouverte. Point numéro quatre de l'ordre du jour : la délibération sur la piétonnisation de la rue de la République. Madame Lefort, vous avez la parole.",
+              "en": "The session is open. Item four on the agenda: the proposal to pedestrianise the rue de la République. Madame Lefort, you have the floor.",
               "who": "Le maire"
             },
             {
-              "fr": "Merci, monsieur le maire. Depuis un an, la Grand-Rue est fermée aux voitures le week-end, et les chiffres parlent d'eux-mêmes : le samedi, la fréquentation a augmenté de quinze pour cent. Nous proposons donc de piétonniser la rue tous les jours, à titre expérimental, pendant six mois.",
-              "en": "Thank you, Mr Mayor. For a year now the Grand-Rue has been closed to cars at weekends, and the figures speak for themselves: on Saturdays, the number of visitors has risen by fifteen per cent. So we propose to pedestrianise the street every day, on a trial basis, for six months.",
+              "fr": "Merci, monsieur le maire. Depuis un an, la rue de la République est fermée aux voitures le week-end, et les chiffres parlent d'eux-mêmes : le samedi, la fréquentation a augmenté de quinze pour cent. Nous proposons donc de piétonniser la rue tous les jours, à titre expérimental, pendant six mois.",
+              "en": "Thank you, Mr Mayor. For a year now the rue de la République has been closed to cars at weekends, and the figures speak for themselves: on Saturdays, the number of visitors has risen by fifteen per cent. So we propose to pedestrianise the street every day, on a trial basis, for six months.",
               "who": "Mme Lefort"
             },
             {
@@ -2068,8 +2068,8 @@
               "who": "Le maire"
             },
             {
-              "fr": "Merci, monsieur le maire. Je suis commerçant dans la Grand-Rue depuis vingt ans. Je vous l'accorde, madame Lefort : le samedi, il y a plus de monde qu'avant. Mais en semaine, ce sont mes livraisons qui m'inquiètent. Si la rue est fermée tous les jours sans exception, ce sera la levée de boucliers chez les commerçants.",
-              "en": "Thank you, Mr Mayor. I've been a shopkeeper in the Grand-Rue for twenty years. I grant you, Madame Lefort: on Saturdays there are more people than before. But during the week, it's my deliveries that worry me. If the street is closed every day without exception, there will be an outcry among the shopkeepers.",
+              "fr": "Merci, monsieur le maire. Je suis commerçant dans la rue de la République depuis vingt ans. Je vous l'accorde, madame Lefort : le samedi, il y a plus de monde qu'avant. Mais en semaine, ce sont mes livraisons qui m'inquiètent. Si la rue est fermée tous les jours sans exception, ce sera la levée de boucliers chez les commerçants.",
+              "en": "Thank you, Mr Mayor. I've been a shopkeeper in the rue de la République for twenty years. I grant you, Madame Lefort: on Saturdays there are more people than before. But during the week, it's my deliveries that worry me. If the street is closed every day without exception, there will be an outcry among the shopkeepers.",
               "who": "Basile"
             },
             {
@@ -2120,44 +2120,59 @@
           ],
           "questions": [
             {
-              "q": "What does the town hall propose?",
+              "q": "Que propose la mairie ?",
               "options": [
-                "Closing the Grand-Rue to cars every day for a six-month trial",
-                "Closing the Grand-Rue only at weekends",
-                "Building a car park behind the Grand-Rue"
+                "Fermer la rue de la République aux voitures tous les jours, à l'essai pendant six mois",
+                "Fermer la rue de la République seulement le week-end",
+                "Construire un parking derrière la rue de la République"
               ],
-              "answer": "Closing the Grand-Rue to cars every day for a six-month trial"
+              "answer": "Fermer la rue de la République aux voitures tous les jours, à l'essai pendant six mois"
             },
             {
-              "q": "What does M. Dumas criticise about the public meetings?",
+              "q": "Que reproche M. Dumas aux réunions publiques ?",
               "options": [
-                "They were held in August, when many people were away",
-                "There was only one meeting",
-                "The public was not allowed to speak"
+                "Elles ont eu lieu en août, quand beaucoup de gens étaient absents",
+                "Il n'y a eu qu'une seule réunion",
+                "Le public n'avait pas le droit de parler"
               ],
-              "answer": "They were held in August, when many people were away"
+              "answer": "Elles ont eu lieu en août, quand beaucoup de gens étaient absents"
             },
             {
-              "q": "Why does the mayor adjourn the session?",
+              "q": "Pourquoi le maire suspend-il la séance ?",
               "options": [
-                "To let the public speak",
-                "To count the votes",
-                "Because M. Dumas has left"
+                "Pour donner la parole au public",
+                "Pour compter les voix",
+                "Parce que M. Dumas est parti"
               ],
-              "answer": "To let the public speak"
+              "answer": "Pour donner la parole au public"
             },
             {
-              "q": "What does the amendment add?",
+              "q": "Qu'ajoute l'amendement ?",
               "options": [
-                "Deliveries until 10 a.m. and a review with the shopkeepers after three months",
-                "A free shuttle bus from the station",
-                "Closing the street on Sundays only"
+                "Les livraisons jusqu'à 10 heures et un bilan avec les commerçants au bout de trois mois",
+                "Une navette gratuite depuis la gare",
+                "La fermeture de la rue le dimanche seulement"
               ],
-              "answer": "Deliveries until 10 a.m. and a review with the shopkeepers after three months"
+              "answer": "Les livraisons jusqu'à 10 heures et un bilan avec les commerçants au bout de trois mois"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u93-l5-wr1",
+        "prompt": "Synthèse (220 à 240 mots). À partir des deux documents de l'unité, « Le débat de l'entre-deux-tours » (leçon 1) et « Une séance houleuse » (leçon 5), rédigez une synthèse objective, avec un titre, sur la manière dont on débat en démocratie. Confrontez les documents par idées et ne donnez pas votre avis.",
+        "minWords": 220,
+        "maxWords": 240,
+        "model": "Débattre en démocratie : entre duel et compromis\n\nDu plateau de télévision à la salle du conseil municipal, le débat est au cœur de la vie démocratique. Un texte consacré au face-à-face télévisé de l'élection présidentielle et le récit d'un conseil municipal agité à Vallonsec permettent d'en observer les règles et les enjeux.\n\nLes deux documents montrent d'abord que la discussion obéit à des règles strictes. Lors du débat présidentiel, deux journalistes répartissent la parole et le temps de chaque finaliste est chronométré. Au conseil municipal, c'est le maire qui accorde la parole, rappelle les participants au calme et peut suspendre la séance.\n\nTous deux soulignent ensuite la dimension conflictuelle de l'exercice. Le premier texte rappelle que certaines formules assassines sont entrées dans l'histoire, et qu'un candidat a même refusé le débat en 2002. Le second met en scène un élu qui conteste les chiffres de la majorité et dénonce l'absence de concertation, soutenu par une partie du public.\n\nLes documents divergent en revanche sur l'issue du débat. Le face-à-face présidentiel apparaît comme une épreuve où chacun cherche à l'emporter sans perdre son sang-froid. La séance municipale, au contraire, aboutit à un compromis : un amendement proposé par l'opposition, qui autorise les livraisons le matin et prévoit un bilan, est adopté.\n\nAinsi, le débat peut être un duel destiné à convaincre les électeurs, mais aussi un outil pour construire ensemble une décision.",
+        "checklist": [
+          "Mon titre et mon introduction présentent les documents et la question commune.",
+          "J'ai construit la synthèse par idées (les règles, le conflit, l'issue), en confrontant les sources.",
+          "J'ai indiqué les convergences et les divergences (tous deux, en revanche, au contraire).",
+          "Je n'ai donné aucun avis et n'ai rien ajouté aux documents.",
+          "J'ai reformulé au lieu de citer, avec des verbes introducteurs variés (rappeler, souligner, mettre en scène).",
+          "Ma synthèse compte entre 220 et 240 mots."
+        ]
+      }
     }
   ]
 }

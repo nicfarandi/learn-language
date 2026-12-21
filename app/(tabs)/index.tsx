@@ -20,7 +20,7 @@ import { getCourseState, type CourseState } from '../../src/services/checkpoints
 import { setStartLevel } from '../../src/services/progress';
 import { getReviewIds } from '../../src/services/review';
 import { LEVEL_UNITS, unitLevel } from '../../src/utils/levels';
-import { reviewItems } from '../../src/utils/review';
+import { reviewCount, reviewItems } from '../../src/utils/review';
 import { isUnitOpen, nextStep, toCourseUnits, unitComplete } from '../../src/utils/unlock';
 import { cardShadow, fonts, radius, spacing, sz, typography, usePalette, useStyles, type Palette } from '../../src/theme';
 
@@ -43,7 +43,7 @@ export default function Today() {
     const [course, activity, ids, plan] = await Promise.all([getCourseState(COURSE), getActivity(), getReviewIds(), getDailyPlan()]);
     const items = reviewItems(ALL_LESSONS, ids);
     const at = new Date();
-    return { course, plan, activity, review: items.words.length + items.gaps.length, hour: at.getHours(), day: at.getDay() };
+    return { course, plan, activity, review: reviewCount(items), hour: at.getHours(), day: at.getDay() };
   }, []);
   const { data, error, reload } = useFocusQuery<Data>(load, EMPTY);
   const { activity, course, plan } = data;
@@ -106,7 +106,7 @@ export default function Today() {
                       <Text style={s.muted}>Lesson {i + 1} of {nextRef.unit.lessons.length} · about 5 min</Text>
                       <View style={s.dots}>
                         {nextRef.unit.lessons.map((l, k) => (
-                          <View key={l.id} style={[s.dot, k < i && { backgroundColor: place.ink }, k === i && [s.dotNow, { backgroundColor: place.ink }]]} />
+                          <View key={l.id} style={[s.dot, finished.has(l.id) && { backgroundColor: place.ink }, k === i && [s.dotNow, { backgroundColor: place.ink }]]} />
                         ))}
                       </View>
                     </View>
@@ -158,6 +158,24 @@ export default function Today() {
           </Pressable3D>
         )}
 
+        {finished.size > 0 && (
+          <Pressable3D
+            onPress={() => router.push('/flashcards/review?quick=1')}
+            face={p.card}
+            edgeColor={p.borderEdge}
+            radius={radius.lg}
+            accessibilityLabel="Short on time? A few due flashcards and a 4-question warm-up, about 2 minutes"
+            faceStyle={s.review}
+          >
+            <View style={[s.reviewBadge, { backgroundColor: p.successMuted }]}><Text style={[s.reviewCount, { color: p.successText }]}>2’</Text></View>
+            <View style={s.flex}>
+              <Text style={s.cardTitle}>Short on time?</Text>
+              <Text style={s.small}>Due flashcards and a quick warm-up · 2 min</Text>
+            </View>
+            <ChevronIcon size={sz(22)} color={p.primary} />
+          </Pressable3D>
+        )}
+
         {data.review > 0 && (
           <Pressable3D
             onPress={() => router.push('/lesson/review')}
@@ -170,7 +188,7 @@ export default function Today() {
             <View style={s.reviewBadge}><Text style={s.reviewCount}>{Math.min(data.review, 99)}</Text></View>
             <View style={s.flex}>
               <Text style={s.cardTitle}>Quick review</Text>
-              <Text style={s.small}>Words you missed before · 2 min</Text>
+              <Text style={s.small}>Words, gaps and questions you missed · 2 min</Text>
             </View>
             <ChevronIcon size={sz(22)} color={p.primary} />
           </Pressable3D>

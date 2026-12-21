@@ -2130,44 +2130,59 @@
           ],
           "questions": [
             {
-              "q": "How does Basile answer Olive's point that the wind is intermittent?",
+              "q": "Comment Basile répond-il à Olive quand elle dit que le vent est intermittent ?",
               "options": [
-                "With a joke about baking with wood",
-                "With figures about wind speed",
-                "By leaving the room"
+                "Par une plaisanterie sur la cuisson au feu de bois",
+                "Par des chiffres sur la vitesse du vent",
+                "En quittant la salle"
               ],
-              "answer": "With a joke about baking with wood"
+              "answer": "Par une plaisanterie sur la cuisson au feu de bois"
             },
             {
-              "q": "What is Noisette's position?",
+              "q": "Quelle est la position de Noisette ?",
               "options": [
-                "The project is acceptable only if the turbines stop on summer evenings",
-                "She is completely against the project",
-                "She refuses to speak"
+                "Le projet n'est acceptable que si les éoliennes s'arrêtent les soirs d'été",
+                "Elle est totalement opposée au projet",
+                "Elle refuse de s'exprimer"
               ],
-              "answer": "The project is acceptable only if the turbines stop on summer evenings"
+              "answer": "Le projet n'est acceptable que si les éoliennes s'arrêtent les soirs d'été"
             },
             {
-              "q": "What does Capucine propose?",
+              "q": "Que propose Capucine ?",
               "options": [
-                "That residents own part of the wind farm",
-                "That the town buys the whole project",
-                "That the turbines be built elsewhere"
+                "Que les habitants possèdent une partie du parc éolien",
+                "Que la commune achète tout le projet",
+                "Que les éoliennes soient construites ailleurs"
               ],
-              "answer": "That residents own part of the wind farm"
+              "answer": "Que les habitants possèdent une partie du parc éolien"
             },
             {
-              "q": "How does the debate end?",
+              "q": "Comment le débat se termine-t-il ?",
               "options": [
-                "With a proposal to hold a consultative vote later",
-                "With an immediate vote",
-                "With Olive walking out"
+                "Par la proposition d'organiser plus tard une consultation",
+                "Par un vote immédiat",
+                "Par le départ d'Olive"
               ],
-              "answer": "With a proposal to hold a consultative vote later"
+              "answer": "Par la proposition d'organiser plus tard une consultation"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u126-l5-wr1",
+        "prompt": "Rapport (300 à 350 mots). Après le débat de la leçon 5 sur le projet de parc éolien des Coteaux, le conseil municipal vous charge de rédiger un rapport : présentez le projet, rendez compte fidèlement des positions exprimées, dégagez les points d'accord et de désaccord, puis formulez des recommandations pour la suite de la procédure. Restez impartial(e) dans l'exposé, argumenté(e) dans les recommandations.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "Rapport au conseil municipal\nObjet : débat public sur le projet de parc éolien des Coteaux\n\n1. Le projet\n\nUne société privée envisage d'implanter cinq éoliennes de trois mégawatts chacune sur la ligne de crête des Coteaux. Hautes de cent quatre-vingts mètres en bout de pale, elles pourraient, une fois raccordées au réseau, alimenter plusieurs milliers de foyers. Un débat public, organisé par L'Écho de Vallonsec avant l'enquête publique, a permis aux habitants de s'exprimer.\n\n2. Les positions exprimées\n\nLes opposants dénoncent avant tout l'atteinte au paysage : les mâts seraient visibles depuis toute la vallée, ainsi que depuis la chapelle classée. Ils s'inquiètent aussi de l'intermittence de la production et du sort des installations en fin de vie.\n\nLes partisans du projet mettent en avant la hausse des factures d'électricité et la nécessité de produire une énergie locale et renouvelable.\n\nUne biologiste a apporté des éléments factuels : les éoliennes représentent un risque pour les oiseaux et surtout pour les chauves-souris, dont onze espèces ont été recensées sur le site. Elle a rappelé par ailleurs que la loi impose à l'exploitant des garanties financières pour le démantèlement.\n\n3. Points d'accord et de désaccord\n\nLe désaccord porte principalement sur le paysage, qui oppose des conceptions difficilement conciliables. Une inquiétude, en revanche, n'a pas été contestée : que les bénéfices profitent surtout à une société extérieure à la commune. Une proposition a retenu l'attention : associer les habitants au capital du projet. Enfin, l'idée d'un délai de réflexion a recueilli l'accord de participants des deux camps.\n\n4. Recommandations\n\nAu vu de ces éléments, il est recommandé :\n– de commander une étude indépendante sur les chauves-souris avant toute décision ;\n– de demander au porteur de projet une étude paysagère, avec des photomontages depuis la chapelle ;\n– d'examiner la faisabilité d'une participation citoyenne au financement ;\n– d'organiser un vote consultatif dans six mois, à l'issue de l'enquête publique.\n\nCes mesures permettraient de trancher en connaissance de cause et de renforcer l'acceptabilité du projet, quelle que soit la décision finale.",
+        "checklist": [
+          "J'ai respecté le genre du rapport : destinataire, objet, parties titrées, recommandations.",
+          "J'ai rendu compte des positions avec fidélité et impartialité.",
+          "J'ai dégagé clairement les points d'accord et de désaccord.",
+          "Mes recommandations découlent du débat et sont concrètes.",
+          "J'ai employé un style impersonnel et un lexique précis (l'implantation, le démantèlement, l'acceptabilité…).",
+          "Mon rapport compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

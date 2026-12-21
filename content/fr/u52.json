@@ -1717,7 +1717,22 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u52-l5-wr1",
+        "prompt": "On the forum of L'Écho de Vallonsec, readers are debating: \"Should single-use plastic be banned at the town market?\" Write a post of 160 to 180 words giving your opinion with arguments and examples. Use selon moi or il me semble que, d'une part… d'autre part, de plus, par exemple, and certes… mais.",
+        "minWords": 160,
+        "maxWords": 180,
+        "model": "Bonjour à tous,\nJe lis ce débat depuis quelques jours et je voudrais donner mon avis.\nSelon moi, il faut interdire le plastique jetable au marché, et le plus vite possible. D'une part, c'est une question d'environnement : chaque samedi, des dizaines de sacs finissent dans les poubelles, ou pire, dans la rivière. D'autre part, il existe déjà des solutions simples. Par exemple, Basile emballe son pain dans du papier depuis toujours, et personne ne s'en plaint ! De plus, la plupart d'entre nous ont des sacs en tissu à la maison : il suffit de les prendre.\nCertes, ce changement sera difficile pour certains marchands, notamment ceux qui vendent du poisson ou de la viande. Mais il me semble que la commune pourrait les aider, en leur proposant des emballages recyclables moins chers.\nEn ce qui me concerne, je suis convaincu que nous pouvons changer nos habitudes : il suffit d'un peu de bonne volonté. Et vous, qu'en pensez-vous ?\nAlex, habitant de Vallonsec",
+        "checklist": [
+          "I gave a clear opinion on the question in 160 to 180 words.",
+          "I gave at least two arguments with d'une part… d'autre part and de plus.",
+          "I illustrated with examples (par exemple, notamment).",
+          "I admitted the other side with certes… mais.",
+          "I used a forum tone: greeting, my position, a question to the readers.",
+          "I used the words of the environment (jetable, recyclable, l'emballage)."
+        ]
+      }
     }
   ]
 }

@@ -2207,44 +2207,59 @@
           ],
           "questions": [
             {
-              "q": "Why do the sailors catch albatrosses?",
+              "q": "Pourquoi les marins attrapent-ils des albatros ?",
               "options": [
-                "For amusement",
-                "For food",
-                "To sell them in port"
+                "Pour s'amuser",
+                "Pour les manger",
+                "Pour les vendre au port"
               ],
-              "answer": "For amusement"
+              "answer": "Pour s'amuser"
             },
             {
-              "q": "What are the albatross's wings compared to on deck?",
+              "q": "Sur le pont, à quoi les ailes de l'albatros sont-elles comparées ?",
               "options": [
-                "Oars dragging beside it",
-                "Sails in the wind",
-                "A king's cloak"
+                "À des avirons qui traînent à côté de lui",
+                "À des voiles au vent",
+                "Au manteau d'un roi"
               ],
-              "answer": "Oars dragging beside it"
+              "answer": "À des avirons qui traînent à côté de lui"
             },
             {
-              "q": "Who is the albatross compared to in the last stanza?",
+              "q": "À qui l'albatros est-il comparé dans la dernière strophe ?",
               "options": [
-                "The poet",
-                "The captain",
-                "The archer"
+                "Au poète",
+                "Au capitaine",
+                "À l'archer"
               ],
-              "answer": "The poet"
+              "answer": "Au poète"
             },
             {
-              "q": "What is paradoxical about the last line?",
+              "q": "Qu'y a-t-il de paradoxal dans le dernier vers ?",
               "options": [
-                "The giant wings that made it great now stop it walking",
-                "The bird laughs at the sailors",
-                "The poet becomes a sailor"
+                "Les ailes de géant qui faisaient sa grandeur l'empêchent maintenant de marcher",
+                "L'oiseau se moque des marins",
+                "Le poète devient marin"
               ],
-              "answer": "The giant wings that made it great now stop it walking"
+              "answer": "Les ailes de géant qui faisaient sa grandeur l'empêchent maintenant de marcher"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u116-l5-wr1",
+        "prompt": "Essai (300 à 350 mots). Dans L'Albatros, Baudelaire compare le poète à l'oiseau dont « les ailes de géant l'empêchent de marcher ». Une revue littéraire pose la question : « L'artiste véritable est-il condamné à être incompris de son temps ? » Rédigez un essai argumenté qui s'appuie sur des exemples précis du XIXe siècle et prend position.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "L'artiste est-il condamné à l'incompréhension ?\n\nSur le pont du navire, l'albatros, l'un de ces « rois de l'azur », devient le souffre-douleur des marins : « Exilé sur le sol au milieu des huées, / Ses ailes de géant l'empêchent de marcher. » Baudelaire fait de cet oiseau déchu l'image du poète, trop grand pour le monde qui l'entoure. Faut-il en conclure que tout artiste véritable est voué à l'incompréhension de son époque ?\n\nLe XIXe siècle semble donner raison au poète. Lorsque paraissent Les Fleurs du mal, en 1857, leur auteur est condamné et six poèmes sont retirés du recueil. La même année, Flaubert doit répondre de Madame Bovary devant un tribunal. Quelques années plus tard, les impressionnistes, refusés par le Salon officiel, essuient les railleries de la critique. Partout, la nouveauté scandalise avant de s'imposer.\n\nCette vision a pourtant quelque chose d'un mythe. Victor Hugo, chef de file des romantiques, connut une gloire immense de son vivant et reçut des funérailles nationales. Flaubert fut acquitté, et son procès fit de son roman un succès. Bien des artistes reconnus de leur temps sont devenus des classiques ; à l'inverse, bien des incompris le sont restés, et à juste titre. L'incompréhension n'est donc pas une preuve de génie.\n\nIl faut sans doute distinguer le public et les institutions. Ce qui se heurte d'abord à l'hostilité, c'est moins l'art véritable que l'art qui bouscule des règles établies : la morale pour Baudelaire, l'académisme pour les peintres. Le génie ne condamne pas à l'incompréhension, mais la rupture la rend probable, au moins pour un temps.\n\nLe mythe du poète maudit comporte enfin un danger : celui de faire de l'échec un titre de gloire et de mépriser tout succès comme une compromission. L'albatros n'est pas grand parce qu'on se moque de lui ; on se moque de lui parce qu'on n'a pas encore appris à regarder le ciel. À chaque époque de faire cet apprentissage.",
+        "checklist": [
+          "J'ai problématisé la citation et posé une question claire.",
+          "J'ai appuyé chaque argument sur des exemples précis et exacts du XIXe siècle.",
+          "J'ai nuancé la thèse de départ (contre-exemples, distinction entre public et institutions).",
+          "J'ai pris une position personnelle argumentée.",
+          "Mon style est soutenu, précis et imagé, avec une conclusion qui reprend la métaphore.",
+          "Mon essai compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

@@ -2063,44 +2063,440 @@
           ],
           "questions": [
             {
-              "q": "What does the editorial open with?",
+              "q": "Par quoi l'éditorial s'ouvre-t-il ?",
               "options": [
-                "A concrete scene on the platform at 7:12",
-                "A table of figures",
-                "A quotation from the Region"
+                "Par une scène concrète sur le quai, à 7 h 12",
+                "Par un tableau de chiffres",
+                "Par une citation de la Région"
               ],
-              "answer": "A concrete scene on the platform at 7:12"
+              "answer": "Par une scène concrète sur le quai, à 7 h 12"
             },
             {
-              "q": "Which argument does Plume concede?",
+              "q": "Quel argument Plume concède-t-elle ?",
               "options": [
-                "That renovating the line is expensive",
-                "That coaches are faster",
-                "That nobody uses the train"
+                "Que la rénovation de la ligne coûte cher",
+                "Que les autocars sont plus rapides",
+                "Que personne ne prend le train"
               ],
-              "answer": "That renovating the line is expensive"
+              "answer": "Que la rénovation de la ligne coûte cher"
             },
             {
-              "q": "According to the editorial, what happens when a train line closes?",
+              "q": "Selon l'éditorial, que se passe-t-il quand une ligne ferroviaire ferme ?",
               "options": [
-                "Many travellers go back to driving",
-                "Everyone switches to the coach",
-                "Lyon builds a new station"
+                "Beaucoup de voyageurs reprennent la voiture",
+                "Tout le monde passe à l'autocar",
+                "Lyon construit une nouvelle gare"
               ],
-              "answer": "Many travellers go back to driving"
+              "answer": "Beaucoup de voyageurs reprennent la voiture"
             },
             {
-              "q": "What does Plume ask the Region to do?",
+              "q": "Que demande Plume à la Région ?",
               "options": [
-                "Publish its figures and study renovating the line",
-                "Close the line immediately",
-                "Buy more coaches"
+                "De publier ses chiffres et d'étudier la rénovation de la ligne",
+                "De fermer la ligne tout de suite",
+                "D'acheter davantage d'autocars"
               ],
-              "answer": "Publish its figures and study renovating the line"
+              "answer": "De publier ses chiffres et d'étudier la rénovation de la ligne"
+            }
+          ]
+        },
+        {
+          "id": "u127-l5-r2",
+          "kind": "article",
+          "title": "Dossier, document 1 : À la campagne, la voiture ou rien ?",
+          "source": "Written for the course",
+          "intro": "A practice dossier in the DALF C2 format: four documents on one theme, about 2,000 words in all, to read before writing a long text (in the exam, 700 words in 3 h 30). Theme: getting around without a car in the countryside. Document 1 is a background article from a national magazine.",
+          "lines": [
+            {
+              "fr": "À la campagne, la voiture ou rien ?",
+              "en": "In the countryside, the car or nothing?"
+            },
+            {
+              "fr": "Dans les grandes villes, on débat de pistes cyclables, de zones à faibles émissions et de métros automatiques. À quelques dizaines de kilomètres de là, la question se pose en des termes tout différents : comment aller travailler, faire ses courses ou se rendre chez le médecin quand on ne peut pas, ou plus, conduire ?",
+              "en": "In big cities, people debate cycle lanes, low-emission zones and driverless metros. A few dozen kilometres away, the question arises in quite different terms: how do you get to work, do your shopping or go to the doctor when you can't, or can no longer, drive?"
+            },
+            {
+              "fr": "En France, environ trois actifs sur quatre se rendent au travail en voiture, et la proportion est nettement plus élevée dans les communes rurales. Ce n'est pas un choix de confort, mais le plus souvent une absence d'alternative : au fil des décennies, les commerces, les services publics et les emplois se sont concentrés dans les bourgs et les agglomérations, tandis que les distances à parcourir s'allongeaient. Pour beaucoup de ménages, la deuxième voiture n'est pas un luxe, c'est la condition pour que les deux parents puissent travailler.",
+              "en": "In France, about three workers in four go to work by car, and the proportion is markedly higher in rural municipalities. This is not a choice made for comfort, but most often a lack of alternatives: over the decades, shops, public services and jobs have become concentrated in market towns and conurbations, while the distances to travel have grown longer. For many households, the second car is not a luxury: it is what makes it possible for both parents to work."
+            },
+            {
+              "fr": "Cette dépendance a un coût, que les ménages ruraux ressentent durement à chaque hausse du prix des carburants. À l'automne 2018, c'est d'ailleurs l'annonce d'une hausse de la taxe sur les carburants qui a déclenché le mouvement des « gilets jaunes », né en grande partie dans les zones périurbaines et rurales. Au-delà de la fiscalité, le mouvement a mis en lumière un sentiment d'abandon : celui de territoires où l'on doit faire toujours plus de kilomètres pour accéder à des services toujours plus lointains.",
+              "en": "This dependence has a cost, which rural households feel keenly with every rise in fuel prices. In autumn 2018, it was in fact the announcement of a rise in fuel tax that triggered the 'yellow vests' movement, born largely in peri-urban and rural areas. Beyond taxation, the movement highlighted a feeling of abandonment: that of areas where people have to drive ever more kilometres to reach ever more distant services."
+            },
+            {
+              "fr": "Elle a aussi un coût social, moins visible. Les personnes âgées qui renoncent à conduire, les jeunes sans permis, les ménages modestes qui ne peuvent pas entretenir un véhicule se retrouvent assignés à résidence. Des associations parlent de « précarité de mobilité » : une offre d'emploi refusée faute de moyen de transport, un rendez-vous médical repoussé, une formation abandonnée.",
+              "en": "It also has a social cost, less visible. Elderly people who give up driving, young people without a licence, low-income households that can't maintain a vehicle find themselves stuck at home. Associations speak of 'mobility poverty': a job offer turned down for lack of transport, a medical appointment put off, a training course dropped."
+            },
+            {
+              "fr": "À ces difficultés s'ajoute l'enjeu climatique. Les transports sont devenus le premier secteur émetteur de gaz à effet de serre en France, et la voiture individuelle en représente la plus grande part. La voiture électrique est souvent présentée comme la réponse ; elle pourrait d'ailleurs convenir aux ruraux, qui disposent plus souvent d'un garage pour la recharger. Mais son prix d'achat reste élevé pour des ménages qui roulent fréquemment avec des véhicules anciens, achetés d'occasion. Pour eux, la transition écologique ressemble parfois à une injonction de plus, venue de ceux qui n'ont pas besoin de voiture.",
+              "en": "On top of these difficulties comes the climate issue. Transport has become the largest source of greenhouse gas emissions in France, and the private car accounts for the biggest share of it. The electric car is often presented as the answer; it might in fact suit rural people, who more often have a garage to charge it in. But its purchase price remains high for households that often drive old vehicles bought second-hand. For them, the ecological transition sometimes looks like one more order, coming from people who don't need a car."
+            },
+            {
+              "fr": "Le train, lui, a connu une longue éclipse. Depuis le milieu du XXe siècle, des milliers de kilomètres de petites lignes ont été fermés aux voyageurs, jugés trop peu fréquentés pour justifier leur entretien. Certaines régions ont récemment fait le choix inverse, en rouvrant des haltes ou en renforçant les dessertes, avec des résultats encourageants lorsque l'offre devient régulière et fiable.",
+              "en": "The train, for its part, has been through a long eclipse. Since the mid-twentieth century, thousands of kilometres of small lines have been closed to passengers, judged too little used to justify their upkeep. Some regions have recently made the opposite choice, reopening stops or increasing services, with encouraging results when the service becomes regular and reliable."
+            },
+            {
+              "fr": "Les pouvoirs publics ont tenté de réagir. La loi d'orientation des mobilités, adoptée fin 2019, devait faire en sorte que l'ensemble du territoire soit couvert par une autorité chargée d'organiser les transports, y compris là où il n'en existait aucune. Les solutions se multiplient : transport à la demande, covoiturage organisé, lignes d'autocars express, vélos à assistance électrique prêtés ou subventionnés, garages et auto-écoles solidaires.",
+              "en": "The public authorities have tried to respond. The mobility framework act, passed at the end of 2019, was meant to ensure that the whole country is covered by an authority responsible for organising transport, including where none existed. Solutions are multiplying: on-demand transport, organised car-sharing, express coach lines, electric bikes lent or subsidised, social garages and driving schools."
+            },
+            {
+              "fr": "Reste une question que les élus locaux connaissent bien : celle du coût. Une ligne ferroviaire, un car régulier ou un service à la demande coûtent cher pour un nombre de voyageurs souvent modeste. Faut-il concentrer les moyens sur quelques axes forts, comme les petites lignes de train, ou les disperser en solutions souples, adaptées à chaque village ? C'est autour de ce dilemme que se joue aujourd'hui l'avenir de la mobilité rurale.",
+              "en": "There remains a question local councillors know well: cost. A railway line, a regular coach or an on-demand service is expensive for what is often a modest number of passengers. Should resources be concentrated on a few strong routes, like small train lines, or spread across flexible solutions adapted to each village? It is around this dilemma that the future of rural mobility is being played out today."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Pourquoi tant d'habitants des campagnes utilisent-ils la voiture, selon l'article ?",
+              "options": [
+                "Faute d'alternative, les services et les emplois s'étant éloignés",
+                "Par goût du confort",
+                "Parce que les transports publics y sont gratuits"
+              ],
+              "answer": "Faute d'alternative, les services et les emplois s'étant éloignés"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Le mouvement des « gilets jaunes » est né d'une hausse annoncée de la taxe sur les carburants.",
+              "answer": true,
+              "line": 3
+            },
+            {
+              "q": "Qu'appelle-t-on la « précarité de mobilité » ?",
+              "options": [
+                "Le fait de renoncer à un emploi, un soin ou une formation faute de moyen de transport",
+                "Le prix élevé des voitures neuves",
+                "Les retards fréquents des trains"
+              ],
+              "answer": "Le fait de renoncer à un emploi, un soin ou une formation faute de moyen de transport"
+            },
+            {
+              "kind": "truefalse",
+              "q": "La loi d'orientation des mobilités visait à couvrir tout le territoire par une autorité organisatrice des transports.",
+              "answer": true,
+              "line": 7
+            },
+            {
+              "q": "Quel dilemme l'article met-il en avant pour conclure ?",
+              "options": [
+                "Concentrer les moyens sur quelques axes forts ou les disperser en solutions souples",
+                "Interdire ou non la voiture à la campagne",
+                "Augmenter ou baisser le prix du carburant"
+              ],
+              "answer": "Concentrer les moyens sur quelques axes forts ou les disperser en solutions souples"
+            }
+          ]
+        },
+        {
+          "id": "u127-l5-r3",
+          "kind": "dialogue",
+          "title": "Dossier, document 2 : « La mobilité, c'est d'abord une question d'égalité »",
+          "source": "Written for the course",
+          "intro": "Document 2: an interview, published in L'Écho de Vallonsec, with Claire Vidal, a geographer who studies transport in rural areas. Note where she gives facts, where she gives her opinion and where she admits uncertainty.",
+          "lines": [
+            {
+              "who": "L'Écho",
+              "fr": "Claire Vidal, vous étudiez la mobilité dans les campagnes. Peut-on vraiment vivre sans voiture à Vallonsec ?",
+              "en": "Claire Vidal, you study mobility in the countryside. Can you really live without a car in Vallonsec?"
+            },
+            {
+              "who": "Claire Vidal",
+              "fr": "Vivre, oui ; vivre comme tout le monde, beaucoup plus difficilement. Ceux qui y parviennent habitent le plus souvent près de la gare ou du centre, ont des horaires réguliers et une bonne santé. Pour les autres, c'est une organisation de tous les instants, qui repose énormément sur l'entraide : un voisin qui vous dépose, une fille qui fait les courses de sa mère le samedi.",
+              "en": "Live, yes; live like everyone else, much less easily. Those who manage it usually live near the station or the centre, have regular hours and good health. For the others, it means organising every moment, and it relies enormously on mutual help: a neighbour who drops you off, a daughter who does her mother's shopping on Saturdays."
+            },
+            {
+              "who": "L'Écho",
+              "fr": "La Région envisage de remplacer le train de Lyon par des autocars. Est-ce une mauvaise nouvelle ?",
+              "en": "The Region is considering replacing the Lyon train with coaches. Is that bad news?"
+            },
+            {
+              "who": "Claire Vidal",
+              "fr": "Je me garderai de trancher à la place des élus. Ce que montrent les études, c'est que les voyageurs ne réagissent pas de la même manière à un train et à un car. Quand une ligne ferroviaire est remplacée par une ligne routière, une partie de la clientèle disparaît : certains reprennent leur voiture, d'autres renoncent à se déplacer. Le car n'est pas un mauvais mode de transport, mais il souffre d'une image moins attractive, et il dépend des embouteillages.",
+              "en": "I'll be careful not to decide in the councillors' place. What studies show is that passengers don't react in the same way to a train and to a coach. When a railway line is replaced by a road service, some of the passengers disappear: some go back to their cars, others give up travelling. The coach isn't a bad means of transport, but it suffers from a less attractive image, and it depends on traffic jams."
+            },
+            {
+              "who": "L'Écho",
+              "fr": "On entend beaucoup parler du transport à la demande. Est-ce la solution miracle ?",
+              "en": "We hear a lot about on-demand transport. Is it the miracle solution?"
+            },
+            {
+              "who": "Claire Vidal",
+              "fr": "Il n'y a pas de solution miracle, et je me méfie de ceux qui en promettent. Le transport à la demande rend de grands services aux personnes âgées pour aller au marché ou chez le médecin. En revanche, il convient mal aux trajets domicile-travail : il faut réserver la veille, et le coût par voyageur est élevé. C'est un complément, pas une colonne vertébrale.",
+              "en": "There is no miracle solution, and I'm wary of people who promise one. On-demand transport is a great help to elderly people for getting to the market or the doctor's. On the other hand, it's poorly suited to commuting: you have to book the day before, and the cost per passenger is high. It's a complement, not a backbone."
+            },
+            {
+              "who": "L'Écho",
+              "fr": "Et le covoiturage ?",
+              "en": "And car-sharing?"
+            },
+            {
+              "who": "Claire Vidal",
+              "fr": "Il fonctionne bien sur les longues distances, beaucoup moins bien pour les trajets du quotidien, parce qu'il faut que les horaires et les itinéraires coïncident. Les expériences les plus réussies que je connais combinent plusieurs choses : des arrêts de covoiturage identifiés, une application simple, et surtout une ligne de transport en commun en secours, pour qu'on ne reste jamais bloqué si le conducteur annule. Sans cette garantie, les gens n'osent pas lâcher leur voiture.",
+              "en": "It works well over long distances, much less well for everyday journeys, because times and routes have to match. The most successful experiments I know of combine several things: identified car-sharing stops, a simple app, and above all a public transport line as a backup, so that nobody is ever stranded if the driver cancels. Without that guarantee, people don't dare give up their cars."
+            },
+            {
+              "who": "L'Écho",
+              "fr": "Pourquoi dites-vous que la mobilité est d'abord une question d'égalité ?",
+              "en": "Why do you say that mobility is above all a question of equality?"
+            },
+            {
+              "who": "Claire Vidal",
+              "fr": "Parce que l'absence de transport ne pénalise pas tout le monde de la même façon. Un cadre qui possède deux voitures ne s'en aperçoit même pas. Une apprentie de seize ans, un retraité qui ne voit plus assez bien pour conduire, une mère seule qui ne peut pas payer l'assurance d'un véhicule, eux, en paient le prix tous les jours. Quand on discute du coût d'une ligne, il faudrait toujours se demander aussi : combien coûte son absence, et à qui ?",
+              "en": "Because the lack of transport doesn't penalise everyone in the same way. A manager who owns two cars doesn't even notice it. A sixteen-year-old apprentice, a pensioner whose eyesight is no longer good enough to drive, a single mother who can't pay for a vehicle's insurance pay the price every day. When we discuss the cost of a line, we should always ask as well: how much does its absence cost, and to whom?"
+            },
+            {
+              "who": "L'Écho",
+              "fr": "Le vélo à assistance électrique a-t-il sa place dans une vallée comme la nôtre ?",
+              "en": "Does the electric bike have a place in a valley like ours?"
+            },
+            {
+              "who": "Claire Vidal",
+              "fr": "Davantage qu'on ne le croit. L'assistance électrique efface les côtes, qui étaient le principal obstacle à la campagne, et une bonne partie des trajets quotidiens font moins de dix kilomètres. Mais il faut des itinéraires sûrs : personne n'enverra son adolescent au lycée sur une départementale où les camions passent à quatre-vingts kilomètres à l'heure. Là encore, l'infrastructure précède l'usage.",
+              "en": "More than people think. Electric assistance wipes out the hills, which were the main obstacle in the countryside, and a good share of daily journeys are under ten kilometres. But you need safe routes: nobody will send their teenager to secondary school along a main road where lorries go by at eighty kilometres an hour. Here again, infrastructure comes before use."
+            },
+            {
+              "who": "L'Écho",
+              "fr": "Êtes-vous optimiste ?",
+              "en": "Are you optimistic?"
+            },
+            {
+              "who": "Claire Vidal",
+              "fr": "Prudemment. Les solutions existent, mais elles demandent de la constance : un service qu'on lance pour deux ans puis qu'on supprime faute de voyageurs n'a jamais eu le temps de trouver son public. En matière de transport, les habitudes changent lentement. Il faut accepter d'investir à perte au début, ou ne pas commencer.",
+              "en": "Cautiously. The solutions exist, but they require consistency: a service launched for two years and then cut for lack of passengers never had time to find its users. When it comes to transport, habits change slowly. You have to accept investing at a loss at the beginning, or not start at all."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Selon Claire Vidal, qui parvient le plus facilement à vivre sans voiture à Vallonsec ?",
+              "options": [
+                "Ceux qui habitent près de la gare ou du centre, avec des horaires réguliers et une bonne santé",
+                "Les jeunes sans permis",
+                "Les agriculteurs"
+              ],
+              "answer": "Ceux qui habitent près de la gare ou du centre, avec des horaires réguliers et une bonne santé"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Claire Vidal prend clairement position contre le projet de la Région.",
+              "answer": false,
+              "line": 3
+            },
+            {
+              "q": "Pourquoi le transport à la demande convient-il mal aux trajets domicile-travail ?",
+              "options": [
+                "Il faut réserver la veille et le coût par voyageur est élevé",
+                "Il ne circule que le week-end",
+                "Il est réservé aux personnes âgées"
+              ],
+              "answer": "Il faut réserver la veille et le coût par voyageur est élevé"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Selon elle, le covoiturage quotidien marche mieux quand une ligne de transport en commun sert de solution de secours.",
+              "answer": true,
+              "line": 7
+            },
+            {
+              "q": "Quelle question faudrait-il toujours se poser, d'après elle, quand on discute du coût d'une ligne ?",
+              "options": [
+                "Combien coûte son absence, et à qui ?",
+                "Combien de voitures elle remplace",
+                "Qui l'a construite"
+              ],
+              "answer": "Combien coûte son absence, et à qui ?"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Pour Claire Vidal, un nouveau service de transport doit être rentable dès sa première année.",
+              "answer": false,
+              "line": 13
+            }
+          ]
+        },
+        {
+          "id": "u127-l5-r4",
+          "kind": "article",
+          "title": "Dossier, document 3 : Les déplacements dans la vallée en chiffres",
+          "source": "Written for the course",
+          "intro": "Document 3: the figures, described in prose, from a survey on travel in the valley. The survey and all its figures are made up for the course; in the exam, figures often come as a chart or a table to put into words.",
+          "lines": [
+            {
+              "fr": "Les déplacements dans la vallée en chiffres",
+              "en": "Travel in the valley in figures"
+            },
+            {
+              "fr": "La communauté de communes du Val de Vallonsec a mené l'an dernier une enquête auprès de huit cents ménages sur leurs déplacements quotidiens. En voici les principaux résultats.",
+              "en": "Last year, the Val de Vallonsec community of municipalities surveyed eight hundred households about their daily travel. Here are the main results."
+            },
+            {
+              "fr": "La voiture domine très largement : elle est utilisée pour 82 % des déplacements, contre 7 % pour la marche, 6 % pour le train, 3 % pour le vélo et 2 % pour l'autocar. Près de six ménages sur dix possèdent au moins deux véhicules ; un sur dix n'en possède aucun. Parmi ces derniers, plus de la moitié ont plus de soixante-dix ans.",
+              "en": "The car dominates by a very wide margin: it is used for 82% of journeys, against 7% for walking, 6% for the train, 3% for cycling and 2% for the coach. Nearly six households in ten own at least two vehicles; one in ten owns none. Of the latter, more than half are over seventy."
+            },
+            {
+              "fr": "Les distances s'allongent. Un actif de la vallée parcourt en moyenne vingt-huit kilomètres pour aller travailler, contre dix-neuf il y a vingt ans. Plus d'un tiers des actifs travaillent dans l'agglomération lyonnaise.",
+              "en": "Distances are getting longer. A worker in the valley travels on average twenty-eight kilometres to get to work, compared with nineteen twenty years ago. More than a third of workers have jobs in the Lyon conurbation."
+            },
+            {
+              "fr": "Ces déplacements ne sont pas tous longs pour autant : 41 % font moins de cinq kilomètres, une distance qui pourrait souvent être parcourue à vélo. Chez les 18-25 ans, près d'un sur trois n'a pas le permis de conduire, ou ne l'a pas encore ; ils sont, avec les plus âgés, les premiers usagers du train et de l'autocar.",
+              "en": "Not all these journeys are long, however: 41% are under five kilometres, a distance that could often be covered by bike. Among 18-to-25-year-olds, nearly one in three doesn't have a driving licence, or doesn't have one yet; together with the oldest residents, they are the main users of the train and the coach."
+            },
+            {
+              "fr": "Le train, malgré sa faible part dans l'ensemble des déplacements, joue un rôle important pour certains publics. La ligne Vallonsec–Lyon transporte environ quatre cents voyageurs par jour de semaine. Les deux tiers sont des navetteurs réguliers ; les autres sont pour l'essentiel des étudiants, des patients se rendant à l'hôpital et des personnes âgées. En raison des ralentissements sur la voie, le trajet prend aujourd'hui soixante-cinq minutes, contre cinquante si la voie était rénovée ; il faut compter environ soixante-dix minutes en voiture aux heures de pointe, et quatre-vingt-quinze en autocar.",
+              "en": "The train, despite its small share of all journeys, plays an important role for certain groups. The Vallonsec–Lyon line carries about four hundred passengers per weekday. Two thirds are regular commuters; the others are mainly students, patients going to hospital and elderly people. Because of speed restrictions on the track, the journey now takes sixty-five minutes, compared with fifty if the track were renovated; it takes about seventy minutes by car at rush hour, and ninety-five by coach."
+            },
+            {
+              "fr": "Interrogés sur ce qu'ils feraient si le train était remplacé par un autocar, 45 % des usagers réguliers déclarent qu'ils prendraient l'autocar, 38 % qu'ils reprendraient leur voiture et 9 % qu'ils renonceraient à certains déplacements ; les autres ne se prononcent pas.",
+              "en": "Asked what they would do if the train were replaced by a coach, 45% of regular users say they would take the coach, 38% that they would go back to their car and 9% that they would give up some journeys; the rest express no opinion."
+            },
+            {
+              "fr": "Le service de transport à la demande, lancé il y a trois ans, a réalisé un peu plus de six mille trajets l'an dernier, essentiellement pour des motifs médicaux et des achats. Son coût par trajet, pour la collectivité, est environ dix fois plus élevé que celui d'un trajet en train.",
+              "en": "The on-demand transport service, launched three years ago, made just over six thousand journeys last year, mainly for medical reasons and shopping. Its cost per journey, for the local authority, is about ten times higher than that of a train journey."
+            },
+            {
+              "fr": "Enfin, 27 % des ménages déclarent avoir déjà renoncé à un emploi, à une formation ou à un rendez-vous médical faute de moyen de transport. Cette proportion atteint 48 % chez les ménages sans voiture.",
+              "en": "Finally, 27% of households say they have already given up a job, a training course or a medical appointment for lack of transport. This proportion reaches 48% among households without a car."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Quelle part des déplacements se fait en train dans la vallée ?",
+              "options": [
+                "6 %",
+                "82 %",
+                "45 %"
+              ],
+              "answer": "6 %"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Parmi les ménages sans voiture, plus de la moitié ont plus de soixante-dix ans.",
+              "answer": true,
+              "line": 2
+            },
+            {
+              "kind": "truefalse",
+              "q": "Les actifs de la vallée parcourent moins de kilomètres pour aller travailler qu'il y a vingt ans.",
+              "answer": false,
+              "line": 3
+            },
+            {
+              "q": "Si le train était remplacé par un autocar, que feraient 38 % des usagers réguliers ?",
+              "options": [
+                "Ils reprendraient leur voiture",
+                "Ils prendraient l'autocar",
+                "Ils déménageraient à Lyon"
+              ],
+              "answer": "Ils reprendraient leur voiture"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Un trajet en transport à la demande coûte à la collectivité environ dix fois plus qu'un trajet en train.",
+              "answer": true,
+              "line": 7
+            }
+          ]
+        },
+        {
+          "id": "u127-l5-r5",
+          "kind": "article",
+          "title": "Dossier, document 4 : Sortons du tout-rail comme du tout-voiture",
+          "source": "Written for the course",
+          "intro": "Document 4: an opinion piece by a former mayor of a village in the valley, published in L'Écho de Vallonsec a week after Plume's editorial. It disagrees with the paper's position: a good dossier always gives you more than one side.",
+          "lines": [
+            {
+              "fr": "Sortons du tout-rail comme du tout-voiture",
+              "en": "Let's get out of all-rail as well as all-car"
+            },
+            {
+              "fr": "J'ai lu avec intérêt l'éditorial de L'Écho consacré à notre petite ligne. J'en partage le constat : la vallée ne peut pas rester condamnée à la voiture. Je n'en partage pas la conclusion.",
+              "en": "I read with interest L'Écho's editorial on our little line. I share its diagnosis: the valley cannot remain condemned to the car. I don't share its conclusion."
+            },
+            {
+              "fr": "Pendant douze ans, j'ai été maire d'un village de trois cents habitants, à neuf kilomètres de la gare la plus proche. Pour mes administrés, la question n'a jamais été de savoir si le train mettrait cinquante ou soixante-cinq minutes pour aller à Lyon. Elle était de savoir comment aller jusqu'à la gare. Or c'est précisément ce trajet-là, le premier et le dernier kilomètre, que tous les débats oublient.",
+              "en": "For twelve years, I was mayor of a village of three hundred inhabitants, nine kilometres from the nearest station. For the people in my village, the question was never whether the train would take fifty or sixty-five minutes to get to Lyon. It was how to get to the station. And it is precisely that journey, the first and last kilometre, that every debate forgets."
+            },
+            {
+              "fr": "La rénovation de la voie coûtera des dizaines de millions d'euros. Avec une fraction de cette somme, on pourrait financer un réseau de navettes cadencées entre les villages et les bourgs, des vélos électriques en location longue durée, des aires de covoiturage éclairées et abritées, et une ligne d'autocars express sur voie réservée à l'entrée de Lyon. Ce n'est pas moins ambitieux ; c'est autrement ambitieux.",
+              "en": "Renovating the track will cost tens of millions of euros. With a fraction of that sum, we could fund a network of shuttles running at regular intervals between the villages and the market towns, electric bikes on long-term hire, lit and sheltered car-sharing areas, and an express coach line on a dedicated lane at the entrance to Lyon. That isn't less ambitious; it's ambitious in a different way."
+            },
+            {
+              "fr": "Je ne parle pas en théoricien. Dans mon village, nous avions mis en place, avec deux communes voisines, une navette qui passait deux fois par jour et attendait chaque train à la gare. La première année, elle roulait presque à vide ; la troisième, il fallait parfois refuser des passagers. Elle a été supprimée lors d'un changement de majorité, faute de crédits. Je reste persuadé que c'est ce genre de service, modeste et régulier, qui change la vie des gens.",
+              "en": "I'm not speaking as a theorist. In my village, with two neighbouring municipalities, we set up a shuttle that ran twice a day and met every train at the station. In the first year, it ran almost empty; by the third, we sometimes had to turn passengers away. It was cut when the council majority changed, for lack of funds. I'm still convinced that it's this kind of service, modest and regular, that changes people's lives."
+            },
+            {
+              "fr": "Il y a aussi une question de justice entre les habitants. Le train profite surtout à ceux qui vivent à proximité des gares et travaillent à Lyon, c'est-à-dire, bien souvent, aux ménages les mieux insérés. Ceux des hameaux, qui ont les revenus les plus modestes et les trajets les plus compliqués, n'en verront jamais la couleur.",
+              "en": "There is also a question of fairness between residents. The train mainly benefits those who live near stations and work in Lyon, which often means the best-integrated households. People in the hamlets, who have the lowest incomes and the most complicated journeys, will never see any of it."
+            },
+            {
+              "fr": "On m'objectera que le train a une valeur symbolique, qu'une gare fermée signe le déclin d'un territoire. Je le sais. Mais un symbole ne transporte personne. Je préfère une vallée où chacun, y compris dans les hameaux, dispose d'une solution pour se déplacer, à une vallée qui garde son train tandis que les villages restent isolés.",
+              "en": "People will object that the train has symbolic value, that a closed station signals the decline of an area. I know. But a symbol doesn't carry anyone. I prefer a valley where everyone, including in the hamlets, has a way of getting around to a valley that keeps its train while the villages remain isolated."
+            },
+            {
+              "fr": "Je ne demande pas qu'on ferme la ligne demain. Je demande que la décision soit prise en regardant l'ensemble du territoire, et non la seule voie ferrée. Le vrai sujet n'est pas le train contre l'autocar, mais la mobilité de tous contre celle de quelques-uns. Sur ce point au moins, j'espère que L'Écho et moi pourrons tomber d'accord.",
+              "en": "I'm not asking for the line to be closed tomorrow. I'm asking for the decision to be taken by looking at the whole area, and not just the railway. The real issue is not train versus coach, but mobility for all versus mobility for a few. On this point at least, I hope L'Écho and I can agree."
+            },
+            {
+              "fr": "Bernard Chaumet, ancien maire des Granges",
+              "en": "Bernard Chaumet, former mayor of Les Granges"
+            }
+          ],
+          "questions": [
+            {
+              "kind": "truefalse",
+              "q": "L'auteur partage à la fois le constat et la conclusion de l'éditorial de L'Écho.",
+              "answer": false,
+              "line": 1
+            },
+            {
+              "q": "Quel problème, selon lui, tous les débats oublient-ils ?",
+              "options": [
+                "Le trajet jusqu'à la gare, le premier et le dernier kilomètre",
+                "La durée du trajet jusqu'à Lyon",
+                "Le prix des billets"
+              ],
+              "answer": "Le trajet jusqu'à la gare, le premier et le dernier kilomètre"
+            },
+            {
+              "q": "Que propose-t-il de financer à la place de la rénovation complète de la voie ?",
+              "options": [
+                "Des navettes, des vélos électriques, des aires de covoiturage et des autocars express",
+                "Une autoroute jusqu'à Lyon",
+                "Une nouvelle gare dans chaque village"
+              ],
+              "answer": "Des navettes, des vélos électriques, des aires de covoiturage et des autocars express"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Il demande la fermeture immédiate de la ligne.",
+              "answer": false,
+              "line": 7
+            },
+            {
+              "q": "Comment résume-t-il le vrai sujet du débat ?",
+              "options": [
+                "La mobilité de tous contre celle de quelques-uns",
+                "Le train contre l'autocar",
+                "La ville contre la campagne"
+              ],
+              "answer": "La mobilité de tous contre celle de quelques-uns"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u127-l5-wr1",
+        "prompt": "Éditorial (300 à 350 mots). Après la lettre de Bernard Chaumet (document 4 du dossier de la leçon 5), la rédaction de L'Écho de Vallonsec vous demande un nouvel éditorial sur l'avenir des transports dans la vallée. Prenez position, en vous appuyant sur les chiffres de l'enquête (document 3) et en répondant aux arguments de l'ancien maire, sans recopier les documents.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "Le train et la navette : sortons du faux dilemme\n\nBernard Chaumet a raison sur un point essentiel, et nous le reconnaissons volontiers : à quoi bon un train rapide pour qui ne peut pas rejoindre la gare ? Dans les hameaux de la vallée, la question de la mobilité commence bien avant le quai numéro 1. L'ancien maire des Granges a eu le mérite de le rappeler.\n\nNous ne pouvons pourtant pas le suivre jusqu'au bout. Car l'enquête de la communauté de communes est sans appel : si le train disparaissait, près de quatre usagers réguliers sur dix reprendraient leur voiture. Ce seraient des dizaines de véhicules de plus chaque matin sur une route déjà saturée, et une demi-heure de trajet en plus pour ceux qui prendraient l'autocar. Belle économie que celle qui fait perdre du temps aux uns et de l'argent à tous les autres.\n\nQuant à l'argument de la justice, il se retourne aisément. Qui prend le train de Lyon ? Des étudiants, des patients qui se rendent à l'hôpital, des personnes âgées, et ces jeunes dont près d'un sur trois n'a pas le permis. Ce ne sont pas, tant s'en faut, les privilégiés de la vallée.\n\nIl y a mieux à faire que d'opposer le rail à la route. Plus de quatre déplacements sur dix font moins de cinq kilomètres : des vélos électriques et quelques navettes cadencées, calées sur les horaires des trains, suffiraient à transformer la gare en porte d'entrée de toute la vallée. Le transport à la demande, dix fois plus coûteux par trajet que le train, ne saurait remplacer une ligne régulière ; il peut en revanche la compléter.\n\nUn chiffre devrait d'ailleurs suffire à clore le débat : près de la moitié des ménages sans voiture ont déjà renoncé à un emploi, à une formation ou à un rendez-vous médical faute de transport. Pour eux, le choix n'est pas entre le train et l'autocar. Il est entre se déplacer et rester chez soi.\n\nRénover la voie et desservir les villages : ce n'est pas un luxe, c'est le minimum. À la Région de s'atteler à cette tâche.",
+        "checklist": [
+          "J'ai respecté le genre de l'éditorial : titre, position nette, réfutation, chute.",
+          "J'ai réinvesti les chiffres du dossier avec exactitude, sans recopier les documents.",
+          "J'ai répondu aux arguments de l'adversaire en reconnaissant ce qu'ils ont de juste.",
+          "J'ai proposé une solution qui dépasse l'opposition initiale.",
+          "Mon style est incisif mais courtois (concession, ironie mesurée, formule finale).",
+          "Mon éditorial compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

@@ -1943,44 +1943,59 @@
           ],
           "questions": [
             {
-              "q": "What did the fake photo show?",
+              "q": "Que montrait la fausse photo ?",
               "options": [
-                "The market square under water",
-                "Basile's bakery on fire",
-                "A collapsed bridge"
+                "La place du marché sous les eaux",
+                "La boulangerie de Basile en flammes",
+                "Un pont effondré"
               ],
-              "answer": "The market square under water"
+              "answer": "La place du marché sous les eaux"
             },
             {
-              "q": "Where did the original picture come from?",
+              "q": "D'où venait l'image d'origine ?",
               "options": [
-                "Another town, during a flood years earlier",
-                "A satirical website",
-                "The town hall's archives"
+                "D'une autre ville, lors d'une inondation des années plus tôt",
+                "D'un site satirique",
+                "Des archives de la mairie"
               ],
-              "answer": "Another town, during a flood years earlier"
+              "answer": "D'une autre ville, lors d'une inondation des années plus tôt"
             },
             {
-              "q": "How did the teenagers find the original photo?",
+              "q": "Comment les adolescents ont-ils retrouvé la photo d'origine ?",
               "options": [
-                "With a reverse image search",
-                "By phoning the regional paper",
-                "By asking the town hall"
+                "Grâce à une recherche d'image inversée",
+                "En appelant le journal régional",
+                "En se renseignant à la mairie"
               ],
-              "answer": "With a reverse image search"
+              "answer": "Grâce à une recherche d'image inversée"
             },
             {
-              "q": "What does Capucine advise if a headline makes you outraged?",
+              "q": "Que conseille Capucine quand un titre vous indigne ?",
               "options": [
-                "Wait ten seconds before sharing",
-                "Share it to warn your friends",
-                "Report it to the police"
+                "Attendre dix secondes avant de partager",
+                "Le partager pour prévenir ses amis",
+                "Le signaler à la police"
               ],
-              "answer": "Wait ten seconds before sharing"
+              "answer": "Attendre dix secondes avant de partager"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u102-l5-wr1",
+        "prompt": "Synthèse (220 à 240 mots). À partir de l'article de Plume (leçon 5) et de la tribune ci-dessous, rédigez une synthèse objective, avec un titre, sur la manière de former les jeunes face aux fausses informations. Confrontez les documents par idées, sans donner votre avis.\n\nDocument 2 – Tribune d'une professeure documentaliste : « L'éducation aux médias est devenue une priorité, et c'est tant mieux. Mais attention à l'effet pervers : à force de répéter aux élèves que tout peut être truqué, on risque de leur apprendre à ne plus croire personne. Or le complotiste ne manque pas d'esprit critique : il doute de tout, sauf de ses propres certitudes. Apprendre à vérifier une image ne suffit pas. Il faut aussi expliquer comment travaille un journaliste, ce qu'est une source, pourquoi une rédaction corrige ses erreurs. La confiance, elle aussi, s'apprend. »",
+        "minWords": 220,
+        "maxWords": 240,
+        "model": "Face à l'infox, apprendre à douter… et à faire confiance\n\nUne fausse information peut aujourd'hui faire le tour d'une ville en quelques heures. Un article de L'Écho de Vallonsec consacré à un atelier d'éducation aux médias et la tribune d'une professeure documentaliste s'interrogent sur la meilleure façon d'y préparer les jeunes.\n\nLes deux documents s'accordent d'abord sur l'urgence du problème. L'article relate la diffusion massive d'un photomontage montrant la place du marché inondée, qui a semé l'inquiétude parmi les habitants malgré le démenti de la mairie. La tribune, pour sa part, salue la place croissante accordée à l'éducation aux médias.\n\nLes sources se complètent ensuite sur les méthodes. L'atelier décrit par le journal enseigne des techniques concrètes : retrouver l'origine d'une image, recouper les sources, se méfier des captures d'écran et des titres qui jouent sur l'émotion. La documentaliste juge cependant ces outils insuffisants : selon elle, les élèves doivent aussi comprendre le fonctionnement du journalisme, la notion de source et la correction des erreurs.\n\nEnfin, les deux auteures mettent en garde contre un même écueil : une méfiance généralisée. L'animatrice de l'atelier affirme vouloir donner des réflexes plutôt qu'une défiance systématique. La tribune va plus loin en rappelant que le complotisme naît moins d'un manque de doute que d'un doute sélectif.\n\nAinsi, pour ces deux documents, lutter contre l'infox suppose d'apprendre à vérifier, mais aussi à accorder sa confiance à bon escient.",
+        "checklist": [
+          "Mon titre et mon introduction présentent les deux documents et la question commune.",
+          "J'ai organisé la synthèse par idées (le problème, les méthodes, l'écueil commun).",
+          "J'ai montré les convergences et les nuances entre les sources.",
+          "Je suis resté(e) neutre, sans avis ni information extérieure.",
+          "J'ai reformulé avec des verbes introducteurs variés (relater, saluer, mettre en garde).",
+          "Ma synthèse compte entre 220 et 240 mots."
+        ]
+      }
     }
   ]
 }

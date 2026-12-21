@@ -1790,7 +1790,22 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u48-l5-wr1",
+        "prompt": "On a French forum, someone asks: \"Should I leave the city and move to a village?\" Write a reply of 160 to 180 words giving the pros and cons from your own experience, and your advice. Use cependant or toutefois, alors que, en revanche or par contre, and même si.",
+        "minWords": 160,
+        "maxWords": 180,
+        "model": "Bonjour Julie,\nJ'ai vécu dix ans en ville avant de m'installer dans un petit village l'an dernier, donc je peux vous répondre.\nD'un côté, la qualité de vie est incomparable. Alors qu'en ville j'étais toujours pressé, ici je prends le temps : je fais de longues balades, j'ai un potager et je connais tous mes voisins. Mon loyer est deux fois moins cher, et le calme est total.\nEn revanche, il faut accepter quelques inconvénients. Les commerces sont loin, et sans voiture, on est vite isolé : le premier bus passe à sept heures et le dernier à dix-huit heures. Cependant, on s'organise : je fais les courses une fois par semaine et je partage ma voiture avec mon voisin.\nMême si la vie de quartier me manque parfois, je ne regrette pas mon choix. Toutefois, à votre place, je louerais d'abord une maison pendant quelques mois avant d'acheter. De toute façon, la campagne, ce n'est pas pour tout le monde !\nBonne chance pour votre décision !\nAlex",
+        "checklist": [
+          "I answered the question in 160 to 180 words, with pros, cons and advice.",
+          "I contrasted ideas with alors que and en revanche or par contre.",
+          "I used cependant or toutefois, and même si + indicative.",
+          "I gave examples from my own life.",
+          "I gave advice with the conditional (à votre place, je louerais).",
+          "I kept a polite forum tone, with a greeting and a closing."
+        ]
+      }
     }
   ]
 }

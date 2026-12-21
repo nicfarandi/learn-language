@@ -1,0 +1,711 @@
+{
+  "id": "b1",
+  "level": "B1",
+  "title": "DELF B1",
+  "summary": "Four papers, each out of 25. You pass with 50 out of 100, and you need at least 5 out of 25 in every paper.",
+  "passMark": 50,
+  "minPerPaper": 5,
+  "papers": [
+    {
+      "id": "b1-p1",
+      "kind": "listening",
+      "title": "Compréhension de l'oral",
+      "minutes": 25,
+      "maxScore": 25,
+      "intro": "You will hear three recordings: a radio interview, a conversation between two colleagues and a short radio report. Read the questions before each recording. You hear each one twice, with a pause in between. Answer the questions.",
+      "documents": [
+        {
+          "id": "b1-p1-d1",
+          "kind": "dialogue",
+          "title": "Document 1 : changer de vie",
+          "source": "Written for the course",
+          "intro": "A radio programme talks to people who changed jobs. Today's guest is Mathilde.",
+          "lines": [
+            {
+              "who": "Le journaliste",
+              "fr": "Bonjour Mathilde. Il y a trois ans, vous travailliez dans une banque à Paris. Aujourd'hui, vous fabriquez du fromage dans le Jura. Que s'est-il passé ?",
+              "en": "Hello Mathilde. Three years ago you were working in a bank in Paris. Today you make cheese in the Jura. What happened?"
+            },
+            {
+              "who": "Mathilde",
+              "fr": "Bonjour ! Eh bien, j'avais un bon salaire, mais je passais mes journées devant un écran et je ne voyais jamais le résultat de mon travail.",
+              "en": "Hello! Well, I had a good salary, but I spent my days in front of a screen and never saw the result of my work."
+            },
+            {
+              "who": "Le journaliste",
+              "fr": "Et pourquoi le fromage ?",
+              "en": "And why cheese?"
+            },
+            {
+              "who": "Mathilde",
+              "fr": "Mon grand-père avait une ferme dans le Jura. Quand j'étais petite, j'y passais tous mes étés, et j'adorais l'aider à faire le fromage.",
+              "en": "My grandfather had a farm in the Jura. When I was little I spent every summer there, and I loved helping him make the cheese."
+            },
+            {
+              "who": "Le journaliste",
+              "fr": "Ça n'a pas dû être facile de tout recommencer.",
+              "en": "It can't have been easy to start all over again."
+            },
+            {
+              "who": "Mathilde",
+              "fr": "Non ! J'ai d'abord suivi une formation d'un an dans une école spécialisée, puis j'ai travaillé six mois chez un fromager pour apprendre le métier.",
+              "en": "No! First I did a one-year course at a specialist school, then I worked for six months for a cheesemaker to learn the trade."
+            },
+            {
+              "who": "Le journaliste",
+              "fr": "Et vos journées, aujourd'hui, elles ressemblent à quoi ?",
+              "en": "And what are your days like now?"
+            },
+            {
+              "who": "Mathilde",
+              "fr": "Je me lève à cinq heures, car le lait arrive tôt le matin. Le travail est physique, et je gagne deux fois moins qu'avant.",
+              "en": "I get up at five, because the milk arrives early in the morning. The work is physical, and I earn half as much as before."
+            },
+            {
+              "who": "Le journaliste",
+              "fr": "Vous ne regrettez rien ?",
+              "en": "No regrets?"
+            },
+            {
+              "who": "Mathilde",
+              "fr": "Franchement, non. Je suis fatiguée le soir, mais je suis fière quand je vois mes fromages dans les magasins de la région.",
+              "en": "Honestly, no. I'm tired in the evening, but I'm proud when I see my cheeses in the shops of the region."
+            },
+            {
+              "who": "Le journaliste",
+              "fr": "Un conseil pour ceux qui hésitent à changer de vie ?",
+              "en": "Any advice for people who are wondering whether to change their life?"
+            },
+            {
+              "who": "Mathilde",
+              "fr": "Oui : essayez avant de tout quitter. Faites un stage pendant vos vacances, pour voir si le métier vous plaît vraiment.",
+              "en": "Yes: try it before you give everything up. Do a work placement during your holidays, to see if you really like the job."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Avant, Mathilde travaillait…",
+              "options": [
+                "dans une banque à Paris",
+                "dans une ferme du Jura",
+                "dans un magasin de fromages"
+              ],
+              "answer": "dans une banque à Paris"
+            },
+            {
+              "q": "Qu'est-ce qui ne lui plaisait pas dans son ancien travail ?",
+              "options": [
+                "Elle ne voyait pas le résultat de son travail.",
+                "Son salaire était trop bas.",
+                "Ses collègues n'étaient pas sympathiques."
+              ],
+              "answer": "Elle ne voyait pas le résultat de son travail."
+            },
+            {
+              "q": "Pourquoi a-t-elle choisi le fromage ?",
+              "options": [
+                "Ses parents sont fromagers.",
+                "Elle passait ses étés à la ferme de son grand-père.",
+                "Elle a lu un article sur ce métier."
+              ],
+              "answer": "Elle passait ses étés à la ferme de son grand-père."
+            },
+            {
+              "kind": "truefalse",
+              "q": "Mathilde a commencé ce métier sans formation.",
+              "answer": false,
+              "line": 5
+            },
+            {
+              "q": "Aujourd'hui, Mathilde gagne…",
+              "options": [
+                "deux fois moins qu'avant",
+                "autant qu'avant",
+                "deux fois plus qu'avant"
+              ],
+              "answer": "deux fois moins qu'avant"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Mathilde regrette d'avoir changé de vie.",
+              "answer": false,
+              "line": 9
+            },
+            {
+              "q": "Quel conseil donne-t-elle ?",
+              "options": [
+                "Essayer le métier avant de tout quitter",
+                "Ne jamais quitter un bon salaire",
+                "Partir à la campagne sans hésiter"
+              ],
+              "answer": "Essayer le métier avant de tout quitter"
+            }
+          ]
+        },
+        {
+          "id": "b1-p1-d2",
+          "kind": "dialogue",
+          "title": "Document 2 : la semaine de quatre jours",
+          "source": "Written for the course",
+          "intro": "Two colleagues, Sarah and Antoine, talk about a proposal from their company.",
+          "lines": [
+            {
+              "who": "Sarah",
+              "fr": "Antoine, tu as lu le message de la direction ? Ils proposent de passer à la semaine de quatre jours à partir de janvier.",
+              "en": "Antoine, have you read the management's message? They're proposing a four-day week from January."
+            },
+            {
+              "who": "Antoine",
+              "fr": "Oui, je l'ai vu ce matin. Mais attention : on travaillerait le même nombre d'heures, en quatre jours au lieu de cinq.",
+              "en": "Yes, I saw it this morning. But careful: we'd work the same number of hours, in four days instead of five."
+            },
+            {
+              "who": "Sarah",
+              "fr": "Je sais. Moi, ça me plairait beaucoup. Avec un jour libre de plus, je pourrais enfin m'occuper de mes parents, qui habitent loin.",
+              "en": "I know. I'd really like it. With an extra day off, I could finally look after my parents, who live far away."
+            },
+            {
+              "who": "Antoine",
+              "fr": "Pour toi, c'est pratique. Mais moi, avec les enfants, finir à dix-neuf heures tous les soirs, c'est impossible. Qui irait les chercher à l'école ?",
+              "en": "For you it's convenient. But with the kids, finishing at seven every evening is impossible for me. Who would pick them up from school?"
+            },
+            {
+              "who": "Sarah",
+              "fr": "D'après le message, ce ne sera pas obligatoire. Chacun pourra choisir.",
+              "en": "According to the message, it won't be compulsory. Everyone will be able to choose."
+            },
+            {
+              "who": "Antoine",
+              "fr": "En théorie. Mais si toute l'équipe passe à quatre jours, je ne sais pas comment on organisera les réunions.",
+              "en": "In theory. But if the whole team goes to four days, I don't know how we'll organise meetings."
+            },
+            {
+              "who": "Sarah",
+              "fr": "Il faudra bien s'organiser, c'est vrai. Dans l'entreprise de mon frère, ils l'ont fait l'an dernier, et tout le monde est plus motivé.",
+              "en": "We'll have to get organised, that's true. At my brother's company they did it last year, and everyone is more motivated."
+            },
+            {
+              "who": "Antoine",
+              "fr": "Peut-être. Moi, je préférerais pouvoir travailler de chez moi un jour par semaine. Ce serait plus simple pour les familles.",
+              "en": "Maybe. I'd rather be able to work from home one day a week. It would be easier for families."
+            },
+            {
+              "who": "Sarah",
+              "fr": "Pourquoi tu ne le proposes pas à la réunion de jeudi ? La direction veut connaître notre avis avant de décider.",
+              "en": "Why don't you suggest it at Thursday's meeting? The management wants to hear our views before deciding."
+            },
+            {
+              "who": "Antoine",
+              "fr": "Bonne idée. Je vais préparer quelques arguments.",
+              "en": "Good idea. I'll prepare a few arguments."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Que propose la direction ?",
+              "options": [
+                "Travailler quatre jours, avec le même nombre d'heures",
+                "Travailler moins d'heures pour le même salaire",
+                "Fermer l'entreprise le vendredi"
+              ],
+              "answer": "Travailler quatre jours, avec le même nombre d'heures"
+            },
+            {
+              "q": "Pourquoi Sarah est-elle pour ?",
+              "options": [
+                "Elle pourrait s'occuper de ses parents.",
+                "Elle voudrait voyager plus souvent.",
+                "Elle habite loin de l'entreprise."
+              ],
+              "answer": "Elle pourrait s'occuper de ses parents."
+            },
+            {
+              "q": "Quel problème Antoine voit-il ?",
+              "options": [
+                "Il finirait trop tard pour aller chercher ses enfants.",
+                "Il gagnerait moins d'argent.",
+                "Il devrait travailler le samedi."
+              ],
+              "answer": "Il finirait trop tard pour aller chercher ses enfants."
+            },
+            {
+              "kind": "truefalse",
+              "q": "La semaine de quatre jours sera obligatoire pour tout le monde.",
+              "answer": false,
+              "line": 4
+            },
+            {
+              "q": "D'après Sarah, dans l'entreprise de son frère…",
+              "options": [
+                "le projet a échoué",
+                "les salariés sont plus motivés",
+                "on travaille maintenant le samedi"
+              ],
+              "answer": "les salariés sont plus motivés"
+            },
+            {
+              "q": "Antoine préférerait…",
+              "options": [
+                "travailler de chez lui un jour par semaine",
+                "avoir plus de vacances",
+                "commencer plus tard le matin"
+              ],
+              "answer": "travailler de chez lui un jour par semaine"
+            },
+            {
+              "q": "Qu'est-ce qu'Antoine va faire ?",
+              "options": [
+                "Écrire une lettre à la direction",
+                "Préparer des arguments pour la réunion",
+                "Chercher un autre travail"
+              ],
+              "answer": "Préparer des arguments pour la réunion"
+            }
+          ]
+        },
+        {
+          "id": "b1-p1-d3",
+          "kind": "dialogue",
+          "title": "Document 3 : un frigo pour tout le monde",
+          "source": "Written for the course",
+          "intro": "You hear this report on a local radio station.",
+          "lines": [
+            {
+              "who": "La journaliste",
+              "fr": "Dans notre rubrique « Ça bouge près de chez vous », direction Montval, une petite ville de huit mille habitants.",
+              "en": "In our slot \"Things are happening near you\", we head to Montval, a small town of eight thousand people."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Depuis le mois de mars, un drôle de réfrigérateur est installé devant la boulangerie de la place du Marché.",
+              "en": "Since March, an unusual fridge has stood in front of the bakery on the market square."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Le principe est simple : chacun peut y déposer de la nourriture qu'il ne mangera pas, et chacun peut se servir, gratuitement et sans donner son nom.",
+              "en": "The idea is simple: anyone can leave food there that they won't eat, and anyone can help themselves, free and without giving their name."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "L'idée vient de Karima, une étudiante en environnement. « Avant de partir en vacances, je jetais toujours des yaourts ou des légumes. Ça me rendait malade », raconte-t-elle.",
+              "en": "The idea came from Karima, an environmental studies student. \"Before going on holiday I always threw away yoghurts or vegetables. It made me sick,\" she says."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Il y a quand même des règles : pas de viande crue, pas d'alcool, et pas de plats préparés à la maison.",
+              "en": "There are rules, though: no raw meat, no alcohol and no home-cooked dishes."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Chaque produit doit aussi porter sa date limite.",
+              "en": "Every product must also show its use-by date."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Le boulanger a accepté de brancher le frigo sur son électricité, et des bénévoles le nettoient tous les soirs.",
+              "en": "The baker agreed to plug the fridge into his electricity, and volunteers clean it every evening."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Et ça marche : selon Karima, entre trente et cinquante kilos de nourriture passent par le frigo chaque semaine.",
+              "en": "And it works: according to Karima, between thirty and fifty kilos of food go through the fridge every week."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Les commerçants du marché ont vite suivi : le samedi midi, ils y laissent les fruits et légumes qu'ils n'ont pas vendus.",
+              "en": "The market traders soon followed: on Saturdays at noon, they leave the fruit and vegetables they haven't sold."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Qui en profite ? Des étudiants, des retraités, des familles… mais aussi des gens qui viennent simplement pour ne pas gaspiller.",
+              "en": "Who benefits? Students, pensioners, families… but also people who come simply so as not to waste food."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Prochaine étape : un deuxième frigo, devant la gare, avant la fin de l'année.",
+              "en": "Next step: a second fridge, in front of the station, before the end of the year."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Où se trouve le frigo ?",
+              "options": [
+                "devant la boulangerie",
+                "devant la gare",
+                "dans la mairie"
+              ],
+              "answer": "devant la boulangerie"
+            },
+            {
+              "q": "Comment fonctionne-t-il ?",
+              "options": [
+                "On dépose et on prend de la nourriture gratuitement.",
+                "On achète de la nourriture à petit prix.",
+                "On doit donner son nom pour se servir."
+              ],
+              "answer": "On dépose et on prend de la nourriture gratuitement."
+            },
+            {
+              "q": "Pourquoi Karima a-t-elle eu cette idée ?",
+              "options": [
+                "Elle n'avait pas assez d'argent pour manger.",
+                "Elle détestait jeter de la nourriture.",
+                "Le boulanger le lui a demandé."
+              ],
+              "answer": "Elle détestait jeter de la nourriture."
+            },
+            {
+              "kind": "truefalse",
+              "q": "On peut déposer un plat préparé à la maison.",
+              "answer": false,
+              "line": 4
+            },
+            {
+              "kind": "truefalse",
+              "q": "C'est le boulanger qui fournit l'électricité du frigo.",
+              "answer": true,
+              "line": 6
+            },
+            {
+              "q": "Que font les commerçants du marché ?",
+              "options": [
+                "Ils nettoient le frigo le soir.",
+                "Ils y laissent leurs fruits et légumes invendus.",
+                "Ils trouvent que le frigo leur fait concurrence."
+              ],
+              "answer": "Ils y laissent leurs fruits et légumes invendus."
+            },
+            {
+              "q": "Quel est le projet pour la fin de l'année ?",
+              "options": [
+                "Installer un deuxième frigo devant la gare",
+                "Ouvrir une épicerie gratuite",
+                "Déplacer le frigo à la mairie"
+              ],
+              "answer": "Installer un deuxième frigo devant la gare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-p2",
+      "kind": "reading",
+      "title": "Compréhension des écrits",
+      "minutes": 45,
+      "maxScore": 25,
+      "intro": "Two documents. First, read four holiday rentals and find the one that suits a family. Then read a newspaper article and answer the questions. For true or false, also pick the line that proves your answer.",
+      "documents": [
+        {
+          "id": "b1-p2-d1",
+          "kind": "culture",
+          "title": "Document 1 : quatre gîtes pour l'été",
+          "source": "Written for the course",
+          "intro": "The Bertin family is looking for a holiday rental. Read what they need, then the four ads.",
+          "lines": [
+            {
+              "fr": "La famille Bertin (deux adultes, deux enfants de six et dix ans, et un chien) cherche une location pour une semaine en août.",
+              "en": "The Bertin family (two adults, two children aged six and ten, and a dog) is looking for a rental for a week in August."
+            },
+            {
+              "fr": "Ils n'ont pas de voiture et ils veulent pouvoir se baigner tous les jours. Leur budget : 700 euros au maximum, tout compris.",
+              "en": "They have no car and want to be able to swim every day. Their budget: 700 euros at most, everything included."
+            },
+            {
+              "fr": "Gîte A, « Le Moulin » : maison de 90 m² au bord d'une rivière, dans un village de l'Ardèche. Trois chambres, grand jardin. Animaux acceptés. Gare la plus proche à 25 km, pas de bus. 650 euros la semaine en août.",
+              "en": "Rental A, \"Le Moulin\": a 90 m² house on a river, in a village in the Ardèche. Three bedrooms, big garden. Pets welcome. Nearest station 25 km away, no bus. 650 euros a week in August."
+            },
+            {
+              "fr": "Gîte B, « Les Hirondelles » : appartement de 60 m² à 500 mètres d'un lac avec une plage surveillée. Deux chambres. Gare à dix minutes à pied. Animaux acceptés, avec un supplément de 30 euros. 620 euros la semaine en août.",
+              "en": "Rental B, \"Les Hirondelles\": a 60 m² flat 500 metres from a lake with a lifeguarded beach. Two bedrooms. Station ten minutes' walk away. Pets welcome, for an extra 30 euros. 620 euros a week in August."
+            },
+            {
+              "fr": "Gîte C, « La Villa bleue » : grande maison avec piscine privée, à cinq minutes de la gare en bus. Quatre chambres. Animaux non acceptés. 1 200 euros la semaine en août.",
+              "en": "Rental C, \"La Villa bleue\": a big house with a private pool, five minutes from the station by bus. Four bedrooms. No pets. 1,200 euros a week in August."
+            },
+            {
+              "fr": "Gîte D, « Le Chalet » : chalet en montagne, à une heure et demie de la plage la plus proche. Navette gratuite depuis la gare. Deux chambres. Animaux acceptés. 540 euros la semaine.",
+              "en": "Rental D, \"Le Chalet\": a mountain chalet, an hour and a half from the nearest beach. Free shuttle from the station. Two bedrooms. Pets welcome. 540 euros a week."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Quel gîte est trop cher pour la famille Bertin ?",
+              "options": [
+                "le gîte A",
+                "le gîte C",
+                "le gîte D"
+              ],
+              "answer": "le gîte C"
+            },
+            {
+              "q": "Pourquoi le gîte A ne convient-il pas ?",
+              "options": [
+                "On ne peut pas y aller sans voiture.",
+                "Les animaux ne sont pas acceptés.",
+                "Il est trop cher."
+              ],
+              "answer": "On ne peut pas y aller sans voiture."
+            },
+            {
+              "kind": "truefalse",
+              "q": "Au gîte C, la famille peut venir avec son chien.",
+              "answer": false,
+              "line": 4
+            },
+            {
+              "q": "Au gîte B, le chien…",
+              "options": [
+                "n'est pas accepté",
+                "est accepté gratuitement",
+                "est accepté avec un supplément"
+              ],
+              "answer": "est accepté avec un supplément"
+            },
+            {
+              "q": "Pourquoi le gîte D ne convient-il pas ?",
+              "options": [
+                "Il est trop cher.",
+                "La plage est trop loin.",
+                "Les animaux sont interdits."
+              ],
+              "answer": "La plage est trop loin."
+            },
+            {
+              "q": "Quel gîte la famille Bertin doit-elle choisir ?",
+              "options": [
+                "le gîte A",
+                "le gîte B",
+                "le gîte D"
+              ],
+              "answer": "le gîte B"
+            }
+          ]
+        },
+        {
+          "id": "b1-p2-d2",
+          "kind": "article",
+          "title": "Document 2 : apprendre une langue autour d'un verre",
+          "source": "Written for the course",
+          "intro": "You read this article in a regional newspaper.",
+          "lines": [
+            {
+              "fr": "Apprendre une langue autour d'un verre",
+              "en": "Learning a language over a drink"
+            },
+            {
+              "fr": "Le mardi soir, au café Les Voyageurs, il est difficile de trouver une place assise.",
+              "en": "On Tuesday evenings it's hard to find a seat at the café Les Voyageurs."
+            },
+            {
+              "fr": "Autour des tables, on entend de l'espagnol, de l'anglais, de l'italien et même du coréen : sur chacune, un petit drapeau indique la langue qu'on y parle.",
+              "en": "Around the tables you hear Spanish, English, Italian and even Korean: on each one, a little flag shows the language spoken there."
+            },
+            {
+              "fr": "Bienvenue au « café des langues », un rendez-vous qui réunit chaque semaine entre cinquante et quatre-vingts personnes.",
+              "en": "Welcome to the \"language café\", a weekly get-together that brings in between fifty and eighty people."
+            },
+            {
+              "fr": "L'idée n'est pas nouvelle : on trouve des rendez-vous de ce genre dans beaucoup de grandes villes d'Europe, souvent dans des bars ou des bibliothèques.",
+              "en": "The idea isn't new: you find get-togethers like this in many big European cities, often in bars or libraries."
+            },
+            {
+              "fr": "Le principe est simple : on choisit une table, on commande une boisson, et on discute avec des gens qui parlent la langue qu'on apprend.",
+              "en": "The idea is simple: you choose a table, order a drink, and chat with people who speak the language you're learning."
+            },
+            {
+              "fr": "Il n'y a ni professeur, ni livre, ni examen. L'entrée est gratuite : on paie seulement ce qu'on boit.",
+              "en": "There's no teacher, no book and no exam. Entry is free: you only pay for what you drink."
+            },
+            {
+              "fr": "« Ici, personne ne vous corrige toutes les cinq secondes », explique Julia, une Allemande de vingt-six ans qui vit en France depuis un an. « Au début, j'avais très peur de parler. Ici, on a le droit de se tromper, et c'est comme ça qu'on progresse. »",
+              "en": "\"Here, nobody corrects you every five seconds,\" explains Julia, a 26-year-old German who has lived in France for a year. \"At first I was very scared of speaking. Here you're allowed to make mistakes, and that's how you make progress.\""
+            },
+            {
+              "fr": "Pour les organisateurs, c'est justement le but : sortir de la salle de classe et oser parler.",
+              "en": "For the organisers, that's exactly the point: getting out of the classroom and daring to speak."
+            },
+            {
+              "fr": "« Une langue, ça s'apprend en la parlant », résume Claire, qui organise ces soirées depuis trois ans.",
+              "en": "\"You learn a language by speaking it,\" sums up Claire, who has been running these evenings for three years."
+            },
+            {
+              "fr": "En effet, beaucoup d'adultes connaissent bien la grammaire, mais n'ont jamais l'occasion de l'utiliser dans une vraie conversation.",
+              "en": "Indeed, many adults know their grammar well but never get the chance to use it in a real conversation."
+            },
+            {
+              "fr": "Le public est très varié. On y croise des étudiants qui préparent un séjour à l'étranger, des retraités qui veulent garder l'esprit actif, et des étrangers qui viennent d'arriver en ville.",
+              "en": "The crowd is very mixed. You meet students preparing a stay abroad, pensioners who want to keep their minds active, and foreigners who have just arrived in town."
+            },
+            {
+              "fr": "Pour ces derniers, c'est aussi un moyen de se faire des amis. « Quand je suis arrivé, je ne connaissais personne », raconte Diego, un ingénieur mexicain. « Aujourd'hui, la moitié de mes amis, je les ai rencontrés ici. »",
+              "en": "For the newcomers, it's also a way to make friends. \"When I arrived, I didn't know anyone,\" says Diego, a Mexican engineer. \"Today I met half my friends here.\""
+            },
+            {
+              "fr": "Pourtant, tout n'est pas parfait.",
+              "en": "Still, not everything is perfect."
+            },
+            {
+              "fr": "Certains participants regrettent qu'il y ait toujours trop de monde à la table d'anglais, alors qu'il manque souvent quelqu'un pour parler russe ou arabe.",
+              "en": "Some participants are sorry that there are always too many people at the English table, while there is often nobody to speak Russian or Arabic."
+            },
+            {
+              "fr": "D'autres trouvent le bruit gênant : « Avec la musique et les conversations, il faut parfois crier pour se faire comprendre », reconnaît Marc, un habitué.",
+              "en": "Others find the noise annoying: \"With the music and the conversations, sometimes you have to shout to make yourself understood,\" admits Marc, a regular."
+            },
+            {
+              "fr": "Les spécialistes, eux, rappellent qu'une heure de conversation par semaine ne remplace pas un vrai cours. Mais, selon eux, c'est un excellent complément, surtout pour prendre confiance en soi.",
+              "en": "Specialists point out that an hour of conversation a week doesn't replace a real course. But in their view it's an excellent extra, especially for gaining confidence."
+            },
+            {
+              "fr": "Face à ce succès, le café prévoit d'ajouter une deuxième soirée, le jeudi, à partir du mois prochain.",
+              "en": "Given this success, the café plans to add a second evening, on Thursdays, from next month."
+            },
+            {
+              "fr": "Et le patron ne s'en plaint pas : « Mes clients apprennent des langues, et moi, je vends plus de cafés ! »",
+              "en": "And the owner isn't complaining: \"My customers learn languages, and I sell more coffee!\""
+            }
+          ],
+          "questions": [
+            {
+              "q": "Qu'est-ce qu'un café des langues ?",
+              "options": [
+                "Un cours de langue payant, donné dans un café",
+                "Un lieu où l'on discute dans la langue qu'on apprend",
+                "Un café qui vend des produits étrangers"
+              ],
+              "answer": "Un lieu où l'on discute dans la langue qu'on apprend"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Pour participer, il faut payer une entrée.",
+              "answer": false,
+              "line": 6
+            },
+            {
+              "q": "Selon Julia, pourquoi progresse-t-on au café des langues ?",
+              "options": [
+                "On étudie beaucoup de grammaire.",
+                "On a le droit de faire des erreurs.",
+                "Les participants corrigent chaque erreur."
+              ],
+              "answer": "On a le droit de faire des erreurs."
+            },
+            {
+              "q": "D'après l'article, beaucoup d'adultes…",
+              "options": [
+                "connaissent la grammaire mais ne pratiquent jamais",
+                "n'aiment pas apprendre les langues",
+                "parlent déjà plusieurs langues"
+              ],
+              "answer": "connaissent la grammaire mais ne pratiquent jamais"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Grâce au café des langues, Diego s'est fait beaucoup d'amis.",
+              "answer": true,
+              "line": 12
+            },
+            {
+              "q": "Quel problème certains participants signalent-ils ?",
+              "options": [
+                "La table d'anglais est toujours trop pleine.",
+                "Les boissons sont trop chères.",
+                "Le café ferme trop tôt."
+              ],
+              "answer": "La table d'anglais est toujours trop pleine."
+            },
+            {
+              "q": "Que pensent les spécialistes ?",
+              "options": [
+                "Cela remplace très bien un cours.",
+                "C'est un bon complément à un cours, pas un remplacement.",
+                "Cela ne sert à rien."
+              ],
+              "answer": "C'est un bon complément à un cours, pas un remplacement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-p3",
+      "kind": "writing",
+      "title": "Production écrite",
+      "minutes": 45,
+      "maxScore": 25,
+      "intro": "One task: give your opinion on a general topic in a structured text of 160 to 180 words, with arguments and examples.",
+      "tasks": [
+        {
+          "id": "b1-p3-t1",
+          "prompt": "You read this question on the forum of a French parents' magazine: « Faut-il supprimer les devoirs à la maison à l'école primaire ? » Write a message for the forum (160 to 180 words). Give your opinion clearly, support it with arguments and examples, and answer one argument of the other side.",
+          "minWords": 160,
+          "maxWords": 180,
+          "model": "Bonjour à tous,\nJe voudrais réagir à la question du jour : faut-il supprimer les devoirs à la maison à l'école primaire ? Pour moi, la réponse est oui, mais pas complètement.\nTout d'abord, après six heures de classe, les enfants sont fatigués. Le soir, ils ont besoin de jouer, de lire pour le plaisir ou de faire du sport. Ma fille, qui a huit ans, pleure souvent devant ses exercices de mathématiques, et cela crée des disputes à la maison.\nPar ailleurs, les devoirs sont injustes. Certains parents peuvent aider leurs enfants ; d'autres travaillent tard ou ne parlent pas bien français. L'école devrait donner les mêmes chances à tous.\nIl est vrai qu'un peu de travail à la maison peut être utile, par exemple pour relire une leçon ou apprendre une poésie. Cependant, cela ne devrait pas prendre plus d'un quart d'heure.\nEn conclusion, je suis pour des soirées sans exercices écrits, mais avec de la lecture. Et vous, qu'en pensez-vous ?\nSandrine",
+          "checklist": [
+            "I answered the question and gave my opinion clearly",
+            "I gave at least two arguments, each with an example",
+            "I answered an argument of the other side (il est vrai que… cependant)",
+            "My text has a plan: introduction, paragraphs, conclusion, linked with connecteurs",
+            "The register suits a forum (greeting, question to readers, signature)",
+            "160 to 180 words, with care for agreement and spelling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-p4",
+      "kind": "speaking",
+      "title": "Production orale",
+      "minutes": 15,
+      "prepMinutes": 10,
+      "maxScore": 25,
+      "intro": "Three parts with the examiner, about 15 minutes in all. Parts 1 and 2 have no preparation. You have 10 minutes to prepare part 3. Say your answers aloud, then compare with the model.",
+      "tasks": [
+        {
+          "id": "b1-p4-t1",
+          "prompt": "Part 1: guided interview (2 to 3 minutes). The examiner asks you about yourself, your past, your interests and your plans. Answer with full, developed sentences, giving details and reasons.",
+          "minWords": 150,
+          "maxWords": 200,
+          "model": "— Bonjour. Pouvez-vous vous présenter ?\n— Bonjour. Je m'appelle Tomás Herrera, j'ai vingt-huit ans et je viens de Valparaíso, au Chili. Je vis en France depuis deux ans, à Grenoble.\n— Qu'est-ce qui vous a amené en France ?\n— Au départ, je suis venu pour un stage dans un laboratoire de recherche. Ça s'est très bien passé, alors on m'a proposé un contrat, et je suis resté.\n— Et qu'est-ce que vous faites pendant votre temps libre ?\n— Je fais beaucoup de randonnée, parce que les montagnes autour de Grenoble sont magnifiques. L'hiver, j'essaie d'apprendre le ski, mais je tombe encore souvent !\n— Qu'est-ce qui vous a le plus surpris en arrivant ?\n— Sans doute les repas. Au Chili, on mange vite, alors qu'ici, un déjeuner peut durer deux heures. Au début, ça m'énervait un peu ; maintenant, j'adore ça.\n— Quels sont vos projets ?\n— J'aimerais passer le DELF B1 cette année, puis le B2. Plus tard, je voudrais peut-être retourner au Chili, mais pas avant cinq ou six ans.",
+          "checklist": [
+            "I introduced myself and gave details, not one-word answers",
+            "I talked about the past, the present and my plans (passé composé, imparfait, conditionnel)",
+            "I gave reasons and examples (parce que, alors, par exemple)",
+            "I compared or gave my feelings (alors que, au début… maintenant)",
+            "I spoke fluently and kept the conversation going"
+          ]
+        },
+        {
+          "id": "b1-p4-t2",
+          "prompt": "Part 2: interaction (3 to 4 minutes, no preparation). You share a flat with a French friend. He never does his share of the housework: the kitchen is always dirty and the bins are never taken out. You talk to him to find a solution that suits you both. The examiner plays your flatmate.",
+          "minWords": 180,
+          "maxWords": 230,
+          "model": "— Salut ! Ça va ? Tu voulais me parler ?\n— Oui, Léo. Ce n'est pas facile à dire, mais j'ai un problème avec le ménage dans l'appartement.\n— Ah bon ? Quel problème ?\n— Eh bien, depuis un mois, c'est presque toujours moi qui fais la vaisselle et qui sors les poubelles. Hier soir, la cuisine était vraiment sale.\n— Tu exagères un peu, non ? Je fais la vaisselle de temps en temps.\n— De temps en temps, oui, mais pas souvent. Je comprends que tu travailles beaucoup en ce moment, mais moi aussi, je suis fatigué le soir.\n— C'est vrai que je n'ai pas fait très attention… Qu'est-ce que tu proposes ?\n— On pourrait faire un planning. Par exemple, chacun fait la vaisselle un jour sur deux, et on sort les poubelles à tour de rôle.\n— Pourquoi pas. Mais le week-end, je ne suis jamais là.\n— D'accord, alors je m'occupe du week-end, et toi, tu fais le grand ménage le mercredi soir. Qu'en penses-tu ?\n— Le mercredi, ça me va. Et si l'un de nous oublie ?\n— Celui qui oublie paie les croissants le dimanche !\n— Ha ha ! D'accord, c'est juste. On essaie pendant un mois ?\n— Parfait. Merci de m'avoir écouté. Je suis content qu'on ait trouvé une solution.",
+          "checklist": [
+            "I explained the problem clearly and calmly",
+            "I reacted to my flatmate's arguments (je comprends, mais…)",
+            "I proposed a concrete solution and negotiated it",
+            "I used polite forms and the conditional (on pourrait, ce serait)",
+            "We reached an agreement and I closed the conversation"
+          ]
+        },
+        {
+          "id": "b1-p4-t3",
+          "prompt": "Part 3: expressing a point of view (5 to 7 minutes, 10 minutes' preparation). Read this short document: « Vacances : de plus en plus de Français choisissent de rester près de chez eux. C'est moins cher, il y a moins de transport, et c'est l'occasion de découvrir sa propre région. Mais peut-on vraiment se reposer sans partir loin ? » Find the issue it raises, then give your opinion in a short talk (about 3 minutes) with arguments and examples. The examiner will then discuss it with you.",
+          "minWords": 250,
+          "maxWords": 320,
+          "model": "Ce document parle d'une nouvelle habitude : passer ses vacances près de chez soi au lieu de partir loin. La question qu'il pose est la suivante : est-ce qu'on peut vraiment se reposer et changer d'air sans faire un long voyage ? Personnellement, je pense que oui, et je vais développer deux idées.\nD'abord, rester près de chez soi, c'est plus simple et moins fatigant. On ne passe pas une journée entière dans un train ou un aéroport, on dépense moins, et on a donc plus d'argent pour les activités. L'été dernier, par exemple, je suis resté dans ma région. J'ai fait du canoë sur une rivière que je ne connaissais pas, à une heure de chez moi, et je me suis senti aussi loin que pendant un voyage à l'étranger.\nEnsuite, c'est meilleur pour la planète. Un aller-retour en avion pollue beaucoup, alors qu'un trajet en train ou à vélo pollue très peu. Si tout le monde voyageait un peu moins loin, ce serait déjà un progrès.\nIl est vrai que partir loin a aussi des avantages. On découvre une autre langue, une autre culture, et on se sent vraiment en vacances quand tout est différent. De plus, quand on reste près de chez soi, on peut avoir envie de vérifier ses messages du travail.\nC'est pourquoi, à mon avis, le plus important n'est pas la distance, mais l'attitude : il faut couper son téléphone et accepter de voir sa région avec des yeux de touriste. En conclusion, je dirais qu'on peut se reposer près de chez soi, à condition de vraiment changer ses habitudes.",
+          "checklist": [
+            "I presented the document and stated the issue it raises",
+            "I gave a clear opinion and announced my plan",
+            "I developed at least two arguments with examples from my life",
+            "I considered the other side and nuanced my view",
+            "I concluded and linked my ideas (d'abord, ensuite, il est vrai que, en conclusion)",
+            "I spoke for about three minutes, ready to discuss"
+          ]
+        }
+      ]
+    }
+  ]
+}

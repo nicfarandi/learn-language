@@ -2080,44 +2080,59 @@
           ],
           "questions": [
             {
-              "q": "How was the word \"covoiturage\" formed?",
+              "q": "Comment le mot « covoiturage » a-t-il été formé ?",
               "options": [
-                "By derivation, with a prefix and a suffix",
-                "By blending two words",
-                "By borrowing from English"
+                "Par dérivation, avec un préfixe et un suffixe",
+                "Par la fusion de deux mots",
+                "Par un emprunt à l'anglais"
               ],
-              "answer": "By derivation, with a prefix and a suffix"
+              "answer": "Par dérivation, avec un préfixe et un suffixe"
             },
             {
-              "q": "Who suggested the word \"ordinateur\"?",
+              "q": "Qui a proposé le mot « ordinateur » ?",
               "options": [
-                "A Sorbonne professor consulted by IBM",
-                "The Académie française",
-                "An office in Quebec"
+                "Un professeur de la Sorbonne consulté par IBM",
+                "L'Académie française",
+                "Un office québécois"
               ],
-              "answer": "A Sorbonne professor consulted by IBM"
+              "answer": "Un professeur de la Sorbonne consulté par IBM"
             },
             {
-              "q": "According to the article, who has the last word on whether a new word survives?",
+              "q": "Selon l'article, qui a le dernier mot sur la survie d'un mot nouveau ?",
               "options": [
-                "Usage: the people who speak the language",
-                "The Académie française",
-                "The official commission"
+                "L'usage, c'est-à-dire ceux qui parlent la langue",
+                "L'Académie française",
+                "La commission officielle"
               ],
-              "answer": "Usage: the people who speak the language"
+              "answer": "L'usage, c'est-à-dire ceux qui parlent la langue"
             },
             {
-              "q": "Why has the word \"minitel\" fallen out of use?",
+              "q": "Pourquoi le mot « minitel » ne s'emploie-t-il plus ?",
               "options": [
-                "The object it named has disappeared",
-                "It was officially banned",
-                "It was replaced by an English word"
+                "L'objet qu'il désignait a disparu",
+                "Il a été officiellement interdit",
+                "Il a été remplacé par un mot anglais"
               ],
-              "answer": "The object it named has disappeared"
+              "answer": "L'objet qu'il désignait a disparu"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u94-l5-wr1",
+        "prompt": "Essai argumenté (250 à 280 mots). Une revue consacrée à la langue française pose la question : « Faut-il lutter contre les anglicismes ? » Vous rédigez un essai qui examine les arguments des puristes et ceux de leurs adversaires, puis défend une position nuancée. Appuyez-vous sur des exemples précis de mots, en vous aidant de l'article de la leçon 5.",
+        "minWords": 250,
+        "maxWords": 280,
+        "model": "Faut-il chasser les anglicismes ?\n\nUn « meeting » le matin, une « deadline » le soir, un « mail » entre les deux : dans certains bureaux, l'anglais semble avoir pris le pouvoir. Les puristes y voient une menace pour notre langue. Faut-il pour autant partir en guerre contre les anglicismes ?\n\nLes défenseurs de la langue n'ont pas tort sur tout. Un anglicisme inutile appauvrit le lexique : pourquoi dire « checker » quand on dispose de « vérifier » ? L'invasion de ce jargon exclut aussi une partie de la population, qui ne comprend plus les annonces ou les notices. C'est d'ailleurs pour garantir l'emploi du français dans la vie publique que la loi Toubon a été votée en 1994.\n\nCependant, il serait illusoire de vouloir figer la langue. Le français a toujours emprunté, au latin, à l'italien, à l'arabe, et l'anglais lui-même doit des milliers de mots au français. Surtout, l'histoire montre qu'aucune interdiction ne décide de l'usage. Les équivalents officiels réussissent quand ils sont bien forgés : « ordinateur » ou « logiciel » se sont imposés, « courriel » aussi, grâce aux Québécois. D'autres, comme « mot-dièse », restent des curiosités.\n\nLa bonne attitude consiste donc moins à interdire qu'à inventer. Plutôt que de désapprouver chaque emprunt, mieux vaut proposer des trouvailles en temps utile, avant que le mot anglais ne s'installe, et les faire connaître. Quant aux anglicismes qui comblent un vrai manque, il n'y a rien d'impensable à les accueillir, quitte à les franciser.\n\nUne langue vivante ne se protège pas en s'enfermant. Elle se défend en restant capable de créer : c'est la meilleure preuve de sa vitalité.",
+        "checklist": [
+          "J'ai posé la question à partir d'exemples concrets.",
+          "J'ai examiné loyalement les arguments des puristes avant de les nuancer.",
+          "J'ai appuyé chaque idée sur des exemples de mots précis.",
+          "J'ai pris une position claire en conclusion.",
+          "J'ai varié le lexique (forger, s'imposer, la trouvaille, le jargon…) et les connecteurs (cependant, surtout, quant à).",
+          "Mon essai compte entre 250 et 280 mots."
+        ]
+      }
     }
   ]
 }

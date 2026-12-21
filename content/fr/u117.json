@@ -1302,31 +1302,31 @@
           ],
           "questions": [
             {
-              "q": "How does the narrator of the first pastiche react to the news of the accident?",
+              "q": "Dans le premier pastiche, comment le narrateur réagit-il à l'annonce de l'accident ?",
               "options": [
-                "With indifference: it changes nothing for him",
-                "He is deeply upset",
-                "He rushes to help"
+                "Avec indifférence : cela ne change rien pour lui",
+                "Il est bouleversé",
+                "Il se précipite pour aider"
               ],
-              "answer": "With indifference: it changes nothing for him"
+              "answer": "Avec indifférence : cela ne change rien pour lui"
             },
             {
-              "q": "In the second pastiche, what does the concierge say about Claude Varenne?",
+              "q": "Dans le deuxième pastiche, que dit la concierge de Claude Varenne ?",
               "options": [
-                "Nobody of that name ever lived there, or perhaps before the war",
-                "He moved out last year",
-                "He still lives on the fourth floor"
+                "Personne de ce nom n'a jamais habité là, ou peut-être avant la guerre",
+                "Il a déménagé l'an dernier",
+                "Il habite toujours au quatrième étage"
               ],
-              "answer": "Nobody of that name ever lived there, or perhaps before the war"
+              "answer": "Personne de ce nom n'a jamais habité là, ou peut-être avant la guerre"
             },
             {
-              "q": "Which techniques does the third pastiche use?",
+              "q": "Quels procédés le troisième pastiche emploie-t-il ?",
               "options": [
-                "Very short sentences, repetition and things left unsaid",
-                "Long sentences full of asides",
-                "A narrator who explains everything"
+                "Des phrases très courtes, des répétitions et des non-dits",
+                "De longues phrases pleines d'incises",
+                "Un narrateur qui explique tout"
               ],
-              "answer": "Very short sentences, repetition and things left unsaid"
+              "answer": "Des phrases très courtes, des répétitions et des non-dits"
             }
           ]
         }
@@ -1788,31 +1788,31 @@
           ],
           "questions": [
             {
-              "q": "How much money does the winner of the Prix Goncourt receive?",
+              "q": "Quelle somme le lauréat du prix Goncourt reçoit-il ?",
               "options": [
-                "Ten euros",
-                "Ten thousand euros",
-                "Nothing at all"
+                "Dix euros",
+                "Dix mille euros",
+                "Rien du tout"
               ],
-              "answer": "Ten euros"
+              "answer": "Dix euros"
             },
             {
-              "q": "Why does the prize matter so much to publishers?",
+              "q": "Pourquoi le prix compte-t-il tant pour les éditeurs ?",
               "options": [
-                "The red band makes sales soar",
-                "The prize money is very large",
-                "The winner gets a seat in the Académie française"
+                "Le bandeau rouge fait s'envoler les ventes",
+                "La dotation est très élevée",
+                "Le lauréat obtient un siège à l'Académie française"
               ],
-              "answer": "The red band makes sales soar"
+              "answer": "Le bandeau rouge fait s'envoler les ventes"
             },
             {
-              "q": "What is special about Romain Gary?",
+              "q": "Qu'a de particulier Romain Gary ?",
               "options": [
-                "He won the prize twice, the second time under a pen name",
-                "He refused the prize",
-                "He won it three times in a row"
+                "Il a reçu le prix deux fois, la seconde sous un pseudonyme",
+                "Il a refusé le prix",
+                "Il l'a gagné trois fois de suite"
               ],
-              "answer": "He won the prize twice, the second time under a pen name"
+              "answer": "Il a reçu le prix deux fois, la seconde sous un pseudonyme"
             }
           ]
         }
@@ -2351,44 +2351,59 @@
           ],
           "questions": [
             {
-              "q": "What does the Seine stand for in the poem?",
+              "q": "Que représente la Seine dans le poème ?",
               "options": [
-                "Time and love flowing away",
-                "The poet's home town",
-                "A journey abroad"
+                "Le temps et l'amour qui s'en vont",
+                "La ville natale du poète",
+                "Un voyage à l'étranger"
               ],
-              "answer": "Time and love flowing away"
+              "answer": "Le temps et l'amour qui s'en vont"
             },
             {
-              "q": "What does the poet do while the days go by?",
+              "q": "Que fait le poète pendant que les jours s'en vont ?",
               "options": [
-                "He remains",
-                "He leaves Paris",
-                "He crosses the bridge"
+                "Il demeure",
+                "Il quitte Paris",
+                "Il traverse le pont"
               ],
-              "answer": "He remains"
+              "answer": "Il demeure"
             },
             {
-              "q": "How does the poem end?",
+              "q": "Comment le poème se termine-t-il ?",
               "options": [
-                "With its first line, then the refrain",
-                "With a question to the reader",
-                "With the lovers meeting again"
+                "Par son premier vers, puis le refrain",
+                "Par une question au lecteur",
+                "Par les retrouvailles des amants"
               ],
-              "answer": "With its first line, then the refrain"
+              "answer": "Par son premier vers, puis le refrain"
             },
             {
-              "q": "What is unusual about the punctuation?",
+              "q": "Qu'a d'inhabituel la ponctuation ?",
               "options": [
-                "There is none",
-                "Every line ends with an exclamation mark",
-                "Only the refrain is punctuated"
+                "Il n'y en a aucune",
+                "Chaque vers se termine par un point d'exclamation",
+                "Seul le refrain est ponctué"
               ],
-              "answer": "There is none"
+              "answer": "Il n'y en a aucune"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u117-l5-wr1",
+        "prompt": "Critique (300 à 350 mots). C'est la rentrée littéraire. Pour la page « Livres » de L'Écho de Vallonsec, vous rédigez la critique d'un premier roman imaginaire : La Maison du passeur, de Claire Morel, récit autobiographique d'une fille d'agriculteurs devenue professeure. Présentez le livre, situez-le dans la littérature d'aujourd'hui, analysez son écriture et donnez un avis nuancé et argumenté.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "La Maison du passeur : le prix du départ\n\nParmi les centaines de romans de cette rentrée, il en est un qui mérite qu'on s'y arrête, même s'il n'a pas encore les honneurs du bandeau rouge. La Maison du passeur, premier roman de Claire Morel, raconte l'histoire d'une fille d'agriculteurs du Jura devenue professeure de lettres à Lyon, qui revient dans la ferme familiale après la mort de son père.\n\nLe sujet n'est pas neuf. Depuis Annie Ernaux, prix Nobel en 2022, le récit du transfuge de classe est devenu un genre à part entière, et l'autofiction occupe une bonne partie des tables des libraires. On pouvait craindre un énième récit de soi. Il n'en est rien.\n\nCar Claire Morel a trouvé une forme. Le livre progresse par fragments, au rythme du tri des affaires du père : un carnet de comptes, une veste de travail, une photo de classe. Chaque objet fait ressurgir un pan du passé, à la manière d'une madeleine proustienne, mais sans la phrase sinueuse de Proust. L'écriture est au contraire dépouillée, presque laconique ; elle refuse l'émotion facile, ce qui rend d'autant plus bouleversantes les rares scènes où elle se brise. Celle où la narratrice, adolescente, corrige les fautes d'une lettre de son père et comprend qu'elle vient de le trahir, restera longtemps en mémoire.\n\nTout n'est pas aussi réussi. La seconde moitié, consacrée à la vie lyonnaise de la narratrice, s'essouffle quelque peu, et certains passages sur l'école semblent appartenir à un autre livre. Le titre, enfin, reste un brin énigmatique : le passeur, c'est le père, mais il aurait fallu le suggérer plus tôt.\n\nCes réserves n'enlèvent rien à l'essentiel. Avec une économie de moyens remarquable, Claire Morel parvient à dire la honte et la tendresse mêlées, la dette et la distance, sans jamais régler de comptes. Un premier roman qui ne crie pas, mais qui reste. On attend le deuxième.",
+        "checklist": [
+          "J'ai respecté le genre de la critique : présentation, mise en perspective, analyse, jugement.",
+          "J'ai situé l'œuvre dans la littérature contemporaine avec des références exactes.",
+          "J'ai analysé l'écriture avec un vocabulaire précis (fragments, dépouillé, laconique, autofiction).",
+          "Mon jugement est nuancé : éloges et réserves sont justifiés par des exemples.",
+          "J'ai adapté le ton aux lecteurs d'un journal (titre, accroche, chute).",
+          "Ma critique compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

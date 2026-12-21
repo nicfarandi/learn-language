@@ -15,11 +15,14 @@ made: `planning/CONTENT-WORKFLOW.md`. Plan: `planning/LEVELS.md` and `planning/O
 
 ## In progress
 
-- [ ] Exam mode: timed DELF/DALF papers per level with long texts, French questions and writing tasks with a model answer and checklist
-- [ ] Long texts for B2–C2 readings, writing tasks in the lessons, French questions in units 93–129
+- [ ] Final content review: C2 units 110–129, the six practice exams and the new long texts and writing tasks
 
 ## Done
 
+- [x] Practice exams: a timed DELF A1, A2, B1, B2 and DALF C1, C2 paper each, in the real format; listening, reading, writing and speaking, scored by the real pass rules (writing and speaking self-marked)
+- [x] Long texts: a 500–700-word reading in every B2 unit, 1,200–1,400-word texts in units 96, 101, 105, 109, four-document dossiers in 127 and 129; reading questions in French from B2
+- [x] A writing task with a model answer and checklist in the last lesson of every unit from 19 to 129
+- [x] Learning extras: one more try on a wrong answer, typed gaps once known, lessons of a place in any order, quick checks between word blocks from B2, "Short on time?", surprise postcards and jokes, sharing, missed reading questions in Quick review
 - [x] Anki-style cards: per-card ease (SM-2), grammar cards from every gap, sentence cards, card browser (search, suspend, reset, edit), decks by level, stats with forecast and heatmap, undo
 - [x] Name the objects: picture exercise (pick, then type from B1); pictures for 432 more words (1,296 in all)
 - [x] Level variations: type the sentence (A2+), dictation with a word-by-word check (B1+), put words in order of strength (C1+), long sentences built from phrase tiles, longer runs at higher levels, minimal pairs (A1)

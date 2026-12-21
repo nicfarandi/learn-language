@@ -1769,7 +1769,22 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u44-l5-wr1",
+        "prompt": "L'Écho de Vallonsec runs a series called \"The place where I grew up\". Write a text of 160 to 180 words for it: describe the town or village of your childhood, a place you loved, what has changed and what you miss. Use dont, où, ce qui and ce que.",
+        "minWords": 160,
+        "maxWords": 180,
+        "model": "Le village où j'ai grandi\nJ'ai grandi dans un petit bourg de Bourgogne dont personne ne connaît le nom. Il y avait une place où les anciens jouaient aux boules sous les platanes, une église dont le clocher sonnait toutes les heures, et un vieux lavoir où nous lancions des cailloux dans l'eau.\nL'endroit que j'aimais le plus, c'était le verger de mon grand-père. C'est là que j'ai passé tous les étés de mon enfance, à grimper aux arbres et à manger des prunes.\nJe suis revenu l'année dernière, et beaucoup de choses ont changé. Ce qui m'a frappé d'abord, c'est le silence : l'épicerie a fermé, et l'école dont j'étais si fier est devenue une maison. Le verger a disparu, et à sa place, il y a maintenant un parking.\nCe qui me manque aujourd'hui, ce n'est pas vraiment le village. C'est ce que je ressentais là-bas : la liberté, le temps qui passait lentement. Tout ce dont j'ai besoin pour retrouver ce sentiment, c'est un banc à l'ombre d'un tilleul… et un peu de silence.",
+        "checklist": [
+          "I described a place, a memory, the changes and my feelings in 160 to 180 words.",
+          "I used dont and où to join sentences about places (un village dont…, une place où…).",
+          "I used ce qui and ce que for what I feel (ce qui me manque, ce que je ressentais).",
+          "I used the imparfait for the past and the passé composé for the changes.",
+          "I used varied words for places (le clocher, le lavoir, le verger, le tilleul).",
+          "I gave my text a title and a clear ending."
+        ]
+      }
     }
   ]
 }

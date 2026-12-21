@@ -1,4 +1,4 @@
-import type { Lesson, Sentence, Visual, Word } from '../content/types';
+import type { Lesson, Reading, Sentence, Visual, Word } from '../content/types';
 import { acceptedForms, normalize, phraseChunks, sentenceTiles } from './text';
 import { findMinimalPair } from './minimalPairs';
 import { pictureKey } from './pictures';
@@ -11,7 +11,11 @@ export type Exercise =
   | { kind: 'pick'; id: string; itemId: string; direction: 'fr-en' | 'en-fr'; prompt: string; options: string[]; answer: string; explain: Explain }
   | { kind: 'listen'; id: string; itemId: string; audio: string; options: string[]; answer: string; explain: Explain }
   | { kind: 'match'; id: string; pairs: { itemId: string; fr: string; en: string }[] }
-  | { kind: 'gap'; id: string; itemId: string; prompt: string; hint: string; options: string[]; answer: string; explain: Explain }
+  /**
+   * Fill the gap: pick from `options`, or, once the learner has answered this gap right before (`typed`), type
+   * it, checked like a typed word against `accepted`.
+   */
+  | { kind: 'gap'; id: string; itemId: string; prompt: string; hint: string; options: string[]; answer: string; explain: Explain; typed?: boolean; accepted?: string[] }
   | { kind: 'build'; id: string; itemId: string; en: string; tiles: string[]; answer: string; explain: Explain }
   | { kind: 'type'; id: string; itemId: string; en: string; accepted: string[]; explain: Explain }
   /** Name the object: the word's picture (WordIcon of `itemId`); pick its French name, or type it when `typed`. */
@@ -23,7 +27,9 @@ export type Exercise =
   /** Put a scale's items in order from `from` to `to`; `items` is the right order, `tiles` the shuffled one. */
   | { kind: 'order'; id: string; itemId: string; title: string; from: string; to: string; items: { fr: string; en: string }[]; tiles: string[]; explain: Explain }
   /** A minimal pair: hear one of two words that differ by one sound and pick it. */
-  | { kind: 'pair'; id: string; itemId: string; audio: string; options: string[]; answer: string; explain: Explain };
+  | { kind: 'pair'; id: string; itemId: string; audio: string; options: string[]; answer: string; explain: Explain }
+  /** A reading's comprehension question missed before, asked again in Quick review with the reading's title. */
+  | { kind: 'question'; id: string; itemId: string; title: string; prompt: string; options: string[]; answer: string; explain: Explain };
 
 export type ExerciseKind = Exercise['kind'];
 
@@ -178,7 +184,7 @@ function orderable(visuals: readonly Visual[], rand: () => number): { visual: Vi
  * run keeps its length.
  */
 export function buildExercises(
-  lesson: Lesson, earlierWords: readonly Word[], seed: number, options: { listen?: boolean } = {},
+  lesson: Lesson, earlierWords: readonly Word[], seed: number, options: { listen?: boolean; known?: ReadonlySet<string> } = {},
 ): Exercise[] {
   const rand = seededRandom(seed);
   // Sentences and visuals are chosen with their own generator, so that turning listening off (which changes
@@ -342,21 +348,116 @@ export function buildExercises(
     recognise.push(k % 2 ? listen(listenWord(k)) : pick(at(k), 'fr-en'));
     k++;
   }
-  return [...recognise, ...apply, ...produce];
+  const run = [...recognise, ...apply, ...produce];
+  return options.known ? typeKnownGaps(run, options.known) : run;
 }
 
 /**
+ * Gaps the learner has answered right before (`known`, gap ids) are asked without options: the learner types
+ * the answer, checked like a typed word (accents and one slip in a long word are "almost").
+ */
+export function typeKnownGaps(exercises: readonly Exercise[], known: ReadonlySet<string>): Exercise[] {
+  return exercises.map((x) => (x.kind === 'gap' && !x.typed && known.has(x.itemId)
+    ? { ...x, typed: true, accepted: [...new Set([x.answer, ...acceptedForms(x.answer)])] }
+    : x));
+}
+
+/** Kinds that give one more try after a wrong answer, before the answer is shown. */
+export function canRetry(x: Exercise): boolean {
+  return x.kind === 'pick' || x.kind === 'gap' || x.kind === 'type';
+}
+
+/** From this unit on (B2), the Learn phase teaches words in blocks with quick questions between them. */
+export const SPLIT_LEARN_FROM = 56;
+export const LEARN_BLOCK = 5;
+
+/** A block of the Learn phase: some word cards, then a few quick questions on just those words. */
+export type LearnBlock = { words: Word[]; checks: Exercise[] };
+
+/**
+ * From B2 (unit 56) the word cards come in blocks of 5, each followed by 2–3 quick questions on its words
+ * (3 for a full block, 2 for a short one), before the rule cards and readings. A last block of one or two
+ * words joins the block before. Null below B2 or for a lesson of 5 words or fewer: one block, no split.
+ * The questions are picks (meaning, then the French) and, with listening on, a listen question.
+ */
+export function learnBlocks(
+  lesson: Lesson, earlierWords: readonly Word[], seed: number, options: { listen?: boolean } = {},
+): LearnBlock[] | null {
+  if (unitOf(lesson.id) < SPLIT_LEARN_FROM || lesson.words.length <= LEARN_BLOCK) return null;
+  const rand = seededRandom(seed);
+  const groups: Word[][] = [];
+  for (let i = 0; i < lesson.words.length; i += LEARN_BLOCK) groups.push(lesson.words.slice(i, i + LEARN_BLOCK));
+  if (groups.length > 1 && groups[groups.length - 1].length < 3) groups[groups.length - 2].push(...groups.pop()!);
+  let n = 0;
+  // Wrong options come from words already shown (this block and the ones before) and earlier lessons.
+  const shown: Word[] = [];
+  return groups.map((words) => {
+    shown.push(...words);
+    const block = shuffle(words, rand);
+    const count = words.length >= LEARN_BLOCK ? 3 : 2;
+    const checks: Exercise[] = [];
+    for (let k = 0; k < count; k++) {
+      const w = block[k % block.length];
+      const plain = !isPattern(w);
+      const kind = k === 0 ? 'fr-en' : k === 1 ? 'en-fr' : options.listen !== false && plain ? 'listen' : 'fr-en';
+      const field = kind === 'fr-en' ? 'en' : 'fr';
+      const wrong = distractors(w, field, shown, earlierWords, kind === 'listen' ? 2 : 3, rand,
+        kind === 'listen' ? (x) => !isPattern(x) : undefined);
+      const answer = w[field];
+      const id = `${lesson.id}-learn${++n}`;
+      checks.push(kind === 'listen'
+        ? { kind: 'listen', id, itemId: w.id, audio: w.fr, answer, options: shuffle([answer, ...wrong], rand), explain: wordExplain(w) }
+        : { kind: 'pick', id, itemId: w.id, direction: kind, prompt: kind === 'fr-en' ? w.fr : w.en, answer, options: shuffle([answer, ...wrong], rand), explain: wordExplain(w) });
+    }
+    return { words, checks };
+  });
+}
+
+/** A comprehension question missed on a reading: `index` in the reading's questions. */
+export type MissedQuestion = { id: string; reading: Reading; index: number };
+
+/** Quick review asks a missed reading question again, without the text: true-or-false needs no proving line. */
+export function questionExercise(m: MissedQuestion, rand: () => number): Exercise | null {
+  const q = m.reading.questions?.[m.index];
+  if (!q) return null;
+  const base = { kind: 'question' as const, id: `review-${m.id}`, itemId: m.id, title: m.reading.title, prompt: q.q };
+  if (q.kind === 'truefalse') {
+    const answer = q.answer ? 'True' : 'False';
+    const line = m.reading.lines[q.line];
+    return {
+      ...base, answer, options: ['True', 'False'],
+      explain: line ? { fr: line.fr, en: `${answer}: ${line.en}` } : { fr: m.reading.title, en: `The answer: ${answer}` },
+    };
+  }
+  return { ...base, answer: q.answer, options: shuffle(q.options, rand), explain: { fr: m.reading.title, en: `The answer: ${q.answer}` } };
+}
+
+/** At most this many reading questions in one Quick review, after its words and gaps. */
+export const REVIEW_QUESTIONS = 3;
+
+/**
  * A short review of items the learner got wrong before: their words (as pick, listen and type questions)
- * and gaps. Returns [] when there is nothing to review.
+ * and gaps, then up to `REVIEW_QUESTIONS` missed reading questions. Returns [] when there is nothing to review.
  */
 export function buildReview(
-  words: readonly Word[], gaps: Lesson['gaps'], earlierWords: readonly Word[], seed: number, options: { listen?: boolean } = {},
+  words: readonly Word[], gaps: Lesson['gaps'], earlierWords: readonly Word[], seed: number,
+  options: { listen?: boolean; questions?: readonly MissedQuestion[] } = {},
 ): Exercise[] {
-  if (words.length === 0 && gaps.length === 0) return [];
+  // Missed reading questions come after the words and gaps, so the review of those is as before.
+  const rand = seededRandom(seed ^ 0x2c1b3c6d);
+  const questions = (options.questions ?? []).slice(0, REVIEW_QUESTIONS)
+    .map((m) => questionExercise(m, rand)).filter((x): x is Exercise => x !== null);
+  if (words.length === 0 && gaps.length === 0) return questions;
+  return [...reviewOf(words, gaps, earlierWords, seed, options), ...questions];
+}
+
+function reviewOf(
+  words: readonly Word[], gaps: Lesson['gaps'], earlierWords: readonly Word[], seed: number, options: { listen?: boolean },
+): Exercise[] {
   // buildExercises needs words to run; with only gaps missed, borrow some but keep just the gap questions.
   const pool = words.length ? words : earlierWords.slice(0, 5);
   const lesson: Lesson = { id: 'review', title: 'Quick review', goal: '', notes: [], words: [...pool], sentences: [], gaps: [...gaps] };
-  const all = buildExercises(lesson, earlierWords, seed, options)
+  const all = buildExercises(lesson, earlierWords, seed, { listen: options.listen })
     .filter((x) => (words.length ? x.kind !== 'match' || words.length >= 4 : x.kind === 'gap'));
   // Keep the gap and type questions (they come last) and trim the recognition top-up instead.
   const harder = all.filter((x) => x.kind === 'gap' || x.kind === 'type');

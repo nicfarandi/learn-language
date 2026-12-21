@@ -1096,22 +1096,22 @@
           ],
           "questions": [
             {
-              "q": "Why is the baker joke funny?",
+              "q": "Pourquoi la blague du boulanger est-elle drôle ?",
               "options": [
-                "Être dans le pétrin means both 'in the kneading trough' and 'in trouble'",
-                "Bakers often tell lies",
-                "Pétrin is slang for bread"
+                "« Être dans le pétrin » renvoie à la fois au coffre où l'on pétrit et aux ennuis",
+                "Les boulangers mentent souvent",
+                "« Pétrin » veut dire « pain » en argot"
               ],
-              "answer": "Être dans le pétrin means both 'in the kneading trough' and 'in trouble'"
+              "answer": "« Être dans le pétrin » renvoie à la fois au coffre où l'on pétrit et aux ennuis"
             },
             {
-              "q": "How do the 'Monsieur et Madame' jokes work?",
+              "q": "Comment fonctionnent les blagues « Monsieur et Madame » ?",
               "options": [
-                "The family name plus first name sounds like a French word or phrase",
-                "The names are all English",
-                "The children have funny jobs"
+                "Le nom de famille et le prénom forment ensemble un mot ou une expression française",
+                "Les noms sont tous anglais",
+                "Les enfants ont des métiers amusants"
               ],
-              "answer": "The family name plus first name sounds like a French word or phrase"
+              "answer": "Le nom de famille et le prénom forment ensemble un mot ou une expression française"
             }
           ]
         }
@@ -1817,44 +1817,59 @@
           ],
           "questions": [
             {
-              "q": "Why did Basile think the man in the grey suit was the inspector?",
+              "q": "Pourquoi Basile croyait-il que l'homme au costume gris était l'inspecteur ?",
               "options": [
-                "He looked at everything, took notes and bought nothing",
-                "He showed an inspector's card",
-                "Capucine recognised him"
+                "Il regardait tout, prenait des notes et n'achetait rien",
+                "Il avait montré une carte d'inspecteur",
+                "Capucine l'avait reconnu"
               ],
-              "answer": "He looked at everything, took notes and bought nothing"
+              "answer": "Il regardait tout, prenait des notes et n'achetait rien"
             },
             {
-              "q": "Who was the real inspector?",
+              "q": "Qui était le véritable inspecteur ?",
               "options": [
-                "The old lady waiting for a baguette",
+                "La vieille dame qui attendait une baguette",
                 "Jean-Michel Duval",
                 "Capucine"
               ],
-              "answer": "The old lady waiting for a baguette"
+              "answer": "La vieille dame qui attendait une baguette"
             },
             {
-              "q": "What does \"Accueil perfectible\" really mean in the review?",
+              "q": "Que veut vraiment dire « Accueil perfectible » dans la critique ?",
               "options": [
-                "The welcome was poor",
-                "The welcome was perfect",
-                "The welcome was slow but friendly"
+                "L'accueil était médiocre",
+                "L'accueil était parfait",
+                "L'accueil était lent mais aimable"
               ],
-              "answer": "The welcome was poor"
+              "answer": "L'accueil était médiocre"
             },
             {
-              "q": "Why does the story say Minou \"had understood everything\"?",
+              "q": "Pourquoi l'histoire dit-elle que Minou « avait tout compris » ?",
               "options": [
-                "He was the only one who paid attention to the old lady",
-                "He knew the man sold insurance",
-                "He ate the croissants"
+                "Il était le seul à faire attention à la vieille dame",
+                "Il savait que l'homme vendait des assurances",
+                "Il avait mangé les croissants"
               ],
-              "answer": "He was the only one who paid attention to the old lady"
+              "answer": "Il était le seul à faire attention à la vieille dame"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u107-l5-wr1",
+        "prompt": "Essai argumenté (250 à 280 mots). Une revue culturelle consacre un numéro à l'humour et pose une question classique : « Peut-on rire de tout ? » Vous rédigez un essai argumenté qui examine les arguments en présence, s'appuie sur des exemples précis (ironie, dessin de presse, autodérision…) et défend une position nuancée.",
+        "minWords": 250,
+        "maxWords": 280,
+        "model": "Peut-on rire de tout ?\n\n« On peut rire de tout, mais pas avec n'importe qui », disait l'humoriste Pierre Desproges. La formule est célèbre, mais elle ne règle pas la question : l'humour a-t-il des limites, et qui doit les fixer ?\n\nPour beaucoup, la liberté de rire ne se négocie pas. La caricature et le dessin de presse ont toujours visé les puissants, les religions et les idées reçues ; c'est précisément ce qui fait leur valeur. Un hebdomadaire satirique qui ménagerait tout le monde perdrait sa raison d'être. En France, des dessinateurs l'ont d'ailleurs payé de leur vie, ce qui rappelle que le rire caustique est aussi un enjeu démocratique.\n\nD'autres soulignent pourtant qu'une plaisanterie n'est jamais anodine. Une vanne sur l'origine ou le physique d'une personne peut blesser, surtout lorsqu'elle vise ceux qui ont déjà du mal à se faire entendre. Et l'argument du second degré a bon dos : celui qui se moque d'une minorité ne peut pas toujours prétendre qu'on l'a pris au premier degré.\n\nLa distinction essentielle me semble tenir moins au sujet qu'à la cible. Rire d'une tragédie, d'une maladie ou de la mort, comme le fait l'humour noir, peut aider à les supporter. En revanche, rire contre des personnes vulnérables, pour les rabaisser, relève moins de l'humour que du mépris. L'autodérision, elle, montre qu'on peut aborder les sujets les plus délicats à condition de commencer par soi-même.\n\nOn peut donc rire de tout, mais pas n'importe comment. Une blague grinçante fait réfléchir ; une blague méprisante tombe à plat, et c'est souvent le public qui le fait savoir.",
+        "checklist": [
+          "J'ai posé la problématique, par exemple à partir d'une citation exacte.",
+          "J'ai examiné les arguments des deux camps avec des exemples précis.",
+          "J'ai proposé un critère pour dépasser l'opposition (le sujet ou la cible).",
+          "J'ai utilisé le lexique de l'humour avec précision (caustique, le second degré, l'autodérision…).",
+          "Mon texte est bien articulé : pourtant, en revanche, donc.",
+          "Mon essai compte entre 250 et 280 mots."
+        ]
+      }
     }
   ]
 }

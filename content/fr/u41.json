@@ -1778,7 +1778,22 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u41-l5-wr1",
+        "prompt": "You have just moved into a shared flat with three other people. Write an email of 160 to 180 words to your flatmates proposing a few house rules: chores, noise and guests. Say what must be done and what you would like, and ask for their opinion. Use il faut que, je voudrais que and other verbs + the subjunctive, and the words obligatoire, interdit and autorisé.",
+        "minWords": 160,
+        "maxWords": 180,
+        "model": "Bonjour à tous,\nJe suis très content d'habiter avec vous ! Comme nous sommes quatre dans l'appartement, je pense qu'il faut que nous fixions quelques règles dès maintenant.\nD'abord, le ménage : il faut que chacun fasse sa part. Je propose un planning : chaque semaine, quelqu'un passe l'aspirateur, quelqu'un sort les poubelles et quelqu'un nettoie la salle de bains. Il faut aussi que nous fassions la vaisselle le soir même : je ne voudrais pas que l'évier soit plein de casseroles le matin !\nEnsuite, le bruit : je voudrais qu'on soit silencieux après vingt-trois heures en semaine, parce que j'ai des cours tôt. Le week-end, on peut être plus souples.\nLes invités sont autorisés, bien sûr, mais il faut que les autres soient au courant à l'avance. Enfin, il est interdit de fumer dans l'appartement : c'est écrit dans le bail.\nQu'est-ce que vous en pensez ? Je veux que chacun puisse donner son avis. On en parle samedi soir autour d'une pizza ?\nÀ bientôt,\nAlex",
+        "checklist": [
+          "I proposed rules on chores, noise and guests in 160 to 180 words.",
+          "I used il faut que and vouloir que + subjunctive (que chacun fasse, qu'on soit).",
+          "I formed the irregular subjunctives correctly (fasse, soit, puisse).",
+          "I used a friendly but clear tone, and asked for the others' opinion.",
+          "I ordered my points with d'abord, ensuite and enfin.",
+          "I used the words of a shared flat (le ménage, le bail, les invités)."
+        ]
+      }
     }
   ]
 }

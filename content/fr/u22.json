@@ -1902,7 +1902,21 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u22-l6-wr1",
+        "prompt": "Write to your friend Hugo about a strange evening you had last week, in 60 to 80 words. Put the events in order with d'abord, ensuite, puis and enfin, say when it happened with il y a, and use at least one negative (ne… personne, ne… rien, ne… jamais).",
+        "minWords": 60,
+        "maxWords": 80,
+        "model": "Salut Hugo,\nIl y a une semaine, j'ai passé une soirée étrange. D'abord, j'ai entendu un cri dans le jardin. J'ai allumé la lumière, mais je n'ai vu personne. Ensuite, quelque chose a bougé sous la table et j'ai sursauté ! Puis, j'ai entendu miauler : j'ai trouvé Minou, le chat de la place, sous la table ! Il a mangé mon fromage pendant toute la soirée. Enfin, j'ai bien ri. Je n'ai jamais eu aussi peur !\nBises,\nAlex",
+        "checklist": [
+          "I wrote 60 to 80 words and told a short story in order.",
+          "I used d'abord, ensuite, puis and enfin.",
+          "I said when it happened (il y a une semaine).",
+          "I used a negative in the past (je n'ai vu personne, je n'ai jamais eu).",
+          "I said how I felt (j'ai sursauté, j'ai ri, j'ai eu peur)."
+        ]
+      }
     }
   ]
 }

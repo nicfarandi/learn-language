@@ -1,0 +1,685 @@
+{
+  "id": "b2",
+  "level": "B2",
+  "title": "DELF B2",
+  "summary": "Four papers of 25 marks each. You pass with 50 out of 100, as long as you score at least 5 out of 25 in every paper.",
+  "passMark": 50,
+  "minPerPaper": 5,
+  "papers": [
+    {
+      "id": "b2-p1",
+      "kind": "listening",
+      "title": "Compréhension de l'oral",
+      "minutes": 30,
+      "maxScore": 25,
+      "intro": "About 30 minutes. You hear a radio debate, then two short recordings. Read the questions before each recording, take notes while you listen, and answer in French. In the real exam the long document is played twice; short documents may be played only once.",
+      "documents": [
+        {
+          "id": "b2-p1-d1",
+          "kind": "dialogue",
+          "title": "Document 1 : débat radiophonique",
+          "source": "Written for the course",
+          "intro": "A radio debate of about four minutes: a deputy mayor and a transport economist discuss free public transport.",
+          "lines": [
+            {
+              "fr": "Bonsoir à tous et bienvenue dans « Le grand débat de la semaine ». Ce soir, une question qui divise : faut-il rendre les transports en commun gratuits ?",
+              "en": "Good evening, everyone, and welcome to \"The Big Debate of the Week\". Tonight, a question that divides opinion: should public transport be free?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Pour en parler, Nadia Ferrand, adjointe au maire de Belcourt chargée des mobilités, et Olivier Lacaze, économiste spécialiste des transports.",
+              "en": "To discuss it: Nadia Ferrand, deputy mayor of Belcourt in charge of transport, and Olivier Lacaze, an economist who specialises in transport.",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Nadia Ferrand, depuis un an, les bus sont gratuits à Belcourt. Premier bilan ?",
+              "en": "Nadia Ferrand, buses have been free in Belcourt for a year. What's the first assessment?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Un bilan très positif. La fréquentation a augmenté de près de 40 % en un an. Et surtout, ce ne sont pas seulement les habitués qui prennent le bus : nous voyons arriver des familles, des retraités, des jeunes qui, avant, prenaient systématiquement leur voiture.",
+              "en": "A very positive one. The number of passengers has risen by nearly 40% in a year. And above all, it isn't only the regulars who take the bus: we're seeing families, retired people and young people who used to take their car every time.",
+              "who": "Nadia Ferrand"
+            },
+            {
+              "fr": "Olivier Lacaze, 40 %, c'est un chiffre impressionnant, non ?",
+              "en": "Olivier Lacaze, 40% is an impressive figure, isn't it?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Impressionnant, oui, mais il faut regarder qui sont ces nouveaux voyageurs. Les études menées dans les villes qui ont fait ce choix montrent qu'une bonne partie d'entre eux marchaient ou prenaient leur vélo auparavant. Autrement dit, on ne retire pas autant de voitures de la circulation qu'on le pense.",
+              "en": "Impressive, yes, but you have to look at who these new passengers are. Studies carried out in the towns that made this choice show that a good number of them used to walk or cycle. In other words, you don't take as many cars off the road as people think.",
+              "who": "Olivier Lacaze"
+            },
+            {
+              "fr": "C'est en partie vrai, je ne le nie pas. Mais chez nous, une enquête réalisée auprès des usagers montre qu'environ un nouveau voyageur sur quatre utilisait sa voiture avant. Ce n'est pas rien.",
+              "en": "That's partly true, I don't deny it. But here, a survey of passengers shows that about one new passenger in four used to drive. That's not nothing.",
+              "who": "Nadia Ferrand"
+            },
+            {
+              "fr": "Parlons argent. Le ticket ne rapportait-il pas une somme importante à la ville ?",
+              "en": "Let's talk money. Didn't tickets bring the town a large sum?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Beaucoup moins qu'on ne l'imagine. Les tickets ne couvraient qu'environ 15 % du coût du réseau. Le reste était déjà payé par les impôts, notamment par une taxe versée par les entreprises. Et puis, nous avons économisé sur les machines, les contrôles, la gestion des abonnements.",
+              "en": "Much less than people imagine. Tickets only covered about 15% of the cost of the network. The rest was already paid by taxes, in particular a tax paid by businesses. And we've saved on ticket machines, inspections and managing season passes.",
+              "who": "Nadia Ferrand"
+            },
+            {
+              "fr": "Justement, c'est là que je ne suis pas d'accord. Dans une grande ville, les tickets représentent souvent une part bien plus importante du budget. Si on y renonce, il faut trouver l'argent ailleurs. Et le risque, c'est de ne plus pouvoir investir : acheter de nouveaux bus, créer des lignes, desservir les quartiers éloignés.",
+              "en": "That's exactly where I disagree. In a big city, tickets often make up a much larger share of the budget. If you give them up, you have to find the money elsewhere. And the risk is no longer being able to invest: buying new buses, creating lines, serving outlying districts.",
+              "who": "Olivier Lacaze"
+            },
+            {
+              "fr": "Vous préférez donc des transports payants, mais de meilleure qualité ?",
+              "en": "So you'd rather have public transport you pay for, but of better quality?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Je préfère des transports efficaces. Ce qui fait venir les gens, ce n'est pas d'abord le prix, c'est la fréquence, la fiabilité, les horaires. Si votre bus passe toutes les quarante minutes et s'arrête à vingt heures, même gratuit, vous ne le prendrez pas.",
+              "en": "I'd rather have efficient transport. What brings people in isn't the price first of all, it's frequency, reliability and timetables. If your bus comes every forty minutes and stops at 8 pm, you won't take it, even if it's free.",
+              "who": "Olivier Lacaze"
+            },
+            {
+              "fr": "Là-dessus, nous sommes d'accord ! Mais l'un n'empêche pas l'autre. À Belcourt, nous avons justement profité de la gratuité pour revoir tout le réseau : deux nouvelles lignes, et des bus toutes les dix minutes aux heures de pointe.",
+              "en": "On that, we agree! But one doesn't rule out the other. In Belcourt we actually used free travel as a chance to rethink the whole network: two new lines, and a bus every ten minutes at rush hour.",
+              "who": "Nadia Ferrand"
+            },
+            {
+              "fr": "Il y a aussi un argument social…",
+              "en": "There's also a social argument...",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Oui, et pour moi, c'est le plus important. Pour une famille modeste, l'abonnement mensuel, c'était une vraie dépense. Aujourd'hui, une mère seule peut aller chercher un emploi à l'autre bout de la ville sans calculer le prix du trajet. C'est aussi une question de liberté.",
+              "en": "Yes, and for me it's the most important one. For a family on a low income, the monthly pass was a real expense. Today, a single mother can look for a job on the other side of town without working out the cost of the journey. It's also a question of freedom.",
+              "who": "Nadia Ferrand"
+            },
+            {
+              "fr": "Je partage l'objectif, mais il existe un outil plus juste : la tarification solidaire. Les personnes qui ont de faibles revenus voyagent gratuitement ou presque, et celles qui en ont les moyens paient. Pourquoi offrir le bus à un cadre bien payé ?",
+              "en": "I share the aim, but there's a fairer tool: fares based on income. People on low incomes travel free or almost free, and those who can afford it pay. Why give free buses to a well-paid executive?",
+              "who": "Olivier Lacaze"
+            },
+            {
+              "fr": "Parce que la gratuité pour tous, c'est simple. Les tarifs sociaux, il faut les demander, remplir des dossiers… et beaucoup de gens qui y ont droit ne le font jamais.",
+              "en": "Because free travel for everyone is simple. Social fares have to be applied for, forms filled in... and many people who are entitled to them never do it.",
+              "who": "Nadia Ferrand"
+            },
+            {
+              "fr": "Dernière question, rapidement : la gratuité, une idée pour toutes les villes ?",
+              "en": "Last question, quickly: is free transport an idea for every town?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Certainement pas pour toutes. Pour une ville moyenne, avec un réseau peu fréquenté, pourquoi pas. Pour une métropole déjà saturée aux heures de pointe, ce serait une erreur.",
+              "en": "Certainly not for every town. For a medium-sized town with an underused network, why not. For a big city that's already packed at rush hour, it would be a mistake.",
+              "who": "Olivier Lacaze"
+            },
+            {
+              "fr": "Je dirais qu'il n'y a pas de modèle unique. Mais je conseille aux élus qui hésitent de venir voir ce qui se passe chez nous.",
+              "en": "I'd say there's no single model. But I'd advise elected officials who are hesitating to come and see what's happening here.",
+              "who": "Nadia Ferrand"
+            },
+            {
+              "fr": "Merci à tous les deux.",
+              "en": "Thank you both.",
+              "who": "Le journaliste"
+            }
+          ],
+          "questions": [
+            {
+              "kind": "truefalse",
+              "q": "Les bus sont gratuits à Belcourt depuis un an.",
+              "answer": true,
+              "line": 2
+            },
+            {
+              "q": "Selon Nadia Ferrand, de combien la fréquentation a-t-elle augmenté ?",
+              "options": [
+                "De près de 15 %",
+                "De près de 25 %",
+                "De près de 40 %"
+              ],
+              "answer": "De près de 40 %"
+            },
+            {
+              "q": "Que reproche Olivier Lacaze à ce chiffre ?",
+              "options": [
+                "Il a été inventé par la mairie.",
+                "Beaucoup de nouveaux voyageurs ne prenaient pas la voiture avant.",
+                "Il ne concerne que les retraités."
+              ],
+              "answer": "Beaucoup de nouveaux voyageurs ne prenaient pas la voiture avant."
+            },
+            {
+              "kind": "truefalse",
+              "q": "Avant la gratuité, les tickets payaient la plus grande partie du coût du réseau.",
+              "answer": false,
+              "line": 8
+            },
+            {
+              "q": "Pour Olivier Lacaze, qu'est-ce qui attire d'abord les voyageurs ?",
+              "options": [
+                "Le prix du ticket",
+                "La fréquence, la fiabilité et les horaires",
+                "Le confort des véhicules"
+              ],
+              "answer": "La fréquence, la fiabilité et les horaires"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Belcourt a profité de la gratuité pour réorganiser son réseau.",
+              "answer": true,
+              "line": 12
+            },
+            {
+              "q": "Quelle solution l'économiste propose-t-il ?",
+              "options": [
+                "Des tarifs qui dépendent des revenus",
+                "Une hausse des impôts des entreprises",
+                "La suppression des lignes peu fréquentées"
+              ],
+              "answer": "Des tarifs qui dépendent des revenus"
+            },
+            {
+              "q": "Quelle critique Nadia Ferrand fait-elle des tarifs sociaux ?",
+              "options": [
+                "Ils coûtent trop cher à la ville.",
+                "Beaucoup de personnes qui y ont droit ne les demandent pas.",
+                "Ils sont réservés aux étudiants."
+              ],
+              "answer": "Beaucoup de personnes qui y ont droit ne les demandent pas."
+            },
+            {
+              "q": "Sur quel point les deux invités sont-ils d'accord ?",
+              "options": [
+                "La gratuité convient à toutes les villes.",
+                "Un réseau doit d'abord être efficace.",
+                "Les tickets ne rapportent presque rien dans les grandes villes."
+              ],
+              "answer": "Un réseau doit d'abord être efficace."
+            }
+          ]
+        },
+        {
+          "id": "b2-p1-d2",
+          "kind": "article",
+          "title": "Document 2 : flash d'information",
+          "source": "Written for the course",
+          "intro": "A short regional news item on the radio.",
+          "lines": [
+            {
+              "fr": "Il est huit heures, voici les informations régionales.",
+              "en": "It's eight o'clock; here is the regional news.",
+              "who": "La présentatrice"
+            },
+            {
+              "fr": "À partir de lundi, la circulation sera interdite devant trois écoles de Belcourt, matin et soir, pendant une demi-heure, au moment des entrées et des sorties des élèves.",
+              "en": "From Monday, traffic will be banned outside three schools in Belcourt, morning and evening, for half an hour, when pupils arrive and leave.",
+              "who": "La présentatrice"
+            },
+            {
+              "fr": "Des barrières seront installées par les agents municipaux, et seuls les riverains et les véhicules de secours pourront passer.",
+              "en": "Barriers will be put up by town staff, and only local residents and emergency vehicles will be allowed through.",
+              "who": "La présentatrice"
+            },
+            {
+              "fr": "La mesure, testée pendant deux mois l'an dernier devant l'école des Tilleuls, avait été bien accueillie par les parents : selon la mairie, quatre familles sur cinq souhaitaient qu'elle devienne définitive.",
+              "en": "The measure, tested for two months last year outside the Tilleuls school, was well received by parents: according to the town hall, four families out of five wanted it made permanent.",
+              "who": "La présentatrice"
+            },
+            {
+              "fr": "Elle fait pourtant grincer des dents chez certains commerçants du quartier, qui craignent de perdre des clients pressés.",
+              "en": "It's annoying some local shopkeepers, though, who are afraid of losing customers in a hurry.",
+              "who": "La présentatrice"
+            },
+            {
+              "fr": "Pour les rassurer, la ville promet vingt places de stationnement minute dans les rues voisines.",
+              "en": "To reassure them, the town is promising twenty short-stay parking spaces in the nearby streets.",
+              "who": "La présentatrice"
+            },
+            {
+              "fr": "Si l'expérience est concluante, d'autres écoles pourraient être concernées dès la rentrée prochaine.",
+              "en": "If the trial works, other schools could be included from the start of the next school year.",
+              "who": "La présentatrice"
+            },
+            {
+              "fr": "Les parents d'élèves, eux, appellent déjà à venir à pied ou à vélo, et organisent des « pédibus » : des groupes d'enfants accompagnés à pied par des adultes, sur un trajet fixe.",
+              "en": "Parents, for their part, are already calling on families to come on foot or by bike, and are organising \"walking buses\": groups of children walked to school by adults along a fixed route.",
+              "who": "La présentatrice"
+            },
+            {
+              "fr": "Tout de suite, la météo.",
+              "en": "And now, the weather.",
+              "who": "La présentatrice"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Quand la circulation sera-t-elle interdite devant les écoles ?",
+              "options": [
+                "Toute la journée",
+                "Une demi-heure le matin et le soir",
+                "Seulement le lundi"
+              ],
+              "answer": "Une demi-heure le matin et le soir"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Les véhicules de secours pourront passer.",
+              "answer": true,
+              "line": 2
+            },
+            {
+              "kind": "truefalse",
+              "q": "C'est la première fois que la ville essaie cette mesure.",
+              "answer": false,
+              "line": 3
+            },
+            {
+              "q": "Pourquoi certains commerçants sont-ils mécontents ?",
+              "options": [
+                "Ils craignent de perdre des clients.",
+                "Ils devront fermer plus tôt.",
+                "Ils ne pourront plus être livrés."
+              ],
+              "answer": "Ils craignent de perdre des clients."
+            },
+            {
+              "q": "Qu'est-ce qu'un « pédibus » ?",
+              "options": [
+                "Un bus scolaire gratuit",
+                "Un groupe d'enfants qui vont à l'école à pied avec des adultes",
+                "Une piste cyclable réservée aux élèves"
+              ],
+              "answer": "Un groupe d'enfants qui vont à l'école à pied avec des adultes"
+            }
+          ]
+        },
+        {
+          "id": "b2-p1-d3",
+          "kind": "article",
+          "title": "Document 3 : message radio d'une association",
+          "source": "Written for the course",
+          "intro": "A short announcement broadcast on local radio.",
+          "lines": [
+            {
+              "fr": "Vous avez un peu de temps libre et vous êtes à l'aise avec un ordinateur ou un smartphone ? L'association Clic Solidaire a besoin de vous !",
+              "en": "Do you have a little free time, and are you comfortable with a computer or a smartphone? The Clic Solidaire association needs you!",
+              "who": "La voix"
+            },
+            {
+              "fr": "Aujourd'hui, de nombreuses démarches se font en ligne : prendre un rendez-vous médical, déclarer ses revenus, consulter son compte bancaire.",
+              "en": "Today, many everyday procedures are done online: booking a doctor's appointment, declaring your income, checking your bank account.",
+              "who": "La voix"
+            },
+            {
+              "fr": "Pour beaucoup de personnes âgées, c'est devenu un vrai casse-tête, et parfois une source d'isolement.",
+              "en": "For many older people this has become a real headache, and sometimes a cause of isolation.",
+              "who": "La voix"
+            },
+            {
+              "fr": "Nos bénévoles les accompagnent une heure par semaine, à la médiathèque ou à domicile.",
+              "en": "Our volunteers help them for an hour a week, at the media library or at home.",
+              "who": "La voix"
+            },
+            {
+              "fr": "Pas besoin d'être un expert : il faut surtout de la patience et le sens de l'écoute. Une formation de deux demi-journées vous sera proposée avant de commencer.",
+              "en": "No need to be an expert: above all you need patience and to be a good listener. Two half-days of training will be offered before you start.",
+              "who": "La voix"
+            },
+            {
+              "fr": "Nous demandons un engagement d'au moins six mois, pour que des liens de confiance puissent se créer.",
+              "en": "We ask for a commitment of at least six months, so that trust can grow.",
+              "who": "La voix"
+            },
+            {
+              "fr": "Attention : nos bénévoles ne font jamais les démarches à la place des personnes. Le but, c'est qu'elles deviennent autonomes.",
+              "en": "Please note: our volunteers never do the procedures for people. The aim is for them to become independent.",
+              "who": "La voix"
+            },
+            {
+              "fr": "Pour nous rejoindre, venez à notre réunion d'information, le premier mardi du mois à dix-huit heures, à la maison des associations.",
+              "en": "To join us, come to our information meeting, on the first Tuesday of the month at 6 pm, at the community associations centre.",
+              "who": "La voix"
+            },
+            {
+              "fr": "Clic Solidaire : parce que le numérique doit être l'affaire de tous.",
+              "en": "Clic Solidaire: because digital life should be for everyone.",
+              "who": "La voix"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Qui l'association cherche-t-elle ?",
+              "options": [
+                "Des informaticiens professionnels",
+                "Des bénévoles à l'aise avec le numérique",
+                "Des personnes âgées qui veulent apprendre"
+              ],
+              "answer": "Des bénévoles à l'aise avec le numérique"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Il faut être un expert en informatique pour devenir bénévole.",
+              "answer": false,
+              "line": 4
+            },
+            {
+              "q": "Pendant combien de temps faut-il s'engager, au minimum ?",
+              "options": [
+                "Deux demi-journées",
+                "Six mois",
+                "Un an"
+              ],
+              "answer": "Six mois"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Les bénévoles font les démarches en ligne à la place des personnes âgées.",
+              "answer": false,
+              "line": 6
+            },
+            {
+              "q": "Comment peut-on rejoindre l'association ?",
+              "options": [
+                "En envoyant un courriel",
+                "En venant à une réunion d'information",
+                "En téléphonant à la médiathèque"
+              ],
+              "answer": "En venant à une réunion d'information"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-p2",
+      "kind": "reading",
+      "title": "Compréhension des écrits",
+      "minutes": 60,
+      "maxScore": 25,
+      "intro": "One hour. Read two texts: an informative article and an opinion piece. Answer in French; for true-or-false questions, point to the line of the text that proves your answer.",
+      "documents": [
+        {
+          "id": "b2-p2-d1",
+          "kind": "article",
+          "title": "Friperies et applis : la seconde main s'installe dans nos armoires",
+          "source": "Written for the course",
+          "intro": "An informative article from a regional newspaper.",
+          "lines": [
+            {
+              "fr": "Il y a encore quinze ans, acheter un vêtement d'occasion avait quelque chose d'un peu honteux. On fréquentait les friperies par nécessité, ou par goût du déguisement. Aujourd'hui, le regard a changé : pour une partie croissante des consommateurs, et en particulier des jeunes, la seconde main est devenue une façon normale, voire valorisante, de s'habiller.",
+              "en": "Only fifteen years ago, buying second-hand clothes felt a little shameful. People went to second-hand shops out of necessity, or because they liked dressing up. Today, attitudes have changed: for a growing share of shoppers, especially young people, second-hand has become a normal, even a flattering, way to dress."
+            },
+            {
+              "fr": "Le phénomène se voit d'abord dans la rue. À Belcourt, trois friperies ont ouvert dans le centre-ville en deux ans, là où des magasins de prêt-à-porter avaient fermé. « Mes clients ont entre quinze et soixante-dix ans, raconte Inès Garnier, qui a ouvert la sienne au printemps dernier. Les étudiants viennent pour les prix, les plus âgés pour la qualité des tissus d'autrefois, et tout le monde pour le plaisir de dénicher une pièce unique. »",
+              "en": "You see it first in the street. In Belcourt, three second-hand shops have opened in the town centre in two years, where ready-to-wear shops had closed. \"My customers are between fifteen and seventy,\" says Inès Garnier, who opened hers last spring. \"Students come for the prices, older people for the quality of the fabrics of the past, and everyone for the pleasure of finding a one-off piece.\""
+            },
+            {
+              "fr": "Mais c'est surtout sur internet que le marché a explosé. Les applications de vente entre particuliers permettent de mettre en ligne un pull ou une paire de chaussures en quelques minutes, photo à l'appui. L'acheteur paie sur la plateforme, le vendeur envoie le colis, et la plateforme prélève une commission. Pour beaucoup d'utilisateurs, ces ventes sont devenues un petit complément de revenu.",
+              "en": "But it's above all online that the market has boomed. Apps for selling between private individuals let you put a jumper or a pair of shoes online in a few minutes, with a photo. The buyer pays on the platform, the seller sends the parcel, and the platform takes a commission. For many users, these sales have become a little extra income."
+            },
+            {
+              "fr": "Entre la boutique et l'application, d'autres formules prospèrent. Les dépôts-ventes, où l'on confie ses vêtements à un commerçant qui les vend et reverse une partie du prix, retrouvent une clientèle. Les « vide-dressings », organisés le week-end dans des salles municipales ou des cafés, attirent des centaines de visiteurs. On y vient autant pour faire des affaires que pour discuter, comparer, échanger des conseils de couture.",
+              "en": "Between the shop and the app, other formulas are thriving. Consignment shops, where you leave your clothes with a shopkeeper who sells them and pays you part of the price, are winning customers back. \"Wardrobe sales\", held at weekends in community halls or cafés, draw hundreds of visitors. People come as much to find bargains as to chat, compare and swap sewing tips."
+            },
+            {
+              "fr": "Pourquoi un tel succès ? Le prix arrive en tête des motivations : un vêtement d'occasion coûte souvent deux à quatre fois moins cher que le même article neuf. À une époque où le logement et l'énergie pèsent lourd dans les budgets, l'argument compte. Mais il n'est pas le seul.",
+              "en": "Why such success? Price comes first among people's reasons: a second-hand garment often costs two to four times less than the same item new. At a time when housing and energy weigh heavily on budgets, that matters. But it isn't the only reason."
+            },
+            {
+              "fr": "L'argument écologique joue un rôle de plus en plus important. L'industrie textile consomme d'énormes quantités d'eau et d'énergie, et beaucoup de vêtements finissent à la poubelle après avoir été peu portés. Prolonger la vie d'un vêtement, c'est éviter d'en fabriquer un nouveau. « Je n'achète presque plus rien de neuf, explique Lucas, 22 ans, étudiant en biologie. Ce n'est pas un sacrifice : j'ai l'impression de m'habiller de façon plus personnelle, et plus cohérente avec mes idées. »",
+              "en": "The environmental argument plays an ever larger role. The textile industry uses huge amounts of water and energy, and many clothes end up in the bin after being worn only a little. Making a garment last longer means not making a new one. \"I hardly buy anything new any more,\" explains Lucas, 22, a biology student. \"It isn't a sacrifice: I feel I dress in a more personal way, and more in line with my beliefs.\""
+            },
+            {
+              "fr": "Les grandes marques l'ont bien compris. Plusieurs enseignes proposent désormais de reprendre les vêtements usagés de leurs clients en échange d'un bon d'achat, et certaines ont ouvert un rayon « seconde main » dans leurs magasins. Une stratégie habile : elle leur permet de soigner leur image tout en faisant revenir les clients en boutique. Les consommateurs, eux, restent partagés : certains saluent un effort sincère, d'autres n'y voient qu'une opération de communication.",
+              "en": "The big brands have understood this well. Several chains now offer to take back their customers' used clothes in exchange for a voucher, and some have opened a \"second-hand\" section in their shops. A clever strategy: it lets them polish their image while bringing customers back into the shop. Shoppers remain divided: some welcome a sincere effort, others see it as nothing more than a PR exercise."
+            },
+            {
+              "fr": "Le tableau n'est pourtant pas tout rose. Certains spécialistes font remarquer que la seconde main, en rendant la mode moins chère, peut aussi encourager à acheter davantage. « Si l'on revend un vêtement au bout de trois semaines pour s'en offrir un autre, on ne sort pas de la consommation rapide, on la déplace », observe Hélène Morvan, sociologue de la consommation. Les innombrables colis envoyés aux quatre coins du pays ont, eux aussi, un coût pour l'environnement.",
+              "en": "The picture isn't entirely rosy, though. Some specialists point out that second-hand, by making fashion cheaper, can also encourage people to buy more. \"If you resell a garment after three weeks to treat yourself to another, you aren't leaving fast consumption behind, you're moving it,\" notes Hélène Morvan, a sociologist of consumption. The countless parcels sent to every corner of the country also have an environmental cost."
+            },
+            {
+              "fr": "Les associations caritatives, qui collectent depuis longtemps les vêtements donnés, s'inquiètent elles aussi. Les plus belles pièces, autrefois données, sont désormais revendues en ligne, et les dons qui arrivent dans leurs conteneurs sont de moins bonne qualité. Or la revente de ces vêtements finance une partie de leurs actions sociales.",
+              "en": "Charities, which have long collected donated clothes, are worried too. The best pieces, which people used to give away, are now resold online, and the donations that reach their collection bins are of poorer quality. Yet reselling these clothes pays for part of their social work."
+            },
+            {
+              "fr": "Malgré ces limites, la tendance semble durable. Elle traduit un changement profond dans notre rapport aux objets : posséder du neuf n'est plus forcément un signe de réussite. Pour Inès Garnier, la conclusion est simple : « Un beau vêtement a souvent plusieurs vies. Mon rôle, c'est de lui en offrir une de plus. » Reste à savoir si la seconde main saura éviter ses propres excès.",
+              "en": "Despite these limits, the trend looks set to last. It reflects a deep change in our relationship with things: owning new things is no longer necessarily a sign of success. For Inès Garnier, the conclusion is simple: \"A beautiful garment often has several lives. My job is to give it one more.\" It remains to be seen whether second-hand can avoid its own excesses."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Quel est le thème principal de l'article ?",
+              "options": [
+                "Le succès croissant des vêtements d'occasion",
+                "La fermeture des magasins de vêtements",
+                "Les dangers des achats en ligne"
+              ],
+              "answer": "Le succès croissant des vêtements d'occasion"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Il y a quinze ans, acheter des vêtements d'occasion était bien vu.",
+              "answer": false,
+              "line": 0
+            },
+            {
+              "q": "Selon Inès Garnier, qu'est-ce qui attire tous ses clients, quel que soit leur âge ?",
+              "options": [
+                "Les prix bas",
+                "La qualité des tissus d'autrefois",
+                "Le plaisir de trouver une pièce unique"
+              ],
+              "answer": "Le plaisir de trouver une pièce unique"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Sur les applications de vente entre particuliers, la plateforme touche une commission.",
+              "answer": true,
+              "line": 2
+            },
+            {
+              "q": "D'après l'article, quelle est la première motivation des acheteurs ?",
+              "options": [
+                "Le prix",
+                "L'écologie",
+                "La mode"
+              ],
+              "answer": "Le prix"
+            },
+            {
+              "q": "Pourquoi les grandes marques reprennent-elles les vêtements usagés ?",
+              "options": [
+                "Pour soigner leur image et faire revenir les clients",
+                "Parce que la loi les y oblige",
+                "Pour les donner aux associations"
+              ],
+              "answer": "Pour soigner leur image et faire revenir les clients"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Selon Hélène Morvan, acheter d'occasion fait toujours sortir de la consommation rapide.",
+              "answer": false,
+              "line": 7
+            },
+            {
+              "q": "Quel problème rencontrent les associations caritatives ?",
+              "options": [
+                "Elles reçoivent des dons de moins bonne qualité.",
+                "Elles n'ont plus le droit de vendre des vêtements.",
+                "Elles doivent payer les vêtements qu'elles collectent."
+              ],
+              "answer": "Elles reçoivent des dons de moins bonne qualité."
+            },
+            {
+              "kind": "truefalse",
+              "q": "Selon l'article, la mode de la seconde main risque de disparaître rapidement.",
+              "answer": false,
+              "line": 9
+            }
+          ]
+        },
+        {
+          "id": "b2-p2-d2",
+          "kind": "article",
+          "title": "Tribune : apprenons à cuisiner à l'école !",
+          "source": "Written for the course",
+          "intro": "An opinion piece by a dietitian, published in a national daily.",
+          "lines": [
+            {
+              "fr": "Nos enfants savent se servir d'une tablette avant de savoir lire, mais combien sont capables, à quinze ans, de préparer une soupe de légumes ou de faire cuire un œuf ? Diététicienne depuis vingt ans, je rencontre chaque semaine de jeunes adultes qui ne savent pas cuisiner et qui se nourrissent de plats tout prêts, souvent trop gras, trop salés et trop chers. Je suis convaincue qu'il est temps de faire entrer la cuisine à l'école, comme une matière à part entière.",
+              "en": "Our children can use a tablet before they can read, but how many, at fifteen, can make a vegetable soup or cook an egg? As a dietitian for twenty years, I meet young adults every week who can't cook and live on ready meals, often too fatty, too salty and too expensive. I'm convinced it's time to bring cooking into school, as a subject in its own right."
+            },
+            {
+              "fr": "Mon premier argument concerne la santé. On répète aux enfants qu'il faut manger au moins cinq fruits et légumes par jour, mais on oublie de leur apprendre à les préparer. Or celui qui sait cuisiner choisit ce qu'il met dans son assiette ; celui qui ne sait pas dépend de l'industrie alimentaire et de ses publicités. Une affiche ne change pas les habitudes ; un savoir-faire acquis jeune, si.",
+              "en": "My first argument is about health. Children are told again and again that they should eat at least five portions of fruit and vegetables a day, but we forget to teach them how to prepare them. Yet someone who can cook chooses what goes on their plate; someone who can't depends on the food industry and its advertising. A poster doesn't change habits; a skill learned young does."
+            },
+            {
+              "fr": "La cuisine est aussi une question de justice sociale. Dans certaines familles, on transmet les recettes de génération en génération ; dans d'autres, les parents, épuisés par des horaires difficiles, n'ont ni le temps ni parfois les connaissances pour le faire. L'école a précisément pour mission de donner à tous ce que tous ne reçoivent pas à la maison. Savoir cuisiner, c'est en outre savoir faire des économies : un repas préparé avec des produits simples coûte bien moins cher qu'un plat industriel.",
+              "en": "Cooking is also a matter of social justice. In some families recipes are handed down from generation to generation; in others, parents worn out by difficult working hours have neither the time nor sometimes the knowledge to do so. The school's mission is precisely to give everyone what not everyone gets at home. Knowing how to cook also means knowing how to save money: a meal made from simple ingredients costs far less than a factory-made dish."
+            },
+            {
+              "fr": "On me répondra que les programmes sont déjà trop chargés et que l'école ne peut pas tout faire. L'objection est sérieuse. Mais la cuisine n'est pas une matière de plus : c'est une façon d'apprendre autrement ce que l'on enseigne déjà. Peser la farine, c'est faire des mathématiques ; observer une pâte qui lève, c'est faire de la science ; lire une recette, c'est travailler la lecture ; découvrir les plats d'autres pays, c'est s'ouvrir au monde. Des enseignants le font déjà, avec un succès remarquable auprès des élèves qui s'ennuient en classe. Dans un collège que je connais, un atelier hebdomadaire a même redonné le goût de l'école à des adolescents qui avaient décroché : pour la première fois, ils réussissaient quelque chose devant les autres.",
+              "en": "People will reply that the curriculum is already overloaded and that school can't do everything. The objection is serious. But cooking isn't one more subject: it's a different way of learning what is already taught. Weighing flour is doing maths; watching dough rise is doing science; reading a recipe is practising reading; discovering dishes from other countries is opening up to the world. Some teachers already do it, with remarkable success among pupils who are bored in class. In one secondary school I know, a weekly workshop even gave teenagers who had dropped out mentally a taste for school again: for the first time, they were succeeding at something in front of the others."
+            },
+            {
+              "fr": "Il y a enfin le plaisir, que l'on oublie trop souvent. Cuisiner ensemble, c'est partager, attendre, goûter, se tromper et recommencer. C'est apprendre la patience dans un monde où tout va vite. Et c'est découvrir la fierté de nourrir les autres : quel enfant n'est pas heureux d'offrir à sa famille un gâteau qu'il a préparé lui-même ?",
+              "en": "Finally there's pleasure, which is too often forgotten. Cooking together means sharing, waiting, tasting, getting it wrong and starting again. It means learning patience in a world where everything moves fast. And it means discovering the pride of feeding others: what child isn't happy to offer their family a cake they made themselves?"
+            },
+            {
+              "fr": "Bien sûr, tout cela demande des moyens : des salles équipées, des enseignants formés, du temps dans les emplois du temps. Les cuisines des cantines, vides l'après-midi, pourraient d'ailleurs servir de salles de classe. Mais ces dépenses sont un investissement. Une population qui mange mieux est une population en meilleure santé, et les économies réalisées plus tard dépasseront largement le coût de quelques cuisines scolaires.",
+              "en": "Of course, all this requires funding: equipped rooms, trained teachers, time in the timetable. Canteen kitchens, empty in the afternoon, could actually serve as classrooms. But this spending is an investment. A population that eats better is a healthier population, and the savings made later will far exceed the cost of a few school kitchens."
+            },
+            {
+              "fr": "Apprendre à lire, à écrire et à compter reste la première mission de l'école. Apprendre à se nourrir devrait en faire partie. Car un enfant qui sait cuisiner n'emporte pas seulement une recette : il emporte une liberté pour toute sa vie.",
+              "en": "Learning to read, write and count remains the school's first mission. Learning to feed oneself should be part of it. Because a child who can cook doesn't just take away a recipe: they take away a freedom for life."
+            },
+            {
+              "fr": "Sophie Lambert, diététicienne",
+              "en": "Sophie Lambert, dietitian"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Quelle est la thèse de l'auteure ?",
+              "options": [
+                "La cuisine devrait être enseignée à l'école.",
+                "Les cantines doivent servir plus de légumes.",
+                "Les parents doivent cuisiner davantage."
+              ],
+              "answer": "La cuisine devrait être enseignée à l'école."
+            },
+            {
+              "kind": "truefalse",
+              "q": "Selon l'auteure, une affiche suffit à changer les habitudes alimentaires.",
+              "answer": false,
+              "line": 1
+            },
+            {
+              "q": "Pourquoi la cuisine est-elle, selon elle, une question de justice sociale ?",
+              "options": [
+                "Toutes les familles ne peuvent pas transmettre ce savoir.",
+                "Les produits frais sont trop chers pour beaucoup de familles.",
+                "Les cantines ne sont pas gratuites."
+              ],
+              "answer": "Toutes les familles ne peuvent pas transmettre ce savoir."
+            },
+            {
+              "kind": "truefalse",
+              "q": "Selon l'auteure, un plat industriel coûte moins cher qu'un repas préparé avec des produits simples.",
+              "answer": false,
+              "line": 2
+            },
+            {
+              "q": "Quelle objection l'auteure reprend-elle pour la discuter ?",
+              "options": [
+                "Les programmes scolaires sont déjà trop chargés.",
+                "Les enfants n'aiment pas cuisiner.",
+                "La cuisine est dangereuse pour les enfants."
+              ],
+              "answer": "Les programmes scolaires sont déjà trop chargés."
+            },
+            {
+              "q": "Comment répond-elle à cette objection ?",
+              "options": [
+                "La cuisine permet d'apprendre autrement des matières déjà enseignées.",
+                "Il faut supprimer d'autres matières.",
+                "Les cours de cuisine auraient lieu le week-end."
+              ],
+              "answer": "La cuisine permet d'apprendre autrement des matières déjà enseignées."
+            },
+            {
+              "kind": "truefalse",
+              "q": "L'auteure reconnaît que son projet aurait un coût.",
+              "answer": true,
+              "line": 5
+            },
+            {
+              "q": "Que signifie la dernière phrase de la tribune ?",
+              "options": [
+                "Savoir cuisiner rend autonome pour toute la vie.",
+                "Les recettes s'oublient vite.",
+                "Il faut offrir des livres de cuisine aux enfants."
+              ],
+              "answer": "Savoir cuisiner rend autonome pour toute la vie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-p3",
+      "kind": "writing",
+      "title": "Production écrite",
+      "minutes": 60,
+      "maxScore": 25,
+      "intro": "One hour. Write an argued text of at least 250 words. Plan for ten minutes, write, and keep ten minutes to reread for agreement, tenses and accents.",
+      "tasks": [
+        {
+          "id": "b2-p3-t1",
+          "prompt": "Write a formal letter of at least 250 words. The paper's wording: « La mairie de votre ville a annoncé la fermeture du cinéma municipal, jugé trop coûteux, pour construire un parking à sa place. Vous écrivez une lettre au maire ou à la maire pour vous opposer à ce projet. Vous présentez des arguments précis et vous proposez des solutions. » (250 mots minimum)",
+          "minWords": 250,
+          "maxWords": 280,
+          "model": "Madame la Maire,\n\nJ'ai appris avec beaucoup de regret, dans le dernier bulletin municipal, votre intention de fermer le cinéma Le Rex pour construire un parking à sa place. Habitant du quartier depuis douze ans, je me permets de vous faire part de mon profond désaccord.\n\nTout d'abord, ce cinéma est bien plus qu'une salle de projection. C'est l'un des derniers lieux où toutes les générations se croisent : les écoles y emmènent leurs élèves, les retraités y viennent l'après-midi et les associations y organisent des débats. Le fermer, ce serait appauvrir la vie culturelle de toute la ville et obliger les habitants à faire trente kilomètres pour voir un film.\n\nEnsuite, je doute que le centre-ville ait réellement besoin d'un nouveau parking. Celui de la gare est rarement plein, et la commune encourage, à juste titre, les déplacements à pied et à vélo. Remplacer un lieu de culture par des voitures irait à l'encontre de cette politique.\n\nJe comprends cependant que le cinéma coûte cher à la commune. Des solutions existent pour réduire ce déficit : proposer des séances aux entreprises, louer la salle pour des conférences ou encore créer une association des amis du Rex, qui pourrait collecter des dons et fournir des bénévoles. Beaucoup d'habitants, j'en suis certain, seraient prêts à s'engager.\n\nC'est pourquoi je vous demande de suspendre ce projet et d'organiser une réunion publique, afin que chacun puisse donner son avis avant toute décision.\n\nDans l'attente de votre réponse, je vous prie d'agréer, Madame la Maire, l'expression de ma considération distinguée.\n\nJulien Mercier",
+          "checklist": [
+            "I did what the task asks: I oppose the project with precise arguments and I propose solutions",
+            "Formal letter: opening (Madame la Maire), polite closing formula and signature",
+            "My argument is organised in paragraphs linked by connectors (tout d'abord, ensuite, cependant, c'est pourquoi)",
+            "I took the other side's view into account (the cost) before answering it",
+            "Varied vocabulary and structures (conditional, subjunctive after je doute que)",
+            "Few mistakes in agreement, tenses and spelling; at least 250 words"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-p4",
+      "kind": "speaking",
+      "title": "Production orale",
+      "minutes": 20,
+      "prepMinutes": 30,
+      "maxScore": 25,
+      "intro": "30 minutes to prepare, then about 20 minutes with the examiner. From a short document, you present a point of view in a structured talk (5 to 7 minutes), then defend it in a discussion with the examiner.",
+      "tasks": [
+        {
+          "id": "b2-p4-t1",
+          "prompt": "Prepare a talk of about 300 words from this document. Bring out the problem it raises, then defend your point of view with arguments and examples. The document: « Venise, Barcelone, le Mont-Saint-Michel… Les sites les plus célèbres attirent chaque année des foules de visiteurs. Certaines villes ont décidé de limiter leur nombre : quotas, réservations obligatoires, taxes d'entrée. Pour les uns, c'est le seul moyen de protéger ces lieux et la vie de leurs habitants. Pour les autres, c'est réserver le patrimoine à ceux qui peuvent payer. »",
+          "minWords": 270,
+          "maxWords": 330,
+          "model": "Le document que j'ai choisi pose une question très actuelle : faut-il limiter le nombre de touristes dans les lieux les plus visités ? Autrement dit, comment protéger un site sans en fermer l'accès à une partie du public ? Pour ma part, je pense qu'une limitation est nécessaire, à condition qu'elle reste juste. Je vais d'abord expliquer pourquoi, puis préciser à quelles conditions.\n\nPremièrement, le tourisme de masse abîme les lieux qu'il vient admirer. Les monuments s'usent, les sentiers s'érodent et les déchets s'accumulent. Je l'ai constaté moi-même l'été dernier, dans un petit port de Bretagne : on faisait la queue pour voir les bateaux, et le charme qui avait attiré tout le monde avait disparu. Certains sites naturels doivent même être fermés une partie de l'année pour que la végétation puisse se reconstituer.\n\nDeuxièmement, il faut penser aux habitants. Dans certaines villes, les appartements sont transformés en locations pour les vacanciers, les loyers augmentent et les commerces de proximité laissent la place aux boutiques de souvenirs. Une ville qui se vide de ses habitants devient un décor, pas un lieu de vie.\n\nCela dit, je comprends l'argument inverse. Une taxe d'entrée élevée risque de réserver ces sites aux plus riches, alors que le patrimoine appartient à tout le monde. C'est pourquoi je suis plutôt favorable à une réservation gratuite ou à un nombre maximum de visiteurs par jour, plutôt qu'à un prix dissuasif. On pourrait aussi mieux faire connaître des sites moins célèbres, tout aussi beaux, pour mieux répartir les visiteurs.\n\nEn conclusion, limiter le tourisme, ce n'est pas fermer la porte aux visiteurs : c'est leur permettre de découvrir un lieu dans de bonnes conditions, tout en respectant ceux qui y vivent. La vraie question n'est donc plus de savoir s'il faut limiter le tourisme, mais comment le limiter sans exclure personne.",
+          "checklist": [
+            "I stated the problem raised by the document in my own words",
+            "I announced a plan and followed it (introduction, two or three parts, conclusion)",
+            "I gave a clear point of view, with arguments and concrete examples",
+            "I took the opposing view into account and answered it",
+            "I linked my ideas with connectors (premièrement, cela dit, c'est pourquoi, en conclusion)",
+            "In the discussion, I defended my view, rephrased and gave nuance when challenged"
+          ]
+        }
+      ]
+    }
+  ]
+}

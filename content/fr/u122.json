@@ -2111,32 +2111,32 @@
           ],
           "questions": [
             {
-              "q": "Which of these is NOT one of the four natural rights listed in Article 2?",
+              "q": "Lequel de ces droits ne fait PAS partie des quatre droits naturels énumérés à l'article 2 ?",
               "options": [
-                "Equality",
-                "Property",
-                "Security",
-                "Resistance to oppression"
+                "L'égalité",
+                "La propriété",
+                "La sûreté",
+                "La résistance à l'oppression"
               ],
-              "answer": "Equality"
+              "answer": "L'égalité"
             },
             {
-              "q": "Where does Article 3 place the principle of sovereignty?",
+              "q": "Où l'article 3 place-t-il le principe de toute souveraineté ?",
               "options": [
-                "In the Nation",
-                "In the King",
-                "In each individual"
+                "Dans la Nation",
+                "Dans le roi",
+                "Dans chaque individu"
               ],
-              "answer": "In the Nation"
+              "answer": "Dans la Nation"
             },
             {
-              "q": "According to Article 4, what limits each person's freedom?",
+              "q": "Selon l'article 4, qu'est-ce qui limite la liberté de chacun ?",
               "options": [
-                "Other people's enjoyment of the same rights, as set by law",
-                "The will of the government",
-                "Nothing at all"
+                "La jouissance des mêmes droits par les autres, dans les bornes fixées par la loi",
+                "La volonté du gouvernement",
+                "Rien du tout"
               ],
-              "answer": "Other people's enjoyment of the same rights, as set by law"
+              "answer": "La jouissance des mêmes droits par les autres, dans les bornes fixées par la loi"
             }
           ]
         },
@@ -2190,35 +2190,50 @@
           ],
           "questions": [
             {
-              "q": "What did Olympe de Gouges publish in 1791?",
+              "q": "Qu'a publié Olympe de Gouges en 1791 ?",
               "options": [
-                "A declaration of the rights of woman and of the female citizen",
-                "A new constitution",
-                "A law abolishing slavery"
+                "Une déclaration des droits de la femme et de la citoyenne",
+                "Une nouvelle constitution",
+                "Une loi abolissant l'esclavage"
               ],
-              "answer": "A declaration of the rights of woman and of the female citizen"
+              "answer": "Une déclaration des droits de la femme et de la citoyenne"
             },
             {
-              "q": "When was slavery finally abolished in the French colonies?",
+              "q": "Quand l'esclavage a-t-il été définitivement aboli dans les colonies françaises ?",
               "options": [
-                "1848",
-                "1794",
-                "1802"
+                "En 1848",
+                "En 1794",
+                "En 1802"
               ],
-              "answer": "1848"
+              "answer": "En 1848"
             },
             {
-              "q": "Is the Declaration still legally relevant today?",
+              "q": "La Déclaration a-t-elle encore une portée juridique aujourd'hui ?",
               "options": [
-                "Yes, the Constitutional Council refers to it when ruling on laws",
-                "No, it was replaced in 1958",
-                "Only in museums"
+                "Oui, le Conseil constitutionnel s'y réfère pour juger les lois",
+                "Non, elle a été remplacée en 1958",
+                "Seulement dans les musées"
               ],
-              "answer": "Yes, the Constitutional Council refers to it when ruling on laws"
+              "answer": "Oui, le Conseil constitutionnel s'y réfère pour juger les lois"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u122-l5-wr1",
+        "prompt": "Rapport (300 à 350 mots). Après plusieurs dégradations sur la place du marché, le maire de Vallonsec envisage d'installer des caméras de vidéoprotection. Membre de la commission municipale « Sécurité et libertés », vous rédigez un rapport destiné au conseil municipal : rappelez le cadre juridique, pesez les avantages et les risques au regard des libertés fondamentales, puis formulez des recommandations.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "Rapport de la commission « Sécurité et libertés »\nObjet : projet de vidéoprotection sur la place du marché\n\n1. Le contexte\n\nDepuis le printemps, la place du marché a connu une dizaine de dégradations : vitrines brisées, mobilier urbain endommagé, tags sur la fontaine. Pour y remédier, le maire propose d'installer six caméras. La commission a été chargée d'examiner ce projet.\n\n2. Le cadre juridique\n\nLa vidéoprotection de la voie publique est strictement encadrée. Toute installation doit être autorisée par le préfet, après avis d'une commission départementale. Les habitants doivent être informés par des panneaux, et les images ne peuvent être conservées plus de trente jours, sauf enquête judiciaire. Surtout, le dispositif doit respecter le principe de proportionnalité : l'atteinte à la vie privée doit être justifiée par un risque réel et limitée à ce qui est nécessaire.\n\n3. Les avantages attendus\n\nLes caméras peuvent dissuader certains auteurs de dégradations et faciliter les enquêtes. Elles répondent également à une inquiétude exprimée par les commerçants lors de la dernière réunion publique.\n\n4. Les limites et les risques\n\nL'efficacité de la vidéoprotection fait toutefois l'objet de débats : selon plusieurs études, elle aide davantage à élucider les faits qu'à les prévenir. Son coût, installation et maintenance comprises, n'est pas négligeable pour une commune de notre taille. Enfin, une surveillance permanente d'un lieu de rencontre et de manifestation peut porter atteinte à la liberté d'aller et venir sans être observé.\n\n5. Les recommandations\n\nLa commission ne s'oppose pas au projet, mais recommande :\n– de limiter le nombre de caméras aux points les plus exposés et d'exclure toute vue sur les fenêtres des habitations ;\n– de désigner un élu référent chargé de contrôler l'accès aux images ;\n– de renforcer en parallèle l'éclairage et la présence de médiateurs le soir ;\n– de dresser un bilan public au bout d'un an, afin de décider du maintien ou du retrait du dispositif.\n\nAinsi encadrée, la vidéoprotection pourrait concilier la sécurité de tous et le respect des libertés de chacun.",
+        "checklist": [
+          "J'ai respecté le genre du rapport : destinataire, objet, parties titrées, recommandations.",
+          "J'ai rappelé le cadre juridique avec exactitude (autorisation, information, durée, proportionnalité).",
+          "J'ai pesé les avantages et les risques de façon équilibrée et argumentée.",
+          "Mes recommandations sont précises et découlent de l'analyse.",
+          "Mon style est clair, neutre et rigoureux, avec le lexique juridique adapté.",
+          "Mon rapport compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

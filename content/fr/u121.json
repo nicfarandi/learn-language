@@ -813,7 +813,7 @@
             },
             {
               "label": "Japon",
-              "value": 4.0
+              "value": 4
             },
             {
               "label": "Inde",
@@ -2093,44 +2093,59 @@
           ],
           "questions": [
             {
-              "q": "Why is the knife-maker bringing workshops back?",
+              "q": "Pourquoi le coutelier rapatrie-t-il des ateliers ?",
               "options": [
-                "Higher wages in Asia, dearer transport and customers wanting short lead times",
-                "Nostalgia for the old days",
-                "A new law forbids imports"
+                "Les salaires ont augmenté en Asie, le transport coûte plus cher et les clients veulent des délais courts",
+                "Par nostalgie du bon vieux temps",
+                "Une nouvelle loi interdit les importations"
               ],
-              "answer": "Higher wages in Asia, dearer transport and customers wanting short lead times"
+              "answer": "Les salaires ont augmenté en Asie, le transport coûte plus cher et les clients veulent des délais courts"
             },
             {
-              "q": "Whom does the editorial criticise?",
+              "q": "Qui l'éditorial critique-t-il ?",
               "options": [
-                "Both those who want to close borders and those who want total free trade",
-                "Only the supporters of free trade",
-                "Only the town hall"
+                "À la fois ceux qui veulent fermer les frontières et ceux qui veulent le libre-échange intégral",
+                "Seulement les partisans du libre-échange",
+                "Seulement la mairie"
               ],
-              "answer": "Both those who want to close borders and those who want total free trade"
+              "answer": "À la fois ceux qui veulent fermer les frontières et ceux qui veulent le libre-échange intégral"
             },
             {
-              "q": "Why does the editorial curb the enthusiasm?",
+              "q": "Pourquoi l'éditorial tempère-t-il l'enthousiasme ?",
               "options": [
-                "The forty new jobs will not replace the two hundred that were lost",
-                "The firm is leaving again next year",
-                "The jobs are only temporary"
+                "Les quarante nouveaux emplois ne remplaceront pas les deux cents qui ont été perdus",
+                "L'entreprise repart l'an prochain",
+                "Les emplois ne sont que temporaires"
               ],
-              "answer": "The forty new jobs will not replace the two hundred that were lost"
+              "answer": "Les quarante nouveaux emplois ne remplaceront pas les deux cents qui ont été perdus"
             },
             {
-              "q": "What does the editorial call for?",
+              "q": "Qu'appelle de ses vœux l'éditorial ?",
               "options": [
-                "Patient work: diversifying supplies, keeping key skills, training young people",
-                "Producing everything in France",
-                "Removing all tariffs"
+                "Un travail patient : diversifier les approvisionnements, garder les savoir-faire clés, former les jeunes",
+                "Tout produire en France",
+                "Supprimer tous les droits de douane"
               ],
-              "answer": "Patient work: diversifying supplies, keeping key skills, training young people"
+              "answer": "Un travail patient : diversifier les approvisionnements, garder les savoir-faire clés, former les jeunes"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u121-l5-wr1",
+        "prompt": "Éditorial (300 à 350 mots). Le gouvernement envisage de réformer les droits de succession, et le sujet enflamme les conversations, jusqu'au comptoir de la boulangerie. Pour un hebdomadaire national, vous rédigez un éditorial qui prend nettement position, à la manière de « Ni naïveté ni repli » (leçon 5) : un titre, une accroche, des arguments étayés, la réfutation des positions adverses et une chute.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "L'héritage, angle mort de la méritocratie\n\nLe mot suffit à faire monter la température. Évoquez les droits de succession, et vous verrez votre interlocuteur s'insurger : on voudrait taxer la maison de grand-mère, la petite épargne d'une vie de travail ! Osons pourtant le dire sans ambages : ce débat mérite mieux que des anathèmes.\n\nConvenons d'abord d'un fait. Selon de nombreux économistes, la part du patrimoine reçu en héritage dans la fortune des ménages n'a cessé de progresser depuis les années 1970. Autrement dit, pour devenir propriétaire, mieux vaut aujourd'hui avoir des parents aisés que travailler dur. J'en veux pour preuve la situation des jeunes actifs, qui consacrent une part croissante de leurs revenus à se loger, quand d'autres reçoivent un appartement en cadeau. L'ascenseur social, dans ces conditions, ressemble fort à un escalier réservé à quelques-uns.\n\nLes défenseurs du statu quo invoquent la liberté de transmettre et la peur du déclassement des classes moyennes. On aurait tort de balayer ces inquiétudes. Mais elles reposent largement sur un malentendu : en ligne directe, chaque parent peut déjà transmettre cent mille euros à chacun de ses enfants sans payer le moindre impôt. La maison de grand-mère n'est donc pas la cible. Ce sont les très grands patrimoines, qui échappent souvent à l'impôt grâce à des montages savants, qui posent problème.\n\nÀ l'inverse, ceux qui voient dans une hausse générale des droits la panacée contre les inégalités se bercent d'illusions. Une réforme mal conçue, truffée d'exceptions, deviendrait vite une usine à gaz, et les plus fortunés trouveraient de nouvelles parades.\n\nLa voie raisonnable est connue : alléger la fiscalité des héritages modestes, supprimer les niches qui profitent aux plus grandes fortunes et consacrer les recettes à la formation des jeunes. Rien de révolutionnaire : simplement la cohérence d'un pays qui se réclame du mérite.\n\nCar une société qui célèbre l'effort tout en laissant la naissance décider de tout finit par ne plus croire en ses propres promesses. Gageons que nos dirigeants auront le courage de regarder la question en face.",
+        "checklist": [
+          "J'ai respecté le genre de l'éditorial : titre, accroche, position nette, chute.",
+          "J'ai étayé mes arguments par des faits exacts, en signalant leur source.",
+          "J'ai réfuté les positions adverses des deux côtés, sans caricature.",
+          "J'ai fait des propositions concrètes et cohérentes.",
+          "J'ai utilisé les tournures de l'éditorialiste (osons le dire, convenons que, j'en veux pour preuve, gageons que).",
+          "Mon éditorial compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

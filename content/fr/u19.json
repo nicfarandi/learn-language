@@ -1998,7 +1998,21 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u19-l6-wr1",
+        "prompt": "Your friend Léa wants to know what you do on Saturdays. Write her an email of 60 to 80 words: say where you go in the morning, what you choose and buy at the market, and what you do in your garden. Use the present tense, with -ir and -re verbs such as choisir, finir, attendre and vendre.",
+        "minWords": 60,
+        "maxWords": 80,
+        "model": "Salut Léa,\nLe samedi matin, je vais au marché. J'attends mon amie Capucine devant la boulangerie, puis nous choisissons des fruits et des légumes. Le marchand vend des pêches et des courgettes bon marché. Je connais bien les marchands, et je sais où trouver la meilleure farine. L'après-midi, je finis la semaine dans mon jardin : je plante des tulipes, je cueille des roses et j'entends les abeilles. Tu viens samedi ?\nBises,\nAlex",
+        "checklist": [
+          "I wrote 60 to 80 words and answered every part of the task.",
+          "I greeted Léa and signed off (Salut…, Bises).",
+          "I used -ir and -re verbs in the present (nous choisissons, j'attends).",
+          "I linked my ideas with et, puis and mais.",
+          "I checked my accents and the endings of my verbs."
+        ]
+      }
     }
   ]
 }

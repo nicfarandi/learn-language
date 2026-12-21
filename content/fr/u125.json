@@ -2056,31 +2056,31 @@
           ],
           "questions": [
             {
-              "q": "What has happened to the rose by evening?",
+              "q": "Qu'est-il arrivé à la rose le soir venu ?",
               "options": [
-                "It has lost its beauty",
-                "It has opened",
-                "Someone has picked it"
+                "Elle a perdu sa beauté",
+                "Elle s'est ouverte",
+                "Quelqu'un l'a cueillie"
               ],
-              "answer": "It has lost its beauty"
+              "answer": "Elle a perdu sa beauté"
             },
             {
-              "q": "Why does the poet call Nature a marâtre (cruel stepmother)?",
+              "q": "Pourquoi le poète traite-t-il la Nature de « marâtre » ?",
               "options": [
-                "Because such a flower lasts only one day",
-                "Because it is winter",
-                "Because the rose has thorns"
+                "Parce qu'une telle fleur ne dure qu'un jour",
+                "Parce que c'est l'hiver",
+                "Parce que la rose a des épines"
               ],
-              "answer": "Because such a flower lasts only one day"
+              "answer": "Parce qu'une telle fleur ne dure qu'un jour"
             },
             {
-              "q": "What does the poet advise the young woman to do?",
+              "q": "Que conseille le poète à la jeune femme ?",
               "options": [
-                "Make the most of her youth",
-                "Plant roses",
-                "Stay indoors in the evening"
+                "Profiter de sa jeunesse",
+                "Planter des roses",
+                "Rester chez elle le soir"
               ],
-              "answer": "Make the most of her youth"
+              "answer": "Profiter de sa jeunesse"
             }
           ]
         },
@@ -2126,34 +2126,34 @@
           ],
           "questions": [
             {
-              "q": "When was the poem published?",
+              "q": "Quand le poème a-t-il été publié ?",
               "options": [
-                "1553",
-                "1578",
-                "1649"
+                "En 1553",
+                "En 1578",
+                "En 1649"
               ],
-              "answer": "1553"
+              "answer": "En 1553"
             },
             {
-              "q": "What does carpe diem mean?",
+              "q": "Que signifie « carpe diem » ?",
               "options": [
-                "Pluck the day, make the most of the present",
-                "Remember death",
-                "Love conquers all"
+                "Cueille le jour : profite du moment présent",
+                "Souviens-toi que tu vas mourir",
+                "L'amour triomphe de tout"
               ],
-              "answer": "Pluck the day, make the most of the present"
+              "answer": "Cueille le jour : profite du moment présent"
             },
             {
-              "q": "What did the Pléiade want?",
+              "q": "Que voulait la Pléiade ?",
               "options": [
-                "To give French the dignity of Latin and Greek",
-                "To write only in Latin",
-                "To reform French spelling"
+                "Donner au français la dignité du latin et du grec",
+                "N'écrire qu'en latin",
+                "Réformer l'orthographe du français"
               ],
-              "answer": "To give French the dignity of Latin and Greek"
+              "answer": "Donner au français la dignité du latin et du grec"
             },
             {
-              "q": "Which later line by Ronsard became famous?",
+              "q": "Quel vers plus tardif de Ronsard est devenu célèbre ?",
               "options": [
                 "Cueillez dès aujourd'hui les roses de la vie",
                 "Heureux qui, comme Ulysse, a fait un beau voyage",
@@ -2163,7 +2163,22 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u125-l5-wr1",
+        "prompt": "Discours (300 à 350 mots). Le lycée de Vallonsec organise la cérémonie de remise des diplômes du baccalauréat. Vous êtes chargé(e) du discours d'adieu aux élèves. Construisez-le autour du carpe diem de Ronsard et faites-y entrer, avec naturel et sans en abuser, quelques proverbes, expressions figées et allusions culturelles de l'unité.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "Chers bacheliers, chères bachelières, chers parents, chers collègues,\n\nIl y a trois ans, vous franchissiez pour la première fois la porte de ce lycée. Certains d'entre vous se perdaient dans les couloirs, et il aurait fallu le fil d'Ariane pour les conduire jusqu'au laboratoire de chimie. Ce soir, vous voici diplômés. Permettez-moi de vous en féliciter, vous qui avez travaillé, et vos parents, qui ont parfois accompli un véritable travail d'Hercule pour vous tirer du lit le lundi matin.\n\nJe voudrais vous laisser, en guise d'adieu, un poème que beaucoup d'entre vous ont étudié en seconde. « Mignonne, allons voir si la rose… » Vous vous en souvenez : Ronsard emmène une jeune femme voir une rose éclose le matin, et la trouve fanée le soir. Sa leçon tient en un vers, qu'il écrira plus tard : « Cueillez dès aujourd'hui les roses de la vie. »\n\nOn a souvent fait de ce carpe diem une invitation à l'insouciance. Il faut que jeunesse se passe, dit le proverbe, et je ne vous reprocherai pas de profiter de cet été. Mais Ronsard ne dit pas seulement : amusez-vous. Il dit : ne remettez pas à demain ce qui compte. Ne renvoyez pas aux calendes grecques le voyage dont vous rêvez, la langue que vous voulez apprendre, la vocation que vous n'osez pas avouer.\n\nVous allez faire des choix, et certains vous paraîtront cornéliens. Vous entendrez le chant des sirènes : celui de la facilité, ou celui des sentiers tout tracés. La fortune sourit aux audacieux, dit-on ; je crois surtout qu'elle sourit à ceux qui persévèrent. Et souvenez-vous que qui veut voyager loin ménage sa monture : la vie n'est pas un sprint.\n\nVous partirez bientôt, pour Lyon, pour Paris ou pour plus loin encore. Nul n'est prophète en son pays, mais n'oubliez pas pour autant d'où vous venez. Les portes de ce lycée vous resteront ouvertes.\n\nAlors, chers anciens élèves, cueillez les roses de la vie. Toutes, y compris celles qui piquent. Bonne route à tous !",
+        "checklist": [
+          "J'ai respecté le genre du discours : adresse au public, développement, adieu chaleureux.",
+          "J'ai construit le discours autour d'une référence centrale citée avec exactitude.",
+          "J'ai intégré proverbes, expressions et allusions avec naturel, sans les accumuler.",
+          "J'ai trouvé un ton juste : solennel, affectueux, avec une pointe d'humour.",
+          "Mon discours progresse clairement jusqu'à une chute marquante.",
+          "Mon discours compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

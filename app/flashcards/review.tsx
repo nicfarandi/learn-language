@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { phonetic } from '../../src/content/phonetics';
 import { placeOf } from '../../src/content/places';
@@ -17,6 +17,7 @@ import { recordAnswer, undoAnswer, type UndoToken } from '../../src/services/fla
 import { buildQueue, daysLate, filterDeck, isNew, requeue, type Card, type CardRow } from '../../src/utils/flashcards';
 import { levelName, levelOf, nextLabel, schedule, type Rating } from '../../src/utils/srs';
 import { dayKey } from '../../src/utils/streak';
+import { SHORT_SESSION } from '../../src/utils/review';
 import { cardShadow, fonts, radius, spacing, sz, touchTarget, typography, usePalette, useStyles, type Palette } from '../../src/theme';
 
 type Item = { card: Card; frenchFirst: boolean };
@@ -31,11 +32,13 @@ const RATINGS: { rating: Rating; label: string }[] = [
 
 const KIND_LABEL: Record<Card['kind'], string> = { word: '', own: ' · your card', rule: ' · grammar', sentence: ' · sentence' };
 
-async function loadSession(): Promise<Session> {
+/** `quick` ("Short on time?" on Today): only the first few due cards, no new ones. */
+async function loadSession(quick: boolean): Promise<Session> {
   const { deck, states, prefs, newLeft } = await loadDeck();
   const chosen = filterDeck(deck, prefs.deck);
   const cards = chosen.length > 0 ? chosen : deck;
-  const queue = buildQueue(cards, states, dayKey(new Date()), newLeft).map((card) => ({
+  const all = buildQueue(cards, states, dayKey(new Date()), quick ? 0 : newLeft);
+  const queue = (quick ? all.slice(0, SHORT_SESSION.cards) : all).map((card) => ({
     card,
     // A rule card always shows its gap first; the others follow the "Show first" setting.
     frenchFirst: card.kind === 'rule' || prefs.front === 'fr' || (prefs.front === 'mix' && Math.random() < 0.5),
@@ -55,10 +58,11 @@ export default function Review() {
   const [flipped, setFlipped] = useState(false);
   const [busy, setBusy] = useState(false);
   const [saveError, setSaveError] = useState<string | null>(null);
+  const quick = useLocalSearchParams<{ quick?: string }>().quick === '1';
 
   useEffect(() => {
-    loadSession().then(setSession, (e: unknown) => setError(e instanceof Error ? e.message : String(e)));
-  }, []);
+    loadSession(quick).then(setSession, (e: unknown) => setError(e instanceof Error ? e.message : String(e)));
+  }, [quick]);
 
   if (error) {
     return (
@@ -113,12 +117,15 @@ export default function Review() {
         {history.length > 0 && top}
         <View style={[s.flex, s.center]}>
           <Character who="minou" mood="happy" size={sz(150)} />
-          <Text style={s.big} accessibilityRole="header">{queue.length === 0 ? 'Nothing due right now' : 'All done for today'}</Text>
+          <Text style={s.big} accessibilityRole="header">{queue.length === 0 ? 'Nothing due right now' : quick ? 'Cards done' : 'All done for today'}</Text>
           {queue.length > 0 && (
-            <Text style={s.muted}>{session.right} remembered · {session.again} to practise again. See you tomorrow!</Text>
+            <Text style={s.muted}>{session.right} remembered · {session.again} to practise again.{quick ? '' : ' See you tomorrow!'}</Text>
           )}
           {saveError && <Text style={s.error} accessibilityLiveRegion="polite">Could not undo: {saveError}</Text>}
-          <Button label="Back" onPress={() => router.back()} />
+          {quick && (
+            <Button label={`Now a ${SHORT_SESSION.warmUp}-question warm-up`} onPress={() => router.replace(`/warmup?size=${SHORT_SESSION.warmUp}`)} />
+          )}
+          <Button label="Back" kind={quick ? 'ghost' : 'primary'} onPress={() => router.back()} />
         </View>
       </SafeAreaView>
     );

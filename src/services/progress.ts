@@ -38,7 +38,8 @@ export async function saveLessonResult(
          completed_at = excluded.completed_at`,
       lessonId, score, score, total, at,
     );
-    await db.runAsync('DELETE FROM mistakes WHERE lesson_id = ?', lessonId);
+    // Missed reading questions are kept: they are saved by the reading, and leave only once answered right.
+    await db.runAsync("DELETE FROM mistakes WHERE lesson_id = ? AND kind != 'question'", lessonId);
     for (const m of mistakes) {
       await db.runAsync(
         'INSERT INTO mistakes (lesson_id, item_id, kind, made_at) VALUES (?, ?, ?, ?)',

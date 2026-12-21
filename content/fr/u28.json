@@ -1712,7 +1712,21 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u28-l6-wr1",
+        "prompt": "Your friend Hugo can't choose between living in town and in the countryside. Write him a message of 60 to 80 words comparing the two: the rent, the air, transport and daily life. Use plus, moins, aussi… que, meilleur, mieux and le plus.",
+        "minWords": 60,
+        "maxWords": 80,
+        "model": "Salut Hugo,\nTu hésites entre la ville et la campagne ? Moi, j'habite à la campagne maintenant. La vie y est plus calme et moins chère qu'en ville : le loyer est moins élevé et l'air est meilleur. Mais les transports sont plus lents et le supermarché est loin. Le soir, c'est aussi animé qu'en ville quand il y a une fête au village ! Pour moi, c'est l'endroit le plus tranquille de la région, et je dors mieux. Viens me voir !\nAlex",
+        "checklist": [
+          "I wrote 60 to 80 words and compared the two places.",
+          "I used plus, moins and aussi… que.",
+          "I used meilleur or mieux correctly (l'air est meilleur, je dors mieux).",
+          "I used le plus or le moins (l'endroit le plus tranquille).",
+          "I gave my own opinion and greeted Hugo."
+        ]
+      }
     }
   ]
 }

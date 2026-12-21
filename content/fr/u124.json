@@ -2251,44 +2251,59 @@
           ],
           "questions": [
             {
-              "q": "Why does Hugo turn down the ficelle?",
+              "q": "Pourquoi Hugo refuse-t-il la ficelle ?",
               "options": [
-                "He takes it as a trick: 'les ficelles du métier'",
-                "It's too expensive",
-                "It's burnt"
+                "Il y voit une ruse : « les ficelles du métier »",
+                "Elle est trop chère",
+                "Elle est brûlée"
               ],
-              "answer": "He takes it as a trick: 'les ficelles du métier'"
+              "answer": "Il y voit une ruse : « les ficelles du métier »"
             },
             {
-              "q": "How does Hugo react to the word bâtard?",
+              "q": "Comment Hugo réagit-il au mot « bâtard » ?",
               "options": [
-                "As if it were an insult",
-                "He orders two",
-                "He asks what it is"
+                "Comme s'il s'agissait d'une insulte",
+                "Il en commande deux",
+                "Il demande ce que c'est"
               ],
-              "answer": "As if it were an insult"
+              "answer": "Comme s'il s'agissait d'une insulte"
             },
             {
-              "q": "Who gets the last chocolatine?",
+              "q": "Qui obtient la dernière chocolatine ?",
               "options": [
-                "Madame Lebrun",
+                "Mme Lebrun",
                 "Hugo",
                 "Basile"
               ],
-              "answer": "Madame Lebrun"
+              "answer": "Mme Lebrun"
             },
             {
-              "q": "What is the final punchline based on?",
+              "q": "Sur quoi repose la chute finale ?",
               "options": [
-                "Boule as a loaf and in perdre la boule",
-                "The word flûte",
-                "The crown in the window"
+                "Sur « boule », à la fois pain et mot de l'expression « perdre la boule »",
+                "Sur le mot « flûte »",
+                "Sur la couronne en vitrine"
               ],
-              "answer": "Boule as a loaf and in perdre la boule"
+              "answer": "Sur « boule », à la fois pain et mot de l'expression « perdre la boule »"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u124-l5-wr1",
+        "prompt": "Critique (300 à 350 mots). L'humoriste (imaginaire) Lucie Garrigue a présenté son seul-en-scène « Mot à mot » à la salle des fêtes de Vallonsec : un spectacle entièrement fondé sur les jeux de mots. Rédigez pour L'Écho une critique argumentée et nuancée, qui analyse les ressorts comiques du spectacle (calembours, quiproquos, satire, comique de gestes…) et dit à vos lecteurs s'il vaut le déplacement.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "Lucie Garrigue, l'art de jouer avec les mots… et avec nous\n\nFaire rire pendant une heure et demie avec des calembours relève du numéro d'équilibriste. Le jeu de mots est l'humour le plus facile qui soit, et le plus vite épuisé. Samedi soir, à la salle des fêtes, Lucie Garrigue a pourtant tenu la distance, ou presque, devant un public d'abord poli, puis franchement hilare.\n\nLe principe de « Mot à mot » est simple : l'humoriste incarne une correctrice de dictionnaire qui, à force de traquer les sens cachés, ne parvient plus à prendre une phrase au premier degré. Chaque mot devient un piège. Quand son patron lui demande de « faire le point », elle sort une règle et un crayon ; quand on l'invite à « tourner la page », elle s'acharne sur son agenda. Le procédé pourrait lasser ; il est relancé avec intelligence par un comique de gestes très précis, hérité du burlesque.\n\nLe meilleur du spectacle tient pourtant moins aux calembours qu'à la satire. Dans un sketch irrésistible, Lucie Garrigue imite un conseiller en communication qui transforme chaque mauvaise nouvelle en euphémisme : les licenciements deviennent un « plan de mobilité » et la panne générale un « temps de pause numérique ». La salle, pliée en deux, rit aussi un peu jaune : la charge fait mouche parce qu'elle est à peine exagérée.\n\nTout n'est pas de la même veine. Quelques jeux de mots franchement tirés par les cheveux tombent à plat, et la dernière demi-heure s'étire. Le sketch sur les noms de pains, en particulier, ressemble trop à ce que l'on entend chaque matin dans les boulangeries pour surprendre vraiment.\n\nMais l'artiste a un atout rare : elle ne se moque jamais de son public, elle le fait complice. Sa diction impeccable, son flegme de pince-sans-rire et quelques moments d'autodérision bien placés lui valent deux rappels mérités.\n\nAu total, un spectacle inégal mais réjouissant, qui rappelle que la langue française est un formidable terrain de jeu. Si vous êtes bon public et que les calembours ne vous font pas fuir, courez-y : vous en ressortirez avec quelques mots de plus… et le sourire aux lèvres.",
+        "checklist": [
+          "J'ai respecté le genre de la critique : présentation, analyse des ressorts, jugement, conseil.",
+          "J'ai analysé les procédés comiques avec un vocabulaire précis (calembour, burlesque, satire, euphémisme).",
+          "Mes éloges et mes réserves s'appuient sur des moments précis du spectacle.",
+          "Mon jugement final est nuancé et argumenté.",
+          "Mon style est vivant et adapté aux lecteurs d'un journal, avec une pointe d'humour.",
+          "Ma critique compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

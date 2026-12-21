@@ -2147,40 +2147,40 @@
           ],
           "questions": [
             {
-              "q": "What does the repeated phrase \"Il y a un an\" set up?",
+              "q": "Qu'installe la reprise de « Il y a un an » ?",
               "options": [
-                "A contrast between the past and today",
-                "A list of the garden's rules",
-                "A joke about the weather"
+                "Un contraste entre le passé et aujourd'hui",
+                "Une liste des règles du jardin",
+                "Une plaisanterie sur la météo"
               ],
-              "answer": "A contrast between the past and today"
+              "answer": "Un contraste entre le passé et aujourd'hui"
             },
             {
-              "q": "Where did the twelve thousand euros come from?",
+              "q": "D'où venaient les douze mille euros ?",
               "options": [
-                "Half from the town, the rest from residents' donations",
-                "All from the town",
-                "From selling the tomatoes"
+                "Pour moitié de la commune, le reste des dons des habitants",
+                "Entièrement de la commune",
+                "De la vente des tomates"
               ],
-              "answer": "Half from the town, the rest from residents' donations"
+              "answer": "Pour moitié de la commune, le reste des dons des habitants"
             },
             {
-              "q": "Why does Capucine mention Mme Garnier?",
+              "q": "Pourquoi Capucine évoque-t-elle Mme Garnier ?",
               "options": [
-                "To move the audience with a human example",
-                "To thank her for the money",
-                "To announce that she is leaving"
+                "Pour émouvoir l'auditoire avec un exemple humain",
+                "Pour la remercier de son argent",
+                "Pour annoncer son départ"
               ],
-              "answer": "To move the audience with a human example"
+              "answer": "Pour émouvoir l'auditoire avec un exemple humain"
             },
             {
-              "q": "What does the garden stand for in Capucine's extended metaphor?",
+              "q": "Dans la métaphore filée de Capucine, que représente le jardin ?",
               "options": [
-                "The bonds between neighbours",
-                "The town's budget",
-                "The children's school"
+                "Les liens entre voisins",
+                "Le budget de la commune",
+                "L'école des enfants"
               ],
-              "answer": "The bonds between neighbours"
+              "answer": "Les liens entre voisins"
             }
           ]
         },
@@ -2222,35 +2222,50 @@
           ],
           "questions": [
             {
-              "q": "Which genre does Capucine's speech belong to, according to the analysis?",
+              "q": "Selon l'analyse, à quel genre appartient le discours de Capucine ?",
               "options": [
-                "Epideictic: it praises the garden and its creators",
-                "Judicial: it accuses the town",
-                "Deliberative: it asks for a vote"
+                "Épidictique : il fait l'éloge du jardin et de ses créateurs",
+                "Judiciaire : il accuse la commune",
+                "Délibératif : il demande un vote"
               ],
-              "answer": "Epideictic: it praises the garden and its creators"
+              "answer": "Épidictique : il fait l'éloge du jardin et de ses créateurs"
             },
             {
-              "q": "What builds Capucine's ethos?",
+              "q": "Qu'est-ce qui construit l'ethos de Capucine ?",
               "options": [
-                "She presents herself as a neighbour who worked like the others",
-                "She quotes Aristotle",
-                "She gives the budget in detail"
+                "Elle se présente comme une voisine qui a travaillé comme les autres",
+                "Elle cite Aristote",
+                "Elle détaille le budget"
               ],
-              "answer": "She presents herself as a neighbour who worked like the others"
+              "answer": "Elle se présente comme une voisine qui a travaillé comme les autres"
             },
             {
-              "q": "Which figure gives the speech its most memorable phrase?",
+              "q": "Quelle figure donne au discours sa formule la plus marquante ?",
               "options": [
-                "The chiasmus about cultivating the land",
-                "The list of plots",
-                "The greeting to the mayor"
+                "Le chiasme sur la terre que l'on cultive",
+                "L'énumération des parcelles",
+                "Le salut adressé au maire"
               ],
-              "answer": "The chiasmus about cultivating the land"
+              "answer": "Le chiasme sur la terre que l'on cultive"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u114-l5-wr1",
+        "prompt": "Discours (300 à 350 mots). Martine Lebrun, l'entraîneuse de l'équipe féminine de l'US Vallonsec, prend sa retraite après quinze ans sur le banc et un titre de championne régionale (unité 95). Vous êtes la capitaine de l'équipe : vous prononcez son éloge lors de la fête du club. Comme Capucine (leçon 5), employez avec mesure les figures de style : anaphore, antithèse, chiasme, métaphore filée, rythme ternaire, question oratoire.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "Monsieur le Maire, chers parents, chères coéquipières, chère Martine,\n\nOn m'a demandé de parler au nom de l'équipe. J'ai accepté, en sachant que ce serait l'exercice le plus difficile de la saison : comment résumer quinze ans en quelques minutes ?\n\nQuinze ans, c'est quinze rentrées sur un terrain boueux. Quinze ans, ce sont des centaines d'entraînements sous la pluie, dans le froid, à la lumière de deux projecteurs dont l'un clignotait toujours. Quinze ans, enfin, ce sont des dizaines de petites filles qui sont arrivées en baskets et qui sont reparties joueuses.\n\nQuand Martine a pris l'équipe, nous étions onze, parfois neuf. On nous prêtait le terrain le dimanche soir, quand les garçons avaient fini. On nous regardait jouer avec un sourire poli. Aujourd'hui, les tribunes sont pleines et les matchs se jouent à guichets fermés. Que s'est-il passé entre les deux ? Un titre, bien sûr. Mais surtout une femme.\n\nMartine n'a jamais été la plus bruyante au bord du terrain. Elle ne criait pas, elle expliquait. Elle ne punissait pas, elle faisait confiance. Elle ne nous promettait pas la victoire ; elle nous apprenait à la mériter. Cette saison, quand j'étais blessée et que nous perdions match après match, c'est elle qui répétait : « On garde la tête froide et le cœur chaud. »\n\nMartine, tu as été pour nous une jardinière patiente. Tu as semé, saison après saison, sans savoir si quelque chose pousserait. Tu as arrosé les jeunes pousses, taillé ce qui dépassait, protégé du gel ce qui était fragile. Et cette année, la récolte est arrivée.\n\nOn dit qu'une entraîneuse forme des joueuses. Je crois surtout que ce sont les joueuses qu'elle a formées qui disent qui elle est. Tu nous as appris le football ; le football nous a appris à te connaître.\n\nAlors, chère Martine, profite de cette retraite que tu as tant méritée. Mais ne t'éloigne pas trop : il y aura toujours une place pour toi au bord du terrain, au premier rang de la tribune, et dans le cœur de chacune d'entre nous.\n\nMesdames et messieurs, levons nos verres : à Martine !",
+        "checklist": [
+          "J'ai respecté le genre du discours d'éloge : adresse au public, éloge, appel final.",
+          "J'ai adapté le ton à la situation : chaleureux, sincère, sans emphase excessive.",
+          "J'ai employé plusieurs figures de style (anaphore, antithèse, chiasme, métaphore filée, rythme ternaire).",
+          "J'ai appuyé l'éloge sur des souvenirs et des faits précis (pathos et logos).",
+          "Mon discours est construit avec une progression claire et une péroraison marquante.",
+          "Mon discours compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

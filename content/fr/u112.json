@@ -932,31 +932,31 @@
           ],
           "questions": [
             {
-              "q": "What does Hugo say about the length of the article?",
+              "q": "Que dit Hugo de la longueur de l'article ?",
               "options": [
-                "It's a touch long",
-                "It's too short",
-                "It's the perfect length"
+                "Il est un rien long",
+                "Il est trop court",
+                "Il a la longueur idéale"
               ],
-              "answer": "It's a touch long"
+              "answer": "Il est un rien long"
             },
             {
-              "q": "What does Plume refuse to do?",
+              "q": "Que refuse de faire Plume ?",
               "options": [
-                "Water her article down",
-                "Check her figures",
-                "Rewrite the ending"
+                "Édulcorer son article",
+                "Vérifier ses chiffres",
+                "Réécrire la fin"
               ],
-              "answer": "Water her article down"
+              "answer": "Édulcorer son article"
             },
             {
-              "q": "What is Plume's real opinion of the car park?",
+              "q": "Que pense vraiment Plume du parking ?",
               "options": [
-                "Useful, but in the wrong place",
-                "A total waste of money",
-                "Perfect as it is"
+                "Utile, mais mal placé",
+                "Un pur gaspillage d'argent",
+                "Parfait tel qu'il est"
               ],
-              "answer": "Useful, but in the wrong place"
+              "answer": "Utile, mais mal placé"
             }
           ]
         }
@@ -1896,31 +1896,31 @@
           ],
           "questions": [
             {
-              "q": "How much did the fish really weigh?",
+              "q": "Combien le poisson pesait-il vraiment ?",
               "options": [
-                "About three kilos",
-                "Two hundred kilos",
-                "Basile never weighed it"
+                "Environ trois kilos",
+                "Deux cents kilos",
+                "Basile ne l'a jamais pesé"
               ],
-              "answer": "About three kilos"
+              "answer": "Environ trois kilos"
             },
             {
-              "q": "How long did the 'eternal' fight last?",
+              "q": "Combien de temps le combat « éternel » a-t-il duré ?",
               "options": [
-                "Twenty minutes",
-                "A whole day",
-                "Two hours"
+                "Vingt minutes",
+                "Une journée entière",
+                "Deux heures"
               ],
-              "answer": "Twenty minutes"
+              "answer": "Vingt minutes"
             },
             {
-              "q": "What does Léa suggest about the skipper?",
+              "q": "Que laisse entendre Léa au sujet du patron du bateau ?",
               "options": [
-                "He may also have told a tall story",
-                "He is a famous fisherman",
-                "He was angry with Basile"
+                "Lui aussi a peut-être raconté des histoires",
+                "C'est un pêcheur célèbre",
+                "Il était fâché contre Basile"
               ],
-              "answer": "He may also have told a tall story"
+              "answer": "Lui aussi a peut-être raconté des histoires"
             }
           ]
         }
@@ -2452,44 +2452,59 @@
           ],
           "questions": [
             {
-              "q": "How does Plume judge the first part of the concert?",
+              "q": "Comment Plume juge-t-elle la première partie du concert ?",
               "options": [
-                "Respectable but a touch cautious",
-                "Sublime from the start",
-                "A complete failure"
+                "Honorable, mais un brin prudente",
+                "Sublime dès le début",
+                "Un échec complet"
               ],
-              "answer": "Respectable but a touch cautious"
+              "answer": "Honorable, mais un brin prudente"
             },
             {
-              "q": "What was the most moving moment?",
+              "q": "Quel a été le moment le plus émouvant ?",
               "options": [
-                "A piece Olive composed for her grandmother",
-                "A piece by Bach",
-                "Olive's speech to the audience"
+                "Un morceau qu'Olive a composé pour sa grand-mère",
+                "Un morceau de Bach",
+                "Le discours d'Olive au public"
               ],
-              "answer": "A piece Olive composed for her grandmother"
+              "answer": "Un morceau qu'Olive a composé pour sa grand-mère"
             },
             {
-              "q": "What did Olive play for the last encore?",
+              "q": "Qu'a joué Olive pour le dernier rappel ?",
               "options": [
-                "The piece dedicated to her grandmother, without a microphone",
+                "Le morceau dédié à sa grand-mère, sans micro",
                 "Recuerdos de la Alhambra",
-                "A Renaissance piece"
+                "Un morceau de la Renaissance"
               ],
-              "answer": "The piece dedicated to her grandmother, without a microphone"
+              "answer": "Le morceau dédié à sa grand-mère, sans micro"
             },
             {
-              "q": "What small criticism does Plume make?",
+              "q": "Quelle petite critique Plume formule-t-elle ?",
               "options": [
-                "One or two slightly rushed passages",
-                "The hall was half empty",
-                "The guitar was out of tune"
+                "Un ou deux passages un peu précipités",
+                "La salle était à moitié vide",
+                "La guitare était désaccordée"
               ],
-              "answer": "One or two slightly rushed passages"
+              "answer": "Un ou deux passages un peu précipités"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u112-l5-wr1",
+        "prompt": "Critique (300 à 350 mots). Une troupe en tournée vient de jouer Cyrano de Bergerac, d'Edmond Rostand, à la salle des fêtes de Vallonsec. Sur le modèle de la critique du récital d'Olive (leçon 5), rédigez pour L'Écho une critique nuancée du spectacle : graduez vos éloges et vos réserves avec précision, de « honorable » à « sublime ».",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "Cyrano à Vallonsec : un panache intact\n\nMonter Cyrano de Bergerac dans une salle des fêtes relève de la gageure. La pièce d'Edmond Rostand, créée en 1897, réclame des dizaines de personnages, des duels, une bataille et un balcon. La compagnie du Chariot, qui sillonne les villages de la région avec six comédiens et un camion, a relevé le défi samedi soir, devant une salle archicomble. Le résultat n'est pas sans défauts ; il est souvent remarquable.\n\nLe premier acte laisse d'abord un brin perplexe. Faute de moyens, chaque comédien interprète trois ou quatre rôles, et l'on peine un moment à savoir qui est qui. La scène du théâtre, où Cyrano chasse un mauvais acteur, paraît un chouïa confuse. Honorable, tout au plus.\n\nTout bascule avec la célèbre tirade du nez. Thomas Arnaud, qui incarne Cyrano, la détaille avec une virtuosité qui ne doit rien à l'effet : il ne déclame pas, il s'amuse, et la salle s'amuse avec lui. Dès lors, le spectacle prend son envol. La scène du balcon, où Cyrano souffle à Christian les mots d'amour que celui-ci est incapable de trouver, est d'une drôlerie et d'une tendresse admirables.\n\nOn émettra une réserve sur Roxane. La jeune comédienne a de la présence, mais sa diction, un rien précipitée, fait perdre aux alexandrins une partie de leur musique. Le quatrième acte, au siège d'Arras, souffre aussi de la petitesse du plateau : la bataille se réduit à quelques cris en coulisse.\n\nMais le dernier acte efface toutes les réserves. Dans la pénombre d'un couvent figuré par trois chaises et un arbre, Cyrano mourant lit une dernière lettre, et la vérité éclate enfin. Le public, qui riait une heure plus tôt, retient son souffle. On a rarement vu un silence aussi dense dans cette salle. Lorsque Cyrano prononce son dernier mot, « mon panache », plus d'un spectateur a les larmes aux yeux. C'est tout simplement sublime.\n\nUne soirée inégale, donc, mais habitée. Si la compagnie repasse près de chez vous, n'hésitez pas : le panache de Cyrano a fait le voyage.",
+        "checklist": [
+          "J'ai respecté le genre de la critique : contexte, déroulé, jugement final.",
+          "J'ai gradué mes jugements avec précision (honorable, remarquable, admirable, sublime).",
+          "J'ai nuancé mes réserves (un brin, un chouïa, tout au plus, on émettra une réserve).",
+          "Mes jugements s'appuient sur des moments précis du spectacle.",
+          "J'ai écrit pour les lecteurs d'un journal local (titre, conclusion qui conseille).",
+          "Ma critique compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

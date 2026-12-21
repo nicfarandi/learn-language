@@ -1132,7 +1132,7 @@
             },
             {
               "label": "2024",
-              "value": 2.0
+              "value": 2
             }
           ]
         }
@@ -1934,44 +1934,233 @@
           ],
           "questions": [
             {
-              "q": "Why did Basile raise his prices?",
+              "q": "Pourquoi Basile a-t-il augmenté ses prix ?",
               "options": [
-                "His electricity bill tripled and flour became much dearer",
-                "He wanted bigger profits",
-                "The town hall asked him to"
+                "Sa facture d'électricité a triplé et la farine est devenue beaucoup plus chère",
+                "Il voulait faire plus de bénéfices",
+                "La mairie le lui a demandé"
               ],
-              "answer": "His electricity bill tripled and flour became much dearer"
+              "answer": "Sa facture d'électricité a triplé et la farine est devenue beaucoup plus chère"
             },
             {
-              "q": "According to the article, what happened in February 2022?",
+              "q": "Selon l'article, que s'est-il passé en février 2022 ?",
               "options": [
-                "The war in Ukraine sent energy and cereal prices soaring",
-                "The ECB cut its rates",
-                "The tariff shield came to an end"
+                "La guerre en Ukraine a fait flamber les prix de l'énergie et des céréales",
+                "La BCE a baissé ses taux",
+                "Le bouclier tarifaire a pris fin"
               ],
-              "answer": "The war in Ukraine sent energy and cereal prices soaring"
+              "answer": "La guerre en Ukraine a fait flamber les prix de l'énergie et des céréales"
             },
             {
-              "q": "Who gains from inflation, according to the article?",
+              "q": "Selon l'article, à qui l'inflation profite-t-elle ?",
               "options": [
-                "A borrower with a fixed-rate loan",
-                "A saver whose investment earns little",
-                "A low-income household"
+                "À un emprunteur qui a un prêt à taux fixe",
+                "À un épargnant dont le placement rapporte peu",
+                "À un ménage modeste"
               ],
-              "answer": "A borrower with a fixed-rate loan"
+              "answer": "À un emprunteur qui a un prêt à taux fixe"
             },
             {
-              "q": "What does lower inflation in 2024 mean for prices?",
+              "q": "Que signifie, pour les prix, le recul de l'inflation en 2024 ?",
               "options": [
-                "They are still rising, but more slowly",
-                "They are going back down",
-                "They are frozen by law"
+                "Ils augmentent toujours, mais moins vite",
+                "Ils baissent de nouveau",
+                "Ils sont gelés par la loi"
               ],
-              "answer": "They are still rising, but more slowly"
+              "answer": "Ils augmentent toujours, mais moins vite"
+            }
+          ]
+        },
+        {
+          "id": "u96-l5-r2",
+          "kind": "article",
+          "title": "La dette publique : faut-il en avoir peur ?",
+          "source": "Written for the course",
+          "intro": "A long read, about the length of the text in the DALF C1 reading paper. In L'Écho de Vallonsec's economy supplement, Plume takes on a word that frightens people: the public debt. Follow how she starts from a local case, sets out the figures, then gives each side of the debate its best arguments before concluding.",
+          "lines": [
+            {
+              "fr": "La dette publique : faut-il en avoir peur ?",
+              "en": "Public debt: should we be afraid of it?"
+            },
+            {
+              "fr": "On la présente tantôt comme une bombe à retardement, tantôt comme un épouvantail agité pour justifier l'austérité. La dette publique déchaîne les passions, mais on la connaît mal. Pour y voir plus clair, nous sommes partis d'un exemple tout proche : celui de notre médiathèque.",
+              "en": "It is presented sometimes as a time bomb, sometimes as a bogeyman waved about to justify austerity. Public debt stirs up passions, but people know little about it. To see more clearly, we started from an example close to home: our médiathèque."
+            },
+            {
+              "fr": "Il y a quelques années, la commune de Vallonsec a emprunté deux millions d'euros sur vingt ans pour rénover l'ancienne halle aux grains et y installer la médiathèque. Chaque année, elle rembourse une partie du capital et paie des intérêts. Personne, au conseil municipal, n'a jugé cet emprunt scandaleux : le bâtiment servira bien plus de vingt ans, et il aurait été absurde de le faire payer en une seule fois aux contribuables d'une seule année.",
+              "en": "A few years ago, the town of Vallonsec borrowed two million euros over twenty years to renovate the old grain hall and put the médiathèque in it. Every year, it pays back part of the capital and pays interest. Nobody on the town council thought this loan scandalous: the building will be used for far more than twenty years, and it would have been absurd to make the taxpayers of a single year pay for it all at once."
+            },
+            {
+              "fr": "Cet exemple illustre une règle que l'on ignore souvent : en France, les communes, les départements et les régions n'ont le droit d'emprunter que pour investir. Leur budget de fonctionnement, celui qui paie les salaires, le chauffage ou l'entretien courant, doit être voté en équilibre. C'est ce qu'on appelle parfois leur « règle d'or ».",
+              "en": "This example illustrates a rule that is often overlooked: in France, towns, départements and regions are only allowed to borrow in order to invest. Their running budget, the one that pays salaries, heating or day-to-day upkeep, must be voted in balance. This is sometimes called their 'golden rule'."
+            },
+            {
+              "fr": "L'État, lui, n'est pas soumis à cette contrainte. Son budget n'a plus été voté en équilibre depuis 1974 : chaque année depuis un demi-siècle, il dépense davantage qu'il ne perçoit, et il emprunte pour combler la différence. Ce trou annuel, c'est le déficit ; l'accumulation de tous les déficits passés, c'est la dette.",
+              "en": "The State, for its part, is not bound by this constraint. Its budget has not been balanced since 1974: every year for half a century, it has spent more than it takes in, and it borrows to make up the difference. That yearly hole is the deficit; the accumulation of all past deficits is the debt."
+            },
+            {
+              "fr": "Les chiffres donnent le vertige. Au milieu des années 2020, la dette publique française dépasse les trois mille milliards d'euros, soit plus de 110 % de la richesse produite en un an par le pays, son produit intérieur brut (PIB). Rapportée au nombre d'habitants, elle représente environ quarante-cinq mille euros par personne, nourrissons compris.",
+              "en": "The figures are dizzying. In the mid-2020s, the French public debt is over three thousand billion euros, more than 110% of the wealth the country produces in a year, its gross domestic product (GDP). Divided by the number of inhabitants, it comes to about forty-five thousand euros per person, babies included."
+            },
+            {
+              "fr": "Ce dernier calcul, très répandu, est pourtant trompeur. Personne ne viendra frapper à votre porte pour vous réclamer quarante-cinq mille euros. La comparaison avec un ménage surendetté, que l'on entend souvent, ne tient pas davantage, pour une raison simple : un État ne meurt pas et ne part pas à la retraite. Il n'a jamais besoin de rembourser toute sa dette d'un coup ; quand un emprunt arrive à échéance, il en contracte un nouveau pour le rembourser.",
+              "en": "This last calculation, very widespread, is nevertheless misleading. Nobody will come knocking at your door to claim forty-five thousand euros from you. The comparison with an over-indebted household, which you often hear, doesn't hold up either, for a simple reason: a State does not die and does not retire. It never needs to repay all its debt at once; when a loan falls due, it takes out a new one to repay it."
+            },
+            {
+              "fr": "Ce qui compte, dès lors, ce n'est pas tant le montant de la dette que deux questions : le pays parviendra-t-il toujours à trouver des prêteurs, et à quel prix ? C'est pourquoi les économistes raisonnent en pourcentage du PIB plutôt qu'en milliards. Une dette qui augmente moins vite que la richesse nationale est une dette qui, en proportion, diminue.",
+              "en": "What matters, then, is not so much the amount of the debt as two questions: will the country always manage to find lenders, and at what price? That is why economists think in percentages of GDP rather than in billions. A debt that grows more slowly than national wealth is a debt that, proportionally, is shrinking."
+            },
+            {
+              "fr": "Qui sont ces prêteurs ? L'État emprunte en émettant des obligations, des titres qu'achètent des banques, des compagnies d'assurance, des fonds de pension ou des banques centrales, en France comme à l'étranger. Environ la moitié de la dette française est détenue par des investisseurs non résidents. Une agence de l'État, l'Agence France Trésor, organise ces émissions tout au long de l'année.",
+              "en": "Who are these lenders? The State borrows by issuing bonds, securities bought by banks, insurance companies, pension funds or central banks, in France and abroad. About half of the French debt is held by non-resident investors. A State agency, Agence France Trésor, organises these issues throughout the year."
+            },
+            {
+              "fr": "Pendant les années 2010, emprunter ne coûtait presque rien. Les taux d'intérêt étaient si bas qu'il est même arrivé que l'État emprunte à taux négatif : des investisseurs acceptaient de récupérer un peu moins que ce qu'ils avaient prêté, en échange de la sécurité d'un placement jugé sans risque. Lors de la crise sanitaire de 2020, le gouvernement a pu soutenir massivement l'économie, « quoi qu'il en coûte », selon l'expression du président de la République.",
+              "en": "During the 2010s, borrowing cost almost nothing. Interest rates were so low that the State even sometimes borrowed at negative rates: investors agreed to get back a little less than they had lent, in exchange for the safety of an investment considered risk-free. During the health crisis of 2020, the government was able to support the economy massively, 'whatever it costs', in the President's words."
+            },
+            {
+              "fr": "Le retour de l'inflation, à partir de 2022, a changé la donne. Pour la freiner, la Banque centrale européenne a relevé ses taux, et le coût des nouveaux emprunts a grimpé. La « charge de la dette », c'est-à-dire les intérêts versés chaque année, dépasse désormais cinquante milliards d'euros, un montant du même ordre que le budget de grands ministères. Autant d'argent qui ne finance ni écoles, ni hôpitaux, ni routes.",
+              "en": "The return of inflation, from 2022, changed the picture. To curb it, the European Central Bank raised its rates, and the cost of new loans climbed. The 'debt charge', that is, the interest paid each year, now exceeds fifty billion euros, an amount of the same order as the budget of major ministries. That much money finances neither schools, nor hospitals, nor roads."
+            },
+            {
+              "fr": "L'inflation joue d'ailleurs un rôle ambigu. D'un côté, elle fait monter les taux et donc le coût des emprunts futurs. De l'autre, elle gonfle la valeur, exprimée en euros, de tout ce que le pays produit, tandis que les emprunts déjà contractés à taux fixe ne bougent pas. Un peu d'inflation allège ainsi le poids des dettes anciennes, au détriment des prêteurs. C'est l'une des raisons pour lesquelles certains pays très endettés après la Seconde Guerre mondiale ont vu ce poids fondre en quelques décennies.",
+              "en": "Inflation, moreover, plays an ambiguous role. On one hand, it pushes up rates and so the cost of future loans. On the other, it swells the value, in euros, of everything the country produces, while loans already taken out at a fixed rate don't move. A little inflation thus lightens the weight of old debts, at the lenders' expense. It is one of the reasons why some countries that were heavily indebted after the Second World War saw that weight melt away within a few decades."
+            },
+            {
+              "fr": "C'est ici que le débat s'ouvre vraiment. Pour les uns, la situation est préoccupante. Ils redoutent l'« effet boule de neige » : lorsque le taux d'intérêt dépasse le taux de croissance, la dette augmente d'elle-même, même si l'État cesse de creuser son déficit. Ils rappellent aussi que les règles européennes, héritées du traité de Maastricht de 1992, fixent des repères de 3 % du PIB pour le déficit et de 60 % pour la dette, des seuils que la France dépasse depuis longtemps.",
+              "en": "This is where the debate really opens. For some, the situation is worrying. They fear the 'snowball effect': when the interest rate is higher than the growth rate, the debt grows by itself, even if the State stops widening its deficit. They also point out that the European rules, inherited from the 1992 Maastricht Treaty, set benchmarks of 3% of GDP for the deficit and 60% for the debt, thresholds France has exceeded for a long time."
+            },
+            {
+              "fr": "Leur crainte principale n'est pas la faillite, mais la perte de marge de manœuvre. Un pays très endetté aurait moins de moyens pour faire face à la prochaine crise, et dépendrait du jugement des marchés financiers et des agences de notation, qui ont déjà abaissé à plusieurs reprises la note de la France. Ils y voient enfin une question de justice entre les générations : selon eux, nous laissons à nos enfants la facture de notre confort.",
+              "en": "Their main fear is not bankruptcy, but the loss of room for manoeuvre. A heavily indebted country would have fewer means to face the next crisis, and would depend on the judgment of the financial markets and the rating agencies, which have already lowered France's rating several times. Finally, they see it as a question of fairness between generations: in their view, we are leaving our children the bill for our comfort."
+            },
+            {
+              "fr": "Pour les autres, ce tableau est exagéré. Ils font remarquer que le Japon vit depuis des décennies avec une dette supérieure à 200 % de son PIB sans s'être effondré. Ils soulignent surtout que la dette finance aussi des actifs : des lignes de train, des universités, des réseaux d'énergie. Nos enfants n'hériteront pas seulement d'une facture, répondent-ils, mais aussi de ce qu'elle a permis de construire, à condition qu'elle ait été bien employée.",
+              "en": "For others, this picture is exaggerated. They point out that Japan has lived for decades with a debt above 200% of its GDP without collapsing. Above all, they stress that debt also finances assets: railway lines, universities, energy networks. Our children won't inherit only a bill, they reply, but also what it made it possible to build, provided it was well used."
+            },
+            {
+              "fr": "Ils invoquent également l'expérience européenne des années 2010. Plusieurs pays, la Grèce en tête, ont réduit brutalement leurs dépenses pour rassurer les marchés ; la récession qui a suivi a fait baisser la richesse nationale, si bien que le poids de la dette, rapporté au PIB, a parfois continué d'augmenter. Réduire la dette trop vite, concluent-ils, peut coûter plus cher que de la laisser en l'état.",
+              "en": "They also cite the European experience of the 2010s. Several countries, Greece first among them, cut their spending sharply to reassure the markets; the recession that followed reduced national wealth, so that the weight of the debt, relative to GDP, sometimes kept on rising. Reducing debt too quickly, they conclude, can cost more than leaving it as it is."
+            },
+            {
+              "fr": "Entre ces deux camps, une distinction revient souvent : celle entre la « bonne » et la « mauvaise » dette. La bonne financerait l'investissement, qui prépare l'avenir ; la mauvaise financerait les dépenses courantes, qui disparaissent aussitôt faites. La distinction est séduisante, mais moins nette qu'il n'y paraît. Le salaire d'une institutrice est une dépense courante ; pourtant, quel meilleur investissement que l'éducation d'un enfant ?",
+              "en": "Between these two camps, one distinction often comes up: that between 'good' and 'bad' debt. Good debt would finance investment, which prepares the future; bad debt would finance current spending, which disappears as soon as it is made. The distinction is appealing, but less clear-cut than it seems. A primary teacher's salary is current spending; yet what better investment is there than a child's education?"
+            },
+            {
+              "fr": "Reste la question qui fâche : comment réduire la dette, si on le décide ? Il n'existe que trois leviers, et aucun n'est indolore. On peut augmenter les impôts, au risque de peser sur l'activité et sur le pouvoir d'achat. On peut réduire les dépenses, au risque de dégrader les services publics. On peut enfin compter sur la croissance, qui fait mécaniquement baisser le ratio, mais qui ne se décrète pas. Chaque automne, l'examen du projet de loi de finances au Parlement montre combien il est difficile de choisir entre ces trois voies.",
+              "en": "There remains the awkward question: how do you reduce the debt, if you decide to? There are only three levers, and none is painless. You can raise taxes, at the risk of weighing on activity and purchasing power. You can cut spending, at the risk of degrading public services. Finally, you can count on growth, which mechanically lowers the ratio, but which cannot be decreed. Every autumn, Parliament's examination of the budget bill shows how hard it is to choose between these three paths."
+            },
+            {
+              "fr": "Au comptoir de la boulangerie, le débat est tout aussi vif. « Moi, je n'ai jamais dépensé un sou que je n'avais pas, tranche Basile. Si je faisais comme l'État, j'aurais fermé depuis longtemps. » Une cliente, ancienne professeure d'économie, sourit : « Vous avez pourtant emprunté pour acheter votre four, non ? » Le boulanger concède le point, mais ne désarme pas : « Mon four, j'ai fini de le payer. »",
+              "en": "At the bakery counter, the debate is just as lively. 'I've never spent a penny I didn't have,' Basile says flatly. 'If I did what the State does, I'd have closed long ago.' A customer, a former economics teacher, smiles: 'But you did borrow to buy your oven, didn't you?' The baker concedes the point, but doesn't give up: 'My oven, I've finished paying for it.'"
+            },
+            {
+              "fr": "Cet échange résume assez bien la difficulté. L'intuition morale selon laquelle on ne vit pas à crédit se heurte à la réalité économique d'un État qui, contrairement à Basile, ne finit jamais de payer et n'en a pas besoin. Mais la réponse des économistes, aussi juste soit-elle, ne dit pas jusqu'où l'on peut aller.",
+              "en": "This exchange sums up the difficulty rather well. The moral intuition that one should not live on credit clashes with the economic reality of a State which, unlike Basile, never finishes paying and doesn't need to. But the economists' answer, however accurate it may be, doesn't say how far one can go."
+            },
+            {
+              "fr": "Faut-il donc avoir peur de la dette ? Ni panique ni indifférence, semble-t-il. La vraie question n'est pas de savoir si l'on doit, mais ce que l'on finance avec l'argent emprunté, et qui en supportera le coût. Une dette qui construit des gares et forme des chercheurs ne pèse pas comme une dette qui comble, année après année, des dépenses que personne n'ose remettre en cause. C'est un choix politique, au sens le plus noble du terme. Et il nous appartient, à nous, citoyens, de l'éclairer.",
+              "en": "So should we be afraid of debt? Neither panic nor indifference, it seems. The real question is not whether we owe, but what we finance with the borrowed money, and who will bear the cost. A debt that builds stations and trains researchers doesn't weigh the same as a debt that, year after year, fills gaps in spending nobody dares to question. It is a political choice, in the noblest sense of the word. And it is up to us, as citizens, to inform it."
+            },
+            {
+              "fr": "Plume, pour le supplément économie de L'Écho de Vallonsec",
+              "en": "Plume, for L'Écho de Vallonsec's economy supplement"
+            }
+          ],
+          "questions": [
+            {
+              "kind": "truefalse",
+              "q": "La commune de Vallonsec a emprunté pour payer les salaires de ses employés.",
+              "answer": false,
+              "line": 2
+            },
+            {
+              "kind": "truefalse",
+              "q": "Les collectivités locales françaises peuvent emprunter uniquement pour investir.",
+              "answer": true,
+              "line": 3
+            },
+            {
+              "q": "Depuis quand le budget de l'État n'a-t-il plus été voté en équilibre ?",
+              "options": [
+                "Depuis 1974",
+                "Depuis 1992",
+                "Depuis 2020"
+              ],
+              "answer": "Depuis 1974"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Selon l'article, comparer l'État à un ménage surendetté est pertinent.",
+              "answer": false,
+              "line": 6
+            },
+            {
+              "q": "Pourquoi les économistes raisonnent-ils en pourcentage du PIB ?",
+              "options": [
+                "Parce que c'est le poids de la dette par rapport à la richesse produite qui compte",
+                "Parce que les milliards sont trop difficiles à calculer",
+                "Parce que les règles européennes l'interdisent autrement"
+              ],
+              "answer": "Parce que c'est le poids de la dette par rapport à la richesse produite qui compte"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Il est arrivé que l'État emprunte à taux négatif.",
+              "answer": true,
+              "line": 9
+            },
+            {
+              "q": "Qu'est-ce que l'« effet boule de neige » ?",
+              "options": [
+                "La dette augmente d'elle-même quand le taux d'intérêt dépasse le taux de croissance",
+                "La dette fond quand l'inflation repart",
+                "Les prêteurs étrangers vendent tous en même temps"
+              ],
+              "answer": "La dette augmente d'elle-même quand le taux d'intérêt dépasse le taux de croissance"
+            },
+            {
+              "q": "Quel argument tirent de l'expérience grecque ceux qui ne s'inquiètent pas ?",
+              "options": [
+                "Réduire la dette trop brutalement peut faire baisser le PIB et alourdir son poids",
+                "La Grèce a remboursé toute sa dette en dix ans",
+                "Il faut sortir de l'Union européenne"
+              ],
+              "answer": "Réduire la dette trop brutalement peut faire baisser le PIB et alourdir son poids"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Pour l'autrice, la distinction entre « bonne » et « mauvaise » dette est parfaitement claire.",
+              "answer": false,
+              "line": 16
+            },
+            {
+              "q": "Quelle est la conclusion de l'article ?",
+              "options": [
+                "L'essentiel est de savoir ce que l'on finance avec la dette et qui en paiera le coût",
+                "Il faut rembourser la dette au plus vite",
+                "La dette n'a aucune importance"
+              ],
+              "answer": "L'essentiel est de savoir ce que l'on finance avec la dette et qui en paiera le coût"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u96-l5-wr1",
+        "prompt": "Essai argumenté (250 à 280 mots). Après la poussée d'inflation de 2022-2023, un hebdomadaire économique ouvre un débat : « Faut-il indexer tous les salaires sur les prix ? » Vous rédigez un essai qui présente les arguments des deux camps de façon rigoureuse, puis défend une position argumentée. Appuyez-vous sur l'article de la leçon 5.",
+        "minWords": 250,
+        "maxWords": 280,
+        "model": "Indexer les salaires sur les prix : protection ou piège ?\n\nEntre 2022 et 2023, les prix de l'alimentation ont augmenté de près de 16 % en un an, alors que la plupart des salaires progressaient bien moins vite. Pour beaucoup de ménages, le salaire réel a donc reculé. D'où une idée qui revient dans le débat : indexer automatiquement tous les salaires sur les prix.\n\nLes partisans de cette mesure font valoir un argument de justice. L'inflation érode le pouvoir d'achat, et ce sont les plus modestes, qui consacrent une large part de leur budget à l'énergie et à l'alimentation, qui en souffrent le plus. Une indexation les protégerait sans qu'ils aient à négocier. Elle existe d'ailleurs déjà en France pour le SMIC, et la Belgique l'applique à la plupart des salaires.\n\nSes détracteurs rappellent cependant le risque de spirale prix-salaires. Dès lors que les salaires suivent mécaniquement les prix, les entreprises répercutent la hausse sur leurs tarifs, ce qui relance l'inflation. C'est notamment pour briser cette spirale que la France a renoncé à l'indexation générale au début des années 1980. Une hausse automatique pourrait aussi mettre en difficulté les petites entreprises, déjà fragilisées par la flambée de l'énergie.\n\nLa solution me semble résider dans un compromis. Il serait raisonnable de protéger automatiquement les bas salaires, comme on le fait pour le salaire minimum, et de laisser la négociation déterminer le reste, branche par branche. Quand bien même cette protection coûterait un peu de croissance, elle éviterait que les plus fragiles paient seuls le prix de la crise.\n\nL'inflation n'est pas qu'un chiffre : c'est une question de répartition.",
+        "checklist": [
+          "J'ai introduit le débat à partir de données précises et vérifiables.",
+          "J'ai présenté rigoureusement les arguments des deux camps.",
+          "J'ai défendu une position argumentée (un compromis justifié).",
+          "J'ai employé le lexique économique avec exactitude (le salaire réel, éroder, la spirale prix-salaires…).",
+          "J'ai utilisé des tournures de C1 : dès lors que, quand bien même, faire valoir.",
+          "Mon essai compte entre 250 et 280 mots."
+        ]
+      }
     }
   ]
 }

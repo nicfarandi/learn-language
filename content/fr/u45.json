@@ -1737,7 +1737,22 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u45-l5-wr1",
+        "prompt": "You are going away for a week. Write a message of 160 to 180 words to your neighbour Basile asking for help: watering your plants, feeding your cat, taking in the post, and borrowing your car if he needs it. Say where things are and thank him. Use two pronouns together (je te les laisse, tu me la rends) and commands with pronouns (arrose-les, donne-lui-en).",
+        "minWords": 160,
+        "maxWords": 180,
+        "model": "Salut Basile,\nJe pars à Lyon samedi pour une semaine. Est-ce que je pourrais te demander un petit service ? Pourrais-tu t'occuper de mes plantes et de mon chat pendant mon absence ?\nPour les clés, je te les apporterai vendredi soir, à la boulangerie. Les plantes, arrose-les tous les deux jours, sauf le cactus : surtout, ne lui en donne pas ! Pour le chat, les croquettes sont dans le placard de la cuisine : donne-lui-en deux fois par jour, le matin et le soir. Le courrier, tu peux le poser sur la table de l'entrée.\nEt si tu as besoin d'une voiture, prends la mienne ! Je te la prête volontiers, à une seule condition : tu me la rends avec le plein. Les papiers, je les ai laissés dans la boîte à gants.\nSi tu as un problème, appelle-moi. Mon numéro n'a pas changé, mais je te le redonnerai vendredi, au cas où.\nMerci mille fois, tu es vraiment serviable. Je te rapporterai un petit souvenir, et je te rendrai la pareille quand tu partiras en vacances !\nBises,\nAlex",
+        "checklist": [
+          "I asked for all the favours and explained where things are, in 160 to 180 words.",
+          "I put two pronouns in the right order (je te les apporterai, tu me la rends).",
+          "I used commands with pronouns after the verb (arrose-les, donne-lui-en).",
+          "I used pronouns before the verb in negative commands (ne lui en donne pas).",
+          "I asked politely and thanked Basile (pourrais-tu, merci mille fois).",
+          "I used a friendly register with tu."
+        ]
+      }
     }
   ]
 }

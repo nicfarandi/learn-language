@@ -1729,7 +1729,22 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u51-l5-wr1",
+        "prompt": "You have just moved to Vallonsec. Write a formal email of 160 to 180 words to the town hall: introduce yourself, ask how to register on the electoral list (documents, online or in person, opening hours) and ask about one other service. Use formal questions with inversion and lequel or laquelle.",
+        "minWords": 160,
+        "maxWords": 180,
+        "model": "Objet : demande de renseignements d'un nouvel habitant\nMadame, Monsieur,\nJe viens d'emménager à Vallonsec, au 8 rue des Tilleuls, et je souhaiterais m'inscrire sur la liste électorale de la commune. Pourriez-vous m'indiquer la démarche à suivre ?\nTout d'abord, quels documents dois-je fournir ? J'ai bien sûr une pièce d'identité, mais pour le justificatif de domicile, j'hésite entre une facture d'électricité et mon bail : lequel des deux est accepté ? Par ailleurs, l'inscription peut-elle se faire en ligne, ou dois-je me présenter à l'accueil de la mairie ? Dans ce cas, le service est-il ouvert le samedi matin ? Je travaille à Lyon en semaine et je rentre tard.\nJ'aimerais également m'inscrire à la médiathèque. Existe-t-il plusieurs tarifs ? Si oui, lequel s'applique aux nouveaux habitants ? Et la carte permet-elle d'emprunter aussi des jeux et des films ?\nEnfin, auprès de quel service puis-je demander une carte de stationnement pour le centre-ville ?\nJe vous remercie par avance de votre réponse.\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\nAlex Martin",
+        "checklist": [
+          "I introduced myself and asked all my questions in 160 to 180 words.",
+          "I used a formal layout: subject line, Madame, Monsieur, a formal closing.",
+          "I asked questions with inversion (dois-je, peut-elle, existe-t-il).",
+          "I used lequel or laquelle to ask which one.",
+          "I linked my questions with tout d'abord, par ailleurs and également.",
+          "I used the words of formalities (la démarche, le justificatif de domicile, l'inscription)."
+        ]
+      }
     }
   ]
 }

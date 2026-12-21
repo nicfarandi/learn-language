@@ -2097,34 +2097,34 @@
           ],
           "questions": [
             {
-              "q": "Why did Pascal never publish the Pensées himself?",
+              "q": "Pourquoi Pascal n'a-t-il jamais publié lui-même les Pensées ?",
               "options": [
-                "He died before finishing the book",
-                "The Church banned it",
-                "He wanted it to stay secret"
+                "Il est mort avant d'achever le livre",
+                "L'Église l'a interdit",
+                "Il voulait qu'il reste secret"
               ],
-              "answer": "He died before finishing the book"
+              "answer": "Il est mort avant d'achever le livre"
             },
             {
-              "q": "What does the restrictive « ne… que » do in the sentence?",
+              "q": "Quel effet produit la restriction « ne… que » dans la phrase ?",
               "options": [
-                "It reduces man to almost nothing",
-                "It praises man",
-                "It asks a question"
+                "Elle réduit l'homme à presque rien",
+                "Elle fait l'éloge de l'homme",
+                "Elle pose une question"
               ],
-              "answer": "It reduces man to almost nothing"
+              "answer": "Elle réduit l'homme à presque rien"
             },
             {
-              "q": "According to the commentary, what makes man superior to the universe?",
+              "q": "Selon le commentaire, qu'est-ce qui rend l'homme supérieur à l'univers ?",
               "options": [
-                "He knows that he dies; the universe knows nothing",
-                "He is stronger than nature",
-                "He can live forever"
+                "Il sait qu'il meurt ; l'univers n'en sait rien",
+                "Il est plus fort que la nature",
+                "Il peut vivre éternellement"
               ],
-              "answer": "He knows that he dies; the universe knows nothing"
+              "answer": "Il sait qu'il meurt ; l'univers n'en sait rien"
             },
             {
-              "q": "Which word turns the sentence around?",
+              "q": "Quel mot fait basculer la phrase ?",
               "options": [
                 "« mais »",
                 "« nature »",
@@ -2134,7 +2134,22 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u119-l5-wr1",
+        "prompt": "Essai (300 à 350 mots). Pascal écrit dans les Pensées que « tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre ». Une revue de philosophie destinée au grand public vous demande un essai : « Nos écrans sont-ils le divertissement dont parlait Pascal ? » Problématisez la question, mobilisez la pensée de Pascal et, si vous le souhaitez, celle de Montaigne, et défendez une thèse personnelle.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "Pascal à l'ère des écrans\n\n« Tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre. » Si Pascal revenait parmi nous, il trouverait sans doute dans nos téléphones la plus éclatante confirmation de sa pensée. Dans le train, dans la file d'attente, au lit, nous faisons défiler des images pour ne jamais rester seuls avec nous-mêmes. Nos écrans sont-ils pour autant le divertissement que dénonçait le philosophe ?\n\nTout semble l'indiquer. Pour Pascal, le divertissement n'est pas seulement le jeu ou la fête : c'est tout ce qui nous détourne de penser à notre condition, c'est-à-dire à notre faiblesse et à notre mort. Le roi lui-même, entouré de courtisans, serait malheureux s'il était laissé seul. Or nos écrans semblent conçus pour qu'aucun instant de vide ne subsiste. La notification interrompt la rêverie avant qu'elle ne devienne pensée.\n\nIl faut cependant se garder d'un anachronisme. Le divertissement pascalien n'est pas un vice moderne ; c'est un trait de la nature humaine. Les hommes du XVIIe siècle se divertissaient à la chasse ou au jeu, sans téléphone. Accuser la technique, c'est encore une manière de ne pas se regarder en face : ce n'est pas l'écran qui nous fuit, c'est nous qui fuyons par lui.\n\nMontaigne offre ici un contrepoint précieux. Retiré dans sa tour, il ne cherchait pas à fuir l'ennui, mais à s'observer lui-même, avec curiosité et sans angoisse. Il recommandait de se réserver une « arrière-boutique » toute à soi. Pour lui, demeurer en repos n'était pas une épreuve, mais une liberté.\n\nLa question n'est donc pas de renoncer aux écrans, qui nous instruisent aussi bien qu'ils nous distraient, mais de préserver cette arrière-boutique. Une heure sans téléphone, une promenade sans écouteurs suffisent parfois à retrouver ce que Pascal jugeait insupportable et que Montaigne jugeait précieux : la compagnie de soi-même. Le véritable danger n'est pas de se divertir, mais de ne plus jamais pouvoir s'en passer.",
+        "checklist": [
+          "J'ai problématisé la citation et évité de répondre simplement oui ou non.",
+          "J'ai mobilisé la pensée de Pascal avec exactitude (le divertissement, la condition humaine).",
+          "J'ai évité l'anachronisme et nuancé l'argument (la technique n'est pas seule en cause).",
+          "J'ai fait dialoguer deux auteurs (Montaigne en contrepoint).",
+          "Ma thèse personnelle est claire et ma conclusion frappante.",
+          "Mon essai compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

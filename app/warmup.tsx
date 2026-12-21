@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { LESSONS, UNITS } from '../content/fr';
 import { Button } from '../src/components/Button';
@@ -12,7 +12,7 @@ import { clearReviewed, getReviewIds } from '../src/services/review';
 import { currentPrefs } from '../src/services/settings';
 import { buildWarmUp } from '../src/utils/checkpoint';
 import type { Exercise } from '../src/utils/exercises';
-import { reviewItems } from '../src/utils/review';
+import { reviewItems, shortRun } from '../src/utils/review';
 import { toCourseUnits } from '../src/utils/unlock';
 import { fonts, spacing, sz, typography, usePalette, useStyles, type Palette } from '../src/theme';
 
@@ -28,6 +28,8 @@ export default function WarmUp() {
   const p = usePalette();
   const [run, setRun] = useState<Exercise[] | null>(null);
   const [result, setResult] = useState<{ score: number; total: number; minutes: number; error: string | null } | null>(null);
+  // `size`: a shorter warm-up ("Short on time?" asks for 4 questions).
+  const size = Number(useLocalSearchParams<{ size?: string }>().size) || 0;
 
   useEffect(() => {
     let live = true;
@@ -35,10 +37,10 @@ export default function WarmUp() {
       const [state, ids] = await Promise.all([getCourseState(COURSE), getReviewIds()]);
       const missed = reviewItems(LESSONS.map((l) => l.lesson), ids);
       const exercises = buildWarmUp(UNIT_LESSONS, state.unlock.finished, missed, Date.now() % 2147483647, { listen: currentPrefs().listening, kinds: PRACTICE_KINDS });
-      if (live) setRun(exercises);
+      if (live) setRun(shortRun(exercises, size));
     })().catch(() => { if (live) setRun([]); });
     return () => { live = false; };
-  }, []);
+  }, [size]);
 
   const done = (answers: RunAnswer[], minutes: number) => {
     const score = answers.filter((a) => a.verdict !== 'wrong').length;

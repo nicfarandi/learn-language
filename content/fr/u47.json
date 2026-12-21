@@ -1737,7 +1737,22 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u47-l5-wr1",
+        "prompt": "Because of a transport strike, you missed an important appointment with a bank adviser this morning. Write an email of 160 to 180 words to the adviser: apologise, explain what happened and why, say what the consequences were and suggest a new date. Use comme, puisque, à cause de, grâce à, donc, c'est pourquoi and si bien que. Write formally, with vous.",
+        "minWords": 160,
+        "maxWords": 180,
+        "model": "Objet : rendez-vous manqué de ce matin\nMadame,\nJe vous écris pour m'excuser de mon absence à notre rendez-vous de ce matin et pour vous expliquer ce qui s'est passé.\nComme les trains étaient en grève depuis hier, j'ai pris le bus de sept heures, le seul qui circulait. Malheureusement, à cause d'un accident sur la route, la circulation a été bloquée pendant une heure, si bien que je suis arrivé en ville avec une heure et demie de retard. Je n'avais plus de batterie, donc je ne pouvais pas vous prévenir. Grâce à une passagère qui m'a prêté son téléphone, j'ai pu appeler votre agence, mais vous étiez déjà en rendez-vous avec un autre client. C'est pourquoi votre collègue m'a conseillé de vous écrire.\nPuisque la grève doit se terminer vendredi, je pourrais venir lundi ou mardi prochain, à l'heure qui vous conviendra.\nJe suis vraiment désolé pour ce contretemps et je vous remercie de votre compréhension.\nVeuillez agréer, Madame, mes salutations distinguées.\nAlex Martin",
+        "checklist": [
+          "I apologised, explained, gave the consequences and suggested a date, in 160 to 180 words.",
+          "I wrote formally: Madame, vous, a formal closing.",
+          "I gave causes with comme, puisque, à cause de and grâce à.",
+          "I gave results with donc, c'est pourquoi and si bien que.",
+          "I told the events in order with the right past tenses.",
+          "I used the words of transport problems (la grève, la circulation, le retard)."
+        ]
+      }
     }
   ]
 }

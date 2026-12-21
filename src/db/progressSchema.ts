@@ -15,5 +15,10 @@ export const PROGRESS_SCHEMA = `
     made_at TEXT NOT NULL
   );
   CREATE INDEX IF NOT EXISTS mistakes_lesson ON mistakes (lesson_id);
+  -- Gaps answered right on the first try in a lesson run: next time they are typed, without options.
+  CREATE TABLE IF NOT EXISTS known_items (
+    item_id TEXT PRIMARY KEY,
+    first_right_at TEXT NOT NULL
+  );
 `;
-export const PROGRESS_TABLES: readonly string[] = ['lesson_progress', 'mistakes'];
+export const PROGRESS_TABLES: readonly string[] = ['lesson_progress', 'mistakes', 'known_items'];

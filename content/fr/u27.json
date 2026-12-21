@@ -2176,7 +2176,21 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u27-l7-wr1",
+        "prompt": "Your friend Capucine asks about your plans for next year. Write her an email of 60 to 80 words: say what you will do, where you will go and when, and what you will do if the weather is bad. Use the future tense and one sentence with si.",
+        "minWords": 60,
+        "maxWords": 80,
+        "model": "Chère Capucine,\nL'année prochaine, je finirai mes études et je chercherai un emploi. En juillet, je partirai en vacances avec des amis : nous irons à la mer et nous ferons du camping. S'il fait mauvais, nous visiterons des musées ! En septembre, je déménagerai dans un petit appartement en ville. Plus tard, je rêve de faire le tour du monde. Et toi, quels sont tes projets ?\nBises,\nAlex",
+        "checklist": [
+          "I wrote 60 to 80 words about my plans and when they will happen.",
+          "I used the future tense (je finirai, nous irons, nous ferons).",
+          "I wrote one sentence with si + present, then the future.",
+          "I used time words (l'année prochaine, en juillet, plus tard).",
+          "I asked Capucine a question at the end."
+        ]
+      }
     }
   ]
 }

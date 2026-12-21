@@ -1869,44 +1869,59 @@
           ],
           "questions": [
             {
-              "q": "What does the 2016 law allow?",
+              "q": "Que permet la loi de 2016 ?",
               "options": [
-                "Deep, continuous sedation for some patients at the end of life",
-                "Euthanasia on request",
-                "Assisted suicide in hospital"
+                "Une sédation profonde et continue pour certains patients en fin de vie",
+                "L'euthanasie à la demande",
+                "Le suicide assisté à l'hôpital"
               ],
-              "answer": "Deep, continuous sedation for some patients at the end of life"
+              "answer": "Une sédation profonde et continue pour certains patients en fin de vie"
             },
             {
-              "q": "Which countries legalised euthanasia in 2002, according to the article?",
+              "q": "Selon l'article, quels pays ont légalisé l'euthanasie en 2002 ?",
               "options": [
-                "Belgium and the Netherlands",
-                "Switzerland and Belgium",
-                "Spain and Portugal"
+                "La Belgique et les Pays-Bas",
+                "La Suisse et la Belgique",
+                "L'Espagne et le Portugal"
               ],
-              "answer": "Belgium and the Netherlands"
+              "answer": "La Belgique et les Pays-Bas"
             },
             {
-              "q": "What do opponents fear?",
+              "q": "Que craignent les opposants ?",
               "options": [
-                "That the most vulnerable might feel a burden to their families",
-                "That doctors will lose their jobs",
-                "That the reform will cost too much"
+                "Que les plus fragiles se sentent un poids pour leur famille",
+                "Que les médecins perdent leur emploi",
+                "Que la réforme coûte trop cher"
               ],
-              "answer": "That the most vulnerable might feel a burden to their families"
+              "answer": "Que les plus fragiles se sentent un poids pour leur famille"
             },
             {
-              "q": "What do both sides agree on, according to the article?",
+              "q": "Selon l'article, sur quoi les deux camps sont-ils d'accord ?",
               "options": [
-                "Everyone must be able to get good care and support",
-                "The law should not change",
-                "Euthanasia should be legal"
+                "Chacun doit pouvoir être bien soigné et accompagné",
+                "La loi ne doit pas changer",
+                "L'euthanasie doit être légale"
               ],
-              "answer": "Everyone must be able to get good care and support"
+              "answer": "Chacun doit pouvoir être bien soigné et accompagné"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u98-l5-wr1",
+        "prompt": "Essai argumenté (250 à 280 mots). Dans les campagnes autour de Vallonsec, il faut parfois attendre des mois pour voir un médecin. Un débat est organisé à la médiathèque : « Faut-il obliger les jeunes médecins à s'installer, pour quelques années, dans les déserts médicaux ? » Vous rédigez un essai qui met en balance l'intérêt général et la liberté individuelle, puis prend position.",
+        "minWords": 250,
+        "maxWords": 280,
+        "model": "Faut-il imposer aux médecins leur lieu d'installation ?\n\nTrois mois pour un rendez-vous chez un ophtalmologiste, un médecin traitant introuvable depuis le départ à la retraite du dernier généraliste : dans de nombreuses campagnes, les déserts médicaux sont une réalité quotidienne. D'où une proposition qui revient régulièrement : obliger les jeunes médecins à exercer quelques années là où l'on manque de soignants. La santé publique doit-elle primer sur la liberté d'installation ?\n\nLes partisans de cette mesure invoquent l'intérêt général. Les études de médecine sont en grande partie financées par la collectivité ; il ne serait donc pas illégitime de demander en retour quelques années de service. Ils rappellent aussi que d'autres professions, comme les enseignants débutants, ne choisissent pas toujours leur affectation. Enfin, l'égalité d'accès aux soins est un principe fondamental : l'espérance de vie ne devrait pas dépendre du code postal.\n\nCette solution présente toutefois de sérieuses limites. La contrainte risque d'être contre-productive : des étudiants pourraient se détourner de la médecine générale, voire partir exercer à l'étranger. Surtout, un médecin installé contre son gré partira dès que possible. Or, ce dont un territoire a besoin, ce n'est pas d'un passage de trois ans, mais de soignants qui restent.\n\nPlutôt que d'obliger, il vaudrait mieux rendre ces territoires attractifs : maisons de santé où l'on travaille en équipe, aide au logement, emploi pour le conjoint. La suppression du numerus clausus en 2020 devrait aussi, à terme, augmenter le nombre de médecins.\n\nLa contrainte peut sembler une réponse rapide à une situation urgente. Mais en matière de santé, seule une solution durable mérite d'être appelée un remède.",
+        "checklist": [
+          "J'ai posé le problème à partir d'exemples concrets et formulé la question.",
+          "J'ai mis en balance l'intérêt général et la liberté individuelle.",
+          "J'ai nuancé ou réfuté les arguments adverses (contre-productif, des limites).",
+          "J'ai proposé une solution alternative argumentée.",
+          "J'ai utilisé le lexique de la santé publique avec précision (le désert médical, primer sur, le numerus clausus…).",
+          "Mon essai compte entre 250 et 280 mots."
+        ]
+      }
     }
   ]
 }

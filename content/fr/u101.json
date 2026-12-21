@@ -1477,40 +1477,40 @@
           ],
           "questions": [
             {
-              "q": "What does Noisette say about carbon capture?",
+              "q": "Que dit Noisette du captage du carbone ?",
               "options": [
-                "It doesn't exist on a large scale yet",
-                "It has solved the problem",
-                "It is banned"
+                "Il n'existe pas encore à grande échelle",
+                "Il a réglé le problème",
+                "Il est interdit"
               ],
-              "answer": "It doesn't exist on a large scale yet"
+              "answer": "Il n'existe pas encore à grande échelle"
             },
             {
-              "q": "What are the two fronts she mentions?",
+              "q": "Quels sont les deux fronts qu'elle évoque ?",
               "options": [
-                "Mitigation and adaptation",
-                "Nuclear and solar",
-                "Taxes and bans"
+                "L'atténuation et l'adaptation",
+                "Le nucléaire et le solaire",
+                "Les taxes et les interdictions"
               ],
-              "answer": "Mitigation and adaptation"
+              "answer": "L'atténuation et l'adaptation"
             },
             {
-              "q": "According to her, what weighs most in a personal carbon footprint?",
+              "q": "Selon elle, qu'est-ce qui pèse le plus dans l'empreinte carbone d'une personne ?",
               "options": [
-                "Housing, transport and food",
-                "Lights left on",
-                "Phone chargers"
+                "Le logement, les transports et l'alimentation",
+                "Les lampes restées allumées",
+                "Les chargeurs de téléphone"
               ],
-              "answer": "Housing, transport and food"
+              "answer": "Le logement, les transports et l'alimentation"
             },
             {
-              "q": "What does Hugo decide to do?",
+              "q": "Que décide de faire Hugo ?",
               "options": [
-                "Get his old bike repaired",
-                "Buy a new electric bike",
-                "Stop travelling"
+                "Faire réparer son vieux vélo",
+                "Acheter un vélo électrique neuf",
+                "Ne plus voyager"
               ],
-              "answer": "Get his old bike repaired"
+              "answer": "Faire réparer son vieux vélo"
             }
           ]
         }
@@ -1927,31 +1927,31 @@
           ],
           "questions": [
             {
-              "q": "How does the poet address the woman?",
+              "q": "Comment le poète s'adresse-t-il à la femme ?",
               "options": [
-                "As “my child, my sister”",
-                "As “my queen”",
-                "By her first name"
+                "« Mon enfant, ma sœur »",
+                "« Ma reine »",
+                "Par son prénom"
               ],
-              "answer": "As “my child, my sister”"
+              "answer": "« Mon enfant, ma sœur »"
             },
             {
-              "q": "What is the dream country like, according to the refrain?",
+              "q": "D'après le refrain, comment est le pays rêvé ?",
               "options": [
-                "Order, beauty, richness, calm and delight",
-                "Noisy and exciting",
-                "Cold and empty"
+                "Ordre et beauté, luxe, calme et volupté",
+                "Bruyant et excitant",
+                "Froid et vide"
               ],
-              "answer": "Order, beauty, richness, calm and delight"
+              "answer": "Ordre et beauté, luxe, calme et volupté"
             },
             {
-              "q": "What are the suns of that country like?",
+              "q": "Comment sont les soleils de ce pays ?",
               "options": [
-                "Watery, in hazy skies",
-                "Burning hot",
-                "Hidden by mountains"
+                "Mouillés, dans des ciels brouillés",
+                "Brûlants",
+                "Cachés par les montagnes"
               ],
-              "answer": "Watery, in hazy skies"
+              "answer": "Mouillés, dans des ciels brouillés"
             }
           ]
         },
@@ -1993,16 +1993,16 @@
           ],
           "questions": [
             {
-              "q": "What happened to Baudelaire in 1857?",
+              "q": "Que s'est-il passé pour Baudelaire en 1857 ?",
               "options": [
-                "He was convicted and six poems were removed",
-                "He won a prize",
-                "He moved to Holland"
+                "Il a été condamné et six poèmes ont été retirés",
+                "Il a reçu un prix",
+                "Il est parti vivre en Hollande"
               ],
-              "answer": "He was convicted and six poems were removed"
+              "answer": "Il a été condamné et six poèmes ont été retirés"
             },
             {
-              "q": "Which painter took a title from the refrain?",
+              "q": "Quel peintre a emprunté un titre au refrain ?",
               "options": [
                 "Henri Matisse",
                 "Claude Monet",
@@ -2011,8 +2011,185 @@
               "answer": "Henri Matisse"
             }
           ]
+        },
+        {
+          "id": "u101-l5-r3",
+          "kind": "article",
+          "title": "Quand l'eau vient à manquer : enquête sur les Coteaux",
+          "source": "Written for the course",
+          "intro": "A long read, about the length of the text in the DALF C1 reading paper. After another dry summer, Plume spends a week with the farmers, scientists and residents of the Coteaux for L'Écho de Vallonsec. Notice how the report moves between people's stories and what science can say, and how carefully it separates facts, estimates and opinions.",
+          "lines": [
+            {
+              "fr": "Quand l'eau vient à manquer : enquête sur les Coteaux",
+              "en": "When water runs short: an investigation on the Coteaux"
+            },
+            {
+              "fr": "Le ruisseau qui a donné son nom à notre ville a toujours eu la fâcheuse habitude de disparaître en été. Mais depuis quelques années, il disparaît dès le mois de juin, et parfois ne revient qu'en novembre. Sur les Coteaux, les sources tarissent, les arbres jaunissent avant l'heure et les agriculteurs scrutent le ciel. Pendant une semaine, nous sommes allés à leur rencontre.",
+              "en": "The stream that gave our town its name has always had the unfortunate habit of disappearing in summer. But for some years now it has disappeared as early as June, and sometimes only comes back in November. On the Coteaux, springs are drying up, trees are turning yellow before their time and farmers are scanning the sky. For a week, we went to meet them."
+            },
+            {
+              "fr": "Il est six heures du matin quand Gérard Faure ouvre la vanne de son réservoir. Arboriculteur depuis trente-cinq ans, il cultive des abricotiers et des cerisiers sur les pentes exposées au sud. « Quand j'ai commencé, je n'arrosais presque jamais. Aujourd'hui, sans irrigation, je perdrais la moitié de ma récolte. Et l'eau, il faut la partager : depuis trois étés, la préfecture limite les prélèvements dès le mois de juillet. »",
+              "en": "It is six in the morning when Gérard Faure opens the valve of his reservoir. A fruit grower for thirty-five years, he grows apricot and cherry trees on the south-facing slopes. 'When I started, I hardly ever watered. Today, without irrigation, I'd lose half my harvest. And the water has to be shared: for three summers now, the prefecture has restricted water withdrawals from July.'"
+            },
+            {
+              "fr": "Ces restrictions, beaucoup d'habitants les ont découvertes en même temps que les agriculteurs : interdiction d'arroser les pelouses, de laver les voitures, de remplir les piscines. Elles sont décidées par arrêté préfectoral, selon des seuils fixés à l'avance, quand le niveau des rivières et des nappes souterraines descend trop bas. En 2022, l'une des sécheresses les plus sévères jamais enregistrées en France, presque tout le pays a été concerné.",
+              "en": "Many residents discovered these restrictions at the same time as the farmers: a ban on watering lawns, washing cars, filling swimming pools. They are decided by prefectoral order, according to thresholds set in advance, when the level of rivers and groundwater falls too low. In 2022, one of the most severe droughts ever recorded in France, almost the whole country was affected."
+            },
+            {
+              "fr": "Que dit la science de ces étés à répétition ? D'après le GIEC, le groupe d'experts sur le climat réuni par les Nations unies, la planète s'est réchauffée d'environ 1,1 °C par rapport à la fin du XIXe siècle, et l'influence humaine, d'abord par la combustion du charbon, du pétrole et du gaz, en est sans équivoque la cause principale. La France métropolitaine s'est réchauffée plus vite que la moyenne mondiale : de l'ordre de 1,7 °C depuis le début du XXe siècle, selon Météo-France.",
+              "en": "What does science say about these repeated summers? According to the IPCC, the group of climate experts convened by the United Nations, the planet has warmed by about 1.1 °C compared with the late nineteenth century, and human influence, above all through burning coal, oil and gas, is unequivocally the main cause. Metropolitan France has warmed faster than the global average: by around 1.7 °C since the beginning of the twentieth century, according to Météo-France."
+            },
+            {
+              "fr": "Il faut pourtant se garder des raccourcis. Une sécheresse donnée ne « prouve » pas à elle seule le changement climatique, pas plus qu'un été pluvieux ne le dément. Ce que montrent les scientifiques, c'est une tendance : des vagues de chaleur plus fréquentes et plus intenses, une évaporation plus forte, des sols qui s'assèchent plus vite. Pour la pluie, le tableau est plus nuancé : les modèles prévoient plutôt des étés plus secs dans le sud de la France, mais les incertitudes restent grandes à l'échelle d'une petite région comme la nôtre.",
+              "en": "We must nevertheless beware of shortcuts. A given drought does not on its own 'prove' climate change, any more than a rainy summer disproves it. What scientists show is a trend: more frequent and more intense heatwaves, stronger evaporation, soils that dry out faster. For rain, the picture is more nuanced: models tend to predict drier summers in the south of France, but uncertainties remain large at the scale of a small area like ours."
+            },
+            {
+              "fr": "Noisette, doctorante en biologie, connaît les Coteaux mieux que personne. Elle y étudie les chauves-souris, ces mammifères discrets dont toutes les espèces sont protégées en France. « Les chauves-souris sont de bons indicateurs, explique-t-elle. Elles se nourrissent d'insectes, et les insectes dépendent de l'eau, des haies, des prairies fleuries. Quand le milieu s'appauvrit, elles sont parmi les premières à en souffrir. »",
+              "en": "Noisette, a PhD student in biology, knows the Coteaux better than anyone. She studies bats there, those discreet mammals whose species are all protected in France. 'Bats are good indicators,' she explains. 'They feed on insects, and insects depend on water, hedges and flowering meadows. When the environment gets poorer, they are among the first to suffer.'"
+            },
+            {
+              "fr": "Ses relevés, encore provisoires, montrent que certaines espèces se font plus rares près des sources taries, tandis que d'autres, venues du sud, commencent à apparaître. « Je me garde bien de conclure trop vite, prévient-elle. Trois ans de données, c'est peu. Mais ces déplacements d'espèces vers le nord ou vers les hauteurs sont observés un peu partout en Europe. Les Coteaux ne font pas exception. »",
+              "en": "Her surveys, still provisional, show that some species are becoming rarer near the dried-up springs, while others, coming from the south, are starting to appear. 'I'm very careful not to jump to conclusions,' she warns. 'Three years of data isn't much. But these shifts of species northwards or uphill are being observed all over Europe. The Coteaux are no exception.'"
+            },
+            {
+              "fr": "La chercheuse insiste sur un point que l'on oublie souvent : le climat n'est pas le seul coupable. On estime que la France a perdu une grande partie de ses haies depuis les années 1950, arrachées pour agrandir les parcelles. Or une haie freine le vent, retient l'eau de pluie, abrite les insectes et les oiseaux. « Sur une parcelle sans haie, le sol sèche beaucoup plus vite. La sécheresse est un phénomène climatique, mais ses effets dépendent aussi de nos paysages. »",
+              "en": "The researcher insists on a point that is often forgotten: the climate isn't the only culprit. It is estimated that France has lost a large share of its hedges since the 1950s, uprooted to enlarge fields. Yet a hedge slows the wind, holds rainwater, shelters insects and birds. 'On a plot without a hedge, the soil dries out much faster. Drought is a climatic phenomenon, but its effects also depend on our landscapes.'"
+            },
+            {
+              "fr": "Plus haut, sur la crête, Martine Rey tient l'une des dernières vignes des Coteaux. Elle nous montre un registre familial où son grand-père notait chaque année la date des vendanges. « Dans les années 1960, on vendangeait fin septembre. L'an dernier, nous avons commencé le 28 août. » Ce constat n'a rien d'exceptionnel : dans de nombreuses régions viticoles, les vendanges ont lieu deux à trois semaines plus tôt qu'il y a cinquante ans.",
+              "en": "Higher up, on the ridge, Martine Rey keeps one of the last vineyards on the Coteaux. She shows us a family register in which her grandfather noted the date of the grape harvest every year. 'In the 1960s, we harvested at the end of September. Last year, we started on 28 August.' This observation is nothing exceptional: in many wine regions, the harvest takes place two to three weeks earlier than fifty years ago."
+            },
+            {
+              "fr": "Pour s'adapter, la vigneronne a planté des cépages plus résistants à la chaleur, laissé l'herbe pousser entre les rangs pour protéger le sol et replanté des haies en bordure de parcelle. « Je ne fais pas ça par idéalisme, précise-t-elle. Je le fais parce que je veux que ma fille puisse encore faire du vin ici. »",
+              "en": "To adapt, the winegrower has planted grape varieties more resistant to heat, let grass grow between the rows to protect the soil and replanted hedges along the edges of her plots. 'I'm not doing this out of idealism,' she makes clear. 'I'm doing it because I want my daughter to still be able to make wine here.'"
+            },
+            {
+              "fr": "Gérard Faure, lui aussi, a changé ses pratiques. Il a remplacé ses vieux asperseurs par un système de goutte-à-goutte, qui apporte l'eau directement au pied des arbres, la nuit, quand l'évaporation est la plus faible. « J'utilise à peu près un tiers d'eau en moins pour la même récolte. Mais l'installation m'a coûté cher, et tout le monde n'a pas les moyens de suivre. » Il réfléchit aussi à remplacer une partie de ses cerisiers, très gourmands en eau, par des amandiers, longtemps cultivés plus au sud.",
+              "en": "Gérard Faure has changed his practices too. He has replaced his old sprinklers with a drip system, which brings water straight to the foot of the trees, at night, when evaporation is lowest. 'I use roughly a third less water for the same harvest. But the installation cost me a lot, and not everyone can afford to keep up.' He is also thinking of replacing some of his cherry trees, which need a lot of water, with almond trees, long grown further south."
+            },
+            {
+              "fr": "L'adaptation a toutefois ses limites, et ses controverses. La plus vive concerne le stockage de l'eau. Plusieurs agriculteurs de la vallée réclament la construction de grandes retenues, remplies l'hiver en pompant dans les nappes, pour irriguer l'été. Gérard Faure y est favorable : « Il pleut toujours autant sur l'année ; le problème, c'est qu'il pleut au mauvais moment. Stocker l'eau quand elle est abondante, c'est du bon sens. »",
+              "en": "Adaptation has its limits, however, and its controversies. The fiercest concerns water storage. Several farmers in the valley are calling for large reservoirs to be built, filled in winter by pumping from groundwater, to irrigate in summer. Gérard Faure is in favour: 'Over the year, it rains as much as ever; the problem is that it rains at the wrong time. Storing water when it's plentiful is common sense.'"
+            },
+            {
+              "fr": "Ce raisonnement est loin de convaincre tout le monde. Les associations de protection de l'environnement font valoir qu'une eau stockée en surface s'évapore, que les nappes ne se rechargent pas toujours en hiver et que ces ouvrages profitent surtout à quelques grandes exploitations. Ailleurs en France, des projets de ce type ont donné lieu à des affrontements violents. « Le risque, résume Noisette, c'est de financer avec de l'argent public un modèle agricole qui ne pourra pas tenir si les hivers deviennent eux aussi plus secs. »",
+              "en": "This reasoning is far from convincing everyone. Environmental associations argue that water stored above ground evaporates, that groundwater does not always recharge in winter and that these structures mainly benefit a few large farms. Elsewhere in France, projects of this kind have led to violent clashes. 'The risk,' Noisette sums up, 'is using public money to finance a farming model that won't be able to last if winters also become drier.'"
+            },
+            {
+              "fr": "Entre ces deux positions, la commune tente de jouer les médiatrices. Le maire a réuni l'an dernier une commission de l'eau qui rassemble agriculteurs, élus, pêcheurs et associations. Ses premières décisions sont modestes : réparer les fuites du réseau municipal, qui perdait près d'un litre sur cinq, récupérer l'eau de pluie des bâtiments publics, et financer la plantation de haies chez les agriculteurs volontaires. « Ce n'est pas spectaculaire, reconnaît un adjoint, mais chaque litre que nous ne perdons pas est un litre de plus pour la rivière. »",
+              "en": "Between these two positions, the town is trying to act as mediator. Last year the mayor set up a water committee bringing together farmers, councillors, anglers and associations. Its first decisions are modest: repairing leaks in the municipal network, which was losing nearly one litre in five, collecting rainwater from public buildings, and funding hedge planting on the land of farmers who volunteer. 'It isn't spectacular,' admits a deputy mayor, 'but every litre we don't lose is one more litre for the river.'"
+            },
+            {
+              "fr": "Les habitants, eux non plus, ne restent pas les bras croisés. À la médiathèque, un atelier sur le climat affiche complet chaque mois ; au jardin partagé, les jardiniers paillent leurs parcelles et ont installé des récupérateurs d'eau de pluie. Capucine, qui prépare l'ouverture d'un second jardin aux Coteaux, ne se fait pas d'illusions sur l'effet de ces gestes à l'échelle de la planète. « Mais ils changent notre regard, dit-elle. Quand on a vu une tomate survivre grâce à un seau d'eau de pluie, on ne regarde plus le robinet de la même façon. »",
+              "en": "Residents aren't sitting idly by either. At the médiathèque, a workshop on the climate is fully booked every month; in the shared garden, the gardeners mulch their plots and have installed rainwater butts. Capucine, who is preparing to open a second garden in the Coteaux, has no illusions about the effect of these small actions on a planetary scale. 'But they change how we see things,' she says. 'Once you've seen a tomato survive thanks to a bucket of rainwater, you don't look at the tap the same way.'"
+            },
+            {
+              "fr": "Reste la question de fond, que chacun pose à sa manière. Faut-il s'adapter, ou réduire les émissions qui aggravent le problème ? Pour les scientifiques, l'alternative est mal posée : il faut faire les deux. L'adaptation permet de limiter les dégâts d'un réchauffement déjà engagé ; la réduction des émissions de gaz à effet de serre est la seule manière d'éviter que ces dégâts ne deviennent, à terme, impossibles à gérer. S'adapter sans réduire, c'est courir après un problème qui grandit plus vite que nous.",
+              "en": "There remains the fundamental question, which everyone asks in their own way. Should we adapt, or cut the emissions that make the problem worse? For scientists, the choice is wrongly framed: we have to do both. Adaptation limits the damage of a warming already under way; cutting greenhouse gas emissions is the only way to stop that damage from eventually becoming impossible to manage. Adapting without cutting means chasing a problem that is growing faster than we are."
+            },
+            {
+              "fr": "À la fin de notre semaine, un orage a enfin éclaté sur les Coteaux. En quelques minutes, l'eau a ruisselé sur les pentes, emportant de la terre, et s'est perdue dans les fossés. « Vous voyez, a soupiré Martine Rey, ce n'est pas de pluie que nous manquons. C'est de sols capables de la retenir. » Le lendemain, le ruisseau était revenu. Il avait de nouveau disparu trois jours plus tard.",
+              "en": "At the end of our week, a storm finally broke over the Coteaux. In a few minutes, the water streamed down the slopes, carrying soil away, and was lost in the ditches. 'You see,' sighed Martine Rey, 'it's not rain we're short of. It's soil able to hold it.' The next day, the stream had come back. Three days later, it had disappeared again."
+            },
+            {
+              "fr": "Plume, pour L'Écho de Vallonsec",
+              "en": "Plume, for L'Écho de Vallonsec"
+            }
+          ],
+          "questions": [
+            {
+              "kind": "truefalse",
+              "q": "Gérard Faure a toujours dû irriguer ses arbres fruitiers.",
+              "answer": false,
+              "line": 2
+            },
+            {
+              "q": "Qui décide des restrictions d'eau ?",
+              "options": [
+                "Le préfet, par arrêté, selon des seuils fixés à l'avance",
+                "Le maire, chaque matin",
+                "Les agriculteurs eux-mêmes"
+              ],
+              "answer": "Le préfet, par arrêté, selon des seuils fixés à l'avance"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Selon l'article, la France métropolitaine s'est réchauffée moins vite que la moyenne mondiale.",
+              "answer": false,
+              "line": 4
+            },
+            {
+              "kind": "truefalse",
+              "q": "Pour les scientifiques, une seule sécheresse suffit à prouver le changement climatique.",
+              "answer": false,
+              "line": 5
+            },
+            {
+              "q": "Pourquoi Noisette considère-t-elle les chauves-souris comme de bons indicateurs ?",
+              "options": [
+                "Elles se nourrissent d'insectes, qui dépendent eux-mêmes de la qualité du milieu",
+                "Elles boivent beaucoup d'eau",
+                "Elles annoncent les orages"
+              ],
+              "answer": "Elles se nourrissent d'insectes, qui dépendent eux-mêmes de la qualité du milieu"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Noisette juge ses résultats encore provisoires.",
+              "answer": true,
+              "line": 7
+            },
+            {
+              "q": "Selon Noisette, quel autre facteur que le climat aggrave la sécheresse des sols ?",
+              "options": [
+                "La disparition des haies",
+                "Le nombre de touristes",
+                "Les éoliennes"
+              ],
+              "answer": "La disparition des haies"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Martine Rey a planté des cépages plus résistants à la chaleur.",
+              "answer": true,
+              "line": 10
+            },
+            {
+              "q": "Que reprochent les associations aux grandes retenues d'eau ?",
+              "options": [
+                "L'évaporation, des nappes qui ne se rechargent pas toujours et un bénéfice réservé à quelques grandes exploitations",
+                "Leur laideur dans le paysage",
+                "Le bruit des pompes"
+              ],
+              "answer": "L'évaporation, des nappes qui ne se rechargent pas toujours et un bénéfice réservé à quelques grandes exploitations"
+            },
+            {
+              "q": "Que veut dire Martine Rey à la fin ?",
+              "options": [
+                "Le vrai problème est que les sols ne retiennent plus l'eau",
+                "Il ne pleut plus jamais sur les Coteaux",
+                "Les orages vont régler la sécheresse"
+              ],
+              "answer": "Le vrai problème est que les sols ne retiennent plus l'eau"
+            }
+          ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u101-l5-wr1",
+        "prompt": "Essai argumenté (250 à 280 mots). Dans « Le rêve d'ailleurs » (leçon 5), on lit que le voyage lointain a un coût pour le climat ; dans « Que faire ? » (leçon 4), Noisette conseille à Hugo de faire son bilan carbone. Un magazine de voyage pose la question : « Faut-il renoncer à l'avion pour partir en vacances ? » Rédigez un essai argumenté qui pèse les deux positions et défend la vôtre.",
+        "minWords": 250,
+        "maxWords": 280,
+        "model": "Faut-il renoncer à l'avion pour partir en vacances ?\n\nDepuis Baudelaire, l'ailleurs fait rêver. Mais aujourd'hui, le rêve d'évasion se heurte à une réalité moins poétique : un aller-retour en avion vers un autre continent peut peser plus lourd dans un bilan carbone que des mois de trajets en voiture. Faut-il, pour autant, renoncer à l'avion pour ses vacances ?\n\nLes arguments en faveur de ce renoncement sont sérieux. Le consensus scientifique est sans équivoque : pour limiter le réchauffement, il faut réduire rapidement nos émissions, et l'aviation, encore difficile à décarboner, reste l'un des leviers les plus nets à l'échelle individuelle. De plus, le voyage lent, en train ou à vélo, offre une autre manière de découvrir le monde : on prend le temps, on traverse les paysages au lieu de les survoler.\n\nCette exigence a toutefois ses limites. Interdire l'avion pour les loisirs pénaliserait d'abord ceux qui ont de la famille à l'étranger, pour qui un vol n'est pas un luxe mais un lien. Elle reposerait aussi sur la seule bonne volonté individuelle, alors que l'essentiel des efforts relève de choix collectifs : le logement, les transports du quotidien, l'énergie.\n\nJe crois donc moins au renoncement absolu qu'à la sobriété. Prendre l'avion moins souvent, pour des séjours plus longs ; préférer le train pour les trajets européens ; se méfier des compagnies qui font du greenwashing en promettant des vols « neutres en carbone » : voilà des gestes réalistes.\n\nLe plus beau des voyages, comme chez Baudelaire, commence peut-être par l'imagination. Encore faut-il qu'il nous reste une planète où rêver d'ailleurs.",
+        "checklist": [
+          "J'ai fait le lien entre les documents de l'unité et la question posée.",
+          "J'ai pesé les deux positions avec des arguments solides.",
+          "J'ai défendu une position nuancée et réaliste en conclusion.",
+          "J'ai utilisé le lexique du climat avec exactitude (le bilan carbone, décarboner, le greenwashing…).",
+          "Mon essai est cohérent : de plus, toutefois, donc, encore faut-il.",
+          "Mon essai compte entre 250 et 280 mots."
+        ]
+      }
     }
   ]
 }

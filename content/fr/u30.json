@@ -2298,7 +2298,21 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u30-l7-wr1",
+        "prompt": "Your friend Hugo has a bad cold and an exam next week. Write him a message of 60 to 80 words to give him advice. Use tu devrais, il vaut mieux and at least two commands (reste, bois, ne sors pas).",
+        "minWords": 60,
+        "maxWords": 80,
+        "model": "Salut Hugo,\nTu as un gros rhume ? Pas de chance, juste avant ton examen ! Tu devrais prendre rendez-vous chez le médecin aujourd'hui. Reste au lit, bois beaucoup d'eau et ne sors pas ce week-end. Il vaut mieux étudier un peu chaque jour et faire des pauses. Si tu veux, je peux t'apporter mes notes de cours demain. Fais attention à toi et guéris vite !\nBises,\nAlex",
+        "checklist": [
+          "I wrote 60 to 80 words and gave several pieces of advice.",
+          "I used tu devrais and il vaut mieux + infinitive.",
+          "I used commands without a subject (reste, bois, ne sors pas).",
+          "I offered help and wished him well.",
+          "I greeted Hugo and signed off."
+        ]
+      }
     }
   ]
 }

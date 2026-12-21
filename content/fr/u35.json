@@ -946,7 +946,22 @@
             ]
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u35-l4-wr1",
+        "prompt": "Exam practice (DELF A2, writing task 2). Your friend Hugo invites you to his birthday party on Saturday, but you can't go. Write him a message of 60 to 80 words: thank him, apologise, explain why you can't come and suggest another day to celebrate.",
+        "minWords": 60,
+        "maxWords": 80,
+        "model": "Salut Hugo,\nMerci beaucoup pour ton invitation ! Je suis vraiment désolé, mais je ne peux pas venir à ta fête samedi. Je pars chez mes grands-parents à Lyon ce week-end : c'est l'anniversaire de ma grand-mère, elle a quatre-vingt-dix ans ! Est-ce qu'on peut se voir dimanche prochain ? Je t'invite au restaurant pour fêter ton anniversaire, et je t'apporterai un petit cadeau. Passe une très bonne soirée !\nBises,\nAlex",
+        "checklist": [
+          "I did all four things: thanked, apologised, explained and suggested another day.",
+          "I wrote 60 to 80 words (the DELF accepts 10 % either side).",
+          "I used a friendly register: salut, tu, bises.",
+          "I linked my ideas with mais, parce que or donc.",
+          "I used the future or aller + verb for the plan.",
+          "I checked my accents, verb endings and agreement."
+        ]
+      }
     }
   ]
 }

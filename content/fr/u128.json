@@ -2212,44 +2212,59 @@
           ],
           "questions": [
             {
-              "q": "What has Noisette just done?",
+              "q": "Que vient de faire Noisette ?",
               "options": [
-                "Defended her PhD thesis on the Coteaux bats",
-                "Opened a bakery",
-                "Moved to Lyon"
+                "Soutenir sa thèse sur les chauves-souris des Coteaux",
+                "Ouvrir une boulangerie",
+                "S'installer à Lyon"
               ],
-              "answer": "Defended her PhD thesis on the Coteaux bats"
+              "answer": "Soutenir sa thèse sur les chauves-souris des Coteaux"
             },
             {
-              "q": "Why does Plume feel proud?",
+              "q": "Pourquoi Plume est-elle fière ?",
               "options": [
-                "The Region promised to renovate the little railway line",
-                "She won a dance contest",
-                "She bought a new bike"
+                "La Région a promis de rénover la petite ligne de train",
+                "Elle a gagné un concours de danse",
+                "Elle s'est acheté un vélo neuf"
               ],
-              "answer": "The Region promised to renovate the little railway line"
+              "answer": "La Région a promis de rénover la petite ligne de train"
             },
             {
-              "q": "What do Olive and Basile do, despite their old argument?",
+              "q": "Que font Olive et Basile, malgré leur vieille dispute ?",
               "options": [
-                "They share the same brioche",
-                "They refuse to speak",
-                "They leave early"
+                "Ils partagent la même brioche",
+                "Ils refusent de se parler",
+                "Ils partent tôt"
               ],
-              "answer": "They share the same brioche"
+              "answer": "Ils partagent la même brioche"
             },
             {
-              "q": "How does the story end?",
+              "q": "Comment l'histoire se termine-t-elle ?",
               "options": [
-                "Minou dozes off on the low wall",
-                "Minou leaves Vallonsec",
-                "The festival is cancelled"
+                "Minou s'assoupit sur le muret",
+                "Minou quitte Vallonsec",
+                "La fête est annulée"
               ],
-              "answer": "Minou dozes off on the low wall"
+              "answer": "Minou s'assoupit sur le muret"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u128-l5-wr1",
+        "prompt": "Discours (300 à 350 mots). Le club de conversation de la médiathèque de Vallonsec, que vous fréquentez depuis vos débuts en français, organise sa soirée de fin d'année. On vous demande de prendre la parole : racontez ce que l'apprentissage de cette langue vous a appris, remerciez ceux qui vous ont accompagné(e) et terminez par un mot pour ceux qui commencent. Soignez particulièrement la langue : c'est votre dernier exercice du cours.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "Chers amis, chers bénévoles du club,\n\nQuand je suis arrivé ici pour la première fois, je ne savais dire que « bonjour » et « merci ». Je me souviens d'avoir demandé à la boulangerie « un pain de chocolat », et d'avoir confondu, le même jour, « un poisson » et « un poison ». Le boulanger ne s'en est pas formalisé ; il m'a vendu une chocolatine, en m'expliquant qu'à Toulouse, c'était le seul mot qui vaille.\n\nCe soir, on m'a demandé de dire ce que le français m'a appris. Je pourrais vous parler du subjonctif, que j'ai longtemps fui avant de m'y résoudre, ou de l'accord des participes des verbes pronominaux, auquel je me suis évertué pendant des semaines sans jamais être tout à fait sûr de moi. Mais ce n'est pas l'essentiel.\n\nLe français m'a d'abord appris l'humilité. On ne se targue pas longtemps de ses progrès quand une enfant de six ans vous corrige au marché. Il m'a appris la patience : une langue ne se conquiert pas, elle s'apprivoise, mot après mot, faute après faute. Il m'a appris, enfin, que chaque mot a une histoire. Derrière une expression comme « les moutons de Panurge » se cache un livre de la Renaissance ; derrière « cultiver son jardin », toute une philosophie.\n\nJe voudrais remercier ceux qui m'ont accompagné. Les bénévoles du club, d'abord, qui ont eu la bonté de ne jamais rire de mes pataquès, du moins pas devant moi. Les habitants de Vallonsec, ensuite, qui ont accepté de répéter, de ralentir, de reformuler. Vous m'avez offert bien plus qu'une langue : une place parmi vous.\n\nÀ ceux qui commencent, je dirai simplement ceci : n'ayez pas peur de vous tromper. Chaque erreur est une étape, et non un échec. Il y a quelques années, j'aurais eu honte de prendre la parole devant vous ; ce soir, je m'en enorgueillis un peu, et j'espère que vous me le pardonnerez.\n\nUne langue, au fond, ne s'achève jamais. Pour moi aussi, ce soir n'est pas une fin : c'est un nouveau commencement. Merci à tous.",
+        "checklist": [
+          "J'ai respecté le genre du discours : adresse au public, récit, remerciements, message final.",
+          "J'ai trouvé un ton personnel, sincère et une pointe d'humour.",
+          "Mon discours est construit et progresse vers une chute marquante.",
+          "J'ai soigné la langue : verbes pronominaux bien accordés, mots justes, aucun pléonasme.",
+          "J'ai réinvesti des références et des expressions vues dans le cours.",
+          "Mon discours compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

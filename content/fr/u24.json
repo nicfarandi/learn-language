@@ -504,7 +504,7 @@
         {
           "id": "u24-l3-n2",
           "title": "Time words and their tense",
-          "body": "**Encore** (still) and **pendant des heures** (for hours) describe something that carried on, so they go with the **imparfait**. **De nouveau** (again) and **tout de suite** (right away) describe something that happened, so they go with the **passé composé**.",
+          "body": "**Encore** (still) describes something that carried on, so it goes with the **imparfait**. **Pendant des heures** (for hours) gives the length of an action that is over, so it goes with the **passé composé**: *nous avons attendu pendant des heures*. **De nouveau** (again) and **tout de suite** (right away) describe something that happened, so they go with the **passé composé** too.",
           "examples": [
             {
               "fr": "Il pleuvait encore à midi.",
@@ -2207,7 +2207,21 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u24-l7-wr1",
+        "prompt": "You missed your friend Capucine's party on Saturday because of a problem on the road. Write her a message of 60 to 80 words: apologise, describe the scene (the weather, what you were doing) and tell what happened. Use the imparfait for the scene and the passé composé for the events.",
+        "minWords": 60,
+        "maxWords": 80,
+        "model": "Chère Capucine,\nJe suis désolé pour samedi soir. Je roulais vers chez toi et il pleuvait beaucoup. Tout à coup, j'ai entendu un bruit bizarre : un pneu était crevé ! Il n'y avait pas de roue de secours dans la voiture, alors j'ai appelé le garage. J'ai attendu la dépanneuse pendant deux heures sous la pluie. Quand je suis enfin arrivé chez moi, il était minuit. Tu me racontes ta fête ?\nBises,\nAlex",
+        "checklist": [
+          "I wrote 60 to 80 words, apologised and explained what happened.",
+          "I used the imparfait for the scene (je roulais, il pleuvait).",
+          "I used the passé composé for the events (j'ai entendu, j'ai appelé).",
+          "I used tout à coup, alors or quand to link the story.",
+          "I greeted Capucine and signed off."
+        ]
+      }
     }
   ]
 }

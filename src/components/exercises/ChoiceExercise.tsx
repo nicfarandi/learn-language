@@ -1,42 +1,51 @@
 import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import type { Exercise } from '../../utils/exercises';
-import { keepPunctuation, type Verdict } from '../../utils/text';
+import { checkTyped, keepPunctuation, type Verdict } from '../../utils/text';
 import { sayIfListening } from '../../services/audio';
 import { phonetic } from '../../content/phonetics';
 import { fonts, radius, spacing, typography, useStyles, type Palette } from '../../theme';
 import { OptionButton, type OptionState } from '../OptionButton';
 import { SlowButton, SpeakButton } from '../SpeakButton';
-import { exerciseText, SpeechBubble, Title, useNeighbour } from './parts';
+import { AnswerInput, exerciseText, SpeechBubble, Title, useNeighbour } from './parts';
 
-type Choice = Extract<Exercise, { kind: 'pick' | 'listen' | 'gap' }>;
+type Choice = Extract<Exercise, { kind: 'pick' | 'listen' | 'gap' | 'question' }>;
 
 /**
- * Pick the meaning, listen and pick, and fill the gap: one right option among a few. Choosing only selects
- * (and can be changed); the Check button in the lesson footer commits the answer.
+ * Pick the meaning, listen and pick, fill the gap, or answer a reading question again: one right option among
+ * a few. Choosing only selects (and can be changed); the Check button in the lesson footer commits the answer.
+ * A gap answered right in an earlier run comes `typed`: no options, the learner types the missing word.
+ * `struck`: options already tried and wrong (a second try), shown crossed out.
  */
-export function ChoiceExercise({ exercise, locked, onChange }: {
-  exercise: Choice; locked: boolean; onChange: (v: Verdict | null) => void;
+export function ChoiceExercise({ exercise, locked, onChange, onSubmit, struck = [] }: {
+  exercise: Choice; locked: boolean; onChange: (v: Verdict | null, value?: string) => void; onSubmit?: () => void;
+  struck?: readonly string[];
 }) {
   const s = useStyles(makeStyles);
   const t = useStyles(exerciseText);
   const who = useNeighbour();
   const [chosen, setChosen] = useState<string | null>(null);
+  const [text, setText] = useState('');
+  const typed = exercise.kind === 'gap' && exercise.typed === true;
+  const accepted = exercise.kind === 'gap' ? exercise.accepted ?? [exercise.answer] : [exercise.answer];
   // Options are French when the learner hears or builds French: selecting one says it.
   const frenchOptions = exercise.kind === 'listen' || exercise.kind === 'gap' || (exercise.kind === 'pick' && exercise.direction === 'en-fr');
 
   const stateOf = (option: string): OptionState => {
-    if (!locked) return option === chosen ? 'selected' : 'idle';
+    if (!locked) return option === chosen ? 'selected' : struck.includes(option) ? 'wrong' : 'idle';
     if (option === exercise.answer) return 'right';
-    if (option === chosen) return 'wrong';
+    if (option === chosen || struck.includes(option)) return 'wrong';
     return 'faded';
   };
 
   const choose = (o: string) => {
     setChosen(o);
-    onChange(o === exercise.answer ? 'right' : 'wrong');
+    onChange(o === exercise.answer ? 'right' : 'wrong', o);
     if (frenchOptions && exercise.kind !== 'gap') sayIfListening(o);
   };
+  const typedVerdict = text.trim() ? checkTyped(text, accepted) : null;
+  const gapFill = typed ? (text.trim() || null) : chosen;
+  const gapState = !locked ? 'idle' : typed ? (typedVerdict === 'wrong' ? 'wrong' : 'right') : chosen === exercise.answer ? 'right' : 'wrong';
 
   return (
     <View style={s.wrap}>
@@ -74,21 +83,46 @@ export function ChoiceExercise({ exercise, locked, onChange }: {
       )}
       {exercise.kind === 'gap' && (
         <>
-          <Title>Fill in the blank</Title>
+          <Title>{typed ? 'Type the missing word' : 'Fill in the blank'}</Title>
           <SpeechBubble who={who}>
-            <GapSentence prompt={exercise.prompt} filled={chosen} state={locked ? (chosen === exercise.answer ? 'right' : 'wrong') : 'idle'} />
+            <GapSentence prompt={exercise.prompt} filled={gapFill} state={gapState} />
           </SpeechBubble>
           <Text style={t.hint}>{exercise.hint}</Text>
+          {typed && <Text style={t.hint}>You got this one right before, so no options this time.</Text>}
         </>
       )}
-      <View style={exercise.kind === 'listen' || exercise.kind === 'gap' ? s.grid : s.options}>
-        {exercise.options.map((o) => (
-          <View key={o} style={exercise.kind === 'listen' || exercise.kind === 'gap' ? s.cell : undefined}>
-            <OptionButton label={o} state={stateOf(o)} disabled={locked} onPress={() => choose(o)} center={exercise.kind !== 'pick'}
-              sub={exercise.kind === 'listen' ? phonetic(o) : undefined} />
-          </View>
-        ))}
-      </View>
+      {exercise.kind === 'question' && (
+        <>
+          <Title>A question on your reading</Title>
+          <SpeechBubble who={who}>
+            <Text style={t.hint}>{exercise.title}</Text>
+            <Text style={t.en}>{exercise.prompt}</Text>
+          </SpeechBubble>
+        </>
+      )}
+      {typed ? (
+        <AnswerInput
+          value={text}
+          locked={locked}
+          onSubmit={() => onSubmit?.()}
+          placeholder="Type the missing word"
+          label="The missing word in French"
+          onChangeText={(v) => {
+            setText(v);
+            onChange(v.trim() ? checkTyped(v, accepted) : null, v);
+          }}
+        />
+      ) : (
+        <View style={exercise.kind === 'listen' || exercise.kind === 'gap' ? s.grid : s.options}>
+          {exercise.options.map((o) => (
+            <View key={o} style={exercise.kind === 'listen' || exercise.kind === 'gap' ? s.cell : undefined}>
+              <OptionButton label={o} state={stateOf(o)} disabled={locked || struck.includes(o)} onPress={() => choose(o)}
+                center={exercise.kind !== 'pick' && exercise.kind !== 'question'}
+                sub={exercise.kind === 'listen' ? phonetic(o) : undefined} />
+            </View>
+          ))}
+        </View>
+      )}
     </View>
   );
 }

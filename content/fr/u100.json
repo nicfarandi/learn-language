@@ -740,22 +740,22 @@
           ],
           "questions": [
             {
-              "q": "What did the students announce in 2022?",
+              "q": "Qu'ont annoncé les étudiants en 2022 ?",
               "options": [
-                "They were turning down the careers on offer",
-                "They were going to study abroad",
-                "They wanted higher salaries"
+                "Ils refusaient les carrières qu'on leur proposait",
+                "Ils allaient étudier à l'étranger",
+                "Ils voulaient des salaires plus élevés"
               ],
-              "answer": "They were turning down the careers on offer"
+              "answer": "Ils refusaient les carrières qu'on leur proposait"
             },
             {
-              "q": "What criticism is mentioned?",
+              "q": "Quelle critique est mentionnée ?",
               "options": [
-                "Changing course is a luxury for those with little to lose",
-                "It is illegal",
-                "It harms the economy"
+                "Changer de voie est un luxe réservé à ceux qui ont peu à perdre",
+                "C'est illégal",
+                "Cela nuit à l'économie"
               ],
-              "answer": "Changing course is a luxury for those with little to lose"
+              "answer": "Changer de voie est un luxe réservé à ceux qui ont peu à perdre"
             }
           ]
         }
@@ -1908,44 +1908,59 @@
           ],
           "questions": [
             {
-              "q": "How many clients does Léa have now?",
+              "q": "Combien de clients Léa a-t-elle aujourd'hui ?",
               "options": [
-                "Thirty",
-                "Forty-five",
-                "Fifty-two"
+                "Trente",
+                "Quarante-cinq",
+                "Cinquante-deux"
               ],
-              "answer": "Fifty-two"
+              "answer": "Cinquante-deux"
             },
             {
-              "q": "What is her area for improvement?",
+              "q": "Quel est son axe d'amélioration ?",
               "options": [
-                "Her reports are often late",
-                "She has lost clients",
-                "She works too slowly with clients"
+                "Ses comptes rendus arrivent souvent en retard",
+                "Elle a perdu des clients",
+                "Elle travaille trop lentement avec les clients"
               ],
-              "answer": "Her reports are often late"
+              "answer": "Ses comptes rendus arrivent souvent en retard"
             },
             {
-              "q": "What does Agnès propose about working from home?",
+              "q": "Que propose Agnès au sujet du télétravail ?",
               "options": [
-                "A three-month trial of two days a week",
-                "No change",
-                "Working from home every day"
+                "Un essai de trois mois, à raison de deux jours par semaine",
+                "Aucun changement",
+                "Le télétravail tous les jours"
               ],
-              "answer": "A three-month trial of two days a week"
+              "answer": "Un essai de trois mois, à raison de deux jours par semaine"
             },
             {
-              "q": "What feedback does Léa give Agnès?",
+              "q": "Quel retour Léa fait-elle à Agnès ?",
               "options": [
-                "Monday meetings are too long",
-                "Her salary is too low",
-                "She wants a new manager"
+                "Les réunions du lundi sont trop longues",
+                "Son salaire est trop bas",
+                "Elle veut changer de responsable"
               ],
-              "answer": "Monday meetings are too long"
+              "answer": "Les réunions du lundi sont trop longues"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u100-l5-wr1",
+        "prompt": "Essai argumenté (250 à 280 mots). Comme Léa, de nombreux salariés demandent à télétravailler davantage. Un magazine consacré au monde du travail pose la question : « Le travail hybride est-il l'avenir de l'entreprise ? » Vous rédigez un essai qui examine les avantages et les risques du télétravail, pour les salariés comme pour les entreprises, puis prend position.",
+        "minWords": 250,
+        "maxWords": 280,
+        "model": "Le travail hybride, avenir de l'entreprise ?\n\nIl y a quelques années encore, le télétravail restait une exception. Depuis la crise sanitaire, il s'est installé dans de nombreux bureaux, au point que beaucoup de salariés, à l'occasion de leur entretien annuel, demandent un ou deux jours de plus à domicile. Le travail hybride, qui alterne présentiel et distanciel, est-il pour autant le modèle de demain ?\n\nSes avantages sont indéniables. Pour le salarié, il supprime une partie des trajets domicile-travail, ce qui représente un gain de temps, d'argent et de fatigue. Il permet aussi de se concentrer loin du bruit des bureaux ouverts. Pour l'entreprise, la productivité ne semble pas en pâtir, à condition que le travail soit bien organisé ; elle peut même recruter des talents qui vivent loin de ses locaux.\n\nCe modèle comporte toutefois des risques. La porosité entre vie privée et vie professionnelle guette ceux qui restent joignables du matin au soir. La fatigue numérique, liée aux visioconférences à répétition, est réelle. Surtout, l'éloignement peut affaiblir le sentiment d'appartenance : une culture d'entreprise se construit aussi autour de la machine à café, dans les échanges informels.\n\nLe travail hybride n'est donc ni une panacée ni une menace. Tout dépend de la manière dont il est encadré. Un accord d'entreprise clair, un droit à la déconnexion respecté et des journées communes au bureau, consacrées aux réunions et aux projets d'équipe, permettent de concilier autonomie et cohésion.\n\nL'avenir n'appartient sans doute ni au tout-présentiel ni au tout-distanciel, mais aux entreprises qui sauront faire confiance à leurs équipes.",
+        "checklist": [
+          "J'ai situé le sujet et posé une problématique claire.",
+          "J'ai examiné les avantages et les risques, du point de vue du salarié et de l'entreprise.",
+          "J'ai pris une position nuancée et l'ai justifiée par des propositions concrètes.",
+          "Mes paragraphes s'enchaînent logiquement (toutefois, surtout, donc).",
+          "J'ai employé le lexique de l'unité avec précision (le présentiel, la porosité, le sentiment d'appartenance…).",
+          "Mon essai compte entre 250 et 280 mots."
+        ]
+      }
     }
   ]
 }

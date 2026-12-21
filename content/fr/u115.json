@@ -945,31 +945,31 @@
           ],
           "questions": [
             {
-              "q": "What does the Cicada promise the Ant?",
+              "q": "Que promet la Cigale à la Fourmi ?",
               "options": [
-                "To pay her back with interest before the harvest",
-                "To sing for her all winter",
-                "To give her half of her food"
+                "De la rembourser, intérêts compris, avant la récolte",
+                "De chanter pour elle tout l'hiver",
+                "De lui donner la moitié de sa nourriture"
               ],
-              "answer": "To pay her back with interest before the harvest"
+              "answer": "De la rembourser, intérêts compris, avant la récolte"
             },
             {
-              "q": "What does \"C'est là son moindre défaut\" really mean?",
+              "q": "Que veut vraiment dire « C'est là son moindre défaut » ?",
               "options": [
-                "The Ant is not generous at all",
-                "The Ant has many small faults",
-                "The Ant lends to everyone"
+                "La Fourmi n'est pas du tout généreuse",
+                "La Fourmi a beaucoup de petits défauts",
+                "La Fourmi prête à tout le monde"
               ],
-              "answer": "The Ant is not generous at all"
+              "answer": "La Fourmi n'est pas du tout généreuse"
             },
             {
-              "q": "Where is the moral of this fable?",
+              "q": "Où se trouve la morale de cette fable ?",
               "options": [
-                "There is none: the Ant's last line takes its place",
-                "In the first line",
-                "In a separate final stanza"
+                "Il n'y en a pas : la dernière réplique de la Fourmi en tient lieu",
+                "Au premier vers",
+                "Dans une strophe finale à part"
               ],
-              "answer": "There is none: the Ant's last line takes its place"
+              "answer": "Il n'y en a pas : la dernière réplique de la Fourmi en tient lieu"
             }
           ]
         }
@@ -2421,44 +2421,59 @@
           ],
           "questions": [
             {
-              "q": "What does Monsieur Jourdain want help with?",
+              "q": "Pour quoi Monsieur Jourdain demande-t-il de l'aide ?",
               "options": [
-                "A love note for a lady of high rank",
-                "A speech for the king",
-                "A letter to his tailor"
+                "Un billet doux pour une dame de qualité",
+                "Un discours pour le roi",
+                "Une lettre à son tailleur"
               ],
-              "answer": "A love note for a lady of high rank"
+              "answer": "Un billet doux pour une dame de qualité"
             },
             {
-              "q": "What does he discover during the lesson?",
+              "q": "Que découvre-t-il pendant la leçon ?",
               "options": [
-                "That he has been speaking prose all his life",
-                "That he is a gifted poet",
-                "That the marchioness loves him"
+                "Qu'il fait de la prose depuis toujours",
+                "Qu'il est un poète doué",
+                "Que la marquise l'aime"
               ],
-              "answer": "That he has been speaking prose all his life"
+              "answer": "Qu'il fait de la prose depuis toujours"
             },
             {
-              "q": "Which version of the sentence does the teacher think is best?",
+              "q": "Quelle version de la phrase le maître juge-t-il la meilleure ?",
               "options": [
-                "Monsieur Jourdain's own, simple one",
-                "The one about hearts reduced to ashes",
-                "The last of the five rearrangements"
+                "Celle de Monsieur Jourdain lui-même, toute simple",
+                "Celle où les cœurs sont réduits en cendres",
+                "La dernière des cinq combinaisons"
               ],
-              "answer": "Monsieur Jourdain's own, simple one"
+              "answer": "Celle de Monsieur Jourdain lui-même, toute simple"
             },
             {
-              "q": "Why is Monsieur Jourdain's last speech funny?",
+              "q": "Pourquoi la dernière réplique de Monsieur Jourdain est-elle drôle ?",
               "options": [
-                "He is proud of a 'talent' that everyone shares",
-                "He finally admits he knows nothing",
-                "He refuses to pay the teacher"
+                "Il est fier d'un « talent » que tout le monde partage",
+                "Il avoue enfin qu'il ne sait rien",
+                "Il refuse de payer le maître"
               ],
-              "answer": "He is proud of a 'talent' that everyone shares"
+              "answer": "Il est fier d'un « talent » que tout le monde partage"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u115-l5-wr1",
+        "prompt": "Essai (300 à 350 mots). Molière affirmait que « le devoir de la comédie » était de « corriger les hommes en les divertissant ». Une revue de théâtre vous demande un essai sur cette question : « Le rire peut-il vraiment corriger les mœurs ? » Appuyez-vous sur des exemples précis tirés de Molière, de La Fontaine ou de Voltaire, et défendez une thèse nuancée.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "Le rire corrige-t-il les mœurs ?\n\nEn 1664, alors que son Tartuffe vient d'être interdit, Molière écrit au roi que « le devoir de la comédie » est de « corriger les hommes en les divertissant ». La formule est belle. Mais est-elle vraie ? Un spectateur qui a ri d'Harpagon sort-il du théâtre moins avare ?\n\nOn peut en douter. Le rire a ceci de confortable qu'il vise toujours les autres. Le bourgeois qui s'esclaffe devant Monsieur Jourdain, prêt à tout pour passer pour une personne de qualité, ne songe pas un instant qu'il pourrait être ce parvenu. La comédie flatte ainsi celui qu'elle prétend corriger : elle lui offre le plaisir de se sentir supérieur. Quant aux dévots que visait la pièce, loin de se reconnaître dans Tartuffe, ils la firent interdire.\n\nCette dernière remarque, pourtant, retourne l'argument. Si le rire était inoffensif, pourquoi aurait-on combattu Molière avec tant d'acharnement ? C'est que le ridicule est une arme redoutable. On peut réfuter un argument ; on se relève mal d'un éclat de rire. Voltaire l'avait bien compris, qui préférait la raillerie aux longs traités pour combattre le fanatisme et l'intolérance. Le rire ne convertit pas les individus, mais il désarme les puissants en leur ôtant leur prestige.\n\nSans doute faut-il donc déplacer la question. Le rire ne corrige pas un avare, mais il peut changer le regard d'une société. Une conduite qui fait rire toute une salle devient difficile à assumer en public ; un vice tourné en ridicule perd de son prestige. Les fables de La Fontaine n'ont jamais rendu personne prévoyant, mais elles ont appris à des générations d'enfants à se méfier des flatteurs.\n\nLe rire n'est pas une leçon de morale ; c'est un miroir. Il ne réforme personne malgré lui, mais il donne à chacun, pour peu qu'il accepte de s'y reconnaître, l'occasion de se corriger lui-même. Molière n'en demandait sans doute pas davantage.",
+        "checklist": [
+          "J'ai problématisé la citation au lieu de simplement l'approuver.",
+          "J'ai construit une argumentation dialectique qui retourne l'objection.",
+          "Mes exemples littéraires sont précis et exacts (Tartuffe, Harpagon, Monsieur Jourdain, Voltaire).",
+          "Ma conclusion propose une thèse nuancée et personnelle.",
+          "Mon style est soutenu, varié et maîtrisé.",
+          "Mon essai compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

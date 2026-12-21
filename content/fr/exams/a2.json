@@ -1,0 +1,339 @@
+{
+  "id": "a2",
+  "level": "A2",
+  "title": "DELF A2",
+  "summary": "Four papers, each out of 25. You pass with 50 out of 100, and you need at least 5 out of 25 in every paper.",
+  "passMark": 50,
+  "minPerPaper": 5,
+  "papers": [
+    {
+      "id": "a2-p1",
+      "kind": "listening",
+      "title": "Compréhension de l'oral",
+      "minutes": 25,
+      "maxScore": 25,
+      "intro": "You will hear four recordings: an announcement at an airport, a phone message, a short radio programme and a conversation between two friends. Read the questions before you listen. You hear each recording twice. Answer the questions.",
+      "documents": [
+        {
+          "id": "a2-p1-d1",
+          "kind": "dialogue",
+          "title": "Document 1 : une annonce à l'aéroport",
+          "source": "Written for the course",
+          "intro": "You are waiting for your plane. You hear this announcement.",
+          "lines": [
+            { "who": "L'annonce", "fr": "Mesdames et messieurs, votre attention, s'il vous plaît.", "en": "Ladies and gentlemen, your attention, please." },
+            { "who": "L'annonce", "fr": "Le vol AF 7614 pour Marseille partira avec une heure de retard.", "en": "Flight AF 7614 to Marseille will leave an hour late." },
+            { "who": "L'annonce", "fr": "À cause de la neige, l'avion n'est pas encore arrivé de Paris.", "en": "Because of the snow, the plane hasn't arrived from Paris yet." },
+            { "who": "L'annonce", "fr": "Le départ est maintenant prévu à quinze heures quarante.", "en": "Departure is now planned for 3:40 pm." },
+            { "who": "L'annonce", "fr": "Attention : les passagers monteront dans l'avion à la porte 18, et non à la porte 12.", "en": "Please note: passengers will board the plane at gate 18, not gate 12." },
+            { "who": "L'annonce", "fr": "En attendant, vous pouvez prendre un repas gratuit au restaurant du premier étage.", "en": "While you wait, you can have a free meal at the restaurant on the first floor." },
+            { "who": "L'annonce", "fr": "Il suffit de montrer votre carte d'embarquement.", "en": "You just need to show your boarding pass." },
+            { "who": "L'annonce", "fr": "Nous vous prions de nous excuser pour ce retard.", "en": "We apologise for this delay." }
+          ],
+          "questions": [
+            { "q": "L'avion va à…", "options": ["Paris", "Marseille", "Nice"], "answer": "Marseille" },
+            { "q": "Pourquoi l'avion est-il en retard ?", "options": ["À cause de la neige", "À cause du vent", "À cause d'un passager malade"], "answer": "À cause de la neige" },
+            { "q": "Le départ est prévu à…", "options": ["14 h 40", "15 h 40", "16 h 40"], "answer": "15 h 40" },
+            { "kind": "truefalse", "q": "Les passagers vont à la porte 12.", "answer": false, "line": 4 },
+            { "q": "En attendant, les passagers peuvent…", "options": ["manger gratuitement", "changer de vol", "rentrer chez eux"], "answer": "manger gratuitement" },
+            { "q": "Pour avoir le repas, il faut montrer…", "options": ["son passeport", "sa carte d'embarquement", "sa valise"], "answer": "sa carte d'embarquement" }
+          ]
+        },
+        {
+          "id": "a2-p1-d2",
+          "kind": "dialogue",
+          "title": "Document 2 : un message de Thomas",
+          "source": "Written for the course",
+          "intro": "Clara had friends to dinner yesterday. Today she finds this message on her phone.",
+          "lines": [
+            { "who": "Thomas", "fr": "Salut Clara, c'est Thomas.", "en": "Hi Clara, it's Thomas." },
+            { "who": "Thomas", "fr": "Je t'appelle parce que j'ai un petit problème.", "en": "I'm calling because I have a small problem." },
+            { "who": "Thomas", "fr": "Hier soir, j'ai oublié mon sac chez toi, après le dîner.", "en": "Last night I left my bag at your place, after dinner." },
+            { "who": "Thomas", "fr": "Dedans, il y a mes clés et mon portefeuille.", "en": "My keys and my wallet are in it." },
+            { "who": "Thomas", "fr": "Je crois qu'il est sous une chaise, dans l'entrée.", "en": "I think it's under a chair, in the hall." },
+            { "who": "Thomas", "fr": "Cette nuit, j'ai dormi chez mon frère, parce que je n'avais pas mes clés.", "en": "Last night I slept at my brother's, because I didn't have my keys." },
+            { "who": "Thomas", "fr": "Est-ce que je peux passer le chercher ce soir, vers dix-neuf heures ?", "en": "Can I come and get it this evening, around seven?" },
+            { "who": "Thomas", "fr": "Si tu n'es pas là, tu peux le laisser chez ta voisine, madame Lopez ?", "en": "If you're not in, can you leave it with your neighbour, Mrs Lopez?" },
+            { "who": "Thomas", "fr": "Rappelle-moi sur mon portable. Et encore bravo pour le dîner, c'était délicieux !", "en": "Call me back on my mobile. And well done again for the dinner, it was delicious!" }
+          ],
+          "questions": [
+            { "q": "Qu'est-ce que Thomas a oublié chez Clara ?", "options": ["son sac", "son téléphone", "sa veste"], "answer": "son sac" },
+            { "kind": "truefalse", "q": "Les clés de Thomas sont dans son sac.", "answer": true, "line": 3 },
+            { "q": "Où Thomas a-t-il dormi ?", "options": ["chez Clara", "chez son frère", "à l'hôtel"], "answer": "chez son frère" },
+            { "q": "Thomas veut passer…", "options": ["ce soir vers 19 h", "demain matin", "à midi"], "answer": "ce soir vers 19 h" },
+            { "q": "Si Clara n'est pas là, elle peut laisser le sac…", "options": ["devant la porte", "chez sa voisine", "au café"], "answer": "chez sa voisine" },
+            { "kind": "truefalse", "q": "Thomas n'a pas aimé le dîner.", "answer": false, "line": 8 }
+          ]
+        },
+        {
+          "id": "a2-p1-d3",
+          "kind": "dialogue",
+          "title": "Document 3 : les sorties du week-end",
+          "source": "Written for the course",
+          "intro": "You hear this on a local radio station.",
+          "lines": [
+            { "who": "La journaliste", "fr": "Et maintenant, les sorties du week-end !", "en": "And now, what's on this weekend!" },
+            { "who": "La journaliste", "fr": "Dimanche prochain, ce sera la fête du vélo à Saint-Aubin.", "en": "Next Sunday it's the cycling festival in Saint-Aubin." },
+            { "who": "La journaliste", "fr": "Toute la journée, le centre-ville sera fermé aux voitures.", "en": "All day long, the town centre will be closed to cars." },
+            { "who": "La journaliste", "fr": "Le matin, il y aura une grande balade de vingt kilomètres le long de la rivière.", "en": "In the morning there will be a big twenty-kilometre ride along the river." },
+            { "who": "La journaliste", "fr": "Le départ aura lieu à neuf heures, devant la mairie.", "en": "It will start at nine o'clock, in front of the town hall." },
+            { "who": "La journaliste", "fr": "L'après-midi, les enfants pourront apprendre à réparer leur vélo.", "en": "In the afternoon, children will be able to learn how to repair their bike." },
+            { "who": "La journaliste", "fr": "Vous n'avez pas de vélo ? Pas de problème : vous pourrez en louer un pour cinq euros la journée.", "en": "You don't have a bike? No problem: you'll be able to hire one for five euros a day." },
+            { "who": "La journaliste", "fr": "Et s'il pleut ? La fête aura lieu le dimanche suivant.", "en": "And if it rains? The festival will take place the following Sunday." },
+            { "who": "La journaliste", "fr": "Plus d'informations sur le site de la mairie.", "en": "More information on the town hall's website." }
+          ],
+          "questions": [
+            { "q": "Dimanche, le centre-ville sera…", "options": ["fermé aux voitures", "fermé aux vélos", "fermé aux enfants"], "answer": "fermé aux voitures" },
+            { "q": "La balade fait…", "options": ["2 km", "12 km", "20 km"], "answer": "20 km" },
+            { "q": "On part…", "options": ["à 9 h, devant la mairie", "à 9 h, devant la gare", "à 10 h, devant la mairie"], "answer": "à 9 h, devant la mairie" },
+            { "kind": "truefalse", "q": "L'après-midi, les enfants apprendront à réparer leur vélo.", "answer": true, "line": 5 },
+            { "q": "Louer un vélo coûte…", "options": ["rien du tout", "5 € la journée", "15 € la journée"], "answer": "5 € la journée" },
+            { "q": "S'il pleut…", "options": ["la fête aura lieu le dimanche suivant", "la fête sera dans la mairie", "il n'y aura pas de fête cette année"], "answer": "la fête aura lieu le dimanche suivant" }
+          ]
+        },
+        {
+          "id": "a2-p1-d4",
+          "kind": "dialogue",
+          "title": "Document 4 : lundi matin au bureau",
+          "source": "Written for the course",
+          "intro": "Two colleagues, Nadia and Julien, talk about their weekend.",
+          "lines": [
+            { "who": "Nadia", "fr": "Salut Julien ! Alors, ce week-end à la montagne, c'était comment ?", "en": "Hi Julien! So, how was the weekend in the mountains?" },
+            { "who": "Julien", "fr": "Super ! Il faisait beau et il y avait encore de la neige.", "en": "Great! The weather was lovely and there was still snow." },
+            { "who": "Nadia", "fr": "Tu as fait du ski ?", "en": "Did you go skiing?" },
+            { "who": "Julien", "fr": "Non, je suis tombé vendredi soir et j'avais mal au genou. Alors j'ai fait des balades à pied.", "en": "No, I fell on Friday evening and my knee hurt. So I went for walks." },
+            { "who": "Nadia", "fr": "Oh non ! Et ton genou, ça va mieux ?", "en": "Oh no! And your knee, is it better?" },
+            { "who": "Julien", "fr": "Oui, beaucoup mieux. Et toi, qu'est-ce que tu as fait ?", "en": "Yes, much better. And what did you do?" },
+            { "who": "Nadia", "fr": "Je suis restée à Lyon. Samedi, j'ai aidé ma sœur à déménager.", "en": "I stayed in Lyon. On Saturday I helped my sister move house." },
+            { "who": "Julien", "fr": "Ah oui ? Elle habite où maintenant ?", "en": "Oh really? Where does she live now?" },
+            { "who": "Nadia", "fr": "Dans un appartement plus grand, près du parc. Mais il est au cinquième étage, sans ascenseur !", "en": "In a bigger flat, near the park. But it's on the fifth floor, with no lift!" },
+            { "who": "Julien", "fr": "Aïe ! Et dimanche ?", "en": "Ouch! And on Sunday?" },
+            { "who": "Nadia", "fr": "Dimanche, je me suis reposée. J'ai regardé un film et je me suis couchée tôt.", "en": "On Sunday I rested. I watched a film and went to bed early." }
+          ],
+          "questions": [
+            { "q": "Quel temps faisait-il à la montagne ?", "options": ["Il faisait beau.", "Il pleuvait.", "Il y avait du brouillard."], "answer": "Il faisait beau." },
+            { "kind": "truefalse", "q": "Julien a fait du ski tout le week-end.", "answer": false, "line": 3 },
+            { "q": "Pourquoi Julien n'a-t-il pas fait de ski ?", "options": ["Il avait mal au genou.", "Il n'y avait pas de neige.", "Il travaillait."], "answer": "Il avait mal au genou." },
+            { "q": "Samedi, Nadia…", "options": ["a aidé sa sœur à déménager", "est allée à la montagne", "a travaillé au bureau"], "answer": "a aidé sa sœur à déménager" },
+            { "q": "Le nouvel appartement de la sœur est…", "options": ["plus petit", "plus grand", "au rez-de-chaussée"], "answer": "plus grand" },
+            { "kind": "truefalse", "q": "Il y a un ascenseur dans l'immeuble de la sœur.", "answer": false, "line": 8 },
+            { "q": "Dimanche, Nadia…", "options": ["s'est reposée", "a fait du sport", "est sortie avec des amis"], "answer": "s'est reposée" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-p2",
+      "kind": "reading",
+      "title": "Compréhension des écrits",
+      "minutes": 30,
+      "maxScore": 25,
+      "intro": "Read four documents: an email, a programme of activities, the rules of a youth hostel and a short newspaper article. Answer the questions on each one. For true or false, also pick the line that proves your answer.",
+      "documents": [
+        {
+          "id": "a2-p2-d1",
+          "kind": "letter",
+          "title": "Document 1 : une invitation",
+          "source": "Written for the course",
+          "intro": "You receive this email from your friend Inès.",
+          "lines": [
+            { "fr": "De : Inès Morel", "en": "From: Inès Morel" },
+            { "fr": "À : Lucas, Hana, Karim, Sofia", "en": "To: Lucas, Hana, Karim, Sofia" },
+            { "fr": "Objet : ma fête samedi !", "en": "Subject: my party on Saturday!" },
+            { "fr": "Bonjour à tous,", "en": "Hello everyone," },
+            { "fr": "Comme vous le savez, j'ai déménagé le mois dernier, et j'ai enfin fini de peindre mon appartement !", "en": "As you know, I moved last month, and I've finally finished painting my flat!" },
+            { "fr": "Pour fêter ça, je vous invite samedi 14 juin, à partir de dix-neuf heures.", "en": "To celebrate, I'm inviting you on Saturday 14 June, from seven in the evening." },
+            { "fr": "Ce sera un repas simple : j'achèterai les boissons et je ferai une grande salade.", "en": "It'll be a simple meal: I'll buy the drinks and make a big salad." },
+            { "fr": "Si vous voulez, apportez un dessert ou un plat à partager.", "en": "If you like, bring a dessert or a dish to share." },
+            { "fr": "Pour venir, prenez le tram B et descendez à l'arrêt « Jardin des Plantes ».", "en": "To get here, take tram B and get off at the Jardin des Plantes stop." },
+            { "fr": "Mon immeuble est en face de la boulangerie. C'est au troisième étage, porte de gauche.", "en": "My building is opposite the bakery. It's on the third floor, the door on the left." },
+            { "fr": "Attention, le code de la porte d'entrée a changé : c'est le 4512.", "en": "Careful, the code for the front door has changed: it's 4512." },
+            { "fr": "Répondez-moi avant mercredi, s'il vous plaît : je dois savoir combien de personnes viendront.", "en": "Please answer before Wednesday: I need to know how many people will come." },
+            { "fr": "À samedi, j'espère !", "en": "See you on Saturday, I hope!" },
+            { "fr": "Inès", "en": "Inès" }
+          ],
+          "questions": [
+            { "q": "Pourquoi Inès fait-elle une fête ?", "options": ["Pour son anniversaire", "Pour fêter son nouvel appartement", "Pour son nouveau travail"], "answer": "Pour fêter son nouvel appartement" },
+            { "q": "La fête commence…", "options": ["à midi", "à 14 h", "à 19 h"], "answer": "à 19 h" },
+            { "q": "Les invités peuvent apporter…", "options": ["les boissons", "une salade", "un dessert ou un plat"], "answer": "un dessert ou un plat" },
+            { "kind": "truefalse", "q": "Pour aller chez Inès, on prend le bus.", "answer": false, "line": 8 },
+            { "q": "L'immeuble d'Inès est…", "options": ["à côté de la boulangerie", "en face de la boulangerie", "derrière le jardin"], "answer": "en face de la boulangerie" },
+            { "kind": "truefalse", "q": "Le code de la porte n'est plus le même.", "answer": true, "line": 10 },
+            { "q": "Il faut répondre…", "options": ["avant mercredi", "avant samedi", "le 14 juin"], "answer": "avant mercredi" }
+          ]
+        },
+        {
+          "id": "a2-p2-d2",
+          "kind": "culture",
+          "title": "Document 2 : les activités de juillet",
+          "source": "Written for the course",
+          "intro": "This programme is on the website of a youth and culture centre. Read it, then find the right activity for each person.",
+          "lines": [
+            { "fr": "Maison des jeunes et de la culture : activités de juillet", "en": "Youth and culture centre: July activities" },
+            { "fr": "A. Atelier théâtre. Pour les 8-12 ans. Du lundi au vendredi, de 14 h à 16 h. On prépare un petit spectacle pour les parents. 60 € la semaine.", "en": "A. Drama workshop. For 8 to 12-year-olds. Monday to Friday, 2 to 4 pm. We put on a little show for the parents. 60 euros a week." },
+            { "fr": "B. Randonnée et nature. Pour les adultes. Le samedi, toute la journée. Apportez un pique-nique et de bonnes chaussures. Gratuit pour les membres, 10 € pour les autres.", "en": "B. Hiking and nature. For adults. Saturdays, all day. Bring a picnic and good shoes. Free for members, 10 euros for others." },
+            { "fr": "C. Cuisine du monde. À partir de 16 ans. Le mardi et le jeudi, de 18 h 30 à 21 h. On cuisine, puis on mange ensemble ! 15 € la soirée.", "en": "C. World cooking. From age 16. Tuesdays and Thursdays, 6:30 to 9 pm. We cook, then we eat together! 15 euros an evening." },
+            { "fr": "D. Stage de photo. Pour les 13-17 ans. Du 15 au 19 juillet, le matin. On vous prête un appareil photo. 80 €.", "en": "D. Photography course. For 13 to 17-year-olds. 15 to 19 July, mornings. We lend you a camera. 80 euros." },
+            { "fr": "Inscriptions à l'accueil, du lundi au vendredi, de 9 h à 18 h.", "en": "Sign up at reception, Monday to Friday, 9 am to 6 pm." }
+          ],
+          "questions": [
+            { "q": "Théo a dix ans et il adore jouer la comédie. Quelle activité pour lui ?", "options": ["Atelier théâtre", "Randonnée et nature", "Stage de photo"], "answer": "Atelier théâtre" },
+            { "q": "Madame Petit travaille du lundi au vendredi et elle aime marcher. Quelle activité pour elle ?", "options": ["Atelier théâtre", "Randonnée et nature", "Cuisine du monde"], "answer": "Randonnée et nature" },
+            { "kind": "truefalse", "q": "Pour le stage de photo, il faut avoir son appareil photo.", "answer": false, "line": 4 },
+            { "q": "Samir a trente ans. Il aime manger et rencontrer des gens le soir. Quelle activité pour lui ?", "options": ["Cuisine du monde", "Stage de photo", "Atelier théâtre"], "answer": "Cuisine du monde" },
+            { "q": "Pour la randonnée, il faut apporter…", "options": ["un appareil photo", "un pique-nique et de bonnes chaussures", "60 €"], "answer": "un pique-nique et de bonnes chaussures" },
+            { "kind": "truefalse", "q": "On peut s'inscrire le samedi.", "answer": false, "line": 5 }
+          ]
+        },
+        {
+          "id": "a2-p2-d3",
+          "kind": "culture",
+          "title": "Document 3 : à l'auberge de jeunesse",
+          "source": "Written for the course",
+          "intro": "This notice is in every room of a youth hostel.",
+          "lines": [
+            { "fr": "Auberge de jeunesse Les Pins : bienvenue !", "en": "Les Pins youth hostel: welcome!" },
+            { "fr": "L'accueil est ouvert de 7 h à 23 h. Après 23 h, utilisez votre carte pour entrer.", "en": "Reception is open from 7 am to 11 pm. After 11 pm, use your card to get in." },
+            { "fr": "Le petit-déjeuner est servi de 7 h 30 à 9 h 30, au rez-de-chaussée. Il est compris dans le prix de la chambre.", "en": "Breakfast is served from 7:30 to 9:30, on the ground floor. It's included in the price of the room." },
+            { "fr": "Il y a des draps dans les chambres, mais pas de serviettes : vous pouvez en louer une à l'accueil pour 2 euros.", "en": "There are sheets in the rooms, but no towels: you can hire one at reception for 2 euros." },
+            { "fr": "Le jour du départ, merci de libérer la chambre avant 10 h.", "en": "On the day you leave, please vacate the room before 10 am." },
+            { "fr": "Vous pouvez laisser vos bagages à l'accueil jusqu'à 18 h.", "en": "You can leave your luggage at reception until 6 pm." },
+            { "fr": "La cuisine est ouverte à tous jusqu'à 22 h. N'oubliez pas de laver votre vaisselle !", "en": "The kitchen is open to everyone until 10 pm. Don't forget to wash your dishes!" },
+            { "fr": "Il est interdit de fumer dans le bâtiment.", "en": "Smoking is not allowed in the building." },
+            { "fr": "Silence dans les couloirs après 22 h, s'il vous plaît.", "en": "Quiet in the corridors after 10 pm, please." }
+          ],
+          "questions": [
+            { "q": "Après 23 h, pour entrer, il faut…", "options": ["sonner à la porte", "utiliser sa carte", "téléphoner à l'accueil"], "answer": "utiliser sa carte" },
+            { "kind": "truefalse", "q": "Il faut payer le petit-déjeuner en plus de la chambre.", "answer": false, "line": 2 },
+            { "q": "Pour avoir une serviette…", "options": ["on la loue 2 € à l'accueil", "elle est gratuite", "on l'achète au supermarché"], "answer": "on la loue 2 € à l'accueil" },
+            { "q": "Le jour du départ, on libère la chambre…", "options": ["avant 10 h", "avant 18 h", "avant 22 h"], "answer": "avant 10 h" },
+            { "kind": "truefalse", "q": "On peut faire la cuisine à minuit.", "answer": false, "line": 6 },
+            { "q": "Après le départ, on peut laisser ses bagages à l'accueil…", "options": ["jusqu'à 10 h", "jusqu'à 18 h", "toute la nuit"], "answer": "jusqu'à 18 h" }
+          ]
+        },
+        {
+          "id": "a2-p2-d4",
+          "kind": "article",
+          "title": "Document 4 : un jardin pour tout le quartier",
+          "source": "Written for the course",
+          "intro": "You read this article in a local newspaper.",
+          "lines": [
+            { "fr": "Un jardin pour tout le quartier", "en": "A garden for the whole neighbourhood" },
+            { "fr": "Il y a deux ans, derrière la gare de Villebois, il y avait un vieux parking vide.", "en": "Two years ago, behind Villebois station, there was an old empty car park." },
+            { "fr": "Aujourd'hui, c'est un grand jardin, plein de légumes et de fleurs.", "en": "Today it's a big garden, full of vegetables and flowers." },
+            { "fr": "L'idée vient de Martine, une retraitée de soixante-huit ans.", "en": "The idea came from Martine, a sixty-eight-year-old pensioner." },
+            { "fr": "« J'habitais en appartement et je n'avais pas de jardin. Je voulais cultiver des tomates, comme chez mes parents à la campagne », explique-t-elle.", "en": "\"I lived in a flat and I didn't have a garden. I wanted to grow tomatoes, like at my parents' in the country,\" she explains." },
+            { "fr": "Elle a écrit à la mairie, qui a accepté de prêter le terrain.", "en": "She wrote to the town hall, which agreed to lend the land." },
+            { "fr": "Au début, ils étaient cinq. Maintenant, quarante habitants du quartier viennent jardiner.", "en": "At first there were five of them. Now forty people from the neighbourhood come to garden." },
+            { "fr": "Chaque famille a un petit morceau de terre, mais tout le monde partage les outils et l'eau.", "en": "Each family has a small plot of land, but everyone shares the tools and the water." },
+            { "fr": "Le mercredi après-midi, les enfants de l'école d'à côté viennent aussi : ils apprennent à planter et à reconnaître les légumes.", "en": "On Wednesday afternoons the children from the school next door come too: they learn to plant and to recognise vegetables." },
+            { "fr": "En été, il y a tellement de légumes que les jardiniers en donnent aux familles du quartier qui ont peu d'argent.", "en": "In summer there are so many vegetables that the gardeners give some to families in the neighbourhood who have little money." },
+            { "fr": "Pour Martine, le plus important, ce ne sont pas les tomates : « Ici, les voisins se parlent enfin ! »", "en": "For Martine, the most important thing isn't the tomatoes: \"Here, neighbours finally talk to each other!\"" },
+            { "fr": "Le jardin est ouvert à tous, tous les jours, de 8 h à 20 h.", "en": "The garden is open to everyone, every day, from 8 am to 8 pm." }
+          ],
+          "questions": [
+            { "q": "Avant, à la place du jardin, il y avait…", "options": ["un parking", "une école", "une gare"], "answer": "un parking" },
+            { "q": "Qui a eu l'idée du jardin ?", "options": ["la mairie", "une retraitée", "les enfants de l'école"], "answer": "une retraitée" },
+            { "kind": "truefalse", "q": "Martine avait un jardin chez elle.", "answer": false, "line": 4 },
+            { "q": "Combien de personnes viennent jardiner aujourd'hui ?", "options": ["5", "40", "68"], "answer": "40" },
+            { "kind": "truefalse", "q": "Les jardiniers partagent les outils.", "answer": true, "line": 7 },
+            { "q": "Le mercredi, les enfants…", "options": ["vendent des légumes", "apprennent à planter", "jouent au football"], "answer": "apprennent à planter" },
+            { "q": "Pour Martine, le plus important, c'est…", "options": ["que les voisins se parlent", "de cultiver beaucoup de tomates", "de gagner de l'argent"], "answer": "que les voisins se parlent" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-p3",
+      "kind": "writing",
+      "title": "Production écrite",
+      "minutes": 45,
+      "maxScore": 25,
+      "intro": "Two tasks, 60 to 80 words each. In the first you tell a story about something that happened to you; in the second you answer a message.",
+      "tasks": [
+        {
+          "id": "a2-p3-t1",
+          "prompt": "Exercise 1 (60 to 80 words). Last weekend you went to a music festival with friends. Write an email to a French friend: tell what you did, describe the place and the people, and say what you thought of it.",
+          "minWords": 60,
+          "maxWords": 80,
+          "model": "Salut Camille,\nLe week-end dernier, je suis allé à un festival de musique en Bretagne avec trois amis. Nous sommes partis samedi matin en train. Il faisait très chaud et il y avait beaucoup de monde ! Le soir, nous avons écouté un groupe de rock génial et nous avons dansé jusqu'à deux heures du matin. Nous avons dormi sous une tente, mais pas beaucoup ! C'était fatigant, mais super. Et toi, tu aimes les festivals ?\nBises,\nMarco",
+          "checklist": [
+            "I told what happened, in order (d'abord, ensuite, le soir…)",
+            "I used the passé composé for events and the imparfait for the weather and the scene",
+            "I described the place or the people",
+            "I said what I thought of it (c'était…)",
+            "I greeted my friend and signed off",
+            "60 to 80 words"
+          ]
+        },
+        {
+          "id": "a2-p3-t2",
+          "prompt": "Exercise 2 (60 to 80 words). Your friend Paul writes: « Je déménage samedi. Tu peux venir m'aider ? » You can't come. Answer him: thank him, apologise and explain why, and offer other help.",
+          "minWords": 60,
+          "maxWords": 80,
+          "model": "Bonjour Paul,\nMerci pour ton message. Je suis vraiment désolée, mais je ne pourrai pas t'aider samedi : je dois aller chez mes parents pour l'anniversaire de ma grand-mère. Je rentrerai dimanche soir. Est-ce que je peux venir lundi, après le travail ? Je t'aiderai à ranger les cartons et à monter les meubles. Si tu veux, je peux aussi te prêter ma voiture samedi.\nBon courage et à bientôt !\nLéna",
+          "checklist": [
+            "I answered Paul's request: I said no politely",
+            "I apologised and gave a reason",
+            "I offered other help, with the future or pouvoir + verb",
+            "Greeting and sign-off suit a friend (tu)",
+            "60 to 80 words"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-p4",
+      "kind": "speaking",
+      "title": "Production orale",
+      "minutes": 8,
+      "prepMinutes": 10,
+      "maxScore": 25,
+      "intro": "Three parts with the examiner, 6 to 8 minutes in all. Part 1 has no preparation. You have 10 minutes to prepare parts 2 and 3. Say your answers aloud, then compare with the model.",
+      "tasks": [
+        {
+          "id": "a2-p4-t1",
+          "prompt": "Part 1: guided interview (about 1 minute 30). The examiner asks you about yourself: who you are, your family, your work or studies, your free time and why you are learning French.",
+          "minWords": 100,
+          "maxWords": 130,
+          "model": "— Bonjour. Présentez-vous, s'il vous plaît.\n— Bonjour. Je m'appelle Hana Kato, j'ai trente et un ans et je suis japonaise. J'habite à Lyon depuis deux ans avec mon mari.\n— Qu'est-ce que vous faites dans la vie ?\n— Je suis cuisinière dans un restaurant japonais, près de la place Bellecour. Je travaille beaucoup, surtout le soir.\n— Et pendant votre temps libre ?\n— J'aime marcher dans les parcs et je fais de la photo. Le dimanche, je vais souvent au marché.\n— Pourquoi apprenez-vous le français ?\n— Pour parler avec mes collègues et mes voisins. Et plus tard, je voudrais ouvrir mon propre restaurant ici, alors le français est très important pour moi.",
+          "checklist": [
+            "I introduced myself clearly (name, age, where I live)",
+            "I talked about my work or studies and my free time",
+            "I gave reasons with parce que or pour",
+            "I used more than one tense (present, passé composé, future or je voudrais)",
+            "I spoke in full sentences, without long pauses"
+          ]
+        },
+        {
+          "id": "a2-p4-t2",
+          "prompt": "Part 2: short talk (about 2 minutes). Topic: « Parlez d'une fête que vous aimez dans votre pays. Quand est-ce que c'est ? Avec qui la fêtez-vous ? Qu'est-ce qu'on fait ? » Talk on your own; the examiner may then ask one or two questions.",
+          "minWords": 130,
+          "maxWords": 170,
+          "model": "Je voudrais parler du Nouvel An au Japon, ma fête préférée. Chez nous, c'est la fête la plus importante de l'année, un peu comme Noël en France. Le 31 décembre, toute la famille se retrouve chez mes grands-parents, à la campagne. Ma mère et ma grand-mère préparent des plats spéciaux pendant plusieurs jours. Le soir, on mange ensemble des nouilles très longues : c'est pour avoir une longue vie. À minuit, on écoute les cloches du temple : elles sonnent cent huit fois. Le premier janvier, on met de beaux vêtements et on va au temple. On fait un vœu pour la nouvelle année. Les enfants reçoivent un peu d'argent dans une petite enveloppe. Quand j'étais petite, j'adorais ce moment ! Cette année, je ne rentrerai pas au Japon, alors je ferai la fête avec mes amis à Lyon. Mais ce ne sera pas pareil.",
+          "checklist": [
+            "I said what the celebration is, when, and who with",
+            "I described what people do, in order",
+            "I linked my ideas (d'abord, le soir, parce que, alors)",
+            "I talked about a memory or a plan (imparfait, future)",
+            "I spoke for about two minutes"
+          ]
+        },
+        {
+          "id": "a2-p4-t3",
+          "prompt": "Part 3: role-play (3 to 4 minutes). You are on holiday in France. You want to hire a bike for three days. Ask the person at the bike shop about prices, opening times and what is included, then hire a bike. The examiner plays the shop assistant.",
+          "minWords": 140,
+          "maxWords": 180,
+          "model": "— Bonjour, madame. Je voudrais louer un vélo, s'il vous plaît.\n— Bonjour. Pour combien de temps ?\n— Pour trois jours, de mardi à jeudi. C'est combien ?\n— Douze euros par jour, ou trente euros pour trois jours.\n— D'accord, je prends la formule trois jours. Est-ce que le casque est compris ?\n— Oui, le casque est compris, et le panier aussi.\n— Très bien. Et si j'ai un problème avec le vélo, qu'est-ce que je fais ?\n— Vous nous appelez et on vient vous aider. Voici notre numéro.\n— Merci. Le magasin ouvre à quelle heure le matin ? Je voudrais partir tôt mardi.\n— Nous ouvrons à huit heures et nous fermons à dix-neuf heures.\n— Parfait. Est-ce que vous avez besoin de mes papiers ?\n— Oui, une pièce d'identité, s'il vous plaît. Je vous la rends tout de suite.\n— D'accord. Je peux payer par carte ?\n— Bien sûr. Voilà votre vélo, et bonne balade !\n— Merci beaucoup, madame. Au revoir !",
+          "checklist": [
+            "I said what I want and for how long",
+            "I asked about the price, the opening times and what is included",
+            "I reacted to the answers and made a choice",
+            "I was polite and used vous (je voudrais, est-ce que je peux…)",
+            "I closed the conversation"
+          ]
+        }
+      ]
+    }
+  ]
+}

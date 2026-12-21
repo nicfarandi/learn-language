@@ -82,22 +82,28 @@ export function sayFrench(text: string, options: { slow?: boolean } = {}): void 
 
 /**
  * Says several lines one after another (a whole story or song), each with its own clip when it has one.
- * Any other play or stop ends the run. Returns a function that stops it.
+ * Any other play or stop ends the run. Returns a function that stops it. `onEnd` is called once when the run
+ * ends, however it ends (the last line finished, something else played, or stopped).
  */
-export function sayFrenchLines(lines: readonly string[]): () => void {
+export function sayFrenchLines(lines: readonly string[], onEnd?: () => void): () => void {
   let i = 0;
   let cancelled = false;
   let started = false;
+  let ended = false;
+  const end = () => {
+    unsubscribe();
+    if (!ended) { ended = true; onEnd?.(); }
+  };
   const unsubscribe = subscribePlaying((text) => {
     if (cancelled) return;
     if (text === null && started) {
       // The current line ended on its own (a stop from elsewhere changes `generation` first, see below).
       started = false;
       if (generation === mine && ++i < lines.length) playNext();
-      else unsubscribe();
+      else end();
     } else if (text !== null && text !== lines[i]) {
       cancelled = true; // something else started playing
-      unsubscribe();
+      end();
     }
   });
   let mine = -1;
@@ -106,8 +112,8 @@ export function sayFrenchLines(lines: readonly string[]): () => void {
     mine = generation;
     started = true;
   };
-  if (lines.length) playNext(); else unsubscribe();
-  return () => { cancelled = true; unsubscribe(); stopAudio(); };
+  if (lines.length) playNext(); else end();
+  return () => { cancelled = true; stopAudio(); end(); };
 }
 
 /** Plays French that the learner didn't ask for (a new card, a chosen option) only while listening is on. */

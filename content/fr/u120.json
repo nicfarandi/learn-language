@@ -872,31 +872,31 @@
           ],
           "questions": [
             {
-              "q": "What did the control group do after lunch?",
+              "q": "Qu'a fait le groupe témoin après le déjeuner ?",
               "options": [
-                "Watched a documentary",
-                "Took a nap",
-                "Learned a second list of words"
+                "Il a regardé un documentaire",
+                "Il a fait la sieste",
+                "Il a appris une seconde liste de mots"
               ],
-              "answer": "Watched a documentary"
+              "answer": "Il a regardé un documentaire"
             },
             {
-              "q": "Which tense describes what the team did?",
+              "q": "Quel temps décrit ce qu'a fait l'équipe ?",
               "options": [
-                "The passé composé",
-                "The future",
-                "The conditional"
+                "Le passé composé",
+                "Le futur",
+                "Le conditionnel"
               ],
-              "answer": "The passé composé"
+              "answer": "Le passé composé"
             },
             {
-              "q": "What do the authors say about their results?",
+              "q": "Que disent les auteurs de leurs résultats ?",
               "options": [
-                "They need to be confirmed on a larger sample",
-                "They are final",
-                "They contradict all earlier studies"
+                "Ils doivent être confirmés sur un échantillon plus large",
+                "Ils sont définitifs",
+                "Ils contredisent toutes les études antérieures"
               ],
-              "answer": "They need to be confirmed on a larger sample"
+              "answer": "Ils doivent être confirmés sur un échantillon plus large"
             }
           ]
         }
@@ -2224,44 +2224,59 @@
           ],
           "questions": [
             {
-              "q": "Where did the 'ten bacteria for one cell' figure come from?",
+              "q": "D'où venait le chiffre de « dix bactéries pour une cellule » ?",
               "options": [
-                "A rough estimate from the early 1970s, repeated for decades",
-                "A precise count made in 2016",
-                "A study of red blood cells"
+                "D'une estimation approximative du début des années 1970, répétée pendant des décennies",
+                "D'un comptage précis réalisé en 2016",
+                "D'une étude sur les globules rouges"
               ],
-              "answer": "A rough estimate from the early 1970s, repeated for decades"
+              "answer": "D'une estimation approximative du début des années 1970, répétée pendant des décennies"
             },
             {
-              "q": "What ratio did the 2016 study find?",
+              "q": "Quel rapport l'étude de 2016 a-t-elle établi ?",
               "options": [
-                "About 1.3 bacteria per human cell",
-                "Ten bacteria per human cell",
-                "One bacterium per hundred human cells"
+                "Environ 1,3 bactérie par cellule humaine",
+                "Dix bactéries par cellule humaine",
+                "Une bactérie pour cent cellules humaines"
               ],
-              "answer": "About 1.3 bacteria per human cell"
+              "answer": "Environ 1,3 bactérie par cellule humaine"
             },
             {
-              "q": "Most of our own cells are…",
+              "q": "La plupart de nos propres cellules sont…",
               "options": [
-                "red blood cells",
-                "nerve cells",
-                "skin cells"
+                "des globules rouges",
+                "des cellules nerveuses",
+                "des cellules de la peau"
               ],
-              "answer": "red blood cells"
+              "answer": "des globules rouges"
             },
             {
-              "q": "What lesson does Plume draw?",
+              "q": "Quelle leçon Plume en tire-t-elle ?",
               "options": [
-                "Go back to the original source before repeating a figure",
-                "The microbiota does not matter",
-                "Scientists should never be trusted"
+                "Remonter à la source avant de reprendre un chiffre",
+                "Le microbiote n'a pas d'importance",
+                "Il ne faut jamais faire confiance aux scientifiques"
               ],
-              "answer": "Go back to the original source before repeating a figure"
+              "answer": "Remonter à la source avant de reprendre un chiffre"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u120-l5-wr1",
+        "prompt": "Rapport (300 à 350 mots). Le conseil d'administration du lycée de Vallonsec envisage d'instaurer une sieste de vingt minutes après le déjeuner, à la suite de l'étude résumée dans la leçon 2. En tant qu'enseignant(e) de sciences, vous rédigez un rapport à son intention : présentez l'étude, évaluez la solidité de ses résultats et formulez des recommandations argumentées.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "Rapport au conseil d'administration\nObjet : projet de sieste après le déjeuner\n\n1. Contexte\n\nLe conseil d'administration m'a demandé d'évaluer l'intérêt d'une sieste de vingt minutes après le déjeuner. Ce projet s'appuie sur une étude récente menée auprès de 120 élèves de notre lycée.\n\n2. Ce que montre l'étude\n\nLes élèves ont été répartis au hasard en deux groupes. Le premier faisait une sieste, le second, qui servait de groupe témoin, regardait un documentaire. Testés le lendemain sur une liste de quarante mots, les élèves du premier groupe en ont retenu en moyenne 31, contre 26 pour les autres. Selon les auteurs, cet écart est statistiquement significatif.\n\n3. La solidité des résultats\n\nLa méthode est sérieuse : la répartition aléatoire limite le biais de sélection, et la présence d'un groupe témoin permet de comparer. Plusieurs réserves s'imposent toutefois. D'abord, l'échantillon est réduit et provient d'un seul établissement : il serait hasardeux d'extrapoler ces résultats à tous les lycéens. Ensuite, l'étude mesure la mémorisation d'une liste de mots, et non les apprentissages scolaires dans leur ensemble. Enfin, le documentaire a pu jouer le rôle de facteur de confusion, en fatiguant ou en distrayant le groupe témoin. Les auteurs reconnaissent eux-mêmes que leurs conclusions demandent à être corroborées.\n\n4. Recommandations\n\nAu vu de ces éléments, il me paraît prématuré de généraliser la sieste. Je recommande en revanche :\n– une expérimentation d'un trimestre, sur la base du volontariat, dans deux classes de seconde ;\n– un suivi des résultats scolaires et du bien-être des élèves, comparés à ceux de classes témoins ;\n– l'aménagement d'une salle calme, sans écrans, pour un coût limité ;\n– un bilan présenté au conseil d'administration à la fin de l'année.\n\n5. Conclusion\n\nL'étude ouvre une piste intéressante et peu coûteuse. Elle ne suffit pas, à elle seule, à fonder une décision pour tout l'établissement. Une expérimentation rigoureuse permettrait de trancher sur des bases solides.",
+        "checklist": [
+          "J'ai respecté le genre du rapport : destinataire, objet, parties titrées, recommandations, conclusion.",
+          "J'ai présenté l'étude de façon fidèle et neutre.",
+          "J'ai évalué la méthode avec un vocabulaire précis (groupe témoin, biais, échantillon, facteur de confusion).",
+          "Mes recommandations découlent de l'analyse et sont concrètes.",
+          "Mon style est clair, sobre et impersonnel, adapté à des décideurs.",
+          "Mon rapport compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

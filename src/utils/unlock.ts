@@ -1,13 +1,18 @@
 /**
- * What is open in the course. Lessons open one by one inside a unit; a unit opens when the unit before it
- * has its checkpoint passed. Nothing the learner could already reach is ever locked again:
+ * What is open in the course. A unit opens when the unit before it has its checkpoint passed, and then all
+ * its lessons open together: the learner may do them in any order, and skip a "More words" lesson to come
+ * back to it later (the checkpoint still waits for every lesson). Nothing the learner could already reach is
+ * ever locked again:
  * - a finished lesson stays open (so a lesson added earlier in the course later never locks lessons done);
  * - a unit with any lesson finished (started) stays open;
  * - every unit before the learner's start level is open, without marking its lessons finished.
  */
 
-/** A unit as the unlock rules see it: its number and its lesson ids in order. */
-export type CourseUnit = { number: number; lessonIds: readonly string[] };
+/**
+ * A unit as the unlock rules see it: its number and its lesson ids in order. `optional`: lessons that may
+ * wait ("More words"), so "Continue" goes to the unit's other lessons first.
+ */
+export type CourseUnit = { number: number; lessonIds: readonly string[]; optional?: readonly string[] };
 
 export type UnlockState = {
   finished: ReadonlySet<string>;
@@ -39,16 +44,17 @@ export function isUnitOpen(units: readonly CourseUnit[], unitNumber: number, sta
   return state.passed.has(units[i - 1].number);
 }
 
-/** Whether every lesson before this one in its unit is done, so it may be started (or it was done already). */
+/** Whether a lesson may be started: every lesson of an open unit is (and a lesson done already stays open). */
 export function isLessonOpenIn(units: readonly CourseUnit[], lessonId: string, state: UnlockState): boolean {
   const unit = units.find((u) => u.lessonIds.includes(lessonId));
   if (!unit) return false;
-  if (state.finished.has(lessonId)) return true;
-  if (!isUnitOpen(units, unit.number, state)) return false;
-  // Units before the start level are open as a whole: the learner placed past them.
-  if (unit.number < state.startUnit) return true;
-  const j = unit.lessonIds.indexOf(lessonId);
-  return j === 0 || state.finished.has(unit.lessonIds[j - 1]);
+  return state.finished.has(lessonId) || isUnitOpen(units, unit.number, state);
+}
+
+/** The lesson "Continue" offers in a unit: the first unfinished one, a "More words" lesson only once the others are done. */
+function nextInUnit(unit: CourseUnit, finished: ReadonlySet<string>): string | undefined {
+  const todo = unit.lessonIds.filter((id) => !finished.has(id));
+  return todo.find((id) => !unit.optional?.includes(id)) ?? todo[0];
 }
 
 /**
@@ -71,7 +77,7 @@ export function nextStep(units: readonly CourseUnit[], state: UnlockState): Next
   for (let i = 0; i < units.length; i++) {
     const unit = units[i];
     if (unit.number < state.startUnit) continue;
-    const todo = unit.lessonIds.find((id) => !state.finished.has(id));
+    const todo = nextInUnit(unit, state.finished);
     if (todo && isUnitOpen(units, unit.number, state)) return { kind: 'lesson', id: todo, unit: unit.number };
     if (todo) continue;
     if (state.passed.has(unit.number)) continue;
@@ -96,7 +102,13 @@ export function nextLesson(orderedIds: readonly string[], finished: ReadonlySet<
   return orderedIds.find((id) => !finished.has(id)) ?? null;
 }
 
+/** A "More words" lesson: extra vocabulary that may be skipped and done later. */
+export const isMoreWords = (lesson: { title?: string }) => /^more words\b/i.test(lesson.title ?? '');
+
 /** The unlock rules' view of the course's units. */
-export function toCourseUnits(units: readonly { number: number; lessons: readonly { id: string }[] }[]): CourseUnit[] {
-  return units.map((u) => ({ number: u.number, lessonIds: u.lessons.map((l) => l.id) }));
+export function toCourseUnits(units: readonly { number: number; lessons: readonly { id: string; title?: string }[] }[]): CourseUnit[] {
+  return units.map((u) => {
+    const optional = u.lessons.filter(isMoreWords).map((l) => l.id);
+    return { number: u.number, lessonIds: u.lessons.map((l) => l.id), ...(optional.length ? { optional } : {}) };
+  });
 }

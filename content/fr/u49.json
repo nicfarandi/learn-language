@@ -1815,7 +1815,22 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u49-l5-wr1",
+        "prompt": "Your colleague Thomas was away today. Write him an email of 160 to 180 words passing on three messages: a question from a client, instructions from your manager, and a call from his friend Julien. Report what each person said, asked and wanted, in your own words. Use dire que, demander si, demander ce que, demander de and conseiller de.",
+        "minWords": 160,
+        "maxWords": 180,
+        "model": "Bonjour Thomas,\nPendant ton absence aujourd'hui, j'ai reçu plusieurs appels pour toi. Voici les messages.\nD'abord, Mme Leroy, la cliente de Lyon, a téléphoné vers dix heures. Elle voulait savoir si tu avais reçu son dossier et elle m'a demandé quand tu pourrais la rappeler. Elle a précisé qu'elle était disponible jeudi matin.\nEnsuite, la directrice est passée au bureau. Elle a dit que la réunion de vendredi était reportée à lundi, à quatorze heures, dans la grande salle de réunion. Elle t'a demandé de préparer le bilan du mois et de le lui envoyer dès que possible. Elle m'a aussi conseillé de te rappeler que tes congés doivent être posés avant la fin de la semaine.\nEnfin, ton ami Julien a appelé sur la ligne du bureau, parce que ton portable était éteint. Il m'a demandé de te dire qu'il t'attendrait au café à dix-neuf heures. Il voulait aussi savoir ce que tu voulais faire samedi.\nBonne soirée, et à demain !\nAlex",
+        "checklist": [
+          "I passed on all three messages clearly in 160 to 180 words.",
+          "I reported statements with dire que and questions with demander si or ce que.",
+          "I reported requests with demander de and conseiller de + infinitive.",
+          "I changed the pronouns and tenses to fit (elle voulait savoir si tu avais reçu).",
+          "I ordered the messages with d'abord, ensuite and enfin.",
+          "I used a work register between colleagues (Bonjour, Bonne soirée)."
+        ]
+      }
     }
   ]
 }

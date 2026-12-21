@@ -18,8 +18,10 @@ const PRAISE = ['Bravo !', 'Super !', 'Parfait !', 'Très bien !', 'Excellent !'
  * After every answer, a sheet slides up from the bottom: green for right, amber for almost, red for wrong.
  * Coco reacts, the right French is shown and can be heard, and a wrong answer gets the rule that explains it.
  */
-export function Feedback({ verdict, explain, note, onContinue, bottomInset }: {
+export function Feedback({ verdict, explain, note, onContinue, bottomInset, heading }: {
   verdict: Verdict; explain?: Explain; note?: Note; onContinue: () => void; bottomInset: number;
+  /** Replaces the usual heading, e.g. for an answer right on the second try. */
+  heading?: string;
 }) {
   const s = useStyles(makeStyles);
   const p = usePalette();
@@ -40,7 +42,7 @@ export function Feedback({ verdict, explain, note, onContinue, bottomInset }: {
         <View style={[s.badge, { backgroundColor: tone.solid }]}>
           {verdict === 'wrong' ? <CloseIcon size={sz(22)} color={p.onSolid} /> : <CheckIcon size={sz(22)} color={p.onSolid} />}
         </View>
-        <Text style={[s.heading, { color: tone.ink }]} accessibilityRole="header">{tone.heading}</Text>
+        <Text style={[s.heading, { color: tone.ink }]} accessibilityRole="header">{heading ?? tone.heading}</Text>
         <View style={s.mascot}>
           <Character who="minou" mood={verdict === 'wrong' ? 'sad' : 'cheer'} size={sz(76)} />
         </View>

@@ -1965,44 +1965,59 @@
           ],
           "questions": [
             {
-              "q": "Why is Inès at the médiathèque on a Sunday?",
+              "q": "Pourquoi Inès est-elle à la médiathèque un dimanche ?",
               "options": [
-                "She forgot to revise for a maths test",
-                "She works there",
-                "She is waiting for the writing workshop"
+                "Elle a oublié de réviser un contrôle de maths",
+                "Elle y travaille",
+                "Elle attend l'atelier d'écriture"
               ],
-              "answer": "She forgot to revise for a maths test"
+              "answer": "Elle a oublié de réviser un contrôle de maths"
             },
             {
-              "q": "Why did Yanis get a bad mark?",
+              "q": "Pourquoi Yanis a-t-il eu une mauvaise note ?",
               "options": [
-                "His essay was off topic",
-                "He handed it in late",
-                "He copied a friend"
+                "Sa dissertation était hors sujet",
+                "Il l'a rendue en retard",
+                "Il a copié sur un ami"
               ],
-              "answer": "His essay was off topic"
+              "answer": "Sa dissertation était hors sujet"
             },
             {
-              "q": "What does Inès ask for in return for her help?",
+              "q": "Que demande Inès en échange de son aide ?",
               "options": [
-                "A pain au chocolat from Basile's",
-                "Money",
-                "A ticket to the party"
+                "Un pain au chocolat de chez Basile",
+                "De l'argent",
+                "Une place pour la fête"
               ],
-              "answer": "A pain au chocolat from Basile's"
+              "answer": "Un pain au chocolat de chez Basile"
             },
             {
-              "q": "Why does Yanis laugh at Malo at the end?",
+              "q": "Pourquoi Yanis se moque-t-il de Malo à la fin ?",
               "options": [
-                "Malo answered Capucine in very formal French",
-                "Malo forgot Capucine's name",
-                "Malo spoke English"
+                "Malo a répondu à Capucine dans un français très soutenu",
+                "Malo a oublié le prénom de Capucine",
+                "Malo a parlé anglais"
               ],
-              "answer": "Malo answered Capucine in very formal French"
+              "answer": "Malo a répondu à Capucine dans un français très soutenu"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u106-l5-wr1",
+        "prompt": "Synthèse (220 à 240 mots). À partir du dialogue « Dimanche à la médiathèque » (leçon 5) et de la tribune ci-dessous, rédigez une synthèse objective, avec un titre, sur la langue des jeunes. Confrontez les documents par idées et ne donnez pas votre avis.\n\nDocument 2 – Tribune d'une linguiste : « À chaque génération, on accuse les adolescents de massacrer le français. Les linguistes sont plus sereins : les jeunes ont toujours inventé des mots pour se reconnaître entre eux, et la plupart de ces mots disparaissent au bout de quelques années. Le vrai danger est ailleurs. Ce qui compte, ce n'est pas qu'un adolescent parle argot avec ses amis, c'est qu'il sache aussi parler autrement quand la situation l'exige. Ceux qui ne maîtrisent qu'un seul registre se sentent exclus dès qu'ils passent un entretien ou écrivent à une administration. L'école doit leur donner ce second registre, sans mépriser le premier. »",
+        "minWords": 220,
+        "maxWords": 240,
+        "model": "Le parler des jeunes : une langue de plus, pas une langue en moins\n\nLe langage des adolescents inquiète régulièrement les adultes. Un dialogue entre lycéens dans une médiathèque et la tribune d'une linguiste permettent de mieux comprendre ce phénomène et ce qu'il révèle.\n\nLes deux documents mettent d'abord en évidence la créativité de cette langue. Le dialogue en offre de nombreux exemples : mots à l'envers, emprunts à l'anglais et à l'arabe, abréviations venues des messageries. La linguiste explique cette inventivité par le besoin, propre à chaque génération, de se reconnaître entre pairs, et rappelle que ces mots sont le plus souvent éphémères.\n\nLa tribune relativise ensuite les critiques adressées aux jeunes. Selon son autrice, ce n'est pas l'argot en soi qui pose problème, mais l'incapacité de certains à en sortir, qui peut les mettre en difficulté face à un employeur ou à une administration.\n\nLes deux sources se rejoignent enfin sur l'importance de savoir changer de registre. Dans le dialogue, les adolescents passent sans effort au français soutenu lorsqu'une adulte s'adresse à eux, au point de s'en amuser eux-mêmes. La linguiste fait de cette souplesse l'enjeu essentiel et confie à l'école la mission de l'enseigner, sans dévaloriser la langue que les élèves parlent entre eux.\n\nPour ces deux documents, la langue des jeunes n'appauvrit donc pas le français, à condition qu'elle s'ajoute aux autres registres au lieu de les remplacer.",
+        "checklist": [
+          "Mon titre et mon introduction présentent les deux documents et la question commune.",
+          "J'ai organisé la synthèse par idées et confronté les sources.",
+          "J'ai décrit les exemples du dialogue avec des termes généraux, sans recopier l'argot.",
+          "Je suis resté(e) neutre et n'ai rien ajouté aux documents.",
+          "Ma synthèse est écrite dans un registre soutenu et bien reliée (d'abord, ensuite, enfin, donc).",
+          "Ma synthèse compte entre 220 et 240 mots."
+        ]
+      }
     }
   ]
 }

@@ -11,7 +11,8 @@ import { Pressable3D } from '../../src/components/ui/Pressable3D';
 import { useFocusQuery } from '../../src/hooks/useFocusQuery';
 import { getCourseState, type CourseState } from '../../src/services/checkpoints';
 import { LEVEL_GUIDE, examUnitLevel } from '../../src/content/beyond';
-import { CHECKPOINT_PASS, CHECKPOINT_SIZE, isCheckpointOpen, isLessonOpenIn, isUnitOpen, toCourseUnits, unitComplete } from '../../src/utils/unlock';
+import { examForLevel } from '../../content/fr/exams';
+import { CHECKPOINT_PASS, CHECKPOINT_SIZE, isCheckpointOpen, isLessonOpenIn, toCourseUnits, unitComplete } from '../../src/utils/unlock';
 import { READING_LABEL } from '../../src/components/ReadingCard';
 import type { Lesson } from '../../src/content/types';
 import { cardShadow, fonts, radius, spacing, sz, touchTarget, typography, usePalette, useStyles, type Palette } from '../../src/theme';
@@ -43,8 +44,9 @@ export default function UnitScreen() {
   const checkpoint = data?.checkpoints[unit.number];
   const checkpointOpen = Boolean(unlock && isCheckpointOpen(COURSE, unit.number, unlock));
   const examLevel = examUnitLevel(unit.number);
-  const unitOpen = Boolean(unlock && isUnitOpen(COURSE, unit.number, unlock));
-  const lockedWhy = unitOpen ? 'Finish the lessons before this one to open it.' : 'Pass the checkpoint of the place before to open this one.';
+  const exam = examLevel ? examForLevel(examLevel) : undefined;
+  // Every lesson of an open place is open, so a lesson is only locked with its place.
+  const lockedWhy = 'Pass the checkpoint of the place before to open this one.';
   return (
     <SafeAreaView style={s.screen} edges={['top', 'bottom']}>
       <ScrollView contentContainerStyle={s.body}>
@@ -115,6 +117,10 @@ export default function UnitScreen() {
             </Text>
           </View>
         </Pressable3D>
+        {exam && (
+          <Button label={`Practice exam: ${exam.title}`} kind="secondary" onPress={() => router.push(`/exam/${exam.id}`)}
+            accessibilityHint="A full mock exam, timed like the real one" />
+        )}
         {examLevel && (
           <View style={s.card}>
             <Text style={s.cardTitle}>Beyond the app</Text>

@@ -1920,44 +1920,59 @@
           ],
           "questions": [
             {
-              "q": "What is Maxime Roussel accused of?",
+              "q": "De quoi Maxime Roussel est-il accusé ?",
               "options": [
-                "Hitting a van and driving off without stopping",
-                "Stealing a delivery van",
-                "Driving without a licence"
+                "D'avoir heurté une camionnette et d'être reparti sans s'arrêter",
+                "D'avoir volé une camionnette de livraison",
+                "D'avoir conduit sans permis"
               ],
-              "answer": "Hitting a van and driving off without stopping"
+              "answer": "D'avoir heurté une camionnette et d'être reparti sans s'arrêter"
             },
             {
-              "q": "Why did he drive off, according to him?",
+              "q": "Selon lui, pourquoi est-il reparti ?",
               "options": [
-                "He panicked, afraid of losing his licence and his job",
-                "He didn't notice the accident",
-                "He was late for a delivery"
+                "Il a paniqué, de peur de perdre son permis et son emploi",
+                "Il ne s'est pas rendu compte de l'accident",
+                "Il était en retard pour une livraison"
               ],
-              "answer": "He panicked, afraid of losing his licence and his job"
+              "answer": "Il a paniqué, de peur de perdre son permis et son emploi"
             },
             {
-              "q": "Which mitigating circumstances does the prosecutor mention?",
+              "q": "Quelles circonstances atténuantes le procureur évoque-t-il ?",
               "options": [
-                "A clean record and coming forward of his own accord",
-                "His young age and his family",
-                "A written apology to the victim"
+                "Un casier judiciaire vierge et le fait de s'être présenté de lui-même",
+                "Son jeune âge et sa famille",
+                "Une lettre d'excuses à la victime"
               ],
-              "answer": "A clean record and coming forward of his own accord"
+              "answer": "Un casier judiciaire vierge et le fait de s'être présenté de lui-même"
             },
             {
-              "q": "How does the hearing end?",
+              "q": "Comment l'audience se termine-t-elle ?",
               "options": [
-                "The court reserves its judgment for two weeks",
-                "He is acquitted on the spot",
-                "He is sent to prison"
+                "Le tribunal met son jugement en délibéré à quinze jours",
+                "Il est relaxé sur-le-champ",
+                "Il est envoyé en prison"
               ],
-              "answer": "The court reserves its judgment for two weeks"
+              "answer": "Le tribunal met son jugement en délibéré à quinze jours"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u97-l5-wr1",
+        "prompt": "Essai argumenté (250 à 280 mots). À l'audience de la leçon 5, l'avocate demande que son client ne perde pas son permis, car il en a besoin pour travailler. Un magazine juridique en fait un sujet de débat : « La justice doit-elle tenir compte de la situation personnelle du prévenu, ou punir de la même façon tous ceux qui commettent le même délit ? » Rédigez un essai argumenté sur cette question.",
+        "minWords": 250,
+        "maxWords": 280,
+        "model": "La même peine pour tous ?\n\nUn jeune livreur heurte une camionnette, prend la fuite, puis se présente de lui-même à la gendarmerie. Son avocate demande au tribunal de ne pas suspendre son permis, sans lequel il perdrait son emploi. Faut-il l'écouter ? Derrière ce cas ordinaire se pose une question fondamentale : la justice doit-elle juger l'acte ou la personne ?\n\nL'exigence d'égalité plaide pour une peine identique. Nul n'est au-dessus de la loi, et un même délit devrait entraîner la même sanction, quel que soit le métier ou la situation de son auteur. Sinon, le justiciable risque de voir dans le jugement une forme d'arbitraire. En outre, une peine prévisible a un effet dissuasif : celui qui sait ce qu'il encourt hésite davantage à enfreindre la loi.\n\nPourtant, juger n'est pas appliquer un barème. Le droit français repose sur le principe d'individualisation des peines : le juge doit tenir compte des circonstances et de la personnalité du prévenu. Un casier judiciaire vierge, des aveux spontanés, des regrets sincères ne sont pas des détails. Surtout, une peine qui ferait perdre son travail à un jeune homme pourrait aggraver la situation qu'elle prétend corriger, et favoriser la récidive.\n\nL'égalité devant la loi ne signifie donc pas l'uniformité des peines. Elle impose que chacun soit jugé selon les mêmes règles, avec les mêmes garanties, mais elle n'interdit pas d'adapter la sanction. Dans notre exemple, une amende, des stages de sécurité routière ou un travail d'intérêt général rempliraient la même fonction sans briser un parcours.\n\nUne justice juste n'est pas celle qui frappe pareillement, mais celle qui répare, protège et permet de se relever.",
+        "checklist": [
+          "J'ai présenté le cas concret puis dégagé la question de fond.",
+          "J'ai exposé les deux positions avec des arguments juridiques précis.",
+          "J'ai dépassé l'opposition dans une synthèse (égalité ne veut pas dire uniformité).",
+          "J'ai employé le lexique juridique avec exactitude (le justiciable, encourir, la récidive…).",
+          "Mon raisonnement est articulé : en outre, pourtant, surtout, donc.",
+          "Mon essai compte entre 250 et 280 mots."
+        ]
+      }
     }
   ]
 }

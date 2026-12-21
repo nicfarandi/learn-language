@@ -1783,7 +1783,21 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u32-l6-wr1",
+        "prompt": "You are on holiday in Brittany. Write a postcard of 60 to 80 words to your friend Basile: describe the weather and the place, say what you did yesterday, mention a problem at the hotel, and say what you are going to do tomorrow.",
+        "minWords": 60,
+        "maxWords": 80,
+        "model": "Cher Basile,\nJe suis en vacances en Bretagne depuis lundi. Il fait beau, mais il y a du vent ! Hier, nous avons fait une excursion en bateau le long de la côte : c'était magnifique. L'hôtel est joli, mais le premier soir, le chauffage ne marchait pas et il manquait une serviette. La réception a vite trouvé une solution. Demain, nous allons faire un pique-nique sur la plage. Je te rapporte des crêpes !\nAmitiés,\nAlex",
+        "checklist": [
+          "I wrote 60 to 80 words and covered the weather, the place, a problem and a plan.",
+          "I used the passé composé for what happened and the imparfait for the description.",
+          "I used aller + verb for tomorrow (nous allons faire).",
+          "I began with Cher Basile and signed off.",
+          "I checked my accents and agreement."
+        ]
+      }
     }
   ]
 }

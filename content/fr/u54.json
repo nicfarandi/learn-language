@@ -2231,7 +2231,22 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u54-l5-wr1",
+        "prompt": "You bought a coffee machine online. It arrived broken, and the customer service refused to refund you on the phone. Write a letter of complaint of 160 to 180 words: explain the problem, remind them of your rights, say firmly but politely what you want, and say what you will do if there is no solution.",
+        "minWords": 160,
+        "maxWords": 180,
+        "model": "Objet : réclamation, commande n° 45872\nMadame, Monsieur,\nLe 3 mars, j'ai commandé sur votre site une machine à café, que j'ai reçue le 7 mars. Malheureusement, l'appareil est défectueux : il fuit dès la première utilisation et ne chauffe pas l'eau.\nJ'ai immédiatement contacté votre service client par téléphone. On m'a répondu que vous ne pouviez ni l'échanger ni me rembourser, car la boîte avait été ouverte. Je trouve cette réponse inacceptable. En effet, comme tout consommateur, j'ai droit à un produit qui fonctionne : la garantie légale de conformité s'applique pendant deux ans. De plus, pour un achat en ligne, je dispose d'un délai de rétractation de quatorze jours, qui n'est pas encore terminé.\nJe comprends qu'un imprévu puisse arriver, mais je tiens à obtenir le remboursement de ma commande, soit 89 euros, ou un appareil neuf dans les plus brefs délais. Je suis prêt à vous renvoyer la machine à vos frais.\nSans réponse de votre part sous quinze jours, je m'adresserai au médiateur de la consommation.\nVeuillez agréer, Madame, Monsieur, mes salutations distinguées.\nAlex Martin",
+        "checklist": [
+          "I explained the problem, my rights, what I want and the next step, in 160 to 180 words.",
+          "I used a formal layout: subject line, order number, a formal closing.",
+          "I stayed polite but firm (je tiens à, inacceptable, je comprends que… mais).",
+          "I backed up my request with facts (dates, amount, the law).",
+          "I linked my arguments with en effet, de plus and mais.",
+          "I used the words of consumer rights (défectueux, le délai de rétractation, le remboursement)."
+        ]
+      }
     }
   ]
 }

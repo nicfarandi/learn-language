@@ -4214,7 +4214,7 @@ export const CLIPS: Record<string, number> = {
   "Je gagne bien ma vie.": require('../../assets/audio/d1b2cca978a3.m4a'),
   "Nous commençons demain.": require('../../assets/audio/dba97b111b67.m4a'),
   "Ils gagnent bien leur vie.": require('../../assets/audio/d8ed990d6ef6.m4a'),
-  "Je suis serveuse depuis deux ans.": require('../../assets/audio/1697ae940002.m4a'),
+  "J'ai été serveuse pendant deux ans.": require('../../assets/audio/54bc0d7f57e9.m4a'),
   "Aujourd'hui, je commence un nouveau travail.": require('../../assets/audio/9ceca34d060a.m4a'),
   "Je suis vendeuse dans une grande boutique.": require('../../assets/audio/454fb29ad703.m4a'),
   "Avant, c'était très difficile.": require('../../assets/audio/676af9197e6d.m4a'),

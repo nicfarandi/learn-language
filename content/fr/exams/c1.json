@@ -1,0 +1,745 @@
+{
+  "id": "c1",
+  "level": "C1",
+  "title": "DALF C1",
+  "summary": "Quatre épreuves notées chacune sur 25. Le diplôme est obtenu avec 50 points sur 100, à condition d'avoir au moins 5 sur 25 dans chaque épreuve.",
+  "passMark": 50,
+  "minPerPaper": 5,
+  "papers": [
+    {
+      "id": "c1-p1",
+      "kind": "listening",
+      "title": "Compréhension de l'oral",
+      "minutes": 40,
+      "maxScore": 25,
+      "intro": "Environ 40 minutes. Vous entendrez d'abord un document long (un entretien radiophonique d'environ huit minutes), deux fois : lisez les questions avant la première écoute, prenez des notes, puis complétez vos réponses pendant la seconde. Vous entendrez ensuite plusieurs documents brefs, une seule fois chacun. Répondez aux questions en cochant la bonne réponse ou en indiquant si l'affirmation est vraie ou fausse.",
+      "documents": [
+        {
+          "id": "c1-p1-d1",
+          "kind": "dialogue",
+          "title": "Document long : la cohabitation intergénérationnelle",
+          "source": "Written for the course",
+          "intro": "Un entretien radiophonique avec une sociologue. Document entendu deux fois.",
+          "lines": [
+            {
+              "fr": "Bonjour et bienvenue dans « Société en question ». Notre invitée est sociologue ; elle étudie depuis une dizaine d'années les relations entre les générations et vient de publier une enquête sur un phénomène encore discret, mais en pleine expansion : la cohabitation intergénérationnelle. Anne-Sophie Leclerc, bonjour.",
+              "en": "Hello and welcome to \"Society in Question\". Our guest is a sociologist; she has been studying relations between generations for about ten years and has just published a study of a phenomenon that is still low-key but growing fast: intergenerational home-sharing. Anne-Sophie Leclerc, hello.",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Bonjour.",
+              "en": "Hello.",
+              "who": "Anne-Sophie Leclerc"
+            },
+            {
+              "fr": "Commençons par une définition. De quoi parle-t-on exactement ?",
+              "en": "Let's start with a definition. What exactly are we talking about?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Le principe est simple : une personne âgée, qui vit seule dans un logement trop grand pour elle, accueille chez elle un jeune, le plus souvent un étudiant ou un jeune actif qui cherche à se loger. En échange, le jeune paie un loyer modeste, voire rien du tout, et s'engage à assurer une présence et à rendre quelques services. Il ne s'agit pas de soins : le jeune n'est ni infirmier ni aide à domicile. Il s'agit d'être là, de partager un dîner de temps en temps, de faire quelques courses.",
+              "en": "The principle is simple: an older person who lives alone in a home that's too big for them takes in a young person, usually a student or a young worker looking for somewhere to live. In exchange, the young person pays a modest rent, or even nothing at all, and undertakes to be around and to help out a little. It isn't about care: the young person is neither a nurse nor a home help. It's about being there, sharing a dinner now and then, doing a bit of shopping.",
+              "who": "Anne-Sophie Leclerc"
+            },
+            {
+              "fr": "L'idée n'est pas nouvelle…",
+              "en": "The idea isn't new...",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Non, et c'est d'ailleurs ce qui me frappe. Pendant des siècles, plusieurs générations ont vécu sous le même toit ; c'était la norme, pas une innovation. Ce qui est nouveau, c'est que ces cohabitations se font entre personnes qui ne sont pas de la même famille, et qu'elles sont organisées par des associations, qui mettent les gens en relation, rédigent une convention et assurent un suivi.",
+              "en": "No, and that's actually what strikes me. For centuries, several generations lived under the same roof; it was the norm, not an innovation. What's new is that these arrangements are between people who aren't from the same family, and that they're organised by associations, which put people in touch, draw up an agreement and follow how it goes.",
+              "who": "Anne-Sophie Leclerc"
+            },
+            {
+              "fr": "Pourquoi ce besoin aujourd'hui ?",
+              "en": "Why is there a need for it today?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Deux évolutions se rencontrent. D'un côté, l'allongement de l'espérance de vie : beaucoup de personnes âgées vivent seules, parfois pendant vingt ou trente ans après la mort de leur conjoint, dans la maison où elles ont élevé leurs enfants. Elles ne veulent pas la quitter, mais elles souffrent de solitude, et parfois d'une certaine angoisse, la nuit en particulier. De l'autre, la crise du logement étudiant : dans les grandes villes, trouver une chambre à un prix raisonnable relève du parcours du combattant. Des chambres vides d'un côté, des jeunes sans logement de l'autre : la cohabitation apparaît presque comme une évidence.",
+              "en": "Two trends meet. On one side, longer life expectancy: many older people live alone, sometimes for twenty or thirty years after their spouse's death, in the house where they raised their children. They don't want to leave it, but they suffer from loneliness, and sometimes from a certain anxiety, especially at night. On the other side, the student housing crisis: in big cities, finding a room at a reasonable price is an obstacle course. Empty rooms on one side, young people without housing on the other: home-sharing seems almost obvious.",
+              "who": "Anne-Sophie Leclerc"
+            },
+            {
+              "fr": "Une évidence qui reste pourtant marginale…",
+              "en": "Something obvious that nonetheless remains marginal...",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Tout à fait. Les associations que j'ai étudiées accompagnent quelques milliers de binômes par an, ce qui est très peu au regard des besoins. Et il y a des raisons à cela. La première, c'est la méfiance. Ouvrir sa porte à un inconnu, quand on a quatre-vingts ans, ce n'est pas anodin. Beaucoup de personnes âgées craignent d'être dérangées dans leurs habitudes, ou pire, d'être abusées. Et leurs enfants sont souvent encore plus réticents qu'elles.",
+              "en": "Absolutely. The associations I studied support a few thousand pairs a year, which is very few compared with the need. And there are reasons for that. The first is mistrust. Opening your door to a stranger when you're eighty isn't a small thing. Many older people fear having their habits disturbed, or worse, being taken advantage of. And their children are often even more reluctant than they are.",
+              "who": "Anne-Sophie Leclerc"
+            },
+            {
+              "fr": "Et du côté des jeunes ?",
+              "en": "And on the young people's side?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Du côté des jeunes, la crainte est symétrique : perdre sa liberté. Peut-on inviter des amis ? Rentrer tard ? Certains s'imaginent qu'ils vont devoir tenir compagnie tous les soirs à une vieille dame. C'est là que le rôle des associations est décisif : elles fixent des règles claires dès le départ. Combien de soirées par semaine le jeune s'engage-t-il à être présent ? Peut-il recevoir ? Qui fait quoi dans la cuisine ? Tout cela est écrit noir sur blanc, et c'est ce qui permet d'éviter bien des malentendus.",
+              "en": "For young people, the fear mirrors that: losing their freedom. Can they invite friends? Come home late? Some imagine they'll have to keep an old lady company every evening. That's where the associations' role is decisive: they set clear rules from the start. How many evenings a week does the young person commit to being there? Can they have visitors? Who does what in the kitchen? It's all written down in black and white, and that's what prevents a lot of misunderstandings.",
+              "who": "Anne-Sophie Leclerc"
+            },
+            {
+              "fr": "Concrètement, comment se passe la mise en relation ?",
+              "en": "In practice, how does the matching work?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Elle prend du temps, et c'est voulu. L'association rencontre d'abord chacun séparément : la personne âgée chez elle, pour voir le logement et comprendre ses attentes, le jeune dans ses locaux, pour connaître son emploi du temps, ses habitudes, ses motivations. Puis elle organise une première rencontre, souvent autour d'un café. Si le courant passe, on prévoit une période d'essai d'un mois. J'ai assisté à plusieurs de ces premières rencontres : on y parle moins de loyer que de cuisine, de musique, d'heures de coucher… Ce sont ces détails, en apparence anodins, qui font qu'une cohabitation tient ou non.",
+              "en": "It takes time, and that's deliberate. The association first meets each person separately: the older person at home, to see the accommodation and understand what they expect, the young person at its office, to learn about their timetable, habits and motivation. Then it organises a first meeting, often over coffee. If they hit it off, a one-month trial period is planned. I sat in on several of these first meetings: people talk less about rent than about cooking, music, bedtimes... It's these seemingly trivial details that decide whether an arrangement lasts.",
+              "who": "Anne-Sophie Leclerc"
+            },
+            {
+              "fr": "Ce dispositif convient-il à toutes les personnes âgées ?",
+              "en": "Does this scheme suit all older people?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Non, et les associations sont très claires là-dessus. Il s'adresse à des personnes autonomes, ou qui ont seulement besoin d'un peu d'aide au quotidien. Dès qu'une personne a besoin de soins réguliers, ou si elle souffre de troubles importants de la mémoire, la cohabitation n'est plus adaptée : on ne peut pas demander à un étudiant de vingt ans d'assumer une telle responsabilité, et ce ne serait juste ni pour lui ni pour elle.",
+              "en": "No, and the associations are very clear about that. It's meant for people who are independent, or who only need a little help day to day. As soon as someone needs regular care, or has serious memory problems, home-sharing is no longer suitable: you can't ask a twenty-year-old student to take on such a responsibility, and it wouldn't be fair either on them or on the older person.",
+              "who": "Anne-Sophie Leclerc"
+            },
+            {
+              "fr": "Qu'avez-vous observé dans les binômes que vous avez suivis ?",
+              "en": "What did you observe in the pairs you followed?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "J'ai été surprise par la diversité des situations. Il y a des cohabitations très fonctionnelles, où chacun vit sa vie et où l'on se croise surtout dans la cuisine. Et il y en a d'autres où se nouent de véritables amitiés, qui survivent à la fin de la cohabitation. Je pense à une ancienne institutrice de quatre-vingt-sept ans qui, trois ans après, reçoit encore chaque dimanche la visite de l'étudiant en médecine qu'elle avait hébergé. Il l'appelle sa « grand-mère de cœur ».",
+              "en": "I was surprised by how varied the situations are. Some arrangements are very practical: everyone lives their own life and people mostly cross paths in the kitchen. And in others, real friendships form and outlast the home-sharing. I'm thinking of an eighty-seven-year-old former primary-school teacher who, three years later, still gets a visit every Sunday from the medical student she put up. He calls her his \"adopted grandmother\".",
+              "who": "Anne-Sophie Leclerc"
+            },
+            {
+              "fr": "Ce sont de belles histoires, mais n'y a-t-il pas un risque d'idéaliser ?",
+              "en": "Those are lovely stories, but isn't there a risk of idealising?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Si, et je m'en garde. Il y a aussi des échecs : des incompatibilités de caractère, des attentes mal exprimées. J'ai rencontré une dame qui espérait au fond une présence quotidienne, presque une petite-fille, et un jeune homme qui ne voulait qu'une chambre pas chère. Aucun des deux n'avait tort, mais leurs attentes n'étaient pas compatibles. La cohabitation s'est arrêtée au bout de deux mois.",
+              "en": "Yes, and I'm careful not to. There are failures too: clashing personalities, expectations that weren't expressed clearly. I met a lady who, deep down, hoped for someone there every day, almost a granddaughter, and a young man who only wanted a cheap room. Neither of them was wrong, but their expectations weren't compatible. The arrangement ended after two months.",
+              "who": "Anne-Sophie Leclerc"
+            },
+            {
+              "fr": "Et puis, il faut le dire clairement : ce dispositif ne remplace pas une politique publique. Il ne résoudra ni la crise du logement ni la question de la dépendance. Il ne faudrait pas que les pouvoirs publics s'en servent comme d'un alibi.",
+              "en": "And it has to be said clearly: this scheme doesn't replace public policy. It won't solve either the housing crisis or the question of care for dependent older people. The authorities mustn't use it as an excuse.",
+              "who": "Anne-Sophie Leclerc"
+            },
+            {
+              "fr": "Qu'est-ce que chacun y gagne, au fond ?",
+              "en": "What does each side really get out of it?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Pour la personne âgée, le bénéfice le plus évident est la sécurité : savoir que quelqu'un rentrera le soir. Mais ce qui revient le plus souvent dans les entretiens, c'est autre chose : le sentiment d'être encore utile. Ces femmes et ces hommes transmettent une recette, un savoir-faire, une expérience de vie. On les écoute. Pour les jeunes, l'avantage financier est réel, mais beaucoup découvrent autre chose : un autre rapport au temps, une forme de patience, une autre façon de voir l'actualité. Une étudiante m'a dit : « J'ai appris à ralentir. »",
+              "en": "For the older person, the most obvious benefit is security: knowing someone will come home in the evening. But what comes up most often in the interviews is something else: the feeling of still being useful. These women and men pass on a recipe, a skill, a life experience. People listen to them. For the young, the financial advantage is real, but many discover something else: a different relationship with time, a kind of patience, another way of seeing the news. One student told me: \"I learned to slow down.\"",
+              "who": "Anne-Sophie Leclerc"
+            },
+            {
+              "fr": "Vous plaidez donc pour un développement de ces cohabitations ?",
+              "en": "So you're arguing for more of this home-sharing?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Je plaide pour qu'on leur donne les moyens de se développer sans perdre ce qui fait leur qualité, c'est-à-dire l'accompagnement. Le danger, aujourd'hui, ce sont les plateformes qui proposent de mettre en relation des seniors et des étudiants en quelques clics, sans entretien préalable, sans suivi. Une cohabitation n'est pas une simple location : c'est une relation humaine, et une relation humaine, ça se prépare.",
+              "en": "I'm arguing for giving it the means to grow without losing what makes it good, that is, the support. The danger today is platforms that offer to match seniors and students in a few clicks, without a prior interview and without follow-up. Home-sharing isn't simply renting: it's a human relationship, and a human relationship needs preparing.",
+              "who": "Anne-Sophie Leclerc"
+            },
+            {
+              "fr": "Un mot pour conclure ?",
+              "en": "A word to finish?",
+              "who": "Le journaliste"
+            },
+            {
+              "fr": "Peut-être celui-ci : on parle beaucoup du « fossé entre les générations ». Ce que montrent ces expériences, c'est que ce fossé n'est pas une fatalité. Il suffit parfois d'une porte ouverte et d'une table partagée.",
+              "en": "Perhaps this: people talk a lot about the \"generation gap\". What these experiences show is that the gap isn't inevitable. Sometimes all it takes is an open door and a shared table.",
+              "who": "Anne-Sophie Leclerc"
+            },
+            {
+              "fr": "Anne-Sophie Leclerc, merci.",
+              "en": "Anne-Sophie Leclerc, thank you.",
+              "who": "Le journaliste"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Selon la sociologue, que doit faire le jeune en échange du logement ?",
+              "options": [
+                "Assurer une présence et rendre quelques services",
+                "Donner des soins à la personne âgée",
+                "Payer un loyer au prix du marché"
+              ],
+              "answer": "Assurer une présence et rendre quelques services"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Pour la sociologue, faire vivre plusieurs générations sous le même toit est une idée entièrement nouvelle.",
+              "answer": false,
+              "line": 5
+            },
+            {
+              "q": "Qu'est-ce qui est réellement nouveau, d'après elle ?",
+              "options": [
+                "Les cohabitants ne sont pas de la même famille et des associations les accompagnent.",
+                "Les personnes âgées vivent désormais chez leurs enfants.",
+                "Les étudiants paient plus cher que les autres locataires."
+              ],
+              "answer": "Les cohabitants ne sont pas de la même famille et des associations les accompagnent."
+            },
+            {
+              "q": "Quelles évolutions expliquent l'intérêt pour ces cohabitations ?",
+              "options": [
+                "L'allongement de la vie et la crise du logement étudiant",
+                "La hausse des retraites et la baisse du nombre d'étudiants",
+                "La fermeture des maisons de retraite et le chômage des jeunes"
+              ],
+              "answer": "L'allongement de la vie et la crise du logement étudiant"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Les enfants des personnes âgées sont souvent encore plus réticents qu'elles.",
+              "answer": true,
+              "line": 9
+            },
+            {
+              "q": "Comment les associations évitent-elles les malentendus ?",
+              "options": [
+                "En fixant des règles claires, par écrit, dès le départ",
+                "En interdisant aux jeunes de recevoir des amis",
+                "En rendant visite aux binômes chaque semaine"
+              ],
+              "answer": "En fixant des règles claires, par écrit, dès le départ"
+            },
+            {
+              "kind": "truefalse",
+              "q": "La cohabitation entre la dame et le jeune homme a échoué parce que l'un des deux avait mal agi.",
+              "answer": false,
+              "line": 19
+            },
+            {
+              "q": "Quelle mise en garde la sociologue adresse-t-elle aux pouvoirs publics ?",
+              "options": [
+                "Ce dispositif ne doit pas leur servir d'alibi.",
+                "Ils doivent interdire les plateformes en ligne.",
+                "Ils doivent financer chaque cohabitation."
+              ],
+              "answer": "Ce dispositif ne doit pas leur servir d'alibi."
+            },
+            {
+              "q": "Quel bénéfice revient le plus souvent dans les entretiens avec les personnes âgées ?",
+              "options": [
+                "La sécurité",
+                "Le sentiment d'être encore utile",
+                "Le revenu du loyer"
+              ],
+              "answer": "Le sentiment d'être encore utile"
+            },
+            {
+              "q": "Que reproche-t-elle à certaines plateformes ?",
+              "options": [
+                "Elles sont trop chères.",
+                "Elles mettent les gens en relation sans entretien ni suivi.",
+                "Elles refusent les jeunes actifs."
+              ],
+              "answer": "Elles mettent les gens en relation sans entretien ni suivi."
+            }
+          ]
+        },
+        {
+          "id": "c1-p1-d2",
+          "kind": "article",
+          "title": "Document bref 1 : une ferme sur le toit",
+          "source": "Written for the course",
+          "intro": "Un reportage d'une radio régionale. Document entendu une seule fois.",
+          "lines": [
+            {
+              "fr": "Des tomates, des fraises et des herbes aromatiques… au-dessus des rayons. Depuis ce printemps, le toit d'un supermarché de la périphérie de Belcourt accueille une ferme urbaine de deux mille mètres carrés.",
+              "en": "Tomatoes, strawberries and herbs... above the aisles. Since this spring, the roof of a supermarket on the outskirts of Belcourt has housed a two-thousand-square-metre urban farm.",
+              "who": "Le présentateur"
+            },
+            {
+              "fr": "Les fruits et légumes, cultivés sans pesticides dans des bacs, sont vendus directement dans le magasin, quelques heures seulement après la récolte.",
+              "en": "The fruit and vegetables, grown in containers without pesticides, are sold directly in the shop, only a few hours after they're picked.",
+              "who": "Le présentateur"
+            },
+            {
+              "fr": "Le projet est porté par une jeune entreprise locale, qui loue le toit au supermarché et emploie six maraîchers, dont deux en contrat d'insertion.",
+              "en": "The project is run by a young local company, which rents the roof from the supermarket and employs six market gardeners, two of them on back-to-work contracts.",
+              "who": "Le présentateur"
+            },
+            {
+              "fr": "Pour le directeur du magasin, l'intérêt est double : proposer des produits ultra-frais, et mieux protéger le bâtiment de la chaleur, puisque la végétation garde le toit plus frais en été.",
+              "en": "For the shop manager, the benefit is twofold: offering ultra-fresh produce, and better protecting the building from the heat, since the plants keep the roof cooler in summer.",
+              "who": "Le présentateur"
+            },
+            {
+              "fr": "Les agronomes, eux, invitent à garder la mesure : une ferme sur un toit ne nourrira jamais une ville. Sa production ne couvre qu'une petite partie des ventes de légumes du magasin.",
+              "en": "Agronomists, for their part, urge a sense of proportion: a rooftop farm will never feed a town. What it produces covers only a small share of the shop's vegetable sales.",
+              "who": "Le présentateur"
+            },
+            {
+              "fr": "Mais son rôle est aussi pédagogique : chaque semaine, des classes viennent découvrir comment pousse ce qu'elles mangent.",
+              "en": "But it also has a teaching role: every week, school classes come to discover how what they eat grows.",
+              "who": "Le présentateur"
+            },
+            {
+              "fr": "Prochaine étape : une ruche, dès l'an prochain, si la mairie donne son feu vert.",
+              "en": "Next step: a beehive, from next year, if the town hall gives the green light.",
+              "who": "Le présentateur"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Où se trouve la ferme urbaine ?",
+              "options": [
+                "Sur le toit d'un supermarché",
+                "Dans un parc du centre-ville",
+                "Dans les jardins de la mairie"
+              ],
+              "answer": "Sur le toit d'un supermarché"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Les légumes sont vendus plusieurs jours après la récolte.",
+              "answer": false,
+              "line": 1
+            },
+            {
+              "q": "Qui exploite la ferme ?",
+              "options": [
+                "Le supermarché lui-même",
+                "Une jeune entreprise qui loue le toit",
+                "Une association de retraités"
+              ],
+              "answer": "Une jeune entreprise qui loue le toit"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Selon les agronomes, ce type de ferme pourrait nourrir toute une ville.",
+              "answer": false,
+              "line": 4
+            },
+            {
+              "q": "Qu'est-ce qui dépend encore de l'accord de la mairie ?",
+              "options": [
+                "L'ouverture d'un deuxième toit",
+                "L'installation d'une ruche",
+                "La visite des écoles"
+              ],
+              "answer": "L'installation d'une ruche"
+            }
+          ]
+        },
+        {
+          "id": "c1-p1-d3",
+          "kind": "article",
+          "title": "Document bref 2 : le mot de la semaine",
+          "source": "Written for the course",
+          "intro": "Une chronique radiophonique sur la langue. Document entendu une seule fois.",
+          "lines": [
+            {
+              "fr": "Bonjour à toutes et à tous. Cette semaine, je voudrais m'arrêter sur un mot qu'on entend partout : « bienveillance ».",
+              "en": "Hello, everyone. This week I'd like to pause on a word we hear everywhere: \"bienveillance\", kindness or goodwill.",
+              "who": "Le chroniqueur"
+            },
+            {
+              "fr": "On le trouve dans les entreprises, qui affichent un « management bienveillant », à l'école, où l'on parle d'« évaluation bienveillante », et jusque dans la publicité.",
+              "en": "You find it in companies, which proudly announce \"kind management\", at school, where people talk of \"kind assessment\", and even in advertising.",
+              "who": "Le chroniqueur"
+            },
+            {
+              "fr": "Le mot est ancien : il désigne, au sens propre, la disposition à vouloir du bien à autrui. Ce qui est nouveau, c'est sa fréquence, et le glissement de son sens.",
+              "en": "The word is old: strictly speaking, it means being disposed to wish others well. What's new is how often it's used, and the shift in its meaning.",
+              "who": "Le chroniqueur"
+            },
+            {
+              "fr": "Car à force d'être employé, le mot s'use. Dans certaines bouches, la bienveillance devient une simple politesse, une façon de dire les choses avec douceur… pour éviter de les dire vraiment.",
+              "en": "Because the more a word is used, the more it wears out. In some people's mouths, kindness becomes mere politeness, a way of saying things gently... so as to avoid really saying them.",
+              "who": "Le chroniqueur"
+            },
+            {
+              "fr": "Un salarié me racontait récemment qu'on lui avait annoncé la suppression de son poste « en toute bienveillance ». Il n'a pas trouvé ça très bienveillant.",
+              "en": "An employee told me recently that he'd been informed his job was being cut \"with all due kindness\". He didn't find it very kind.",
+              "who": "Le chroniqueur"
+            },
+            {
+              "fr": "Faut-il pour autant jeter le mot ? Je ne le crois pas. Mais on pourrait lui rendre son exigence : être bienveillant, ce n'est pas éviter les conflits, c'est vouloir réellement le bien de l'autre, quitte à lui dire des choses difficiles.",
+              "en": "Does that mean we should throw the word away? I don't think so. But we could give it back its demands: being kind isn't avoiding conflict, it's truly wanting what's good for the other person, even if that means telling them hard things.",
+              "who": "Le chroniqueur"
+            },
+            {
+              "fr": "Allez, à la semaine prochaine, et… soyez bienveillants, mais pour de bon !",
+              "en": "Right, see you next week, and... be kind, but for real!",
+              "who": "Le chroniqueur"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Quel est le sujet de la chronique ?",
+              "options": [
+                "L'emploi d'un mot devenu très à la mode",
+                "Une nouvelle méthode de management",
+                "L'histoire de la politesse en France"
+              ],
+              "answer": "L'emploi d'un mot devenu très à la mode"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Selon le chroniqueur, le mot « bienveillance » est récent.",
+              "answer": false,
+              "line": 2
+            },
+            {
+              "q": "Que reproche-t-il à l'usage actuel du mot ?",
+              "options": [
+                "Il sert parfois à éviter de dire les choses vraiment.",
+                "Il est trop familier pour l'école.",
+                "Il vient de l'anglais."
+              ],
+              "answer": "Il sert parfois à éviter de dire les choses vraiment."
+            },
+            {
+              "q": "Pourquoi cite-t-il l'exemple du salarié ?",
+              "options": [
+                "Pour montrer le décalage entre le mot et la réalité",
+                "Pour défendre les entreprises",
+                "Pour montrer que le mot est mal prononcé"
+              ],
+              "answer": "Pour montrer le décalage entre le mot et la réalité"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Le chroniqueur propose d'abandonner ce mot.",
+              "answer": false,
+              "line": 5
+            }
+          ]
+        },
+        {
+          "id": "c1-p1-d4",
+          "kind": "article",
+          "title": "Document bref 3 : un message de la mairie",
+          "source": "Written for the course",
+          "intro": "Un message diffusé sur une radio locale. Document entendu une seule fois.",
+          "lines": [
+            {
+              "fr": "Vous avez une idée pour améliorer la vie dans votre quartier ? Cette année encore, la ville de Belcourt consacre un million d'euros à des projets proposés et choisis par les habitants.",
+              "en": "Do you have an idea to improve life in your neighbourhood? Again this year, the town of Belcourt is setting aside one million euros for projects suggested and chosen by residents.",
+              "who": "La voix"
+            },
+            {
+              "fr": "Un jardin partagé, des bancs, un terrain de sport, une boîte à livres : toutes les idées sont les bienvenues, à condition qu'elles relèvent des compétences de la commune et qu'elles servent l'intérêt général.",
+              "en": "A shared garden, benches, a sports ground, a book-swap box: all ideas are welcome, provided they fall within the town's remit and serve the common good.",
+              "who": "La voix"
+            },
+            {
+              "fr": "Aucun projet ne doit dépasser cent mille euros.",
+              "en": "No single project may cost more than one hundred thousand euros.",
+              "who": "La voix"
+            },
+            {
+              "fr": "Vous avez jusqu'au 31 mars pour déposer votre proposition, en ligne ou dans l'une des mairies de quartier.",
+              "en": "You have until 31 March to submit your proposal, online or at one of the neighbourhood town-hall offices.",
+              "who": "La voix"
+            },
+            {
+              "fr": "Les services municipaux étudieront ensuite la faisabilité de chaque projet. En juin, tous les habitants de plus de seize ans pourront voter pour leurs projets préférés.",
+              "en": "Town staff will then study whether each project is feasible. In June, all residents over sixteen will be able to vote for their favourite projects.",
+              "who": "La voix"
+            },
+            {
+              "fr": "Les projets lauréats seront réalisés dans les dix-huit mois.",
+              "en": "The winning projects will be carried out within eighteen months.",
+              "who": "La voix"
+            },
+            {
+              "fr": "L'an dernier, plus de quatre mille personnes avaient participé au vote. Cette année, la ville espère faire mieux, notamment auprès des jeunes.",
+              "en": "Last year, more than four thousand people took part in the vote. This year, the town hopes to do better, especially among young people.",
+              "who": "La voix"
+            },
+            {
+              "fr": "Budget participatif de Belcourt : votre ville, vos idées.",
+              "en": "Belcourt participatory budget: your town, your ideas.",
+              "who": "La voix"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Quel est l'objectif de ce message ?",
+              "options": [
+                "Inviter les habitants à proposer et à choisir des projets",
+                "Annoncer la construction d'un terrain de sport",
+                "Présenter le budget de la ville"
+              ],
+              "answer": "Inviter les habitants à proposer et à choisir des projets"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Un seul projet peut coûter jusqu'à un million d'euros.",
+              "answer": false,
+              "line": 2
+            },
+            {
+              "q": "Qui pourra voter ?",
+              "options": [
+                "Seulement les personnes qui ont déposé un projet",
+                "Les habitants de plus de seize ans",
+                "Les habitants majeurs inscrits sur les listes électorales"
+              ],
+              "answer": "Les habitants de plus de seize ans"
+            },
+            {
+              "q": "Que se passe-t-il avant le vote ?",
+              "options": [
+                "Les services de la ville étudient la faisabilité des projets.",
+                "Le maire choisit les dix meilleurs projets.",
+                "Les habitants présentent leur projet en public."
+              ],
+              "answer": "Les services de la ville étudient la faisabilité des projets."
+            },
+            {
+              "kind": "truefalse",
+              "q": "La ville souhaite que davantage de jeunes participent au vote.",
+              "answer": true,
+              "line": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-p2",
+      "kind": "reading",
+      "title": "Compréhension des écrits",
+      "minutes": 50,
+      "maxScore": 25,
+      "intro": "50 minutes. Domaine : lettres et sciences humaines. Lisez ce texte d'idées d'environ 1 500 mots, puis répondez aux questions. Pour chaque affirmation vraie ou fausse, indiquez le passage du texte qui justifie votre réponse.",
+      "documents": [
+        {
+          "id": "c1-p2-d1",
+          "kind": "article",
+          "title": "Le savant et le citoyen : à qui revient la décision ?",
+          "source": "Written for the course",
+          "intro": "Un essai paru dans une revue d'idées.",
+          "lines": [
+            {
+              "fr": "À chaque crise, la même scène se rejoue. Sur les plateaux de télévision, des médecins, des climatologues ou des économistes sont sommés de dire ce qu'il faut faire ; dans les ministères, des comités d'experts se réunissent ; et dans l'opinion, une question finit toujours par surgir : qui décide vraiment ? Les élus, que nous avons choisis, ou les spécialistes, qui savent ? La question n'est pas nouvelle, mais elle est devenue brûlante à mesure que les problèmes publics se sont faits plus techniques.",
+              "en": "In every crisis, the same scene plays out again. On television sets, doctors, climate scientists or economists are called upon to say what must be done; in ministries, expert committees meet; and among the public, a question always ends up arising: who really decides? The elected representatives we chose, or the specialists, who know? The question isn't new, but it has become a burning one as public problems have grown more technical."
+            },
+            {
+              "fr": "Il faut d'abord reconnaître une évidence : aucune société moderne ne peut se passer d'expertise. Fixer le niveau de pollution acceptable dans l'air, autoriser un médicament, prévoir le risque d'inondation d'une vallée, tout cela suppose des connaissances que ni le citoyen ordinaire ni le responsable politique ne possèdent. Un ministre de la Santé n'est pas nécessairement médecin, et c'est heureux : on attend de lui qu'il arbitre, non qu'il opère. Mais pour arbitrer, il doit s'appuyer sur des savoirs qu'il ne maîtrise pas lui-même.",
+              "en": "First we must recognise something obvious: no modern society can do without expertise. Setting the acceptable level of air pollution, authorising a medicine, forecasting the flood risk in a valley: all of this requires knowledge that neither the ordinary citizen nor the politician has. A health minister isn't necessarily a doctor, and that's just as well: we expect them to arbitrate, not to operate. But to arbitrate, they have to rely on knowledge they don't master themselves."
+            },
+            {
+              "fr": "De là est née une tentation ancienne, que l'on pourrait appeler le rêve technocratique : confier les décisions à ceux qui savent, et soustraire ainsi la conduite des affaires aux passions, aux intérêts et aux calculs électoraux. Platon, déjà, voulait que la cité soit gouvernée par des philosophes. Le rêve a pris depuis bien d'autres formes, de la planification d'après-guerre aux autorités indépendantes chargées de secteurs entiers de la vie économique. Il séduit d'autant plus que la parole politique inspire aujourd'hui une méfiance profonde.",
+              "en": "From this an old temptation was born, which we might call the technocratic dream: entrusting decisions to those who know, and so removing the running of affairs from passions, interests and electoral calculation. Plato already wanted the city to be governed by philosophers. The dream has since taken many other forms, from post-war planning to independent authorities in charge of whole sectors of economic life. It is all the more attractive because what politicians say now inspires deep mistrust."
+            },
+            {
+              "fr": "Ce rêve repose pourtant sur une confusion. Il suppose que la science pourrait, à elle seule, dire ce qu'il faut faire. Or la science décrit, explique, prévoit ; elle ne choisit pas. Elle peut établir qu'une mesure réduira de tant le nombre d'accidents, qu'une autre coûtera tant, qu'une troisième aura tel effet sur l'emploi. Elle ne peut pas dire si la sécurité vaut ce prix, ni s'il est juste de faire peser l'effort sur tel groupe plutôt que sur tel autre. Ces questions-là relèvent des valeurs, et sur les valeurs, l'expert n'a pas plus d'autorité que n'importe quel citoyen.",
+              "en": "Yet this dream rests on a confusion. It assumes that science could, on its own, say what should be done. But science describes, explains and predicts; it doesn't choose. It can establish that one measure will cut the number of accidents by so much, that another will cost so much, that a third will have such an effect on jobs. It cannot say whether safety is worth that price, nor whether it is fair to place the burden on one group rather than another. Those questions belong to values, and on values the expert has no more authority than any citizen."
+            },
+            {
+              "fr": "Prenons un exemple simple. Des spécialistes de la sécurité routière peuvent calculer qu'abaisser la vitesse maximale sur les routes sauverait un certain nombre de vies chaque année. Faut-il pour autant l'abaisser ? La réponse dépend de ce que l'on accepte de sacrifier en échange : du temps de trajet, une forme de liberté, l'activité de certains territoires éloignés des grandes villes. Le calcul éclaire le choix ; il ne le fait pas. Le responsable politique qui se retranche derrière « la science » pour imposer sa décision commet donc une double faute : il déguise un choix de valeurs en vérité technique, et il prive le débat public de ce qui en fait la matière.",
+              "en": "Let's take a simple example. Road-safety specialists can calculate that lowering the speed limit on the roads would save a certain number of lives each year. Does that mean it should be lowered? The answer depends on what we agree to sacrifice in exchange: journey time, a kind of freedom, the economic life of some areas far from big cities. The calculation sheds light on the choice; it doesn't make it. So the politician who hides behind \"science\" to impose a decision commits a double fault: they disguise a choice of values as a technical truth, and they rob public debate of its very substance."
+            },
+            {
+              "fr": "À l'inverse, une autre dérive menace : le soupçon généralisé envers les savants. Puisque les experts se trompent parfois, puisqu'ils se contredisent, puisque certains ont des liens avec des intérêts privés, pourquoi les croire ? Ce raisonnement, qui se nourrit de déceptions réelles, conduit à mettre sur le même plan l'avis d'un chercheur qui a consacré trente ans à une question et celui du premier venu. Il oublie que la science ne se définit pas par l'infaillibilité, mais par une méthode : des hypothèses mises à l'épreuve, des résultats discutés, corrigés, parfois abandonnés. Qu'un savant se trompe ne prouve pas que la science soit inutile ; c'est au contraire en corrigeant ses erreurs qu'elle progresse.",
+              "en": "Conversely, another drift threatens: blanket suspicion of scientists. Since experts are sometimes wrong, since they contradict each other, since some have links with private interests, why believe them? This reasoning, fed by real disappointments, leads people to put the view of a researcher who has spent thirty years on a question on the same level as that of any passer-by. It forgets that science is defined not by infallibility but by a method: hypotheses put to the test, results debated, corrected, sometimes dropped. That a scientist is wrong doesn't prove science useless; on the contrary, it is by correcting its errors that science progresses."
+            },
+            {
+              "fr": "Le désaccord entre experts, souvent présenté comme la preuve de leur incompétence, mérite lui aussi d'être compris. Sur les questions les mieux établies, les spécialistes s'accordent largement. Les controverses portent sur ce qui est encore incertain, et c'est précisément sur ces questions incertaines que les décisions publiques doivent souvent être prises, dans l'urgence. Le problème n'est donc pas que les experts soient en désaccord, mais que l'on attende d'eux des certitudes qu'ils ne peuvent pas donner.",
+              "en": "Disagreement between experts, often presented as proof of their incompetence, also deserves to be understood. On the best-established questions, specialists largely agree. Controversies concern what is still uncertain, and it is precisely on these uncertain questions that public decisions often have to be made, urgently. So the problem isn't that experts disagree, but that we expect from them certainties they cannot give."
+            },
+            {
+              "fr": "Les médias ont leur part dans cette confusion. Pour animer un débat, il est tentant d'inviter deux intervenants aux positions opposées et de leur accorder le même temps de parole. Le procédé paraît équitable ; il peut pourtant tromper le public. Lorsqu'un seul chercheur conteste un résultat que des centaines d'autres ont confirmé, le présenter à égalité face à un représentant du consensus donne l'impression d'une controverse ouverte là où il n'y a qu'une opinion marginale. L'équilibre apparent produit alors un déséquilibre réel dans la perception des faits. Informer, ce n'est pas seulement donner la parole à tous ; c'est aussi indiquer le poids respectif des positions en présence.",
+              "en": "The media have their share in this confusion. To liven up a debate, it is tempting to invite two speakers with opposing positions and give them equal speaking time. The method seems fair; yet it can mislead the public. When a single researcher disputes a result that hundreds of others have confirmed, presenting them on an equal footing with a representative of the consensus gives the impression of an open controversy where there is only a fringe opinion. Apparent balance then produces a real imbalance in how the facts are perceived. Informing isn't only giving everyone a voice; it also means showing the relative weight of the positions involved."
+            },
+            {
+              "fr": "Car l'incertitude est la condition ordinaire de la décision publique. Lorsqu'un nouveau virus apparaît, lorsqu'une technique inédite se diffuse, on ne dispose pas du recul nécessaire pour en connaître tous les effets. Faut-il attendre de savoir pour agir, au risque d'agir trop tard ? Ou agir sans savoir, au risque de se tromper ? C'est tout l'enjeu du principe de précaution, si souvent invoqué et si rarement compris. Il ne commande pas l'immobilité ; il demande d'agir de façon proportionnée et révisable, tout en continuant à chercher.",
+              "en": "For uncertainty is the normal condition of public decision-making. When a new virus appears, when an unprecedented technique spreads, we lack the hindsight needed to know all its effects. Should we wait until we know before acting, at the risk of acting too late? Or act without knowing, at the risk of being wrong? That is the whole point of the precautionary principle, so often invoked and so rarely understood. It doesn't call for doing nothing; it asks us to act in a proportionate and revisable way, while continuing to research."
+            },
+            {
+              "fr": "Comment, dans ces conditions, articuler savoir et décision ? Une première exigence est la clarté des rôles. L'expert doit dire ce que l'on sait, ce que l'on ne sait pas, et avec quel degré de confiance. Le responsable politique doit assumer le choix, et en rendre compte. Lorsque les rôles se brouillent, lorsque le savant se fait militant ou le ministre savant, la confiance s'effrite des deux côtés.",
+              "en": "How, then, can knowledge and decision be linked? A first requirement is clear roles. The expert must say what is known, what isn't, and with what degree of confidence. The politician must take responsibility for the choice and answer for it. When roles blur, when the scientist turns activist or the minister turns scientist, trust crumbles on both sides."
+            },
+            {
+              "fr": "Une deuxième exigence est la transparence. Les avis des comités d'experts gagnent à être publiés, avec leurs incertitudes et, le cas échéant, leurs désaccords internes. Les liens d'intérêt de leurs membres doivent être déclarés. Il est tentant, pour un gouvernement, de ne présenter qu'une version simplifiée et rassurante des connaissances ; mais une confiance obtenue au prix de la simplification ne résiste pas au premier démenti.",
+              "en": "A second requirement is transparency. Expert committees' opinions are better published, with their uncertainties and, where relevant, their internal disagreements. Their members' conflicts of interest must be declared. It is tempting for a government to present only a simplified, reassuring version of what is known; but trust obtained at the cost of simplification doesn't survive the first contradiction."
+            },
+            {
+              "fr": "Cette transparence suppose aussi, de la part des experts, une forme d'humilité. Le spécialiste d'un domaine n'est pas compétent dans tous les autres : un excellent épidémiologiste n'est pas pour autant économiste, ni un économiste reconnu sociologue de l'éducation. Or la notoriété acquise dans un champ incite parfois à s'exprimer sur tout, et le public a tendance à prêter à un titre prestigieux une autorité universelle. Rappeler les limites de chaque compétence n'affaiblit pas l'expertise ; cela la rend au contraire plus crédible.",
+              "en": "This transparency also requires a kind of humility from experts. A specialist in one field isn't competent in all the others: an excellent epidemiologist isn't thereby an economist, nor a renowned economist a sociologist of education. Yet fame gained in one field sometimes encourages people to speak about everything, and the public tends to lend a prestigious title universal authority. Recalling the limits of each competence doesn't weaken expertise; on the contrary, it makes it more credible."
+            },
+            {
+              "fr": "Une troisième exigence, plus ambitieuse, consiste à associer les citoyens eux-mêmes à la réflexion. Plusieurs pays ont expérimenté des conventions ou des jurys de citoyens tirés au sort : quelques dizaines, parfois quelques centaines de personnes ordinaires, informées pendant plusieurs semaines par des spécialistes de tous bords, délibèrent puis formulent des recommandations. Ces expériences ont montré que des non-spécialistes, pourvu qu'on leur en donne le temps et les moyens, sont capables de s'approprier des questions complexes et de faire des propositions nuancées. Elles ont aussi montré leurs limites : lorsque les recommandations ne sont pas suivies d'effets, la déception est à la mesure de l'espoir suscité.",
+              "en": "A third requirement, more ambitious, is to involve citizens themselves in the thinking. Several countries have tried citizens' conventions or juries drawn by lot: a few dozen, sometimes a few hundred ordinary people, briefed over several weeks by specialists from all sides, deliberate and then make recommendations. These experiments have shown that non-specialists, provided they are given the time and the means, can take ownership of complex questions and make nuanced proposals. They have also shown their limits: when the recommendations lead to nothing, the disappointment matches the hope that was raised."
+            },
+            {
+              "fr": "Ces dispositifs ne remplacent ni le Parlement ni les experts. Ils rappellent cependant une vérité que le rêve technocratique avait occultée : la compétence nécessaire pour juger d'une décision n'est pas la même que celle qui permet de produire un savoir. On n'a pas besoin d'être climatologue pour se demander quelle part de l'effort chacun doit fournir, ni d'être médecin pour juger si une contrainte est acceptable. Ce jugement-là, qui porte sur ce que nous voulons vivre ensemble, est précisément ce que la démocratie confie à tous.",
+              "en": "These schemes replace neither Parliament nor experts. They do, however, recall a truth the technocratic dream had obscured: the competence needed to judge a decision isn't the same as the competence that produces knowledge. You don't need to be a climate scientist to ask what share of the effort each person should make, nor a doctor to judge whether a constraint is acceptable. That judgement, which concerns what we want to live through together, is precisely what democracy entrusts to everyone."
+            },
+            {
+              "fr": "L'échelle locale offre d'ailleurs un terrain privilégié pour ce type d'expérience. Faut-il construire une digue, déplacer une route, fermer une école rurale ? Les habitants concernés ne possèdent pas les connaissances des ingénieurs, mais ils détiennent un autre savoir, celui de l'usage : ils savent où l'eau monte lors des fortes pluies, quels chemins empruntent les enfants, ce que représente pour un village la disparition de son dernier service public. Ce savoir d'expérience, longtemps négligé, complète utilement celui des spécialistes.",
+              "en": "The local level is, moreover, ideal ground for this kind of experiment. Should a dyke be built, a road moved, a rural school closed? The residents concerned don't have the engineers' knowledge, but they hold another kind, the knowledge of use: they know where the water rises in heavy rain, which paths the children take, what the loss of its last public service means for a village. This knowledge from experience, long neglected, usefully complements that of specialists."
+            },
+            {
+              "fr": "Reste la question de l'éducation. Une démocratie où les citoyens ne comprendraient rien à la manière dont se construit un savoir serait à la merci de toutes les manipulations. Il ne s'agit pas de faire de chacun un spécialiste, ce qui est impossible, mais d'apprendre à distinguer une étude d'une opinion, une corrélation d'une cause, un consensus d'une controverse. Les débats publics peuvent y contribuer, lorsqu'ils prennent le temps d'expliquer comment une conclusion a été obtenue au lieu de se contenter de l'annoncer : montrer la fabrique du savoir, ses tâtonnements et ses vérifications, c'est donner à chacun les moyens de faire confiance sans être crédule. Cette culture scientifique minimale est sans doute l'un des meilleurs remèdes, à la fois contre la crédulité et contre le soupçon systématique.",
+              "en": "There remains the question of education. A democracy whose citizens understood nothing of how knowledge is built would be at the mercy of every manipulation. The aim isn't to make everyone a specialist, which is impossible, but to learn to tell a study from an opinion, a correlation from a cause, a consensus from a controversy. Public debates can help, when they take the time to explain how a conclusion was reached instead of just announcing it: showing how knowledge is made, with its trial and error and its checks, gives everyone the means to trust without being gullible. This minimal scientific culture is probably one of the best remedies against both gullibility and systematic suspicion."
+            },
+            {
+              "fr": "Au fond, l'opposition entre le savant et le citoyen est un faux dilemme. La démocratie n'a pas à choisir entre la compétence et la souveraineté du peuple ; elle doit les faire travailler ensemble. Le savant éclaire, le citoyen juge, l'élu tranche et rend des comptes. Lorsque chacun reste à sa place sans mépriser celle des autres, la décision n'est pas forcément meilleure, mais elle est plus juste, et elle a plus de chances d'être acceptée. C'est peut-être là, en définitive, ce que l'on peut attendre de mieux d'un régime qui ne prétend pas détenir la vérité, mais organiser la recherche commune de ce qui est préférable.",
+              "en": "Ultimately, the opposition between the scientist and the citizen is a false dilemma. Democracy doesn't have to choose between competence and the sovereignty of the people; it must make them work together. The scientist sheds light, the citizen judges, the elected representative decides and is accountable. When each stays in their place without scorning the others', the decision isn't necessarily better, but it is fairer, and more likely to be accepted. That may be, in the end, the best we can expect from a system that doesn't claim to hold the truth, but to organise the shared search for what is preferable."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Quelle question l'auteur pose-t-il au début du texte ?",
+              "options": [
+                "Qui doit décider : les élus ou les spécialistes ?",
+                "Faut-il faire confiance à la télévision ?",
+                "Les crises sont-elles plus nombreuses qu'autrefois ?"
+              ],
+              "answer": "Qui doit décider : les élus ou les spécialistes ?"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Selon l'auteur, il serait préférable qu'un ministre de la Santé soit médecin.",
+              "answer": false,
+              "line": 1
+            },
+            {
+              "q": "Qu'appelle-t-il le « rêve technocratique » ?",
+              "options": [
+                "Confier les décisions à ceux qui savent",
+                "Remplacer les experts par des machines",
+                "Faire voter les citoyens sur chaque loi"
+              ],
+              "answer": "Confier les décisions à ceux qui savent"
+            },
+            {
+              "q": "Pourquoi, selon l'auteur, ce rêve repose-t-il sur une confusion ?",
+              "options": [
+                "La science décrit et prévoit, mais ne choisit pas entre des valeurs.",
+                "Les experts sont presque toujours en désaccord.",
+                "Les responsables politiques en savent plus que les experts."
+              ],
+              "answer": "La science décrit et prévoit, mais ne choisit pas entre des valeurs."
+            },
+            {
+              "kind": "truefalse",
+              "q": "L'exemple de la vitesse sur les routes montre que le calcul scientifique suffit à prendre la décision.",
+              "answer": false,
+              "line": 4
+            },
+            {
+              "q": "Selon l'auteur, qu'est-ce qui définit la science ?",
+              "options": [
+                "L'infaillibilité de ses résultats",
+                "Une méthode qui met les hypothèses à l'épreuve et corrige ses erreurs",
+                "L'accord de tous les chercheurs"
+              ],
+              "answer": "Une méthode qui met les hypothèses à l'épreuve et corrige ses erreurs"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Pour l'auteur, les désaccords entre experts prouvent leur incompétence.",
+              "answer": false,
+              "line": 6
+            },
+            {
+              "q": "Comment l'auteur présente-t-il le principe de précaution ?",
+              "options": [
+                "Il interdit d'agir tant qu'on ne sait pas tout.",
+                "Il demande d'agir de façon proportionnée et révisable.",
+                "Il confie toutes les décisions aux scientifiques."
+              ],
+              "answer": "Il demande d'agir de façon proportionnée et révisable."
+            },
+            {
+              "kind": "truefalse",
+              "q": "Les jurys de citoyens ont montré que des non-spécialistes peuvent faire des propositions nuancées.",
+              "answer": true,
+              "line": 12
+            },
+            {
+              "q": "Quelle est la conclusion du texte ?",
+              "options": [
+                "Il faut donner le pouvoir aux experts.",
+                "Savants, citoyens et élus doivent jouer chacun leur rôle, ensemble.",
+                "La démocratie doit renoncer à l'expertise."
+              ],
+              "answer": "Savants, citoyens et élus doivent jouer chacun leur rôle, ensemble."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-p3",
+      "kind": "writing",
+      "title": "Production écrite",
+      "minutes": 150,
+      "maxScore": 25,
+      "intro": "2 h 30. Deux exercices : d'abord une synthèse de documents (environ 220 mots), puis un essai argumenté (environ 250 mots) sur le même thème. Pour la synthèse, restez neutre : aucune opinion, aucune idée extérieure aux documents. Gardez votre point de vue pour l'essai. Prévoyez du temps pour vous relire.",
+      "tasks": [
+        {
+          "id": "c1-p3-t1",
+          "prompt": "Domaine : lettres et sciences humaines. Vous ferez une synthèse des deux documents ci-dessous, en 220 mots environ (entre 200 et 240 mots). Vous dégagerez les idées et les informations essentielles qu'ils contiennent, vous les regrouperez et les classerez en fonction du thème commun, et vous donnerez un titre à votre texte. Vous ne devez pas introduire d'idées ou d'informations qui ne figurent pas dans les documents, ni faire de commentaires personnels. Vous pouvez reprendre les mots-clés des documents, mais non des phrases entières.\n\nDocument 1 — « Les notes, un thermomètre qui rend malade » (article d'un magazine d'éducation)\n\nDepuis quelques années, des écoles et des collèges abandonnent les notes sur 20 au profit d'une évaluation par compétences. Au lieu d'un chiffre, l'élève reçoit, pour chaque compétence travaillée, une appréciation : « non acquis », « en cours d'acquisition », « acquis », « dépassé ». Les enseignants qui ont fait ce choix avancent plusieurs arguments.\n\nLe premier est psychologique. La note, disent-ils, ne mesure pas seulement un travail : elle est vécue comme un jugement sur la personne. Un élève qui accumule les 6 sur 20 finit par se dire « je suis nul » et cesse de faire des efforts. Le stress de l'évaluation, qui touche aussi les bons élèves, nuit à la concentration le jour du contrôle. D'autres, à l'inverse, se contentent de viser la moyenne : dès qu'ils ont obtenu 10, ils estiment que le travail est fait, comme si apprendre se résumait à franchir un seuil.\n\nLe deuxième argument tient à la précision. Un 11 sur 20 en mathématiques ne dit ni ce que l'élève sait faire ni ce qui lui manque. L'évaluation par compétences, au contraire, indique qu'il maîtrise le calcul des fractions mais pas encore la résolution de problèmes. L'élève, et ses parents, savent ainsi sur quoi travailler.\n\nLe troisième argument concerne la comparaison. Les moyennes et les classements poussent les élèves à se mesurer les uns aux autres plutôt qu'à progresser par rapport à eux-mêmes. Dans les classes sans notes, observent ces enseignants, l'entraide se développe : on n'a plus peur d'aider un camarade qui pourrait « passer devant ».\n\nEnfin, plusieurs chercheurs ont montré que la note attribuée à une même copie varie sensiblement d'un correcteur à l'autre, et même, pour un même correcteur, selon le moment où il corrige. La note a l'apparence de l'objectivité ; elle n'en a pas toujours la réalité.\n\nDans un collège rural qui a adopté ce système il y a quatre ans, l'équipe enseignante dresse un bilan encourageant. Les élèves les plus fragiles osent davantage lever la main, et les absences les jours de contrôle ont nettement diminué. « Avant, un élève qui avait 4 sur 20 rangeait sa copie sans la lire, raconte un professeur de sciences. Aujourd'hui, il regarde quelles compétences il doit encore travailler, et il me demande comment progresser. » Les enseignants reconnaissent toutefois que ce mode d'évaluation leur demande plus de temps, notamment pour remplir les bilans et les expliquer aux familles. Du côté des parents, les réactions sont plus mitigées : beaucoup se disent rassurés par la précision des bilans, mais certains regrettent de ne plus pouvoir situer leur enfant par rapport aux autres.\n\nLes partisans de la réforme ne prétendent pas pour autant supprimer toute exigence. « Supprimer les notes, ce n'est pas supprimer l'évaluation, résume une professeure de collège. C'est évaluer pour aider à apprendre, et non pour trier. »\n\nDocument 2 — « Supprimer les notes ? Une fausse bonne idée » (entretien avec un principal de collège, publié dans un quotidien régional)\n\n— Votre collège a essayé l'évaluation sans notes, puis y a renoncé. Pourquoi ?\n— Nous l'avons pratiquée pendant trois ans en sixième. Sur le papier, l'idée est généreuse. Dans les faits, nous nous sommes heurtés à plusieurs difficultés. D'abord, les familles ne comprenaient pas les bulletins. Une grille de quarante compétences, avec quatre niveaux pour chacune, c'est illisible pour beaucoup de parents, en particulier ceux qui maîtrisent mal le français ou qui n'ont pas l'habitude de l'école. Paradoxalement, une réforme pensée pour les élèves en difficulté a surtout profité aux familles qui savaient déjà décoder le système.\n— Les notes ne sont-elles pas source de stress ?\n— Je ne nie pas que certains élèves vivent mal les contrôles. Mais le stress ne disparaît pas avec les notes ; il se déplace. Nos élèves voulaient savoir s'ils avaient « bien » ou « mal » réussi, et ils traduisaient eux-mêmes les appréciations en notes. Le vrai problème n'est pas la note, mais l'usage qu'on en fait : une note humiliante, rendue sans explication, fait du mal. Une note accompagnée d'un commentaire précis et de conseils, non.\n— Les enseignants étaient-ils satisfaits ?\n— Ils étaient partagés. Certains appréciaient de pouvoir décrire plus finement les progrès de leurs élèves. Mais tous se plaignaient de la charge de travail : évaluer chaque compétence pour chaque élève, puis remplir les bulletins, prenait un temps considérable, au détriment de la préparation des cours. Et les conseils de classe devenaient interminables. Une réforme qui épuise les enseignants finit toujours par se retourner contre les élèves.\n— Que proposez-vous ?\n— Garder les notes, mais en changer la pratique. Multiplier les évaluations courtes, qui comptent peu, pour que l'erreur ne soit pas dramatique. Permettre de refaire un travail pour améliorer sa note. Et surtout, toujours accompagner le chiffre d'une appréciation qui dise ce qui est réussi et ce qui reste à travailler. L'expérience sans notes n'a d'ailleurs pas été inutile : elle nous a appris à mieux expliquer nos attentes. Aujourd'hui, chaque contrôle indique, en tête de la copie, les compétences évaluées. Les élèves savent ce qu'on attend d'eux, et la note n'arrive plus comme une sanction tombée du ciel.\n— Et la comparaison entre élèves ?\n— Elle existera toujours, avec ou sans notes. Et puis, il faut être lucide : au lycée, dans l'enseignement supérieur, dans les concours, les élèves seront notés. Les en protéger trop longtemps, c'est risquer qu'ils découvrent brutalement la sélection à seize ou dix-huit ans. La note a un mérite que l'on oublie : elle est simple, et tout le monde la comprend.",
+          "minWords": 220,
+          "maxWords": 240,
+          "model": "Les notes en question : faut-il évaluer autrement ?\n\nL'évaluation par compétences, qui remplace la note sur 20 par des niveaux de maîtrise, divise les acteurs de l'école.\n\nSes partisans dénoncent d'abord les effets de la note : perçue comme un jugement sur la personne, elle décourage les plus faibles et provoque un stress nuisible à la réussite. Un principal de collège conteste cet argument : selon lui, le stress persiste sans notes, car les élèves convertissent les appréciations en chiffres ; c'est l'usage de la note, non la note elle-même, qui blesse.\n\nLa question de la clarté les oppose également. Pour les défenseurs de la réforme, un niveau par compétence indique précisément ce qui est acquis et ce qui reste à travailler. Or l'expérience de ce principal montre que des grilles trop détaillées deviennent illisibles pour les familles éloignées de l'école, et profitent finalement à celles qui en maîtrisent les codes.\n\nQuant à la comparaison, les uns estiment que les classements freinent l'entraide, quand d'autres la tiennent pour inévitable, d'autant que la sélection attend les élèves au lycée ; certains parents regrettent d'ailleurs de ne plus pouvoir situer leur enfant.\n\nTous s'accordent cependant sur deux points : ce mode d'évaluation alourdit la charge des enseignants, et l'évaluation doit aider à progresser. Reste à savoir comment : en abandonnant le chiffre, ou en le conservant, assorti d'évaluations courtes, de la possibilité de refaire un travail et de commentaires précis.",
+          "checklist": [
+            "Le texte a un titre et respecte la longueur (220 mots environ)",
+            "Les idées des deux documents sont regroupées par thème, et non résumées l'une après l'autre",
+            "Aucune opinion personnelle ni idée extérieure aux documents",
+            "Les points de convergence et de divergence sont mis en évidence par des articulateurs",
+            "Reformulation personnelle : pas de phrases recopiées",
+            "Syntaxe et lexique précis, peu d'erreurs"
+          ]
+        },
+        {
+          "id": "c1-p3-t2",
+          "prompt": "Le conseil d'administration du collège de votre ville envisage de remplacer les notes chiffrées par une évaluation par compétences pour les élèves de sixième et de cinquième. En tant que représentant ou représentante des parents d'élèves, vous publiez une lettre ouverte dans le journal local, dans laquelle vous prenez position de manière argumentée et nuancée sur ce projet. (250 mots environ)",
+          "minWords": 250,
+          "maxWords": 280,
+          "model": "Lettre ouverte au conseil d'administration du collège Jean-Moulin\n\nMesdames et Messieurs,\n\nLe projet de remplacer les notes par une évaluation par compétences en sixième et en cinquième suscite, parmi les parents que je représente, autant d'espoirs que d'inquiétudes. Permettez-moi d'expliquer pourquoi j'y suis favorable, à certaines conditions.\n\nIl faut d'abord reconnaître que la note, telle qu'elle est souvent pratiquée, remplit mal sa mission. Un 9 sur 20 ne dit ni ce que l'enfant a compris ni ce qui lui échappe. Pire, pour un élève de onze ans qui accumule les mauvaises notes, le chiffre devient une étiquette : il ne se dit plus « j'ai raté ce contrôle », mais « je suis nul ». Les premières années de collège, où tant de choses se jouent, méritent mieux qu'un verdict.\n\nUne évaluation par compétences, à l'inverse, indique précisément sur quoi travailler. Encore faut-il qu'elle soit compréhensible par toutes les familles. Une grille de quarante critères serait illisible, et elle profiterait surtout aux parents qui connaissent déjà les codes de l'école. Je demande donc une grille courte, accompagnée d'un entretien annuel avec chaque famille.\n\nJe ne crois pas non plus qu'il faille protéger les enfants de toute comparaison : ils seront notés au lycée, et il serait injuste de les y laisser arriver sans préparation. C'est pourquoi la réforme devrait rester limitée aux deux premières années, avec un retour progressif aux notes en quatrième.\n\nBien conduite, cette expérience pourrait réconcilier nos enfants avec l'effort. Mal préparée, elle ajouterait de la confusion. Les parents sont prêts à y contribuer, à condition d'y être associés.\n\nVeuillez agréer, Mesdames et Messieurs, l'expression de mes salutations respectueuses.\n\nNathalie Bertin, représentante des parents d'élèves",
+          "checklist": [
+            "La consigne est respectée : lettre ouverte, prise de position sur le projet, longueur",
+            "Le registre et les formules conviennent à une lettre ouverte publiée dans la presse",
+            "L'argumentation est claire, nuancée et illustrée d'exemples",
+            "Les arguments adverses sont pris en compte et discutés",
+            "Les paragraphes sont liés par des articulateurs logiques variés",
+            "Lexique riche et précis, structures complexes maîtrisées, peu d'erreurs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-p4",
+      "kind": "speaking",
+      "title": "Production orale",
+      "minutes": 30,
+      "prepMinutes": 60,
+      "maxScore": 25,
+      "intro": "1 heure de préparation, puis environ 30 minutes devant le jury. À partir d'un dossier de documents, vous présentez un exposé structuré, puis vous en débattez avec le jury, qui peut vous demander de préciser, de justifier ou de nuancer vos idées.",
+      "tasks": [
+        {
+          "id": "c1-p4-t1",
+          "prompt": "Vous dégagerez de ce dossier un problème que vous présenterez en un exposé personnel et structuré de 8 à 10 minutes. Vous débattrez ensuite de ce sujet avec le jury, pendant 15 à 20 minutes. L'exposé modèle ci-dessous compte environ 400 mots.\n\nDocument 1 — Brève tirée d'un magazine économique : Depuis 2017, le Code du travail français reconnaît un « droit à la déconnexion » : à partir d'une certaine taille, les entreprises doivent négocier les conditions dans lesquelles leurs employés peuvent ne pas répondre aux messages professionnels en dehors de leurs heures de travail. Dans les faits, l'application de ce droit varie beaucoup d'une entreprise à l'autre.\n\nDocument 2 — Témoignage d'une cheffe de projet, 38 ans : « Officiellement, personne ne m'oblige à lire mes courriels le soir. Mais quand mon responsable m'écrit à 22 heures, je réponds. Si je ne le fais pas, j'ai peur de passer pour quelqu'un de peu motivé. Le problème, ce n'est pas la règle, c'est la culture de l'entreprise. »\n\nDocument 3 — Extrait d'un forum en ligne : « Moi, je préfère pouvoir finir un dossier à 21 heures et aller chercher mes enfants à 16 h 30. Interdire les messages le soir, c'est m'enlever ma liberté d'organiser mon temps. » (Karim, travailleur indépendant)",
+          "minWords": 360,
+          "maxWords": 440,
+          "model": "Les trois documents de ce dossier portent sur une même réalité : grâce au téléphone et à l'ordinateur portable, le travail peut désormais nous suivre partout, à toute heure. La loi française a pris acte de cette évolution en créant un droit à la déconnexion ; pourtant, le témoignage d'une salariée montre que ce droit reste souvent théorique, tandis qu'un travailleur indépendant y voit au contraire une menace pour sa liberté. D'où la question que je voudrais examiner : la déconnexion doit-elle être imposée par la règle, ou relève-t-elle d'abord de la responsabilité de chacun ? Je montrerai d'abord que la loi est nécessaire, puis qu'elle reste insuffisante, avant de proposer quelques pistes.\n\nPremièrement, il me semble que la loi était indispensable. Dans une relation de travail, le salarié n'est pas l'égal de son employeur. Comme le dit très bien la cheffe de projet, personne ne l'oblige à répondre, mais elle répond par peur d'être mal jugée. Laisser chacun se débrouiller, c'est laisser les plus fragiles sans protection. Le droit au repos n'est d'ailleurs pas un luxe : la fatigue accumulée finit par coûter cher, en santé comme en efficacité.\n\nDeuxièmement, force est de constater qu'une règle ne suffit pas à changer une culture. La loi impose aux entreprises de négocier, mais elle ne dit pas comment. Tant que les responsables eux-mêmes enverront des messages à vingt-deux heures, les salariés se sentiront obligés de répondre. C'est donc l'exemple donné par la hiérarchie qui est décisif.\n\nEnfin, l'objection de Karim mérite d'être prise au sérieux. Tout le monde ne travaille pas selon les mêmes horaires, et la souplesse est une vraie conquête pour beaucoup de parents. Mais il ne faut pas confondre deux choses : avoir le droit de travailler le soir et avoir l'obligation d'être joignable le soir. La déconnexion ne doit pas interdire de travailler, elle doit protéger la possibilité de ne pas le faire.\n\nConcrètement, plusieurs solutions existent : programmer l'envoi des courriels pour qu'ils arrivent le lendemain matin, définir dans chaque équipe des plages où l'on n'attend aucune réponse, et former les cadres à respecter ces règles.\n\nEn conclusion, la déconnexion n'est ni une affaire purement individuelle ni une question que la loi pourrait régler seule. C'est une responsabilité partagée, et je serais curieux de savoir si, selon vous, le télétravail rend cette question plus difficile ou, au contraire, plus facile à résoudre.",
+          "checklist": [
+            "J'ai présenté le dossier et dégagé une problématique claire",
+            "J'ai annoncé un plan et je l'ai suivi, avec une introduction et une conclusion",
+            "J'ai exploité les documents sans les lire ni les paraphraser",
+            "J'ai défendu un point de vue argumenté et nuancé, avec des exemples",
+            "Dans le débat, j'ai répondu aux objections, précisé et reformulé mes idées",
+            "Lexique varié et précis, syntaxe maîtrisée, prononciation claire"
+          ]
+        }
+      ]
+    }
+  ]
+}

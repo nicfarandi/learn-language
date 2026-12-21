@@ -2038,44 +2038,59 @@
           ],
           "questions": [
             {
-              "q": "How did the season begin?",
+              "q": "Comment la saison a-t-elle commencé ?",
               "options": [
-                "With four wins in a row",
-                "With a heavy home defeat",
-                "With the captain injured"
+                "Par quatre victoires d'affilée",
+                "Par une lourde défaite à domicile",
+                "Par la blessure de la capitaine"
               ],
-              "answer": "With four wins in a row"
+              "answer": "Par quatre victoires d'affilée"
             },
             {
-              "q": "How far behind the leaders was Vallonsec at the winter break?",
+              "q": "À la trêve hivernale, combien de points de retard Vallonsec avait-il sur les premiers ?",
               "options": [
-                "Eight points",
-                "Five points",
-                "Two points"
+                "Huit points",
+                "Cinq points",
+                "Deux points"
               ],
-              "answer": "Eight points"
+              "answer": "Huit points"
             },
             {
-              "q": "What did Vallonsec need on Sunday to become champions?",
+              "q": "De quoi Vallonsec avait-il besoin dimanche pour être champion ?",
               "options": [
-                "At least a draw",
-                "A win by two goals",
-                "Nothing: they were already champions"
+                "D'au moins un match nul",
+                "D'une victoire par deux buts d'écart",
+                "De rien : l'équipe était déjà championne"
               ],
-              "answer": "At least a draw"
+              "answer": "D'au moins un match nul"
             },
             {
-              "q": "What does the coach announce?",
+              "q": "Qu'annonce l'entraîneuse ?",
               "options": [
-                "She is retiring",
-                "She is joining Saint-Aubin",
-                "She will stay another fifteen years"
+                "Elle prend sa retraite",
+                "Elle part à Saint-Aubin",
+                "Elle reste encore quinze ans"
               ],
-              "answer": "She is retiring"
+              "answer": "Elle prend sa retraite"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u95-l5-wr1",
+        "prompt": "Essai argumenté (250 à 280 mots). Après le titre de l'équipe féminine de l'US Vallonsec, une lectrice écrit à L'Écho : « Les communes devraient-elles consacrer autant d'argent au sport féminin qu'au sport masculin ? » Vous lui répondez par un essai argumenté. Employez au moins six collocations de l'unité (relever un défi, accorder de l'importance à, un vif intérêt…).",
+        "minWords": 250,
+        "maxWords": 280,
+        "model": "Le sport féminin mérite-t-il autant de moyens ?\n\nDimanche dernier, sous une pluie battante, les footballeuses de l'US Vallonsec ont été sacrées championnes régionales devant un stade plein à craquer. Ce succès suscite un vif intérêt, mais aussi une question : les communes doivent-elles accorder autant d'importance au sport féminin qu'au sport masculin ?\n\nCertains en doutent. Selon eux, l'argent public doit suivre le public : les matchs masculins attirent davantage de spectateurs et de sponsors, il serait donc logique qu'ils reçoivent davantage de moyens. Ils rappellent aussi que les budgets municipaux sont serrés et qu'il faut faire des choix.\n\nCet argument est pourtant étroitement lié à un cercle vicieux. Si le sport féminin attire moins de monde, c'est en grande partie parce qu'on lui a longtemps donné moins de créneaux, moins d'équipements et moins de visibilité. On ne peut pas reprocher à une équipe de jouer devant des tribunes vides quand ses matchs ont lieu à des horaires impossibles. La saison de Vallonsec le prouve : dès que l'équipe a commencé à gagner et que le journal en a parlé, les matchs se sont joués à guichets fermés.\n\nPar ailleurs, une commune ne finance pas le sport pour faire du spectacle, mais pour la santé, le lien social et l'éducation. À ce titre, les filles y ont exactement les mêmes droits que les garçons.\n\nJe suis donc intimement convaincu qu'il faut prendre des mesures pour combler l'écart : répartir équitablement les terrains et les horaires, et dresser chaque année un bilan des dépenses par sexe. Les championnes de Vallonsec ont relevé leur défi. Aux élus, maintenant, de relever le leur.",
+        "checklist": [
+          "J'ai posé la question à partir d'un fait d'actualité.",
+          "J'ai présenté puis réfuté l'argument adverse (un cercle vicieux, un exemple qui le contredit).",
+          "J'ai défendu ma position avec des arguments variés (santé, lien social, égalité).",
+          "J'ai fait des propositions concrètes en conclusion.",
+          "J'ai employé au moins six collocations naturelles (prendre des mesures, combler l'écart, dresser un bilan…).",
+          "Mon essai compte entre 250 et 280 mots."
+        ]
+      }
     }
   ]
 }

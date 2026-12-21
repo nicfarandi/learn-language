@@ -1928,7 +1928,21 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u20-l6-wr1",
+        "prompt": "Write a message of 60 to 80 words to your friend Hugo about last weekend: say what you did on Saturday and on Sunday, who you went out with, and what you thought of it. Use the passé composé with avoir (j'ai visité, j'ai vu, j'ai fait).",
+        "minWords": 60,
+        "maxWords": 80,
+        "model": "Salut Hugo,\nLe week-end dernier, j'ai passé deux jours super ! Samedi, j'ai visité une exposition de sculptures, puis j'ai bu un café en terrasse. Le soir, j'ai vu une pièce de théâtre avec Léa. La pièce a duré trois heures, mais j'ai adoré ! Dimanche, j'ai fait une randonnée avec des amis et j'ai pris beaucoup de photos. Le soir, j'ai lu un peu et j'ai écouté de la musique. Et toi, qu'est-ce que tu as fait ?\nÀ bientôt,\nAlex",
+        "checklist": [
+          "I wrote 60 to 80 words and told what I did on both days.",
+          "I greeted Hugo, asked him a question and signed off.",
+          "I used the passé composé with avoir (j'ai visité, j'ai vu, j'ai fait).",
+          "I used time words: samedi, le soir, dimanche, le week-end dernier.",
+          "I said what I thought of it (super, j'ai adoré)."
+        ]
+      }
     }
   ]
 }

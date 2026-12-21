@@ -3,6 +3,19 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.46.0',
+    released: '2026-12-21 08:20',
+    title: 'Practice exams, long texts and writing',
+    notes: [
+      "Practice exams for every level: DELF A1, A2, B1, B2 and DALF C1, C2, timed like the real ones, from Settings or the exam places. Listening and reading are marked for you; for writing and speaking you compare with a model answer and tick the official checklist.",
+      "Longer texts: a 500–700-word reading in every B2 place, long articles at C1 and four-document dossiers at C2, with questions in French and true or false questions where you show the line that proves it.",
+      "A writing task with a model answer in every place from A2 on.",
+      "One more try when you get an answer wrong. Gaps you know come back without options. The lessons of a place can be done in any order, and More words lessons can wait.",
+      "From B2, short checks between blocks of new words. \"Short on time?\" on Today for a two-minute session. Now and then a surprise postcard with a French joke. Share your postcards and your week.",
+      "Fixes in the stories: places, dates and names now agree across units.",
+    ],
+  },
+  {
     version: '0.45.0',
     released: '2026-12-21 09:10',
     title: "Cards like Anki, a Library, and start at your level",

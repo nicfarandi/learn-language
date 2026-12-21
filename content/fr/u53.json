@@ -1719,7 +1719,22 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u53-l5-wr1",
+        "prompt": "You would like to do a master's degree in journalism. Write a formal email of 160 to 180 words to a French university: introduce yourself, your studies and your motivation, and ask three precise questions (fees, scholarships, deadline). Use the formulas of a formal email: Madame, Monsieur, suite à, pourriez-vous, veuillez, ci-joint, dans l'attente de, and a formal closing.",
+        "minWords": 160,
+        "maxWords": 180,
+        "model": "Objet : demande d'informations sur le master de journalisme\nMadame, Monsieur,\nTitulaire d'une licence d'histoire de l'université de Lyon, je souhaiterais poursuivre mes études en master de journalisme dans votre établissement à la rentrée prochaine.\nPassionné par l'écriture et l'actualité, j'ai effectué cette année un stage de trois mois à L'Écho de Vallonsec, où j'ai rédigé des brèves et des articles sur la vie locale. Cette expérience enrichissante m'a donné envie d'approfondir mes connaissances et de faire de ce métier ma carrière.\nSuite à la lecture de votre site, j'aurais besoin de quelques précisions. Pourriez-vous m'indiquer le montant des frais d'inscription pour l'année ? Par ailleurs, les étudiants de master peuvent-ils obtenir une bourse, et à quelles conditions ? Enfin, veuillez me préciser la date limite de dépôt des candidatures.\nVous trouverez ci-joint mon CV et mon relevé de notes de licence, ainsi qu'une lettre de recommandation de mon maître de stage.\nDans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\nAlex Martin",
+        "checklist": [
+          "I introduced myself and asked my three questions in 160 to 180 words.",
+          "I used a formal layout: subject line, Madame, Monsieur, a formal closing.",
+          "I used formal formulas (suite à, pourriez-vous, veuillez, ci-joint, dans l'attente de).",
+          "I showed my motivation (passionné par, approfondir).",
+          "I used the words of French studies (la licence, le master, les frais d'inscription, la bourse).",
+          "I checked accents, agreement and the polite forms."
+        ]
+      }
     }
   ]
 }

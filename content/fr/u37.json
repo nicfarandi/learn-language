@@ -1595,7 +1595,22 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u37-l5-wr1",
+        "prompt": "While tidying the attic, you found an old notebook or photo from your family. Write a letter of 160 to 180 words to an older relative: say what you found, tell what had happened before (the story the notebook or photo tells), say how you feel and ask to see them. Use the plus-que-parfait, déjà, pas encore and à peine.",
+        "minWords": 160,
+        "maxWords": 180,
+        "model": "Chère Mamie,\nJe t'écris parce que, dimanche dernier, pendant que je rangeais le grenier, j'ai trouvé un vieux carton plein de souvenirs. Dedans, il y avait le carnet que Papi avait gardé pendant sa jeunesse. Je ne savais pas qu'il avait tenu un journal !\nIl y racontait votre rencontre. Il t'avait vue pour la première fois sur un banc, près de la gare, et il était tombé amoureux avant même de connaître ton prénom. Il avait déjà acheté la bague quand il t'a demandée en mariage, alors que vous vous connaissiez depuis à peine trois mois ! Il y avait même collé le ticket de cinéma de votre premier rendez-vous.\nJ'ai aussi trouvé une photo de votre mariage. Je n'étais pas encore né, bien sûr, mais j'ai eu l'impression d'être avec vous ce jour-là. J'ai été très ému, et j'ai même versé une larme.\nEst-ce que je peux venir te voir samedi ? J'apporterai le carnet, et tu me raconteras la suite. J'ai tant de questions à te poser !\nJe t'embrasse tendrement,\nAlex",
+        "checklist": [
+          "I wrote a letter of 160 to 180 words: what I found, the story and my feelings.",
+          "I opened and closed the letter warmly (Chère…, Je t'embrasse tendrement).",
+          "I used the plus-que-parfait for what had happened before (il avait gardé, il était tombé).",
+          "I used déjà, pas encore and à peine.",
+          "I used words for family history (le carnet, la jeunesse, la rencontre, le mariage).",
+          "I checked être or avoir and agreement (il t'avait vue, il était tombé)."
+        ]
+      }
     }
   ]
 }

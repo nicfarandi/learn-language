@@ -1,0 +1,330 @@
+{
+  "id": "a1",
+  "level": "A1",
+  "title": "DELF A1",
+  "summary": "Four papers, each out of 25. You pass with 50 out of 100, and you need at least 5 out of 25 in every paper.",
+  "passMark": 50,
+  "minPerPaper": 5,
+  "papers": [
+    {
+      "id": "a1-p1",
+      "kind": "listening",
+      "title": "Compréhension de l'oral",
+      "minutes": 20,
+      "maxScore": 25,
+      "intro": "You will hear four short recordings: an announcement at a station, two phone messages and a conversation at the market. Read the questions before you listen. You hear each recording twice. Answer the questions.",
+      "documents": [
+        {
+          "id": "a1-p1-d1",
+          "kind": "dialogue",
+          "title": "Document 1 : une annonce à la gare",
+          "source": "Written for the course",
+          "intro": "You are at the station. You hear this announcement.",
+          "lines": [
+            { "who": "L'annonce", "fr": "Mesdames et messieurs, bonjour.", "en": "Good morning, ladies and gentlemen." },
+            { "who": "L'annonce", "fr": "Le train pour Lyon part à dix heures quinze.", "en": "The train to Lyon leaves at a quarter past ten." },
+            { "who": "L'annonce", "fr": "Il part de la voie numéro trois.", "en": "It leaves from platform number three." },
+            { "who": "L'annonce", "fr": "Attention : ce train a vingt minutes de retard.", "en": "Please note: this train is twenty minutes late." },
+            { "who": "L'annonce", "fr": "Il part maintenant à dix heures trente-cinq.", "en": "It now leaves at ten thirty-five." },
+            { "who": "L'annonce", "fr": "Le café de la gare est ouvert jusqu'à onze heures.", "en": "The station café is open until eleven o'clock." },
+            { "who": "L'annonce", "fr": "Pour acheter un billet, allez au guichet, à côté de la sortie.", "en": "To buy a ticket, go to the ticket office, next to the exit." },
+            { "who": "L'annonce", "fr": "Merci et bon voyage !", "en": "Thank you and have a good trip!" }
+          ],
+          "questions": [
+            { "q": "Le train va à…", "options": ["Lyon", "Lille", "Nice"], "answer": "Lyon" },
+            { "q": "Le train part de la voie numéro…", "options": ["deux", "trois", "treize"], "answer": "trois" },
+            { "kind": "truefalse", "q": "Le train est à l'heure.", "answer": false, "line": 3 },
+            { "q": "Maintenant, le train part à…", "options": ["10 h 15", "10 h 35", "11 h"], "answer": "10 h 35" },
+            { "kind": "truefalse", "q": "Le café de la gare est ouvert jusqu'à onze heures.", "answer": true, "line": 5 },
+            { "q": "Pour acheter un billet, on va…", "options": ["au guichet", "au café", "dans le train"], "answer": "au guichet" }
+          ]
+        },
+        {
+          "id": "a1-p1-d2",
+          "kind": "dialogue",
+          "title": "Document 2 : un message de Julie",
+          "source": "Written for the course",
+          "intro": "Marc's phone is off. He listens to this message from his friend Julie.",
+          "lines": [
+            { "who": "Julie", "fr": "Allô, Marc ? C'est Julie.", "en": "Hello, Marc? It's Julie." },
+            { "who": "Julie", "fr": "Samedi, c'est l'anniversaire de ma sœur Emma.", "en": "On Saturday it's my sister Emma's birthday." },
+            { "who": "Julie", "fr": "On fait une fête chez moi, à dix-neuf heures.", "en": "We're having a party at my place, at seven in the evening." },
+            { "who": "Julie", "fr": "Tu peux venir ?", "en": "Can you come?" },
+            { "who": "Julie", "fr": "Tu peux apporter des boissons, s'il te plaît ? Du jus d'orange et de l'eau.", "en": "Can you bring some drinks, please? Orange juice and water." },
+            { "who": "Julie", "fr": "Moi, je fais un gâteau au chocolat.", "en": "I'm making a chocolate cake." },
+            { "who": "Julie", "fr": "Mon adresse, c'est le 12, rue des Lilas.", "en": "My address is 12 Rue des Lilas." },
+            { "who": "Julie", "fr": "Mon numéro, c'est le 06 45 22 18 30.", "en": "My number is 06 45 22 18 30." },
+            { "who": "Julie", "fr": "À samedi !", "en": "See you on Saturday!" }
+          ],
+          "questions": [
+            { "q": "Samedi, c'est l'anniversaire de…", "options": ["la sœur de Julie", "la mère de Julie", "Marc"], "answer": "la sœur de Julie" },
+            { "q": "La fête commence à…", "options": ["9 h", "17 h", "19 h"], "answer": "19 h" },
+            { "q": "Marc apporte…", "options": ["des boissons", "un gâteau", "des fleurs"], "answer": "des boissons" },
+            { "kind": "truefalse", "q": "Julie fait un gâteau au chocolat.", "answer": true, "line": 5 },
+            { "q": "Julie habite…", "options": ["12, rue des Lilas", "2, rue des Lilas", "12, rue de la Gare"], "answer": "12, rue des Lilas" },
+            { "q": "Le numéro de Julie, c'est le…", "options": ["06 45 22 18 30", "06 45 22 80 13", "06 54 22 18 30"], "answer": "06 45 22 18 30" }
+          ]
+        },
+        {
+          "id": "a1-p1-d3",
+          "kind": "dialogue",
+          "title": "Document 3 : un message de l'école de langues",
+          "source": "Written for the course",
+          "intro": "Mr Petit is learning French. He listens to a message from his language school.",
+          "lines": [
+            { "who": "La secrétaire", "fr": "Bonjour, ici l'école de langues Babel.", "en": "Hello, this is the Babel language school." },
+            { "who": "La secrétaire", "fr": "Ce message est pour monsieur Petit.", "en": "This message is for Mr Petit." },
+            { "who": "La secrétaire", "fr": "Votre cours de français est le mardi, pas le lundi.", "en": "Your French class is on Tuesdays, not Mondays." },
+            { "who": "La secrétaire", "fr": "Le cours commence à dix-huit heures trente et finit à vingt heures.", "en": "The class starts at half past six and finishes at eight." },
+            { "who": "La secrétaire", "fr": "La salle est au deuxième étage : c'est la salle douze.", "en": "The room is on the second floor: it's room twelve." },
+            { "who": "La secrétaire", "fr": "Le professeur s'appelle madame Moreau.", "en": "The teacher is called Mrs Moreau." },
+            { "who": "La secrétaire", "fr": "Apportez un cahier et un stylo, s'il vous plaît.", "en": "Please bring a notebook and a pen." },
+            { "who": "La secrétaire", "fr": "Le premier cours coûte quinze euros.", "en": "The first class costs fifteen euros." },
+            { "who": "La secrétaire", "fr": "Merci et bonne journée !", "en": "Thank you and have a nice day!" }
+          ],
+          "questions": [
+            { "q": "Le cours de français est le…", "options": ["lundi", "mardi", "jeudi"], "answer": "mardi" },
+            { "q": "Le cours finit à…", "options": ["18 h 30", "20 h", "22 h"], "answer": "20 h" },
+            { "q": "La salle est…", "options": ["au premier étage", "au deuxième étage", "au troisième étage"], "answer": "au deuxième étage" },
+            { "kind": "truefalse", "q": "Le professeur est un homme.", "answer": false, "line": 5 },
+            { "q": "Monsieur Petit apporte…", "options": ["un cahier et un stylo", "un livre", "un ordinateur"], "answer": "un cahier et un stylo" },
+            { "q": "Le premier cours coûte…", "options": ["5 €", "15 €", "50 €"], "answer": "15 €" }
+          ]
+        },
+        {
+          "id": "a1-p1-d4",
+          "kind": "dialogue",
+          "title": "Document 4 : au marché",
+          "source": "Written for the course",
+          "intro": "A woman is buying fruit and vegetables at the market.",
+          "lines": [
+            { "who": "Le vendeur", "fr": "Bonjour, madame. Vous désirez ?", "en": "Good morning, madam. What would you like?" },
+            { "who": "La cliente", "fr": "Bonjour. Je voudrais un kilo de tomates, s'il vous plaît.", "en": "Good morning. I'd like a kilo of tomatoes, please." },
+            { "who": "Le vendeur", "fr": "Voilà. Et avec ça ?", "en": "Here you are. Anything else?" },
+            { "who": "La cliente", "fr": "Vous avez des fraises ?", "en": "Do you have any strawberries?" },
+            { "who": "Le vendeur", "fr": "Non, désolé, pas aujourd'hui. Mais j'ai des cerises, très bonnes.", "en": "No, sorry, not today. But I have cherries, very good ones." },
+            { "who": "La cliente", "fr": "Ah, d'accord. Cinq cents grammes de cerises, alors.", "en": "Oh, all right. Five hundred grams of cherries, then." },
+            { "who": "Le vendeur", "fr": "Très bien. C'est tout ?", "en": "Very good. Is that all?" },
+            { "who": "La cliente", "fr": "Oui, c'est tout. C'est combien ?", "en": "Yes, that's all. How much is it?" },
+            { "who": "Le vendeur", "fr": "Les tomates, trois euros, et les cerises, quatre euros. Sept euros, s'il vous plaît.", "en": "The tomatoes are three euros and the cherries four euros. Seven euros, please." },
+            { "who": "La cliente", "fr": "Voilà dix euros.", "en": "Here's ten euros." },
+            { "who": "Le vendeur", "fr": "Et voilà trois euros. Merci, madame, bonne journée !", "en": "And here's three euros. Thank you, madam, have a nice day!" }
+          ],
+          "questions": [
+            { "q": "D'abord, la cliente achète…", "options": ["un kilo de tomates", "un kilo de fraises", "deux kilos de tomates"], "answer": "un kilo de tomates" },
+            { "kind": "truefalse", "q": "Le vendeur a des fraises aujourd'hui.", "answer": false, "line": 4 },
+            { "q": "La cliente prend aussi…", "options": ["des cerises", "des pommes", "des fraises"], "answer": "des cerises" },
+            { "q": "Elle prend combien de cerises ?", "options": ["200 grammes", "500 grammes", "un kilo"], "answer": "500 grammes" },
+            { "q": "Elle paie combien ?", "options": ["3 €", "7 €", "10 €"], "answer": "7 €" },
+            { "kind": "truefalse", "q": "La cliente donne dix euros au vendeur.", "answer": true, "line": 9 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-p2",
+      "kind": "reading",
+      "title": "Compréhension des écrits",
+      "minutes": 30,
+      "maxScore": 25,
+      "intro": "Read four short documents: a notice at a swimming pool, a bus timetable, a small ad and an email. Answer the questions on each one. For true or false, also pick the line that proves your answer.",
+      "documents": [
+        {
+          "id": "a1-p2-d1",
+          "kind": "culture",
+          "title": "Document 1 : à la piscine",
+          "source": "Written for the course",
+          "intro": "This notice is on the door of the town swimming pool.",
+          "lines": [
+            { "fr": "Piscine de la ville", "en": "Town swimming pool" },
+            { "fr": "Du lundi au vendredi : de 7 h à 20 h.", "en": "Monday to Friday: 7 am to 8 pm." },
+            { "fr": "Le samedi : de 9 h à 18 h.", "en": "Saturdays: 9 am to 6 pm." },
+            { "fr": "Le dimanche : de 9 h à 13 h.", "en": "Sundays: 9 am to 1 pm." },
+            { "fr": "La piscine est fermée le 1er mai et le 25 décembre.", "en": "The pool is closed on 1 May and 25 December." },
+            { "fr": "Les enfants de moins de 8 ans nagent avec un adulte.", "en": "Children under 8 swim with an adult." },
+            { "fr": "Entrée : 4 euros. Enfants de moins de 6 ans : gratuit.", "en": "Entry: 4 euros. Children under 6: free." },
+            { "fr": "Cours de natation pour les enfants : le mercredi à 14 h.", "en": "Swimming lessons for children: Wednesdays at 2 pm." }
+          ],
+          "questions": [
+            { "q": "Le samedi, la piscine ferme à…", "options": ["13 h", "18 h", "20 h"], "answer": "18 h" },
+            { "kind": "truefalse", "q": "La piscine est ouverte le dimanche après-midi.", "answer": false, "line": 3 },
+            { "kind": "truefalse", "q": "La piscine est fermée le 25 décembre.", "answer": true, "line": 4 },
+            { "q": "Un enfant de sept ans nage…", "options": ["seul", "avec un adulte", "le soir"], "answer": "avec un adulte" },
+            { "q": "Pour un enfant de quatre ans, l'entrée coûte…", "options": ["0 €", "4 €", "6 €"], "answer": "0 €" },
+            { "q": "Les cours de natation pour les enfants sont…", "options": ["le lundi", "le mercredi", "le samedi"], "answer": "le mercredi" }
+          ]
+        },
+        {
+          "id": "a1-p2-d2",
+          "kind": "culture",
+          "title": "Document 2 : les horaires du bus",
+          "source": "Written for the course",
+          "intro": "This timetable is at the bus stop in front of the station.",
+          "lines": [
+            { "fr": "Bus ligne 5 : Gare – Centre-ville – Hôpital", "en": "Bus route 5: Station – Town centre – Hospital" },
+            { "fr": "Du lundi au samedi.", "en": "Monday to Saturday." },
+            { "fr": "Départs de la gare : 7 h 10, 7 h 40, 8 h 10, puis toutes les trente minutes.", "en": "Departures from the station: 7:10, 7:40, 8:10, then every thirty minutes." },
+            { "fr": "Dernier bus : 21 h 40.", "en": "Last bus: 9:40 pm." },
+            { "fr": "De la gare au centre-ville : 10 minutes.", "en": "Station to town centre: 10 minutes." },
+            { "fr": "De la gare à l'hôpital : 25 minutes.", "en": "Station to hospital: 25 minutes." },
+            { "fr": "Le dimanche, il n'y a pas de bus 5 : prenez la ligne 2.", "en": "On Sundays there is no number 5 bus: take route 2." },
+            { "fr": "Un ticket : 1,50 euro. Dix tickets : 12 euros.", "en": "One ticket: 1.50 euros. Ten tickets: 12 euros." },
+            { "fr": "Achetez votre ticket dans le bus ou à la gare.", "en": "Buy your ticket on the bus or at the station." }
+          ],
+          "questions": [
+            { "q": "Le premier bus part de la gare à…", "options": ["7 h 10", "7 h 40", "8 h 10"], "answer": "7 h 10" },
+            { "q": "De la gare à l'hôpital, il faut…", "options": ["10 minutes", "25 minutes", "30 minutes"], "answer": "25 minutes" },
+            { "kind": "truefalse", "q": "Le dimanche, on peut prendre le bus 5.", "answer": false, "line": 6 },
+            { "q": "Dix tickets coûtent…", "options": ["1,50 €", "12 €", "15 €"], "answer": "12 €" },
+            { "kind": "truefalse", "q": "On peut acheter un ticket dans le bus.", "answer": true, "line": 8 },
+            { "q": "Le dernier bus part à…", "options": ["20 h 40", "21 h 40", "22 h 10"], "answer": "21 h 40" }
+          ]
+        },
+        {
+          "id": "a1-p2-d3",
+          "kind": "culture",
+          "title": "Document 3 : une petite annonce",
+          "source": "Written for the course",
+          "intro": "You are looking for a flat. You read this ad in the newspaper.",
+          "lines": [
+            { "fr": "Appartement au centre-ville", "en": "Flat in the town centre" },
+            { "fr": "Une chambre, un salon et une petite cuisine.", "en": "One bedroom, a living room and a small kitchen." },
+            { "fr": "Une salle de bains avec une douche.", "en": "A bathroom with a shower." },
+            { "fr": "Au troisième étage, avec un balcon.", "en": "On the third floor, with a balcony." },
+            { "fr": "Le supermarché et la gare sont à cinq minutes à pied.", "en": "The supermarket and the station are five minutes away on foot." },
+            { "fr": "Prix : 550 euros par mois.", "en": "Price: 550 euros a month." },
+            { "fr": "Pas d'animaux, s'il vous plaît.", "en": "No pets, please." },
+            { "fr": "Libre le 1er septembre.", "en": "Free from 1 September." },
+            { "fr": "Appelez madame Roux le soir : 06 12 87 45 90.", "en": "Call Mrs Roux in the evening: 06 12 87 45 90." }
+          ],
+          "questions": [
+            { "q": "L'appartement a combien de chambres ?", "options": ["une", "deux", "trois"], "answer": "une" },
+            { "kind": "truefalse", "q": "L'appartement est loin de la gare.", "answer": false, "line": 4 },
+            { "q": "L'appartement coûte…", "options": ["505 € par mois", "550 € par mois", "650 € par mois"], "answer": "550 € par mois" },
+            { "kind": "truefalse", "q": "On peut avoir un chat dans l'appartement.", "answer": false, "line": 6 },
+            { "q": "L'appartement est libre…", "options": ["aujourd'hui", "le 1er septembre", "le 1er octobre"], "answer": "le 1er septembre" },
+            { "q": "On appelle madame Roux…", "options": ["le matin", "à midi", "le soir"], "answer": "le soir" }
+          ]
+        },
+        {
+          "id": "a1-p2-d4",
+          "kind": "letter",
+          "title": "Document 4 : un courriel de Sophie",
+          "source": "Written for the course",
+          "intro": "Paul gets this email from his friend Sophie.",
+          "lines": [
+            { "fr": "De : Sophie", "en": "From: Sophie" },
+            { "fr": "À : Paul", "en": "To: Paul" },
+            { "fr": "Objet : ce week-end", "en": "Subject: this weekend" },
+            { "fr": "Salut Paul,", "en": "Hi Paul," },
+            { "fr": "Ce week-end, je vais à Annecy avec ma famille. Tu viens avec nous ?", "en": "This weekend I'm going to Annecy with my family. Are you coming with us?" },
+            { "fr": "On part samedi matin en voiture, à huit heures.", "en": "We're leaving on Saturday morning by car, at eight o'clock." },
+            { "fr": "Samedi, on fait du vélo près du lac.", "en": "On Saturday we're cycling near the lake." },
+            { "fr": "Dimanche, on visite la vieille ville et on mange au restaurant.", "en": "On Sunday we're visiting the old town and eating at a restaurant." },
+            { "fr": "Prends ton maillot de bain : on peut nager dans le lac !", "en": "Bring your swimsuit: we can swim in the lake!" },
+            { "fr": "On rentre dimanche soir.", "en": "We're coming back on Sunday evening." },
+            { "fr": "Réponds-moi avant jeudi, s'il te plaît.", "en": "Please answer me before Thursday." },
+            { "fr": "Bises,", "en": "Love," },
+            { "fr": "Sophie", "en": "Sophie" }
+          ],
+          "questions": [
+            { "q": "Sophie va à Annecy avec…", "options": ["sa famille", "ses collègues", "son professeur"], "answer": "sa famille" },
+            { "q": "Ils partent…", "options": ["vendredi soir", "samedi matin", "dimanche matin"], "answer": "samedi matin" },
+            { "q": "Ils partent…", "options": ["en train", "en bus", "en voiture"], "answer": "en voiture" },
+            { "kind": "truefalse", "q": "Samedi, ils font du vélo.", "answer": true, "line": 6 },
+            { "q": "Paul prend…", "options": ["son maillot de bain", "son vélo", "un gâteau"], "answer": "son maillot de bain" },
+            { "kind": "truefalse", "q": "Paul peut répondre dimanche.", "answer": false, "line": 10 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-p3",
+      "kind": "writing",
+      "title": "Production écrite",
+      "minutes": 30,
+      "maxScore": 25,
+      "intro": "Two tasks. First fill in a form, then write a short message. Use simple sentences in the present.",
+      "tasks": [
+        {
+          "id": "a1-p3-t1",
+          "prompt": "Exercise 1: fill in a form. You want to join a sports club in Lille. Fill in every line of the registration form: last name, first name, age, nationality, address, phone number, email, the sports you like, the days you are free and, to finish, why you want to join (one short sentence).",
+          "minWords": 35,
+          "maxWords": 50,
+          "model": "Nom : DUPONT\nPrénom : Marie\nÂge : 24 ans\nNationalité : belge\nAdresse : 8, rue Victor-Hugo, Lille\nTéléphone : 06 23 45 67 89\nCourriel : marie.dupont@mail.fr\nSports préférés : la natation et le tennis\nJours libres : le mercredi et le samedi\nPourquoi ? J'aime le sport et je veux rencontrer des gens.",
+          "checklist": [
+            "I filled in every line of the form",
+            "Each answer is in the right line (name, age, address…)",
+            "Numbers, dates and the nationality are correct (belge, française…)",
+            "My last answer is a short, full sentence"
+          ]
+        },
+        {
+          "id": "a1-p3-t2",
+          "prompt": "Exercise 2: a message (40 to 50 words). Your French friend Thomas invites you to dinner on Friday evening. You can't come. Write him a message: thank him, say why you can't come, and suggest another day and something to do together.",
+          "minWords": 40,
+          "maxWords": 50,
+          "model": "Salut Thomas,\nMerci pour ton invitation ! Mais vendredi soir, je ne peux pas venir : je travaille jusqu'à vingt-deux heures. Je suis désolée. Tu es libre dimanche ? On peut aller au cinéma l'après-midi, et après, on mange une pizza au restaurant. Réponds-moi vite !\nÀ bientôt,\nAna",
+          "checklist": [
+            "I greeted my friend and signed off (Salut… / À bientôt)",
+            "I thanked him and said no politely, with a reason",
+            "I suggested another day and an activity",
+            "I wrote 40 to 50 words in simple sentences",
+            "My verbs in the present are correct (je peux, tu es, on mange)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-p4",
+      "kind": "speaking",
+      "title": "Production orale",
+      "minutes": 7,
+      "prepMinutes": 10,
+      "maxScore": 25,
+      "intro": "Three parts with the examiner, 5 to 7 minutes in all. Part 1 has no preparation. You have 10 minutes to prepare parts 2 and 3. Say your answers aloud, then compare with the model.",
+      "tasks": [
+        {
+          "id": "a1-p4-t1",
+          "prompt": "Part 1: guided interview (about 1 minute). The examiner asks you about yourself: your name, age, where you live, your work or studies, your family and what you like doing. Answer each question with a short, full sentence.",
+          "minWords": 65,
+          "maxWords": 85,
+          "model": "— Bonjour. Comment vous appelez-vous ?\n— Bonjour, madame. Je m'appelle Ana Silva. Silva, S-I-L-V-A.\n— Vous avez quel âge ?\n— J'ai vingt-six ans.\n— Vous habitez où ?\n— J'habite à Rouen, dans un petit appartement près de la gare.\n— Vous travaillez ?\n— Oui, je suis infirmière à l'hôpital.\n— Vous avez des frères et sœurs ?\n— Oui, j'ai un frère. Il s'appelle Pedro et il a dix-neuf ans.\n— Qu'est-ce que vous aimez faire le week-end ?\n— J'aime nager et j'adore faire la cuisine pour mes amis.",
+          "checklist": [
+            "I greeted the examiner and used vous",
+            "I spelled my name",
+            "I answered every question with a full sentence",
+            "I said where I live, what I do and what I like",
+            "My verbs in the present are correct (j'ai, je suis, j'habite)"
+          ]
+        },
+        {
+          "id": "a1-p4-t2",
+          "prompt": "Part 2: exchange of information (about 2 minutes). You pick cards with one word on each. Ask the examiner one question with each card: Famille ? · Sport ? · Week-end ? · Petit-déjeuner ? · Ville ? · Animal ? Then listen to the answer.",
+          "minWords": 60,
+          "maxWords": 80,
+          "model": "— Vous avez des enfants ?\n— Oui, j'ai deux filles.\n— Est-ce que vous faites du sport ?\n— Oui, je fais du vélo le dimanche.\n— Qu'est-ce que vous faites le week-end ?\n— Je me promène et je lis.\n— Qu'est-ce que vous mangez au petit-déjeuner ?\n— Du pain avec du beurre, et un café.\n— Vous habitez dans quelle ville ?\n— J'habite à Caen, au centre-ville.\n— Vous avez un animal ?\n— Oui, j'ai un chat. Il s'appelle Pompon.",
+          "checklist": [
+            "I asked one question for each card",
+            "I used vous with the examiner",
+            "I used different question forms (est-ce que, qu'est-ce que, quel)",
+            "My questions are easy to understand"
+          ]
+        },
+        {
+          "id": "a1-p4-t3",
+          "prompt": "Part 3: role-play (about 2 minutes). You are in a clothes shop. You want to buy a jumper for a friend's birthday. Ask about sizes, colours and prices, choose one and pay. The examiner is the shop assistant.",
+          "minWords": 70,
+          "maxWords": 90,
+          "model": "— Bonjour, monsieur. Je peux vous aider ?\n— Bonjour, madame. Je cherche un pull pour l'anniversaire d'un ami.\n— Quelle taille ?\n— Taille M, s'il vous plaît. Il y a quelles couleurs ?\n— En bleu, en vert et en noir.\n— Le bleu, c'est combien ?\n— Quarante-cinq euros.\n— C'est un peu cher. Et le noir ?\n— Il est à trente-cinq euros.\n— D'accord, je prends le noir. Il est très joli. Je peux payer par carte ?\n— Oui, bien sûr. Voilà.\n— Merci beaucoup, madame. Au revoir !",
+          "checklist": [
+            "I greeted the assistant and said what I want",
+            "I asked about the size, the colour and the price",
+            "I chose an item and paid",
+            "I was polite (s'il vous plaît, merci, au revoir)"
+          ]
+        }
+      ]
+    }
+  ]
+}

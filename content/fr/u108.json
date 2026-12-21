@@ -1251,31 +1251,31 @@
           ],
           "questions": [
             {
-              "q": "Why does Panurge buy a sheep?",
+              "q": "Pourquoi Panurge achète-t-il un mouton ?",
               "options": [
-                "To get his revenge on the merchant",
-                "Because he is hungry",
-                "To give it to Pantagruel"
+                "Pour se venger du marchand",
+                "Parce qu'il a faim",
+                "Pour l'offrir à Pantagruel"
               ],
-              "answer": "To get his revenge on the merchant"
+              "answer": "Pour se venger du marchand"
             },
             {
-              "q": "What happens when he throws it into the sea?",
+              "q": "Que se passe-t-il quand il le jette à la mer ?",
               "options": [
-                "All the other sheep jump in after it",
-                "The merchant jumps in to save it",
-                "The ship turns back"
+                "Tous les autres moutons sautent à sa suite",
+                "Le marchand saute pour le sauver",
+                "Le navire fait demi-tour"
               ],
-              "answer": "All the other sheep jump in after it"
+              "answer": "Tous les autres moutons sautent à sa suite"
             },
             {
-              "q": "What does the expression mean today?",
+              "q": "Que signifie l'expression aujourd'hui ?",
               "options": [
-                "People who follow others without thinking",
-                "People who take revenge",
-                "People who travel a lot"
+                "Des gens qui suivent les autres sans réfléchir",
+                "Des gens qui se vengent",
+                "Des gens qui voyagent beaucoup"
               ],
-              "answer": "People who follow others without thinking"
+              "answer": "Des gens qui suivent les autres sans réfléchir"
             }
           ]
         }
@@ -2166,44 +2166,59 @@
           ],
           "questions": [
             {
-              "q": "Where do all the birds come to build their nests?",
+              "q": "Où tous les oiseaux viennent-ils faire leur nid ?",
               "options": [
-                "In the singer's father's gardens",
-                "In the king's forest",
-                "On the church tower"
+                "Dans les jardins du père de la narratrice",
+                "Dans la forêt du roi",
+                "Sur le clocher de l'église"
               ],
-              "answer": "In the singer's father's gardens"
+              "answer": "Dans les jardins du père de la narratrice"
             },
             {
-              "q": "Who does the dove sing for?",
+              "q": "Pour qui la colombe chante-t-elle ?",
               "options": [
-                "Girls who have no husband",
-                "Soldiers marching to war",
-                "The singer's father"
+                "Pour les filles qui n'ont pas de mari",
+                "Pour les soldats qui partent à la guerre",
+                "Pour le père du chanteur"
               ],
-              "answer": "Girls who have no husband"
+              "answer": "Pour les filles qui n'ont pas de mari"
             },
             {
-              "q": "Why does the dove hardly sing for the singer?",
+              "q": "Pourquoi la colombe ne chante-t-elle guère pour la narratrice ?",
               "options": [
-                "She already has a handsome husband",
-                "She doesn't like birds",
-                "She is asleep"
+                "La narratrice a déjà un joli mari",
+                "Elle n'aime pas les oiseaux",
+                "Elle dort"
               ],
-              "answer": "She already has a handsome husband"
+              "answer": "La narratrice a déjà un joli mari"
             },
             {
-              "q": "In this old song, what does \"ma blonde\" mean?",
+              "q": "Dans cette vieille chanson, que veut dire « ma blonde » ?",
               "options": [
-                "My sweetheart",
-                "My fair-haired sister",
-                "My glass of lager"
+                "Ma bien-aimée",
+                "Ma sœur aux cheveux blonds",
+                "Ma bière blonde"
               ],
-              "answer": "My sweetheart"
+              "answer": "Ma bien-aimée"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u108-l5-wr1",
+        "prompt": "Essai argumenté (250 à 280 mots). Un magazine consacré à la langue française pose la question : « Les proverbes et les expressions toutes faites sont-ils de la sagesse ou des clichés ? » Vous rédigez un essai argumenté, illustré d'exemples précis, qui défend une position nuancée. Montrez par l'exemple qu'on peut employer une expression à bon escient.",
+        "minWords": 250,
+        "maxWords": 280,
+        "model": "Proverbes : sagesse des nations ou paresse de la pensée ?\n\n« Petit à petit, l'oiseau fait son nid », répétait ma grand-mère quand je voulais tout réussir trop vite. Comme elle, beaucoup ont un proverbe pour chaque circonstance. Mais ces formules transmettent-elles une véritable sagesse, ou ne sont-elles que des lieux communs ?\n\nOn peut d'abord leur reprocher de dispenser de réfléchir. Un adage tombe comme un verdict et clôt la discussion. Pire, la sagesse populaire se contredit volontiers : faut-il « battre le fer pendant qu'il est chaud » ou se souvenir que « la nuit porte conseil » ? Employées à tort et à travers, ces expressions deviennent des formules toutes faites, usées jusqu'à la corde, qui rendent un discours plat et prévisible.\n\nPourtant, il serait injuste de les jeter aux oubliettes. Un proverbe condense en quelques mots l'expérience de générations entières : « chat échaudé craint l'eau froide » résume mieux qu'un long discours la prudence de celui qui a déjà souffert. Les expressions issues de la mythologie ou de la littérature, comme le talon d'Achille ou les moutons de Panurge, nous relient en outre à une culture commune, de l'Antiquité à Rabelais.\n\nTout est donc affaire d'usage. Une expression frappe juste lorsqu'elle surgit au bon moment, avec un sourire, et qu'elle éclaire la situation au lieu de la résumer à notre place. Elle lasse quand on en use à tout bout de champ. Les meilleurs écrivains la détournent d'ailleurs volontiers, pour lui rendre sa fraîcheur.\n\nLes proverbes ne pensent pas à notre place, mais ils peuvent nous aider à penser. Encore faut-il, comme pour le sel, savoir les doser.",
+        "checklist": [
+          "J'ai accroché le lecteur et posé la question clairement.",
+          "J'ai présenté les critiques puis la défense des proverbes, avec des exemples précis.",
+          "J'ai conclu par une position nuancée (tout est affaire d'usage).",
+          "J'ai employé quelques expressions à bon escient, sans en abuser.",
+          "Mon lexique est varié et précis (l'adage, le lieu commun, la formule toute faite…).",
+          "Mon essai compte entre 250 et 280 mots."
+        ]
+      }
     }
   ]
 }

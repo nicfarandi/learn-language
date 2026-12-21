@@ -476,31 +476,31 @@
           ],
           "questions": [
             {
-              "q": "What does “un dialogue constructif” usually mean in a statement, according to Hélène Duval?",
+              "q": "Selon Hélène Duval, que veut dire en général « un dialogue constructif » dans un communiqué ?",
               "options": [
-                "Nothing was decided, but talks go on",
-                "An agreement was signed",
-                "The meeting went very badly"
+                "Rien n'a été décidé, mais les discussions continuent",
+                "Un accord a été signé",
+                "La rencontre s'est très mal passée"
               ],
-              "answer": "Nothing was decided, but talks go on"
+              "answer": "Rien n'a été décidé, mais les discussions continuent"
             },
             {
-              "q": "What does the consulate mainly do?",
+              "q": "Quel est le rôle principal du consulat ?",
               "options": [
-                "Negotiate treaties",
-                "Look after its citizens in the country",
-                "Organise summits"
+                "Négocier des traités",
+                "S'occuper de ses ressortissants dans le pays",
+                "Organiser des sommets"
               ],
-              "answer": "Look after its citizens in the country"
+              "answer": "S'occuper de ses ressortissants dans le pays"
             },
             {
-              "q": "Where, according to her, are important things often said?",
+              "q": "Selon elle, où les choses importantes se disent-elles souvent ?",
               "options": [
-                "In official speeches",
-                "On the sidelines of summits",
-                "In press releases"
+                "Dans les discours officiels",
+                "En marge des sommets",
+                "Dans les communiqués de presse"
               ],
-              "answer": "On the sidelines of summits"
+              "answer": "En marge des sommets"
             }
           ]
         }
@@ -2001,44 +2001,59 @@
           ],
           "questions": [
             {
-              "q": "What does Plume concede at the start?",
+              "q": "Que concède Plume au début ?",
               "options": [
-                "That the critics are partly right",
-                "That the UN should be closed",
-                "That cynicism is useful"
+                "Que les critiques ont en partie raison",
+                "Qu'il faudrait fermer l'ONU",
+                "Que le cynisme est utile"
               ],
-              "answer": "That the critics are partly right"
+              "answer": "Que les critiques ont en partie raison"
             },
             {
-              "q": "Why does she mention the Montreal Protocol?",
+              "q": "Pourquoi cite-t-elle le protocole de Montréal ?",
               "options": [
-                "As an example of a failure",
-                "As proof that cooperation can work",
-                "Because it created the UN"
+                "Comme exemple d'échec",
+                "Comme preuve que la coopération peut fonctionner",
+                "Parce qu'il a créé l'ONU"
               ],
-              "answer": "As proof that cooperation can work"
+              "answer": "Comme preuve que la coopération peut fonctionner"
             },
             {
-              "q": "What, according to her, do cynicism and naivety have in common?",
+              "q": "Selon elle, qu'ont en commun le cynisme et la naïveté ?",
               "options": [
-                "Both excuse people from acting",
-                "Both lead to war",
-                "Both are typical of diplomats"
+                "Tous deux dispensent d'agir",
+                "Tous deux mènent à la guerre",
+                "Tous deux sont typiques des diplomates"
               ],
-              "answer": "Both excuse people from acting"
+              "answer": "Tous deux dispensent d'agir"
             },
             {
-              "q": "What does she conclude?",
+              "q": "Quelle est sa conclusion ?",
               "options": [
-                "Multilateralism should be defended despite its flaws",
-                "Each country should act alone",
-                "The status quo is the best option"
+                "Il faut défendre le multilatéralisme malgré ses défauts",
+                "Chaque pays devrait agir seul",
+                "Le statu quo est la meilleure solution"
               ],
-              "answer": "Multilateralism should be defended despite its flaws"
+              "answer": "Il faut défendre le multilatéralisme malgré ses défauts"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u99-l5-wr1",
+        "prompt": "Synthèse (220 à 240 mots). À partir des deux documents de l'unité, l'« Entretien avec une ancienne ambassadrice » (leçon 1) et l'éditorial « Le multilatéralisme n'est pas mort » (leçon 5), rédigez une synthèse objective, avec un titre, sur l'utilité du dialogue entre les États. Confrontez les deux documents par idées, sans donner votre avis.",
+        "minWords": 220,
+        "maxWords": 240,
+        "model": "Le dialogue entre États : décrié mais indispensable\n\nÀ l'heure des tensions internationales, la négociation est souvent jugée lente et inefficace. Un entretien avec une ancienne ambassadrice et un éditorial consacré au multilatéralisme permettent de s'interroger sur l'utilité réelle du dialogue entre les nations.\n\nLes deux documents reconnaissent d'abord les travers de la diplomatie. L'ancienne diplomate admet que sa profession use d'un langage codé, où les formules convenues masquent souvent l'absence de décision. L'éditorialiste va plus loin : il dénonce la paralysie des Nations unies, où un seul veto suffit à tout bloquer, ainsi que des sommets qui produisent davantage de communiqués que de résultats.\n\nTous deux défendent cependant l'efficacité de la négociation. L'ambassadrice justifie la prudence du vocabulaire diplomatique par la nécessité d'éviter les incidents, et rappelle que des échanges discrets ont permis d'éviter une guerre nucléaire en 1962. L'éditorial, pour sa part, cite le protocole de Montréal, qui a permis à la couche d'ozone de se reconstituer, ainsi que les nombreuses règles communes qui régissent la vie quotidienne.\n\nLes documents se complètent enfin sur les conditions de cette efficacité. Pour la diplomate, l'essentiel se joue en coulisses, grâce à la confiance entre interlocuteurs. L'éditorialiste, lui, estime que face à des crises qui ignorent les frontières, aucun État ne peut agir seul, et qu'il faut réformer les institutions plutôt que les abandonner.",
+        "checklist": [
+          "Mon titre et mon introduction présentent les deux documents et la question commune.",
+          "J'ai confronté les sources par idées : les critiques, l'efficacité, les conditions.",
+          "J'ai marqué les rapports entre les documents (tous deux, pour sa part, se compléter).",
+          "Je n'ai exprimé aucun avis personnel et n'ai rien ajouté aux documents.",
+          "J'ai reformulé avec un lexique précis (le langage codé, la paralysie, les coulisses…).",
+          "Ma synthèse compte entre 220 et 240 mots."
+        ]
+      }
     }
   ]
 }

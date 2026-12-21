@@ -1,5 +1,5 @@
 import { useCallback } from 'react';
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import Constants from 'expo-constants';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -9,6 +9,8 @@ import { Button } from '../../src/components/Button';
 import { Character } from '../../src/components/characters/Character';
 import { useFocusQuery } from '../../src/hooks/useFocusQuery';
 import { CheckIcon } from '../../src/components/Icons';
+import { shareText } from '../../src/components/Postcard';
+import { postcardMessage, weekMessage } from '../../src/utils/share';
 import { getActivity, getPracticeDays, type Activity } from '../../src/services/activity';
 import { STREAK_POSTCARDS, longestStreak, weekStrip, type WeekDay } from '../../src/utils/streak';
 import { getAllProgress, type LessonProgress } from '../../src/services/progress';
@@ -70,6 +72,11 @@ export default function MinouTab() {
           ))}
         </View>
         <Text style={s.muted}>One rest day a week keeps your days in a row going.</Text>
+        <Button label="Share my week" kind="secondary" accessibilityHint="Opens your phone's share sheet with a short summary"
+          onPress={() => shareText(weekMessage({
+            days: data.week.filter((d) => d.state === 'done').length, minutes: activity.totalMinutes, words, streak: activity.streak,
+            postcards: complete.map((u) => placeOf(u.id).name),
+          }))} />
 
         <Text style={s.section} accessibilityRole="header">Walking postcards</Text>
         <View style={s.streakCards}>
@@ -89,16 +96,21 @@ export default function MinouTab() {
         <Text style={s.muted}>Your best run: {data.best} {data.best === 1 ? 'day' : 'days'}.</Text>
 
         <Text style={s.section} accessibilityRole="header">Postcards</Text>
-        <Text style={s.muted}>{complete.length} of {UNITS.length} collected. Finish every lesson in a place to complete its postcard.</Text>
+        <Text style={s.muted}>{complete.length} of {UNITS.length} collected. Finish every lesson in a place to complete its postcard; tap one you have to share it.</Text>
         <View style={s.cards}>
           {UNITS.map((u) => {
             const place = placeOf(u.id);
             const got = complete.includes(u);
-            return (
-              <View key={u.id} style={[s.mini, { backgroundColor: got ? place.bg : 'transparent', borderColor: got ? place.bg : place.ink }]}
-                accessible accessibilityLabel={`${place.name}: ${got ? 'collected' : 'not yet'}`}>
-                <Text style={[s.miniText, { color: got ? place.ink : s.section.color }, !got && s.faded]} numberOfLines={2}>{place.name}</Text>
-              </View>
+            const style = [s.mini, { backgroundColor: got ? place.bg : 'transparent', borderColor: got ? place.bg : place.ink }];
+            const name = <Text style={[s.miniText, { color: got ? place.ink : s.section.color }, !got && s.faded]} numberOfLines={2}>{place.name}</Text>;
+            return got ? (
+              <Pressable key={u.id} style={style} accessibilityRole="button" accessibilityLabel={`${place.name}: collected`}
+                accessibilityHint="Shares this postcard"
+                onPress={() => shareText(postcardMessage(placeOf(u.id), u.lessons.length, u.lessons.length))}>
+                {name}
+              </Pressable>
+            ) : (
+              <View key={u.id} style={style} accessible accessibilityLabel={`${place.name}: not yet`}>{name}</View>
             );
           })}
         </View>

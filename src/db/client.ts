@@ -1,6 +1,7 @@
 import * as SQLite from 'expo-sqlite';
 import { ACTIVITY_SCHEMA } from './activitySchema';
 import { CHECKPOINTS_SCHEMA } from './checkpointsSchema';
+import { EXAMS_SCHEMA } from './examsSchema';
 import { FLASHCARDS_ADDED_COLUMNS, FLASHCARDS_SCHEMA } from './flashcardsSchema';
 import { PROGRESS_SCHEMA } from './progressSchema';
 import { READINGS_SCHEMA } from './readingsSchema';
@@ -26,6 +27,7 @@ export function initDb(): Promise<void> {
     await db.execAsync(CORE_SCHEMA + PROGRESS_SCHEMA + ACTIVITY_SCHEMA + FLASHCARDS_SCHEMA);
     await db.execAsync(READINGS_SCHEMA);
     await db.execAsync(CHECKPOINTS_SCHEMA);
+    await db.execAsync(EXAMS_SCHEMA);
     for (const [table, column, definition] of ADDED_COLUMNS) {
       const cols = await db.getAllAsync<{ name: string }>(`PRAGMA table_info(${table})`);
       if (!cols.some((c) => c.name === column)) {

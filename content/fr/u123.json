@@ -2097,44 +2097,59 @@
           ],
           "questions": [
             {
-              "q": "Why is Hugo tired?",
+              "q": "Pourquoi Hugo est-il fatigué ?",
               "options": [
-                "The neighbours partied until three",
-                "He worked all night",
-                "He was too cold to sleep"
+                "Les voisins ont fait la fête jusqu'à trois heures",
+                "Il a travaillé toute la nuit",
+                "Il avait trop froid pour dormir"
               ],
-              "answer": "The neighbours partied until three"
+              "answer": "Les voisins ont fait la fête jusqu'à trois heures"
             },
             {
-              "q": "What did the cashier mean by écœurant?",
+              "q": "Que voulait dire la caissière par « écœurant » ?",
               "options": [
-                "That his jumper looked great",
-                "That his jumper was disgusting",
-                "That his jumper was too warm"
+                "Que son chandail était superbe",
+                "Que son chandail était dégoûtant",
+                "Que son chandail était trop chaud"
               ],
-              "answer": "That his jumper looked great"
+              "answer": "Que son chandail était superbe"
             },
             {
-              "q": "What is the cégep, according to Maxime?",
+              "q": "Selon Maxime, qu'est-ce que le cégep ?",
               "options": [
-                "A school between secondary school and university",
-                "The French lycée",
-                "A university degree"
+                "Un établissement entre l'école secondaire et l'université",
+                "Le lycée français",
+                "Un diplôme universitaire"
               ],
-              "answer": "A school between secondary school and university"
+              "answer": "Un établissement entre l'école secondaire et l'université"
             },
             {
-              "q": "Why are the tickets so cheap?",
+              "q": "Pourquoi les billets sont-ils si bon marché ?",
               "options": [
-                "It's a university game",
-                "Hugo has a discount",
-                "The game is outdoors"
+                "C'est un match universitaire",
+                "Hugo a une réduction",
+                "Le match a lieu en plein air"
               ],
-              "answer": "It's a university game"
+              "answer": "C'est un match universitaire"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u123-l5-wr1",
+        "prompt": "Éditorial (300 à 350 mots). Pour la Journée internationale de la francophonie, un magazine publié à la fois à Montréal, à Bruxelles, à Dakar et à Paris vous confie son éditorial. Thème : « À qui appartient le français ? » Prenez nettement position sur la place de la norme parisienne face aux français du monde, en vous appuyant sur des exemples précis tirés de l'unité.",
+        "minWords": 300,
+        "maxWords": 350,
+        "model": "Le français n'a pas de propriétaire\n\nUn Montréalais envoie un courriel, une Bruxelloise compte jusqu'à septante, un Abidjanais part ambiancer chez ses amis, une Martiniquaise passe du créole au français au milieu d'une phrase. Lequel d'entre eux parle « mal » ? Aucun. Et pourtant, combien ont entendu, un jour, un Parisien leur faire remarquer, avec un sourire condescendant, qu'« on ne dit pas comme ça » ?\n\nLongtemps, la question de savoir à qui appartient le français a semblé tranchée : à la France, et plus précisément à Paris, siège de l'Académie et des grands dictionnaires. Les autres variétés étaient tolérées comme des accents pittoresques, au mieux des curiosités, au pire des fautes. Cette hiérarchie n'a plus aucun sens.\n\nIl n'est que de regarder les chiffres. La grande majorité des francophones vivent aujourd'hui hors de France, et c'est en Afrique que la langue gagne chaque année de nouveaux locuteurs. Il suffit aussi de regarder les mots. Le Québec, avec la loi 101 et l'Office québécois de la langue française, a mieux résisté aux anglicismes que l'Hexagone : c'est à lui que nous devons courriel, pourriel ou clavardage. Paris, pendant ce temps, se contentait souvent du mail et du spam.\n\nOn objectera qu'une langue a besoin d'une norme commune, faute de quoi elle se fragmente en dialectes que personne ne comprend plus. C'est vrai. Mais une norme partagée n'est pas une norme confisquée. Que l'écrit soutenu reste commun à tous, c'est indispensable ; que les mots, les accents et les tournures varient d'une rive à l'autre, c'est une richesse. Les dictionnaires l'ont d'ailleurs compris, qui accueillent chaque année davantage de québécismes, de belgicismes et d'africanismes.\n\nLe français n'est donc pas un héritage que la France prêterait au monde. C'est un bien commun, que chacun enrichit à sa manière. Il serait temps que les Français l'acceptent : ils ne sont plus les propriétaires de leur langue, seulement ses copropriétaires. Et c'est une excellente nouvelle.",
+        "checklist": [
+          "J'ai respecté le genre de l'éditorial : titre, accroche vivante, thèse nette, chute.",
+          "J'ai étayé ma position par des exemples précis de variétés du français.",
+          "J'ai intégré et réfuté une objection sérieuse (le besoin d'une norme commune).",
+          "J'ai tenu compte d'un lectorat international, sans condescendance.",
+          "Mon style est vif et maîtrisé (questions rhétoriques, antithèses, formule finale).",
+          "Mon éditorial compte entre 300 et 350 mots."
+        ]
+      }
     }
   ]
 }

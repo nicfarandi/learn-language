@@ -410,22 +410,22 @@
           ],
           "questions": [
             {
-              "q": "What is the only limit the 1905 law puts on the practice of religion?",
+              "q": "Quelle est la seule limite que la loi de 1905 pose à l'exercice des cultes ?",
               "options": [
-                "Public order",
-                "The opinion of the mayor",
-                "The number of believers"
+                "L'ordre public",
+                "L'avis du maire",
+                "Le nombre de fidèles"
               ],
-              "answer": "Public order"
+              "answer": "L'ordre public"
             },
             {
-              "q": "What does the State refuse to do, according to article 2?",
+              "q": "Selon l'article 2, que refuse de faire l'État ?",
               "options": [
-                "Recognise, pay or fund any religion",
-                "Allow people to be atheists",
-                "Protect places of worship"
+                "Reconnaître, salarier ou subventionner un culte, quel qu'il soit",
+                "Permettre d'être athée",
+                "Protéger les lieux de culte"
               ],
-              "answer": "Recognise, pay or fund any religion"
+              "answer": "Reconnaître, salarier ou subventionner un culte, quel qu'il soit"
             }
           ]
         }
@@ -1959,44 +1959,221 @@
           ],
           "questions": [
             {
-              "q": "Where had the new citizens' names been published?",
+              "q": "Où les noms des nouveaux citoyens avaient-ils été publiés ?",
               "options": [
-                "In the Journal officiel",
-                "In L'Écho de Vallonsec",
-                "On the town hall door"
+                "Au Journal officiel",
+                "Dans L'Écho de Vallonsec",
+                "Sur la porte de la mairie"
               ],
-              "answer": "In the Journal officiel"
+              "answer": "Au Journal officiel"
             },
             {
-              "q": "According to the speech, what does \"laïque\" mean?",
+              "q": "Selon le discours, que signifie « laïque » ?",
               "options": [
-                "The State imposes no religion and respects all beliefs",
-                "Religion is banned in public",
-                "Everyone must share the same faith"
+                "L'État n'impose aucune religion et respecte toutes les croyances",
+                "La religion est interdite en public",
+                "Tout le monde doit partager la même foi"
               ],
-              "answer": "The State imposes no religion and respects all beliefs"
+              "answer": "L'État n'impose aucune religion et respecte toutes les croyances"
             },
             {
-              "q": "What does naturalisation change for Kofi?",
+              "q": "Que change la naturalisation pour Kofi ?",
               "options": [
-                "He can now vote",
-                "He can now work in France",
-                "He can now speak French"
+                "Il peut désormais voter",
+                "Il peut désormais travailler en France",
+                "Il peut désormais parler français"
               ],
-              "answer": "He can now vote"
+              "answer": "Il peut désormais voter"
             },
             {
-              "q": "What did Rosa's mother tell her?",
+              "q": "Que la mère de Rosa lui a-t-elle dit ?",
               "options": [
-                "She loses nothing and gains a homeland",
-                "She must give up her Brazilian roots",
-                "She should come back to Brazil"
+                "Qu'elle ne perd rien et gagne une patrie",
+                "Qu'elle doit renoncer à ses racines brésiliennes",
+                "Qu'elle devrait revenir au Brésil"
               ],
-              "answer": "She loses nothing and gains a homeland"
+              "answer": "Qu'elle ne perd rien et gagne une patrie"
+            }
+          ]
+        },
+        {
+          "id": "u105-l5-r2",
+          "kind": "article",
+          "title": "Quatre-vingts ans de Sécurité sociale : histoire d'une promesse",
+          "source": "Written for the course",
+          "intro": "A long read, about the length of the text in the DALF C1 reading paper. For the eightieth anniversary of the Sécurité sociale, created in 1945, L'Écho de Vallonsec looks back at its history and at the debates it raises today. Notice how the article moves from a life story to the institutions, then sets out the arguments of each side without taking one.",
+          "lines": [
+            {
+              "fr": "Quatre-vingts ans de Sécurité sociale : histoire d'une promesse",
+              "en": "Eighty years of the Sécurité sociale: the story of a promise"
+            },
+            {
+              "fr": "Elle tient dans un portefeuille, entre la carte bancaire et le permis de conduire. Chaque Français, ou presque, possède une carte Vitale, et la présente chez le médecin sans y penser. Pourtant, l'institution qu'elle représente a une histoire mouvementée, et son avenir fait l'objet de débats passionnés. À l'occasion des quatre-vingts ans de la Sécurité sociale, nous avons voulu remonter le fil.",
+              "en": "It fits in a wallet, between the bank card and the driving licence. Almost every French person has a carte Vitale, and shows it at the doctor's without thinking. Yet the institution it stands for has an eventful history, and its future is the subject of heated debate. For the eightieth anniversary of the Sécurité sociale, we wanted to trace the story back."
+            },
+            {
+              "fr": "Jeannette a quatre-vingt-quatorze ans et une mémoire intacte. Dans sa chambre de la maison de retraite de Vallonsec, elle se souvient de l'hiver où son petit frère est tombé malade. « Mon père était journalier dans les fermes. Appeler le médecin, c'était une semaine de salaire. On a attendu, attendu… Quand il est enfin venu, c'était presque trop tard. » Son frère a survécu ; d'autres enfants du village n'ont pas eu cette chance.",
+              "en": "Jeannette is ninety-four and her memory is intact. In her room at the Vallonsec care home, she remembers the winter her little brother fell ill. 'My father was a day labourer on the farms. Calling the doctor meant a week's wages. We waited and waited… When he finally came, it was almost too late.' Her brother survived; other children in the village were not so lucky."
+            },
+            {
+              "fr": "Avant la Seconde Guerre mondiale, la protection sociale existait déjà, mais en pièces détachées. Des sociétés de secours mutuel aidaient leurs membres ; les lois de 1928 et 1930 avaient créé des assurances sociales pour les salariés les plus modestes ; une loi de 1932 obligeait les employeurs à verser des allocations familiales. Mais ces dispositifs étaient éparpillés, inégaux, et laissaient de côté une grande partie de la population, en particulier les travailleurs agricoles comme le père de Jeannette.",
+              "en": "Before the Second World War, social protection already existed, but in separate pieces. Mutual aid societies helped their members; laws in 1928 and 1930 had created social insurance for the lowest-paid employees; a 1932 law obliged employers to pay family allowances. But these schemes were scattered, unequal, and left out a large part of the population, especially farm workers like Jeannette's father."
+            },
+            {
+              "fr": "Tout change à la Libération. En mars 1944, en pleine Occupation, le Conseil national de la Résistance adopte un programme qui prévoit « un plan complet de sécurité sociale, visant à assurer à tous les citoyens des moyens d'existence ». Un an et demi plus tard, les ordonnances d'octobre 1945 créent la Sécurité sociale. Un haut fonctionnaire, Pierre Laroque, en dessine l'architecture ; un ministre du Travail communiste, Ambroise Croizat, en organise la mise en place, avec l'appui des syndicats.",
+              "en": "Everything changed at the Liberation. In March 1944, in the middle of the Occupation, the National Council of the Resistance adopted a programme which provided for 'a complete social security plan, aimed at guaranteeing all citizens the means to live'. A year and a half later, the ordinances of October 1945 created the Sécurité sociale. A senior civil servant, Pierre Laroque, designed its architecture; a Communist Minister of Labour, Ambroise Croizat, organised its introduction, with the backing of the trade unions."
+            },
+            {
+              "fr": "Le principe est souvent résumé en une formule : chacun cotise selon ses moyens et reçoit selon ses besoins. Celui qui gagne beaucoup paie davantage, mais il n'est pas mieux remboursé ; celui qui tombe malade est soigné, quel que soit le montant de ses cotisations. Le système emprunte à deux modèles : au modèle allemand, hérité de Bismarck, il prend le financement par des cotisations sur les salaires ; au modèle britannique, inspiré par le rapport Beveridge de 1942, l'ambition de protéger toute la population.",
+              "en": "The principle is often summed up in one phrase: everyone contributes according to their means and receives according to their needs. Someone who earns a lot pays more, but is not better reimbursed; someone who falls ill is treated, whatever the amount of their contributions. The system borrows from two models: from the German model, inherited from Bismarck, it takes funding through contributions on wages; from the British model, inspired by the 1942 Beveridge Report, the ambition to protect the whole population."
+            },
+            {
+              "fr": "Concrètement, la Sécurité sociale s'organise en grandes « branches », chacune couvrant un risque de la vie : la maladie, la vieillesse, c'est-à-dire les retraites, la famille, et les accidents du travail et maladies professionnelles. En 2020, une cinquième branche est venue s'y ajouter, consacrée à l'autonomie des personnes âgées et des personnes handicapées, un enjeu devenu central avec le vieillissement de la population.",
+              "en": "In practice, the Sécurité sociale is organised into large 'branches', each covering one of life's risks: illness, old age, that is, pensions, the family, and accidents at work and occupational diseases. In 2020, a fifth branch was added, devoted to the independence of elderly and disabled people, an issue that has become central as the population ages."
+            },
+            {
+              "fr": "L'universalité promise en 1945 ne s'est pourtant pas réalisée d'un coup. Les salariés ont été couverts les premiers ; les agriculteurs, les artisans, les commerçants ont rejoint le système peu à peu, souvent dans des régimes à part. Il a fallu attendre la couverture maladie universelle, votée en 1999, pour que les personnes sans emploi ni droits ouverts soient enfin soignées gratuitement. Depuis 2016, toute personne qui travaille ou réside de manière stable et régulière en France a droit à la prise en charge de ses frais de santé.",
+              "en": "The universality promised in 1945 did not come about all at once, however. Employees were covered first; farmers, craftspeople and shopkeepers joined the system little by little, often in separate schemes. It took the universal health cover, voted in 1999, for people with no job and no established rights to be treated free of charge at last. Since 2016, anyone who works or lives in France on a stable and regular basis is entitled to have their health costs covered."
+            },
+            {
+              "fr": "Aujourd'hui, la protection sociale représente près d'un tiers de la richesse nationale, l'un des niveaux les plus élevés au monde. Derrière ce chiffre abstrait, il y a des vies très concrètes. Rosa, qui a accouché l'an dernier à l'hôpital de la vallée, n'a presque rien déboursé. Kofi, professeur de mathématiques, s'est cassé la jambe au ski : opération, plâtre, rééducation, il n'a presque rien eu à payer de sa poche. « En arrivant en France, je ne comprenais rien à ce système, raconte-t-il. Aujourd'hui, je trouve qu'il dit beaucoup de ce pays. »",
+              "en": "Today, social protection accounts for nearly a third of national wealth, one of the highest levels in the world. Behind this abstract figure lie very concrete lives. Rosa, who gave birth last year at the valley hospital, paid almost nothing. Kofi, a maths teacher, broke his leg skiing: surgery, a cast, physiotherapy, he hardly had to pay anything out of his own pocket. 'When I arrived in France, I didn't understand this system at all,' he says. 'Today, I think it says a lot about this country.'"
+            },
+            {
+              "fr": "Rosa, qui est infirmière, connaît aussi l'envers du décor. « À l'hôpital, on voit tous les jours ce que la Sécurité sociale permet : personne ne nous demande, à l'entrée des urgences, combien on gagne. Mais on voit aussi les services qui manquent de lits et de personnel, les patients qui attendent des mois un rendez-vous chez un spécialiste. Le principe est magnifique ; encore faut-il lui donner les moyens de ses ambitions. »",
+              "en": "Rosa, who is a nurse, also knows what goes on behind the scenes. 'At the hospital, we see every day what the Sécurité sociale makes possible: nobody asks, at the entrance to A&E, how much you earn. But we also see wards short of beds and staff, patients waiting months for an appointment with a specialist. The principle is magnificent; it still has to be given the means to match its ambitions.'"
+            },
+            {
+              "fr": "Le financement, lui, a profondément changé. À l'origine, il reposait presque entièrement sur les cotisations prélevées sur les salaires. Au début des années 1990, le gouvernement de Michel Rocard a créé la contribution sociale généralisée, la CSG, qui porte sur presque tous les revenus, y compris ceux du patrimoine et les pensions. Depuis 1996, enfin, le Parlement vote chaque année une loi de financement de la Sécurité sociale. L'institution, d'abord gérée par les syndicats et le patronat, est ainsi passée sous un contrôle croissant de l'État.",
+              "en": "Funding, for its part, has changed profoundly. Originally, it relied almost entirely on contributions deducted from wages. In the early 1990s, Michel Rocard's government created the generalised social contribution, the CSG, which applies to almost all income, including income from assets and pensions. Finally, since 1996, Parliament has voted each year on a social security financing act. The institution, first run by the unions and employers, has thus come under growing control by the State."
+            },
+            {
+              "fr": "Reste le fameux « trou de la Sécu », expression devenue rituelle. Les comptes sont régulièrement en déficit, et les raisons ne manquent pas : la population vieillit, les maladies chroniques progressent, les traitements innovants coûtent de plus en plus cher. Le nombre de retraités augmente plus vite que celui des actifs qui financent leurs pensions. Sur le constat, presque tout le monde s'accorde. Sur les remèdes, les avis divergent profondément.",
+              "en": "There remains the famous 'Sécu hole', a phrase that has become ritual. The accounts are regularly in deficit, and there is no shortage of reasons: the population is ageing, chronic diseases are spreading, innovative treatments cost more and more. The number of pensioners is growing faster than the number of working people who fund their pensions. On the diagnosis, almost everyone agrees. On the remedies, opinions differ deeply."
+            },
+            {
+              "fr": "Pour les uns, le modèle doit être réformé en profondeur. Les cotisations pèseraient trop lourd sur le coût du travail et freineraient l'emploi ; les dépenses devraient être mieux maîtrisées, quitte à moins rembourser certains soins et à laisser une place plus grande aux complémentaires santé et à l'épargne individuelle. Selon eux, ne rien changer, c'est condamner le système à s'effondrer sous son propre poids.",
+              "en": "For some, the model must be thoroughly reformed. Contributions are said to weigh too heavily on labour costs and hold back employment; spending should be better controlled, even if that means reimbursing some treatments less and leaving more room for supplementary health insurance and individual savings. In their view, changing nothing means dooming the system to collapse under its own weight."
+            },
+            {
+              "fr": "Pour les autres, c'est au contraire le principe de solidarité qu'il faut défendre. Ils font valoir que l'Assurance maladie a des frais de gestion plus faibles que les assurances privées, et que chaque recul du remboursement public frappe d'abord ceux qui n'ont pas les moyens de payer une bonne complémentaire. Plutôt que de réduire les droits, ils proposent d'élargir les recettes, de miser davantage sur la prévention, ou de mieux réguler les prix des médicaments.",
+              "en": "For others, on the contrary, it is the principle of solidarity that must be defended. They argue that the national health insurance has lower administrative costs than private insurers, and that every cut in public reimbursement hits first those who cannot afford good supplementary cover. Rather than reducing rights, they propose broadening revenue, placing more emphasis on prevention, or regulating medicine prices more tightly."
+            },
+            {
+              "fr": "Les retraites concentrent les tensions. La réforme de 2023, qui a relevé l'âge légal de départ de 62 à 64 ans, a été l'une des plus contestées de ces dernières décennies : pendant des mois, des millions de personnes ont manifesté, y compris dans des villes moyennes qui n'avaient pas l'habitude de descendre dans la rue. À Vallonsec, le cortège du mois de mars a réuni des enseignants, des infirmières, des ouvriers de la coutellerie et même quelques commerçants.",
+              "en": "Pensions are where the tensions concentrate. The 2023 reform, which raised the legal retirement age from 62 to 64, was one of the most contested in recent decades: for months, millions of people demonstrated, including in medium-sized towns that weren't used to taking to the streets. In Vallonsec, the March march brought together teachers, nurses, workers from the cutlery factory and even a few shopkeepers."
+            },
+            {
+              "fr": "Un autre débat, plus discret, mérite d'être signalé. On parle volontiers de la fraude aux prestations, qui existe et coûte cher. On parle beaucoup moins du « non-recours » : selon plusieurs études, une part importante des personnes qui auraient droit à certaines aides ne les demandent jamais, par méconnaissance, par lassitude face aux démarches, ou par honte. Une protection que l'on ne réclame pas ne protège personne.",
+              "en": "Another, quieter debate deserves a mention. People readily talk about benefit fraud, which exists and is costly. They talk much less about 'non-take-up': according to several studies, a large share of the people who would be entitled to certain benefits never claim them, out of ignorance, weariness with the paperwork, or shame. Protection that nobody claims protects no one."
+            },
+            {
+              "fr": "Quand on lui demande ce qu'elle pense de ces débats, Jeannette hausse les épaules. « Je n'y connais rien, à vos milliards. Ce que je sais, c'est qu'aujourd'hui, une mère de famille n'a plus à choisir entre le médecin et le pain. Ça, il ne faudrait pas l'oublier. » Puis elle sort sa carte Vitale de son sac, comme une pièce à conviction.",
+              "en": "When we ask what she thinks of these debates, Jeannette shrugs. 'I don't know anything about your billions. What I do know is that today, a mother no longer has to choose between the doctor and bread. That shouldn't be forgotten.' Then she takes her carte Vitale out of her bag, like a piece of evidence."
+            },
+            {
+              "fr": "Quatre-vingts ans après sa naissance, la Sécurité sociale n'est ni un monument intouchable ni une relique condamnée. C'est un compromis, sans cesse renégocié, entre ce qu'une société estime devoir à chacun de ses membres et ce qu'elle accepte d'y consacrer. Les choix à venir seront difficiles. Mais ils supposent d'abord de savoir d'où l'on vient, et ce que la promesse de 1945 a changé dans la vie de millions de familles comme celle de Jeannette.",
+              "en": "Eighty years after its birth, the Sécurité sociale is neither an untouchable monument nor a doomed relic. It is a compromise, constantly renegotiated, between what a society believes it owes each of its members and what it agrees to spend on it. The choices ahead will be hard. But they first require knowing where we come from, and what the promise of 1945 changed in the lives of millions of families like Jeannette's."
+            },
+            {
+              "fr": "La rédaction de L'Écho de Vallonsec",
+              "en": "L'Écho de Vallonsec's editorial team"
+            }
+          ],
+          "questions": [
+            {
+              "kind": "truefalse",
+              "q": "Avant 1945, il n'existait aucune forme de protection sociale en France.",
+              "answer": false,
+              "line": 3
+            },
+            {
+              "q": "Quel rôle a joué Ambroise Croizat ?",
+              "options": [
+                "Ministre du Travail, il a organisé la mise en place de la Sécurité sociale",
+                "Il a rédigé le rapport de 1942",
+                "Il a créé la CSG"
+              ],
+              "answer": "Ministre du Travail, il a organisé la mise en place de la Sécurité sociale"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Dans ce système, celui qui cotise davantage est mieux remboursé.",
+              "answer": false,
+              "line": 5
+            },
+            {
+              "q": "Qu'emprunte la Sécurité sociale au modèle britannique ?",
+              "options": [
+                "L'ambition de protéger toute la population",
+                "Le financement par des cotisations sur les salaires",
+                "La gestion par l'Église"
+              ],
+              "answer": "L'ambition de protéger toute la population"
+            },
+            {
+              "kind": "truefalse",
+              "q": "La branche consacrée à l'autonomie existe depuis 1945.",
+              "answer": false,
+              "line": 6
+            },
+            {
+              "q": "Qu'a permis la couverture maladie universelle votée en 1999 ?",
+              "options": [
+                "Soigner gratuitement les personnes sans emploi ni droits ouverts",
+                "Supprimer les cotisations",
+                "Créer la carte Vitale"
+              ],
+              "answer": "Soigner gratuitement les personnes sans emploi ni droits ouverts"
+            },
+            {
+              "kind": "truefalse",
+              "q": "La CSG porte aussi sur les pensions et les revenus du patrimoine.",
+              "answer": true,
+              "line": 10
+            },
+            {
+              "q": "Que proposent ceux qui veulent défendre le principe de solidarité ?",
+              "options": [
+                "Élargir les recettes, miser sur la prévention et mieux réguler le prix des médicaments",
+                "Rembourser moins de soins",
+                "Confier l'Assurance maladie à des assureurs privés"
+              ],
+              "answer": "Élargir les recettes, miser sur la prévention et mieux réguler le prix des médicaments"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Selon l'article, toutes les personnes qui ont droit à une aide la demandent.",
+              "answer": false,
+              "line": 15
+            },
+            {
+              "q": "Comment l'article définit-il finalement la Sécurité sociale ?",
+              "options": [
+                "Un compromis sans cesse renégocié",
+                "Un monument intouchable",
+                "Une relique condamnée"
+              ],
+              "answer": "Un compromis sans cesse renégocié"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u105-l5-wr1",
+        "prompt": "Synthèse (220 à 240 mots). À partir des deux documents de l'unité, « Ce que disent les textes » (leçon 1) et l'article « Bienvenue dans la citoyenneté française » (leçon 5), rédigez une synthèse objective, avec un titre, sur les valeurs de la République et la manière dont elles sont transmises aux nouveaux citoyens. Ne donnez pas votre avis.",
+        "minWords": 220,
+        "maxWords": 240,
+        "model": "Les valeurs de la République, du texte à la vie quotidienne\n\nQue signifie devenir citoyen français ? Un recueil d'extraits de la loi de 1905 et de la Constitution, ainsi qu'un reportage sur une cérémonie de naturalisation, éclairent à la fois les principes de la République et la façon dont ils sont présentés aux nouveaux Français.\n\nLes textes fondateurs posent d'abord un cadre. La loi de 1905 garantit la liberté de conscience et celle de pratiquer un culte, dans les limites de l'ordre public, tout en interdisant à l'État de reconnaître ou de financer une religion. La Constitution définit la République comme indivisible, laïque, démocratique et sociale, et affirme l'égalité de tous devant la loi.\n\nLe reportage montre ensuite comment ces principes sont expliqués. Lors de la cérémonie, le représentant de l'État reprend un à un les termes de l'article premier : une même loi pour tous, la neutralité de l'État à l'égard des croyances, la souveraineté du peuple et la protection des plus fragiles. Il présente également les symboles nationaux, de la devise à l'hymne.\n\nEnfin, l'article souligne la dimension concrète de la citoyenneté. Pour l'un des naturalisés, le décret change surtout une chose : le droit de voter. Pour une autre, l'essentiel ne réside pas dans les symboles, mais dans le vivre-ensemble quotidien.\n\nAinsi, les deux documents se complètent : l'un énonce les principes, l'autre montre comment ils prennent corps.",
+        "checklist": [
+          "Mon titre et mon introduction présentent les deux documents et la question.",
+          "J'ai organisé la synthèse par idées (les textes, leur explication, la vie concrète).",
+          "J'ai montré comment les documents se complètent.",
+          "Je suis resté(e) neutre, sans jugement personnel.",
+          "J'ai reformulé les textes de loi avec mes propres mots, sans les recopier.",
+          "Ma synthèse compte entre 220 et 240 mots."
+        ]
+      }
     }
   ]
 }

@@ -1883,44 +1883,59 @@
           ],
           "questions": [
             {
-              "q": "Where did the first Impressionist exhibition take place?",
+              "q": "Où la première exposition impressionniste a-t-elle eu lieu ?",
               "options": [
-                "In Nadar's former studio in Paris",
-                "At the official Salon",
-                "At the Musée d'Orsay"
+                "Dans l'ancien atelier de Nadar, à Paris",
+                "Au Salon officiel",
+                "Au musée d'Orsay"
               ],
-              "answer": "In Nadar's former studio in Paris"
+              "answer": "Dans l'ancien atelier de Nadar, à Paris"
             },
             {
-              "q": "Where does the word 'impressionnistes' come from?",
+              "q": "D'où vient le mot « impressionnistes » ?",
               "options": [
-                "A critic who wanted to mock them",
-                "Monet's own manifesto",
-                "The jury of the Salon"
+                "D'un critique qui voulait se moquer d'eux",
+                "D'un manifeste de Monet lui-même",
+                "Du jury du Salon"
               ],
-              "answer": "A critic who wanted to mock them"
+              "answer": "D'un critique qui voulait se moquer d'eux"
             },
             {
-              "q": "What made painting outdoors easier?",
+              "q": "Qu'est-ce qui a facilité la peinture en plein air ?",
               "options": [
-                "The paint tube",
-                "Photography",
-                "Electric light"
+                "Le tube de peinture",
+                "La photographie",
+                "La lumière électrique"
               ],
-              "answer": "The paint tube"
+              "answer": "Le tube de peinture"
             },
             {
-              "q": "What is the idea of Monet's series?",
+              "q": "Quelle est l'idée des séries de Monet ?",
               "options": [
-                "Painting the same subject at different times of day",
-                "Painting many different cathedrals",
-                "Copying old masters"
+                "Peindre le même sujet à différents moments de la journée",
+                "Peindre beaucoup de cathédrales différentes",
+                "Copier les grands maîtres"
               ],
-              "answer": "Painting the same subject at different times of day"
+              "answer": "Peindre le même sujet à différents moments de la journée"
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u103-l5-wr1",
+        "prompt": "Synthèse (220 à 240 mots). À partir de l'article « Les impressionnistes : une révolution en plein air » (leçon 5) et de l'entretien ci-dessous, rédigez une synthèse objective, avec un titre, sur la place des impressionnistes hier et aujourd'hui. Confrontez les documents par idées, sans donner votre avis.\n\nDocument 2 – Entretien avec une conservatrice de musée : « Pourquoi les expositions impressionnistes attirent-elles toujours les foules ? – Parce que ces tableaux parlent à tout le monde : un jardin, une gare, une promenade au bord de l'eau. Nul besoin de connaître la mythologie pour les comprendre. Mais ce succès a un revers : on les voit partout, sur des tasses, des parapluies, des calendriers, au point d'oublier leur audace. Les visiteurs croient voir de jolies images ; ils ont devant eux des œuvres qui ont scandalisé leur époque. Mon métier, c'est de leur rendre ce choc. »",
+        "minWords": 220,
+        "maxWords": 240,
+        "model": "Les impressionnistes, du scandale à la carte postale\n\nAccueillis par des moqueries il y a cent cinquante ans, les impressionnistes comptent aujourd'hui parmi les peintres les plus populaires. Un article retraçant l'histoire du mouvement et l'entretien d'une conservatrice de musée permettent de comprendre ce renversement et ce qu'il a coûté.\n\nLes deux documents soulignent d'abord la rupture opérée par ces artistes. L'article rappelle qu'ils s'opposaient à l'art officiel, attaché aux sujets historiques et mythologiques et à une finition parfaite, et qu'ils peignaient en plein air pour capter la lumière du moment. La conservatrice voit dans ces sujets empruntés à la vie quotidienne la raison de leur succès actuel : ils ne demandent aucune culture savante.\n\nLes sources retracent ensuite une réception contrastée. Selon l'article, la critique et le public de l'époque jugèrent d'abord ces toiles inachevées, avant que le soutien d'un marchand d'art n'assure leur renommée internationale. L'entretien prolonge ce constat : aujourd'hui, leurs expositions attirent les foules.\n\nLes documents divergent toutefois sur les effets de cette consécration. L'article insiste sur la reconnaissance du mouvement et sur son rôle de précurseur de la peinture moderne. La conservatrice, elle, déplore une popularité qui banalise ces œuvres, reproduites sur toutes sortes d'objets, au point de faire oublier leur caractère subversif. Elle conçoit donc son métier comme une manière de restituer au public la surprise des premiers spectateurs.",
+        "checklist": [
+          "Mon titre et mon introduction présentent les deux documents et la question commune.",
+          "J'ai croisé les sources par idées (la rupture, la réception, la consécration).",
+          "J'ai signalé les convergences et les divergences entre les documents.",
+          "Je n'ai donné aucun avis et n'ai rien ajouté aux documents.",
+          "J'ai reformulé avec un lexique précis (l'art officiel, la consécration, banaliser…).",
+          "Ma synthèse compte entre 220 et 240 mots."
+        ]
+      }
     }
   ]
 }

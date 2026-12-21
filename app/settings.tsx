@@ -87,6 +87,7 @@ export default function Settings() {
           </View>
           <Button label="Play a sample" kind="secondary" onPress={() => sayFrench("Je m'appelle Paul.")} />
         </View>
+        <Button label="Practice exams (DELF / DALF)" kind="secondary" onPress={() => router.push('/exam')} />
         <Button label="What’s new" kind="secondary" onPress={() => router.push('/releases')} />
         <Button label="Done" onPress={() => router.back()} />
       </ScrollView>

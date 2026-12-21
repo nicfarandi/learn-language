@@ -1,0 +1,547 @@
+{
+  "id": "c2",
+  "level": "C2",
+  "title": "DALF C2",
+  "summary": "Deux épreuves notées chacune sur 50. Le diplôme est obtenu avec 50 points sur 100, à condition d'avoir au moins 10 sur 50 dans chaque épreuve.",
+  "passMark": 50,
+  "minPerPaper": 10,
+  "papers": [
+    {
+      "id": "c2-p1",
+      "kind": "speaking",
+      "title": "Compréhension et production orales",
+      "minutes": 30,
+      "prepMinutes": 60,
+      "maxScore": 50,
+      "intro": "Épreuve 1, notée sur 50. Vous entendez deux fois un document sonore d'environ quinze minutes : prenez des notes pendant les écoutes, car vous ne pourrez plus le réécouter. Vous disposez ensuite d'une heure de préparation. Devant le jury, l'épreuve dure environ 30 minutes, en trois temps : présentation fidèle du contenu du document, développement d'un point de vue argumenté, puis débat avec le jury.",
+      "documents": [
+        {
+          "id": "c2-p1-d1",
+          "kind": "dialogue",
+          "title": "Document sonore : « Nos enfants manquent-ils de risque ? »",
+          "source": "Written for the course",
+          "intro": "Une émission de radio d'environ quinze minutes, entendue deux fois. Les questions servent seulement à vérifier votre compréhension avant de préparer votre présentation.",
+          "lines": [
+            {
+              "fr": "Bonsoir et bienvenue dans « Les Idées claires ». Un enfant qui grimpe aux arbres, qui va seul à l'école, qui se sert d'un couteau pour tailler un bâton : il y a quarante ans, ces scènes étaient banales ; aujourd'hui, elles inquiètent. Nos enfants seraient-ils surprotégés ? Et si oui, qu'y perdent-ils ?",
+              "en": "Good evening and welcome to \"Clear Ideas\". A child who climbs trees, who walks to school alone, who uses a knife to whittle a stick: forty years ago these scenes were ordinary; today they cause alarm. Are our children overprotected? And if so, what do they lose?",
+              "who": "Hélène Marchal"
+            },
+            {
+              "fr": "Pour en débattre, j'ai le plaisir d'accueillir Mathieu Garcin, philosophe, qui publie ces jours-ci un essai remarqué, « Le Droit de tomber », et Isabelle Royer, pédiatre, qui a exercé pendant quinze ans aux urgences d'un hôpital pour enfants. Mathieu Garcin, votre titre est presque une provocation.",
+              "en": "To debate it, I'm pleased to welcome Mathieu Garcin, a philosopher whose much-discussed essay \"The Right to Fall\" is just out, and Isabelle Royer, a paediatrician who worked for fifteen years in the emergency department of a children's hospital. Mathieu Garcin, your title is almost a provocation.",
+              "who": "Hélène Marchal"
+            },
+            {
+              "fr": "Il l'est un peu, je l'avoue. Mais il désigne quelque chose de très sérieux. Je pars d'un constat que chacun peut faire : le périmètre dans lequel un enfant de huit ou dix ans est autorisé à circuler seul s'est considérablement réduit en deux ou trois générations. Nos grands-parents allaient à l'école à pied, parfois à plusieurs kilomètres ; ils passaient des après-midi entiers dehors, sans adulte. Aujourd'hui, beaucoup d'enfants ne sortent plus qu'accompagnés, d'une activité encadrée à une autre. Je ne dis pas que c'était mieux avant ; je dis que nous avons perdu quelque chose sans vraiment nous en apercevoir, et sans l'avoir décidé.",
+              "en": "It is a little, I admit. But it points to something very serious. I start from an observation anyone can make: the area in which an eight- or ten-year-old is allowed to go about alone has shrunk considerably in two or three generations. Our grandparents walked to school, sometimes several kilometres; they spent whole afternoons outdoors with no adult. Today many children only go out accompanied, from one supervised activity to another. I'm not saying things were better before; I'm saying we've lost something without really noticing, and without having decided to.",
+              "who": "Mathieu Garcin"
+            },
+            {
+              "fr": "Qu'avons-nous perdu, au juste ?",
+              "en": "What exactly have we lost?",
+              "who": "Hélène Marchal"
+            },
+            {
+              "fr": "L'expérience du risque, c'est-à-dire la possibilité de mesurer soi-même ses forces face à une difficulté réelle. Un enfant qui grimpe à un arbre apprend, branche après branche, jusqu'où il peut aller. Il a peur, il hésite, il renonce parfois, et ce renoncement est aussi un apprentissage. Si l'on supprime toutes les occasions de ce genre, on n'élève pas des enfants plus en sécurité : on élève des enfants qui n'ont jamais appris à évaluer un danger. Et ceux-là, le jour où ils se retrouveront seuls, seront plus vulnérables, pas moins.",
+              "en": "The experience of risk, that is, the chance to measure your own strength against a real difficulty. A child climbing a tree learns, branch by branch, how far they can go. They're afraid, they hesitate, sometimes they give up, and giving up is also a lesson. If you remove every opportunity of that kind, you don't raise safer children: you raise children who have never learned to assess a danger. And those children, the day they find themselves alone, will be more vulnerable, not less.",
+              "who": "Mathieu Garcin"
+            },
+            {
+              "fr": "Isabelle Royer, vous avez vu arriver aux urgences les conséquences de ces chutes. Ce discours ne vous fait-il pas bondir ?",
+              "en": "Isabelle Royer, you've seen the consequences of these falls arrive in A&E. Doesn't this kind of talk make you jump out of your seat?",
+              "who": "Hélène Marchal"
+            },
+            {
+              "fr": "Il me fait réagir, disons. Je voudrais d'abord rappeler une évidence : les accidents de la vie courante restent une cause importante de blessures graves chez l'enfant. Les chutes, les noyades, les brûlures, les intoxications. Quand on a passé des nuits à annoncer à des parents que leur enfant ne remarcherait pas, on a du mal à entendre parler du « droit de tomber » comme d'un droit à conquérir.",
+              "en": "Let's say it makes me react. I'd first like to recall something obvious: everyday accidents remain a major cause of serious injury in children. Falls, drownings, burns, poisonings. When you've spent nights telling parents their child won't walk again, it's hard to hear the \"right to fall\" talked about as a right to be won.",
+              "who": "Isabelle Royer"
+            },
+            {
+              "fr": "Je l'entends parfaitement.",
+              "en": "I fully understand that.",
+              "who": "Mathieu Garcin"
+            },
+            {
+              "fr": "Cela dit, et c'est là que je vais peut-être vous surprendre, je partage une partie de votre diagnostic. Ce qui m'a frappée, au fil des années, c'est la nature des accidents. Les accidents les plus graves que j'ai vus venaient rarement d'un arbre ou d'un vélo dans un chemin de campagne. Ils venaient d'une fenêtre ouverte, d'une piscine sans barrière, d'un médicament laissé à portée de main, de la route. Autrement dit, de dangers que l'enfant ne peut ni voir ni comprendre. Le risque qu'il choisit et qu'il perçoit est souvent moins grave que celui qu'il ignore.",
+              "en": "That said, and this is where I may surprise you, I share part of your diagnosis. What struck me, over the years, was the kind of accidents. The most serious ones I saw rarely came from a tree or a bike on a country lane. They came from an open window, a pool without a fence, a medicine left within reach, the road. In other words, from dangers the child can neither see nor understand. The risk a child chooses and perceives is often less serious than the one they're unaware of.",
+              "who": "Isabelle Royer"
+            },
+            {
+              "fr": "Vous distinguez donc deux types de risques.",
+              "en": "So you distinguish two kinds of risk.",
+              "who": "Hélène Marchal"
+            },
+            {
+              "fr": "Oui, et cette distinction me paraît essentielle. Il y a le danger, contre lequel les adultes doivent protéger l'enfant, parce qu'il le dépasse : la circulation automobile, l'eau profonde, l'électricité. Et il y a le risque, qu'un enfant peut apprendre à apprivoiser : grimper, courir sur un terrain inégal, se servir d'un outil. Le problème, c'est que nous traitons tout comme un danger. Nous mettons la même énergie à interdire un arbre qu'à surveiller une piscine.",
+              "en": "Yes, and this distinction seems essential to me. There's danger, from which adults must protect the child because it's beyond them: traffic, deep water, electricity. And there's risk, which a child can learn to tame: climbing, running on uneven ground, using a tool. The problem is that we treat everything as a danger. We put the same energy into forbidding a tree as into watching a swimming pool.",
+              "who": "Isabelle Royer"
+            },
+            {
+              "fr": "C'est exactement la distinction que je propose dans mon livre, et je suis heureux de l'entendre dans la bouche d'une médecin. J'ajouterais une chose : la protection elle-même a un coût, que l'on ne voit pas, parce qu'il ne se mesure pas aux urgences. Un enfant qui ne bouge plus, qui passe ses après-midi devant un écran parce que dehors, « c'est dangereux », ne se casse pas le bras. Mais il perd en condition physique, en confiance en lui, en capacité à se débrouiller. Ces dommages-là sont silencieux, et c'est précisément pour cela qu'ils sont si mal pris en compte.",
+              "en": "That's exactly the distinction I put forward in my book, and I'm glad to hear it from a doctor. I'd add one thing: protection itself has a cost, which we don't see because it isn't measured in A&E. A child who no longer moves, who spends afternoons in front of a screen because outside \"it's dangerous\", doesn't break an arm. But they lose physical fitness, self-confidence, the ability to cope. That damage is silent, and that's precisely why it's taken into account so poorly.",
+              "who": "Mathieu Garcin"
+            },
+            {
+              "fr": "Pourquoi, selon vous, sommes-nous devenus si prudents ?",
+              "en": "Why, in your view, have we become so cautious?",
+              "who": "Hélène Marchal"
+            },
+            {
+              "fr": "Les causes sont multiples, et je me méfie des explications uniques. Il y a d'abord la ville elle-même : la voiture a envahi l'espace où les enfants jouaient autrefois, et la rue est devenue réellement dangereuse. Il y a ensuite la peur de l'enlèvement, entretenue par la médiatisation de faits divers pourtant rares. Il y a enfin, et c'est peut-être le plus profond, une transformation du regard social. Un parent dont l'enfant se blesse en jouant est aujourd'hui soupçonné de négligence. On ne lui demande plus « comment va-t-il ? », on lui demande « mais où étiez-vous ? ». La prudence est devenue une norme morale, et la surprotection, une façon de se protéger soi-même du jugement des autres.",
+              "en": "There are many causes, and I'm wary of single explanations. First there's the city itself: cars have taken over the space where children used to play, and the street has become genuinely dangerous. Then there's the fear of abduction, fuelled by media coverage of crimes that are nonetheless rare. Finally, and this may be the deepest, there's a change in how society looks at things. A parent whose child is hurt while playing is now suspected of neglect. People no longer ask \"how is he?\", they ask \"but where were you?\". Caution has become a moral norm, and overprotection a way of protecting yourself from other people's judgement.",
+              "who": "Mathieu Garcin"
+            },
+            {
+              "fr": "Je confirme cette dernière observation. Aux urgences, je voyais des parents rongés par la culpabilité pour une simple fracture du poignet, comme s'ils avaient commis une faute. Or une fracture du poignet, à huit ans, après une chute de trottinette, ce n'est pas un drame ; cela fait partie de l'enfance. Il m'arrivait de leur dire : « Vous savez, moi aussi, je me suis cassé le bras à cet âge. »",
+              "en": "I can confirm that last observation. In A&E I'd see parents eaten up with guilt over a simple broken wrist, as if they'd done something wrong. Yet a broken wrist at eight, after falling off a scooter, isn't a tragedy; it's part of childhood. I'd sometimes tell them: \"You know, I broke my arm at that age too.\"",
+              "who": "Isabelle Royer"
+            },
+            {
+              "fr": "Vous évoquiez les écrans tout à l'heure. Le temps passé dehors n'a-t-il pas tout simplement été remplacé par le temps passé devant les écrans ?",
+              "en": "You mentioned screens a moment ago. Hasn't time spent outdoors simply been replaced by time spent in front of screens?",
+              "who": "Hélène Marchal"
+            },
+            {
+              "fr": "C'est un effet autant qu'une cause. On reproche aux enfants de rester enfermés devant leurs écrans, mais on ne leur laisse guère le choix : l'écran est devenu le seul espace de liberté qu'on leur ait laissé, un lieu où ils peuvent explorer, se perdre, rencontrer d'autres enfants sans adulte. Paradoxalement, nous les protégeons des dangers de la rue pour les exposer, sans surveillance, à ceux d'internet. Je ne dis pas que les uns valent les autres, mais l'ironie mérite d'être soulignée.",
+              "en": "It's an effect as much as a cause. We blame children for staying shut in front of their screens, but we hardly leave them a choice: the screen has become the only space of freedom we've left them, a place where they can explore, get lost, meet other children with no adult. Paradoxically, we protect them from the dangers of the street only to expose them, unsupervised, to those of the internet. I'm not saying one is as bad as the other, but the irony deserves pointing out.",
+              "who": "Mathieu Garcin"
+            },
+            {
+              "fr": "Du point de vue médical, le manque d'activité physique est une vraie préoccupation. Beaucoup d'enfants ne bougent pas assez, et cela a des conséquences sur leur santé, aujourd'hui et plus tard. Jouer dehors, courir, grimper, c'est aussi une affaire de santé publique. Le paradoxe, c'est qu'à force de vouloir éviter quelques fractures, on favorise des problèmes de santé beaucoup plus diffus.",
+              "en": "From a medical point of view, lack of physical activity is a real concern. Many children don't move enough, and that has consequences for their health, now and later. Playing outside, running, climbing is also a public-health matter. The paradox is that by trying so hard to avoid a few fractures, we encourage far more widespread health problems.",
+              "who": "Isabelle Royer"
+            },
+            {
+              "fr": "On parle beaucoup des parents, mais les institutions ont aussi leur part. Les écoles, les mairies, les centres de loisirs…",
+              "en": "We talk a lot about parents, but institutions play a part too. Schools, town councils, holiday clubs...",
+              "who": "Hélène Marchal"
+            },
+            {
+              "fr": "Bien sûr. Un directeur d'école ou un maire sait qu'en cas d'accident, il devra rendre des comptes. La tentation est grande, alors, de tout interdire : on supprime le toboggan jugé trop haut, on ferme le petit bois derrière l'école, on annule les sorties par temps de pluie. Chaque décision, prise isolément, paraît raisonnable. Mais leur accumulation produit un monde où l'enfant n'a plus aucune occasion de s'éprouver. Personne n'a voulu ce résultat ; il est la somme de précautions individuelles.",
+              "en": "Of course. A head teacher or a mayor knows that if there's an accident, they'll have to answer for it. So the temptation to ban everything is strong: the slide deemed too high is removed, the little wood behind the school is closed off, outings are cancelled when it rains. Each decision, taken on its own, seems reasonable. But together they produce a world where the child no longer has any chance to test themselves. Nobody wanted that result; it's the sum of individual precautions.",
+              "who": "Mathieu Garcin"
+            },
+            {
+              "fr": "Il faut dire aussi que les normes de sécurité des aires de jeux ont permis d'éviter des blessures graves, notamment grâce aux sols qui amortissent les chutes. Je ne voudrais pas qu'on jette tout. Les normes ont du bon quand elles limitent la gravité des chutes ; elles deviennent absurdes quand elles cherchent à supprimer la possibilité même de tomber.",
+              "en": "It must also be said that safety standards for playgrounds have prevented serious injuries, especially thanks to surfaces that cushion falls. I wouldn't want us to throw everything out. Standards are good when they limit how serious falls are; they become absurd when they try to remove the very possibility of falling.",
+              "who": "Isabelle Royer"
+            },
+            {
+              "fr": "Écoutons un instant la directrice d'une école maternelle, qui a transformé sa cour de récréation.",
+              "en": "Let's listen for a moment to the head of a nursery school who transformed her playground.",
+              "who": "Hélène Marchal"
+            },
+            {
+              "fr": "Nous avions une cour entièrement goudronnée, avec des jeux en plastique homologués. Il y a trois ans, nous avons retiré une partie du goudron. Aujourd'hui, il y a de la terre, des souches, des rondins sur lesquels on peut grimper et de petites buttes. Au début, les parents étaient inquiets. Mais nous avons constaté qu'il y avait moins de conflits entre les enfants, parce qu'ils sont occupés à inventer leurs jeux. Et pas plus de blessures qu'avant. Des bosses, des genoux écorchés, oui. C'est la vie !",
+              "en": "We had a playground that was all tarmac, with approved plastic play equipment. Three years ago we took up part of the tarmac. Now there's earth, tree stumps, logs you can climb on and little mounds. At first parents were worried. But we found there were fewer conflicts between the children, because they're busy inventing their games. And no more injuries than before. Bumps and grazed knees, yes. That's life!",
+              "who": "La directrice d'école"
+            },
+            {
+              "fr": "Mathieu Garcin, ce témoignage illustre-t-il votre thèse ?",
+              "en": "Mathieu Garcin, does this account illustrate your argument?",
+              "who": "Hélène Marchal"
+            },
+            {
+              "fr": "Il l'illustre, et il montre surtout que la question n'est pas d'abandonner les enfants à eux-mêmes. Cette directrice n'a pas supprimé la surveillance ; elle a conçu un espace où le risque est possible, mais mesuré. C'est tout l'enjeu : non pas renoncer à protéger, mais protéger autrement, en aménageant le monde pour que l'enfant puisse s'y éprouver sans s'y perdre.",
+              "en": "It does, and above all it shows that the point isn't to leave children to fend for themselves. This head teacher didn't drop supervision; she designed a space where risk is possible but measured. That's the whole point: not giving up on protecting, but protecting differently, by arranging the world so that the child can test themselves in it without coming to grief.",
+              "who": "Mathieu Garcin"
+            },
+            {
+              "fr": "D'autres pays sont allés plus loin. Je pense aux jardins d'enfants en forêt, nés en Scandinavie et aujourd'hui répandus en Allemagne, où les enfants passent l'essentiel de la journée dehors, par tous les temps. Leurs promoteurs affirment que les accidents graves n'y sont pas plus fréquents qu'ailleurs ; il faudrait des études plus nombreuses pour l'établir, mais ces expériences montrent au moins qu'une autre éducation est possible.",
+              "en": "Other countries have gone further. I'm thinking of forest kindergartens, which began in Scandinavia and are now widespread in Germany, where children spend most of the day outdoors, whatever the weather. Their supporters say serious accidents are no more frequent there than elsewhere; more studies would be needed to establish that, but these experiments at least show that another kind of upbringing is possible.",
+              "who": "Mathieu Garcin"
+            },
+            {
+              "fr": "Concrètement, à quel âge peut-on laisser un enfant aller seul à l'école ?",
+              "en": "In practice, at what age can you let a child go to school alone?",
+              "who": "Hélène Marchal"
+            },
+            {
+              "fr": "Il n'y a pas d'âge magique, et je me garderais bien d'en donner un. Cela dépend de l'enfant, du trajet, de la circulation. Ce que je conseille, c'est la progressivité : faire le trajet ensemble plusieurs fois, puis marcher quelques mètres derrière lui, puis le laisser partir avec un camarade. L'autonomie ne se décrète pas du jour au lendemain ; elle se construit par étapes.",
+              "en": "There's no magic age, and I'd be careful not to give one. It depends on the child, the route, the traffic. What I advise is going step by step: do the journey together several times, then walk a few metres behind them, then let them set off with a friend. Independence isn't decreed overnight; it's built in stages.",
+              "who": "Isabelle Royer"
+            },
+            {
+              "fr": "Et c'est d'ailleurs vrai pour les parents aussi : eux aussi doivent apprendre à lâcher prise, progressivement !",
+              "en": "And that's true for parents too, by the way: they also have to learn to let go, step by step!",
+              "who": "Mathieu Garcin"
+            },
+            {
+              "fr": "Je voudrais nuancer un peu, si vous le permettez. Tous les enfants ne sont pas égaux face au risque. Un enfant porteur d'un handicap, un enfant qui a des troubles de l'attention, un très jeune enfant ne perçoivent pas les choses de la même façon. Et tous les parents n'ont pas non plus la même marge de manœuvre. Laisser son enfant aller seul à l'école, c'est plus facile dans un village tranquille que dans un quartier traversé par une voie rapide. Je me méfie d'un discours qui ferait la leçon aux parents prudents, sans voir que leur prudence est parfois tout à fait raisonnable.",
+              "en": "I'd like to add a little nuance, if I may. Not all children are equal when it comes to risk. A child with a disability, a child with attention difficulties, a very young child don't perceive things the same way. And not all parents have the same room for manoeuvre either. Letting your child walk to school alone is easier in a quiet village than in a neighbourhood cut through by an expressway. I'm wary of a discourse that would lecture cautious parents without seeing that their caution is sometimes entirely reasonable.",
+              "who": "Isabelle Royer"
+            },
+            {
+              "fr": "Vous avez raison, et je ne voudrais surtout pas ajouter une culpabilité à une autre : après le parent coupable de laisser son enfant tomber, le parent coupable de l'en empêcher ! Mon propos s'adresse moins aux familles qu'à la société. Ce sont les villes qu'il faut repenser, les règlements qu'il faut assouplir, les cours d'école qu'il faut transformer. Un parent seul ne peut pas grand-chose contre une rue dangereuse.",
+              "en": "You're right, and the last thing I want is to add one guilt to another: after the parent guilty of letting their child fall, the parent guilty of stopping them! My argument is aimed less at families than at society. It's cities that need rethinking, regulations that need relaxing, playgrounds that need transforming. A parent alone can't do much against a dangerous street.",
+              "who": "Mathieu Garcin"
+            },
+            {
+              "fr": "Une auditrice, Sophie, nous écrit de Lyon. Je lis son message : « J'ai deux enfants de neuf et douze ans. J'aimerais les laisser plus libres, mais je suis la seule de mon quartier à le faire, et on me regarde comme une mère inconsciente. Que faire ? »",
+              "en": "A listener, Sophie, writes to us from Lyon. I'll read her message: \"I have two children aged nine and twelve. I'd like to give them more freedom, but I'm the only one in my neighbourhood doing it, and people look at me as a reckless mother. What can I do?\"",
+              "who": "Hélène Marchal"
+            },
+            {
+              "fr": "Ce message résume parfaitement le problème : la liberté des enfants est devenue une affaire collective. Un enfant seul dans la rue est un enfant isolé ; dix enfants qui jouent ensemble sur une place, c'est une vie de quartier. Je conseillerais à Sophie de chercher d'autres parents et de s'organiser à plusieurs. C'est souvent ainsi que les habitudes changent.",
+              "en": "That message sums up the problem perfectly: children's freedom has become a collective matter. A child alone in the street is an isolated child; ten children playing together in a square is neighbourhood life. I'd advise Sophie to look for other parents and organise together. That's often how habits change.",
+              "who": "Mathieu Garcin"
+            },
+            {
+              "fr": "Il nous reste quelques minutes. Isabelle Royer, si vous deviez donner un conseil aux parents qui nous écoutent ?",
+              "en": "We have a few minutes left. Isabelle Royer, if you had to give one piece of advice to the parents listening?",
+              "who": "Hélène Marchal"
+            },
+            {
+              "fr": "Je leur dirais de concentrer leur vigilance là où elle est vraiment utile : les fenêtres, l'eau, les produits ménagers, la route, le siège auto. Et, pour le reste, d'observer leur enfant avant d'intervenir. Bien souvent, il sait mieux que nous ce dont il est capable. Laissez-le essayer, restez à proximité, et retenez la phrase « fais attention » quelques secondes de plus que d'habitude.",
+              "en": "I'd tell them to focus their vigilance where it really matters: windows, water, household products, the road, the car seat. And for the rest, to watch their child before stepping in. Very often the child knows better than we do what they're capable of. Let them try, stay close by, and hold back the words \"be careful\" a few seconds longer than usual.",
+              "who": "Isabelle Royer"
+            },
+            {
+              "fr": "Mathieu Garcin, le mot de la fin ?",
+              "en": "Mathieu Garcin, the last word?",
+              "who": "Hélène Marchal"
+            },
+            {
+              "fr": "Je dirais que la sécurité est une condition de la liberté, pas son but. Nous voulons des enfants en sécurité, bien sûr ; mais nous voulons surtout des adultes libres, capables d'affronter l'incertitude. Et cela, malheureusement ou heureusement, ne s'apprend pas sans quelques genoux écorchés.",
+              "en": "I'd say that safety is a condition of freedom, not its goal. We want safe children, of course; but above all we want free adults, able to face uncertainty. And that, unfortunately or fortunately, isn't learned without a few grazed knees.",
+              "who": "Mathieu Garcin"
+            },
+            {
+              "fr": "Merci à tous les deux, et à demain pour un nouveau numéro des « Idées claires ».",
+              "en": "Thank you both, and see you tomorrow for another edition of \"Clear Ideas\".",
+              "who": "Hélène Marchal"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Quel constat Mathieu Garcin fait-il au début de l'émission ?",
+              "options": [
+                "Les enfants ont moins d'activités encadrées qu'autrefois.",
+                "L'espace dans lequel les enfants circulent seuls s'est fortement réduit.",
+                "Les accidents d'enfants ont beaucoup augmenté."
+              ],
+              "answer": "L'espace dans lequel les enfants circulent seuls s'est fortement réduit."
+            },
+            {
+              "kind": "truefalse",
+              "q": "Isabelle Royer rejette entièrement le diagnostic du philosophe.",
+              "answer": false,
+              "line": 8
+            },
+            {
+              "q": "Quelle distinction la pédiatre propose-t-elle ?",
+              "options": [
+                "Entre les accidents à la maison et les accidents à l'école",
+                "Entre le danger, qui dépasse l'enfant, et le risque, qu'il peut apprivoiser",
+                "Entre les enfants prudents et les enfants imprudents"
+              ],
+              "answer": "Entre le danger, qui dépasse l'enfant, et le risque, qu'il peut apprivoiser"
+            },
+            {
+              "q": "Pourquoi, selon le philosophe, les dommages de la surprotection sont-ils mal pris en compte ?",
+              "options": [
+                "Parce qu'ils sont silencieux et ne se voient pas aux urgences",
+                "Parce que les parents refusent d'en parler",
+                "Parce qu'ils ne concernent que peu d'enfants"
+              ],
+              "answer": "Parce qu'ils sont silencieux et ne se voient pas aux urgences"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Dans l'école maternelle, la nouvelle cour a entraîné davantage de blessures.",
+              "answer": false,
+              "line": 22
+            },
+            {
+              "q": "Quelle réserve la pédiatre exprime-t-elle vers la fin du débat ?",
+              "options": [
+                "Tous les enfants et tous les parents ne sont pas égaux face au risque.",
+                "Les cours d'école naturelles coûtent trop cher.",
+                "Les normes de sécurité devraient être plus strictes."
+              ],
+              "answer": "Tous les enfants et tous les parents ne sont pas égaux face au risque."
+            },
+            {
+              "q": "Selon le philosophe, que sont devenus les écrans pour beaucoup d'enfants ?",
+              "options": [
+                "Le seul espace de liberté qu'on leur ait laissé",
+                "Un outil indispensable pour l'école",
+                "Une récompense après les devoirs"
+              ],
+              "answer": "Le seul espace de liberté qu'on leur ait laissé"
+            },
+            {
+              "kind": "truefalse",
+              "q": "La pédiatre fixe un âge précis à partir duquel un enfant peut aller seul à l'école.",
+              "answer": false,
+              "line": 27
+            },
+            {
+              "q": "À qui le philosophe dit-il adresser surtout son propos ?",
+              "options": [
+                "Aux parents trop prudents",
+                "À la société et aux pouvoirs publics",
+                "Aux médecins"
+              ],
+              "answer": "À la société et aux pouvoirs publics"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "id": "c2-p1-t1",
+          "prompt": "Vous avez entendu deux fois l'enregistrement d'une émission radiophonique d'environ quinze minutes. Après une heure de préparation, vous présenterez au jury :\n1. le contenu du document, fidèlement, sans donner votre avis ;\n2. un point de vue argumenté sur la question qu'il soulève : faut-il laisser davantage de place au risque dans l'éducation des enfants ?\nVous débattrez ensuite avec le jury. Le modèle ci-dessous correspond aux deux premières parties (environ 450 mots).",
+          "minWords": 420,
+          "maxWords": 480,
+          "model": "Le document est un extrait de l'émission radiophonique « Les Idées claires », consacrée à une question d'éducation : nos enfants sont-ils surprotégés ? Deux invités en débattent : le philosophe Mathieu Garcin, auteur d'un essai intitulé « Le Droit de tomber », et la pédiatre Isabelle Royer, qui a longtemps travaillé aux urgences.\n\nLe philosophe part d'un constat : en quelques générations, l'espace dans lequel les enfants circulent seuls s'est considérablement réduit. Selon lui, ils y ont perdu l'expérience du risque, qui leur apprend à mesurer leurs forces ; la surprotection aurait ainsi des coûts invisibles, physiques et psychologiques. La pédiatre rappelle d'abord la gravité des accidents de la vie courante, mais elle rejoint en partie ce diagnostic : elle distingue le danger, que l'enfant ne peut percevoir et dont les adultes doivent le protéger, du risque, qu'il peut apprendre à apprivoiser. Les invités expliquent cette prudence excessive par l'envahissement de la ville par la voiture, la peur entretenue par les faits divers, et un regard social qui culpabilise les parents ; les institutions, craignant d'avoir à rendre des comptes, multiplient elles aussi les interdits. Ils relèvent un paradoxe : protégés de la rue, les enfants passent davantage de temps devant les écrans, sans surveillance, et ne bougent plus assez. Le témoignage d'une directrice d'école, qui a transformé sa cour de récréation, montre qu'on peut aménager des espaces où le risque reste mesuré. La pédiatre nuance toutefois : tous les enfants et tous les parents ne sont pas égaux face au risque, et le philosophe précise que son propos vise moins les familles que la société.\n\nJ'en viens à mon point de vue. Je me range volontiers derrière la distinction proposée par la pédiatre, qui me paraît la clé du débat. Refuser tout risque à un enfant, ce n'est pas le protéger, c'est différer son apprentissage : l'adolescent qui n'a jamais appris à évaluer une difficulté sera bien plus démuni face aux dangers réels de l'âge adulte. Mais je voudrais insister sur un point que l'émission évoque sans le développer : l'inégalité des situations. Laisser un enfant jouer dehors suppose un dehors praticable. Dans bien des quartiers, la rue est réellement dangereuse, et inviter les parents à « lâcher prise » serait injuste. C'est donc d'abord aux pouvoirs publics d'agir : apaiser la circulation aux abords des écoles, ouvrir des cours de récréation moins aseptisées, rendre aux enfants des lieux où ils puissent s'éprouver sous un regard bienveillant mais discret. Les parents, eux, pourraient s'inspirer de la progressivité que recommande la pédiatre.\n\nEn somme, il ne s'agit pas de choisir entre la sécurité et la liberté, mais de faire de la sécurité la condition d'une liberté apprise. Je serais curieux de savoir si, selon vous, l'école peut jouer ce rôle sans craindre d'être tenue pour responsable du moindre accident.",
+          "checklist": [
+            "J'ai restitué le document fidèlement et complètement, sans donner mon avis",
+            "J'ai hiérarchisé les informations et suivi le cheminement du débat",
+            "J'ai marqué clairement le passage à mon point de vue",
+            "J'ai défendu une position argumentée et nuancée, avec des exemples",
+            "Dans le débat, j'ai su concéder, persister et riposter sans agressivité",
+            "Lexique riche et précis, syntaxe maîtrisée, discours fluide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-p2",
+      "kind": "writing",
+      "title": "Compréhension et production écrites",
+      "minutes": 210,
+      "maxScore": 50,
+      "intro": "Épreuve 2, notée sur 50. Durée : 3 h 30. Vous lisez un dossier d'environ 2 000 mots, puis vous rédigez un texte structuré (article, éditorial, discours, lettre…) d'au moins 700 mots sur l'un des deux sujets proposés. À l'examen réel, deux domaines sont proposés : lettres et sciences humaines, ou sciences.",
+      "documents": [
+        {
+          "id": "c2-p2-d1",
+          "kind": "article",
+          "title": "Document 1 : « Penser avec ses mains » (extrait d'un essai)",
+          "source": "Written for the course",
+          "intro": "Extrait d'un essai sur le travail manuel.",
+          "lines": [
+            {
+              "fr": "Il existe, dans nos sociétés, une hiérarchie si ancienne qu'elle a fini par passer pour naturelle : celle qui place le travail de l'esprit au-dessus du travail de la main. Celui qui conçoit commande à celui qui exécute ; le bureau domine l'atelier ; le diplôme abstrait vaut plus que le savoir-faire. Cette hiérarchie imprègne notre système scolaire, qui oriente vers les filières professionnelles les élèves jugés « moins bons », comme si la main était le refuge de ceux qui n'auraient pas réussi par la tête.",
+              "en": "There is in our societies a hierarchy so old that it has come to seem natural: the one that places the work of the mind above the work of the hand. The one who designs gives orders to the one who carries out; the office dominates the workshop; the abstract degree is worth more than know-how. This hierarchy pervades our school system, which steers pupils judged \"less good\" towards vocational tracks, as if the hand were the refuge of those who failed to succeed with their heads."
+            },
+            {
+              "fr": "Or cette séparation repose sur une méconnaissance profonde de ce qu'est le travail manuel. Regardez un menuisier préparer une pièce de bois. Il ne se contente pas d'appliquer un geste appris : il lit le fil du bois, anticipe la façon dont la matière va réagir, corrige à chaque instant sa trajectoire. Son intelligence ne précède pas sa main ; elle passe par elle. Le philosophe qui oppose la pensée et le geste n'a sans doute jamais tenté de raboter une planche.",
+              "en": "Yet this separation rests on a deep misunderstanding of what manual work is. Watch a joiner preparing a piece of wood. He doesn't merely apply a learned movement: he reads the grain, anticipates how the material will react, corrects his path at every moment. His intelligence doesn't come before his hand; it passes through it. The philosopher who opposes thought and gesture has probably never tried to plane a board."
+            },
+            {
+              "fr": "Ce que la main apprend, c'est d'abord la résistance du réel. Dans le monde des écrans et des tableaux, tout semble réversible : un clic annule une erreur, une version remplace l'autre. La matière, elle, ne pardonne pas. Une coupe ratée est ratée ; un mortier mal dosé ne prendra pas. Cette confrontation avec ce qui ne se plie pas à nos désirs est une école d'humilité, mais aussi de rigueur. Elle oblige à comprendre avant d'agir, à prévoir, à accepter l'échec comme une information plutôt que comme une humiliation.",
+              "en": "What the hand learns first is the resistance of reality. In the world of screens and spreadsheets, everything seems reversible: a click undoes a mistake, one version replaces another. Material, on the other hand, doesn't forgive. A botched cut is botched; badly mixed mortar won't set. This confrontation with what won't bend to our wishes is a school of humility, but also of rigour. It forces us to understand before acting, to plan ahead, to accept failure as information rather than as humiliation."
+            },
+            {
+              "fr": "Cette intelligence du geste a longtemps été transmise d'une manière que l'école ignore : par l'imitation, la répétition, la correction patiente du maître. L'apprenti ne lit pas un manuel ; il regarde, essaie, se trompe, recommence. Ce mode de transmission, que l'on juge parfois archaïque, repose pourtant sur une pédagogie d'une grande finesse : le maître sait quand intervenir et quand laisser l'élève chercher, quand montrer et quand se taire. Bien des pédagogues gagneraient à observer un atelier avant de réformer une salle de classe.",
+              "en": "This intelligence of the hand was long passed on in a way school ignores: through imitation, repetition and the master's patient correction. The apprentice doesn't read a manual; he watches, tries, gets it wrong, starts again. This way of passing on knowledge, sometimes judged archaic, nonetheless rests on very subtle teaching: the master knows when to step in and when to let the learner search, when to show and when to stay silent. Many educators would gain from watching a workshop before reforming a classroom."
+            },
+            {
+              "fr": "Il y a ensuite, dans le travail bien fait, une satisfaction que bien des emplois de bureau ne procurent plus. Le maçon qui passe devant le mur qu'il a monté, l'ébéniste qui voit sa table servir depuis vingt ans peuvent désigner le fruit de leur travail. Combien de salariés, à l'inverse, passent leurs journées à produire des rapports dont ils ignorent l'usage, dans des organisations si complexes qu'ils ne savent plus à quoi ils contribuent ? Le malaise de nombreux travailleurs des bureaux tient peut-être moins à la charge de travail qu'à cette perte de sens.",
+              "en": "Then there is, in work well done, a satisfaction that many office jobs no longer provide. The bricklayer walking past the wall he built, the cabinetmaker who sees his table in use for twenty years, can point to the fruit of their labour. How many employees, by contrast, spend their days producing reports whose use they don't know, in organisations so complex that they no longer know what they contribute to? The unease of many office workers may have less to do with workload than with this loss of meaning."
+            },
+            {
+              "fr": "Il ne s'agit pas pour autant d'idéaliser l'atelier. Le travail manuel est souvent dur pour le corps, mal payé, exposé aux accidents ; il use les dos et les articulations bien avant l'âge de la retraite. Le romantisme de l'artisan heureux, cultivé par ceux qui n'ont jamais porté un sac de ciment, est une autre forme de mépris. Revaloriser la main, ce n'est pas l'enjoliver : c'est lui reconnaître une dignité intellectuelle, et lui accorder les salaires, les conditions de travail et la considération qui vont avec.",
+              "en": "This doesn't mean idealising the workshop. Manual work is often hard on the body, badly paid, exposed to accidents; it wears out backs and joints long before retirement age. The romantic image of the happy craftsman, cultivated by people who have never carried a bag of cement, is another form of contempt. Giving the hand its due isn't prettifying it: it means recognising its intellectual dignity, and granting it the pay, working conditions and respect that go with that."
+            },
+            {
+              "fr": "Peut-être faudrait-il, au fond, cesser de penser en termes de hiérarchie. Une société a besoin de chercheurs et de plombiers, de juristes et de couvreurs, et l'intelligence circule entre ces métiers bien plus qu'on ne le croit. Le jour où un élève brillant pourra choisir de devenir menuisier sans que ses parents y voient un gâchis, nous aurons fait un grand pas.",
+              "en": "Perhaps, ultimately, we should stop thinking in terms of hierarchy. A society needs researchers and plumbers, lawyers and roofers, and intelligence moves between these trades far more than we think. The day a brilliant pupil can choose to become a joiner without their parents seeing it as a waste, we will have taken a big step."
+            }
+          ]
+        },
+        {
+          "id": "c2-p2-d2",
+          "kind": "article",
+          "title": "Document 2 : « Du bureau à l'atelier : ces diplômés qui changent de vie »",
+          "source": "Written for the course",
+          "intro": "Article paru dans un magazine d'actualité.",
+          "lines": [
+            {
+              "fr": "Il y a cinq ans, Camille Ortega était consultante dans un grand cabinet parisien. Aujourd'hui, elle restaure des meubles anciens dans un atelier de Bourgogne. « Je gagnais très bien ma vie, mais je passais mes journées en réunion et je rentrais le soir sans pouvoir dire ce que j'avais fait. Maintenant, je le sais : j'ai redonné vie à une commode. »",
+              "en": "Five years ago, Camille Ortega was a consultant at a big Paris firm. Today she restores antique furniture in a workshop in Burgundy. \"I earned a very good living, but I spent my days in meetings and came home in the evening unable to say what I'd done. Now I know: I've brought a chest of drawers back to life.\""
+            },
+            {
+              "fr": "Son parcours n'a rien d'exceptionnel. Depuis une dizaine d'années, les reconversions de cadres vers les métiers de l'artisanat font régulièrement la une des magazines : anciens ingénieurs devenus boulangers, juristes devenus céramistes, informaticiens partis apprendre la menuiserie. Le phénomène reste minoritaire, mais il est significatif, et les organismes de formation constatent un intérêt croissant pour les formations courtes destinées aux adultes.",
+              "en": "Her path is nothing unusual. For about ten years, managers retraining for craft trades have regularly made magazine headlines: former engineers turned bakers, lawyers turned potters, IT specialists who went off to learn joinery. The phenomenon remains a minority one, but it is significant, and training bodies report growing interest in short courses for adults."
+            },
+            {
+              "fr": "Les motivations se ressemblent : le besoin de concret, l'envie de voir le résultat de son travail, le désir d'autonomie. Beaucoup évoquent aussi une forme d'épuisement face à des organisations jugées absurdes. « J'avais l'impression d'être un rouage, explique Antoine, ancien chef de projet devenu boulanger à quarante-deux ans. Aujourd'hui, mes clients me disent bonjour le matin, et ils reviennent le lendemain. C'est une reconnaissance immédiate. »",
+              "en": "The motives are similar: the need for something concrete, the wish to see the result of one's work, the desire for independence. Many also mention a kind of exhaustion with organisations they find absurd. \"I felt like a cog,\" explains Antoine, a former project manager who became a baker at forty-two. \"Now my customers say good morning, and they come back the next day. It's immediate recognition.\""
+            },
+            {
+              "fr": "La réalité, pourtant, est souvent plus rude que prévu. Les journées commencent tôt, les revenus chutent, au moins les premières années, et les gestes du métier demandent un long apprentissage. « Un diplôme préparé en un an, ça donne des bases, pas un savoir-faire, prévient un formateur en ébénisterie. Il faut des années pour qu'un geste devienne sûr. » Certains reconvertis abandonnent au bout de quelques mois, découragés par la fatigue physique ou par la difficulté à trouver des clients.",
+              "en": "Reality, though, is often harsher than expected. Days start early, income falls, at least in the first years, and the trade's movements take a long time to learn. \"A qualification done in a year gives you the basics, not real skill,\" warns a cabinetmaking trainer. \"It takes years for a movement to become sure.\" Some career-changers give up after a few months, discouraged by physical fatigue or by how hard it is to find customers."
+            },
+            {
+              "fr": "Le phénomène suscite aussi des critiques. Certains artisans de métier voient d'un œil mitigé l'arrivée de ces nouveaux venus, qui disposent souvent d'un capital et d'un réseau leur permettant de s'installer dans de bonnes conditions, et qui pratiquent des prix plus élevés auprès d'une clientèle aisée. « On parle d'eux comme de pionniers, s'agace un menuisier installé depuis trente ans. Mais nous, ça fait des décennies qu'on fait ce métier, et personne ne nous a jamais demandé si nous y trouvions du sens. »",
+              "en": "The trend also draws criticism. Some long-standing craftspeople have mixed feelings about these newcomers, who often have savings and a network that let them set up in good conditions, and who charge higher prices to a well-off clientele. \"People talk about them as pioneers,\" says a joiner who has been in business for thirty years, irritated. \"But we've been doing this job for decades, and nobody ever asked us whether we found meaning in it.\""
+            },
+            {
+              "fr": "Les sociologues invitent à ne pas confondre ces trajectoires très médiatisées avec la réalité de la majorité des travailleurs manuels. Pour un ancien cadre qui choisit l'artisanat, combien de jeunes sont orientés vers les filières professionnelles sans l'avoir voulu, et vivent cette orientation comme une relégation ? Le prestige nouveau dont jouissent certains métiers d'art ne touche guère le carreleur, l'ouvrière d'usine ou le préparateur de commandes.",
+              "en": "Sociologists warn against confusing these much-publicised paths with the reality of most manual workers. For every former manager who chooses a craft, how many young people are steered into vocational tracks without wanting it, and experience it as being sidelined? The new prestige enjoyed by some artisan crafts hardly reaches the tiler, the factory worker or the warehouse picker."
+            },
+            {
+              "fr": "Reste que ces reconversions disent quelque chose de notre époque : une partie des diplômés ne trouve plus dans le travail intellectuel la promesse d'épanouissement qui lui était associée. Le retour à la main serait ainsi moins une mode qu'un symptôme.",
+              "en": "The fact remains that these career changes say something about our times: some graduates no longer find in intellectual work the promise of fulfilment that used to go with it. The return to the hand would thus be less a fashion than a symptom."
+            }
+          ]
+        },
+        {
+          "id": "c2-p2-d3",
+          "kind": "dialogue",
+          "title": "Document 3 : entretien avec un formateur d'apprentis",
+          "source": "Written for the course",
+          "intro": "Entretien avec Marc Delorme, ébéniste, qui forme des apprentis depuis vingt-cinq ans.",
+          "lines": [
+            {
+              "fr": "Vous formez des apprentis depuis vingt-cinq ans. Comment arrivent-ils dans votre atelier ?",
+              "en": "You've been training apprentices for twenty-five years. How do they come to your workshop?",
+              "who": "La journaliste"
+            },
+            {
+              "fr": "Pour la plupart, par défaut. On leur a dit au collège qu'ils n'étaient pas faits pour les études longues, et on les a envoyés en lycée professionnel. Beaucoup arrivent avec une piètre image d'eux-mêmes. Ils pensent qu'ils sont là parce qu'ils sont « nuls ». Mon premier travail, avant même de leur apprendre à tenir un ciseau à bois, c'est de leur rendre un peu de fierté.",
+              "en": "Most of them because there was nothing else. At secondary school they were told they weren't cut out for long studies, and they were sent to a vocational high school. Many arrive with a poor image of themselves. They think they're here because they're \"useless\". My first job, before I even teach them to hold a wood chisel, is to give them back a bit of pride.",
+              "who": "Marc Delorme"
+            },
+            {
+              "fr": "Comment y parvenez-vous ?",
+              "en": "How do you manage that?",
+              "who": "La journaliste"
+            },
+            {
+              "fr": "Par l'objet. Au bout de quelques semaines, chacun repart avec quelque chose qu'il a fabriqué lui-même : un tabouret, une boîte. C'est modeste, mais c'est à eux. J'ai vu des garçons et des filles qui n'avaient jamais eu une bonne note de leur vie montrer leur boîte à leurs parents comme un trophée. À ce moment-là, quelque chose se débloque.",
+              "en": "Through the object. After a few weeks, each of them goes home with something they made themselves: a stool, a box. It's modest, but it's theirs. I've seen boys and girls who had never had a good mark in their lives show their box to their parents like a trophy. At that moment, something unlocks.",
+              "who": "Marc Delorme"
+            },
+            {
+              "fr": "On dit souvent que les métiers manuels sont sans avenir, menacés par les machines…",
+              "en": "People often say manual trades have no future, threatened by machines...",
+              "who": "La journaliste"
+            },
+            {
+              "fr": "C'est tout le contraire. Dans ma région, on manque de menuisiers, de plombiers, d'électriciens, de couvreurs, et les entreprises de mon secteur ont du mal à recruter. Quant aux machines, elles ont changé nos métiers, c'est vrai : nous utilisons des machines à commande numérique, des logiciels de dessin. Mais il faut toujours quelqu'un qui comprenne le bois, qui sache ce qu'on peut lui demander. Une machine ne sait pas qu'une planche va travailler avec l'humidité.",
+              "en": "Quite the opposite. In my region there's a shortage of joiners, plumbers, electricians and roofers, and firms in my sector struggle to recruit. As for machines, they've changed our trades, it's true: we use computer-controlled machines and design software. But you still need someone who understands wood, who knows what you can ask of it. A machine doesn't know that a board will move with the humidity.",
+              "who": "Marc Delorme"
+            },
+            {
+              "fr": "Que faudrait-il changer, selon vous ?",
+              "en": "What would need to change, in your view?",
+              "who": "La journaliste"
+            },
+            {
+              "fr": "Le regard, d'abord. Tant que l'orientation vers un métier manuel sera vécue comme une punition, on gâchera des talents. Je rêve qu'au collège, tous les élèves passent quelques semaines en atelier, les bons élèves comme les autres. Certains découvriraient une vocation. Et puis, il faut parler d'argent : un artisan qualifié doit pouvoir vivre correctement de son travail. La passion ne paie pas le loyer.",
+              "en": "Attitudes, first. As long as being steered towards a manual trade feels like a punishment, talent will be wasted. I dream of every pupil spending a few weeks in a workshop at secondary school, the good pupils as well as the others. Some would discover a vocation. And then we have to talk about money: a skilled craftsperson must be able to make a decent living from their work. Passion doesn't pay the rent.",
+              "who": "Marc Delorme"
+            },
+            {
+              "fr": "Les filles sont-elles nombreuses dans votre atelier ?",
+              "en": "Are there many girls in your workshop?",
+              "who": "La journaliste"
+            },
+            {
+              "fr": "De plus en plus, même si elles restent minoritaires. Il y a vingt ans, j'avais une apprentie tous les cinq ou six ans ; aujourd'hui, j'en ai presque chaque année. Elles doivent encore affronter des remarques, de la part de certains clients surtout, qui demandent à parler « au patron ». Mais le métier a changé : grâce aux machines, on soulève moins de charges lourdes à la main, et la force physique compte moins que la précision. Les meilleures apprenties que j'ai eues n'avaient rien à envier aux garçons.",
+              "en": "More and more, even if they're still a minority. Twenty years ago I'd have a female apprentice every five or six years; now I have one almost every year. They still have to put up with remarks, from some customers above all, who ask to speak \"to the boss\". But the trade has changed: thanks to machines, less heavy lifting is done by hand, and physical strength counts for less than precision. The best female apprentices I've had were every bit as good as the boys.",
+              "who": "Marc Delorme"
+            },
+            {
+              "fr": "Et ces cadres qui se reconvertissent ?",
+              "en": "And these managers who retrain?",
+              "who": "La journaliste"
+            },
+            {
+              "fr": "J'en ai formé quelques-uns. Ils sont souvent très motivés, et ils apportent d'autres compétences : la gestion, la communication. Mais je leur dis toujours la même chose : le métier ne se laisse pas apprivoiser en six mois. Il faut accepter de redevenir débutant, et ça, à quarante ans, ce n'est pas facile pour l'ego !",
+              "en": "I've trained a few. They're often highly motivated, and they bring other skills: management, communication. But I always tell them the same thing: the trade can't be tamed in six months. You have to accept being a beginner again, and at forty that isn't easy on the ego!",
+              "who": "Marc Delorme"
+            }
+          ]
+        },
+        {
+          "id": "c2-p2-d4",
+          "kind": "culture",
+          "title": "Document 4 : florilège",
+          "source": "Voltaire, Candide (1759), public domain; testimonies written for the course",
+          "intro": "Une citation classique et des témoignages recueillis pour une exposition.",
+          "lines": [
+            {
+              "fr": "« Cela est bien dit, répondit Candide, mais il faut cultiver notre jardin. » Voltaire, Candide ou l'Optimisme (1759), dernière phrase du conte.",
+              "en": "\"That is well said,\" replied Candide, \"but we must cultivate our garden.\" Voltaire, Candide, or Optimism (1759), last sentence of the tale."
+            },
+            {
+              "fr": "« Au lycée général, je m'ennuyais. En CAP de pâtisserie, j'ai découvert que j'aimais apprendre. Ce n'était pas la tête qui me manquait, c'était une raison de m'en servir. » Inès, 19 ans, apprentie pâtissière.",
+              "en": "\"At general high school I was bored. On a pastry-making vocational course, I discovered I loved learning. It wasn't brains I lacked, it was a reason to use them.\" Inès, 19, apprentice pastry cook."
+            },
+            {
+              "fr": "« Mon père était maçon. Il voulait que je sois “quelqu'un”, alors j'ai fait du droit. Aujourd'hui, je suis avocat, et je regrette parfois de ne pas savoir faire ce qu'il savait faire. » Thomas, 45 ans.",
+              "en": "\"My father was a bricklayer. He wanted me to be 'somebody', so I studied law. Today I'm a lawyer, and I sometimes regret not knowing how to do what he could do.\" Thomas, 45."
+            },
+            {
+              "fr": "« On parle beaucoup de revaloriser les métiers manuels. Moi, je demande juste qu'on ne me parle pas comme à un enfant quand je fais un devis. » Rachid, 51 ans, plombier.",
+              "en": "\"There's a lot of talk about valuing manual trades more. I just ask people not to talk to me like a child when I give them a quote.\" Rachid, 51, plumber."
+            },
+            {
+              "fr": "« Mes mains sont abîmées, mon dos aussi. J'aime mon métier, mais je ne veux pas qu'on en fasse une carte postale. » Martine, 58 ans, ouvrière dans la maroquinerie.",
+              "en": "\"My hands are worn, my back too. I love my job, but I don't want it turned into a postcard.\" Martine, 58, leather-goods worker."
+            },
+            {
+              "fr": "« J'ai quitté mon poste de cheffe de produit pour devenir fleuriste. Je gagne deux fois moins, je me lève à cinq heures, et je ne reviendrais en arrière pour rien au monde. » Julie, 36 ans.",
+              "en": "\"I left my job as a product manager to become a florist. I earn half as much, I get up at five, and I wouldn't go back for anything in the world.\" Julie, 36."
+            },
+            {
+              "fr": "« Quand j'ai annoncé à mes professeurs que je voulais être menuisière, l'un d'eux m'a dit que c'était “dommage” avec mes notes. J'ai obtenu mon diplôme avec mention, et je ne trouve toujours pas que ce soit dommage. » Léna, 22 ans, menuisière.",
+              "en": "\"When I told my teachers I wanted to be a joiner, one of them said it was 'a shame' with my marks. I passed my diploma with distinction, and I still don't think it's a shame.\" Léna, 22, joiner."
+            }
+          ]
+        },
+        {
+          "id": "c2-p2-d5",
+          "kind": "article",
+          "title": "Document 5 : « Méfions-nous de la nostalgie » (extrait d'une chronique)",
+          "source": "Written for the course",
+          "intro": "Extrait d'une chronique économique.",
+          "lines": [
+            {
+              "fr": "Il est de bon ton, aujourd'hui, de célébrer l'artisan, sa patience et son tour de main. Ce discours a ses vertus, mais il charrie aussi une bonne dose de nostalgie.",
+              "en": "It's fashionable today to celebrate the craftsman, his patience and his skilled touch. This talk has its virtues, but it also carries a good dose of nostalgia."
+            },
+            {
+              "fr": "L'immense majorité du travail manuel contemporain ne ressemble guère à l'atelier de l'ébéniste : ce sont des entrepôts, des chantiers, des chaînes de production, des services d'aide à domicile.",
+              "en": "The vast majority of manual work today looks nothing like the cabinetmaker's workshop: it means warehouses, building sites, production lines, home-care services."
+            },
+            {
+              "fr": "Ces emplois-là ne manquent pas de sens ; ils manquent de reconnaissance salariale, de perspectives d'évolution et de protection contre l'usure du corps. Vanter la beauté du geste sans parler des horaires décalés, des cadences et des salaires, c'est offrir des compliments à la place de droits.",
+              "en": "These jobs don't lack meaning; they lack decent pay, career prospects and protection against physical wear and tear. Praising the beauty of the movement without talking about unsocial hours, work rates and wages is offering compliments in place of rights."
+            },
+            {
+              "fr": "Si l'on veut vraiment revaloriser les métiers de la main, commençons par des choses simples et coûteuses : mieux les payer, mieux prévenir les accidents et les maladies professionnelles, ouvrir des passerelles vers la formation tout au long de la vie. Le prestige suivra.",
+              "en": "If we really want to give manual trades their due, let's start with simple, costly things: pay them better, do more to prevent accidents and occupational illness, open pathways to lifelong learning. Prestige will follow."
+            },
+            {
+              "fr": "Il faut aussi se méfier d'une autre illusion : celle qui voudrait que le travail manuel soit à l'abri de l'automatisation. Les robots ont déjà transformé les usines et gagnent peu à peu les entrepôts. Ce qui résiste le mieux, ce sont les tâches qui demandent de s'adapter à l'imprévu : réparer une installation ancienne, intervenir chez un particulier, prendre soin d'une personne. Ce sont précisément les métiers qui exigent le plus de jugement, et qu'il faudrait le mieux former.",
+              "en": "We should also beware of another illusion: the idea that manual work is safe from automation. Robots have already transformed factories and are gradually spreading into warehouses. What holds out best are tasks that require adapting to the unexpected: repairing an old installation, working in someone's home, caring for a person. These are precisely the jobs that call for the most judgement, and for which people should be best trained."
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "id": "c2-p2-t1",
+          "prompt": "Domaine : lettres et sciences humaines. Lisez le dossier « Le travail de la main » (documents 1 à 5, environ 2 000 mots), puis traitez UN SEUL des deux sujets suivants, en 700 mots au moins. Vous vous appuierez sur le dossier sans le recopier, et vous pourrez y ajouter vos propres idées et exemples. Un dictionnaire unilingue est autorisé.\n\nSujet 1 : Vous êtes conseiller ou conseillère d'orientation. La revue d'une fédération de parents d'élèves vous demande un article sur le thème « Les métiers manuels, une voie d'avenir ? ». Vous y défendez une position nuancée.\n\nSujet 2 : Vous êtes élu ou élue de votre région. Vous prononcez le discours d'inauguration d'un nouveau centre de formation aux métiers de l'artisanat. Vous y montrez pourquoi la société doit changer son regard sur le travail manuel.\n\nLe modèle ci-dessous traite le sujet 1.",
+          "minWords": 700,
+          "maxWords": 770,
+          "model": "Les métiers de la main : une voie d'avenir, à condition de la choisir\n\nChaque année, au moment des vœux d'orientation, la même conversation se répète dans mon bureau. Un élève de troisième, souvent hésitant, me confie qu'il aimerait « travailler de ses mains ». Ses parents, assis à côté de lui, échangent un regard inquiet. Pour eux, la question n'est pas de savoir ce qui plaît à leur enfant, mais s'il est « assez bon » pour poursuivre des études générales. Derrière cette scène banale se cache une hiérarchie tenace, qui place le travail intellectuel au-dessus du travail manuel. Les métiers de la main sont-ils pour autant une voie d'avenir ? Je le crois, mais à une condition : qu'ils cessent d'être une voie par défaut.\n\nIl faut d'abord rendre justice à l'intelligence de ces métiers. On imagine volontiers l'artisan comme un simple exécutant, qui répète des gestes appris. Rien n'est plus faux. Le menuisier qui choisit une planche, la pâtissière qui adapte une recette à l'humidité de l'air, l'électricien qui cherche l'origine d'une panne mobilisent un savoir subtil, fait d'observation, d'anticipation et de raisonnement. La matière résiste, elle ne se corrige pas d'un clic, et c'est précisément cette résistance qui forme l'esprit. Le geste juste, lui, est le fruit d'années de pratique et de corrections patientes, comme le savent tous les maîtres d'apprentissage. J'ai vu bien des adolescents, découragés par des années d'échec scolaire, découvrir en atelier qu'ils étaient capables d'apprendre, pour peu que l'apprentissage ait un but tangible. Un formateur me confiait récemment que sa première tâche consistait à redonner confiance à ses apprentis : voilà qui devrait faire réfléchir tous ceux qui orientent les élèves.\n\nEnsuite, ces métiers offrent des débouchés réels. De nombreux employeurs de l'artisanat et du bâtiment peinent à recruter des professionnels qualifiés, et la rénovation des logements, rendue nécessaire par la transition écologique, ne fera qu'accroître ces besoins. Contrairement à une idée reçue, les machines n'ont pas rendu la main inutile : elles ont transformé les métiers, qui exigent désormais de maîtriser des outils numériques autant que les gestes traditionnels. Un jeune qui s'y forme aujourd'hui ne choisit pas un secteur condamné, mais un secteur en mutation.\n\nEnfin, le travail manuel répond à une quête de sens que beaucoup d'actifs ne trouvent plus ailleurs. Les reconversions de cadres vers l'artisanat, abondamment relayées par les médias, en témoignent : pouvoir montrer le fruit de son travail, voir le client revenir, maîtriser son ouvrage de bout en bout, voilà des satisfactions que bien des emplois de bureau ne procurent plus.\n\nGardons-nous cependant d'une vision idyllique. L'image de l'artisan épanoui dans son atelier ne correspond guère à la réalité de la plupart des travailleurs manuels, qui exercent dans des entrepôts, sur des chantiers ou au domicile de personnes âgées. Pour eux, le problème n'est pas le manque de sens, mais les salaires modestes, les horaires difficiles et l'usure du corps. Célébrer la beauté du geste sans améliorer ces conditions reviendrait à payer ces travailleurs en éloges plutôt qu'en droits. De même, les reconversions de diplômés, aussi sympathiques soient-elles, concernent une minorité qui dispose souvent d'économies et de relations ; elles ne doivent pas faire oublier les nombreux jeunes orientés contre leur gré.\n\nQue faire, alors ? D'abord, changer l'orientation elle-même. Je plaide pour que tous les collégiens, bons élèves compris, découvrent l'atelier quelques semaines par an : on ne peut pas choisir un métier que l'on n'a jamais approché. Il faudrait aussi inviter davantage d'artisans dans les établissements, pour que les élèves rencontrent des professionnels passionnés plutôt que des brochures. Ensuite, construire des passerelles : un premier diplôme professionnel ne doit pas être une impasse, mais une étape qui permet de se spécialiser, voire de reprendre des études plus tard. Enfin, et c'est sans doute le plus difficile, reconnaître ces métiers là où cela compte vraiment : dans les rémunérations et dans la prévention des accidents et des maladies professionnelles.\n\nLes métiers de la main ont donc un avenir, et ils peuvent offrir à bien des jeunes une vie professionnelle riche et digne. Mais cet avenir ne se décrétera pas à coups de discours enthousiastes. Il se construira lorsqu'un adolescent doué pour les études pourra annoncer qu'il veut devenir ébéniste sans provoquer la consternation de sa famille, et qu'un élève de lycée professionnel n'aura plus le sentiment d'avoir été relégué. Parents, aidez vos enfants à choisir ; ne choisissez pas à leur place par crainte du regard des autres.\n\nClaire Lemoine, conseillère d'orientation",
+          "checklist": [
+            "La consigne est respectée : genre, destinataire, sujet, 700 mots au moins",
+            "Le dossier est exploité avec pertinence, reformulé et non recopié",
+            "Une problématique claire et un plan visible guident le lecteur",
+            "La position est argumentée, nuancée et illustrée d'exemples",
+            "Paragraphes et articulateurs assurent la cohérence du texte",
+            "Lexique précis et varié, syntaxe complexe maîtrisée, très peu d'erreurs"
+          ]
+        }
+      ]
+    }
+  ]
+}

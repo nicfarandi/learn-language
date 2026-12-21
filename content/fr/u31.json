@@ -1825,7 +1825,21 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u31-l6-wr1",
+        "prompt": "A French blog asks readers to describe someone who matters to them. Write 60 to 80 words: who the person is, what they look like, their character, and a place you remember with them. Use qui, que and où at least once each.",
+        "minWords": 60,
+        "maxWords": 80,
+        "model": "Ma grand-mère est la personne que j'aime le plus. C'est une femme qui a les cheveux blancs et un grand sourire. Elle est généreuse, curieuse et très drôle. Elle habite dans la maison où mon père est né, dans un petit village. Derrière la maison, il y a un jardin où nous mangions ensemble l'été. Elle prépare un gâteau aux pommes que toute la famille adore. Je lui téléphone chaque dimanche.",
+        "checklist": [
+          "I wrote 60 to 80 words and described the person's looks and character.",
+          "I used qui for the one doing the action (une femme qui a…).",
+          "I used que for the thing or person the action is done to (la personne que j'aime).",
+          "I used où for a place (la maison où mon père est né).",
+          "I made my adjectives agree (généreuse, curieuse)."
+        ]
+      }
     }
   ]
 }

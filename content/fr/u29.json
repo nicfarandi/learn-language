@@ -834,8 +834,8 @@
       "sentences": [
         {
           "id": "u29-l4-s1",
-          "fr": "Je suis serveuse depuis deux ans.",
-          "en": "I have been a waitress for two years."
+          "fr": "J'ai été serveuse pendant deux ans.",
+          "en": "I was a waitress for two years."
         },
         {
           "id": "u29-l4-s2",
@@ -2231,7 +2231,21 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u29-l7-wr1",
+        "prompt": "You started a new job a month ago. Write an email of 60 to 80 words to Léa: what your job is, where you work, how long you have been there (depuis), your colleagues and what you do every day.",
+        "minWords": 60,
+        "maxWords": 80,
+        "model": "Chère Léa,\nJ'ai un nouveau travail ! Depuis un mois, je suis vendeur dans une grande librairie en centre-ville. Mon patron est sympa et mes collègues sont très drôles. Le matin, je lis mes courriels et je range les livres. L'après-midi, j'aide les clients à choisir un roman. Le lundi, nous avons une réunion d'équipe. Le salaire n'est pas très élevé, mais j'adore ce métier ! Et toi, ça va au travail ?\nBises,\nAlex",
+        "checklist": [
+          "I wrote 60 to 80 words about my job, my workplace and my day.",
+          "I used depuis for something still going on (depuis un mois, je suis…).",
+          "I said my job with no article (je suis vendeur).",
+          "I used the right words for work (le patron, les collègues, la réunion).",
+          "I asked Léa a question and signed off."
+        ]
+      }
     }
   ]
 }

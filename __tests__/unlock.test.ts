@@ -1,5 +1,5 @@
 import {
-  checkpointPassed, isCheckpointOpen, isLessonOpen, isLessonOpenIn, isUnitOpen, nextLesson, nextStep,
+  checkpointPassed, isCheckpointOpen, isLessonOpen, isLessonOpenIn, isMoreWords, isUnitOpen, nextLesson, nextStep, toCourseUnits,
 } from '../src/utils/unlock';
 
 const ids = ['a', 'b', 'c'];
@@ -38,7 +38,9 @@ describe('units, checkpoints and the start level', () => {
     expect(nextStep(units, done0)).toEqual({ kind: 'checkpoint', unit: 0 });
     const passed0 = state(['u0-l1', 'u0-l2'], [0]);
     expect(isLessonOpenIn(units, 'u1-l1', passed0)).toBe(true);
-    expect(isLessonOpenIn(units, 'u1-l2', passed0)).toBe(false);
+    // Every lesson of an open unit opens together.
+    expect(isLessonOpenIn(units, 'u1-l2', passed0)).toBe(true);
+    expect(isLessonOpenIn(units, 'u2-l1', passed0)).toBe(false);
     expect(nextStep(units, passed0)).toEqual({ kind: 'lesson', id: 'u1-l1', unit: 1 });
   });
 
@@ -62,7 +64,8 @@ describe('units, checkpoints and the start level', () => {
     expect(isUnitOpen(units, 1, s)).toBe(true);
     expect(isLessonOpenIn(units, 'u1-l2', s)).toBe(true);
     expect(isUnitOpen(units, 2, s)).toBe(true);
-    expect(isLessonOpenIn(units, 'u2-l2', s)).toBe(false);
+    expect(isLessonOpenIn(units, 'u2-l2', s)).toBe(true);
+    expect(isLessonOpenIn(units, 'u3-l1', s)).toBe(false);
     expect(isUnitOpen(units, 3, s)).toBe(false);
     expect(isCheckpointOpen(units, 1, s)).toBe(true);
     expect(nextStep(units, s)).toEqual({ kind: 'lesson', id: 'u2-l1', unit: 2 });
@@ -89,5 +92,35 @@ describe('units, checkpoints and the start level', () => {
     expect(checkpointPassed(1, 1)).toBe(false);
     expect(checkpointPassed(15, 16)).toBe(true);
     expect(checkpointPassed(0, 0)).toBe(false);
+  });
+
+  it('lets lessons be done in any order, keeping the checkpoint for when all are done', () => {
+    const s = state(['u0-l2']);
+    expect(isLessonOpenIn(units, 'u0-l1', s)).toBe(true);
+    expect(isCheckpointOpen(units, 0, s)).toBe(false);
+    expect(nextStep(units, s)).toEqual({ kind: 'lesson', id: 'u0-l1', unit: 0 });
+  });
+});
+
+describe('More words lessons', () => {
+  const course = toCourseUnits([
+    { number: 0, lessons: [{ id: 'a1', title: 'Greetings' }, { id: 'a2', title: 'More words: goodbyes' }, { id: 'a3', title: 'Spelling' }] },
+    { number: 1, lessons: [{ id: 'b1', title: 'Food' }] },
+  ]);
+  const state = (finished: string[], passed: number[] = []) => ({ finished: new Set(finished), passed: new Set(passed), startUnit: 0 });
+
+  it('marks them by title', () => {
+    expect(isMoreWords({ title: 'More words: market and meals' })).toBe(true);
+    expect(isMoreWords({ title: 'Furniture and chores' })).toBe(false);
+    expect(course[0].optional).toEqual(['a2']);
+    expect(course[1].optional).toBeUndefined();
+  });
+
+  it('can be skipped: Continue goes on to the next lesson, and comes back to it before the checkpoint', () => {
+    expect(nextStep(course, state(['a1']))).toEqual({ kind: 'lesson', id: 'a3', unit: 0 });
+    expect(isLessonOpenIn(course, 'a3', state(['a1']))).toBe(true);
+    expect(nextStep(course, state(['a1', 'a3']))).toEqual({ kind: 'lesson', id: 'a2', unit: 0 });
+    expect(isCheckpointOpen(course, 0, state(['a1', 'a3']))).toBe(false);
+    expect(nextStep(course, state(['a1', 'a2', 'a3']))).toEqual({ kind: 'checkpoint', unit: 0 });
   });
 });

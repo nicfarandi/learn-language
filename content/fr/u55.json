@@ -2140,7 +2140,22 @@
             }
           ]
         }
-      ]
+      ],
+      "writing": {
+        "id": "u55-l5-wr1",
+        "prompt": "Exam practice (DELF B1 writing, 45 minutes). The local paper asks its readers: \"Should homework be abolished?\" Write an article of 160 to 180 words giving your opinion, with arguments for and against and examples, and a conclusion. Time yourself.",
+        "minWords": 160,
+        "maxWords": 180,
+        "model": "Les devoirs à la maison : faut-il les supprimer ?\nChaque soir, dans beaucoup de familles, c'est la même scène : un enfant fatigué devant ses cahiers, et des parents qui perdent patience. Alors, faut-il supprimer les devoirs ?\nD'un côté, les devoirs ont des avantages. Tout d'abord, ils permettent de revoir les leçons de la journée et de mieux les retenir. De plus, ils apprennent aux élèves à travailler seuls et à s'organiser, ce qui leur sera utile plus tard.\nD'un autre côté, ils créent des inégalités. En effet, certains enfants sont aidés par leurs parents, alors que d'autres restent seuls face à leurs difficultés. Par ailleurs, après six heures de cours, beaucoup d'élèves sont épuisés et auraient besoin de jouer, de faire du sport ou simplement de se reposer.\nÀ mon avis, il ne faut pas supprimer complètement les devoirs, mais les limiter : un quart d'heure de lecture par soir suffit. L'idéal serait que les exercices plus longs soient faits à l'école, avec l'aide des enseignants. Ainsi, tous les élèves auraient les mêmes chances.",
+        "checklist": [
+          "I answered the question with a clear opinion, in at least 160 words.",
+          "I wrote an article: a title, an introduction, two sides and a conclusion.",
+          "I gave arguments with examples, for and against.",
+          "I used connectors (tout d'abord, de plus, en effet, alors que, ainsi).",
+          "I used a range of words, not the same verbs again and again.",
+          "I reread for accents, agreement and verb forms."
+        ]
+      }
     }
   ]
 }

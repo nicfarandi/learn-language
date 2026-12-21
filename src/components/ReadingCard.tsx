@@ -4,6 +4,7 @@ import type { ChoiceQuestion, Reading, TextLine, TrueFalseQuestion } from '../co
 import { usePrefs } from '../hooks/usePrefs';
 import { sayFrench, sayFrenchLines } from '../services/audio';
 import { getReadingScore, saveReadingScore } from '../services/readings';
+import { saveReadingMisses } from '../services/review';
 import { currentPrefs } from '../services/settings';
 import {
   canProve, isRight, isTrueFalse, missedQuestions, needsLine, readingScore, rightAnswer, startsHidden, type QuestionAnswer,
@@ -62,7 +63,10 @@ export function ReadingCard({ reading }: { reading: Reading }) {
     setHidden(false);
     setBest((b) => Math.max(b ?? 0, score.right));
     saveReadingScore(reading.id, score.right, score.total).catch(() => {});
-  }, [score.done, score.right, score.total, attempt, reading.id]);
+    // Missed questions go to Quick review; those right this time leave it.
+    const asked = reading.questions ?? [];
+    saveReadingMisses(reading.id, asked.length, missedQuestions(asked, answers)).catch(() => {});
+  }, [score.done, score.right, score.total, attempt, reading.id, reading.questions, answers]);
 
   const listenAll = useCallback(() => {
     stopRun.current = sayFrenchLines(reading.lines.filter((l) => l.fr.trim()).map((l) => l.fr));
