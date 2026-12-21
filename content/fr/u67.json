@@ -1899,8 +1899,8 @@
               "en": "Her first reflex was to switch off the power at the fuse box, in case the water reached the sockets."
             },
             {
-              "fr": "À la lumière de son téléphone, elle est montée frapper chez le voisin du dessus, M. Benoît. Personne. Elle se souvenait vaguement qu'il était parti une semaine chez sa fille.",
-              "en": "By the light of her phone she went up and knocked at her upstairs neighbour's, Mr Benoît. Nobody. She vaguely remembered that he had gone to his daughter's for a week."
+              "fr": "À la lumière de son téléphone, elle est montée frapper chez le voisin du dessus, M. Benoît. Personne. Elle se souvenait vaguement qu'il partait ce matin-là pour une semaine chez sa fille.",
+              "en": "By the light of her phone she went up and knocked at her upstairs neighbour's, Mr Benoît. Nobody. She vaguely remembered that he was leaving that morning to spend a week at his daughter's."
             },
             {
               "fr": "Elle a appelé l'agence : à cette heure-là, bien sûr, c'était fermé. Heureusement, le répondeur donnait un numéro d'urgence pour le week-end.",
@@ -1927,8 +1927,8 @@
               "en": "The next morning the building's caretaker found the number of Mr Benoît's son, who had a spare key."
             },
             {
-              "fr": "Le coupable : le tuyau de la machine à laver, qui s'était détaché pendant le dernier lavage.",
-              "en": "The culprit: the washing machine hose, which had come loose during the last wash."
+              "fr": "Le coupable : le tuyau d'arrivée d'eau de la machine à laver, qui s'était détaché pendant le lavage que M. Benoît avait lancé avant de partir.",
+              "en": "The culprit: the washing machine's inlet hose, which had come loose during the wash Mr Benoît had started before leaving."
             },
             {
               "fr": "M. Benoît, très gêné, a appelé de chez sa fille pour s'excuser. Noisette l'a rassuré : « Ce n'est la faute de personne. Pourvu que l'assurance suive ! »",
@@ -1963,7 +1963,7 @@
               "en": "For the ceiling, the agency dealt with everything with the landlord, and a painter came round three weeks later."
             },
             {
-              "fr": "Six semaines après la fuite, Noisette a enfin reçu son indemnisation : la valeur de l'ordinateur, moins l'usure et une franchise de cent cinquante euros.",
+              "fr": "Six semaines après la fuite, Noisette a enfin reçu son indemnisation : la valeur de l'ordinateur, moins la vétusté et une franchise de cent cinquante euros.",
               "en": "Six weeks after the leak, Noisette finally received her compensation: the value of the computer, minus wear and tear and a hundred-and-fifty-euro excess."
             },
             {
@@ -1980,7 +1980,7 @@
             },
             {
               "fr": "Quant à M. Benoît, qui s'en veut encore, il ne lance plus jamais sa machine à laver avant de partir. Et par précaution, il descend de temps en temps vérifier le plafond de Noisette… toujours avec un gâteau.",
-              "en": "As for Mr Benoît, who still feels bad about it, he never starts his washing machine before going out. And as a precaution he comes down now and then to check Noisette's ceiling… always with a cake."
+              "en": "As for Mr Benoît, who still feels bad about it, he never starts his washing machine before going away. And as a precaution he comes down now and then to check Noisette's ceiling… always with a cake."
             }
           ],
           "questions": [
@@ -2037,7 +2037,7 @@
         "prompt": "You want to rent a flat on rue du Moulin through an estate agency. Write a formal letter of 250 to 280 words setting your conditions before you sign the lease (repairs, the deposit, the inventory of fixtures) and arguing your case politely. Use à condition que, sous réserve de, au cas où, en cas de and pourvu que.",
         "minWords": 250,
         "maxWords": 280,
-        "model": "Objet : appartement de la rue du Moulin, conditions avant la signature du bail\nMadame, Monsieur,\nSuite à la visite du deux-pièces de la rue du Moulin, le 5 mars, je vous confirme que ce logement m'intéresse vivement. Je suis prêt à signer le bail, à condition que plusieurs points soient réglés au préalable.\nTout d'abord, lors de la visite, nous avons constaté une fuite sous l'évier et un radiateur qui ne chauffait pas. Je souhaite que ces réparations soient effectuées avant mon entrée dans les lieux, et non « dans les semaines qui suivent », comme on me l'a proposé. En cas de dégât des eaux, c'est en effet mon assurance habitation qui serait sollicitée, et je ne voudrais pas être tenu pour responsable d'un problème antérieur à mon arrivée.\nEnsuite, l'annonce indiquait un dépôt de garantie d'un mois de loyer, alors que le projet de bail en mentionne deux. Or, pour un logement non meublé, la loi limite ce montant à un mois de loyer hors charges. Je vous saurais donc gré de corriger ce point.\nEnfin, je souhaiterais qu'un état des lieux détaillé, avec photos, soit réalisé en ma présence, au cas où un désaccord surviendrait lors de mon départ.\nSous réserve de votre accord sur ces trois points, je vous transmettrai dès cette semaine mon dossier complet et mon attestation d'assurance. Je reste bien sûr ouvert à la discussion : si les travaux ne pouvaient être terminés à temps, j'accepterais de décaler mon emménagement d'une semaine, pourvu que le loyer de ce mois-là soit calculé au prorata.\nDans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\nAlex Martin",
+        "model": "Objet : appartement de la rue du Moulin, conditions avant la signature du bail\nMadame, Monsieur,\nÀ la suite de la visite du deux-pièces de la rue du Moulin, le 5 mars, je vous confirme que ce logement m'intéresse vivement. Je suis prêt à signer le bail, à condition que plusieurs points soient réglés au préalable.\nTout d'abord, lors de la visite, nous avons constaté une fuite sous l'évier et un radiateur qui ne chauffait pas. Je souhaite que ces réparations soient effectuées avant mon entrée dans les lieux, et non « dans les semaines qui suivent », comme on me l'a proposé. En cas de dégât des eaux, c'est en effet mon assurance habitation qui serait sollicitée, et je ne voudrais pas être tenu pour responsable d'un problème antérieur à mon arrivée.\nEnsuite, l'annonce indiquait un dépôt de garantie d'un mois de loyer, alors que le projet de bail en mentionne deux. Or, pour un logement non meublé, la loi limite ce montant à un mois de loyer hors charges. Je vous saurais donc gré de corriger ce point.\nEnfin, je souhaiterais qu'un état des lieux détaillé, avec photos, soit réalisé en ma présence, au cas où un désaccord surviendrait lors de mon départ.\nSous réserve de votre accord sur ces trois points, je vous transmettrai dès cette semaine mon dossier complet et mon attestation d'assurance. Je reste bien sûr ouvert à la discussion : si les travaux ne pouvaient être terminés à temps, j'accepterais de décaler mon emménagement d'une semaine, pourvu que le loyer de ce mois-là soit calculé au prorata.\nDans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\nAlex Martin",
         "checklist": [
           "I set out my three conditions and argued them, in 250 to 280 words.",
           "I used a formal layout and formulas (je vous saurais gré de, dans l'attente de).",

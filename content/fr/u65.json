@@ -1953,8 +1953,8 @@
               "en": "Having started work at eighteen as a secretary in a transport company, Nadine climbed the ladder one rung at a time, until she became head of administration."
             },
             {
-              "fr": "« J'y ai passé trente-deux ans. Avec mon ancienneté, je pensais y finir ma carrière », raconte-t-elle.",
-              "en": "\"I spent thirty-two years there. With my seniority, I thought I'd finish my career there,\" she says."
+              "fr": "« J'y ai passé trente-cinq ans. Avec mon ancienneté, je pensais y finir ma carrière », raconte-t-elle.",
+              "en": "\"I spent thirty-five years there. With my seniority, I thought I'd finish my career there,\" she says."
             },
             {
               "fr": "Mais en 2022, l'entreprise, rachetée par un grand groupe, a fermé son site régional. Nadine a fait partie des quarante salariés licenciés.",
@@ -1977,8 +1977,8 @@
               "en": "\"At first I was sceptical. But those sessions were very encouraging. It was pointed out to me that in every job I'd had, I was the one who trained newcomers on the software.\""
             },
             {
-              "fr": "Ayant découvert ce goût pour la transmission, Nadine a suivi une formation d'animatrice multimédia de neuf mois, tout en faisant de l'intérim pour payer ses factures.",
-              "en": "Having discovered this taste for passing on knowledge, Nadine took a nine-month course as a multimedia workshop leader, while temping to pay her bills."
+              "fr": "Ayant découvert ce goût pour la transmission, Nadine a suivi une formation de neuf mois pour devenir animatrice multimédia, tout en faisant de l'intérim pour payer ses factures.",
+              "en": "Having discovered this taste for passing on knowledge, Nadine took a nine-month course to become a multimedia workshop leader, while temping to pay her bills."
             },
             {
               "fr": "« Ces mois-là ont été épuisants. Je travaillais le jour et je révisais le soir. Mais pour la première fois depuis longtemps, je savais où j'allais. »",
@@ -1989,8 +1989,8 @@
               "en": "Reading L'Écho's job ads one Sunday morning, she came across the library's advertisement. \"I felt as if it had been written for me.\""
             },
             {
-              "fr": "Le jour de l'entretien, elle s'est présentée munie d'un dossier convaincant : son attestation de formation, ses anciens bulletins d'évaluation et une lettre de recommandation de son ancien chef.",
-              "en": "On the day of the interview she arrived armed with a convincing file: her course certificate, her old appraisal reports and a reference letter from her former boss."
+              "fr": "Le jour de l'entretien, elle s'est présentée munie d'un dossier convaincant : son attestation de formation, ses évaluations annuelles et une lettre de recommandation de son ancien chef.",
+              "en": "On the day of the interview she arrived armed with a convincing file: her course certificate, her annual appraisals and a reference letter from her former boss."
             },
             {
               "fr": "« Ce qui nous a convaincus, c'est sa patience, explique Mme Garnier, la directrice de la médiathèque. Avec ce public, il faut savoir répéter dix fois la même chose sans jamais s'énerver. »",
@@ -2087,7 +2087,7 @@
         "prompt": "The Vallonsec tourist office has advertised a seasonal job (June to September) in L'Écho: advising visitors, languages required, office software required, knowledge of the area a plus. Write a cover letter of 250 to 280 words arguing that you are the right person. Use present participles (ayant travaillé, maîtrisant, étant) and the words of the ad (à pourvoir, exigé, un plus).",
         "minWords": 250,
         "maxWords": 280,
-        "model": "Objet : candidature au poste de conseiller en séjour saisonnier\nMadame, Monsieur,\nAyant lu avec intérêt votre annonce parue dans L'Écho de Vallonsec du 3 mars, je vous propose ma candidature pour le poste de conseiller en séjour, à pourvoir du 1er juin au 30 septembre.\nTitulaire d'une licence de langues étrangères appliquées, je parle couramment l'anglais et l'espagnol, et j'ai de bonnes notions d'allemand. Ayant travaillé deux étés comme animateur dans un camping de la côte bretonne, j'ai appris à accueillir un public varié, souvent pressé et parfois exigeant, avec patience et le sourire. Cette expérience m'a également permis de développer mon sens de l'organisation : étant seul responsable du programme d'activités, je devais gérer à la fois les plannings, les réservations et les imprévus.\nVotre annonce indique que la maîtrise de la bureautique est exigée et que la connaissance de la région est un plus. Sur ces deux points, je pense correspondre à votre profil. Utilisant quotidiennement un tableur et un traitement de texte pour mes études, je suis à l'aise avec les outils informatiques. Par ailleurs, ayant grandi à Vallonsec, je connais bien ses sentiers, ses producteurs et ses fêtes, que je serais heureux de faire découvrir aux visiteurs.\nEnfin, je suis convaincu qu'un office de tourisme n'est pas seulement un guichet d'informations : c'est la première image que les visiteurs se font d'une ville. Dynamique et ponctuel, je souhaite contribuer à rendre cette image accueillante.\nDisponible pour un entretien à votre convenance, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\nAlex Martin",
+        "model": "Objet : candidature au poste de conseiller en séjour saisonnier\nMadame, Monsieur,\nAyant lu avec intérêt votre annonce parue dans L'Écho de Vallonsec du 3 mars, je vous propose ma candidature pour le poste de conseiller en séjour, à pourvoir du 1er juin au 30 septembre.\nTitulaire d'une licence d'histoire, je parle couramment l'anglais et l'espagnol, et j'ai de bonnes notions d'allemand. Ayant travaillé deux étés comme animateur dans un camping de la côte bretonne, j'ai appris à accueillir un public varié, souvent pressé et parfois exigeant, avec patience et le sourire. Cette expérience m'a également permis de développer mon sens de l'organisation : étant seul responsable du programme d'activités, je devais gérer à la fois les plannings, les réservations et les imprévus.\nVotre annonce indique que la maîtrise de la bureautique est exigée et que la connaissance de la région est un plus. Sur ces deux points, je pense correspondre à votre profil. Utilisant quotidiennement un tableur et un traitement de texte pour mes études, je suis à l'aise avec les outils informatiques. Par ailleurs, vivant à Vallonsec depuis deux ans, je connais bien ses sentiers, ses producteurs et ses fêtes, que je serais heureux de faire découvrir aux visiteurs.\nEnfin, je suis convaincu qu'un office de tourisme n'est pas seulement un guichet d'informations : c'est la première image que les visiteurs se font d'une ville. Dynamique et ponctuel, je souhaite contribuer à rendre cette image accueillante.\nDisponible pour un entretien à votre convenance, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\nAlex Martin",
         "checklist": [
           "I answered each requirement of the ad and argued my case, in 250 to 280 words.",
           "I followed the plan of a cover letter: why I write, my profile, what I bring, the closing.",

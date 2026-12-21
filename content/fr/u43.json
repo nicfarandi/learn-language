@@ -1849,12 +1849,12 @@
         "prompt": "Your friend Hugo needs a new phone and can't choose between two models. Write him an email of 160 to 180 words comparing them (price, battery, screen, weight, guarantee), saying which one you would choose and why, and comparing with your own phone. Use celui-ci, celui-là, celui qui, le mien and le tien.",
         "minWords": 160,
         "maxWords": 180,
-        "model": "Salut Hugo,\nJ'ai regardé les deux modèles que tu m'as montrés hier. Voici mon avis.\nLe premier, celui qui coûte 300 euros, a un très bel écran et beaucoup de stockage. Mais il est plus lourd et plus fragile que l'autre : sans coque, il ne durera pas longtemps. Le second est un modèle reconditionné : il ne coûte que 180 euros, avec une garantie d'un an. En plus, sa batterie tient deux jours, alors que celle du premier tient à peine une journée.\nEntre les deux, je choisirais le second : celui-ci est moins cher et plus solide, et celui-là, franchement, ne vaut pas la différence de prix. Le rapport qualité-prix est bien meilleur ! Tu connais le mien : il a quatre ans, il est un peu abîmé, mais il marche parfaitement. Le tien est tombé combien de fois cette année ? Trois ? Alors achète aussi une bonne coque : c'est moins cher qu'une réparation.\nSi tu veux, je viens avec toi au magasin samedi.\nÀ plus,\nAlex",
+        "model": "Salut Hugo,\nJ'ai regardé les deux modèles que tu m'as montrés hier. Voici mon avis.\nLe premier, celui qui coûte 300 euros, a un très bel écran et beaucoup de stockage. Mais il est plus lourd et plus fragile que l'autre : sans coque, il ne durera pas longtemps. Le second est un modèle reconditionné : il ne coûte que 180 euros, avec une garantie d'un an. En plus, sa batterie tient deux jours, contre à peine une journée pour celle du premier.\nEntre les deux, je choisirais le second : celui-ci est moins cher et plus solide, et celui-là, franchement, ne vaut pas la différence de prix. Le rapport qualité-prix est bien meilleur ! Tu connais le mien : il a quatre ans, il est un peu abîmé, mais il marche parfaitement. Le tien est tombé combien de fois cette année ? Trois ? Alors achète aussi une bonne coque : c'est moins cher qu'une réparation.\nSi tu veux, je viens avec toi au magasin samedi.\nÀ plus,\nAlex",
         "checklist": [
           "I compared the two phones in 160 to 180 words and gave a clear choice.",
           "I used celui qui and celui-ci / celui-là to avoid repeating the noun.",
           "I used possessive pronouns (le mien, le tien) correctly.",
-          "I compared with plus, moins, meilleur and alors que.",
+          "I compared with plus, moins, meilleur and contre.",
           "I used a friendly register (salut, tu, à plus).",
           "I used the words for products (la garantie, la batterie, le rapport qualité-prix)."
         ]

@@ -1842,12 +1842,12 @@
               "en": "Jeanne and Rose had met at school at the age of six, and had been inseparable ever since. They had sworn to stay friends all their lives."
             },
             {
-              "fr": "Puis, en 1961, la famille de Rose avait émigré au Canada. Sur le quai de la gare, les deux amies s'étaient serré la main, comme deux adultes, et elles s'étaient promis de s'écrire chaque semaine.",
-              "en": "Then, in 1961, Rose's family had emigrated to Canada. On the station platform the two friends had shaken hands, like two grown-ups, and had promised to write to each other every week."
+              "fr": "Puis, en 1951, la famille de Rose avait émigré au Canada. Sur le quai de la gare, les deux amies s'étaient serré la main, comme deux adultes, et elles s'étaient promis de s'écrire chaque semaine.",
+              "en": "Then, in 1951, Rose's family had emigrated to Canada. On the station platform the two friends had shaken hands, like two grown-ups, and had promised to write to each other every week."
             },
             {
-              "fr": "Elles ont tenu parole. Pendant plus de vingt ans, elles se sont écrit presque sans interruption.",
-              "en": "They kept their word. For more than twenty years they wrote to each other almost without a break."
+              "fr": "Elles ont tenu parole. Pendant plus de trente ans, elles se sont écrit presque sans interruption.",
+              "en": "They kept their word. For more than thirty years they wrote to each other almost without a break."
             },
             {
               "fr": "Elles se sont tout raconté : les fiançailles, les mariages, la naissance des enfants, les soucis d'argent, les deuils.",
@@ -1882,12 +1882,12 @@
               "en": "My aunt had written back, of course. The two friends had made up, and they had even seen each other again once, in Montréal, in 2010."
             },
             {
-              "fr": "Rose était venue la chercher à l'aéroport. « Nous nous sommes reconnues tout de suite, écrivait ma tante quelques jours plus tard. Nous avions soixante-quinze ans, et nous en avions six. »",
-              "en": "Rose had come to meet her at the airport. \"We recognised each other at once,\" my aunt wrote a few days later. \"We were seventy-five, and we were six.\""
+              "fr": "Rose était venue la chercher à l'aéroport. « Nous nous sommes reconnues tout de suite, écrivait-elle quelques jours plus tard. Nous avions soixante-quinze ans, et nous en avions six. »",
+              "en": "Rose had come to meet her at the airport. \"We recognised each other at once,\" she wrote a few days later. \"We were seventy-five, and we were six.\""
             },
             {
-              "fr": "Rose est morte il y a trois ans. Ses dernières lettres sont arrivées jusqu'à quelques semaines avant sa mort.",
-              "en": "Rose died three years ago. Her last letters kept coming until a few weeks before her death."
+              "fr": "Rose est morte il y a trois ans. Ses lettres ont continué d'arriver jusqu'à quelques semaines avant sa mort.",
+              "en": "Rose died three years ago. Her letters kept coming until a few weeks before her death."
             },
             {
               "fr": "J'ai rangé les lettres par date, comme ma tante l'aurait fait. Je ne les ai pas archivées avec le reste : je les ai gardées chez moi.",
@@ -1956,7 +1956,7 @@
         "prompt": "Your association organised a bike collection for families in need, with the help of the Cycles Ravel workshop. Write a formal letter of 250 to 280 words to Cycles Ravel: thank them, report the results and the decisions taken, and argue for renewing the partnership next year. Watch the agreement of past participles (les vélos que nous avons reçus, elles se sont proposées).",
         "minWords": 250,
         "maxWords": 280,
-        "model": "Objet : bilan de la collecte de vélos et proposition de partenariat\nMadame, Monsieur,\nAu nom de l'association Vallonsec Solidaire, je tiens à vous remercier chaleureusement pour l'aide que vous nous avez apportée lors de notre collecte de vélos du 18 mai.\nGrâce à votre soutien, cette première édition a dépassé toutes nos attentes. Les quatre-vingt-sept vélos que nous avons reçus ont tous été vérifiés par vos mécaniciens, et soixante d'entre eux ont pu être réparés le jour même. Les pièces que vous nous avez offertes ont permis de remettre en état les plus abîmés. Au total, cinquante-deux familles se sont vu attribuer un vélo gratuitement.\nLes bénévoles se sont relayés toute la journée, et les nombreux habitants qui sont venus nous ont dit à quel point l'initiative les avait touchés. Plusieurs d'entre eux se sont même proposés pour nous aider l'an prochain.\nLors de notre dernière assemblée, les décisions que nous avons prises vont toutes dans le même sens : reconduire l'opération et l'étendre aux communes voisines. C'est pourquoi nous sollicitons à nouveau votre appui. Votre savoir-faire est indispensable : sans lui, la plupart des vélos collectés n'auraient jamais pu reprendre la route. De plus, les retombées pour votre entreprise ont été réelles, puisque L'Écho de Vallonsec a consacré une demi-page à l'événement en citant votre nom.\nNous serions heureux de vous rencontrer afin d'en discuter et de fixer ensemble la date de la prochaine édition.\nEn vous renouvelant nos remerciements, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\nAlex Martin, président de Vallonsec Solidaire",
+        "model": "Objet : bilan de la collecte de vélos et proposition de partenariat\nMadame, Monsieur,\nAu nom de l'association Vallonsec Solidaire, je tiens à vous remercier chaleureusement pour l'aide que vous nous avez apportée lors de notre collecte de vélos du 18 mai.\nGrâce à votre soutien, cette première édition a dépassé toutes nos attentes. Les quatre-vingt-sept vélos que nous avons reçus ont tous été vérifiés par vos mécaniciens, et soixante d'entre eux ont pu être réparés le jour même. Les pièces que vous nous avez offertes ont permis de remettre en état les plus abîmés. Au total, cinquante-deux familles se sont vu attribuer un vélo gratuitement.\nLes bénévoles se sont relayés toute la journée, et les nombreux habitants qui sont venus nous ont dit à quel point l'initiative les avait touchés. Plusieurs d'entre eux se sont même proposés pour nous aider l'an prochain.\nLes décisions que nous avons prises lors de notre dernière assemblée vont toutes dans le même sens : reconduire l'opération et l'étendre aux communes voisines. C'est pourquoi nous sollicitons à nouveau votre appui. Votre savoir-faire est indispensable : sans lui, la plupart des vélos collectés n'auraient jamais pu reprendre la route. De plus, les retombées pour votre entreprise ont été réelles, puisque L'Écho de Vallonsec a consacré une demi-page à l'événement en citant votre nom.\nNous serions heureux de vous rencontrer afin d'en discuter et de fixer ensemble la date de la prochaine édition.\nEn vous renouvelant nos remerciements, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\nAlex Martin, président de Vallonsec Solidaire",
         "checklist": [
           "I thanked, reported the results and argued for a new partnership, in 250 to 280 words.",
           "I used the layout and formulas of a formal letter (objet, solliciter, réitérer or renouveler).",

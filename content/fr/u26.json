@@ -1826,7 +1826,7 @@
         "prompt": "You are cooking dinner for friends tonight. Write a message of 60 to 80 words to Hugo asking him to do the shopping: where to go and how much of each thing to buy. Use y for places and en for quantities (tu y vas, tu en prends deux).",
         "minWords": 60,
         "maxWords": 80,
-        "model": "Salut Hugo,\nCe soir, je prépare le dîner pour nos amis. Tu peux passer au marché pour moi ? Tu y vas avant six heures, s'il te plaît, parce qu'il ferme tôt. Il faut des tomates : tu en achètes un kilo. Il faut aussi des œufs : tu en prends six. Pour le pain, va à la boulangerie de Basile. J'y achète toujours ma baguette. Du beurre ? Non, j'en ai assez. Merci beaucoup !\nÀ ce soir,\nAlex",
+        "model": "Salut Hugo,\nCe soir, je prépare le dîner pour nos amis. Tu peux passer au marché pour moi ? Tu y vas avant six heures, s'il te plaît, parce qu'il ferme tôt. Il faut des tomates : tu en achètes un kilo. Il faut aussi des œufs : tu en prends six. Pour le pain, tu vas à la boulangerie de Basile. J'y achète toujours ma baguette. Du beurre ? Non, j'en ai assez. Merci beaucoup !\nÀ ce soir,\nAlex",
         "checklist": [
           "I wrote 60 to 80 words and said where to go and what to buy.",
           "I used y for a place (tu y vas, j'y achète).",

@@ -1995,8 +1995,8 @@
               "en": "We have examined your file with the greatest care, together with our technician's three call-out reports."
             },
             {
-              "fr": "Nous reconnaissons que les faits que vous décrivez sont exacts. Votre four est tombé en panne à plusieurs reprises, et nos délais d'intervention n'ont pas respecté les vingt-quatre heures prévues par votre contrat.",
-              "en": "We acknowledge that the facts you describe are correct. Your oven has broken down several times, and our call-out times did not meet the twenty-four hours set out in your contract."
+              "fr": "Nous reconnaissons que les faits que vous décrivez sont exacts. Votre four est tombé en panne à plusieurs reprises, et nous n'avons pas respecté le délai d'intervention de vingt-quatre heures prévu par votre contrat.",
+              "en": "We acknowledge that the facts you describe are correct. Your oven has broken down several times, and we did not meet the twenty-four-hour call-out time set out in your contract."
             },
             {
               "fr": "Nous tenons avant tout à vous présenter nos excuses pour la gêne occasionnée et pour l'absence de réponse à vos précédentes relances, qui n'est pas digne de notre service.",
@@ -2023,15 +2023,15 @@
               "en": "As your oven is under warranty, and in accordance with our general terms of sale, we are granting your request for a replacement."
             },
             {
-              "fr": "Un four neuf, de la série corrigée, sera livré et installé dans votre boulangerie le 2 décembre, soit dans le délai de quinze jours que vous nous avez fixé.",
-              "en": "A new oven, from the corrected series, will be delivered and installed in your bakery on 2 December, that is, within the fifteen-day period you set us."
+              "fr": "Un four neuf, de la série corrigée, sera livré et installé dans votre boulangerie le 2 décembre. Nous regrettons de dépasser de quelques jours le délai que vous nous aviez fixé : c'est la date de livraison la plus proche possible.",
+              "en": "A new oven, from the corrected series, will be delivered and installed in your bakery on 2 December. We regret going a few days beyond the deadline you set us: it is the earliest possible delivery date."
             },
             {
               "fr": "D'ici là, afin de limiter le préjudice que vous subissez, notre technicien installera dès lundi un four de prêt, que vous pourrez utiliser gratuitement jusqu'à la mise en service du nouvel appareil.",
               "en": "In the meantime, to limit the loss you are suffering, our technician will install a loan oven from Monday, which you may use free of charge until the new appliance is up and running."
             },
             {
-              "fr": "En ce qui concerne votre demande d'indemnisation, nous vous proposons, à titre exceptionnel, une somme forfaitaire de 2 000 euros, qui vous sera versée à compter de la réception de votre accord écrit.",
+              "fr": "En ce qui concerne votre demande d'indemnisation, nous vous proposons, à titre exceptionnel, une somme forfaitaire de 2 000 euros, qui vous sera versée dès réception de votre accord écrit.",
               "en": "Regarding your claim for compensation, we offer you, as an exceptional measure, a lump sum of 2,000 euros, which will be paid as soon as we receive your written agreement."
             },
             {
@@ -2117,7 +2117,7 @@
         "prompt": "Six weeks ago you ordered a sofa online. It arrived late and damaged, and the company has not answered your two emails. Write a formal letter of complaint to its customer service (250–280 words). Set out the facts with dates, explain the harm it has caused you, say exactly what you demand, and what you will do if they don't reply.",
         "minWords": 250,
         "maxWords": 280,
-        "model": "Margaux Lambert\n12, rue des Tilleuls\n69003 Lyon\n\nSociété Confort & Maison\nService client\n\nLyon, le 18 février\n\nLettre recommandée avec accusé de réception\n\nObjet : commande n° 30 512, canapé livré endommagé\n\nMadame, Monsieur,\n\nLe 5 janvier dernier, j'ai commandé sur votre site un canapé trois places, modèle Oslo, pour la somme de 890 euros, prélevée le jour même sur mon compte. Votre site annonçait une livraison sous dix jours.\n\nOr le canapé ne m'a été livré que le 2 février, soit près d'un mois plus tard. De plus, à l'ouverture du carton, j'ai constaté qu'un pied était cassé et que le tissu était déchiré sur le côté. J'ai aussitôt noté ces réserves sur le bon de livraison, dont vous trouverez une copie ci-jointe, ainsi que des photos.\n\nJe vous ai écrit à deux reprises, le 3 et le 10 février. À ce jour, mes courriels sont restés sans réponse. Je me permets d'insister sur le préjudice que je subis : je dispose d'un meuble non conforme, que je ne peux pas utiliser, et j'ai dû poser une journée de congé pour attendre une livraison qui n'a jamais eu lieu à la date prévue.\n\nPar conséquent, je vous demande de reprendre le canapé à vos frais et de procéder au remboursement intégral de la somme versée dans les meilleurs délais, et au plus tard le 10 mars.\n\nÀ défaut de réponse de votre part, je me verrai contrainte de saisir le médiateur de la consommation afin de faire valoir mes droits.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\nMargaux Lambert\n\nPièces jointes : bon de livraison, photos, confirmation de commande",
+        "model": "Margaux Lambert\n12, rue des Tilleuls\n69003 Lyon\n\nSociété Confort & Maison\nService client\n\nLyon, le 18 février\n\nLettre recommandée avec accusé de réception\n\nObjet : commande n° 30 512, canapé livré endommagé\n\nMadame, Monsieur,\n\nLe 5 janvier dernier, j'ai commandé sur votre site un canapé trois places, modèle Oslo, pour la somme de 890 euros, prélevée le jour même sur mon compte. Votre site annonçait une livraison sous dix jours.\n\nOr le canapé ne m'a été livré que le 2 février, soit près d'un mois après la commande. De plus, à l'ouverture du carton, j'ai constaté qu'un pied était cassé et que le tissu était déchiré sur le côté. J'ai aussitôt noté ces réserves sur le bon de livraison, dont vous trouverez une copie ci-jointe, ainsi que des photos.\n\nJe vous ai écrit à deux reprises, le 3 et le 10 février. À ce jour, mes courriels sont restés sans réponse. Je me permets d'insister sur le préjudice que je subis : je dispose d'un meuble non conforme, que je ne peux pas utiliser, et j'ai dû poser une journée de congé pour attendre une livraison qui n'a pas eu lieu à la date prévue.\n\nPar conséquent, je vous demande de reprendre le canapé à vos frais et de procéder au remboursement intégral de la somme versée dans les meilleurs délais, et au plus tard le 10 mars.\n\nÀ défaut de réponse de votre part, je me verrai contrainte de saisir le médiateur de la consommation afin de faire valoir mes droits.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\nMargaux Lambert\n\nPièces jointes : bon de livraison, photos, confirmation de commande",
         "checklist": [
           "I laid out the letter correctly: sender, recipient, place and date, subject line, Madame, Monsieur, closing formula.",
           "I stated the facts in order, with dates, amounts and references.",

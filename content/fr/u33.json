@@ -2323,7 +2323,7 @@
         "prompt": "Your friend Léa wants to see a film that you have already seen. Write her an email of 60 to 80 words: say what you thought of it and why, and whether you recommend it. Use à mon avis or je trouve que, and link your ideas with mais, donc and pourtant.",
         "minWords": 60,
         "maxWords": 80,
-        "model": "Salut Léa,\nJ'ai vu ce film la semaine dernière avec Hugo. À mon avis, l'histoire est passionnante et les comédiens sont excellents. Pourtant, je trouve que le film est un peu long : il dure presque trois heures ! La fin est très émouvante, donc prends des mouchoirs. Hugo n'est pas d'accord : il pense que c'est ennuyeux. Moi, je le recommande quand même. Tu y vas quand ?\nBises,\nAlex",
+        "model": "Salut Léa,\nJ'ai vu ce film la semaine dernière avec Hugo. À mon avis, l'histoire est passionnante et les comédiens sont excellents. Pourtant, je trouve que le film est un peu long : il dure presque trois heures ! La fin est très émouvante, donc prends des mouchoirs. Hugo n'est pas d'accord : il pense que c'est ennuyeux, mais moi, je le recommande quand même. Tu y vas quand ?\nBises,\nAlex",
         "checklist": [
           "I wrote 60 to 80 words and gave my opinion with reasons.",
           "I used à mon avis, je trouve que or je pense que.",

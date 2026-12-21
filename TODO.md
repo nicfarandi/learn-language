@@ -15,10 +15,10 @@ made: `planning/CONTENT-WORKFLOW.md`. Plan: `planning/LEVELS.md` and `planning/O
 
 ## In progress
 
-- [ ] Second content review: the B2 long texts and the writing tasks of units 19–109
 
 ## Done
 
+- [x] Second content review: B2 long texts and writing tasks 19–109; model answers kept to taught grammar, story dates and figures fixed
 - [x] Final content review of C2 (110–129) and the six practice exams: quotations checked word for word, about 60 fixes, B1 and B2 exams moved to the new DELF format
 - [x] Practice exams: a timed DELF A1, A2, B1, B2 and DALF C1, C2 paper each, in the real format; listening, reading, writing and speaking, scored by the real pass rules (writing and speaking self-marked)
 - [x] Long texts: a 500–700-word reading in every B2 unit, 1,200–1,400-word texts in units 96, 101, 105, 109, four-document dossiers in 127 and 129; reading questions in French from B2
