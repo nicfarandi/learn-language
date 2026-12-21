@@ -394,7 +394,7 @@
       "title": "Compréhension des écrits",
       "minutes": 45,
       "maxScore": 25,
-      "intro": "Two documents. First, read four holiday rentals and find the one that suits a family. Then read a newspaper article and answer the questions. For true or false, also pick the line that proves your answer.",
+      "intro": "Three documents, as in the real exam. First, read four holiday rentals and find the one that suits a family. Then read two newspaper articles and answer the questions on each. For true or false, also pick the line that proves your answer.",
       "documents": [
         {
           "id": "b1-p2-d1",
@@ -539,7 +539,7 @@
             },
             {
               "fr": "Pour ces derniers, c'est aussi un moyen de se faire des amis. « Quand je suis arrivé, je ne connaissais personne », raconte Diego, un ingénieur mexicain. « Aujourd'hui, la moitié de mes amis, je les ai rencontrés ici. »",
-              "en": "For the newcomers, it's also a way to make friends. \"When I arrived, I didn't know anyone,\" says Diego, a Mexican engineer. \"Today I met half my friends here.\""
+              "en": "For the newcomers, it's also a way to make friends. \"When I arrived, I didn't know anyone,\" says Diego, a Mexican engineer. \"Today, half my friends are people I met here.\""
             },
             {
               "fr": "Pourtant, tout n'est pas parfait.",
@@ -625,6 +625,146 @@
               "answer": "C'est un bon complément à un cours, pas un remplacement."
             }
           ]
+        },
+        {
+          "id": "b1-p2-d3",
+          "kind": "article",
+          "title": "Document 3 : ne jetez plus, réparez !",
+          "source": "Written for the course",
+          "intro": "You read this article in a local newspaper.",
+          "lines": [
+            {
+              "fr": "Ne jetez plus, réparez !",
+              "en": "Don't throw it away: repair it!"
+            },
+            {
+              "fr": "Un samedi par mois, la salle des fêtes de Bellerive se transforme en atelier.",
+              "en": "One Saturday a month, the village hall in Bellerive turns into a workshop."
+            },
+            {
+              "fr": "Sur les tables, on trouve des grille-pain, des lampes, des vélos, des vêtements déchirés et même de vieilles radios.",
+              "en": "On the tables you find toasters, lamps, bikes, torn clothes and even old radios."
+            },
+            {
+              "fr": "Bienvenue au « café de la réparation », où des bénévoles aident les habitants à réparer gratuitement leurs objets cassés.",
+              "en": "Welcome to the \"repair café\", where volunteers help local people repair their broken things for free."
+            },
+            {
+              "fr": "L'idée est née aux Pays-Bas en 2009 ; aujourd'hui, il existe des milliers de rendez-vous de ce genre dans le monde.",
+              "en": "The idea was born in the Netherlands in 2009; today there are thousands of get-togethers like this around the world."
+            },
+            {
+              "fr": "À Bellerive, tout a commencé il y a deux ans, grâce à Bernard, un électricien à la retraite.",
+              "en": "In Bellerive it all started two years ago, thanks to Bernard, a retired electrician."
+            },
+            {
+              "fr": "« Mes voisins jetaient des appareils qui avaient souvent un tout petit problème : un fil coupé, une pièce à changer. Ça me faisait mal au cœur », explique-t-il.",
+              "en": "\"My neighbours threw away appliances that often had only a tiny problem: a cut wire, a part to replace. It broke my heart,\" he explains."
+            },
+            {
+              "fr": "Aujourd'hui, une quinzaine de bénévoles se relaient : des couturières, des informaticiens, des mécaniciens…",
+              "en": "Today about fifteen volunteers take turns: dressmakers, computer specialists, mechanics…"
+            },
+            {
+              "fr": "Mais attention : ici, on ne dépose pas son objet pour revenir le chercher plus tard. Le propriétaire reste à côté du bénévole et participe à la réparation.",
+              "en": "But be careful: here you don't drop off your item and come back for it later. The owner stays next to the volunteer and helps with the repair."
+            },
+            {
+              "fr": "« Le but, c'est que les gens apprennent à se débrouiller seuls la prochaine fois », précise Bernard.",
+              "en": "\"The aim is for people to learn to manage on their own next time,\" Bernard adds."
+            },
+            {
+              "fr": "Les résultats sont encourageants : environ sept objets sur dix repartent en état de marche.",
+              "en": "The results are encouraging: about seven items out of ten leave in working order."
+            },
+            {
+              "fr": "Pour les autres, les bénévoles donnent des conseils : où trouver la pièce qui manque, ou comment recycler l'appareil.",
+              "en": "For the others, the volunteers give advice: where to find the missing part, or how to recycle the appliance."
+            },
+            {
+              "fr": "Le public est varié. Lucie, vingt-trois ans, est venue avec son ordinateur, devenu très lent. « En magasin, on m'a conseillé d'en acheter un nouveau. Ici, on a changé une petite pièce en vingt minutes, et il marche comme avant ! »",
+              "en": "The crowd is mixed. Lucie, 23, came with her computer, which had become very slow. \"In the shop they told me to buy a new one. Here we changed a small part in twenty minutes, and it works like before!\""
+            },
+            {
+              "fr": "Pour beaucoup de participants, la première raison est économique. Mais l'écologie compte aussi : fabriquer un nouvel appareil demande beaucoup d'énergie et de matières premières.",
+              "en": "For many participants the main reason is money. But the environment matters too: making a new appliance takes a lot of energy and raw materials."
+            },
+            {
+              "fr": "Tout n'est pourtant pas si simple. Certains objets modernes sont collés plutôt que vissés, et il est presque impossible de les ouvrir sans les casser.",
+              "en": "Still, it is not that simple. Some modern items are glued rather than screwed together, and it is almost impossible to open them without breaking them."
+            },
+            {
+              "fr": "D'autres fois, la pièce de rechange coûte presque aussi cher que l'objet neuf.",
+              "en": "At other times, the spare part costs almost as much as the new item."
+            },
+            {
+              "fr": "L'entrée est gratuite, mais une boîte permet de laisser une petite somme pour acheter des outils.",
+              "en": "Entry is free, but there is a box where you can leave a little money to buy tools."
+            },
+            {
+              "fr": "Et le café porte bien son nom : en attendant leur tour, les visiteurs boivent un café et discutent. « On vient pour réparer une lampe, et on repart avec de nouveaux amis », sourit Bernard.",
+              "en": "And the café lives up to its name: while they wait their turn, visitors drink coffee and chat. \"You come to fix a lamp and you leave with new friends,\" Bernard says with a smile."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Qu'est-ce qu'un café de la réparation ?",
+              "options": [
+                "Un atelier où des professionnels réparent les objets contre paiement",
+                "Un lieu où des bénévoles aident les habitants à réparer leurs objets",
+                "Un magasin qui vend des objets d'occasion"
+              ],
+              "answer": "Un lieu où des bénévoles aident les habitants à réparer leurs objets"
+            },
+            {
+              "q": "Qui a lancé le café de la réparation de Bellerive ?",
+              "options": [
+                "un électricien à la retraite",
+                "la mairie",
+                "une étudiante en informatique"
+              ],
+              "answer": "un électricien à la retraite"
+            },
+            {
+              "kind": "truefalse",
+              "q": "Les visiteurs déposent leur objet et reviennent le chercher plus tard.",
+              "answer": false,
+              "line": 8
+            },
+            {
+              "q": "Selon Bernard, quel est le but de l'atelier ?",
+              "options": [
+                "Gagner de l'argent pour la salle des fêtes",
+                "Apprendre aux gens à réparer seuls",
+                "Vendre des pièces de rechange"
+              ],
+              "answer": "Apprendre aux gens à réparer seuls"
+            },
+            {
+              "q": "Combien d'objets repartent en état de marche ?",
+              "options": [
+                "environ trois sur dix",
+                "environ la moitié",
+                "environ sept sur dix"
+              ],
+              "answer": "environ sept sur dix"
+            },
+            {
+              "kind": "truefalse",
+              "q": "L'ordinateur de Lucie a été réparé rapidement.",
+              "answer": true,
+              "line": 12
+            },
+            {
+              "q": "Quelle difficulté l'article signale-t-il ?",
+              "options": [
+                "Certains objets ne s'ouvrent pas sans être cassés.",
+                "Il n'y a pas assez de bénévoles.",
+                "L'entrée coûte trop cher."
+              ],
+              "answer": "Certains objets ne s'ouvrent pas sans être cassés."
+            }
+          ]
         }
       ]
     },
@@ -634,7 +774,7 @@
       "title": "Production écrite",
       "minutes": 45,
       "maxScore": 25,
-      "intro": "One task: give your opinion on a general topic in a structured text of 160 to 180 words, with arguments and examples.",
+      "intro": "One task: give your opinion on a general topic in a structured text with arguments and examples. The real exam asks for at least 160 words; aim for 160 to 180.",
       "tasks": [
         {
           "id": "b1-p3-t1",

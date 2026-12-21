@@ -3,6 +3,15 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.47.0',
+    released: '2026-12-21 14:30',
+    title: 'C2 and exam review',
+    notes: [
+      "A final check of the C2 places and all six practice exams: famous poems and quotes checked word for word, dates and figures checked, and about 60 small fixes to the French and the English.",
+      "The B1 and B2 practice exams now follow the new DELF format: B1 reading has a third article, and B2 has five listening documents, three reading exercises and multiple-choice questions like the real exam.",
+    ],
+  },
+  {
     version: '0.46.0',
     released: '2026-12-21 08:20',
     title: 'Practice exams, long texts and writing',

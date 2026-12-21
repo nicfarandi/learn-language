@@ -12,14 +12,14 @@
       "title": "Compréhension de l'oral",
       "minutes": 30,
       "maxScore": 25,
-      "intro": "About 30 minutes. You hear a radio debate, then two short recordings. Read the questions before each recording, take notes while you listen, and answer in French. In the real exam the long document is played twice; short documents may be played only once.",
+      "intro": "About 30 minutes, in three exercises as in the real exam. Exercises 1 and 2: a radio debate, then a radio interview, each played twice. Exercise 3: three short recordings, each played once. Read the questions before each recording and take notes while you listen. Every question is multiple choice.",
       "documents": [
         {
           "id": "b2-p1-d1",
           "kind": "dialogue",
-          "title": "Document 1 : débat radiophonique",
+          "title": "Exercice 1 : débat radiophonique",
           "source": "Written for the course",
-          "intro": "A radio debate of about four minutes: a deputy mayor and a transport economist discuss free public transport.",
+          "intro": "A radio debate of about four minutes, played twice: a deputy mayor and a transport economist discuss free public transport.",
           "lines": [
             {
               "fr": "Bonsoir à tous et bienvenue dans « Le grand débat de la semaine ». Ce soir, une question qui divise : faut-il rendre les transports en commun gratuits ?",
@@ -129,10 +129,13 @@
           ],
           "questions": [
             {
-              "kind": "truefalse",
-              "q": "Les bus sont gratuits à Belcourt depuis un an.",
-              "answer": true,
-              "line": 2
+              "q": "Depuis combien de temps les bus sont-ils gratuits à Belcourt ?",
+              "options": [
+                "Depuis six mois",
+                "Depuis un an",
+                "Depuis trois ans"
+              ],
+              "answer": "Depuis un an"
             },
             {
               "q": "Selon Nadia Ferrand, de combien la fréquentation a-t-elle augmenté ?",
@@ -153,10 +156,13 @@
               "answer": "Beaucoup de nouveaux voyageurs ne prenaient pas la voiture avant."
             },
             {
-              "kind": "truefalse",
-              "q": "Avant la gratuité, les tickets payaient la plus grande partie du coût du réseau.",
-              "answer": false,
-              "line": 8
+              "q": "Avant la gratuité, quelle part du coût du réseau les tickets couvraient-ils ?",
+              "options": [
+                "Environ 15 %",
+                "Environ un quart",
+                "La plus grande partie"
+              ],
+              "answer": "Environ 15 %"
             },
             {
               "q": "Pour Olivier Lacaze, qu'est-ce qui attire d'abord les voyageurs ?",
@@ -168,10 +174,13 @@
               "answer": "La fréquence, la fiabilité et les horaires"
             },
             {
-              "kind": "truefalse",
-              "q": "Belcourt a profité de la gratuité pour réorganiser son réseau.",
-              "answer": true,
-              "line": 12
+              "q": "Qu'a fait Belcourt en même temps qu'elle rendait les bus gratuits ?",
+              "options": [
+                "Elle a revu tout son réseau, avec deux nouvelles lignes.",
+                "Elle a supprimé les lignes peu fréquentées.",
+                "Elle a augmenté la taxe payée par les entreprises."
+              ],
+              "answer": "Elle a revu tout son réseau, avec deux nouvelles lignes."
             },
             {
               "q": "Quelle solution l'économiste propose-t-il ?",
@@ -204,10 +213,140 @@
         },
         {
           "id": "b2-p1-d2",
-          "kind": "article",
-          "title": "Document 2 : flash d'information",
+          "kind": "dialogue",
+          "title": "Exercice 2 : entretien radiophonique",
           "source": "Written for the course",
-          "intro": "A short regional news item on the radio.",
+          "intro": "A radio interview of about three minutes, played twice: the head of a small firm explains why she moved her team to a four-day week.",
+          "lines": [
+            {
+              "who": "La journaliste",
+              "fr": "Dans notre rubrique « Travailler autrement », nous recevons aujourd'hui Karine Aubert, qui dirige à Belcourt une entreprise d'emballage de vingt-cinq salariés. Il y a deux ans, elle a fait passer toute son équipe à la semaine de quatre jours. Karine Aubert, pourquoi ce choix ?",
+              "en": "In our slot \"Working Differently\", our guest today is Karine Aubert, who runs a 25-person packaging firm in Belcourt. Two years ago she moved her whole team to a four-day week. Karine Aubert, why this choice?"
+            },
+            {
+              "who": "Karine Aubert",
+              "fr": "Au départ, pour une raison très pratique : nous n'arrivions plus à recruter. Les candidats comparaient les salaires, bien sûr, mais de plus en plus, ils nous demandaient aussi combien de temps libre ils auraient. Je me suis dit qu'il fallait proposer quelque chose de différent.",
+              "en": "At first, for a very practical reason: we could no longer recruit. Candidates compared salaries, of course, but more and more they also asked us how much free time they would have. I told myself we had to offer something different."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Concrètement, vos salariés travaillent-ils moins ?",
+              "en": "In practice, do your employees work less?"
+            },
+            {
+              "who": "Karine Aubert",
+              "fr": "Non, et c'est un point important. Ils font toujours trente-cinq heures, mais sur quatre jours au lieu de cinq, et leur salaire n'a pas changé. Les journées sont donc plus longues : huit heures quarante-cinq au lieu de sept heures.",
+              "en": "No, and that's an important point. They still do thirty-five hours, but over four days instead of five, and their pay hasn't changed. So the days are longer: eight hours forty-five minutes instead of seven hours."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Ce n'est pas trop fatigant ?",
+              "en": "Isn't that too tiring?"
+            },
+            {
+              "who": "Karine Aubert",
+              "fr": "Les premières semaines, si. Certains avaient du mal à tenir jusqu'au soir. Nous avons donc réorganisé les pauses et supprimé beaucoup de réunions inutiles. Aujourd'hui, la grande majorité de l'équipe ne reviendrait en arrière pour rien au monde.",
+              "en": "In the first weeks, yes. Some found it hard to last until the evening. So we reorganised the breaks and cut a lot of pointless meetings. Today the great majority of the team wouldn't go back for anything in the world."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Et pour l'entreprise, quel bilan ?",
+              "en": "And for the company, what's the outcome?"
+            },
+            {
+              "who": "Karine Aubert",
+              "fr": "Plutôt bon. Les arrêts maladie ont diminué, et nous avons reçu trois fois plus de candidatures qu'avant pour nos dernières offres d'emploi. La production, elle, n'a pas baissé.",
+              "en": "Fairly good. Sick leave has gone down, and we received three times as many applications as before for our latest job offers. Output, for its part, hasn't fallen."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Tout le monde y gagne, alors ?",
+              "en": "So everyone wins?"
+            },
+            {
+              "who": "Karine Aubert",
+              "fr": "Pas tout à fait. Les salariés qui ont de jeunes enfants trouvent les journées longues, car ils doivent les faire garder plus tard le soir. Pour eux, nous avons prévu une autre formule : cinq jours plus courts, s'ils le préfèrent. Et puis, l'entreprise doit rester joignable du lundi au vendredi : il a fallu organiser des roulements pour que les clients aient toujours quelqu'un au bout du fil.",
+              "en": "Not quite. Employees with young children find the days long, because they have to arrange childcare later in the evening. For them we've set up another option: five shorter days, if they prefer. And the company has to be reachable from Monday to Friday: we had to organise rotas so that customers always have someone on the other end of the line."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Conseilleriez-vous cette organisation à d'autres chefs d'entreprise ?",
+              "en": "Would you recommend this arrangement to other business owners?"
+            },
+            {
+              "who": "Karine Aubert",
+              "fr": "Je leur conseillerais surtout de ne pas l'imposer. Chez nous, la décision a été prise après six mois d'essai et un vote de tous les salariés. Ce n'est pas une recette miracle : c'est une organisation qui doit être construite avec ceux qui la vivent.",
+              "en": "Above all I'd advise them not to impose it. Here, the decision was taken after a six-month trial and a vote by all the staff. It isn't a miracle cure: it's an arrangement that has to be built with the people who live it."
+            },
+            {
+              "who": "La journaliste",
+              "fr": "Merci, Karine Aubert.",
+              "en": "Thank you, Karine Aubert."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Pourquoi Karine Aubert a-t-elle choisi la semaine de quatre jours ?",
+              "options": [
+                "Pour réduire les coûts de l'entreprise",
+                "Parce qu'elle avait du mal à recruter",
+                "Parce que ses salariés étaient en grève"
+              ],
+              "answer": "Parce qu'elle avait du mal à recruter"
+            },
+            {
+              "q": "Combien d'heures par semaine les salariés travaillent-ils aujourd'hui ?",
+              "options": [
+                "Vingt-huit heures",
+                "Trente-deux heures",
+                "Trente-cinq heures"
+              ],
+              "answer": "Trente-cinq heures"
+            },
+            {
+              "q": "Qu'a fait l'entreprise contre la fatigue des premières semaines ?",
+              "options": [
+                "Elle a réorganisé les pauses et supprimé des réunions.",
+                "Elle a raccourci les journées de travail.",
+                "Elle a embauché de nouveaux salariés."
+              ],
+              "answer": "Elle a réorganisé les pauses et supprimé des réunions."
+            },
+            {
+              "q": "Quel résultat l'entreprise a-t-elle constaté ?",
+              "options": [
+                "La production a baissé.",
+                "Elle reçoit beaucoup plus de candidatures.",
+                "Les arrêts maladie ont augmenté."
+              ],
+              "answer": "Elle reçoit beaucoup plus de candidatures."
+            },
+            {
+              "q": "Quelle formule est proposée aux parents de jeunes enfants ?",
+              "options": [
+                "Le télétravail le vendredi",
+                "Cinq journées plus courtes",
+                "Une crèche dans l'entreprise"
+              ],
+              "answer": "Cinq journées plus courtes"
+            },
+            {
+              "q": "Quel conseil donne-t-elle aux autres chefs d'entreprise ?",
+              "options": [
+                "Ne pas imposer ce changement, mais le construire avec les salariés",
+                "Commencer par les services les plus fatigants",
+                "Attendre qu'une loi l'impose"
+              ],
+              "answer": "Ne pas imposer ce changement, mais le construire avec les salariés"
+            }
+          ]
+        },
+        {
+          "id": "b2-p1-d3",
+          "kind": "article",
+          "title": "Exercice 3, document 1 : flash d'information",
+          "source": "Written for the course",
+          "intro": "A short regional news item on the radio, played once.",
           "lines": [
             {
               "fr": "Il est huit heures, voici les informations régionales.",
@@ -266,16 +405,22 @@
               "answer": "Une demi-heure le matin et le soir"
             },
             {
-              "kind": "truefalse",
-              "q": "Les véhicules de secours pourront passer.",
-              "answer": true,
-              "line": 2
+              "q": "Qui pourra passer pendant l'interdiction ?",
+              "options": [
+                "Seulement les parents d'élèves",
+                "Les riverains et les véhicules de secours",
+                "Les livreurs des commerçants"
+              ],
+              "answer": "Les riverains et les véhicules de secours"
             },
             {
-              "kind": "truefalse",
-              "q": "C'est la première fois que la ville essaie cette mesure.",
-              "answer": false,
-              "line": 3
+              "q": "Qu'a montré l'essai de l'an dernier devant l'école des Tilleuls ?",
+              "options": [
+                "La plupart des familles voulaient que la mesure devienne définitive.",
+                "Les commerçants ont perdu beaucoup de clients.",
+                "Les parents trouvaient la mesure inutile."
+              ],
+              "answer": "La plupart des familles voulaient que la mesure devienne définitive."
             },
             {
               "q": "Pourquoi certains commerçants sont-ils mécontents ?",
@@ -298,11 +443,11 @@
           ]
         },
         {
-          "id": "b2-p1-d3",
+          "id": "b2-p1-d4",
           "kind": "article",
-          "title": "Document 3 : message radio d'une association",
+          "title": "Exercice 3, document 2 : message radio d'une association",
           "source": "Written for the course",
-          "intro": "A short announcement broadcast on local radio.",
+          "intro": "A short announcement broadcast on local radio, played once.",
           "lines": [
             {
               "fr": "Vous avez un peu de temps libre et vous êtes à l'aise avec un ordinateur ou un smartphone ? L'association Clic Solidaire a besoin de vous !",
@@ -361,10 +506,13 @@
               "answer": "Des bénévoles à l'aise avec le numérique"
             },
             {
-              "kind": "truefalse",
-              "q": "Il faut être un expert en informatique pour devenir bénévole.",
-              "answer": false,
-              "line": 4
+              "q": "Quelles qualités l'association demande-t-elle surtout à ses bénévoles ?",
+              "options": [
+                "Des compétences d'expert en informatique",
+                "De la patience et le sens de l'écoute",
+                "Une expérience de l'enseignement"
+              ],
+              "answer": "De la patience et le sens de l'écoute"
             },
             {
               "q": "Pendant combien de temps faut-il s'engager, au minimum ?",
@@ -376,10 +524,13 @@
               "answer": "Six mois"
             },
             {
-              "kind": "truefalse",
-              "q": "Les bénévoles font les démarches en ligne à la place des personnes âgées.",
-              "answer": false,
-              "line": 6
+              "q": "Quel est le but de cet accompagnement ?",
+              "options": [
+                "Faire les démarches à la place des personnes âgées",
+                "Rendre les personnes âgées autonomes",
+                "Vendre des ordinateurs aux personnes âgées"
+              ],
+              "answer": "Rendre les personnes âgées autonomes"
             },
             {
               "q": "Comment peut-on rejoindre l'association ?",
@@ -391,6 +542,88 @@
               "answer": "En venant à une réunion d'information"
             }
           ]
+        },
+        {
+          "id": "b2-p1-d5",
+          "kind": "article",
+          "title": "Exercice 3, document 3 : annonce culturelle",
+          "source": "Written for the course",
+          "intro": "A short cultural announcement on local radio, played once.",
+          "lines": [
+            {
+              "who": "La voix",
+              "fr": "Ce samedi, le musée des Beaux-Arts de Belcourt participe à la Nuit européenne des musées.",
+              "en": "This Saturday, the Belcourt Museum of Fine Arts is taking part in the European Night of Museums."
+            },
+            {
+              "who": "La voix",
+              "fr": "De dix-neuf heures à minuit, l'entrée sera gratuite pour tous, et les réserves, habituellement fermées au public, ouvriront exceptionnellement leurs portes.",
+              "en": "From 7 pm to midnight, entry will be free for everyone, and the storerooms, usually closed to the public, will open their doors for once."
+            },
+            {
+              "who": "La voix",
+              "fr": "Au programme : des visites guidées toutes les demi-heures, un concert de jazz dans la cour intérieure et, pour les plus jeunes, un jeu de piste à travers les collections.",
+              "en": "On the programme: guided tours every half hour, a jazz concert in the inner courtyard and, for younger visitors, a treasure hunt through the collections."
+            },
+            {
+              "who": "La voix",
+              "fr": "Des élèves de trois collèges de la ville présenteront aussi les œuvres qu'ils ont étudiées cette année : le temps d'une soirée, ce sont eux qui joueront les guides.",
+              "en": "Pupils from three of the town's secondary schools will also present the works they have studied this year: for one evening, they will be the guides."
+            },
+            {
+              "who": "La voix",
+              "fr": "Attention : les visites des réserves sont limitées à vingt personnes. Il est conseillé de s'inscrire à l'accueil du musée dès dix-neuf heures.",
+              "en": "Please note: storeroom tours are limited to twenty people. You are advised to sign up at the museum's reception desk from 7 pm."
+            },
+            {
+              "who": "La voix",
+              "fr": "Et pour rentrer, les bus de la ligne 3 circuleront jusqu'à une heure du matin.",
+              "en": "And to get home, line 3 buses will run until 1 am."
+            },
+            {
+              "who": "La voix",
+              "fr": "La Nuit des musées à Belcourt : l'art n'attend pas le jour !",
+              "en": "Museum Night in Belcourt: art doesn't wait for daylight!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Jusqu'à quelle heure le musée sera-t-il ouvert ?",
+              "options": [
+                "Vingt-deux heures",
+                "Minuit",
+                "Une heure du matin"
+              ],
+              "answer": "Minuit"
+            },
+            {
+              "q": "Que feront les collégiens pendant la soirée ?",
+              "options": [
+                "Ils donneront un concert de jazz.",
+                "Ils présenteront des œuvres qu'ils ont étudiées.",
+                "Ils organiseront un jeu de piste."
+              ],
+              "answer": "Ils présenteront des œuvres qu'ils ont étudiées."
+            },
+            {
+              "q": "Que conseille-t-on aux personnes qui veulent visiter les réserves ?",
+              "options": [
+                "De réserver sur internet",
+                "De s'inscrire à l'accueil dès l'ouverture",
+                "D'arriver après minuit"
+              ],
+              "answer": "De s'inscrire à l'accueil dès l'ouverture"
+            },
+            {
+              "q": "Pourquoi parle-t-on de la ligne 3 ?",
+              "options": [
+                "Elle circulera plus tard que d'habitude.",
+                "Elle sera déviée ce soir-là.",
+                "Elle ne circulera pas ce soir-là."
+              ],
+              "answer": "Elle circulera plus tard que d'habitude."
+            }
+          ]
         }
       ]
     },
@@ -400,12 +633,12 @@
       "title": "Compréhension des écrits",
       "minutes": 60,
       "maxScore": 25,
-      "intro": "One hour. Read two texts: an informative article and an opinion piece. Answer in French; for true-or-false questions, point to the line of the text that proves your answer.",
+      "intro": "One hour, in three exercises as in the real exam: an informative article, an opinion piece, then three short opinions from a forum, each to be matched with the person who holds it. Every question is multiple choice.",
       "documents": [
         {
           "id": "b2-p2-d1",
           "kind": "article",
-          "title": "Friperies et applis : la seconde main s'installe dans nos armoires",
+          "title": "Exercice 1 : Friperies et applis : la seconde main s'installe dans nos armoires",
           "source": "Written for the course",
           "intro": "An informative article from a regional newspaper.",
           "lines": [
@@ -461,10 +694,13 @@
               "answer": "Le succès croissant des vêtements d'occasion"
             },
             {
-              "kind": "truefalse",
-              "q": "Il y a quinze ans, acheter des vêtements d'occasion était bien vu.",
-              "answer": false,
-              "line": 0
+              "q": "Comment voyait-on l'achat de vêtements d'occasion il y a quinze ans ?",
+              "options": [
+                "C'était un peu honteux.",
+                "C'était à la mode chez les jeunes.",
+                "C'était réservé aux collectionneurs."
+              ],
+              "answer": "C'était un peu honteux."
             },
             {
               "q": "Selon Inès Garnier, qu'est-ce qui attire tous ses clients, quel que soit leur âge ?",
@@ -476,10 +712,13 @@
               "answer": "Le plaisir de trouver une pièce unique"
             },
             {
-              "kind": "truefalse",
-              "q": "Sur les applications de vente entre particuliers, la plateforme touche une commission.",
-              "answer": true,
-              "line": 2
+              "q": "Sur les applications de vente entre particuliers, comment la plateforme gagne-t-elle de l'argent ?",
+              "options": [
+                "Elle prélève une commission sur les ventes.",
+                "Elle fait payer un abonnement aux vendeurs.",
+                "Elle revend elle-même les vêtements."
+              ],
+              "answer": "Elle prélève une commission sur les ventes."
             },
             {
               "q": "D'après l'article, quelle est la première motivation des acheteurs ?",
@@ -500,10 +739,13 @@
               "answer": "Pour soigner leur image et faire revenir les clients"
             },
             {
-              "kind": "truefalse",
-              "q": "Selon Hélène Morvan, acheter d'occasion fait toujours sortir de la consommation rapide.",
-              "answer": false,
-              "line": 7
+              "q": "Que craint Hélène Morvan ?",
+              "options": [
+                "Que la seconde main encourage à acheter davantage",
+                "Que les friperies disparaissent",
+                "Que les vêtements d'occasion soient de mauvaise qualité"
+              ],
+              "answer": "Que la seconde main encourage à acheter davantage"
             },
             {
               "q": "Quel problème rencontrent les associations caritatives ?",
@@ -515,17 +757,20 @@
               "answer": "Elles reçoivent des dons de moins bonne qualité."
             },
             {
-              "kind": "truefalse",
-              "q": "Selon l'article, la mode de la seconde main risque de disparaître rapidement.",
-              "answer": false,
-              "line": 9
+              "q": "Comment l'article voit-il l'avenir de la seconde main ?",
+              "options": [
+                "La tendance semble durable, mais elle doit éviter ses propres excès.",
+                "Elle devrait disparaître d'ici quelques années.",
+                "Elle va remplacer complètement le neuf."
+              ],
+              "answer": "La tendance semble durable, mais elle doit éviter ses propres excès."
             }
           ]
         },
         {
           "id": "b2-p2-d2",
           "kind": "article",
-          "title": "Tribune : apprenons à cuisiner à l'école !",
+          "title": "Exercice 2 : Tribune : apprenons à cuisiner à l'école !",
           "source": "Written for the course",
           "intro": "An opinion piece by a dietitian, published in a national daily.",
           "lines": [
@@ -573,10 +818,13 @@
               "answer": "La cuisine devrait être enseignée à l'école."
             },
             {
-              "kind": "truefalse",
-              "q": "Selon l'auteure, une affiche suffit à changer les habitudes alimentaires.",
-              "answer": false,
-              "line": 1
+              "q": "Selon l'auteure, qu'est-ce qui change vraiment les habitudes alimentaires ?",
+              "options": [
+                "Les affiches de prévention",
+                "Un savoir-faire acquis jeune",
+                "Les publicités de l'industrie alimentaire"
+              ],
+              "answer": "Un savoir-faire acquis jeune"
             },
             {
               "q": "Pourquoi la cuisine est-elle, selon elle, une question de justice sociale ?",
@@ -588,10 +836,13 @@
               "answer": "Toutes les familles ne peuvent pas transmettre ce savoir."
             },
             {
-              "kind": "truefalse",
-              "q": "Selon l'auteure, un plat industriel coûte moins cher qu'un repas préparé avec des produits simples.",
-              "answer": false,
-              "line": 2
+              "q": "Selon l'auteure, que permet aussi de savoir cuisiner ?",
+              "options": [
+                "Faire des économies",
+                "Trouver plus facilement un emploi",
+                "Manger plus vite"
+              ],
+              "answer": "Faire des économies"
             },
             {
               "q": "Quelle objection l'auteure reprend-elle pour la discuter ?",
@@ -612,10 +863,13 @@
               "answer": "La cuisine permet d'apprendre autrement des matières déjà enseignées."
             },
             {
-              "kind": "truefalse",
-              "q": "L'auteure reconnaît que son projet aurait un coût.",
-              "answer": true,
-              "line": 5
+              "q": "Que reconnaît l'auteure à propos de son projet ?",
+              "options": [
+                "Il demande des moyens : des salles, des enseignants formés, du temps.",
+                "Il ne coûterait presque rien.",
+                "Il ne concerne que les collèges."
+              ],
+              "answer": "Il demande des moyens : des salles, des enseignants formés, du temps."
             },
             {
               "q": "Que signifie la dernière phrase de la tribune ?",
@@ -625,6 +879,86 @@
                 "Il faut offrir des livres de cuisine aux enfants."
               ],
               "answer": "Savoir cuisiner rend autonome pour toute la vie."
+            }
+          ]
+        },
+        {
+          "id": "b2-p2-d3",
+          "kind": "dialogue",
+          "title": "Exercice 3 : forum « Faut-il réduire la publicité dans nos rues ? »",
+          "source": "Written for the course",
+          "intro": "Three readers answer a question on a regional newspaper's forum. For each statement, choose the person who holds that opinion.",
+          "lines": [
+            {
+              "who": "Élodie",
+              "fr": "Je suis pour, sans hésiter. Sur le trajet de l'école, mes enfants croisent des dizaines d'affiches qui leur vantent des sodas, des jeux vidéo et des hamburgers. On leur apprend à manger sainement, puis on les bombarde de messages contraires. Une ville n'est pas un catalogue ! Et je ne parle même pas des écrans lumineux qui restent allumés toute la nuit : quel gaspillage d'énergie.",
+              "en": "I'm in favour, no hesitation. On the way to school, my children pass dozens of posters selling them fizzy drinks, video games and burgers. We teach them to eat healthily, then bombard them with the opposite message. A town isn't a catalogue! And I'm not even talking about the lit-up screens that stay on all night: what a waste of energy."
+            },
+            {
+              "who": "Patrick",
+              "fr": "Je tiens un petit magasin de vélos, et pour moi, la question est plus compliquée qu'elle n'en a l'air. Les grandes enseignes ont les moyens de faire de la publicité partout, à la télévision comme sur internet. Les petits commerçants, eux, n'ont souvent que quelques panneaux locaux pour se faire connaître. Interdire toute publicité dans la rue, ce serait d'abord pénaliser les plus petits. Limiter les écrans géants, oui ; supprimer les affiches, non.",
+              "en": "I run a small bike shop, and for me the question is more complicated than it looks. The big chains can afford to advertise everywhere, on television and online. Small shopkeepers often have only a few local boards to make themselves known. Banning all advertising in the street would hurt the smallest first. Limiting giant screens, yes; getting rid of posters, no."
+            },
+            {
+              "who": "Samia",
+              "fr": "On oublie souvent que la publicité finance une partie des équipements de la ville : les abris de bus, certains vélos en libre-service, l'entretien du mobilier urbain. Si on la supprime, qui paiera ? Les habitants, par leurs impôts. Cela dit, on pourrait laisser davantage de place aux informations utiles : les événements culturels, les associations, les campagnes de santé.",
+              "en": "People often forget that advertising pays for some of the town's facilities: bus shelters, some bike-share bikes, the upkeep of street furniture. If we get rid of it, who will pay? Residents, through their taxes. That said, we could leave more room for useful information: cultural events, associations, health campaigns."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Qui pense que la publicité contredit l'éducation donnée aux enfants ?",
+              "options": [
+                "Élodie",
+                "Patrick",
+                "Samia"
+              ],
+              "answer": "Élodie"
+            },
+            {
+              "q": "Qui craint qu'une interdiction pénalise les petits commerces ?",
+              "options": [
+                "Élodie",
+                "Patrick",
+                "Samia"
+              ],
+              "answer": "Patrick"
+            },
+            {
+              "q": "Qui rappelle que la publicité rapporte de l'argent à la ville ?",
+              "options": [
+                "Élodie",
+                "Patrick",
+                "Samia"
+              ],
+              "answer": "Samia"
+            },
+            {
+              "q": "Qui dénonce le gaspillage d'énergie ?",
+              "options": [
+                "Élodie",
+                "Patrick",
+                "Samia"
+              ],
+              "answer": "Élodie"
+            },
+            {
+              "q": "Qui propose de faire plus de place aux messages d'intérêt général ?",
+              "options": [
+                "Élodie",
+                "Patrick",
+                "Samia"
+              ],
+              "answer": "Samia"
+            },
+            {
+              "q": "Qui fait une différence entre les écrans géants et les affiches ?",
+              "options": [
+                "Élodie",
+                "Patrick",
+                "Samia"
+              ],
+              "answer": "Patrick"
             }
           ]
         }

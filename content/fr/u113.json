@@ -593,7 +593,7 @@
               "en": "The region granted the festival a subsidy of ten thousand euros."
             },
             {
-              "fr": "Le conseil a différé sa décision au mois prochain.",
+              "fr": "Le conseil a différé sa décision jusqu'au mois prochain.",
               "en": "The council has postponed its decision until next month."
             },
             {
@@ -794,8 +794,8 @@
         },
         {
           "id": "u113-l2-s10",
-          "fr": "La commune a alloué un budget de cinq mille euros au jardin partagé.",
-          "en": "The town allocated a budget of five thousand euros to the community garden.",
+          "fr": "La commune a alloué un budget de six mille euros au jardin partagé.",
+          "en": "The town allocated a budget of six thousand euros to the community garden.",
           "note": "u113-l2-n3"
         },
         {
@@ -997,8 +997,8 @@
               "en": "I am pleased to inform you that the town council, meeting on 28 March, unanimously approved your grant application."
             },
             {
-              "fr": "Une somme de trois mille euros sera allouée à votre association pour l'achat de matériel et l'installation d'un récupérateur d'eau de pluie.",
-              "en": "A sum of three thousand euros will be allocated to your association for the purchase of equipment and the installation of a rainwater butt."
+              "fr": "Une somme de six mille euros sera allouée à votre association pour l'achat de matériel et l'installation d'un récupérateur d'eau de pluie.",
+              "en": "A sum of six thousand euros will be allocated to your association for the purchase of equipment and the installation of a rainwater butt."
             },
             {
               "fr": "Cette aide vous sera versée en deux fois ; le second versement est différé jusqu'à la remise d'un bilan d'activité, que je vous saurais gré de nous adresser avant le 31 décembre.",
@@ -1037,11 +1037,11 @@
             {
               "q": "Quelle somme l'association recevra-t-elle ?",
               "options": [
-                "Trois mille euros",
-                "Trente mille euros",
+                "Six mille euros",
+                "Soixante mille euros",
                 "Rien avant décembre"
               ],
-              "answer": "Trois mille euros"
+              "answer": "Six mille euros"
             },
             {
               "q": "Quand le second versement sera-t-il effectué ?",
@@ -2622,11 +2622,11 @@
             {
               "q": "Qui Léa soupçonne-t-elle d'être le voleur ?",
               "options": [
-                "Son propre chat, Minou",
+                "Minou, le chat qu'elle nourrit",
                 "Hugo",
                 "Le chat du poissonnier"
               ],
-              "answer": "Son propre chat, Minou"
+              "answer": "Minou, le chat qu'elle nourrit"
             },
             {
               "q": "Pourquoi le soupçonne-t-elle ?",

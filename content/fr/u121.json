@@ -22,11 +22,11 @@
           "examples": [
             {
               "fr": "L'éditorial engage la ligne du journal, alors que la tribune n'engage que son auteur.",
-              "en": "The editorial commits the paper's line, whereas an op-ed commits only its author."
+              "en": "The editorial speaks for the paper's line, whereas an op-ed speaks only for its author."
             },
             {
               "fr": "Dans sa chronique, l'économiste se livre à une véritable philippique contre les promesses électorales non chiffrées.",
-              "en": "In this column, the economist launches into a real tirade against uncosted election promises."
+              "en": "In their column, the economist launches into a real tirade against uncosted election promises."
             },
             {
               "fr": "Le journal a conquis un nouveau lectorat grâce à ses éditoriaux sans fard.",
@@ -216,13 +216,13 @@
         {
           "id": "u121-l1-s1",
           "fr": "L'éditorial engage la ligne du journal, alors que la tribune n'engage que son auteur.",
-          "en": "The editorial commits the paper's line, whereas an op-ed commits only its author.",
+          "en": "The editorial speaks for the paper's line, whereas an op-ed speaks only for its author.",
           "note": "u121-l1-n1"
         },
         {
           "id": "u121-l1-s2",
           "fr": "Dans sa chronique, l'économiste se livre à une véritable philippique contre les promesses électorales non chiffrées.",
-          "en": "In this column, the economist launches into a real tirade against uncosted election promises.",
+          "en": "In their column, the economist launches into a real tirade against uncosted election promises.",
           "note": "u121-l1-n1"
         },
         {
@@ -761,7 +761,7 @@
           "answer": "ricochet",
           "options": [
             "ricochet",
-            "ricochets",
+            "ricoché",
             "ricocher"
           ],
           "why": "u121-l2-n2"
@@ -1178,7 +1178,7 @@
           "answer": "À",
           "options": [
             "À",
-            "Au",
+            "Par",
             "En"
           ],
           "why": "u121-l3-n2"
@@ -1540,8 +1540,8 @@
         },
         {
           "id": "u121-l4-g2",
-          "prompt": "Le gouvernement table ___ une croissance de 1 % l'an prochain.",
-          "en": "The government is counting on 1% growth next year.",
+          "prompt": "Le gouvernement table ___ une croissance de 1 pour cent l'an prochain.",
+          "en": "The government is counting on growth of 1 per cent next year.",
           "answer": "sur",
           "options": [
             "sur",
@@ -1980,7 +1980,7 @@
           "answer": "oublier",
           "options": [
             "oublier",
-            "oublié",
+            "oublions",
             "oublie"
           ],
           "why": "u121-l5-n2"

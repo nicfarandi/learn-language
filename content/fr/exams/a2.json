@@ -208,7 +208,7 @@
             { "q": "Pour avoir une serviette…", "options": ["on la loue 2 € à l'accueil", "elle est gratuite", "on l'achète au supermarché"], "answer": "on la loue 2 € à l'accueil" },
             { "q": "Le jour du départ, on libère la chambre…", "options": ["avant 10 h", "avant 18 h", "avant 22 h"], "answer": "avant 10 h" },
             { "kind": "truefalse", "q": "On peut faire la cuisine à minuit.", "answer": false, "line": 6 },
-            { "q": "Après le départ, on peut laisser ses bagages à l'accueil…", "options": ["jusqu'à 10 h", "jusqu'à 18 h", "toute la nuit"], "answer": "jusqu'à 18 h" }
+            { "q": "Le jour du départ, on peut laisser ses bagages à l'accueil…", "options": ["jusqu'à 10 h", "jusqu'à 18 h", "toute la nuit"], "answer": "jusqu'à 18 h" }
           ]
         },
         {
@@ -249,7 +249,7 @@
       "title": "Production écrite",
       "minutes": 45,
       "maxScore": 25,
-      "intro": "Two tasks, 60 to 80 words each. In the first you tell a story about something that happened to you; in the second you answer a message.",
+      "intro": "Two tasks. The real exam asks for at least 60 words each; aim for 60 to 80. In the first you tell a story about something that happened to you; in the second you answer a message.",
       "tasks": [
         {
           "id": "a2-p3-t1",

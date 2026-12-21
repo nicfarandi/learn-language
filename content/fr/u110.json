@@ -475,8 +475,8 @@
           "body": "Les romans et les nouvelles du XIXe siècle décrivent volontiers la vie **mondaine** : le **carton d'invitation**, la **robe de bal**, les **lustres** de l'**hôtel particulier**, les **valses** et le **cotillon**, une danse à figures qui terminait souvent le bal. Une héroïne y **fait sensation**, **grisée** par les regards ; au **petit matin**, il faut quitter le **vestiaire** et retrouver la réalité. Ces scènes opposent souvent l'éclat d'une nuit à la médiocrité du quotidien.",
           "examples": [
             {
-              "fr": "Un matin, le commis rapporta un carton d'invitation pour une soirée au ministère.",
-              "en": "One morning the clerk brought home an invitation card for a party at the ministry."
+              "fr": "Un soir, le commis rapporta un carton d'invitation pour une soirée au ministère.",
+              "en": "One evening the clerk brought home an invitation card for a party at the ministry."
             },
             {
               "fr": "Sous les lustres de l'hôtel particulier, le beau monde valsait jusqu'au petit matin.",
@@ -665,8 +665,8 @@
         },
         {
           "id": "u110-l2-s7",
-          "fr": "Un matin, le commis rapporta un carton d'invitation pour une soirée au ministère.",
-          "en": "One morning the clerk brought home an invitation card for a party at the ministry.",
+          "fr": "Un soir, le commis rapporta un carton d'invitation pour une soirée au ministère.",
+          "en": "One evening the clerk brought home an invitation card for a party at the ministry.",
           "note": "u110-l2-n3"
         },
         {
@@ -1099,7 +1099,7 @@
           "answer": "eusse",
           "options": [
             "eusse",
-            "eus",
+            "eusses",
             "eût"
           ],
           "why": "u110-l3-n1"
@@ -1492,7 +1492,7 @@
           "answer": "avait",
           "options": [
             "avait",
-            "eut",
+            "était",
             "a eu"
           ],
           "why": "u110-l4-n1"
@@ -2207,7 +2207,7 @@
         "prompt": "Critique (300 à 350 mots). Pour sa rubrique « Relire les classiques », L'Écho de Vallonsec vous demande la critique d'une nouvelle du XIXe siècle : La Parure, de Maupassant. Présentez l'œuvre sans en dévoiler la chute dès le début, analysez ce qui fait sa force (construction, temps du récit, ironie) et dites aux lecteurs d'aujourd'hui pourquoi elle mérite d'être relue.",
         "minWords": 300,
         "maxWords": 350,
-        "model": "Relire La Parure : dix ans de misère pour une soirée\n\nIl est des textes que l'on croit connaître parce qu'on les a lus au collège. La Parure, publiée par Maupassant en 1884, est de ceux-là. On se souvient vaguement d'un collier perdu et d'une fin surprenante ; on a oublié la cruauté avec laquelle le nouvelliste construit son piège.\n\nL'intrigue tient en quelques lignes. Mathilde Loisel, jolie et mal mariée à un modeste commis de ministère, souffre de sa condition. Invitée à un bal, elle emprunte une rivière de diamants à une amie riche, brille toute la soirée… puis s'aperçoit qu'elle a perdu le bijou. Pour le remplacer, le couple s'endette et s'enfonce, dix années durant, dans les privations.\n\nTout l'art de Maupassant tient dans le rythme du récit. Le bal, sommet de la vie de Mathilde, occupe à peine quelques phrases, tandis que les longues années de besogne sont résumées par une ellipse saisissante : on retrouve l'héroïne vieillie, les mains rouges, méconnaissable. Le récit adopte presque toujours son point de vue ; par le discours indirect libre, nous partageons ses rêves de luxe et ses frustrations, sans que l'auteur ait besoin de la juger.\n\nC'est pourtant l'ironie qui fait de cette nouvelle un chef-d'œuvre. Chaque détail prépare la chute sans la trahir, si bien que la dernière réplique, à laquelle on ne s'attendait pas, oblige à relire toute l'histoire autrement. L'ironie du sort se double alors d'une ironie dramatique : ce que les personnages ignoraient, le lecteur le découvre trop tard, avec eux.\n\nFaut-il y voir une simple leçon contre la vanité ? Ce serait réduire le texte. Mathilde est punie moins pour son orgueil que pour sa probité : elle a payé une dette qu'elle n'aurait jamais dû contracter, parce qu'elle n'a pas osé avouer sa faute. À l'heure où l'on se ruine parfois pour paraître, cette méprise n'a rien perdu de son actualité.\n\nEn une dizaine de pages, Maupassant offre une leçon de construction que bien des romanciers pourraient lui envier. Relisez-la : vous ne la lirez plus jamais de la même façon.",
+        "model": "Relire La Parure : dix ans de misère pour une soirée\n\nIl est des textes que l'on croit connaître parce qu'on les a lus au collège. La Parure, publiée par Maupassant en 1884, est de ceux-là. On se souvient vaguement d'un collier perdu et d'une fin surprenante ; on a oublié la cruauté avec laquelle le nouvelliste construit son piège.\n\nL'intrigue tient en quelques lignes. Mathilde Loisel, jolie et mal mariée à un modeste commis de ministère, souffre de sa condition. Invitée à un bal, elle emprunte une rivière de diamants à une amie riche, brille toute la soirée… puis s'aperçoit qu'elle a perdu le bijou. Pour le remplacer, le couple s'endette et s'enfonce, dix années durant, dans les privations.\n\nTout l'art de Maupassant tient dans le rythme du récit. Le bal, sommet de la vie de Mathilde, occupe à peine quelques phrases, tandis que les longues années de besogne sont résumées par une ellipse saisissante : on retrouve l'héroïne vieillie, les mains rouges, méconnaissable. Le récit adopte presque toujours son point de vue ; par le discours indirect libre, nous partageons ses rêves de luxe et ses frustrations, sans que l'auteur ait besoin de la juger.\n\nC'est pourtant l'ironie qui fait de cette nouvelle un chef-d'œuvre. Chaque détail prépare la chute sans la trahir, si bien que la dernière réplique, à laquelle on ne s'attendait pas, oblige à relire toute l'histoire autrement. Le lecteur, comme Mathilde, découvre trop tard ce qui était vrai depuis le début : il a été pris au même piège qu'elle.\n\nFaut-il y voir une simple leçon contre la vanité ? Ce serait réduire le texte. Mathilde est punie moins pour son orgueil que pour sa probité : elle a payé une dette qu'elle n'aurait jamais dû contracter, parce qu'elle n'a pas osé avouer sa faute. À l'heure où l'on se ruine parfois pour paraître, cette méprise n'a rien perdu de son actualité.\n\nEn une dizaine de pages, Maupassant offre une leçon de construction que bien des romanciers pourraient lui envier. Relisez-la : vous ne la lirez plus jamais de la même façon.",
         "checklist": [
           "J'ai respecté le genre de la critique : présentation de l'œuvre, analyse, jugement argumenté.",
           "J'ai adapté mon texte aux lecteurs du journal (titre accrocheur, pas de chute dévoilée).",

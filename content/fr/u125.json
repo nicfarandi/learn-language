@@ -37,15 +37,15 @@
         {
           "id": "u125-l1-n2",
           "title": "D'où viennent-ils ?",
-          "body": "Certains proverbes ont un auteur ou une histoire. *À cœur vaillant rien d'impossible* était la devise de Jacques Cœur, le grand argentier de Charles VII, qui jouait sur son nom. *Qui s'y frotte s'y pique* accompagne le chardon, emblème de Nancy. *La fortune sourit aux audacieux* traduit un vers de Virgile. *Qui veut voyager loin ménage sa monture* se lit chez Racine, dans *Les Plaideurs* (1668). Ensemble, ces formules forment ce qu'on appelle, avec un brin d'ironie, la **sagesse des nations**.",
+          "body": "Certains proverbes ont un auteur ou une histoire. *À cœur vaillant rien d'impossible* était la devise de Jacques Cœur, le grand argentier de Charles VII, qui jouait sur son nom. *Qui s'y frotte s'y pique* rend librement la devise latine de Nancy (*Non inultus premor*), qui accompagne son emblème, le chardon. *La fortune sourit aux audacieux* traduit un vers de Virgile. *Qui veut voyager loin ménage sa monture* se lit chez Racine, dans *Les Plaideurs* (1668). Ensemble, ces formules forment ce qu'on appelle, avec un brin d'ironie, la **sagesse des nations**.",
           "examples": [
             {
               "fr": "À cœur vaillant rien d'impossible : c'était la devise de Jacques Cœur.",
               "en": "Nothing is impossible to a valiant heart: that was Jacques Cœur's motto."
             },
             {
-              "fr": "Qui s'y frotte s'y pique : la devise de Nancy accompagne un chardon.",
-              "en": "Touch me and you'll get stung: Nancy's motto goes with a thistle."
+              "fr": "Qui s'y frotte s'y pique : c'est ainsi qu'on traduit la devise de Nancy, sous son chardon.",
+              "en": "Touch me and you'll get stung: that's how Nancy's motto, under its thistle, is usually rendered."
             },
             {
               "fr": "La fortune sourit aux audacieux, disait déjà Virgile.",
@@ -328,7 +328,7 @@
           "options": [
             "aux",
             "les",
-            "des"
+            "à"
           ],
           "why": "u125-l1-n2"
         },
@@ -351,7 +351,7 @@
           "answer": "de",
           "options": [
             "de",
-            "des",
+            "à",
             "aux"
           ],
           "why": "u125-l1-n3"
@@ -826,7 +826,7 @@
         {
           "id": "u125-l3-n2",
           "title": "Allusions à l'histoire de France",
-          "body": "L'histoire nationale a laissé ses formules. *Souviens-toi du vase de Soissons !* rappelle la vengeance de Clovis, en 486. Après la défaite de Pavie, en 1525, François Ier aurait écrit : *Tout est perdu, fors l'honneur* (fors = sauf). *Paris vaut bien une messe*, qu'on prête à Henri IV lorsqu'il se convertit au catholicisme en 1593, sert à justifier un compromis. Un **coup de Jarnac**, d'après un duel de 1547, est un coup inattendu et décisif ; une **Bérézina**, d'après la retraite de Russie en 1812, une déroute.",
+          "body": "L'histoire nationale a laissé ses formules. *Souviens-toi du vase de Soissons !* rappelle le vase brisé par un soldat en 486, et la vengeance de Clovis l'année suivante. Après la défaite de Pavie, en 1525, François Ier aurait écrit : *Tout est perdu, fors l'honneur* (fors = sauf). *Paris vaut bien une messe*, qu'on prête à Henri IV lorsqu'il se convertit au catholicisme en 1593, sert à justifier un compromis. Un **coup de Jarnac**, d'après un duel de 1547, est un coup inattendu et décisif ; une **Bérézina**, d'après la retraite de Russie en 1812, une déroute.",
           "examples": [
             {
               "fr": "Souviens-toi du vase de Soissons !",
@@ -936,7 +936,7 @@
         {
           "id": "u125-l3-w15",
           "fr": "le vase de Soissons",
-          "en": "the vase of Soissons (Clovis's revenge, 486)"
+          "en": "the vase of Soissons (Clovis's revenge, 486-487)"
         },
         {
           "id": "u125-l3-w16",
@@ -1970,7 +1970,7 @@
           "id": "u125-l5-r1",
           "kind": "poem",
           "title": "Mignonne, allons voir si la rose",
-          "source": "Pierre de Ronsard, 1553 (Odes, \"À Cassandre\"), modern spelling",
+          "source": "Pierre de Ronsard, 1553 (\"Ode à Cassandre\"), modern spelling",
           "intro": "One of the best-known poems of the French Renaissance, published when Ronsard was not yet thirty. The poet invites a young woman to go and look at a rose. The English is a plain line-by-line translation.",
           "lines": [
             {
@@ -2010,7 +2010,7 @@
               "en": "Sweetheart, she has upon the ground,"
             },
             {
-              "fr": "Las ! las ses beautés laissé choir !",
+              "fr": "Las ! las ! ses beautés laissé choir !",
               "en": "Alas! alas! let her beauties fall!"
             },
             {
