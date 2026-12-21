@@ -1716,6 +1716,81 @@
               "answer": "They will be deleted"
             }
           ]
+        },
+        {
+          "id": "u52-l5-r2",
+          "kind": "letter",
+          "title": "Pass it on: new bin days",
+          "source": "Written for the course",
+          "intro": "Your new neighbour, Daniel, has just moved to Vallonsec from Dublin and doesn't read French yet. This notice from the town hall has arrived in every letterbox, and he asks you what it says.",
+          "lines": [
+            {
+              "fr": "Mairie de Vallonsec : avis aux habitants",
+              "en": "Vallonsec Town Hall: notice to residents"
+            },
+            {
+              "fr": "Nouveaux jours de collecte des déchets",
+              "en": "New rubbish collection days"
+            },
+            {
+              "fr": "À partir du lundi 3 mars, les jours de collecte changent dans tout le centre-ville.",
+              "en": "From Monday 3 March, collection days are changing across the whole town centre."
+            },
+            {
+              "fr": "La poubelle jaune (emballages et papier) sera ramassée le mardi matin, et non plus le jeudi.",
+              "en": "The yellow bin (packaging and paper) will be collected on Tuesday mornings, no longer on Thursdays."
+            },
+            {
+              "fr": "Les ordures ménagères seront toujours ramassées le vendredi matin.",
+              "en": "General household waste will still be collected on Friday mornings."
+            },
+            {
+              "fr": "Merci de sortir vos poubelles la veille au soir, après 19 heures, et de les rentrer avant midi.",
+              "en": "Please put your bins out the evening before, after 7 p.m., and bring them back in before noon."
+            },
+            {
+              "fr": "Attention : le verre ne va jamais dans la poubelle jaune. Déposez-le dans les conteneurs du parking de la gare.",
+              "en": "Note: glass never goes in the yellow bin. Take it to the containers in the station car park."
+            },
+            {
+              "fr": "Vous voulez faire du compost ? La mairie offre un composteur à chaque foyer. Venez le chercher à l'accueil, avec un justificatif de domicile.",
+              "en": "Would you like to make compost? The town hall is giving a compost bin to every household. Come and collect it at reception, with proof of address."
+            },
+            {
+              "fr": "Toutes les informations sont aussi sur le site internet de la ville.",
+              "en": "All the information is also on the town's website."
+            }
+          ],
+          "questions": [
+            {
+              "q": "From 3 March, when should Daniel put out his yellow bin?",
+              "options": [
+                "On Monday evening, after 7 p.m.",
+                "On Wednesday evening, after 7 p.m.",
+                "On Tuesday, before noon",
+                "On Thursday morning"
+              ],
+              "answer": "On Monday evening, after 7 p.m."
+            },
+            {
+              "q": "What should he do with his empty glass bottles?",
+              "options": [
+                "Take them to the containers in the station car park",
+                "Put them in the yellow bin",
+                "Put them out with the household waste on Friday"
+              ],
+              "answer": "Take them to the containers in the station car park"
+            },
+            {
+              "q": "How can he get a compost bin?",
+              "options": [
+                "Collect one free at the town hall, with proof of address",
+                "Buy one on the town's website",
+                "Wait for the town hall to deliver one in March"
+              ],
+              "answer": "Collect one free at the town hall, with proof of address"
+            }
+          ]
         }
       ],
       "writing": {

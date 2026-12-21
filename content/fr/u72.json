@@ -1943,6 +1943,97 @@
               "line": 18
             }
           ]
+        },
+        {
+          "id": "u72-l5-r3",
+          "kind": "letter",
+          "title": "Pass it on: heat and drought",
+          "source": "Written for the course",
+          "intro": "Peter and Ann, a retired English couple, have just bought a house in Vallonsec with a vegetable garden and a small pool. This leaflet from the town hall is in their letterbox, and they ask you what it says.",
+          "lines": [
+            {
+              "fr": "Mairie de Vallonsec : canicule et sécheresse, les mesures en vigueur",
+              "en": "Vallonsec Town Hall: heatwave and drought, the rules in force"
+            },
+            {
+              "fr": "Météo-France annonce une vague de chaleur jusqu'à dimanche au moins, avec plus de 38 degrés l'après-midi.",
+              "en": "Météo-France forecasts a heatwave until at least Sunday, with temperatures above 38 degrees in the afternoon."
+            },
+            {
+              "fr": "Comme l'été dernier, le débit de la Vallonne est très bas, et le préfet a placé le département en alerte renforcée sécheresse.",
+              "en": "As last summer, the Vallonne is running very low, and the prefect has put the département on a heightened drought alert."
+            },
+            {
+              "fr": "Jusqu'au 30 septembre, sauf nouvel arrêté, les règles suivantes s'appliquent à tous les habitants.",
+              "en": "Until 30 September, unless a new order is issued, the following rules apply to all residents."
+            },
+            {
+              "fr": "L'arrosage des pelouses est interdit. Les potagers ne peuvent être arrosés qu'entre 20 heures et 8 heures.",
+              "en": "Watering lawns is banned. Vegetable gardens may only be watered between 8 p.m. and 8 a.m."
+            },
+            {
+              "fr": "Il est également interdit de laver sa voiture chez soi et de remplir sa piscine.",
+              "en": "It is also forbidden to wash your car at home or to fill your swimming pool."
+            },
+            {
+              "fr": "Le non-respect de ces règles est passible d'une amende.",
+              "en": "Breaking these rules can lead to a fine."
+            },
+            {
+              "fr": "Pendant la canicule, la salle climatisée de la mairie est ouverte à tous, tous les jours, de 10 heures à 19 heures.",
+              "en": "During the heatwave, the air-conditioned room at the town hall is open to everyone, every day, from 10 a.m. to 7 p.m."
+            },
+            {
+              "fr": "Vous avez plus de 65 ans ou vous vivez seul ? Inscrivez-vous sur le registre de la mairie : pendant les fortes chaleurs, nos services prendront régulièrement de vos nouvelles par téléphone.",
+              "en": "Are you over 65 or living alone? Put your name on the town hall's register: during very hot spells, our staff will phone you regularly to see how you are."
+            },
+            {
+              "fr": "Quelques conseils : buvez souvent, même sans avoir soif, fermez vos volets dans la journée et évitez de sortir entre 12 heures et 16 heures.",
+              "en": "A few tips: drink often, even if you're not thirsty, keep your shutters closed during the day and avoid going out between noon and 4 p.m."
+            },
+            {
+              "fr": "Et pensez à vos voisins âgés ou isolés : un simple coup de fil peut tout changer.",
+              "en": "And think of your elderly or isolated neighbours: a simple phone call can make all the difference."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Peter peut-il arroser son potager ?",
+              "options": [
+                "Oui, mais seulement entre 20 heures et 8 heures",
+                "Non, tout arrosage est interdit jusqu'au 30 septembre",
+                "Oui, l'après-midi, quand il fait le plus chaud"
+              ],
+              "answer": "Oui, mais seulement entre 20 heures et 8 heures"
+            },
+            {
+              "q": "Que leur dites-vous à propos de leur piscine ?",
+              "options": [
+                "Ils n'ont pas le droit de la remplir pour le moment",
+                "Ils peuvent la remplir la nuit",
+                "Ils doivent la vider avant dimanche"
+              ],
+              "answer": "Ils n'ont pas le droit de la remplir pour le moment"
+            },
+            {
+              "q": "Pourquoi ont-ils intérêt à s'inscrire sur le registre de la mairie ?",
+              "options": [
+                "Pour que la mairie prenne de leurs nouvelles pendant les fortes chaleurs",
+                "Pour avoir le droit d'arroser leur pelouse",
+                "Pour réserver une place dans la salle climatisée"
+              ],
+              "answer": "Pour que la mairie prenne de leurs nouvelles pendant les fortes chaleurs"
+            },
+            {
+              "q": "Que risquent-ils s'ils ne respectent pas ces règles ?",
+              "options": [
+                "Une amende",
+                "Une coupure d'eau",
+                "Rien : ce ne sont que des conseils"
+              ],
+              "answer": "Une amende"
+            }
+          ]
         }
       ],
       "writing": {

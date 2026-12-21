@@ -1955,6 +1955,88 @@
               "answer": "Sing on the roof"
             }
           ]
+        },
+        {
+          "id": "u40-l5-r2",
+          "kind": "letter",
+          "title": "Pass it on: Saturday's hike",
+          "source": "Written for the course",
+          "intro": "Hugo has organised a hike in the mountains, and his English friend Sam is coming too. The guide has emailed everyone in French. Sam can't read it, so he asks you what he needs to know.",
+          "lines": [
+            {
+              "fr": "Objet : Randonnée de samedi",
+              "en": "Subject: Saturday's hike"
+            },
+            {
+              "fr": "Bonjour à tous,",
+              "en": "Hello everyone,"
+            },
+            {
+              "fr": "Voici quelques informations pour notre randonnée de samedi.",
+              "en": "Here is some information about our hike on Saturday."
+            },
+            {
+              "fr": "Nous partirons à 7 heures, devant la mairie de Vallonsec. La marche durera environ six heures, avec une pause pique-nique au bord du lac.",
+              "en": "We will set off at 7 o'clock, outside Vallonsec town hall. The walk will take about six hours, with a picnic break by the lake."
+            },
+            {
+              "fr": "S'il pleuvait samedi, nous partirions dimanche, à la même heure.",
+              "en": "If it rained on Saturday, we would set off on Sunday, at the same time."
+            },
+            {
+              "fr": "À votre place, je mettrais de bonnes chaussures de marche et je prendrais deux litres d'eau.",
+              "en": "If I were you, I would wear good walking boots and take two litres of water."
+            },
+            {
+              "fr": "Même en été, il fait froid au sommet : un pull chaud serait utile.",
+              "en": "Even in summer, it's cold at the top: a warm jumper would be useful."
+            },
+            {
+              "fr": "Pourriez-vous me répondre avant jeudi soir ? J'aimerais savoir combien nous serons.",
+              "en": "Could you reply to me before Thursday evening? I'd like to know how many of us there will be."
+            },
+            {
+              "fr": "Si vous avez des questions, n'hésitez pas à m'écrire.",
+              "en": "If you have any questions, don't hesitate to write to me."
+            },
+            {
+              "fr": "À samedi !",
+              "en": "See you on Saturday!"
+            },
+            {
+              "fr": "Julien, votre guide",
+              "en": "Julien, your guide"
+            }
+          ],
+          "questions": [
+            {
+              "q": "When and where should Sam meet the group?",
+              "options": [
+                "At 7 a.m. outside the town hall",
+                "At 7 a.m. by the lake",
+                "On Sunday at 6 a.m. outside the town hall"
+              ],
+              "answer": "At 7 a.m. outside the town hall"
+            },
+            {
+              "q": "What should you tell Sam if the weather is bad on Saturday?",
+              "options": [
+                "The hike moves to Sunday, at the same time",
+                "The hike is cancelled",
+                "They will only walk as far as the lake"
+              ],
+              "answer": "The hike moves to Sunday, at the same time"
+            },
+            {
+              "q": "What does the guide want everyone to do before Thursday evening?",
+              "options": [
+                "Reply, so he knows how many people are coming",
+                "Buy new walking boots",
+                "Pay for the picnic"
+              ],
+              "answer": "Reply, so he knows how many people are coming"
+            }
+          ]
         }
       ],
       "writing": {

@@ -1814,6 +1814,80 @@
               "answer": "A bit of croissant"
             }
           ]
+        },
+        {
+          "id": "u49-l5-r2",
+          "kind": "letter",
+          "title": "Pass it on: a message from the doctor's",
+          "source": "Written for the course",
+          "intro": "Your colleague Emma, from Bristol, has just moved to Vallonsec. She found this message on her voicemail but couldn't follow it. Read the transcript and tell her what she needs to do.",
+          "lines": [
+            {
+              "fr": "Bonjour, c'est un message pour Madame Emma Clarke.",
+              "en": "Hello, this is a message for Ms Emma Clarke."
+            },
+            {
+              "fr": "Ici Nathalie, la secrétaire du cabinet du docteur Martin, à Vallonsec.",
+              "en": "This is Nathalie, the secretary at Dr Martin's surgery, in Vallonsec."
+            },
+            {
+              "fr": "Je vous appelle au sujet de votre rendez-vous de jeudi, à 10 heures. Le docteur sera absent ce jour-là, il ne pourra donc pas vous recevoir.",
+              "en": "I'm calling about your appointment on Thursday at 10 o'clock. The doctor will be away that day, so he won't be able to see you."
+            },
+            {
+              "fr": "Il vous propose deux autres créneaux : vendredi à 17 h 30, ou lundi à 9 heures.",
+              "en": "He can offer you two other times: Friday at 5.30 p.m., or Monday at 9 a.m."
+            },
+            {
+              "fr": "Pourriez-vous nous rappeler avant mercredi midi pour nous dire ce qui vous arrange ?",
+              "en": "Could you call us back before Wednesday noon to tell us which suits you?"
+            },
+            {
+              "fr": "Si aucun de ces créneaux ne vous convient, dites-le-nous : nous trouverons une autre solution.",
+              "en": "If neither of these times suits you, let us know: we'll find another solution."
+            },
+            {
+              "fr": "Le secrétariat est ouvert du lundi au vendredi, de 8 heures à midi.",
+              "en": "The surgery's reception is open from Monday to Friday, from 8 a.m. to noon."
+            },
+            {
+              "fr": "Et surtout, n'oubliez pas d'apporter votre carte Vitale et les résultats de votre prise de sang.",
+              "en": "And above all, don't forget to bring your carte Vitale (your health insurance card) and your blood test results."
+            },
+            {
+              "fr": "Merci, et bonne journée !",
+              "en": "Thank you, and have a nice day!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "What should you tell Emma about her Thursday appointment?",
+              "options": [
+                "It's cancelled, because the doctor will be away",
+                "It's moved to 9 a.m. on the same day",
+                "It's still on, but she must call to confirm it"
+              ],
+              "answer": "It's cancelled, because the doctor will be away"
+            },
+            {
+              "q": "What does Emma need to do, and by when?",
+              "options": [
+                "Call back before Wednesday noon to choose a new time",
+                "Go to the surgery on Friday at 5.30 p.m. without calling",
+                "Call back on Monday at 9 a.m."
+              ],
+              "answer": "Call back before Wednesday noon to choose a new time"
+            },
+            {
+              "q": "What must she bring to her appointment?",
+              "options": [
+                "Her health insurance card and her blood test results",
+                "Her passport and her old prescriptions",
+                "Her health insurance card and a letter from her old doctor"
+              ],
+              "answer": "Her health insurance card and her blood test results"
+            }
+          ]
         }
       ],
       "writing": {

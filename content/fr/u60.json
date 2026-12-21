@@ -1935,6 +1935,101 @@
               "line": 17
             }
           ]
+        },
+        {
+          "id": "u60-l5-r3",
+          "kind": "letter",
+          "title": "Pass it on: Plume's last instructions",
+          "source": "Written for the course",
+          "intro": "Ellie, a British student, is working at Basile's bakery for the summer, and she has been invited to his surprise party. Her French is still basic, so she shows you this email from Plume, sent three days before the party. Tell her what she needs to know.",
+          "lines": [
+            {
+              "fr": "Objet : Samedi, les dernières consignes (top secret !)",
+              "en": "Subject: Saturday, final instructions (top secret!)"
+            },
+            {
+              "fr": "Bonjour à tous,",
+              "en": "Hello everyone,"
+            },
+            {
+              "fr": "Plus que trois jours avant la fête de Basile ! Je suis ravie que vous ayez tous répondu aussi vite, merci.",
+              "en": "Only three days to go before Basile's party! I'm delighted that you all replied so quickly, thank you."
+            },
+            {
+              "fr": "Rendez-vous samedi à la salle polyvalente. Il faut que tout le monde soit arrivé à 18 h 30 au plus tard : Léa amènera Basile vers 19 heures, avec son histoire de meuble à porter.",
+              "en": "We meet on Saturday at the community hall. Everyone must have arrived by 6.30 p.m. at the latest: Léa will bring Basile at about 7, with her story about a piece of furniture to carry."
+            },
+            {
+              "fr": "Ne vous garez pas devant la salle : Basile reconnaîtrait vos voitures. Le parking de la gare est à cinq minutes à pied.",
+              "en": "Don't park outside the hall: Basile would recognise your cars. The station car park is a five-minute walk away."
+            },
+            {
+              "fr": "Chacun apporte un plat salé ou une boisson. Le gâteau, c'est Capucine qui s'en charge.",
+              "en": "Everyone brings a savoury dish or a drink. Capucine is taking care of the cake."
+            },
+            {
+              "fr": "Si vous avez de vieilles photos de Basile, envoyez-les-moi avant jeudi soir pour le diaporama.",
+              "en": "If you have old photos of Basile, send them to me before Thursday evening for the slide show."
+            },
+            {
+              "fr": "Quand Léa et Basile arriveront, on éteindra toutes les lumières. Pas un bruit avant qu'il ait poussé la porte ! Ensuite, on rallume et on crie tous ensemble : « Surprise ! »",
+              "en": "When Léa and Basile arrive, we'll switch off all the lights. Not a sound until he has pushed the door open! Then we switch the lights back on and all shout together: 'Surprise!'"
+            },
+            {
+              "fr": "Dernière chose : hier, Basile m'a demandé pourquoi tout le monde avait l'air si bizarre avec lui. Pourvu que personne n'ait vendu la mèche !",
+              "en": "One last thing: yesterday Basile asked me why everyone seemed so strange with him. Let's hope nobody has given the game away!"
+            },
+            {
+              "fr": "Alors, d'ici samedi, à la boulangerie, on fait comme d'habitude : on achète sa baguette et on parle de la pluie et du beau temps.",
+              "en": "So between now and Saturday, at the bakery, we act as usual: we buy our baguette and chat about the weather."
+            },
+            {
+              "fr": "Merci à tous, et à samedi !",
+              "en": "Thank you, everyone, and see you on Saturday!"
+            },
+            {
+              "fr": "Plume",
+              "en": "Plume"
+            }
+          ],
+          "questions": [
+            {
+              "q": "À quelle heure Ellie doit-elle être à la salle polyvalente ?",
+              "options": [
+                "À 18 h 30 au plus tard",
+                "Vers 19 heures, en même temps que Basile",
+                "Juste après l'arrivée de Basile"
+              ],
+              "answer": "À 18 h 30 au plus tard"
+            },
+            {
+              "q": "Que lui dites-vous au sujet de sa voiture ?",
+              "options": [
+                "Elle doit se garer au parking de la gare, pas devant la salle",
+                "Elle peut se garer devant la salle",
+                "Elle doit laisser sa voiture devant la boulangerie"
+              ],
+              "answer": "Elle doit se garer au parking de la gare, pas devant la salle"
+            },
+            {
+              "q": "Qu'est-ce qu'Ellie doit apporter ?",
+              "options": [
+                "Un plat salé ou une boisson",
+                "Le gâteau d'anniversaire",
+                "Des guirlandes pour décorer la salle"
+              ],
+              "answer": "Un plat salé ou une boisson"
+            },
+            {
+              "q": "Que doit-elle faire à la boulangerie d'ici samedi ?",
+              "options": [
+                "Se comporter normalement et ne rien dire de la fête",
+                "Demander à Basile pourquoi il trouve tout le monde bizarre",
+                "Chercher de vieilles photos de Basile dans la boutique"
+              ],
+              "answer": "Se comporter normalement et ne rien dire de la fête"
+            }
+          ]
         }
       ],
       "writing": {

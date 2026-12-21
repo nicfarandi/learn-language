@@ -2002,6 +2002,98 @@
               "line": 15
             }
           ]
+        },
+        {
+          "id": "u79-l5-r3",
+          "kind": "letter",
+          "title": "Pass it on: an email from Liège",
+          "source": "Written for the course",
+          "intro": "You are going to Liège, in French-speaking Belgium, for a weekend with your friend Ben, who doesn't speak French. Léa recommended a guesthouse there, and its owner has just written to you. Watch out for the Belgian words and numbers, then tell Ben what he needs to know.",
+          "lines": [
+            {
+              "fr": "Objet : Votre séjour à la Maison Dethier",
+              "en": "Subject: Your stay at the Maison Dethier"
+            },
+            {
+              "fr": "Bonjour,",
+              "en": "Hello,"
+            },
+            {
+              "fr": "Merci pour votre réservation. J'ai bien reçu votre acompte de septante euros ; il vous restera nonante euros à régler sur place, en liquide ou par carte.",
+              "en": "Thank you for your booking. I have received your deposit of seventy euros; you will have ninety euros left to pay when you arrive, in cash or by card."
+            },
+            {
+              "fr": "Vous pouvez arriver à partir de 15 heures. La maison est à un quart d'heure à pied de la gare des Guillemins.",
+              "en": "You can arrive from 3 p.m. The house is a quarter of an hour's walk from Guillemins station."
+            },
+            {
+              "fr": "Si votre train a du retard, envoyez-moi un message sur mon GSM. Je ne serai peut-être pas là, mais la clé sera dans une boîte à côté de la porte : je vous enverrai le code le jour même.",
+              "en": "If your train is late, send me a message on my mobile. I may not be in, but the key will be in a box next to the door: I'll send you the code on the day."
+            },
+            {
+              "fr": "Le déjeuner est servi de 7 h 30 à 10 heures, dans la véranda. Attention : chez nous, en Belgique, le déjeuner, c'est le repas du matin ! À midi, on dîne, et le soir, on soupe.",
+              "en": "Breakfast (le déjeuner) is served from 7.30 to 10 a.m., in the conservatory. Careful: here in Belgium, le déjeuner is the morning meal! At noon we have dîner, and in the evening, souper."
+            },
+            {
+              "fr": "Si vous voulez souper à la maison le samedi soir, prévenez-moi avant jeudi : je vous préparerai des boulets à la liégeoise, la grande spécialité de la ville.",
+              "en": "If you would like to have dinner at the house on Saturday evening, let me know before Thursday: I'll make you boulets à la liégeoise (meatballs in a sweet, rich sauce), the city's great speciality."
+            },
+            {
+              "fr": "Si vous avez le temps, montez les marches de la Montagne de Bueren : de là-haut, la vue sur la ville est magnifique.",
+              "en": "If you have time, climb the steps of the Montagne de Bueren: from the top, the view over the city is magnificent."
+            },
+            {
+              "fr": "Dernier conseil : prenez un parapluie, on annonce de la drache pour samedi !",
+              "en": "One last tip: bring an umbrella, they're forecasting a downpour for Saturday!"
+            },
+            {
+              "fr": "Au plaisir de vous accueillir,",
+              "en": "I look forward to welcoming you,"
+            },
+            {
+              "fr": "Françoise Dethier",
+              "en": "Françoise Dethier"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Combien Ben et vous devrez-vous encore payer en arrivant ?",
+              "options": [
+                "Quatre-vingt-dix euros",
+                "Soixante-dix euros",
+                "Cent soixante euros",
+                "Rien, tout est déjà payé"
+              ],
+              "answer": "Quatre-vingt-dix euros"
+            },
+            {
+              "q": "Que dites-vous à Ben sur le « déjeuner » de Mme Dethier ?",
+              "options": [
+                "C'est le petit-déjeuner, servi de 7 h 30 à 10 heures",
+                "C'est le repas de midi, servi dans la véranda",
+                "C'est le repas du soir, à réserver avant jeudi"
+              ],
+              "answer": "C'est le petit-déjeuner, servi de 7 h 30 à 10 heures"
+            },
+            {
+              "q": "Que faut-il faire pour manger à la maison le samedi soir ?",
+              "options": [
+                "Prévenir Mme Dethier avant jeudi",
+                "Lui envoyer un message le jour même",
+                "Réserver une table dans un restaurant du centre"
+              ],
+              "answer": "Prévenir Mme Dethier avant jeudi"
+            },
+            {
+              "q": "Que doivent-ils faire si leur train est en retard ?",
+              "options": [
+                "Envoyer un message sur le portable de Mme Dethier",
+                "Attendre à la gare qu'elle vienne les chercher",
+                "Appeler la maison avant 15 heures"
+              ],
+              "answer": "Envoyer un message sur le portable de Mme Dethier"
+            }
+          ]
         }
       ],
       "writing": {

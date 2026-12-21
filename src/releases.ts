@@ -3,6 +3,16 @@ export type Release = { version: string; released: string; title: string; notes:
 /** Patch notes, newest first. The first entry's version must match app.json and package.json. */
 export const RELEASES: readonly Release[] = [
   {
+    version: '0.48.0',
+    released: '2026-12-21 16:30',
+    title: 'Pass it on, and story recaps',
+    notes: [
+      "\"Pass it on\": in eight B1 and B2 places, read a real-life French message (a voicemail, a town notice, a neighbour's note) and choose what you would tell a friend who doesn't speak French.",
+      "Stories now start with a short \"Previously\" line when they carry on from an earlier place.",
+      "Fixes so the characters stay the same person: Madame Lambert runs the newspaper, and Noisette is a biology PhD student.",
+    ],
+  },
+  {
     version: '0.47.1',
     released: '2026-12-21 15:30',
     title: 'Long texts and writing review',

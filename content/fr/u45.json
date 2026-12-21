@@ -1736,6 +1736,84 @@
               "answer": "To the sea"
             }
           ]
+        },
+        {
+          "id": "u45-l5-r2",
+          "kind": "letter",
+          "title": "Pass it on: a note from the neighbour",
+          "source": "Written for the course",
+          "intro": "You and your friend Jess are renting a flat in Vallonsec for the summer. Your neighbour, Madame Petit, asked Jess to feed her cat while she is away, and Jess said yes with a smile. Now this note is under your door, and Jess doesn't read French: tell her what to do.",
+          "lines": [
+            {
+              "fr": "Bonjour Jess,",
+              "en": "Hello Jess,"
+            },
+            {
+              "fr": "Merci encore de vous occuper de Pacha pendant mon absence, du vendredi 12 au mardi 16.",
+              "en": "Thank you again for looking after Pacha while I'm away, from Friday the 12th to Tuesday the 16th."
+            },
+            {
+              "fr": "Je laisse ma clé à Basile, à la boulangerie : il vous la donnera vendredi matin.",
+              "en": "I'm leaving my key with Basile, at the bakery: he will give it to you on Friday morning."
+            },
+            {
+              "fr": "Pacha mange le matin et le soir. Ses croquettes sont dans le placard de la cuisine : donnez-lui-en un bol à chaque repas, pas plus, même s'il en réclame encore !",
+              "en": "Pacha eats in the morning and in the evening. His dry food is in the kitchen cupboard: give him one bowl of it at each meal, no more, even if he begs for more!"
+            },
+            {
+              "fr": "Changez aussi son eau tous les jours, s'il vous plaît.",
+              "en": "Please change his water every day too."
+            },
+            {
+              "fr": "Le courrier ? Ne vous en occupez pas : ma fille passera le prendre.",
+              "en": "The post? Don't worry about it: my daughter will come by and pick it up."
+            },
+            {
+              "fr": "Je rentre mardi vers 20 heures. Si vous devez partir avant, laissez la clé à Basile : il me la rendra.",
+              "en": "I'm back on Tuesday at about 8 p.m. If you have to leave before then, leave the key with Basile: he will give it back to me."
+            },
+            {
+              "fr": "Et surtout, ne laissez pas Pacha sortir sur le balcon : il adore se sauver !",
+              "en": "And above all, don't let Pacha out onto the balcony: he loves running away!"
+            },
+            {
+              "fr": "Mille mercis,",
+              "en": "A thousand thanks,"
+            },
+            {
+              "fr": "Odile Petit",
+              "en": "Odile Petit"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where and when can Jess get the key?",
+              "options": [
+                "From Basile at the bakery, on Friday morning",
+                "From Madame Petit's daughter, on Friday evening",
+                "From Basile at the bakery, on Tuesday evening"
+              ],
+              "answer": "From Basile at the bakery, on Friday morning"
+            },
+            {
+              "q": "How should Jess feed Pacha?",
+              "options": [
+                "One bowl of dry food in the morning and one in the evening",
+                "As much dry food as he asks for",
+                "One bowl a day, in the evening only"
+              ],
+              "answer": "One bowl of dry food in the morning and one in the evening"
+            },
+            {
+              "q": "What should Jess do with the key if she leaves before Tuesday evening?",
+              "options": [
+                "Leave it with Basile",
+                "Give it to Madame Petit's daughter",
+                "Put it in Madame Petit's letterbox"
+              ],
+              "answer": "Leave it with Basile"
+            }
+          ]
         }
       ],
       "writing": {

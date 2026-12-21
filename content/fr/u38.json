@@ -1435,20 +1435,20 @@
           "kind": "dialogue",
           "title": "L'entretien d'embauche",
           "source": "Written for the course",
-          "intro": "Hugo has a job interview at the local newspaper. Olive, the editor-in-chief, asks him about his work, his studies and why he wants the job.",
+          "intro": "Hugo has a job interview at the local newspaper. Madame Lambert, the editor-in-chief, asks him about his work, his studies and why he wants the job.",
           "lines": [
             {
-              "who": "Olive",
-              "fr": "Bonjour Hugo, entrez et asseyez-vous. Je suis Olive, la rédactrice en chef.",
-              "en": "Hello Hugo, come in and sit down. I am Olive, the editor-in-chief."
+              "who": "Mme Lambert",
+              "fr": "Bonjour Hugo, entrez et asseyez-vous. Je suis Madame Lambert, la rédactrice en chef.",
+              "en": "Hello Hugo, come in and sit down. I am Madame Lambert, the editor-in-chief."
             },
             {
               "who": "Hugo",
-              "fr": "Bonjour Olive. Merci de me recevoir pour cet entretien d'embauche.",
-              "en": "Hello Olive. Thank you for seeing me for this job interview."
+              "fr": "Bonjour Madame Lambert. Merci de me recevoir pour cet entretien d'embauche.",
+              "en": "Hello Madame Lambert. Thank you for seeing me for this job interview."
             },
             {
-              "who": "Olive",
+              "who": "Mme Lambert",
               "fr": "Vous avez postulé pour le poste de journaliste. Parlez-moi de vous.",
               "en": "You applied for the journalist position. Tell me about yourself."
             },
@@ -1458,7 +1458,7 @@
               "en": "I have worked at the office for two years. Before that, I was a student at university."
             },
             {
-              "who": "Olive",
+              "who": "Mme Lambert",
               "fr": "Et votre expérience dans l'écriture ?",
               "en": "And your experience in writing?"
             },
@@ -1468,7 +1468,7 @@
               "en": "During my studies, I wrote for the university paper. A year ago, I wrote an article about the town market."
             },
             {
-              "who": "Olive",
+              "who": "Mme Lambert",
               "fr": "Très bien. Vous avez un diplôme de journalisme ?",
               "en": "Very good. Do you have a journalism diploma?"
             },
@@ -1478,7 +1478,7 @@
               "en": "Yes, I got my diploma two years ago. Here is my CV."
             },
             {
-              "who": "Olive",
+              "who": "Mme Lambert",
               "fr": "Merci. Quelles sont vos compétences ?",
               "en": "Thank you. What are your skills?"
             },
@@ -1488,7 +1488,7 @@
               "en": "I write quickly, I work well in a team and I know computers well."
             },
             {
-              "who": "Olive",
+              "who": "Mme Lambert",
               "fr": "Pourquoi voulez-vous ce poste ?",
               "en": "Why do you want this job?"
             },
@@ -1498,7 +1498,7 @@
               "en": "Ever since I was little, I have wanted to write for the town. I am motivated and serious."
             },
             {
-              "who": "Olive",
+              "who": "Mme Lambert",
               "fr": "Nous voulons embaucher quelqu'un pour la rédaction. Le poste commence dans un mois.",
               "en": "We want to hire someone for the newsroom. The job starts in a month."
             },
@@ -1508,17 +1508,17 @@
               "en": "That's perfect. I am available in a month, or even before."
             },
             {
-              "who": "Olive",
+              "who": "Mme Lambert",
               "fr": "Vous êtes un bon candidat. Nous vous répondrons dans une semaine.",
               "en": "You are a good candidate. We will reply to you in a week."
             },
             {
               "who": "Hugo",
-              "fr": "Merci beaucoup, Olive. Au revoir !",
-              "en": "Thank you very much, Olive. Goodbye!"
+              "fr": "Merci beaucoup, Madame Lambert. Au revoir !",
+              "en": "Thank you very much, Madame Lambert. Goodbye!"
             },
             {
-              "who": "Olive",
+              "who": "Mme Lambert",
               "fr": "Au revoir Hugo, bonne journée.",
               "en": "Goodbye Hugo, have a good day."
             }
@@ -1552,7 +1552,7 @@
               "answer": "In a month"
             },
             {
-              "q": "When will Olive reply to Hugo?",
+              "q": "When will Madame Lambert reply to Hugo?",
               "options": [
                 "In a week",
                 "Today",
